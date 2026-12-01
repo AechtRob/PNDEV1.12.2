@@ -347,6 +347,9 @@ public class TileEntityPortalBlock extends TileEntity implements ITickable {
 				if (world.getBlockState(this.getPos()).getBlock() == BlockPortalBlockJurassic.block) {
 					world.playSound(null, pos, BlockSounds.PORTAL_JURASSIC, SoundCategory.BLOCKS, 0.5F, 1.0F);
 				}
+				if (world.getBlockState(this.getPos()).getBlock() == BlockPortalBlockCretaceousEarly.block) {
+					world.playSound(null, pos, BlockSounds.PORTAL_JURASSIC, SoundCategory.BLOCKS, 0.5F, 1.0F);
+				}
 			}
 
 		}

@@ -39,6 +39,7 @@ public class RenderPortalBlock extends TileEntitySpecialRenderer<TileEntityPorta
     private static final ResourceLocation TEXTURE_PERMIAN_EMISSIVE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/portal_block_permian_emissivelayer.png");
     private static final ResourceLocation TEXTURE_TRIASSIC = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/portal_block_triassic.png");
     private static final ResourceLocation TEXTURE_JURASSIC = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/portal_block_jurassic.png");
+    private static final ResourceLocation TEXTURE_CRETACEOUS_EARLY = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/portal_block_cretaceous_early.png");
     private final ModelPortalBlockOverworld modelPortalBlockOverworld;
     private final ModelPortalBlockOverworldDecoration modelPortalBlockOverworldDecoration;
     private final ModelPortalBlockPrecambrian modelPortalBlockPrecambrian;
@@ -50,6 +51,7 @@ public class RenderPortalBlock extends TileEntitySpecialRenderer<TileEntityPorta
     private final ModelPortalBlockPermian modelPortalBlockPermian;
     private final ModelPortalBlockTriassic modelPortalBlockTriassic;
     private final ModelPortalBlockJurassic modelPortalBlockJurassic;
+    private final ModelPortalBlockCretaceousEarly modelPortalBlockCretaceousEarly;
     public static final PropertyDirection FACING = BlockDirectional.FACING;
 
     public RenderPortalBlock() {
@@ -64,6 +66,7 @@ public class RenderPortalBlock extends TileEntitySpecialRenderer<TileEntityPorta
         this.modelPortalBlockPermian = new ModelPortalBlockPermian();
         this.modelPortalBlockTriassic = new ModelPortalBlockTriassic();
         this.modelPortalBlockJurassic = new ModelPortalBlockJurassic();
+        this.modelPortalBlockCretaceousEarly = new ModelPortalBlockCretaceousEarly();
     }
 
     public boolean isVar(TileEntityPortalBlock entity) {
@@ -2926,7 +2929,7 @@ GlStateManager.enableAlpha();
                 //GlStateManager.enableNormalize();
                     //GlStateManager.enableBlend();
                     //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-GlStateManager.enableAlpha();
+                GlStateManager.enableAlpha();
 
                 GlStateManager.translate(x + 0.5, y + 1.5, z + 0.5);
                 GlStateManager.rotate(180, 0F, 0F, 1F);
@@ -2960,7 +2963,7 @@ GlStateManager.enableAlpha();
                         //GlStateManager.enableNormalize();
                     //GlStateManager.enableBlend();
                     //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-GlStateManager.enableAlpha();
+                    GlStateManager.enableAlpha();
                         if (isVar(entity) && isVar3(entity)) {
                             modelPortalBlockJurassic.renderTopPlant1(entity.getAnimationTick(), 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
                         }
@@ -3467,6 +3470,572 @@ GlStateManager.enableAlpha();
                 colRed = (byte) 56;
                 colGreen = (byte) 118;
                 colBlue = (byte) 163;
+            }
+
+
+            //CRETACEOUS_EARLY
+            //----------
+            else if (entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockPortalBlockCretaceousEarly.block) {
+
+                if (entity.getIsActive()) {
+                    transparency = Math.min((float) (entity.getAnimationTick() + 55F + partialTicks) / 90F, 1F);
+                }
+                else {
+                    transparency = Math.min((float) (entity.getAnimationTick() + partialTicks) / 90F, 1F);
+                }
+
+                ModelPortalBlockCretaceousEarly modelPortalBlockCretaceousEarly = this.modelPortalBlockCretaceousEarly;
+
+                GlStateManager.pushMatrix();
+                this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                GlStateManager.enableRescaleNormal();
+                GlStateManager.disableCull();
+
+                GlStateManager.color(1.0F, 1.0F, 1.0F, transparency);
+                //GlStateManager.enableNormalize();
+                //GlStateManager.enableBlend();
+                //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                GlStateManager.enableAlpha();
+
+                GlStateManager.translate(x + 0.5, y + 1.5, z + 0.5);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                modelPortalBlockCretaceousEarly.renderBase(entity.getAnimationTick(), 1.25f, partialTicks);
+                GlStateManager.disableRescaleNormal();
+
+                //GlStateManager.disableBlend();
+                //GlStateManager.disableNormalize();
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+
+                GlStateManager.enableCull();
+                GlStateManager.popMatrix();
+
+                if (entity.isFaceActive(getWorld(), entity.getPos(), EnumFacing.UP)) {
+                    if (entity.getIsActive()) {
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.5F, 0.0F);
+                        } else {
+                            GlStateManager.rotate(facing.getHorizontalAngle() + 180, 0.0F, 1.5F, 0.0F);
+                        }
+                        GlStateManager.rotate(180, 0.0F, 1F, 0.0F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        if (isVar(entity) && isVar3(entity)) {
+                            modelPortalBlockCretaceousEarly.renderTopPlant1(entity.getAnimationTick(), 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                        }
+                        else if (isVar(entity) && (!isVar3(entity))) {
+                            modelPortalBlockCretaceousEarly.renderTopPlant2(entity.getAnimationTick(), 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                        }
+                        else if ((!isVar(entity)) && (!isVar3(entity))) {
+                            modelPortalBlockCretaceousEarly.renderTopPlant3(entity.getAnimationTick(), 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                        }
+                        else {
+                            modelPortalBlockCretaceousEarly.renderTopPlant4(entity.getAnimationTick(), 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                        }
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.5F, 0.0F);
+                            } else {
+                                GlStateManager.rotate(facing.getHorizontalAngle() + 180, 0.0F, 1.5F, 0.0F);
+                            }
+                            GlStateManager.rotate(180, 0.0F, 1F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            if (isVar(entity) && isVar3(entity)) {
+                                modelPortalBlockCretaceousEarly.renderTopPlant4(entity.getAnimationTick(), 1.25f, partialTicks, 15, ((float) getWorld().getTotalWorldTime() + partialTicks), 15F);
+                            }
+                            else if (isVar(entity) && (!isVar3(entity))) {
+                                modelPortalBlockCretaceousEarly.renderTopPlant3(entity.getAnimationTick(), 1.25f, partialTicks, 15, ((float) getWorld().getTotalWorldTime() + partialTicks), 15F);
+                            }
+                            else if ((!isVar(entity)) && (!isVar3(entity))) {
+                                modelPortalBlockCretaceousEarly.renderTopPlant2(entity.getAnimationTick(), 1.25f, partialTicks, 15, ((float) getWorld().getTotalWorldTime() + partialTicks), 15F);
+                            }
+                            else {
+                                modelPortalBlockCretaceousEarly.renderTopPlant1(entity.getAnimationTick(), 1.25f, partialTicks, 15, ((float) getWorld().getTotalWorldTime() + partialTicks), 15F);
+                            }
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.5F, 0.0F);
+                        } else {
+                            GlStateManager.rotate(facing.getHorizontalAngle() + 180, 0.0F, 1.5F, 0.0F);
+                        }
+                        GlStateManager.rotate(180, 0.0F, 1F, 0.0F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        modelPortalBlockCretaceousEarly.renderEyes(animTick, 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.5F, 0.0F);
+                            } else {
+                                GlStateManager.rotate(facing.getHorizontalAngle() + 180, 0.0F, 1.5F, 0.0F);
+                            }
+                            GlStateManager.rotate(180, 0.0F, 1F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            modelPortalBlockCretaceousEarly.renderHead(animTick, 1.25f, partialTicks, 15, ((float) getWorld().getTotalWorldTime() + partialTicks), 15F);
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                    }
+
+                    GlStateManager.pushMatrix();
+                    this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.disableCull();
+                    GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                    GlStateManager.rotate(180, 0F, 0F, 1F);
+                    if (isRotated(entity)) {
+                        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.5F, 0.0F);
+                    }
+                    else {
+                        GlStateManager.rotate(facing.getHorizontalAngle() + 180, 0.0F, 1.5F, 0.0F);
+                    }
+                    GlStateManager.rotate(180, 0.0F, 1F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    //GlStateManager.enableNormalize();
+                    //GlStateManager.enableBlend();
+                    //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                    GlStateManager.enableAlpha();
+                    if (isVar(entity) && isVar4(entity)) {
+                        modelPortalBlockCretaceousEarly.renderBranch4(entity.getAnimationTick(), 1.25f, partialTicks, 8, ((float) getWorld().getTotalWorldTime() + partialTicks), 8F);
+                    }
+                    else if (isVar(entity) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch3(entity.getAnimationTick(), 1.25f, partialTicks, 8, ((float) getWorld().getTotalWorldTime() + partialTicks), 8F);
+                    }
+                    else if ((!isVar(entity)) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch2(entity.getAnimationTick(), 1.25f, partialTicks, 8, ((float) getWorld().getTotalWorldTime() + partialTicks), 8F);
+                    }
+                    else {
+                        modelPortalBlockCretaceousEarly.renderBranch1(entity.getAnimationTick(), 1.25f, partialTicks, 8, ((float) getWorld().getTotalWorldTime() + partialTicks), 8F);
+                    }
+                    //GlStateManager.disableBlend();
+                    //GlStateManager.disableNormalize();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
+                }
+
+                if (entity.isFaceActive(getWorld(), entity.getPos(), EnumFacing.SOUTH)) {
+
+                    GlStateManager.pushMatrix();
+                    this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.disableCull();
+                    if (isRotated(entity)) {
+                        GlStateManager.translate(x + 1.00, y + 1.50, z + 0.50);
+                    }
+                    else {
+                        GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                    }
+                    GlStateManager.rotate(180, 0F, 0F, 1F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    //GlStateManager.enableNormalize();
+                    //GlStateManager.enableBlend();
+                    //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                    GlStateManager.enableAlpha();
+                    if (isVar(entity) && isVar4(entity)) {
+                        modelPortalBlockCretaceousEarly.renderBranch4(entity.getAnimationTick(), 1.25f, partialTicks, 11, ((float) getWorld().getTotalWorldTime() + partialTicks), 11F);
+                    }
+                    else if (isVar(entity) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch3(entity.getAnimationTick(), 1.25f, partialTicks, 11, ((float) getWorld().getTotalWorldTime() + partialTicks), 11F);
+                    }
+                    else if ((!isVar(entity)) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch2(entity.getAnimationTick(), 1.25f, partialTicks, 11, ((float) getWorld().getTotalWorldTime() + partialTicks), 11F);
+                    }
+                    else {
+                        modelPortalBlockCretaceousEarly.renderBranch1(entity.getAnimationTick(), 1.25f, partialTicks, 11, ((float) getWorld().getTotalWorldTime() + partialTicks), 11F);
+                    }
+                    //GlStateManager.disableBlend();
+                    //GlStateManager.disableNormalize();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
+
+                    if (entity.getIsActive()) {
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x + 0.50, y + 0.50, z + 1.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        GlStateManager.rotate(270, 1F, 0F, 0F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(90, 0F, 1F, 0F);
+                        }
+                        else {
+                            GlStateManager.rotate(270, 0F, 1F, 0F);
+                        }
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        modelPortalBlockCretaceousEarly.renderEyes(animTick, 1.25f, partialTicks, 1, ((float) getWorld().getTotalWorldTime() + partialTicks), 1F);
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x + 0.50, y + 0.50, z + 1.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            GlStateManager.rotate(270, 1F, 0F, 0F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(90, 0F, 1F, 0F);
+                            }
+                            else {
+                                GlStateManager.rotate(270, 0F, 1F, 0F);
+                            }
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            modelPortalBlockCretaceousEarly.renderHead(animTick, 1.25f, partialTicks, 9, ((float) getWorld().getTotalWorldTime() + partialTicks), 9F);
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                    }
+                }
+
+                if (entity.isFaceActive(getWorld(), entity.getPos(), EnumFacing.NORTH)) {
+
+                    GlStateManager.pushMatrix();
+                    this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.disableCull();
+                    if (isRotated(entity)) {
+                        GlStateManager.translate(x + 0.50, y + 1.50, z + 0.50);
+                    }
+                    else {
+                        GlStateManager.translate(x + 0.00, y + 1.50, z + 0.50);
+                    }
+                    GlStateManager.rotate(180, 0F, 0F, 1F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    GlStateManager.rotate(180, 0F, 1F, 0F);
+                    //GlStateManager.enableNormalize();
+                    //GlStateManager.enableBlend();
+                    //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                    GlStateManager.enableAlpha();
+                    if (isVar(entity) && isVar4(entity)) {
+                        modelPortalBlockCretaceousEarly.renderBranch4(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else if (isVar(entity) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch3(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else if ((!isVar(entity)) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch2(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else {
+                        modelPortalBlockCretaceousEarly.renderBranch1(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    //GlStateManager.disableBlend();
+                    //GlStateManager.disableNormalize();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
+
+                    if (entity.getIsActive()) {
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x + 0.50, y + 0.50, z - 0.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        GlStateManager.rotate(90, 1F, 0F, 0F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(270, 0F, 1F, 0F);
+                        }
+                        else {
+                            GlStateManager.rotate(90, 0F, 1F, 0F);
+                        }
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        GlStateManager.rotate(180, 0F, 1F, 0F);
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        modelPortalBlockCretaceousEarly.renderEyes(animTick, 1.25f, partialTicks, 10, ((float) getWorld().getTotalWorldTime() + partialTicks), 10F);
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x + 0.50, y + 0.50, z - 0.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            GlStateManager.rotate(90, 1F, 0F, 0F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(270, 0F, 1F, 0F);
+                            }
+                            else {
+                                GlStateManager.rotate(90, 0F, 1F, 0F);
+                            }
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            GlStateManager.rotate(180, 0F, 1F, 0F);
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            modelPortalBlockCretaceousEarly.renderHead(animTick, 1.25f, partialTicks, 5, ((float) getWorld().getTotalWorldTime() + partialTicks), 5F);
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                    }
+                }
+
+                if (entity.isFaceActive(getWorld(), entity.getPos(), EnumFacing.WEST)) {
+
+                    GlStateManager.pushMatrix();
+                    this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.disableCull();
+                    if (isRotated(entity)) {
+                        GlStateManager.translate(x + 0.50, y + 1.75, z + 0.75);
+                    }
+                    else {
+                        GlStateManager.translate(x + 0.50, y + 1.25, z + 0.75);
+                    }
+                    GlStateManager.rotate(180, 0F, 0F, 1F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    GlStateManager.rotate(90, 0F, 1F, 0F);
+                    //GlStateManager.enableNormalize();
+                    //GlStateManager.enableBlend();
+                    //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                    GlStateManager.enableAlpha();
+                    if (isVar(entity) && isVar4(entity)) {
+                        modelPortalBlockCretaceousEarly.renderBranch4(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else if (isVar(entity) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch3(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else if ((!isVar(entity)) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch2(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else {
+                        modelPortalBlockCretaceousEarly.renderBranch1(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    //GlStateManager.disableBlend();
+                    //GlStateManager.disableNormalize();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
+
+                    if (entity.getIsActive()) {
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x - 0.50, y + 0.50, z + 0.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        GlStateManager.rotate(90, 1F, 0F, 0F);
+                        GlStateManager.rotate(90, 0F, 0F, 1F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(180, 0F, 1F, 0F);
+                        }
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        modelPortalBlockCretaceousEarly.renderEyes(animTick, 1.25f, partialTicks, 10, ((float) getWorld().getTotalWorldTime() + partialTicks), 10F);
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x - 0.50, y + 0.50, z + 0.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            GlStateManager.rotate(90, 1F, 0F, 0F);
+                            GlStateManager.rotate(90, 0F, 0F, 1F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(180, 0F, 1F, 0F);
+                            }
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            modelPortalBlockCretaceousEarly.renderHead(animTick, 1.25f, partialTicks, 3, ((float) getWorld().getTotalWorldTime() + partialTicks), 3F);
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                    }
+                }
+
+                if (entity.isFaceActive(getWorld(), entity.getPos(), EnumFacing.EAST)) {
+
+                    GlStateManager.pushMatrix();
+                    this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.disableCull();
+                    if (isRotated(entity)) {
+                        GlStateManager.translate(x + 0.50, y + 1.75, z + 0.25);
+                    }
+                    else {
+                        GlStateManager.translate(x + 0.50, y + 1.25, z + 0.25);
+                    }
+                    GlStateManager.rotate(180, 0F, 0F, 1F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    GlStateManager.rotate(270, 0F, 1F, 0F);
+                    //GlStateManager.enableNormalize();
+                    //GlStateManager.enableBlend();
+                    //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                    GlStateManager.enableAlpha();
+                    if (isVar(entity) && isVar4(entity)) {
+                        modelPortalBlockCretaceousEarly.renderBranch1(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    if (isVar(entity) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch2(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    if ((!isVar(entity)) && (!isVar4(entity))) {
+                        modelPortalBlockCretaceousEarly.renderBranch3(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    else {
+                        modelPortalBlockCretaceousEarly.renderBranch4(entity.getAnimationTick(), 1.25f, partialTicks, 6, ((float) getWorld().getTotalWorldTime() + partialTicks), 6F);
+                    }
+                    //GlStateManager.disableBlend();
+                    //GlStateManager.disableNormalize();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
+
+                    if (entity.getIsActive()) {
+                        GlStateManager.pushMatrix();
+                        this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.disableCull();
+                        GlStateManager.translate(x + 1.50, y + 0.50, z + 0.50);
+                        GlStateManager.rotate(180, 0F, 0F, 1F);
+                        GlStateManager.rotate(90, 1F, 0F, 0F);
+                        GlStateManager.rotate(270, 0F, 0F, 1F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        if (isRotated(entity)) {
+                            GlStateManager.rotate(180, 0F, 1F, 0F);
+                        }
+                        //GlStateManager.enableNormalize();
+                        //GlStateManager.enableBlend();
+                        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                        GlStateManager.enableAlpha();
+                        modelPortalBlockCretaceousEarly.renderEyes(animTick, 1.25f, partialTicks, 19, ((float) getWorld().getTotalWorldTime() + partialTicks), 19F);
+                        //GlStateManager.disableBlend();
+                        // GlStateManager.disableNormalize();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
+
+                        if (isVar2(entity)) {
+                            GlStateManager.pushMatrix();
+                            this.bindTexture(TEXTURE_CRETACEOUS_EARLY);
+                            GlStateManager.enableRescaleNormal();
+                            GlStateManager.disableCull();
+                            GlStateManager.translate(x + 1.50, y + 0.50, z + 0.50);
+                            GlStateManager.rotate(180, 0F, 0F, 1F);
+                            GlStateManager.rotate(90, 1F, 0F, 0F);
+                            GlStateManager.rotate(270, 0F, 0F, 1F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (isRotated(entity)) {
+                                GlStateManager.rotate(180, 0F, 1F, 0F);
+                            }
+                            //GlStateManager.enableNormalize();
+                            //GlStateManager.enableBlend();
+                            //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+                            GlStateManager.enableAlpha();
+                            modelPortalBlockCretaceousEarly.renderHead(animTick, 1.25f, partialTicks, 9, ((float) getWorld().getTotalWorldTime() + partialTicks), 9F);
+                            //GlStateManager.disableBlend();
+                            //GlStateManager.disableNormalize();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.enableCull();
+                            GlStateManager.popMatrix();
+                        }
+                    }
+                }
+
+                colRed = (byte) 91;
+                colGreen = (byte) 163;
+                colBlue = (byte) 69;
             }
         }
 
