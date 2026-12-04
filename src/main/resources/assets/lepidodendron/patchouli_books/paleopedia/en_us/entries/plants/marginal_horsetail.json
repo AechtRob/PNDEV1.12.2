@@ -18,7 +18,10 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "3"
+          ],
+          [
+            "2"
           ],
           [
             "1"
@@ -29,8 +32,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:marginal_horsetail_water_top[check_decay=false,decayable=false,var=2]",
-          "1": "lepidodendron:marginal_horsetail_water[var=2]"
+          "1": "lepidodendron:marginal_horsetail_land[var=5]",
+          "2": "lepidodendron:marginal_horsetail_land_middle[check_decay=false,decayable=false,var=5]",
+          "3": "lepidodendron:marginal_horsetail_land_top[check_decay=false,decayable=false,var=5]"
         }
       }
     },

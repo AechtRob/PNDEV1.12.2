@@ -26,7 +26,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:aglaophyton"
+          "1": "lepidodendron:aglaophyton_spore"
         }
       }
     },

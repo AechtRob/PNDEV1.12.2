@@ -18,19 +18,36 @@
       "multiblock": {
         "pattern": [
           [
+            "D"
+          ],
+          [
             "A"
           ],
           [
-            "1"
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "B"
+          ],
+          [
+            "C"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
-          "A": "lepidodendron:guangdedendron_shoot_nospore[age=0]",
-          "1": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]"
+          "0": "lepidodendron:guangdedendron[age=0,bottom=true,stem=true]",
+          "A": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]",
+          "B": "lepidodendron:guangdedendron[age=0,bottom=true,stem=false]",
+          "C": "lepidodendron:guangdedendron[age=0,bottom=true,stem=true]",
+          "D": "lepidodendron:guangdedendron_shoot_nospore[age=0]"
         }
       }
     },

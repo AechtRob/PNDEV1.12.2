@@ -18,15 +18,32 @@
       "multiblock": {
         "pattern": [
           [
-            "1"
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:lepidosigillaria[age=0,bottom=true,stage=1]"
+          "0": "lepidodendron:lepidosigillaria[age=0,bottom=true,stage=0]",
+          "A": "lepidodendron:lepidosigillaria[age=0,bottom=false,stage=0]",
+          "B": "lepidodendron:lepidosigillaria[age=1,bottom=false,stage=0]",
+          "C": "lepidodendron:lepidosigillaria_shoot[age=0]"
         }
       }
     },

@@ -18,15 +18,26 @@
       "multiblock": {
         "pattern": [
           [
-            "1"
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:irania[var=true]"
+          "0": "lepidodendron:irania_land[var=true]",
+          "A": "lepidodendron:irania3_var[check_decay=false,decayable=false,var=true]",
+          "B": "lepidodendron:irania4_var[check_decay=false,decayable=false,var=true]",
+          "C": "lepidodendron:irania5_var[check_decay=false,decayable=false,var=true]"
         }
       }
     },

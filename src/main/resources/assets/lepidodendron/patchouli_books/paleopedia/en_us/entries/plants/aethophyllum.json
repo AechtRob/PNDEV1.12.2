@@ -18,29 +18,30 @@
       "multiblock": {
         "pattern": [
           [
-            "C"
+            "C "
           ],
           [
-            "B"
+            "B "
           ],
           [
-            "A"
+            "A "
           ],
           [
-            "A"
+            "A "
           ],
           [
-            "A"
+            "A "
           ],
           [
-            "0"
+            "0D"
           ]
         ],
         "mapping": {
           "0": "lepidodendron:aethophyllum[age=0]",
           "A": "lepidodendron:aethophyllum[age=0]",
           "B": "lepidodendron:aethophyllum_2[age=0]",
-          "C": "lepidodendron:aethophyllum_3[age=0]"
+          "C": "lepidodendron:aethophyllum_3[age=0]",
+          "D": "lepidodendron:aethophyllum_fruit_block"
         }
       }
     },
