@@ -1,0 +1,45 @@
+{
+  "name": "Calycanthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:calycanthus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calycanthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calycanthus",
+      "title": "Calycanthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Calycanthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "    B    ",
+            "  BBABB  ",
+            "  AAAAA  ",
+            " BAA0AAB ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "    A    "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calycanthus_flower",
+          "A": "lepidodendron:calycanthus_flower",
+          "B": "lepidodendron:calycanthus_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calycanthus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Xenocladia",
+  "read_by_default": true,
+  "icon": "lepidodendron:xenocladia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_xenocladia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_xenocladia",
+      "title": "Xenocladia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Xenocladia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "       AB",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "      AB ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     AB  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:xenocladia_stem_se",
+          "A": "lepidodendron:xenocladia_stem_se",
+          "B": "lepidodendron:xenocladia_stem_nw"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_xenocladia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

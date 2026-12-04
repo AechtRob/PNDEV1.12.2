@@ -1,0 +1,111 @@
+{
+  "name": "Alpia",
+  "read_by_default": true,
+  "icon": "lepidodendron:alpia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_alpia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_alpia",
+      "title": "Alpia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Alpia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  B  ",
+            "  B  ",
+            "BBABB",
+            "  B  ",
+            "  B  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:alpia_log",
+          "A": "lepidodendron:alpia_log",
+          "B": "lepidodendron:alpia_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_alpia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

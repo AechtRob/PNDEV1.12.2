@@ -1,0 +1,56 @@
+{
+  "name": "Ilicium",
+  "read_by_default": true,
+  "icon": "lepidodendron:ilicium_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ilicium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ilicium",
+      "title": "Ilicium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ilicium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "    A    ",
+            "  AABAA  ",
+            "  BBBBB  ",
+            " ABBBBBA ",
+            " BBBBBBB ",
+            "  BBBBB  ",
+            "  BBBBB  ",
+            "    B    "
+          ],
+          [
+            "    A    ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "AAAA0AAAA",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "    A    "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ilicium_leaves",
+          "A": "lepidodendron:ilicium_leaves",
+          "B": "lepidodendron:ilicium_flower"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ilicium",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

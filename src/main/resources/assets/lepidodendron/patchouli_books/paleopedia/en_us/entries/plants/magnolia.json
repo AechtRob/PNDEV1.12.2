@@ -1,0 +1,124 @@
+{
+  "name": "Magnolia",
+  "read_by_default": true,
+  "icon": "lepidodendron:magnolia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_magnolia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_magnolia",
+      "title": "Magnolia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Magnolia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            " B ",
+            "BAB",
+            " B "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            " A "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:magnolia_log",
+          "A": "lepidodendron:magnolia_log",
+          "B": "lepidodendron:magnolia_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_magnolia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

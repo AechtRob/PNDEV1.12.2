@@ -1,0 +1,100 @@
+{
+  "name": "Phoenix",
+  "read_by_default": true,
+  "icon": "lepidodendron:phoenix_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_phoenix",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_phoenix",
+      "title": "Phoenix",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Phoenix",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "B"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:phoenix_log",
+          "A": "lepidodendron:phoenix_log",
+          "B": "lepidodendron:phoenix_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_phoenix",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

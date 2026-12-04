@@ -1,0 +1,55 @@
+{
+  "name": "Tempskya",
+  "read_by_default": true,
+  "icon": "lepidodendron:tempskya_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tempskya",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tempskya",
+      "title": "Tempskya",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Tempskya",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:tempskya_log",
+          "A": "lepidodendron:tempskya_log",
+          "B": "lepidodendron:tempskya_leaves_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tempskya",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

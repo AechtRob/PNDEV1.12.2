@@ -1,0 +1,76 @@
+{
+  "name": "Bristlecone",
+  "read_by_default": true,
+  "icon": "lepidodendron:bristlecone_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bristlecone",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bristlecone",
+      "title": "Bristlecone",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Bristlecone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  B  ",
+            "  A  ",
+            "BAAAB",
+            "  A  ",
+            "  B  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bristlecone_log",
+          "A": "lepidodendron:bristlecone_log",
+          "B": "lepidodendron:bristlecone_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bristlecone",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

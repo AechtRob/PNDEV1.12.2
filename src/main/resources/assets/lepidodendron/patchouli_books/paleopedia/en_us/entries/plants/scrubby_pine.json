@@ -1,0 +1,300 @@
+{
+  "name": "Scrubby Pine",
+  "read_by_default": true,
+  "icon": "lepidodendron:scrubby_pine_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_scrubby_pine",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_scrubby_pine",
+      "title": "Scrubby Pine",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Scrubby Pine",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  B  ",
+            "ABABA",
+            "  B  ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  B  ",
+            "ABABA",
+            "  B  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AA ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            " AA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AAA",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "AAA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AAA",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:scrubby_pine_log",
+          "A": "lepidodendron:scrubby_pine_log",
+          "B": "lepidodendron:scrubby_pine_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_scrubby_pine",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

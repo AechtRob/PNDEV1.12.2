@@ -1,0 +1,181 @@
+{
+  "name": "Ginkgo",
+  "read_by_default": true,
+  "icon": "lepidodendron:ginkgo_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ginkgo",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ginkgo",
+      "title": "Ginkgo",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ginkgo",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ginkgo_log",
+          "A": "lepidodendron:ginkgo_log",
+          "B": "lepidodendron:ginkgo_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ginkgo",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

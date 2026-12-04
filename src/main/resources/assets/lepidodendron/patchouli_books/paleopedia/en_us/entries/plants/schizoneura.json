@@ -1,0 +1,132 @@
+{
+  "name": "Schizoneura",
+  "read_by_default": true,
+  "icon": "lepidodendron:schizoneura_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_schizoneura",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_schizoneura",
+      "title": "Schizoneura",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
+    },
+    {
+      "type": "multiblock",
+      "name": "Schizoneura, three segments",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:schizoneura_3",
+          "1": "lepidodendron:schizoneura_3",
+          "2": "lepidodendron:schizoneura_2",
+          "3": "lepidodendron:schizoneura_1"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Schizoneura, four segments with basal segment 5",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:schizoneura_5",
+          "1": "lepidodendron:schizoneura_5",
+          "2": "lepidodendron:schizoneura_3",
+          "3": "lepidodendron:schizoneura_2",
+          "4": "lepidodendron:schizoneura_1"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Schizoneura, five segments",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ],
+          [
+            "4"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:schizoneura_5",
+          "1": "lepidodendron:schizoneura_5",
+          "2": "lepidodendron:schizoneura_4",
+          "3": "lepidodendron:schizoneura_3",
+          "4": "lepidodendron:schizoneura_2",
+          "5": "lepidodendron:schizoneura_1"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Schizoneura, four segments with basal segment 4",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:schizoneura_4",
+          "1": "lepidodendron:schizoneura_4",
+          "2": "lepidodendron:schizoneura_3",
+          "3": "lepidodendron:schizoneura_2",
+          "4": "lepidodendron:schizoneura_1"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_schizoneura",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

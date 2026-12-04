@@ -1,0 +1,277 @@
+{
+  "name": "Alethopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:alethopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_alethopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_alethopteris",
+      "title": "Alethopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Alethopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "   B   ",
+            "   B   ",
+            "BBBBBBB",
+            "   B   ",
+            "   B   ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   B   ",
+            " BBABB ",
+            "   B   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BBB  ",
+            " BBABB ",
+            "  BBB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "   A   ",
+            " AA AA ",
+            "   0   ",
+            "   A   ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:alethopteris_log",
+          "A": "lepidodendron:alethopteris_log",
+          "B": "lepidodendron:alethopteris_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_alethopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

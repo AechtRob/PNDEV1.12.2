@@ -1,0 +1,190 @@
+{
+  "name": "Beauprea",
+  "read_by_default": true,
+  "icon": "lepidodendron:beauprea_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_beauprea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_beauprea",
+      "title": "Beauprea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Beauprea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "   A0    ",
+            "  AAA    ",
+            "   A     ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "     A   ",
+            "  AAAAA  ",
+            " AAAAA   ",
+            " AAAAA   ",
+            " AAAAA   ",
+            "  AAA    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    AAA  ",
+            "   AAAAA ",
+            "  AAAAAA ",
+            " AAAAAAA ",
+            " AAAAAA  ",
+            " AAAAA   ",
+            "  AAA    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    AAA  ",
+            "   AAAAA ",
+            "  AAAAAA ",
+            "  AAAAAA ",
+            "  ACAAAA ",
+            "   AAAAA ",
+            "    AAA  ",
+            "         "
+          ],
+          [
+            "         ",
+            "  AAA    ",
+            " AAAAA   ",
+            " AAAACA  ",
+            " AAABAAA ",
+            "  AAAAAA ",
+            "  AAAAAA ",
+            "   AAAA  ",
+            "         "
+          ],
+          [
+            "         ",
+            "  AAA    ",
+            " AAAAA   ",
+            " AAAAC   ",
+            " AAABA   ",
+            " AAAACA  ",
+            " AAAAA   ",
+            " AAAAA   ",
+            "  AAA    "
+          ],
+          [
+            "         ",
+            "         ",
+            "   A     ",
+            " AACA    ",
+            "AAAABC   ",
+            "AAAAAA   ",
+            "AAAAAA   ",
+            " AAAAA   ",
+            "  AAA    "
+          ],
+          [
+            "         ",
+            "         ",
+            "   A     ",
+            " AAADA   ",
+            "AAAABAA  ",
+            "AAAAAAA  ",
+            "AAADAAA  ",
+            " AAAAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "  AAA    ",
+            " AAAAA   ",
+            " AAAAA   ",
+            " AAABAA  ",
+            " ACADAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "  AAA    ",
+            " AAAAA   ",
+            " AAAAA   ",
+            " AACBA   ",
+            "  AADA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   A     ",
+            "  AAA    ",
+            "   AB    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:beauprea_log[facing=north]",
+          "A": "lepidodendron:beauprea_leaves",
+          "B": "lepidodendron:beauprea_log[facing=north]",
+          "C": "lepidodendron:beauprea_log[facing=up]",
+          "D": "lepidodendron:beauprea_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_beauprea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

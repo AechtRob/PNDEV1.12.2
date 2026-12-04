@@ -1,0 +1,38 @@
+{
+  "name": "Pentoxylales",
+  "read_by_default": true,
+  "icon": "lepidodendron:pentoxylales_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pentoxylales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pentoxylales",
+      "title": "Pentoxylales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic (?) - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Pentoxylales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " 0 ",
+            " A "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pentoxylales_log",
+          "A": "lepidodendron:pentoxylales_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pentoxylales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

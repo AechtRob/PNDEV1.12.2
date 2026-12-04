@@ -1,0 +1,40 @@
+{
+  "name": "Ladinia",
+  "read_by_default": true,
+  "icon": "lepidodendron:ladinia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ladinia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ladinia",
+      "title": "Ladinia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ladinia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ladinia_log",
+          "A": "lepidodendron:ladinia_log",
+          "B": "lepidodendron:ladinia_shoot_male_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ladinia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Glossopteris Ampla",
+  "read_by_default": true,
+  "icon": "lepidodendron:glossopteris_ampla_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_glossopteris_ampla",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_glossopteris_ampla",
+      "title": "Glossopteris Ampla",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian [ - Triassic (?)]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Glossopteris Ampla",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:glossopteris_ampla_log",
+          "A": "lepidodendron:glossopteris_ampla_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glossopteris_ampla",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Furcula",
+  "read_by_default": true,
+  "icon": "lepidodendron:furcula_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_furcula",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_furcula",
+      "title": "Furcula",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Furcula",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:furcula_log",
+          "A": "lepidodendron:furcula_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_furcula",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

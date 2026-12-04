@@ -1,0 +1,46 @@
+{
+  "name": "Calamophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:calamophyton_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calamophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calamophyton",
+      "title": "Calamophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Calamophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calamophyton_log",
+          "A": "lepidodendron:calamophyton_log",
+          "B": "lepidodendron:calamophyton_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calamophyton",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Sanfordiacaulis",
+  "read_by_default": true,
+  "icon": "lepidodendron:sanfordiacaulis_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sanfordiacaulis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sanfordiacaulis",
+      "title": "Sanfordiacaulis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Sanfordiacaulis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sanfordiacaulis_log",
+          "A": "lepidodendron:sanfordiacaulis_log",
+          "B": "lepidodendron:sanfordiacaulis_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sanfordiacaulis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

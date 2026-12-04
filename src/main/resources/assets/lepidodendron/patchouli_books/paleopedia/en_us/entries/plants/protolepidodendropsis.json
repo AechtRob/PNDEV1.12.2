@@ -1,0 +1,39 @@
+{
+  "name": "Protolepidodendropsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:protolepidodendropsis_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_protolepidodendropsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_protolepidodendropsis",
+      "title": "Protolepidodendropsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
+    },
+    {
+      "type": "multiblock",
+      "name": "Protolepidodendropsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:protolepidodendropsis",
+          "S": "lepidodendron:protolepidodendropsis"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_protolepidodendropsis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

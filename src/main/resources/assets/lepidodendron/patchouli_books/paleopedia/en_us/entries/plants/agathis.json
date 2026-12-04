@@ -1,0 +1,59 @@
+{
+  "name": "Agathis",
+  "read_by_default": true,
+  "icon": "lepidodendron:agathis_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_agathis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_agathis",
+      "title": "Agathis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Agathis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "     AA    ",
+            "     AA    ",
+            "     AA    ",
+            "     AA    ",
+            " AAAAAAAAAA",
+            " AAAAAAAAAA",
+            "     AA    ",
+            "     AA    ",
+            "     AA    ",
+            "     AA    "
+          ],
+          [
+            "           ",
+            "           ",
+            "     AA    ",
+            "     AA    ",
+            "     AA    ",
+            "  AAA0AAAA ",
+            "  AAAAAAAA ",
+            "     AA    ",
+            "     AA    ",
+            "     AA    ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:agathis_log",
+          "A": "lepidodendron:agathis_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_agathis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

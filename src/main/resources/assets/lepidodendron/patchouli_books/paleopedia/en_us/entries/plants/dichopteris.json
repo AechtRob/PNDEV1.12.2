@@ -1,0 +1,36 @@
+{
+  "name": "Dichopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:dichopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dichopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dichopteris",
+      "title": "Dichopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dichopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dichopteris_log",
+          "A": "lepidodendron:dichopteris_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dichopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

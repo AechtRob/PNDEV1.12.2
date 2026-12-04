@@ -1,0 +1,112 @@
+{
+  "name": "Equisetites",
+  "read_by_default": true,
+  "icon": "lepidodendron:equisetites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_equisetites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_equisetites",
+      "title": "Equisetites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Equisetites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  C  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  B  ",
+            "  A  ",
+            "BAAAB",
+            "  A  ",
+            "  B  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:equisetites_stem",
+          "A": "lepidodendron:equisetites_stem",
+          "B": "lepidodendron:equisetites_shoot_worldgen",
+          "C": "lepidodendron:equisetites_strobilus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_equisetites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

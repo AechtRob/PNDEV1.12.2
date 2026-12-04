@@ -1,0 +1,46 @@
+{
+  "name": "Emplectopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:emplectopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_emplectopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_emplectopteris",
+      "title": "Emplectopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Emplectopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "B"
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:emplectopteris_log",
+          "A": "lepidodendron:emplectopteris_log",
+          "B": "lepidodendron:emplectopteris_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_emplectopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

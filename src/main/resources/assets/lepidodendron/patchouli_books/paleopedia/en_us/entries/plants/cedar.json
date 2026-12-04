@@ -1,0 +1,103 @@
+{
+  "name": "Cedar",
+  "read_by_default": true,
+  "icon": "lepidodendron:cedar_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cedar",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cedar",
+      "title": "Cedar",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Cedar",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " 0A",
+            " AA"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cedar_log",
+          "A": "lepidodendron:cedar_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cedar",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

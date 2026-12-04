@@ -1,0 +1,40 @@
+{
+  "name": "Spiny Cycad",
+  "read_by_default": true,
+  "icon": "lepidodendron:spiny_cycad_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_spiny_cycad",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_spiny_cycad",
+      "title": "Spiny Cycad",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Early Cretaceous (?) - Late Cretaceous (?) - Paleogene (?) - ] Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Spiny Cycad",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:spiny_cycad_log",
+          "A": "lepidodendron:spiny_cycad_log",
+          "B": "lepidodendron:spiny_cycad_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_spiny_cycad",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

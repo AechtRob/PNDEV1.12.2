@@ -1,0 +1,146 @@
+{
+  "name": "Ginkgoites",
+  "read_by_default": true,
+  "icon": "lepidodendron:ginkgoites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ginkgoites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ginkgoites",
+      "title": "Ginkgoites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene (Paleocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ginkgoites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            " BAB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ginkgoites_log",
+          "A": "lepidodendron:ginkgoites_log",
+          "B": "lepidodendron:ginkgoites_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ginkgoites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

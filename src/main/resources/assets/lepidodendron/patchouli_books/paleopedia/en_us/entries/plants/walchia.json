@@ -1,0 +1,340 @@
+{
+  "name": "Walchia",
+  "read_by_default": true,
+  "icon": "lepidodendron:walchia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_walchia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_walchia",
+      "title": "Walchia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Walchia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            " BAAAB ",
+            "  BAB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BBB  ",
+            " BBABB ",
+            "  BBB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B A B ",
+            "BAAAAAB",
+            " B A B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "   B   ",
+            "       ",
+            "       ",
+            "B  A  B",
+            "       ",
+            "       ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  BBB  ",
+            " BBABB ",
+            "  BBB  ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B A B ",
+            "BAAAAAB",
+            " B A B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "   B   ",
+            "       ",
+            "       ",
+            "B  A  B",
+            "       ",
+            "       ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:walchia_log",
+          "A": "lepidodendron:walchia_log",
+          "B": "lepidodendron:walchia_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_walchia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

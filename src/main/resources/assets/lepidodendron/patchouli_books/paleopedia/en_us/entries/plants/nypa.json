@@ -1,0 +1,72 @@
+{
+  "name": "Nypa",
+  "read_by_default": true,
+  "icon": "lepidodendron:nypa_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nypa",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nypa",
+      "title": "Nypa",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Nypa",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "MNM",
+            "NON",
+            "MNM"
+          ],
+          [
+            "JKJ",
+            "KLK",
+            "JKJ"
+          ],
+          [
+            "GHG",
+            "HIH",
+            "GHG"
+          ],
+          [
+            "DED",
+            "EFE",
+            "DED"
+          ],
+          [
+            "ABA",
+            "B0B",
+            "ABA"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nypa_shoot_worldgen",
+          "A": "lepidodendron:nypa_shoot_side_corner",
+          "B": "lepidodendron:nypa_shoot_side",
+          "C": "lepidodendron:nypa_shoot_worldgen",
+          "D": "lepidodendron:nypa_shoot_02_side_corner",
+          "E": "lepidodendron:nypa_shoot_02_side",
+          "F": "lepidodendron:nypa_shoot_02",
+          "G": "lepidodendron:nypa_shoot_03_side_corner",
+          "H": "lepidodendron:nypa_shoot_03_side",
+          "I": "lepidodendron:nypa_shoot_03",
+          "J": "lepidodendron:nypa_shoot_04_side_corner",
+          "K": "lepidodendron:nypa_shoot_04_side",
+          "L": "lepidodendron:nypa_shoot_04",
+          "M": "lepidodendron:nypa_shoot_05_side_corner",
+          "N": "lepidodendron:nypa_shoot_05_side",
+          "O": "lepidodendron:nypa_shoot_05"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nypa",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

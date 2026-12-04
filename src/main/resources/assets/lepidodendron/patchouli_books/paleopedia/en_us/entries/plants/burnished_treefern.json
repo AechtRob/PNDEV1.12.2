@@ -1,0 +1,55 @@
+{
+  "name": "Burnished Treefern",
+  "read_by_default": true,
+  "icon": "lepidodendron:burnished_treefern_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_burnished_treefern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_burnished_treefern",
+      "title": "Burnished Treefern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Burnished Treefern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:burnished_treefern_log",
+          "A": "lepidodendron:burnished_treefern_log",
+          "B": "lepidodendron:burnished_treefern_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_burnished_treefern",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

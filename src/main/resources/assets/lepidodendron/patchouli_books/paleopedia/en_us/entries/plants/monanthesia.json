@@ -1,0 +1,49 @@
+{
+  "name": "Monanthesia",
+  "read_by_default": true,
+  "icon": "lepidodendron:monanthesia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_monanthesia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_monanthesia",
+      "title": "Monanthesia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Monanthesia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:monanthesia_log",
+          "A": "lepidodendron:monanthesia_log",
+          "B": "lepidodendron:monanthesia_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_monanthesia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

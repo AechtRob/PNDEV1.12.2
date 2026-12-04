@@ -1,0 +1,79 @@
+{
+  "name": "Lyginopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:lyginopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lyginopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lyginopteris",
+      "title": "Lyginopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Lyginopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "        C",
+            "       AB",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "      AB ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     AB  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lyginopteris_stem_se",
+          "A": "lepidodendron:lyginopteris_stem_se",
+          "B": "lepidodendron:lyginopteris_stem_nw",
+          "C": "lepidodendron:lyginopteris_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lyginopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

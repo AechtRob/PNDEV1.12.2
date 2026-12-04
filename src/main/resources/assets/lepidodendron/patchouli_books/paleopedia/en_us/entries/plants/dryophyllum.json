@@ -1,0 +1,143 @@
+{
+  "name": "Dryophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:dryophyllum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dryophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dryophyllum",
+      "title": "Dryophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dryophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "  A    ",
+            " AA0   ",
+            "  A    ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            " AAAA  ",
+            "AAAAAA ",
+            "AAAAA  ",
+            "AAAAA  ",
+            " AAA   ",
+            "       "
+          ],
+          [
+            "   AAA ",
+            "  AAAAA",
+            " AAAAAA",
+            " ACAAAA",
+            " AAAAA ",
+            "  AAA  ",
+            "       "
+          ],
+          [
+            "       ",
+            "  AAA  ",
+            " AAACA ",
+            " AABAA ",
+            " AAAAA ",
+            "  AAA  ",
+            "       "
+          ],
+          [
+            "       ",
+            " AAA   ",
+            "AAAAC  ",
+            "AAABA  ",
+            "AAAAA  ",
+            " AAA   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            " AAA   ",
+            "AACBA  ",
+            "AAAAA  ",
+            "AAAAA  ",
+            " AAA   "
+          ],
+          [
+            "       ",
+            "       ",
+            " AAA   ",
+            "AAABA  ",
+            "AACAA  ",
+            "AAAAA  ",
+            " AAA   "
+          ],
+          [
+            "       ",
+            "       ",
+            "  AAA  ",
+            " AABAA ",
+            " AAAAA ",
+            " AAAAA ",
+            "  AAA  "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "  AAA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dryophyllum_log[facing=north]",
+          "A": "lepidodendron:dryophyllum_leaves",
+          "B": "lepidodendron:dryophyllum_log[facing=north]",
+          "C": "lepidodendron:dryophyllum_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dryophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

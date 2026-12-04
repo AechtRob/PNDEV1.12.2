@@ -1,0 +1,198 @@
+{
+  "name": "Utrechtia",
+  "read_by_default": true,
+  "icon": "lepidodendron:utrechtia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_utrechtia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_utrechtia",
+      "title": "Utrechtia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Utrechtia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   D   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   D   ",
+            "  DAD  ",
+            "   D   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   D   ",
+            "  DAD  ",
+            "   D   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "   C   ",
+            "   A   ",
+            "BCAAACB",
+            "   A   ",
+            "   C   ",
+            "   B   "
+          ],
+          [
+            "   B   ",
+            "   C   ",
+            "   A   ",
+            "BCAAACB",
+            "   A   ",
+            "   C   ",
+            "   B   "
+          ],
+          [
+            "   B   ",
+            "   C   ",
+            "   A   ",
+            "BCAAACB",
+            "   A   ",
+            "   C   ",
+            "   B   "
+          ],
+          [
+            "   B   ",
+            "   C   ",
+            "   A   ",
+            "BCAAACB",
+            "   A   ",
+            "   C   ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:utrechtia_stem",
+          "A": "lepidodendron:utrechtia_stem",
+          "B": "lepidodendron:utrechtia_leaves_top",
+          "C": "lepidodendron:utrechtia_leaves_worldgen",
+          "D": "lepidodendron:utrechtia_leaves_small_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_utrechtia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

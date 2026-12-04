@@ -1,0 +1,43 @@
+{
+  "name": "Glossopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:glossopterissapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_glossopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_glossopteris",
+      "title": "Glossopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian [ - Triassic (?)]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Glossopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:glossopterislog",
+          "A": "lepidodendron:glossopterislog"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glossopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

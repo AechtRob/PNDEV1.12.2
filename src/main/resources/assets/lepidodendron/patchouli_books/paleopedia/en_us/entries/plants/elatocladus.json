@@ -1,0 +1,36 @@
+{
+  "name": "Elatocladus",
+  "read_by_default": true,
+  "icon": "lepidodendron:elatocladus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_elatocladus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_elatocladus",
+      "title": "Elatocladus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Elatocladus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:elatocladus_log",
+          "A": "lepidodendron:elatocladus_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_elatocladus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

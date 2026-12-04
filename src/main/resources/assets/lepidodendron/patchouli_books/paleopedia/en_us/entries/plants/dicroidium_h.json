@@ -1,0 +1,58 @@
+{
+  "name": "Dicroidium H",
+  "read_by_default": true,
+  "icon": "lepidodendron:dicroidium_h_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dicroidium_h",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dicroidium_h",
+      "title": "Dicroidium H",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dicroidium H",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dicroidium_h_log",
+          "A": "lepidodendron:dicroidium_h_log",
+          "B": "lepidodendron:dicroidium_h_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dicroidium_h",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

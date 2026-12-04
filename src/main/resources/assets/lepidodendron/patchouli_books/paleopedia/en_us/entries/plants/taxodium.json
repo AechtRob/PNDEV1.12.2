@@ -1,0 +1,295 @@
+{
+  "name": "Taxodium",
+  "read_by_default": true,
+  "icon": "lepidodendron:taxodium_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_taxodium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_taxodium",
+      "title": "Taxodium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Taxodium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            " BBBBB ",
+            " BBBBB ",
+            " BBBBB ",
+            " BBBBB ",
+            " BBBBB ",
+            "       "
+          ],
+          [
+            "BBBBBBB",
+            "BBBABBB",
+            "BBBBBBB",
+            "BABBBAB",
+            "BBBBBBB",
+            "BBBABBB",
+            "BBBBBBB"
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A A A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "       ",
+            "   A   ",
+            "A AAA A",
+            "   A   ",
+            "       ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "       ",
+            "       ",
+            "A  A  A",
+            "       ",
+            "       ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A A A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            " AA0AA ",
+            "  AAA  ",
+            "   A   ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:taxodium_log",
+          "A": "lepidodendron:taxodium_log",
+          "B": "lepidodendron:taxodium_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_taxodium",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "name": "Dicroidium o",
+  "read_by_default": true,
+  "icon": "lepidodendron:dicroidium_o_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dicroidium_o",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dicroidium_o",
+      "title": "Dicroidium o",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic - Jurassic (?)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dicroidium o",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "   BBB   ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "   BAB   ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "   BBB   ",
+            "   BAB   ",
+            "   BBB   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "    A    ",
+            "  BAAAB  ",
+            "    A    ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "    B    ",
+            "   BBB   ",
+            " BBBABBB ",
+            "   BBB   ",
+            "    B    ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "    B    ",
+            "   BAB   ",
+            "  BBABB  ",
+            "BBAAAAABB",
+            "  BBABB  ",
+            "   BAB   ",
+            "    B    ",
+            "    B    "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "    B    ",
+            "   BBB   ",
+            " BBBABB  ",
+            "   BBB   ",
+            "    B    ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "   BAB   ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dicroidium_o_log",
+          "A": "lepidodendron:dicroidium_o_log",
+          "B": "lepidodendron:dicroidium_o_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dicroidium_o",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

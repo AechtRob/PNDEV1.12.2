@@ -1,0 +1,73 @@
+{
+  "name": "Cornus",
+  "read_by_default": true,
+  "icon": "lepidodendron:cornus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cornusmas",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cornusmas",
+      "title": "Cornus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene (Pliocene?) - Pleistocene [- present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Cornus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hironoia_log",
+          "A": "lepidodendron:hironoia_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cornusmas",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

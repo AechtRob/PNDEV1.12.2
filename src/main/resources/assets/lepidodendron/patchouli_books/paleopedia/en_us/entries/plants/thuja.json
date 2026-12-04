@@ -1,0 +1,278 @@
+{
+  "name": "Thuja",
+  "read_by_default": true,
+  "icon": "lepidodendron:thuja_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_thuja",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_thuja",
+      "title": "Thuja",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Thuja",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "   ",
+            " AA",
+            " AA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "AAA",
+            "AAA"
+          ],
+          [
+            "AAA",
+            "A0A",
+            "AAA"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:thuja_log",
+          "A": "lepidodendron:thuja_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_thuja",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

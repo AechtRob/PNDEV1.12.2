@@ -1,0 +1,125 @@
+{
+  "name": "Thinnfeldia",
+  "read_by_default": true,
+  "icon": "lepidodendron:thinnfeldia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_thinnfeldia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_thinnfeldia",
+      "title": "Thinnfeldia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Thinnfeldia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           "
+          ],
+          [
+            "     B     ",
+            "     A     ",
+            "     A     ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "     A     ",
+            "     A     ",
+            "     B     "
+          ],
+          [
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "     A     ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:thinnfeldia_log",
+          "A": "lepidodendron:thinnfeldia_log",
+          "B": "lepidodendron:thinnfeldia_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_thinnfeldia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

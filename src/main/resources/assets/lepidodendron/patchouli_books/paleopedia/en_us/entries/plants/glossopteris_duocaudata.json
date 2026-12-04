@@ -1,0 +1,43 @@
+{
+  "name": "Glossopteris Duocaudata",
+  "read_by_default": true,
+  "icon": "lepidodendron:glossopteris_duocaudata_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_glossopteris_duocaudata",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_glossopteris_duocaudata",
+      "title": "Glossopteris Duocaudata",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian [ - Triassic (?)]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Glossopteris Duocaudata",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:glossopteris_duocaudata_log",
+          "A": "lepidodendron:glossopteris_duocaudata_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glossopteris_duocaudata",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

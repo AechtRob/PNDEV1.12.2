@@ -1,0 +1,78 @@
+{
+  "name": "Gigantopterid Climbing",
+  "read_by_default": true,
+  "icon": "lepidodendron:gigantopterid_climbing_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_gigantopterid_climbing",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_gigantopterid_climbing",
+      "title": "Gigantopterid Climbing",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Gigantopterid Climbing",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "       AB",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "      AB ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     AB  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:gigantopterid_climbing_stem_se",
+          "A": "lepidodendron:gigantopterid_climbing_stem_se",
+          "B": "lepidodendron:gigantopterid_climbing_stem_nw"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_gigantopterid_climbing",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

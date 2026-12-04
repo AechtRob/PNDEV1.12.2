@@ -1,0 +1,47 @@
+{
+  "name": "Pleuromeia",
+  "read_by_default": true,
+  "icon": "lepidodendron:pleuromeia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pleuromeia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pleuromeia",
+      "title": "Pleuromeia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Pleuromeia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pleuromeia_stem",
+          "A": "lepidodendron:pleuromeia_stem",
+          "B": "lepidodendron:pleuromeia_shoot_worldgen",
+          "C": "lepidodendron:pleuromeia_shoot_top_flower"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pleuromeia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

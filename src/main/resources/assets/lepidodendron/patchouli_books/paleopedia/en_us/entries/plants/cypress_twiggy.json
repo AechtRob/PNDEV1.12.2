@@ -1,0 +1,277 @@
+{
+  "name": "Cypress Twiggy",
+  "read_by_default": true,
+  "icon": "lepidodendron:cypress_twiggy_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cypress_twiggy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cypress_twiggy",
+      "title": "Cypress Twiggy",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Cypress Twiggy",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   B   ",
+            "  BAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B   B ",
+            "BA A AB",
+            " B   B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   A   ",
+            " BAAAB ",
+            "   A   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B   B ",
+            "BA A AB",
+            " B   B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   A   ",
+            " BAAAB ",
+            "   A   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B   B ",
+            "BA A AB",
+            " B   B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   A   ",
+            " BAAAB ",
+            "   A   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "       ",
+            " B A B ",
+            "       ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "   B   ",
+            "  BAB  ",
+            " B   B ",
+            "BA A AB",
+            " B   B ",
+            "  BAB  ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   A   ",
+            " BAAAB ",
+            "   A   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cypress_log",
+          "A": "lepidodendron:cypress_log",
+          "B": "lepidodendron:cypress_twiggy_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cypress_twiggy",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "name": "Bisonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:bisonia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bisonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bisonia",
+      "title": "Bisonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Bisonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   A0A   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    AAA  ",
+            "   AAAAA ",
+            "  AAAAAA ",
+            "  AAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    AAA  ",
+            "   AAAAA ",
+            "  AAAAAA ",
+            "  AABAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  AAAA   ",
+            " AAAACA  ",
+            " AAABAA  ",
+            " AAAAAA  ",
+            "  AAAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  AAA    ",
+            " AAAAC   ",
+            " AAABA   ",
+            " AAAAA   ",
+            " AAAAA   ",
+            "  AAA    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  AAAC   ",
+            " AACBA   ",
+            " AAAAA   ",
+            " AAAAA   ",
+            "  AAA    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "  AAAA   ",
+            " AAABAA  ",
+            " AACAAA  ",
+            " AAAAAA  ",
+            "  AAAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  ACAAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AADAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  AAAA   ",
+            " AAADAA  ",
+            " AAABAA  ",
+            " AAAAAA  ",
+            "  AAAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "  AAAA   ",
+            " AAAAAA  ",
+            " AAABAAA ",
+            " AAAAAAA ",
+            "  AAAAAA ",
+            "    AAA  ",
+            "         "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  ACBAAA ",
+            "   AAAAA ",
+            "   AAAAA ",
+            "    AAA  ",
+            "         "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AAACA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "   AAAA  ",
+            "  AADAAA ",
+            "  AAAAAA ",
+            "  AABCAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "  AAA    ",
+            " AAAAAA  ",
+            " AAAAAAA ",
+            " AAADAAA ",
+            "  AABAAA ",
+            "   AAAA  ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "  AAA    ",
+            " AAAAA   ",
+            " AAAAA   ",
+            " AAAACA  ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "   A     ",
+            "  ADA    ",
+            "   AAC   ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    D    ",
+            "    B    ",
+            "   ADA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bisonia_log[facing=north]",
+          "A": "lepidodendron:bisonia_leaves",
+          "B": "lepidodendron:bisonia_log[facing=north]",
+          "C": "lepidodendron:bisonia_log[facing=up]",
+          "D": "lepidodendron:bisonia_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bisonia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

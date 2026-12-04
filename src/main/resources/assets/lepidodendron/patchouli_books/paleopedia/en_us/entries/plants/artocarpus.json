@@ -1,0 +1,156 @@
+{
+  "name": "Artocarpus",
+  "read_by_default": true,
+  "icon": "lepidodendron:artocarpus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_artocarpus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_artocarpus",
+      "title": "Artocarpus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Artocarpus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "  CCCCC  ",
+            "  CCCCC  ",
+            "  CCCCC  ",
+            "  CCCCC  ",
+            "  CCCCC  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            " CCCCCCC ",
+            "         "
+          ],
+          [
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC"
+          ],
+          [
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC",
+            "CCCCCCCCC"
+          ],
+          [
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB",
+            "BBBBBBBBB"
+          ],
+          [
+            "         ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            " BBBBBBB ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  BBBBB  ",
+            "  BBBBB  ",
+            "  BBBBB  ",
+            "  BBBBB  ",
+            "  BBBBB  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:artocarpus_log",
+          "A": "lepidodendron:artocarpus_log",
+          "B": "lepidodendron:artocarpus_fruit_block",
+          "C": "lepidodendron:artocarpus_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_artocarpus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

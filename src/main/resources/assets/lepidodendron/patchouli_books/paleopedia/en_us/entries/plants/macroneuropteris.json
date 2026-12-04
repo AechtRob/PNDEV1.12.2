@@ -1,0 +1,69 @@
+{
+  "name": "Macroneuropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:macroneuropteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_macroneuropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_macroneuropteris",
+      "title": "Macroneuropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Macroneuropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "  B  ",
+            " BBB ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            " BBB ",
+            "B B B",
+            "BBABB",
+            "B B B",
+            " BBB "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " A0A ",
+            "  A  ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:macroneuropteris_log",
+          "A": "lepidodendron:macroneuropteris_log",
+          "B": "lepidodendron:macroneuropteris_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_macroneuropteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

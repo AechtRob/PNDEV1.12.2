@@ -1,0 +1,78 @@
+{
+  "name": "Yew",
+  "read_by_default": true,
+  "icon": "lepidodendron:yew_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_yew",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_yew",
+      "title": "Yew",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Yew",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "  AAA  ",
+            "  AAA  ",
+            "  AAA  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            " AAAAA ",
+            "  AAA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "   A   ",
+            "  AAA  ",
+            "AAA0AAA",
+            "  AAA  ",
+            "   A   ",
+            "   A   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:yew_log",
+          "A": "lepidodendron:yew_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_yew",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

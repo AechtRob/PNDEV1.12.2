@@ -1,0 +1,250 @@
+{
+  "name": "Scarburgia",
+  "read_by_default": true,
+  "icon": "lepidodendron:scarburgia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_scarburgia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_scarburgia",
+      "title": "Scarburgia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Scarburgia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "A A A",
+            "     ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:podocarp_log",
+          "A": "lepidodendron:podocarp_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_scarburgia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Yuccites",
+  "read_by_default": true,
+  "icon": "lepidodendron:yuccites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_yuccites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_yuccites",
+      "title": "Yuccites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Yuccites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "D"
+          ],
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:yuccites_log",
+          "A": "lepidodendron:yuccites_log",
+          "B": "lepidodendron:yuccites_shoot_worldgen",
+          "C": "lepidodendron:yuccites_shoot_centre",
+          "D": "lepidodendron:yuccites_shoot_top"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_yuccites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "name": "Hirmeriella",
+  "read_by_default": true,
+  "icon": "lepidodendron:hirmeriella_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hirmeriella",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hirmeriella",
+      "title": "Hirmeriella",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Hirmeriella",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hirmeriella_log",
+          "A": "lepidodendron:hirmeriella_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hirmeriella",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

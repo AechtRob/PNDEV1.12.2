@@ -1,0 +1,78 @@
+{
+  "name": "Odontopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:odontopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_odontopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_odontopteris",
+      "title": "Odontopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Odontopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "       AB",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "      AB ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     AB  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:odontopteris_stem_se",
+          "A": "lepidodendron:odontopteris_stem_se",
+          "B": "lepidodendron:odontopteris_stem_nw"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_odontopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

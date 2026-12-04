@@ -1,0 +1,99 @@
+{
+  "name": "Ankyropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:ankyropteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ankyropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ankyropteris",
+      "title": "Ankyropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ankyropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "         AB",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "        AB ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "       AB  ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "      AB   ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0B    ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ankyropteris_stem_se",
+          "A": "lepidodendron:ankyropteris_stem_se",
+          "B": "lepidodendron:ankyropteris_stem_nw"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ankyropteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

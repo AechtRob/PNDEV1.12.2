@@ -1,0 +1,69 @@
+{
+  "name": "Ctenis",
+  "read_by_default": true,
+  "icon": "lepidodendron:ctenis_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ctenis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ctenis",
+      "title": "Ctenis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene (Eocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ctenis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " B ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            " A ",
+            " B "
+          ],
+          [
+            "   ",
+            " A ",
+            " A "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ctenis_log",
+          "A": "lepidodendron:ctenis_log",
+          "B": "lepidodendron:ctenis_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ctenis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

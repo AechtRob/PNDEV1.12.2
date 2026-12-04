@@ -1,0 +1,197 @@
+{
+  "name": "Abies",
+  "read_by_default": true,
+  "icon": "lepidodendron:abies_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_abies",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_abies",
+      "title": "Abies",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from an Abies sapling into a tall conifer with a layered crown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Abies sp.",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   C   ",
+            "   C   ",
+            " CCACC ",
+            "   C   ",
+            "   C   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   C   ",
+            "  CCC  ",
+            " CCACC ",
+            "  CCC  ",
+            "   C   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   C   ",
+            "  CCC  ",
+            " CCACC ",
+            "  CCC  ",
+            "   C   ",
+            "       "
+          ],
+          [
+            "   C   ",
+            "  CCC  ",
+            " CCCCC ",
+            "CCCACCC",
+            " CCCCC ",
+            "  CCC  ",
+            "   C   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   C   ",
+            "  CCC  ",
+            " CCCCC ",
+            "CCCACCC",
+            " CCCCC ",
+            "  CCC  ",
+            "   C   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   C   ",
+            "  CCC  ",
+            " CCCCC ",
+            "CCCACCC",
+            " CCCCC ",
+            "  CCC  ",
+            "   C   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "  CAC  ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   C   ",
+            "  CCC  ",
+            " CCCCC ",
+            "CCCACCC",
+            " CCCCC ",
+            "  CCC  ",
+            "   C   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:abies_log[facing=north]",
+          "A": "lepidodendron:abies_log[facing=north]",
+          "B": "lepidodendron:abies_leaves",
+          "C": "lepidodendron:abies_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_abies",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

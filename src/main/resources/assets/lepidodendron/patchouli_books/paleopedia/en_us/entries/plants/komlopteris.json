@@ -1,0 +1,36 @@
+{
+  "name": "Komlopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:komlopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_komlopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_komlopteris",
+      "title": "Komlopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene (Eocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Komlopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:komlopteris_log",
+          "A": "lepidodendron:komlopteris_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_komlopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

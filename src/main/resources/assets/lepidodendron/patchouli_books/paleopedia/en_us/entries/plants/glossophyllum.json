@@ -1,0 +1,36 @@
+{
+  "name": "Glossophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:glossophyllum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_glossophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_glossophyllum",
+      "title": "Glossophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Triassic - ] Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Glossophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:glossophyllum_log",
+          "A": "lepidodendron:glossophyllum_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glossophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

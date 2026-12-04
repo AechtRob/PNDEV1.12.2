@@ -1,0 +1,40 @@
+{
+  "name": "Protea",
+  "read_by_default": true,
+  "icon": "lepidodendron:protea_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_protea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_protea",
+      "title": "Protea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Late Cretaceous (?) - ] Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Protea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  A  ",
+            "  A  ",
+            "AA0AA",
+            "  A  ",
+            "  A  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:protea_leaves",
+          "A": "lepidodendron:protea_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_protea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Banksia 2",
+  "read_by_default": true,
+  "icon": "lepidodendron:banksia_2_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_banksia_2",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_banksia_2",
+      "title": "Banksia 2",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Banksia 2",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:banksia_2_log",
+          "A": "lepidodendron:banksia_2_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_banksia_2",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

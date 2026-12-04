@@ -1,0 +1,165 @@
+{
+  "name": "Laurus",
+  "read_by_default": true,
+  "icon": "lepidodendron:laurus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_laurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_laurus",
+      "title": "Laurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Laurus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "   B 0     ",
+            "  BBB      ",
+            "   B       ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "       B   ",
+            "      BBB  ",
+            "  BBBB B   ",
+            " BBBBBB    ",
+            " BBBBB     ",
+            " BBBBB     ",
+            "  BBB      ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "      BBB  ",
+            "     BBBBB ",
+            "    BBBBBB ",
+            "   BBBBBBB ",
+            "   BBBBBB  ",
+            "  BABBBB   ",
+            "   BBBB    ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "       B   ",
+            "   B  BAB  ",
+            "  BBBBBB   ",
+            "   BACBBB  ",
+            "    BBBBB  ",
+            "    BBBBB  ",
+            "     BBB   ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "  BBB      ",
+            " BBBBB     ",
+            " BBBBBA    ",
+            " BBBBCB    ",
+            "  BBBBAB   ",
+            "   B  B    ",
+            "  BBB      ",
+            "   B       ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "   B       ",
+            "  BAB      ",
+            "   B C     ",
+            "  BBB      ",
+            " BBBBB     ",
+            " BBBBB     ",
+            " BBBBB     ",
+            "  BBB      "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "    A      ",
+            " BBB C     ",
+            "BBBBB      ",
+            "BBBBB      ",
+            "BBBBB      ",
+            " BBB       ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "  B        ",
+            " BBB       ",
+            "  B        ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:laurus_log[facing=north]",
+          "A": "lepidodendron:laurus_log[facing=up]",
+          "B": "lepidodendron:laurus_leaves",
+          "C": "lepidodendron:laurus_log[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_laurus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

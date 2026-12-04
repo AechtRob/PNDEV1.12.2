@@ -1,0 +1,64 @@
+{
+  "name": "Medullosales",
+  "read_by_default": true,
+  "icon": "lepidodendron:medullosales_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_medullosales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_medullosales",
+      "title": "Medullosales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Medullosales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:medullosales_log",
+          "A": "lepidodendron:medullosales_log",
+          "B": "lepidodendron:medullosales_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_medullosales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

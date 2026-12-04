@@ -1,0 +1,49 @@
+{
+  "name": "Cycas",
+  "read_by_default": true,
+  "icon": "lepidodendron:cycas_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cycas",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cycas",
+      "title": "Cycas",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian - Triassic - ] Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Cycas",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cycas_log",
+          "A": "lepidodendron:cycas_log",
+          "B": "lepidodendron:cycas_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cycas",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

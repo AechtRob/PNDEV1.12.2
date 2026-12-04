@@ -1,0 +1,78 @@
+{
+  "name": "Atli",
+  "read_by_default": true,
+  "icon": "lepidodendron:atli_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_atli",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_atli",
+      "title": "Atli",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Atli",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "       AB",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "      AB ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     AB  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:atli_stem_se",
+          "A": "lepidodendron:atli_stem_se",
+          "B": "lepidodendron:atli_stem_nw"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_atli",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

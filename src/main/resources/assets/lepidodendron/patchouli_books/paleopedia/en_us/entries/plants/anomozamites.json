@@ -1,0 +1,36 @@
+{
+  "name": "Anomozamites",
+  "read_by_default": true,
+  "icon": "lepidodendron:anomozamites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_anomozamites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_anomozamites",
+      "title": "Anomozamites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Anomozamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:anomozamites_log",
+          "A": "lepidodendron:anomozamites_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_anomozamites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

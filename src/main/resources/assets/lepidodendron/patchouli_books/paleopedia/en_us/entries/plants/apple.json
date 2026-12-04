@@ -1,0 +1,205 @@
+{
+  "name": "Apple",
+  "read_by_default": true,
+  "icon": "lepidodendron:apple_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_apple",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_apple",
+      "title": "Apple",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Apple",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "      D    ",
+            "     DDD   ",
+            "    D0D    ",
+            "   DDD     ",
+            "    D      ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     DDD   ",
+            "    DDDDD  ",
+            "   DDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDD   ",
+            "  DDDDD    ",
+            "   DDD     ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     DDD   ",
+            "   DDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDDD  ",
+            "   DDDDD   ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "   DDDD    ",
+            "  DDDDAD   ",
+            " DDDDDDDD  ",
+            " DDDADDDD  ",
+            " DDDDDDDD  ",
+            "  DDDDDD   ",
+            "   DDD     ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "   DDD     ",
+            "  DDDDD    ",
+            "  DDDDAD   ",
+            " DDDADDD   ",
+            " DDDADAD   ",
+            " DDDDDDD   ",
+            "  DDDDD    ",
+            "   DDD     ",
+            "           "
+          ],
+          [
+            "           ",
+            "     D     ",
+            "   DDDD    ",
+            "  DDDDD    ",
+            "  DDDDD    ",
+            "  DDACAD   ",
+            "  DADBDD   ",
+            "   DBDDD   ",
+            "    DDD    ",
+            "           ",
+            "           "
+          ],
+          [
+            "    DDD    ",
+            "   DDDDD   ",
+            "   DDDDD   ",
+            "   DDDDD   ",
+            "  DDADD    ",
+            "  DDDCDD   ",
+            "  DDDBDDD  ",
+            "   DDDDDD  ",
+            "    DDDDD  ",
+            "     DDD   ",
+            "           "
+          ],
+          [
+            "    DDD    ",
+            "   DDDDD   ",
+            "   DDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDACDD   ",
+            "   DDDDDD  ",
+            "    DDDDD  ",
+            "    DDDDD  ",
+            "     DDD   ",
+            "           "
+          ],
+          [
+            "           ",
+            "     DDD   ",
+            "   DDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDDDDD  ",
+            "  DDDCDD   ",
+            "   DDDA    ",
+            "     DBD   ",
+            "      D    ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "      D    ",
+            "    DDDD   ",
+            "   DDDD    ",
+            "    DC     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:apple_log[facing=north]",
+          "A": "lepidodendron:apple_log[facing=up]",
+          "B": "lepidodendron:apple_log[facing=west]",
+          "C": "lepidodendron:apple_log[facing=north]",
+          "D": "lepidodendron:apple_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_apple",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

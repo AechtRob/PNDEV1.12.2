@@ -1,0 +1,44 @@
+{
+  "name": "Gunnera",
+  "read_by_default": true,
+  "icon": "lepidodendron:gunnera_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_gunnera",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_gunnera",
+      "title": "Gunnera",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Gunnera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " A ",
+            "A0A",
+            " A "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:gunnera_shoot_flower",
+          "A": "lepidodendron:gunnera_leaves",
+          "B": "lepidodendron:gunnera_shoot_flower"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_gunnera",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

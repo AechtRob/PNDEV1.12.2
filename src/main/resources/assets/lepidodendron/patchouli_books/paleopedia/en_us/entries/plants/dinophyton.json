@@ -1,0 +1,40 @@
+{
+  "name": "Dinophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:dinophyton_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dinophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dinophyton",
+      "title": "Dinophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dinophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  A  ",
+            "  A  ",
+            "AA0AA",
+            "  A  ",
+            "  A  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dinophyton_leaves",
+          "A": "lepidodendron:dinophyton_leaves"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dinophyton",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

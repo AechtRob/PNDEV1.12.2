@@ -1,0 +1,135 @@
+{
+  "name": "Wattieza",
+  "read_by_default": true,
+  "icon": "lepidodendron:wattieza_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_wattieza",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_wattieza",
+      "title": "Wattieza",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Wattieza",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  L  ",
+            "     ",
+            "I J K",
+            "     ",
+            "  H  "
+          ],
+          [
+            "  G  ",
+            "     ",
+            "D E F",
+            "     ",
+            "  C  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:wattieza_log",
+          "A": "lepidodendron:wattieza_log",
+          "B": "lepidodendron:wattieza_shoot_worldgen",
+          "C": "lepidodendron:wattieza_shoot_side_02[facing=north]",
+          "D": "lepidodendron:wattieza_shoot_side_02[facing=west]",
+          "E": "lepidodendron:wattieza_shoot_02",
+          "F": "lepidodendron:wattieza_shoot_side_02[facing=east]",
+          "G": "lepidodendron:wattieza_shoot_side_02[facing=south]",
+          "H": "lepidodendron:wattieza_shoot_side_03[facing=north]",
+          "I": "lepidodendron:wattieza_shoot_side_03[facing=west]",
+          "J": "lepidodendron:wattieza_shoot_03",
+          "K": "lepidodendron:wattieza_shoot_side_03[facing=east]",
+          "L": "lepidodendron:wattieza_shoot_side_03[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_wattieza",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

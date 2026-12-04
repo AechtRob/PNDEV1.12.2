@@ -1,0 +1,61 @@
+{
+  "name": "Zygopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:zygopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_zygopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_zygopteris",
+      "title": "Zygopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Zygopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:zygopteris_log",
+          "A": "lepidodendron:zygopteris_log",
+          "B": "lepidodendron:zygopteris_shoot_worldgen"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_zygopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

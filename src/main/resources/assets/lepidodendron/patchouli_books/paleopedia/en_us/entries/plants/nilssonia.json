@@ -1,0 +1,42 @@
+{
+  "name": "Nilssonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:nilssonia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nilssonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nilssonia",
+      "title": "Nilssonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Nilssonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nilssonia_log",
+          "A": "lepidodendron:nilssonia_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nilssonia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

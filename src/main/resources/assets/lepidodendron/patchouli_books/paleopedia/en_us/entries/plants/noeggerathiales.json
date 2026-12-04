@@ -1,0 +1,69 @@
+{
+  "name": "Noeggerathiales",
+  "read_by_default": true,
+  "icon": "lepidodendron:noeggerathiales_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_noeggerathiales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_noeggerathiales",
+      "title": "Noeggerathiales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Noeggerathiales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "BBB",
+            "BBB",
+            "BBB"
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:noeggerathiales_log",
+          "A": "lepidodendron:noeggerathiales_log",
+          "B": "lepidodendron:noeggerathiales_shoot_side"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_noeggerathiales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

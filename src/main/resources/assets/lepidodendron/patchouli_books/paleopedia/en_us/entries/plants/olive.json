@@ -1,0 +1,99 @@
+{
+  "name": "Olive",
+  "read_by_default": true,
+  "icon": "lepidodendron:olive_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_olive",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_olive",
+      "title": "Olive",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Olive",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   A   A ",
+            "   AA AA ",
+            "    AAA  ",
+            "AA     AA",
+            " AA    A ",
+            "  A    A ",
+            " AA    A ",
+            "AA AAAAAA",
+            "   A   A "
+          ],
+          [
+            "         ",
+            "     A   ",
+            "     A   ",
+            "     A   ",
+            "    AA   ",
+            " AAAAAAAA",
+            "     A   ",
+            "     A   ",
+            "     A   "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    AA   ",
+            "    AA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    AA   ",
+            "    AA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    AA   ",
+            "    AA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0A   ",
+            "    AA   ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:olive_log",
+          "A": "lepidodendron:olive_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_olive",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

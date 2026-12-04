@@ -1,0 +1,36 @@
+{
+  "name": "Ticoa",
+  "read_by_default": true,
+  "icon": "lepidodendron:ticoa_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ticoa",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ticoa",
+      "title": "Ticoa",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Ticoa",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ticoa_log",
+          "A": "lepidodendron:ticoa_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ticoa",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

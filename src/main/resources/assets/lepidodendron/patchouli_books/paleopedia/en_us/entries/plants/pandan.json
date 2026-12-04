@@ -1,0 +1,36 @@
+{
+  "name": "Pandan",
+  "read_by_default": true,
+  "icon": "lepidodendron:pandan_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pandan",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pandan",
+      "title": "Pandan",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Pandan",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pandan_log",
+          "A": "lepidodendron:pandan_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pandan",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "name": "Acrocomia",
+  "read_by_default": true,
+  "icon": "lepidodendron:acrocomia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_acrocomia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_acrocomia",
+      "title": "Acrocomia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Acrocomia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  T  ",
+            "     ",
+            "Q R S",
+            "     ",
+            "  P  "
+          ],
+          [
+            "  O  ",
+            "     ",
+            "L M N",
+            "     ",
+            "  K  "
+          ],
+          [
+            "  J  ",
+            "     ",
+            "G H I",
+            "     ",
+            "  F  "
+          ],
+          [
+            "     ",
+            "  E  ",
+            " CAD ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:acrocomia_log",
+          "A": "lepidodendron:acrocomia_log",
+          "B": "lepidodendron:acrocomia_fruit_bunch[facing=north]",
+          "C": "lepidodendron:acrocomia_fruit_bunch[facing=west]",
+          "D": "lepidodendron:acrocomia_fruit_bunch[facing=east]",
+          "E": "lepidodendron:acrocomia_fruit_bunch[facing=south]",
+          "F": "lepidodendron:acrocomia_shoot_side[facing=north]",
+          "G": "lepidodendron:acrocomia_shoot_side[facing=west]",
+          "H": "lepidodendron:acrocomia_shoot_worldgen",
+          "I": "lepidodendron:acrocomia_shoot_side[facing=east]",
+          "J": "lepidodendron:acrocomia_shoot_side[facing=south]",
+          "K": "lepidodendron:acrocomia_shoot_side_02[facing=north]",
+          "L": "lepidodendron:acrocomia_shoot_side_02[facing=west]",
+          "M": "lepidodendron:acrocomia_shoot_02",
+          "N": "lepidodendron:acrocomia_shoot_side_02[facing=east]",
+          "O": "lepidodendron:acrocomia_shoot_side_02[facing=south]",
+          "P": "lepidodendron:acrocomia_shoot_side_03[facing=north]",
+          "Q": "lepidodendron:acrocomia_shoot_side_03[facing=west]",
+          "R": "lepidodendron:acrocomia_shoot_03",
+          "S": "lepidodendron:acrocomia_shoot_side_03[facing=east]",
+          "T": "lepidodendron:acrocomia_shoot_side_03[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_acrocomia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

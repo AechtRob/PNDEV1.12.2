@@ -1,0 +1,218 @@
+{
+  "name": "Brachyphyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:brachyphyllum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_brachyphyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_brachyphyllum",
+      "title": "Brachyphyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous (?) - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene (Paleocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "multiblock",
+      "name": "Brachyphyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            " A ",
+            "AAA",
+            " A "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:brachyphyllum_log",
+          "A": "lepidodendron:brachyphyllum_log"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_brachyphyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

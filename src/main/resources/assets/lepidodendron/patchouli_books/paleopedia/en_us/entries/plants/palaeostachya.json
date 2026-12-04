@@ -1,0 +1,70 @@
+{
+  "name": "Palaeostachya",
+  "read_by_default": true,
+  "icon": "lepidodendron:palaeostachya_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_palaeostachya",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_palaeostachya",
+      "title": "Palaeostachya",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
+    },
+    {
+      "type": "multiblock",
+      "name": "Palaeostachya, shorter form",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "T"
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:palaeostachya_stem",
+          "B": "lepidodendron:palaeostachya_bottom",
+          "T": "lepidodendron:palaeostachya_top"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Palaeostachya, taller form",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "T"
+          ],
+          [
+            "B"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:palaeostachya_stem",
+          "S": "lepidodendron:palaeostachya_stem",
+          "B": "lepidodendron:palaeostachya_bottom",
+          "T": "lepidodendron:palaeostachya_top"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_palaeostachya",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}
