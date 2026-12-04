@@ -27,14 +27,18 @@
             "A"
           ],
           [
+            "Z"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dechellyia[check_decay=false,decayable=false]",
+          "Z": "lepidodendron:dechellyia[check_decay=false,decayable=false]",
           "A": "lepidodendron:dechellyia2[check_decay=false,decayable=false]",
           "B": "lepidodendron:dechellyia3[check_decay=false,decayable=false]",
-          "C": "lepidodendron:dechellyia4[check_decay=false,decayable=false]"
+          "C": "lepidodendron:dechellyia4[check_decay=false,decayable=false]",
+          "0": "minecraft:air"
         }
       }
     },

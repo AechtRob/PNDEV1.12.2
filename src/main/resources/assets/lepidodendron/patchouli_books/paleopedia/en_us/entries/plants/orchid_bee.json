@@ -1,5 +1,5 @@
 {
-  "name": "Bee Orchid",
+  "name": "Orchid, Bee",
   "read_by_default": true,
   "icon": "lepidodendron:orchid_bee",
   "category": "lepidodendron:plants",
@@ -19,6 +19,9 @@
         "pattern": [
           [
             "1"
+          ],
+          [
+            "0"
           ],
           [
             "0"

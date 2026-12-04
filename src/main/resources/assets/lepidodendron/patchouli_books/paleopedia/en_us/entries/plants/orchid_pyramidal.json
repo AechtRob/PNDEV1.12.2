@@ -1,5 +1,5 @@
 {
-  "name": "Pyramidal Orchid",
+  "name": "Orchid, Pyramidal",
   "read_by_default": true,
   "icon": "lepidodendron:orchid_pyramidal",
   "category": "lepidodendron:plants",
@@ -19,6 +19,9 @@
         "pattern": [
           [
             "1"
+          ],
+          [
+            "0"
           ],
           [
             "0"

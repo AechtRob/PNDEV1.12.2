@@ -18,6 +18,12 @@
       "multiblock": {
         "pattern": [
           [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
             "1"
           ],
           [
@@ -26,7 +32,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:colpodexylon"
+          "1": "lepidodendron:colpodexylon",
+          "A": "minecraft:air"
         }
       }
     },

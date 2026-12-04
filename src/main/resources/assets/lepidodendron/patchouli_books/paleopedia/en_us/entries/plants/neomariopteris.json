@@ -18,6 +18,9 @@
       "multiblock": {
         "pattern": [
           [
+            "A"
+          ],
+          [
             "1"
           ],
           [
@@ -26,7 +29,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:neomariopteris"
+          "1": "lepidodendron:neomariopteris",
+          "A": "minecraft:air"
         }
       }
     },

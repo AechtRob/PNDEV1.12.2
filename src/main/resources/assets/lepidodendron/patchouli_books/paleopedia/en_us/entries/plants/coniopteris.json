@@ -27,26 +27,18 @@
           [
             "     ",
             "     ",
-            "  1  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
             "  0  ",
             "     ",
             "     "
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
           "A": "lepidodendron:coniopteris_02[check_decay=false,decayable=false]",
           "B": "lepidodendron:coniopteris_side_02[facing=east]",
           "C": "lepidodendron:coniopteris_side_02[facing=north]",
           "D": "lepidodendron:coniopteris_side_02[facing=south]",
           "E": "lepidodendron:coniopteris_side_02[facing=west]",
-          "1": "lepidodendron:coniopteris[check_decay=false,decayable=false]"
+          "0": "lepidodendron:coniopteris[check_decay=false,decayable=false]"
         }
       }
     },

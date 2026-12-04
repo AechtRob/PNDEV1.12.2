@@ -22,11 +22,15 @@
           ],
           [
             "0"
+          ],
+          [
+            "A"
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:isoetes"
+          "1": "lepidodendron:isoetes",
+          "A": "minecraft:air"
         }
       }
     },

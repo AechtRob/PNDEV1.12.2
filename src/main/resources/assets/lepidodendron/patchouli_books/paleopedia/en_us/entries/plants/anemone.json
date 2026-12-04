@@ -21,11 +21,15 @@
             "1"
           ],
           [
+            "A"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
+          "A": "minecraft:air",
           "1": "lepidodendron:anemone"
         }
       }

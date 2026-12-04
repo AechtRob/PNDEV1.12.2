@@ -18,6 +18,9 @@
       "multiblock": {
         "pattern": [
           [
+            "Z"
+          ],
+          [
             "A"
           ],
           [
@@ -29,6 +32,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
+          "Z": "minecraft:air",
           "A": "lepidodendron:marattia_top[check_decay=false,decayable=false]",
           "1": "lepidodendron:marattia[check_decay=false,decayable=false]"
         }

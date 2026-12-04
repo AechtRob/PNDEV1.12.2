@@ -18,6 +18,9 @@
       "multiblock": {
         "pattern": [
           [
+            "R"
+          ],
+          [
             "A"
           ],
           [
@@ -28,6 +31,7 @@
           ]
         ],
         "mapping": {
+          "R": "minecraft:air",
           "0": "minecraft:air",
           "A": "lepidodendron:doratophyllum_top[check_decay=true,decayable=true,var=true]",
           "1": "lepidodendron:doratophyllum[check_decay=false,decayable=false,var=true]"

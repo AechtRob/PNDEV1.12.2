@@ -18,6 +18,9 @@
       "multiblock": {
         "pattern": [
           [
+            "A"
+          ],
+          [
             "1"
           ],
           [
@@ -26,8 +29,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:mesodescolea[check_decay=false,decayable=false]"
-        }
+          "1": "lepidodendron:mesodescolea[check_decay=false,decayable=false]",
+          "A": "minecraft:air"
+          }
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "name": "Fen Orchid",
+  "name": "Orchid, Fen",
   "read_by_default": true,
   "icon": "lepidodendron:orchid_fen",
   "category": "lepidodendron:plants",
@@ -19,6 +19,9 @@
         "pattern": [
           [
             "1"
+          ],
+          [
+            "0"
           ],
           [
             "0"

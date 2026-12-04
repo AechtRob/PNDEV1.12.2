@@ -32,9 +32,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:cornusmas2[check_decay=false,decayable=false]",
-          "B": "lepidodendron:cornusmas3[check_decay=false,decayable=false]",
-          "1": "lepidodendron:cornusmas[check_decay=false,decayable=false]"
+          "A": "lepidodendron:cornusmas2_flower[check_decay=false,decayable=false]",
+          "B": "lepidodendron:cornusmas3_flower[check_decay=false,decayable=false]",
+          "1": "lepidodendron:cornusmas_flower[check_decay=false,decayable=false]"
         }
       }
     },

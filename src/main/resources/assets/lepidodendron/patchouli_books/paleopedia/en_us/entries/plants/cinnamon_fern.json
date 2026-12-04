@@ -1,5 +1,5 @@
 {
-  "name": "Cinnamon Fern",
+  "name": "Fern, Cinnamon",
   "read_by_default": true,
   "icon": "lepidodendron:cinnamon_fern",
   "category": "lepidodendron:plants",
@@ -21,12 +21,16 @@
             "1"
           ],
           [
+            "A"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:cinnamon_fern"
+          "1": "lepidodendron:cinnamon_fern",
+          "A": "minecraft:air"
         }
       }
     },

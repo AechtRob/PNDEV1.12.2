@@ -32,9 +32,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:lomatia2[flowers=false]",
-          "B": "lepidodendron:lomatia3[flowers=false]",
-          "1": "lepidodendron:lomatia[flowers=false]"
+          "A": "lepidodendron:lomatia2[flowers=true]",
+          "B": "lepidodendron:lomatia3[flowers=true]",
+          "1": "lepidodendron:lomatia[flowers=true]"
         }
       }
     },

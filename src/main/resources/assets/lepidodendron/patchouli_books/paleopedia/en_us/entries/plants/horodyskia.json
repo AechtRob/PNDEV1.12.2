@@ -19,14 +19,10 @@
         "pattern": [
           [
             "1"
-          ],
-          [
-            "0"
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:horodyskia",
-          "0": "minecraft:air"
+          "1": "lepidodendron:horodyskia"
         }
       }
     },

@@ -18,7 +18,16 @@
       "multiblock": {
         "pattern": [
           [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
             "1"
+          ],
+          [
+            "A"
           ],
           [
             "0"
@@ -26,7 +35,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:antarcticycas[check_decay=false,decayable=false]"
+          "1": "lepidodendron:antarcticycas[check_decay=false,decayable=false]",
+          "A": "minecraft:air"
         }
       }
     },

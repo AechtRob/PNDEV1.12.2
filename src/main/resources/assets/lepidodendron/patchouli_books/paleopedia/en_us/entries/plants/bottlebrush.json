@@ -32,9 +32,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:bottlebrush_centre[check_decay=false,decayable=false,flowers=false]",
-          "B": "lepidodendron:bottlebrush_top[check_decay=false,decayable=false,flowers=false]",
-          "1": "lepidodendron:bottlebrush[check_decay=false,decayable=false,flowers=false]"
+          "A": "lepidodendron:bottlebrush_centre[check_decay=false,decayable=false,flowers=true]",
+          "B": "lepidodendron:bottlebrush_top[check_decay=false,decayable=false,flowers=true]",
+          "1": "lepidodendron:bottlebrush[check_decay=false,decayable=false,flowers=true]"
         }
       }
     },

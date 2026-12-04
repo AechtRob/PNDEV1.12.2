@@ -18,6 +18,11 @@
       "multiblock": {
         "pattern": [
           [
+            "   ",
+            " Z ",
+            "   "
+          ],
+          [
             " PO",
             "LJM",
             " KN"
@@ -39,6 +44,7 @@
           ]
         ],
         "mapping": {
+          "Z": "minecraft:air",
           "0": "minecraft:air",
           "A": "lepidodendron:lophosoria_centre[check_decay=false,decayable=false]",
           "B": "lepidodendron:lophosoria_centre_east[check_decay=false,decayable=false]",
