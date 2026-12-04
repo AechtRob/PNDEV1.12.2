@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:liverwort[east=false,north=false,south=false,spreadable=true,west=false]"
+          "0": "minecraft:air",
+          "1": "lepidodendron:liverwort[east=false,north=false,south=false,spreadable=true,west=false]"
         }
       }
     },

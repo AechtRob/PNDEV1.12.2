@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:tallgrass[type=fern]"
+          "0": "minecraft:air",
+          "1": "minecraft:tallgrass[type=fern]"
         }
       }
     },

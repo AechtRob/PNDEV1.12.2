@@ -24,11 +24,14 @@
             "A"
           ],
           [
+            "A"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:gigantopterid_log[attachment=false,down=false,east=false,north=false,roots=true,south=false,up=false,west=false]",
+          "0": "minecraft:air",
           "A": "lepidodendron:gigantopterid_log[attachment=false,down=false,east=false,north=false,roots=true,south=false,up=false,west=false]",
           "B": "lepidodendron:gigantopterid_shoot_worldgen[check_decay=true,decayable=true,stem=false,top=false]"
         }

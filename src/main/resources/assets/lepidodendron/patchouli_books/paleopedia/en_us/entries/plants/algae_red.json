@@ -37,10 +37,13 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            " "
           ],
           [
             "1"
+          ],
+          [
+            "0"
           ]
         ],
         "mapping": {

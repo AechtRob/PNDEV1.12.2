@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dicranophyllum[age=0]",
-          "A": "lepidodendron:dicranophyllum_shoot[age=0]"
+          "0": "minecraft:air",
+          "A": "lepidodendron:dicranophyllum_shoot[age=0]",
+          "1": "lepidodendron:dicranophyllum[age=0]"
         }
       }
     },

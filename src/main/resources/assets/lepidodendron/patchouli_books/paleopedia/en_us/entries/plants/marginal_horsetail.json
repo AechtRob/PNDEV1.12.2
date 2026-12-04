@@ -21,18 +21,17 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:marginal_horsetail_water[var=2]",
-          "A": "lepidodendron:marginal_horsetail_water_top[check_decay=false,decayable=false,var=2]"
-        },
-        "offset": [
-          0,
-          -1,
-          0
-        ]
+          "0": "minecraft:air",
+          "A": "lepidodendron:marginal_horsetail_water_top[check_decay=false,decayable=false,var=2]",
+          "1": "lepidodendron:marginal_horsetail_water[var=2]"
+        }
       }
     },
     {

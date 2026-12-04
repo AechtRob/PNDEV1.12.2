@@ -29,12 +29,17 @@
           ],
           [
             "   ",
+            " 1 ",
+            "   "
+          ],
+          [
+            "   ",
             " 0 ",
             "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:lophosoria[check_decay=false,decayable=false]",
+          "0": "minecraft:air",
           "A": "lepidodendron:lophosoria_centre[check_decay=false,decayable=false]",
           "B": "lepidodendron:lophosoria_centre_east[check_decay=false,decayable=false]",
           "C": "lepidodendron:lophosoria_centre_north[check_decay=false,decayable=false]",
@@ -50,7 +55,8 @@
           "M": "lepidodendron:lophosoria_top_south[check_decay=false,decayable=false]",
           "N": "lepidodendron:lophosoria_top_south_east[check_decay=false,decayable=false]",
           "O": "lepidodendron:lophosoria_top_south_west[check_decay=false,decayable=false]",
-          "P": "lepidodendron:lophosoria_top_west[check_decay=false,decayable=false]"
+          "P": "lepidodendron:lophosoria_top_west[check_decay=false,decayable=false]",
+          "1": "lepidodendron:lophosoria[check_decay=false,decayable=false]"
         }
       }
     },

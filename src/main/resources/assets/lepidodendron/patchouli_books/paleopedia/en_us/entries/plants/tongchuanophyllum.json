@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:tongchuanophyllum[check_decay=false,decayable=false,var=3]",
-          "A": "lepidodendron:tongchuanophyllum_top[check_decay=false,decayable=false,var=3]"
+          "0": "minecraft:air",
+          "A": "lepidodendron:tongchuanophyllum_top[check_decay=false,decayable=false,var=3]",
+          "1": "lepidodendron:tongchuanophyllum[check_decay=false,decayable=false,var=3]"
         }
       }
     },

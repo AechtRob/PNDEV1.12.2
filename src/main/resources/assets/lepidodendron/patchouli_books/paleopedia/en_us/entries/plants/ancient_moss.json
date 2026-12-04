@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:ancient_moss[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+          "0": "minecraft:air",
+          "1": "lepidodendron:ancient_moss[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
         }
       }
     },

@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:rhacophyton"
+          "0": "minecraft:air",
+          "1": "lepidodendron:rhacophyton"
         }
       }
     },

@@ -29,12 +29,17 @@
           ],
           [
             "BEG",
-            "C0H",
+            "C1H",
             "DFI"
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:quasistrobus[check_decay=false,decayable=false]",
+          "0": "minecraft:air",
           "A": "lepidodendron:quasistrobus_centre[check_decay=false,decayable=false]",
           "B": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=0]",
           "C": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=1]",
@@ -60,7 +65,8 @@
           "W": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=5]",
           "X": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=6]",
           "Y": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=7]",
-          "Z": "lepidodendron:quasistrobus_top[check_decay=false,decayable=false]"
+          "Z": "lepidodendron:quasistrobus_top[check_decay=false,decayable=false]",
+          "1": "lepidodendron:quasistrobus[check_decay=false,decayable=false]"
         }
       }
     },

@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]",
-          "A": "lepidodendron:guangdedendron_shoot_nospore[age=0]"
+          "0": "minecraft:air",
+          "A": "lepidodendron:guangdedendron_shoot_nospore[age=0]",
+          "1": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]"
         }
       }
     },

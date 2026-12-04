@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:double_plant[facing=north,half=lower,variant=double_fern]",
-          "A": "minecraft:double_plant[facing=north,half=upper,variant=sunflower]"
+          "0": "minecraft:air",
+          "A": "minecraft:double_plant[facing=north,half=upper,variant=sunflower]",
+          "1": "minecraft:double_plant[facing=north,half=lower,variant=double_fern]"
         }
       }
     },

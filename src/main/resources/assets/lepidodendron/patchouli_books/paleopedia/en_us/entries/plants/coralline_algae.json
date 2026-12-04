@@ -18,17 +18,16 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:coralline_algae"
-        },
-        "offset": [
-          0,
-          -1,
-          0
-        ]
+          "0": "minecraft:air",
+          "1": "lepidodendron:coralline_algae"
+        }
       }
     },
     {

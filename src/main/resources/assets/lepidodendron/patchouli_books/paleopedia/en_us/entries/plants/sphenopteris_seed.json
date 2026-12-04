@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:sphenopteris_seed[var=true]",
-          "A": "lepidodendron:sphenopteris_seed_top[var=true]"
+          "0": "minecraft:air",
+          "A": "lepidodendron:sphenopteris_seed_top[var=true]",
+          "1": "lepidodendron:sphenopteris_seed[var=true]"
         }
       }
     },

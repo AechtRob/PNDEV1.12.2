@@ -24,13 +24,17 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:brasilodendron[check_decay=false,decayable=false]",
+          "0": "minecraft:air",
           "A": "lepidodendron:brasilodendron_centre[check_decay=false,decayable=false]",
-          "B": "lepidodendron:brasilodendron_top[check_decay=false,decayable=false]"
+          "B": "lepidodendron:brasilodendron_top[check_decay=false,decayable=false]",
+          "1": "lepidodendron:brasilodendron[check_decay=false,decayable=false]"
         }
       }
     },

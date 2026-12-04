@@ -24,13 +24,17 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:pseudobornia[age=0,base=false]",
+          "0": "minecraft:air",
           "A": "lepidodendron:pseudobornia_2[age=0]",
-          "B": "lepidodendron:pseudobornia_3[age=0]"
+          "B": "lepidodendron:pseudobornia_3[age=0]",
+          "1": "lepidodendron:pseudobornia[age=0,base=false]"
         }
       }
     },

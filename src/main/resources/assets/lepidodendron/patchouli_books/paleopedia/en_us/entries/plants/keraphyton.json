@@ -24,13 +24,17 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:keraphyton[check_decay=false,decayable=false,var=2]",
+          "0": "minecraft:air",
           "A": "lepidodendron:keraphyton_centre[check_decay=false,decayable=false,var=2]",
-          "B": "lepidodendron:keraphyton_top[check_decay=false,decayable=false,var=2]"
+          "B": "lepidodendron:keraphyton_top[check_decay=false,decayable=false,var=2]",
+          "1": "lepidodendron:keraphyton[check_decay=false,decayable=false,var=2]"
         }
       }
     },

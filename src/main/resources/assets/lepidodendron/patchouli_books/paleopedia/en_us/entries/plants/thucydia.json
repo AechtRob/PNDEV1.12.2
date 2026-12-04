@@ -24,13 +24,17 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:thucydia[check_decay=false,decayable=false,var=true]",
+          "0": "minecraft:air",
           "A": "lepidodendron:thucydia2[check_decay=false,decayable=false,var=true]",
-          "B": "lepidodendron:thucydia3[check_decay=false,decayable=false,var=true]"
+          "B": "lepidodendron:thucydia3[check_decay=false,decayable=false,var=true]",
+          "1": "lepidodendron:thucydia[check_decay=false,decayable=false,var=true]"
         }
       }
     },

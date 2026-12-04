@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:algae_brown_ascending[age=0,level=0]"
+          "0": "minecraft:air",
+          "1": "lepidodendron:algae_brown_ascending[age=0,level=0]"
         }
       }
     },

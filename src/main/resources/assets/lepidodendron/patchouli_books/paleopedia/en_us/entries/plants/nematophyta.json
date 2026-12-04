@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:nematophyta[down=true,east=false,facing=up,north=false,south=false,spreadable=true,up=false,west=false]"
+          "0": "minecraft:air",
+          "1": "lepidodendron:nematophyta[down=true,east=false,facing=up,north=false,south=false,spreadable=true,up=false,west=false]"
         }
       }
     },

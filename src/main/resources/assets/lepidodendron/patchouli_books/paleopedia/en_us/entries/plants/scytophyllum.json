@@ -21,12 +21,16 @@
             "A"
           ],
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:scytophyllum[check_decay=false,decayable=false]",
-          "A": "lepidodendron:scytophyllum_top[check_decay=false,decayable=false]"
+          "0": "minecraft:air",
+          "A": "lepidodendron:scytophyllum_top[check_decay=false,decayable=false]",
+          "1": "lepidodendron:scytophyllum[check_decay=false,decayable=false]"
         }
       }
     },

@@ -18,17 +18,16 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:irania[var=true]"
-        },
-        "offset": [
-          0,
-          -1,
-          0
-        ]
+          "0": "minecraft:air",
+          "1": "lepidodendron:irania[var=true]"
+        }
       }
     },
     {

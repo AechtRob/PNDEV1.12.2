@@ -18,11 +18,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:drosera_large"
+          "0": "minecraft:air",
+          "1": "lepidodendron:drosera_large"
         }
       }
     },
@@ -33,11 +37,15 @@
       "multiblock": {
         "pattern": [
           [
+            "1"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:drosera_small"
+          "0": "minecraft:air",
+          "1": "lepidodendron:drosera_small"
         }
       }
     },
