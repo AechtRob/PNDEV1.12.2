@@ -1,0 +1,40 @@
+{
+  "name": "Macrotaeniopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:macrotaeniopteris_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_macrotaeniopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_macrotaeniopteris",
+      "title": "Macrotaeniopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() fruit/cone$(br2)$(l)Growth:$() placed at water surface of one-block deep water, over dirt, clay or sand."
+    },
+    {
+      "type": "multiblock",
+      "name": "Macrotaeniopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:macrotaeniopteris"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_macrotaeniopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

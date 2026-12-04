@@ -1,5 +1,5 @@
 {
-  "name": "Stiff Cycad",
+  "name": "Cycad, Stiff",
   "read_by_default": true,
   "icon": "lepidodendron:stiff_cycad_sapling",
   "category": "lepidodendron:plants",
@@ -18,16 +18,15 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:stiff_cycad_log",
-          "A": "lepidodendron:stiff_cycad_log",
-          "B": "lepidodendron:stiff_cycad_shoot_worldgen"
+          "0": "lepidodendron:stiff_cycad_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:stiff_cycad_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

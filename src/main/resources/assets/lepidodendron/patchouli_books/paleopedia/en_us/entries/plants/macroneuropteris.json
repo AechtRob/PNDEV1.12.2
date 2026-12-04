@@ -18,45 +18,80 @@
       "multiblock": {
         "pattern": [
           [
-            "     ",
-            "  B  ",
-            " BBB ",
-            "  B  ",
-            "     "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "    BBB    ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
+            "           ",
+            "    A A    ",
+            "    A A    ",
+            "           ",
+            " AA     AA ",
+            "     B     ",
+            " AA     AA ",
+            "           ",
+            "    A A    ",
+            "    A A    ",
+            "           "
           ],
           [
-            " BBB ",
-            "B B B",
-            "BBABB",
-            "B B B",
-            " BBB "
+            "    A A    ",
+            "           ",
+            "           ",
+            "    BBB    ",
+            "A  B B B  A",
+            "   BBCBB   ",
+            "A  B B B  A",
+            "    BBB    ",
+            "           ",
+            "           ",
+            "    A A    "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     G     ",
+            "    ECF    ",
+            "     D     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "     ",
-            "  A  ",
-            " A0A ",
-            "  A  ",
-            "     "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "    C0C    ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:macroneuropteris_log",
-          "A": "lepidodendron:macroneuropteris_log",
-          "B": "lepidodendron:macroneuropteris_leaves"
+          "0": "lepidodendron:macroneuropteris_log[facing=north]",
+          "A": "lepidodendron:macroneuropteris_leaves_1[check_decay=true,decayable=false]",
+          "B": "lepidodendron:macroneuropteris_leaves[check_decay=true,decayable=true]",
+          "C": "lepidodendron:macroneuropteris_log[facing=north]",
+          "D": "lepidodendron:macroneuropteris_shoot[facing=east]",
+          "E": "lepidodendron:macroneuropteris_shoot[facing=north]",
+          "F": "lepidodendron:macroneuropteris_shoot[facing=south]",
+          "G": "lepidodendron:macroneuropteris_shoot[facing=west]"
         }
       }
     },

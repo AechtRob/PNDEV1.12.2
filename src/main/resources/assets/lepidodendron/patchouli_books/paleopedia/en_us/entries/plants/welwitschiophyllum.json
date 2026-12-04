@@ -1,0 +1,35 @@
+{
+  "name": "Welwitschiophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:welwitschiophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_welwitschiophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_welwitschiophyllum",
+      "title": "Welwitschiophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Welwitschiophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:welwitschiophyllum"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_welwitschiophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

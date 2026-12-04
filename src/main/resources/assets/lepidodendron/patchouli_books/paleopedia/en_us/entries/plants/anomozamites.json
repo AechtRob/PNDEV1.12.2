@@ -18,12 +18,93 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "     B ",
+            "B      ",
+            "       ",
+            "  B  B ",
+            "    B  ",
+            "      B"
+          ],
+          [
+            "     A ",
+            "A      ",
+            "       ",
+            "  A CA ",
+            "    A C",
+            "      A"
+          ],
+          [
+            "     A ",
+            "AA     ",
+            "     A ",
+            "  A AA ",
+            "    A A",
+            "      A"
+          ],
+          [
+            "     A ",
+            " AA  A ",
+            "     A ",
+            "  AAA  ",
+            "     AA",
+            "       "
+          ],
+          [
+            "       ",
+            "  AA A ",
+            "       ",
+            "   A A ",
+            "     A ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A0A ",
+            "       ",
+            "  DAAA ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "    A  ",
+            "    A  ",
+            "    A  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "    E  ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:anomozamites_log",
-          "A": "lepidodendron:anomozamites_log"
+          "0": "lepidodendron:anomozamites_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:anomozamites_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:anomozamites_shoot_worldgen[check_decay=true,decayable=true]",
+          "C": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "D": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "E": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
       }
     },

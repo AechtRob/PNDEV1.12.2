@@ -1,0 +1,35 @@
+{
+  "name": "Ephedra",
+  "read_by_default": true,
+  "icon": "lepidodendron:ephedra",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ephedra",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ephedra",
+      "title": "Ephedra",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Ephedra",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ephedra"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ephedra",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

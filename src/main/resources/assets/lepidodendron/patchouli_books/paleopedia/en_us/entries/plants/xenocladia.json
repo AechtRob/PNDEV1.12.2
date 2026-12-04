@@ -18,54 +18,39 @@
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "       AB",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "AC",
+            "  "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "      AB ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "AB",
+            "  "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "     AB  ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "AB",
+            "  "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    0B   ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "AE",
+            "G "
+          ],
+          [
+            "A ",
+            "D "
+          ],
+          [
+            "A0",
+            "F "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:xenocladia_stem_se",
-          "A": "lepidodendron:xenocladia_stem_se",
-          "B": "lepidodendron:xenocladia_stem_nw"
+          "0": "lepidodendron:xenocladia_stem_se[facing=south]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:xenocladia_stem[facing=south,topshoot=false]",
+          "C": "lepidodendron:xenocladia_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "D": "lepidodendron:xenocladia_stem[facing=east,topshoot=false]",
+          "E": "lepidodendron:xenocladia_stem_ne[facing=south]",
+          "F": "lepidodendron:xenocladia_stem_nw[facing=east,joined=true]",
+          "G": "lepidodendron:xenocladia_stem_sw[facing=east,joined=true]"
         }
       }
     },

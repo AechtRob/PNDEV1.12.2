@@ -18,12 +18,153 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "       ",
+            " B  B  ",
+            "     B ",
+            " B  B  ",
+            "   B   ",
+            "B      ",
+            "     B ",
+            "B      ",
+            " B     "
+          ],
+          [
+            "       ",
+            " A  A  ",
+            "    BA ",
+            " A BAB ",
+            "   A   ",
+            "A    B ",
+            "B B  A ",
+            "A      ",
+            " A     "
+          ],
+          [
+            "    BA ",
+            " ABAA  ",
+            " A BAA ",
+            " A AAA ",
+            "   A B ",
+            "A    A ",
+            "ABA  A ",
+            "A  B   ",
+            " A     "
+          ],
+          [
+            "   BAA ",
+            "  AA   ",
+            " A AA  ",
+            "  AA A ",
+            "     A ",
+            "     AB",
+            "AAAB B ",
+            "  BA   ",
+            " AA    "
+          ],
+          [
+            "   AA  ",
+            "  A    ",
+            " AAA   ",
+            "  A    ",
+            "   A A ",
+            "      A",
+            " ABA A ",
+            "  AA   ",
+            "  A    "
+          ],
+          [
+            "   A   ",
+            "   A   ",
+            "  ABA  ",
+            "       ",
+            "   A A ",
+            "  B BAA",
+            " AAA A ",
+            "  AB   ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   B   ",
+            "   A   ",
+            "  ABAA ",
+            "  A    ",
+            "   A   ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "  AAA  ",
+            "   B   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   0   ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dichopteris_log",
-          "A": "lepidodendron:dichopteris_log"
+          "0": "AIR",
+          "A": "lepidodendron:dichopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dichopteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

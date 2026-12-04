@@ -18,28 +18,44 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
-          ],
-          [
+            " ",
+            "A",
             "A"
           ],
           [
+            "A",
+            "B",
+            "F"
+          ],
+          [
+            "B",
+            "C",
             "A"
           ],
           [
-            "A"
+            "A",
+            "D",
+            "E"
           ],
           [
-            "A"
+            "B",
+            "C",
+            " "
           ],
           [
-            "0"
+            "D",
+            "0",
+            " "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:supaia_log",
-          "A": "lepidodendron:supaia_log",
-          "B": "lepidodendron:supaia_shoot_worldgen"
+          "0": "lepidodendron:supaia_log[down=true,east=false,leaves=false,north=false,south=false,up=true,west=true]",
+          "A": "lepidodendron:supaia_shoot_worldgen[check_decay=false,decayable=false]",
+          "B": "lepidodendron:supaia_log[down=true,east=true,leaves=true,north=false,south=false,up=true,west=false]",
+          "C": "lepidodendron:supaia_log[down=true,east=false,leaves=false,north=false,south=false,up=true,west=true]",
+          "D": "lepidodendron:supaia_log[down=true,east=true,leaves=false,north=false,south=false,up=true,west=false]",
+          "E": "lepidodendron:supaia_log[down=false,east=false,leaves=true,north=false,south=false,up=true,west=true]",
+          "F": "lepidodendron:supaia_log[down=true,east=false,leaves=true,north=false,south=false,up=true,west=true]"
         }
       }
     },

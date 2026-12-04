@@ -1,0 +1,39 @@
+{
+  "name": "Mimetes",
+  "read_by_default": true,
+  "icon": "lepidodendron:mimetes",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_mimetes",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_mimetes",
+      "title": "Mimetes",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Mimetes",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:mimetes[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:mimetes_top[check_decay=false,decayable=false,var=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_mimetes",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

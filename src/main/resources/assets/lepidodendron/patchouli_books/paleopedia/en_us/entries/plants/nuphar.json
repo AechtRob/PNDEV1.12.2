@@ -1,0 +1,54 @@
+{
+  "name": "Nuphar",
+  "read_by_default": true,
+  "icon": "lepidodendron:nuphar",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nuphar",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nuphar",
+      "title": "Nuphar waterlily",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Early Cretaceous (?) - ] Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Nuphar waterlily",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " A ",
+            "A A",
+            " A "
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " B ",
+            "B B",
+            " B "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nuphar[level=0]",
+          "A": "lepidodendron:nuphar_leaves",
+          "B": "lepidodendron:nuphar_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nuphar",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

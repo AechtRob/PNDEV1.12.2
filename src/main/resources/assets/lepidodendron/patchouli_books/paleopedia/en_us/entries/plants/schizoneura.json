@@ -13,113 +13,32 @@
     },
     {
       "type": "multiblock",
-      "name": "Schizoneura, three segments",
+      "name": "Schizoneura",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "1"
+            "A"
           ],
           [
-            "2"
+            "B"
+          ],
+          [
+            "C"
+          ],
+          [
+            "D"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:schizoneura_3",
-          "1": "lepidodendron:schizoneura_3",
-          "2": "lepidodendron:schizoneura_2",
-          "3": "lepidodendron:schizoneura_1"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Schizoneura, four segments with basal segment 5",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "2"
-          ],
-          [
-            "3"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "lepidodendron:schizoneura_5",
-          "1": "lepidodendron:schizoneura_5",
-          "2": "lepidodendron:schizoneura_3",
-          "3": "lepidodendron:schizoneura_2",
-          "4": "lepidodendron:schizoneura_1"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Schizoneura, five segments",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "2"
-          ],
-          [
-            "3"
-          ],
-          [
-            "4"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "lepidodendron:schizoneura_5",
-          "1": "lepidodendron:schizoneura_5",
-          "2": "lepidodendron:schizoneura_4",
-          "3": "lepidodendron:schizoneura_3",
-          "4": "lepidodendron:schizoneura_2",
-          "5": "lepidodendron:schizoneura_1"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Schizoneura, four segments with basal segment 4",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "2"
-          ],
-          [
-            "3"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "lepidodendron:schizoneura_4",
-          "1": "lepidodendron:schizoneura_4",
-          "2": "lepidodendron:schizoneura_3",
-          "3": "lepidodendron:schizoneura_2",
-          "4": "lepidodendron:schizoneura_1"
+          "0": "lepidodendron:schizoneura_5[check_decay=false,decayable=false]",
+          "A": "lepidodendron:schizoneura_1[check_decay=false,decayable=false]",
+          "B": "lepidodendron:schizoneura_2[check_decay=false,decayable=false]",
+          "C": "lepidodendron:schizoneura_3[check_decay=false,decayable=false]",
+          "D": "lepidodendron:schizoneura_4[check_decay=false,decayable=false]"
         }
       }
     },

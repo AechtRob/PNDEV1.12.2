@@ -1,0 +1,35 @@
+{
+  "name": "Lepidopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:lepidopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lepidopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lepidopteris",
+      "title": "Lepidopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Lepidopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lepidopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

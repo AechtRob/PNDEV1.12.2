@@ -1,0 +1,35 @@
+{
+  "name": "Algae, Brown Stalky",
+  "read_by_default": true,
+  "icon": "lepidodendron:stalky_brown_algae",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_brown",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_brown",
+      "title": "Brown Stalky Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Brown Stalky Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:stalky_brown_algae[facing=up,level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_algae_brown",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

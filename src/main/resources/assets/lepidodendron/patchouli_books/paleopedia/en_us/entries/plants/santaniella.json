@@ -1,0 +1,35 @@
+{
+  "name": "Santaniella",
+  "read_by_default": true,
+  "icon": "lepidodendron:santaniella",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_santaniella",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_santaniella",
+      "title": "Santaniella",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Santaniella",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:santaniella"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_santaniella",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

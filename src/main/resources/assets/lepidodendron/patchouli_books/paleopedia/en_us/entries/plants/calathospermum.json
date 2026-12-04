@@ -1,0 +1,35 @@
+{
+  "name": "Calathospermum",
+  "read_by_default": true,
+  "icon": "lepidodendron:calathospermum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calathospermum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calathospermum",
+      "title": "Calathospermum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Calathospermum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calathospermum"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calathospermum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

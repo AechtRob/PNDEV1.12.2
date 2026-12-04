@@ -1,0 +1,90 @@
+{
+  "name": "Birch",
+  "read_by_default": true,
+  "icon": "minecraft:sapling:2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_birch",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_birch",
+      "title": "Birch",
+      "type": "quest",
+      "text": "$(l)Growth:$() Grows from the matching vanilla sapling."
+    },
+    {
+      "type": "multiblock",
+      "name": "Birch",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            " AA  ",
+            " ABA ",
+            " AAA ",
+            "     "
+          ],
+          [
+            " AAA ",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            "AAAA "
+          ],
+          [
+            "AAAAA",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            " AAAA"
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:log[axis=y,variant=birch]",
+          "A": "minecraft:leaves[check_decay=false,decayable=true,variant=birch]",
+          "B": "minecraft:log[axis=y,variant=birch]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_birch",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

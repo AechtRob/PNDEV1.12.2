@@ -1,0 +1,35 @@
+{
+  "name": "Pertica",
+  "read_by_default": true,
+  "icon": "lepidodendron:pertica",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pertica",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pertica",
+      "title": "Pertica",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Devonian to Middle Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pertica",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pertica"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pertica",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Horsetail, Lush",
+  "read_by_default": true,
+  "icon": "lepidodendron:marginal_horsetail_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_marginal_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_marginal_horsetail",
+      "title": "Lush Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
+    },
+    {
+      "type": "multiblock",
+      "name": "Lush Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:marginal_horsetail_water[var=2]",
+          "A": "lepidodendron:marginal_horsetail_water_top[check_decay=false,decayable=false,var=2]"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_marginal_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

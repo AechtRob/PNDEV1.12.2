@@ -18,12 +18,59 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            " B     ",
+            "    B B",
+            "       ",
+            "B B    ",
+            "     B "
+          ],
+          [
+            " A     ",
+            " B  ABA",
+            "   0   ",
+            "A A    ",
+            "     A "
+          ],
+          [
+            " A     ",
+            " A  AAA",
+            " B   B ",
+            "AAA  A ",
+            "     A "
+          ],
+          [
+            "       ",
+            " A   A ",
+            " A   A ",
+            " A   A ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            " AABAA ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "  AAA  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:cycadopteris_log",
-          "A": "lepidodendron:cycadopteris_log"
+          "0": "AIR",
+          "A": "lepidodendron:cycadopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:cycadopteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

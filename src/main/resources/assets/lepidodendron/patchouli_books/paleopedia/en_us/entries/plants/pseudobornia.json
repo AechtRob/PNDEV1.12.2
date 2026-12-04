@@ -1,0 +1,43 @@
+{
+  "name": "Pseudobornia",
+  "read_by_default": true,
+  "icon": "lepidodendron:pseudobornia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pseudobornia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pseudobornia",
+      "title": "Pseudobornia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Plant near water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pseudobornia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pseudobornia[age=0,base=false]",
+          "A": "lepidodendron:pseudobornia_2[age=0]",
+          "B": "lepidodendron:pseudobornia_3[age=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pseudobornia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

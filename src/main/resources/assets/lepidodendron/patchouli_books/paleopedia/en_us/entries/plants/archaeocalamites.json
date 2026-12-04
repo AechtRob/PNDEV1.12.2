@@ -1,0 +1,54 @@
+{
+  "name": "Archaeocalamites",
+  "read_by_default": true,
+  "icon": "lepidodendron:archaeocalamites_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_archaeocalamites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_archaeocalamites",
+      "title": "Archaeocalamites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [late Devonian -] Carboniferous [- early Permian]$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+    },
+    {
+      "type": "multiblock",
+      "name": "Archaeocalamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
+          ],
+          [
+            "D"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:archaeocalamites_stem[level=0]",
+          "A": "lepidodendron:archaeocalamites[age=0,water=true]",
+          "B": "lepidodendron:archaeocalamites_2[age=0]",
+          "C": "lepidodendron:archaeocalamites_3[age=0]",
+          "D": "lepidodendron:archaeocalamites_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_archaeocalamites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

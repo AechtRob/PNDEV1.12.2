@@ -1,0 +1,35 @@
+{
+  "name": "Sphenophyllales, Sturdy",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenophyllales_2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenophyllales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenophyllales",
+      "title": "Sturdy Sphenophyllales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Devonian (?) -] Carboniferous - Permian [- Triassic]$(br2)$(l)Propagation:$() spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Sturdy Sphenophyllales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sphenophyllales_2"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenophyllales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Furcifolium",
+  "read_by_default": true,
+  "icon": "lepidodendron:furcifolium",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_furcifolium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_furcifolium",
+      "title": "Furcifolium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Furcifolium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:furcifolium[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_furcifolium",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Nilssoniopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:nilssoniopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nilssoniopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nilssoniopteris",
+      "title": "Nilssoniopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Nilssoniopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nilssoniopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nilssoniopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

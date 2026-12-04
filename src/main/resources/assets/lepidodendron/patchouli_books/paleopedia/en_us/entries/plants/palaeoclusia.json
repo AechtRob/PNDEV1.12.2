@@ -1,0 +1,35 @@
+{
+  "name": "Paleoclusia",
+  "read_by_default": true,
+  "icon": "lepidodendron:palaeoclusia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_palaeoclusia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_palaeoclusia",
+      "title": "Paleoclusia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Paleoclusia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:palaeoclusia[flowers=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_palaeoclusia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

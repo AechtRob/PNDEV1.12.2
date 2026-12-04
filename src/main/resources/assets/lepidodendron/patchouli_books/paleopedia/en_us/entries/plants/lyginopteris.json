@@ -18,55 +18,184 @@
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "         ",
-            "         ",
-            "        C",
-            "       AB",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "     ",
+            "     ",
+            "  A  ",
+            "  N  ",
+            "     "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "      AB ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "     ",
+            "     ",
+            "  A  ",
+            "  B  ",
+            "     "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "     AB  ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "     ",
+            "     ",
+            "  A  ",
+            "  B  ",
+            "     "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    0B   ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "     ",
+            "     ",
+            " MA  ",
+            "  L  ",
+            "  C  "
+          ],
+          [
+            "     ",
+            "  J  ",
+            "DGA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  P  ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  E  ",
+            "  H  ",
+            "  AI ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AF ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AF ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AFK",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  U  ",
+            "  AR ",
+            "     ",
+            "     "
+          ],
+          [
+            "  E  ",
+            "  H  ",
+            "  AI ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AQK",
+            "  V  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "  B  ",
+            "  C  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            " MA  ",
+            "  L  ",
+            "  C  "
+          ],
+          [
+            "     ",
+            "  J  ",
+            "DGA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  E  ",
+            "  S  ",
+            " TA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "DOA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  J  ",
+            " GA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  H  ",
+            "  AI ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A0 ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:lyginopteris_stem_se",
-          "A": "lepidodendron:lyginopteris_stem_se",
-          "B": "lepidodendron:lyginopteris_stem_nw",
-          "C": "lepidodendron:lyginopteris_shoot_worldgen"
+          "0": "lepidodendron:lyginopteris_stem[facing=south,topshoot=false]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:lyginopteris_stem[facing=east,topshoot=false]",
+          "C": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=east,vine=false]",
+          "D": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=north,vine=false]",
+          "E": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=west,vine=false]",
+          "F": "lepidodendron:lyginopteris_stem[facing=south,topshoot=false]",
+          "G": "lepidodendron:lyginopteris_stem_ne[facing=north]",
+          "H": "lepidodendron:lyginopteris_stem_ne[facing=west]",
+          "I": "lepidodendron:lyginopteris_stem_sw[facing=south,joined=true]",
+          "J": "lepidodendron:lyginopteris_stem_sw[facing=west,joined=true]",
+          "K": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=south,vine=false]",
+          "L": "lepidodendron:lyginopteris_stem_ne[facing=east]",
+          "M": "lepidodendron:lyginopteris_stem_sw[facing=north,joined=true]",
+          "N": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=up,vine=false]",
+          "O": "lepidodendron:lyginopteris_stem[facing=north,topshoot=false]",
+          "P": "lepidodendron:lyginopteris_stem[facing=west,topshoot=false]",
+          "Q": "lepidodendron:lyginopteris_stem_ne[facing=south]",
+          "R": "lepidodendron:lyginopteris_stem_nw[facing=south,joined=true]",
+          "S": "lepidodendron:lyginopteris_stem_nw[facing=west,joined=true]",
+          "T": "lepidodendron:lyginopteris_stem_se[facing=north]",
+          "U": "lepidodendron:lyginopteris_stem_se[facing=west]",
+          "V": "lepidodendron:lyginopteris_stem_sw[facing=east,joined=true]"
         }
       }
     },

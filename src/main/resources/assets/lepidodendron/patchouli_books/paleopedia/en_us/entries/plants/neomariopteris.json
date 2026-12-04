@@ -1,0 +1,35 @@
+{
+  "name": "Neomariopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:neomariopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_neomariopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_neomariopteris",
+      "title": "Neomariopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Neomariopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:neomariopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_neomariopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

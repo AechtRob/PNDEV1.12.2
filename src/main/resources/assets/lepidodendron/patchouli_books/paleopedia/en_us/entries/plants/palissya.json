@@ -1,0 +1,47 @@
+{
+  "name": "Palissya",
+  "read_by_default": true,
+  "icon": "lepidodendron:palissya",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_palissya",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_palissya",
+      "title": "Palissya",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Palissya",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:palissya[check_decay=false,decayable=false]",
+          "A": "lepidodendron:palissya2[check_decay=false,decayable=false]",
+          "B": "lepidodendron:palissya3[check_decay=false,decayable=false]",
+          "C": "lepidodendron:palissya4[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_palissya",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

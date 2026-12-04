@@ -18,19 +18,19 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "A"
           ],
           [
-            "A"
+            "B"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:cycadeoidea_log",
-          "A": "lepidodendron:cycadeoidea_log",
-          "B": "lepidodendron:cycadeoidea_leaves_worldgen"
+          "0": "lepidodendron:cycadeoidea_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:cycadeoidea_leaves_worldgen[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cycadeoidea_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]"
         }
       }
     },

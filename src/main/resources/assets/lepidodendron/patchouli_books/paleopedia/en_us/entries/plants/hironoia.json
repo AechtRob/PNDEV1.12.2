@@ -19,17 +19,17 @@
         "pattern": [
           [
             "   ",
-            " B ",
+            " A ",
             "   "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            " A ",
+            "ABA",
+            " A "
           ],
           [
             "   ",
-            " A ",
+            " B ",
             "   "
           ],
           [
@@ -39,9 +39,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:hironoia_log",
-          "A": "lepidodendron:hironoia_log",
-          "B": "lepidodendron:hironoia_leaves"
+          "0": "lepidodendron:hironoia_log[facing=north]",
+          "A": "lepidodendron:hironoia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:hironoia_log[facing=north]"
         }
       }
     },

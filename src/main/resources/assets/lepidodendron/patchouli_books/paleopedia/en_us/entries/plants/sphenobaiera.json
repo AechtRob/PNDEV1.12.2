@@ -18,33 +18,122 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "       ",
+            "  A    ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
           ],
           [
-            "A"
+            "  A    ",
+            " ABA   ",
+            "  A    ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
           ],
           [
-            "A"
+            "  A    ",
+            "  A    ",
+            " ABA   ",
+            "  A    ",
+            "  A  A ",
+            "       ",
+            "  A    ",
+            "       "
           ],
           [
-            "A"
+            "       ",
+            "  A    ",
+            "  A    ",
+            " ADA A ",
+            " ABAABA",
+            "  A  A ",
+            " ABA   ",
+            "  A    "
           ],
           [
-            "A"
+            "       ",
+            "       ",
+            "  A    ",
+            " AA A  ",
+            "ABBABAA",
+            " AB A  ",
+            "  A    ",
+            "  A    "
           ],
           [
-            "A"
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "A BC A ",
+            "       ",
+            "       ",
+            "       "
           ],
           [
-            "A"
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  B    ",
+            "       ",
+            "       ",
+            "       "
           ],
           [
-            "0"
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  B    ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  B    ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  B    ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  0    ",
+            "       ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:sphenobaiera_log",
-          "A": "lepidodendron:sphenobaiera_log"
+          "0": "lepidodendron:sphenobaiera_log[facing=north]",
+          "A": "lepidodendron:sphenobaiera_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:sphenobaiera_log[facing=north]",
+          "C": "lepidodendron:sphenobaiera_log[facing=east]",
+          "D": "lepidodendron:sphenobaiera_log[facing=up]"
         }
       }
     },

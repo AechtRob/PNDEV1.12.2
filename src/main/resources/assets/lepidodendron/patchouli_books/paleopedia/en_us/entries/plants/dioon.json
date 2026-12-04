@@ -1,5 +1,5 @@
 {
-  "name": "Dioon",
+  "name": "Cycad, Feathery",
   "read_by_default": true,
   "icon": "lepidodendron:dioon_sapling",
   "category": "lepidodendron:plants",
@@ -7,46 +7,46 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_dioon",
-      "title": "Dioon",
+      "title": "Feathery Cycad",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Triassic - ] Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Dioon",
+      "name": "Feathery Cycad",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " B ",
-            "   "
+            " ",
+            "B",
+            " "
           ],
           [
-            " B ",
-            " A ",
-            "   "
+            " ",
+            "A",
+            "B"
           ],
           [
-            " A ",
-            " A ",
-            " B "
+            "B",
+            "A",
+            "A"
           ],
           [
-            "   ",
-            " A ",
-            " A "
+            "A",
+            "A",
+            " "
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            " ",
+            "0",
+            " "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dioon_log",
-          "A": "lepidodendron:dioon_log",
-          "B": "lepidodendron:dioon_shoot_worldgen"
+          "0": "lepidodendron:dioon_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dioon_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dioon_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

@@ -18,195 +18,468 @@
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " B ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " B ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     E     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            " A "
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    ACA    ",
+            "   ABEBA   ",
+            "    ACA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     D     ",
+            "     A     ",
+            "     A     ",
+            "   AAEAA   ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "    ACA    ",
+            "   AACAA   ",
+            "  ABBEBBA  ",
+            "   AACAA   ",
+            "    ACA    ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "   AAEAA   ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "    ACA    ",
+            "   AACAA   ",
+            "  ABBEBBA  ",
+            "   AACAA   ",
+            "    ACA    ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     D     ",
+            "     A     ",
+            "     A     ",
+            "    AAA    ",
+            " DAAAEAAA  ",
+            "    AAA    ",
+            "     A     ",
+            "     A     ",
+            "     D     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     A     ",
+            "    ACA    ",
+            "    ACA    ",
+            "  AA C AA  ",
+            " ABBBEBBBA ",
+            "  AA C AA  ",
+            "    ACA    ",
+            "    ACA    ",
+            "     A     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "    A A    ",
+            "    AAA    ",
+            "    ACA    ",
+            "   ABEBA   ",
+            "    ACA    ",
+            "    AAA    ",
+            "    A A    ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "    AAA    ",
+            "  AAAEAAAD ",
+            "    AAA    ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     A     ",
+            "    ACA    ",
+            "    ACA    ",
+            "  AA C AA  ",
+            " ABBBEBBBA ",
+            "  AA C AA  ",
+            "    ACA    ",
+            "    ACA    ",
+            "     A     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "    A A    ",
+            "    AAA    ",
+            "    ACA    ",
+            "   ABEBA   ",
+            "    ACA    ",
+            "    AAA    ",
+            "    A A    ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     D     ",
+            "           ",
+            "           ",
+            "     A  D  ",
+            " D  AEA    ",
+            "  D  A  D  ",
+            "           ",
+            "    D D    ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "     D     ",
+            "     AD    ",
+            "   DAAAD   ",
+            "     A  D  ",
+            " DA     AD ",
+            " AAA E AAA ",
+            "  A     AD ",
+            "  D  A  D  ",
+            "   DAAA    ",
+            "    DA     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "     A     ",
+            "    ACA    ",
+            "   ABCBA   ",
+            "  A ACA A  ",
+            " ACAACAACA ",
+            "ABBBBEBBBBA",
+            " ACAACAACA ",
+            "  A ACA A  ",
+            "   ABCBA   ",
+            "    ACA    ",
+            "     A     "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "    AAA    ",
+            "     A     ",
+            "    AA A   ",
+            " A AACAA A ",
+            " AAABEBAAA ",
+            " A AACAA A ",
+            "    AA A   ",
+            "     A     ",
+            "    AAA    ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     D     ",
+            "      D    ",
+            "           ",
+            "  D  A  D  ",
+            "    AEA  D ",
+            "  D  A  D  ",
+            "           ",
+            "    D D    ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "    DA     ",
+            "    AAA    ",
+            "  D  A  D  ",
+            " DA     AD ",
+            "DAAA E AAAD",
+            "  A     AD ",
+            "  D  A  D  ",
+            "    AAAD   ",
+            "    DA     ",
+            "     D     "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "     A     ",
+            "    ACA    ",
+            "   ABCBA   ",
+            "  A ACA A  ",
+            " ACAACAACA ",
+            "ABBBBEBBBBA",
+            " ACAACAACA ",
+            "  A ACA A  ",
+            "   ABCBA   ",
+            "    ACA    ",
+            "     A     "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "    AAA    ",
+            "     A     ",
+            "    AA A   ",
+            " A AACAA A ",
+            " AAABEBAAA ",
+            " A AACAA A ",
+            "    AA A   ",
+            "     A     ",
+            "    AAA    ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     E     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     E     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     E     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     E     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "   ",
-            " 0 ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:liriodendron_log",
-          "A": "lepidodendron:liriodendron_log",
-          "B": "lepidodendron:liriodendrites_leaves"
+          "0": "lepidodendron:liriodendron_log[facing=south]",
+          "A": "lepidodendron:liriodendrites_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:liriodendron_log[facing=east]",
+          "C": "lepidodendron:liriodendron_log[facing=up]",
+          "D": "lepidodendron:liriodendrites_flower[facing=up]",
+          "E": "lepidodendron:liriodendron_log[facing=south]"
         }
       }
     },

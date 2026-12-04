@@ -1,0 +1,35 @@
+{
+  "name": "Prototaxites",
+  "read_by_default": true,
+  "icon": "lepidodendron:prototaxites",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_prototaxites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_prototaxites",
+      "title": "Prototaxites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding mycelium, sand, rock and dirt, eventually putting up fruiting bodies."
+    },
+    {
+      "type": "multiblock",
+      "name": "Prototaxites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:prototaxites"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_prototaxites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

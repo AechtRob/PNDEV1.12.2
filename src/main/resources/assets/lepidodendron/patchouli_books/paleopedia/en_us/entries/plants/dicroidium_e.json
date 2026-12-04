@@ -1,0 +1,43 @@
+{
+  "name": "Dicroidium elongatum",
+  "read_by_default": true,
+  "icon": "lepidodendron:dicroidium_e",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dicroidium_e",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dicroidium_e",
+      "title": "Dicroidium elongatum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Dicroidium elongatum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dicroidium_e[check_decay=false,decayable=false,var=2]",
+          "A": "lepidodendron:dicroidium_e_centre[check_decay=false,decayable=false,var=2]",
+          "B": "lepidodendron:dicroidium_e_top[check_decay=false,decayable=false,var=2]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dicroidium_e",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

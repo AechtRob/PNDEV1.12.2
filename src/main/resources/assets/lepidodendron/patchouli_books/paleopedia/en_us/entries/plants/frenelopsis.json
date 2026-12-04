@@ -1,0 +1,87 @@
+{
+  "name": "Frenelopsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:frenelopsis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_frenelopsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_frenelopsis",
+      "title": "Frenelopsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Frenelopsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "beg",
+            "cCh",
+            "dfi"
+          ],
+          [
+            "TWY",
+            "UBZ",
+            "VXa"
+          ],
+          [
+            "LOQ",
+            "MAR",
+            "NPS"
+          ],
+          [
+            "DGI",
+            "E0J",
+            "FHK"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:frenelopsis[check_decay=false,decayable=false]",
+          "A": "lepidodendron:frenelopsis_02[check_decay=false,decayable=false]",
+          "B": "lepidodendron:frenelopsis_03[check_decay=false,decayable=false]",
+          "C": "lepidodendron:frenelopsis_04[check_decay=false,decayable=false]",
+          "D": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=0]",
+          "E": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=1]",
+          "F": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=2]",
+          "G": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=3]",
+          "H": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=4]",
+          "I": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=5]",
+          "J": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=6]",
+          "K": "lepidodendron:frenelopsis_side_01[check_decay=false,decayable=false,side=7]",
+          "L": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=0]",
+          "M": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=1]",
+          "N": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=2]",
+          "O": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=3]",
+          "P": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=4]",
+          "Q": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=5]",
+          "R": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=6]",
+          "S": "lepidodendron:frenelopsis_side_02[check_decay=false,decayable=false,side=7]",
+          "T": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=0]",
+          "U": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=1]",
+          "V": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=2]",
+          "W": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=3]",
+          "X": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=4]",
+          "Y": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=5]",
+          "Z": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=6]",
+          "a": "lepidodendron:frenelopsis_side_03[check_decay=false,decayable=false,side=7]",
+          "b": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=0]",
+          "c": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=1]",
+          "d": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=2]",
+          "e": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=3]",
+          "f": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=4]",
+          "g": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=5]",
+          "h": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=6]",
+          "i": "lepidodendron:frenelopsis_side_04[check_decay=false,decayable=false,side=7]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_frenelopsis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

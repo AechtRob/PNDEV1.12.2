@@ -1,5 +1,5 @@
 {
-  "name": "Cordaites Dry",
+  "name": "Cordaites, Dryland",
   "read_by_default": true,
   "icon": "lepidodendron:cordaites_dry_sapling",
   "category": "lepidodendron:plants",
@@ -7,167 +7,276 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_cordaites_dry",
-      "title": "Cordaites Dry",
+      "title": "Dryland Cordaites",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Cordaites Dry",
+      "name": "Dryland Cordaites",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "  A  ",
-            "     ",
-            "  A  ",
-            "     ",
-            "  A  "
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "  A  ",
-            "A A A",
-            "  A  ",
-            "     "
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "  A B A  ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            " AAA ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "    B    ",
+            "  A   A  ",
+            " AAABAAA ",
+            "  A   A  ",
+            "    B    ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "    A    ",
+            "         ",
+            "    D    ",
+            "  B B B  ",
+            "    D    ",
+            "         ",
+            "    A    ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            " A CBC A ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "    B    ",
+            "         ",
+            " A     A ",
+            "AAA B AAA",
+            " A     A ",
+            "         ",
+            "    B    ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "    D    ",
+            "    D    ",
+            " B  B  B ",
+            "    D    ",
+            "    D    ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "  CCBCC  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "     ",
-            "     ",
-            "  0  ",
-            "     ",
-            "     "
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:cordaites_log",
-          "A": "lepidodendron:cordaites_log"
+          "0": "lepidodendron:cordaites_log[facing=north]",
+          "A": "lepidodendron:cordaites_dry_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cordaites_log[facing=north]",
+          "C": "lepidodendron:cordaites_log[facing=east]",
+          "D": "lepidodendron:cordaites_log[facing=up]"
         }
       }
     },

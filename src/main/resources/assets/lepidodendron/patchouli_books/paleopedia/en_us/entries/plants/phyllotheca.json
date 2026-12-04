@@ -1,0 +1,50 @@
+{
+  "name": "Phyllotheca",
+  "read_by_default": true,
+  "icon": "lepidodendron:phyllotheca_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_phyllotheca",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_phyllotheca",
+      "title": "Phyllotheca",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+    },
+    {
+      "type": "multiblock",
+      "name": "Phyllotheca",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
+          ],
+          [
+            "C"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:phyllotheca_stem[level=0]",
+          "A": "lepidodendron:phyllotheca[age=0,water=true]",
+          "B": "lepidodendron:phyllotheca_shoot[age=0]",
+          "C": "lepidodendron:phyllotheca_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_phyllotheca",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

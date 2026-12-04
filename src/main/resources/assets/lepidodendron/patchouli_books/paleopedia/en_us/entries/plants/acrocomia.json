@@ -18,25 +18,25 @@
       "multiblock": {
         "pattern": [
           [
-            "  T  ",
+            "  S  ",
             "     ",
-            "Q R S",
+            "Q G R",
             "     ",
             "  P  "
           ],
           [
             "  O  ",
             "     ",
-            "L M N",
+            "M F N",
             "     ",
-            "  K  "
+            "  L  "
           ],
           [
-            "  J  ",
+            "  K  ",
             "     ",
-            "G H I",
+            "I T J",
             "     ",
-            "  F  "
+            "  H  "
           ],
           [
             "     ",
@@ -118,40 +118,33 @@
           [
             "     ",
             "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
             "  0  ",
             "     ",
             "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:acrocomia_log",
-          "A": "lepidodendron:acrocomia_log",
-          "B": "lepidodendron:acrocomia_fruit_bunch[facing=north]",
-          "C": "lepidodendron:acrocomia_fruit_bunch[facing=west]",
-          "D": "lepidodendron:acrocomia_fruit_bunch[facing=east]",
-          "E": "lepidodendron:acrocomia_fruit_bunch[facing=south]",
-          "F": "lepidodendron:acrocomia_shoot_side[facing=north]",
-          "G": "lepidodendron:acrocomia_shoot_side[facing=west]",
-          "H": "lepidodendron:acrocomia_shoot_worldgen",
-          "I": "lepidodendron:acrocomia_shoot_side[facing=east]",
+          "0": "lepidodendron:acrocomia_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:acrocomia_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:acrocomia_fruit_bunch[facing=east]",
+          "C": "lepidodendron:acrocomia_fruit_bunch[facing=north]",
+          "D": "lepidodendron:acrocomia_fruit_bunch[facing=south]",
+          "E": "lepidodendron:acrocomia_fruit_bunch[facing=west]",
+          "F": "lepidodendron:acrocomia_shoot_02[check_decay=true,decayable=true]",
+          "G": "lepidodendron:acrocomia_shoot_03[check_decay=true,decayable=true]",
+          "H": "lepidodendron:acrocomia_shoot_side[facing=east]",
+          "I": "lepidodendron:acrocomia_shoot_side[facing=north]",
           "J": "lepidodendron:acrocomia_shoot_side[facing=south]",
-          "K": "lepidodendron:acrocomia_shoot_side_02[facing=north]",
-          "L": "lepidodendron:acrocomia_shoot_side_02[facing=west]",
-          "M": "lepidodendron:acrocomia_shoot_02",
-          "N": "lepidodendron:acrocomia_shoot_side_02[facing=east]",
-          "O": "lepidodendron:acrocomia_shoot_side_02[facing=south]",
-          "P": "lepidodendron:acrocomia_shoot_side_03[facing=north]",
-          "Q": "lepidodendron:acrocomia_shoot_side_03[facing=west]",
-          "R": "lepidodendron:acrocomia_shoot_03",
-          "S": "lepidodendron:acrocomia_shoot_side_03[facing=east]",
-          "T": "lepidodendron:acrocomia_shoot_side_03[facing=south]"
+          "K": "lepidodendron:acrocomia_shoot_side[facing=west]",
+          "L": "lepidodendron:acrocomia_shoot_side_02[facing=east]",
+          "M": "lepidodendron:acrocomia_shoot_side_02[facing=north]",
+          "N": "lepidodendron:acrocomia_shoot_side_02[facing=south]",
+          "O": "lepidodendron:acrocomia_shoot_side_02[facing=west]",
+          "P": "lepidodendron:acrocomia_shoot_side_03[facing=east]",
+          "Q": "lepidodendron:acrocomia_shoot_side_03[facing=north]",
+          "R": "lepidodendron:acrocomia_shoot_side_03[facing=south]",
+          "S": "lepidodendron:acrocomia_shoot_side_03[facing=west]",
+          "T": "lepidodendron:acrocomia_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

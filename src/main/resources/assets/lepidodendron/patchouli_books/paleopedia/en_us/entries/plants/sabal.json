@@ -1,5 +1,5 @@
 {
-  "name": "Sabal",
+  "name": "Palm, Fan",
   "read_by_default": true,
   "icon": "lepidodendron:sabal_sapling",
   "category": "lepidodendron:plants",
@@ -7,118 +7,48 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_sabal",
-      "title": "Sabal",
+      "title": "Fan Palm",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Sabal",
+      "name": "Fan Palm",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "  Y  ",
+            "  U  ",
             "     ",
-            "V W X",
+            "S E T",
             "     ",
-            "  U  "
+            "  R  "
           ],
           [
-            "  T  ",
+            "  Q  ",
             "     ",
-            "Q R S",
+            "O D P",
             "     ",
-            "  P  "
+            "  N  "
           ],
           [
-            "  O  ",
+            "  M  ",
             "     ",
-            "L M N",
+            "K C L",
             "     ",
-            "  K  "
+            "  J  "
           ],
           [
-            "  J  ",
+            "  I  ",
             "     ",
-            "G H I",
+            "G V H",
             "     ",
             "  F  "
           ],
           [
             "     ",
-            "  E  ",
-            " CAD ",
-            "  B  ",
-            "     "
-          ],
-          [
             "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
+            "  AB ",
             "     ",
             "     "
           ],
@@ -194,32 +124,29 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:sabal_log",
-          "A": "lepidodendron:sabal_log",
-          "B": "lepidodendron:sabal_fruit_bunch[facing=north]",
-          "C": "lepidodendron:sabal_fruit_bunch[facing=west]",
-          "D": "lepidodendron:sabal_fruit_bunch[facing=east]",
-          "E": "lepidodendron:sabal_fruit_bunch[facing=south]",
-          "F": "lepidodendron:sabal_shoot_side[facing=north]",
-          "G": "lepidodendron:sabal_shoot_side[facing=west]",
-          "H": "lepidodendron:sabal_shoot_worldgen",
-          "I": "lepidodendron:sabal_shoot_side[facing=east]",
-          "J": "lepidodendron:sabal_shoot_side[facing=south]",
+          "0": "lepidodendron:sabal_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:sabal_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:sabal_fruit_bunch[facing=south]",
+          "C": "lepidodendron:sabal_shoot_02[check_decay=true,decayable=true]",
+          "D": "lepidodendron:sabal_shoot_03[check_decay=true,decayable=true]",
+          "E": "lepidodendron:sabal_shoot_04[check_decay=true,decayable=true]",
+          "F": "lepidodendron:sabal_shoot_side[facing=east]",
+          "G": "lepidodendron:sabal_shoot_side[facing=north]",
+          "H": "lepidodendron:sabal_shoot_side[facing=south]",
+          "I": "lepidodendron:sabal_shoot_side[facing=west]",
+          "J": "lepidodendron:sabal_shoot_side_02[facing=east]",
           "K": "lepidodendron:sabal_shoot_side_02[facing=north]",
-          "L": "lepidodendron:sabal_shoot_side_02[facing=west]",
-          "M": "lepidodendron:sabal_shoot_02",
-          "N": "lepidodendron:sabal_shoot_side_02[facing=east]",
-          "O": "lepidodendron:sabal_shoot_side_02[facing=south]",
-          "P": "lepidodendron:sabal_shoot_side_03[facing=north]",
+          "L": "lepidodendron:sabal_shoot_side_02[facing=south]",
+          "M": "lepidodendron:sabal_shoot_side_02[facing=west]",
+          "N": "lepidodendron:sabal_shoot_side_03[facing=east]",
+          "O": "lepidodendron:sabal_shoot_side_03[facing=north]",
+          "P": "lepidodendron:sabal_shoot_side_03[facing=south]",
           "Q": "lepidodendron:sabal_shoot_side_03[facing=west]",
-          "R": "lepidodendron:sabal_shoot_03",
-          "S": "lepidodendron:sabal_shoot_side_03[facing=east]",
-          "T": "lepidodendron:sabal_shoot_side_03[facing=south]",
-          "U": "lepidodendron:sabal_shoot_side_04[facing=north]",
-          "V": "lepidodendron:sabal_shoot_side_04[facing=west]",
-          "W": "lepidodendron:sabal_shoot_04",
-          "X": "lepidodendron:sabal_shoot_side_04[facing=east]",
-          "Y": "lepidodendron:sabal_shoot_side_04[facing=south]"
+          "R": "lepidodendron:sabal_shoot_side_04[facing=east]",
+          "S": "lepidodendron:sabal_shoot_side_04[facing=north]",
+          "T": "lepidodendron:sabal_shoot_side_04[facing=south]",
+          "U": "lepidodendron:sabal_shoot_side_04[facing=west]",
+          "V": "lepidodendron:sabal_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

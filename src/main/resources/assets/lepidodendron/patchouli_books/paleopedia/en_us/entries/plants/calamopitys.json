@@ -1,0 +1,35 @@
+{
+  "name": "Calamopitys",
+  "read_by_default": true,
+  "icon": "lepidodendron:calamopitys",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calamopitys",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calamopitys",
+      "title": "Calamopitys",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Calamopitys",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calamopitys"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calamopitys",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

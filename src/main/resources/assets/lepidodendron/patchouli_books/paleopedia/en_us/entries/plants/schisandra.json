@@ -1,0 +1,35 @@
+{
+  "name": "Schisandra",
+  "read_by_default": true,
+  "icon": "lepidodendron:schisandra",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_schisandra",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_schisandra",
+      "title": "Schisandra",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
+    },
+    {
+      "type": "multiblock",
+      "name": "Schisandra",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:schisandra[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_schisandra",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

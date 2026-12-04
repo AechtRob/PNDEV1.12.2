@@ -1,0 +1,35 @@
+{
+  "name": "Aglaophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:aglaophyton",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_aglaophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_aglaophyton",
+      "title": "Aglaophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Aglaophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:aglaophyton"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_aglaophyton",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

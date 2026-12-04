@@ -18,12 +18,178 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "    B   ",
+            "  B    B",
+            " B  B   ",
+            "B B    B",
+            " B      ",
+            "   B  B ",
+            "B   B   ",
+            "        ",
+            "  B B   ",
+            "     B  "
+          ],
+          [
+            "    A   ",
+            "  A B  A",
+            " A  A  B",
+            "ABA    A",
+            " A      ",
+            "  BA  A ",
+            "A   A   ",
+            "        ",
+            "  ABA   ",
+            "     A  "
+          ],
+          [
+            "    A   ",
+            "  A A  A",
+            " A  A  A",
+            "AAA    A",
+            " A      ",
+            "ABAA AA ",
+            "A  AA   ",
+            "     B  ",
+            "  AAAA  ",
+            "     A  "
+          ],
+          [
+            "        ",
+            "  AAA   ",
+            "     BAA",
+            " A      ",
+            "        ",
+            "AAA BA  ",
+            "   A    ",
+            "   ABA  ",
+            "   A A  ",
+            "        "
+          ],
+          [
+            "        ",
+            "   A    ",
+            "   A AA ",
+            " A      ",
+            " B   B  ",
+            " A BAA  ",
+            "        ",
+            "   AAA  ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "   A A  ",
+            " A A B  ",
+            " A   A  ",
+            " A AA   ",
+            "    B   ",
+            "    A   ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "     A  ",
+            "   A A  ",
+            " ABA A  ",
+            "   A    ",
+            "    A   ",
+            "    A   ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "    AA  ",
+            " AAAB   ",
+            "    A   ",
+            "    A   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "    A   ",
+            "  A A   ",
+            "    A   ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "  A0A   ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "  AAA   ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "   A    ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "   A    ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "   A    ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:pachypteris_log",
-          "A": "lepidodendron:pachypteris_log"
+          "0": "lepidodendron:pachypteris_shoot_worldgen[check_decay=true,decayable=true]",
+          "A": "lepidodendron:pachypteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:pachypteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

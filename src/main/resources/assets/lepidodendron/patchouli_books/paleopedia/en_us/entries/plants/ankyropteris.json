@@ -18,75 +18,47 @@
       "multiblock": {
         "pattern": [
           [
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "         AB",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           "
+            "   ",
+            " AB",
+            "   "
           ],
           [
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "        AB ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           "
+            "   ",
+            " AB",
+            "   "
           ],
           [
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "       AB  ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           "
+            "   ",
+            " AE",
+            " G "
           ],
           [
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "      AB   ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           "
+            "   ",
+            "HA ",
+            " C "
           ],
           [
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "     0B    ",
-            "           ",
-            "           ",
-            "           ",
-            "           ",
-            "           "
+            " I ",
+            "DA ",
+            "   "
+          ],
+          [
+            " F ",
+            " A0",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:ankyropteris_stem_se",
-          "A": "lepidodendron:ankyropteris_stem_se",
-          "B": "lepidodendron:ankyropteris_stem_nw"
+          "0": "lepidodendron:ankyropteris_stem_sw[facing=south,joined=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:ankyropteris_stem[facing=south]",
+          "C": "lepidodendron:ankyropteris_stem_ne[facing=east]",
+          "D": "lepidodendron:ankyropteris_stem_ne[facing=north]",
+          "E": "lepidodendron:ankyropteris_stem_ne[facing=south]",
+          "F": "lepidodendron:ankyropteris_stem_ne[facing=west]",
+          "G": "lepidodendron:ankyropteris_stem_sw[facing=east,joined=true]",
+          "H": "lepidodendron:ankyropteris_stem_sw[facing=north,joined=true]",
+          "I": "lepidodendron:ankyropteris_stem_sw[facing=west,joined=true]"
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "name": "Zygopteridaceae",
+  "name": "Scolecopteris",
   "read_by_default": true,
   "icon": "lepidodendron:zygopteridaceae_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_zygopteridaceae",
-      "title": "Zygopteridaceae",
+      "title": "Scolecopteris",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Zygopteridaceae",
+      "name": "Scolecopteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,55 +22,22 @@
             "         ",
             "         ",
             "         ",
-            "    B    ",
+            "    Q    ",
             "         ",
             "         ",
             "         ",
             "         "
           ],
           [
+            "    M    ",
+            "    I    ",
             "    E    ",
-            "    D    ",
-            "    C    ",
+            "    R    ",
+            "KGCOAPDHL",
+            "    N    ",
             "    B    ",
-            "EDCBABCDE",
-            "    B    ",
-            "    C    ",
-            "    D    ",
-            "    E    "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "    F    ",
+            "    J    "
           ],
           [
             "         ",
@@ -159,15 +126,61 @@
             "         ",
             "         ",
             "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:zygopteridaceae_log",
-          "A": "lepidodendron:zygopteridaceae_log",
-          "B": "lepidodendron:zygopteridaceae_leaves_worldgen",
-          "C": "lepidodendron:zygopteridaceae_leaves_2",
-          "D": "lepidodendron:zygopteridaceae_leaves_3",
-          "E": "lepidodendron:zygopteridaceae_leaves_4"
+          "0": "lepidodendron:zygopteridaceae_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:zygopteridaceae_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:zygopteridaceae_leaves_2[check_decay=false,decayable=false,facing=east]",
+          "C": "lepidodendron:zygopteridaceae_leaves_2[check_decay=false,decayable=false,facing=north]",
+          "D": "lepidodendron:zygopteridaceae_leaves_2[check_decay=false,decayable=false,facing=south]",
+          "E": "lepidodendron:zygopteridaceae_leaves_2[check_decay=false,decayable=false,facing=west]",
+          "F": "lepidodendron:zygopteridaceae_leaves_3[check_decay=false,decayable=false,facing=east]",
+          "G": "lepidodendron:zygopteridaceae_leaves_3[check_decay=false,decayable=false,facing=north]",
+          "H": "lepidodendron:zygopteridaceae_leaves_3[check_decay=false,decayable=false,facing=south]",
+          "I": "lepidodendron:zygopteridaceae_leaves_3[check_decay=false,decayable=false,facing=west]",
+          "J": "lepidodendron:zygopteridaceae_leaves_4[check_decay=false,decayable=false,facing=east]",
+          "K": "lepidodendron:zygopteridaceae_leaves_4[check_decay=false,decayable=false,facing=north]",
+          "L": "lepidodendron:zygopteridaceae_leaves_4[check_decay=false,decayable=false,facing=south]",
+          "M": "lepidodendron:zygopteridaceae_leaves_4[check_decay=false,decayable=false,facing=west]",
+          "N": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "O": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "P": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "Q": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "R": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
       }
     },

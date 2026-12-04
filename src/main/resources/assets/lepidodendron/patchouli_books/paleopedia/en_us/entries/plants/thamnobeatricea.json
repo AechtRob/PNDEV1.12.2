@@ -18,12 +18,63 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            " A  ",
+            "A   ",
+            "   A",
+            "A   ",
+            " A  "
+          ],
+          [
+            " D  ",
+            "HJ  ",
+            "K IC",
+            "GL  ",
+            " B  "
+          ],
+          [
+            "    ",
+            " D  ",
+            "FMC ",
+            " B  ",
+            "    "
+          ],
+          [
+            "    ",
+            "    ",
+            " E  ",
+            "    ",
+            "    "
+          ],
+          [
+            "    ",
+            "    ",
+            " E  ",
+            "    ",
+            "    "
+          ],
+          [
+            "    ",
+            "    ",
+            " 0  ",
+            "    ",
+            "    "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:thamnobeatricea",
-          "A": "lepidodendron:thamnobeatricea"
+          "0": "lepidodendron:thamnobeatricea[down=true,east=false,level=0,north=false,south=false,up=true,west=false]",
+          "A": "lepidodendron:thamnobeatricea[down=true,east=false,level=0,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:thamnobeatricea[down=false,east=false,level=0,north=false,south=false,up=true,west=true]",
+          "C": "lepidodendron:thamnobeatricea[down=false,east=false,level=0,north=true,south=false,up=true,west=false]",
+          "D": "lepidodendron:thamnobeatricea[down=false,east=true,level=0,north=false,south=false,up=true,west=false]",
+          "E": "lepidodendron:thamnobeatricea[down=true,east=false,level=0,north=false,south=false,up=true,west=false]",
+          "F": "lepidodendron:thamnobeatricea[down=false,east=false,level=0,north=false,south=true,up=true,west=false]",
+          "G": "lepidodendron:thamnobeatricea[down=false,east=false,level=0,north=false,south=true,up=true,west=true]",
+          "H": "lepidodendron:thamnobeatricea[down=false,east=true,level=0,north=false,south=true,up=true,west=false]",
+          "I": "lepidodendron:thamnobeatricea[down=true,east=false,level=0,north=false,south=true,up=false,west=false]",
+          "J": "lepidodendron:thamnobeatricea[down=true,east=false,level=0,north=true,south=false,up=false,west=true]",
+          "K": "lepidodendron:thamnobeatricea[down=true,east=true,level=0,north=false,south=false,up=false,west=true]",
+          "L": "lepidodendron:thamnobeatricea[down=true,east=true,level=0,north=true,south=false,up=false,west=false]",
+          "M": "lepidodendron:thamnobeatricea[down=true,east=true,level=0,north=true,south=true,up=false,west=true]"
         }
       }
     },

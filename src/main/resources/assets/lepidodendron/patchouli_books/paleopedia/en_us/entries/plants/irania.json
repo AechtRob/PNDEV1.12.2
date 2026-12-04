@@ -1,0 +1,40 @@
+{
+  "name": "Irania",
+  "read_by_default": true,
+  "icon": "lepidodendron:irania_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_irania",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_irania",
+      "title": "Irania",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
+    },
+    {
+      "type": "multiblock",
+      "name": "Irania",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:irania[var=true]"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_irania",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

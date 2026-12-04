@@ -1,0 +1,35 @@
+{
+  "name": "Rogersia",
+  "read_by_default": true,
+  "icon": "lepidodendron:rogersia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_rogersia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_rogersia",
+      "title": "Rogersia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Rogersia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:rogersia[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_rogersia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

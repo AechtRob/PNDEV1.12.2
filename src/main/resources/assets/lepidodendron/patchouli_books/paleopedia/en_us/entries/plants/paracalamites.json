@@ -1,0 +1,54 @@
+{
+  "name": "Paracalamites",
+  "read_by_default": true,
+  "icon": "lepidodendron:paracalamites_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_paracalamites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_paracalamites",
+      "title": "Paracalamites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+    },
+    {
+      "type": "multiblock",
+      "name": "Paracalamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
+          ],
+          [
+            "D"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:paracalamites_stem[level=0]",
+          "A": "lepidodendron:paracalamites[age=0,water=true]",
+          "B": "lepidodendron:paracalamites_2[age=0]",
+          "C": "lepidodendron:paracalamites_3[age=0]",
+          "D": "lepidodendron:paracalamites_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_paracalamites",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

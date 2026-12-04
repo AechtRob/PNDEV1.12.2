@@ -18,15 +18,22 @@
       "multiblock": {
         "pattern": [
           [
-            "S"
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:protolepidodendropsis",
-          "S": "lepidodendron:protolepidodendropsis"
+          "0": "lepidodendron:protolepidodendropsis[section=1]",
+          "A": "lepidodendron:protolepidodendropsis[section=2]",
+          "B": "lepidodendron:protolepidodendropsis_shoot[stage=1]"
         }
       }
     },

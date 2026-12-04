@@ -1,5 +1,5 @@
 {
-  "name": "Arid Pine",
+  "name": "Pine, Arid",
   "read_by_default": true,
   "icon": "lepidodendron:arid_pine_sapling",
   "category": "lepidodendron:plants",
@@ -18,66 +18,340 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "          AAAAA ",
+            "          AAAAA ",
+            "          AAAAA ",
+            "          AAAAA ",
+            "          AAAAA ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "    AAAAA       ",
+            "   AAAAAAA      ",
+            "  AAAAAAAAAAAAA ",
+            " AAAAAAAAAAAAAAA",
+            " AAAAAAAAAAAAAAA",
+            " AAAAAAAAAAABAAA",
+            " AAAAAAAAAAAAAAA",
+            " AAAAAAA AAAAAAA",
+            "  AAAAA  AAAAAA ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "    AAAAA       ",
+            "   AAAAAAA      ",
+            "  AAAABAAAAAA   ",
+            " AAAABABAAAAA   ",
+            "AAAABAAABABAAAA ",
+            "AAABABABAAAAAAA ",
+            "AABAAABABAAABAA ",
+            "AAABABAAAAAAAAA ",
+            "AAAABAAAAABAAAA ",
+            " AAAAAAAAAAAA   ",
+            "  AAAAAAAAAAA   ",
+            "    AAAAA       ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "    AAAAA       ",
+            "   AAAAAAA      ",
+            "  AAAAAAAA      ",
+            " AAAAABAAAB     ",
+            " AAAAAAAAA      ",
+            " AAABAAABA  B   ",
+            " AAAAAAAAA      ",
+            " AAAAAAAAAB     ",
+            "  AAAABAAA      ",
+            "   AAAAAAA      ",
+            "   AAAAAAA      ",
+            "    AAAAA       "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "    AAAAA       ",
+            "    AAAAA       ",
+            "  AAAABAA       ",
+            "  AAAAAAA B     ",
+            "  AABAAAAB B    ",
+            "  AAAAAAA B     ",
+            "  AAAAAAA       ",
+            "    AABAA       ",
+            "    AAAAA       ",
+            "    AAAAA       ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "    B     B     ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "    B     B     ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "     B   B      ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "     B   B      ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "     BB B       ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "     BBB        ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      0         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "A"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ],
           [
-            "0"
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
+          ],
+          [
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
+          ],
+          [
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
+          ],
+          [
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "      B         ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:arid_pine_log",
-          "A": "lepidodendron:arid_pine_log"
+          "0": "lepidodendron:arid_pine_log[facing=north]",
+          "A": "lepidodendron:arid_pine_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:arid_pine_log[facing=north]"
         }
       }
     },

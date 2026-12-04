@@ -1,0 +1,35 @@
+{
+  "name": "Clubmoss",
+  "read_by_default": true,
+  "icon": "lepidodendron:clubmoss",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_clubmoss",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_clubmoss",
+      "title": "Clubmoss",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Clubmoss",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:clubmoss"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_clubmoss",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

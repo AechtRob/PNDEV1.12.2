@@ -1,87 +1,408 @@
 {
-	"name": "Sigillaria",
-	"read_by_default": true,
-	"icon": "lepidodendron:sigillaria_sapling",
-	"category": "lepidodendron:plants",
-	"turnin": "lepidodendron:pf_adv_book_sigillaria",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_sigillaria",
-			"title": "Sigillaria",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
-		},
-		{
-			"type": "multiblock",
-			"name": "Sigillaria sp.",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					["     ","  N  ","     ","  N  ","     "],
-					["     ","  M  ","     ","  M  ","     "],
-					["     ","  L  ","     ","  L  ","     "],
-					["  H  ","  G  "," KH  "," KFJ ","  I  "],
-					["     ","  B  ","     ","  B  ","     "],
-					["     ","  B  ","     ","  B  ","     "],
-					["     ","  B  ","     ","  B  ","     "],
-					["     ","  B  ","     ","  B  ","     "],
-					["     ","  B  ","     ","  B  ","     "],
-					["     ","  D  ","  C  ","  E  ","     "],
-					["     ","     ","  B  ","     ","     "],
-					["     ","     ","  B  ","     ","     "],
-					["     ","     ","  B  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","     ","  A  ","     ","     "],
-					["     ","  P  "," O0O ","  P  ","     "]
-				],
-				"mapping": {
-					"P": "lepidodendron:sigillaria_log[facing=east]",
-					"O": "lepidodendron:sigillaria_log[facing=up]",
-					"N": "lepidodendron:sigillaria_shoot_top",
-					"M": "lepidodendron:sigillaria_shoot_centre",
-					"L": "lepidodendron:sigillaria_shoot",
-					"K": "lepidodendron:sigillaria_strobilus[facing=north]",
-					"J": "lepidodendron:sigillaria_strobilus[facing=south]",
-					"I": "lepidodendron:sigillaria_strobilus[facing=east]",
-					"H": "lepidodendron:sigillaria_strobilus[facing=west]",
-					"G": "lepidodendron:sigillaria_stem[down=true,north=true,up=true,west=true]",
-					"F": "lepidodendron:sigillaria_stem[down=true,east=true,north=true,up=true,south=true,west=true]",
-					"E": "lepidodendron:sigillaria_stem[up=true,south=true]",
-					"D": "lepidodendron:sigillaria_stem[up=true,north=true]",
-					"C": "lepidodendron:sigillaria_stem[down=true,north=true,south=true]",
-					"B": "lepidodendron:sigillaria_stem[down=true,up=true]",
-					"A": "lepidodendron:sigillaria_log[facing=north]",
-					"0": "lepidodendron:sigillaria_log[facing=north]"
-				}
-			}
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sigillaria",
-			"type": "text",
-			"text": "For general details on the Lepidodendrales Order, see $(l:plants/lepidodendron)Lepidodendron$(/l). Sigillaria is a somewhat more distinctive member of this Order, and is known from unusually early, from the late Devonian onwards. The spiralled leaf scar pattern on these trees was somewhat more grid-like than the diagonal patterns of most of the Order, and the stems and trunk were marginally less woody and performed photosynthetic function for longer than the shoots of most other types."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sigillaria",
-			"type": "text",
-			"text": "The shoots of the plant were not expanded out but remained in a bushy mop of long thin leaves at the top of the stems. The stems sometimes branched, leading to plants with more than one bottlebrush-like crown. Sigillaria grew in coal swamps but is also found in drier, floodplain-like or river-like environments."
-		}
-	]
+  "name": "Sigillaria",
+  "read_by_default": true,
+  "icon": "lepidodendron:sigillaria_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sigillaria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sigillaria",
+      "title": "Sigillaria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
+    },
+    {
+      "type": "multiblock",
+      "name": "Sigillaria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " F ",
+            "   ",
+            "   ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " E ",
+            "   ",
+            "   ",
+            "   ",
+            " F ",
+            "   "
+          ],
+          [
+            "   ",
+            " G ",
+            "   ",
+            "   ",
+            "   ",
+            " E ",
+            "   "
+          ],
+          [
+            " K ",
+            " AI",
+            " H ",
+            "   ",
+            "   ",
+            " G ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            "JAI",
+            " H "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            " A ",
+            "   ",
+            " A ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            " A ",
+            " A ",
+            " A ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " A ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            " B ",
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            " C ",
+            "D0D",
+            " C ",
+            "   ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sigillaria_log[facing=north]",
+          "A": "lepidodendron:sigillaria_stem[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:sigillaria_log[facing=north]",
+          "C": "lepidodendron:sigillaria_log[facing=up]",
+          "D": "lepidodendron:sigillaria_log[facing=west]",
+          "E": "lepidodendron:sigillaria_shoot_centre[check_decay=false,decayable=false]",
+          "F": "lepidodendron:sigillaria_shoot_top[check_decay=false,decayable=false]",
+          "G": "lepidodendron:sigillaria_shoot_worldgen[check_decay=true,decayable=true]",
+          "H": "lepidodendron:sigillaria_strobilus[facing=east]",
+          "I": "lepidodendron:sigillaria_strobilus[facing=south]",
+          "J": "lepidodendron:sigillaria_strobilus[facing=north]",
+          "K": "lepidodendron:sigillaria_strobilus[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sigillaria",
+      "type": "text",
+      "text": "For general details on the Lepidodendrales Order, see $(l:plants/lepidodendron)Lepidodendron$(/l). Sigillaria is a somewhat more distinctive member of this Order, and is known from unusually early, from the late Devonian onwards. The spiralled leaf scar pattern on these trees was somewhat more grid-like than the diagonal patterns of most of the Order, and the stems and trunk were marginally less woody and performed photosynthetic function for longer than the shoots of most other types."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sigillaria",
+      "type": "text",
+      "text": "The shoots of the plant were not expanded out but remained in a bushy mop of long thin leaves at the top of the stems. The stems sometimes branched, leading to plants with more than one bottlebrush-like crown. Sigillaria grew in coal swamps but is also found in drier, floodplain-like or river-like environments."
+    }
+  ]
 }

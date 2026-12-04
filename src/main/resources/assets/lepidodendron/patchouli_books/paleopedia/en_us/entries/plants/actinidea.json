@@ -1,0 +1,35 @@
+{
+  "name": "Actinidea",
+  "read_by_default": true,
+  "icon": "lepidodendron:actinidea",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_actinidea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_actinidea",
+      "title": "Actinidea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
+    },
+    {
+      "type": "multiblock",
+      "name": "Actinidea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:actinidea[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_actinidea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

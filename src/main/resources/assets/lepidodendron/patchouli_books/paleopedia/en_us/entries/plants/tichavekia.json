@@ -1,0 +1,35 @@
+{
+  "name": "Tichavekia",
+  "read_by_default": true,
+  "icon": "lepidodendron:tichavekia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tichavekia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tichavekia",
+      "title": "Tichavekia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Silurian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Tichavekia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:tichavekia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tichavekia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

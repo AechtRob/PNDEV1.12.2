@@ -1,0 +1,43 @@
+{
+  "name": "Bottlebrush",
+  "read_by_default": true,
+  "icon": "lepidodendron:bottlebrush",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bottlebrush",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bottlebrush",
+      "title": "Bottlebrush",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Bottlebrush",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bottlebrush[check_decay=false,decayable=false,flowers=false]",
+          "A": "lepidodendron:bottlebrush_centre[check_decay=false,decayable=false,flowers=false]",
+          "B": "lepidodendron:bottlebrush_top[check_decay=false,decayable=false,flowers=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bottlebrush",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

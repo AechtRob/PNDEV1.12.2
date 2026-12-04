@@ -31,9 +31,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:leptocycas_log",
-          "A": "lepidodendron:leptocycas_log",
-          "B": "lepidodendron:leptocycas_shoot_worldgen"
+          "0": "lepidodendron:leptocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:leptocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:leptocycas_shoot_cone[check_decay=true,decayable=true]"
         }
       }
     },

@@ -1,0 +1,39 @@
+{
+  "name": "Marattia",
+  "read_by_default": true,
+  "icon": "lepidodendron:marattia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_marattia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_marattia",
+      "title": "Marattia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Marattia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:marattia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:marattia_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_marattia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

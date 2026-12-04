@@ -1,0 +1,35 @@
+{
+  "name": "Muscari",
+  "read_by_default": true,
+  "icon": "lepidodendron:hyacinth",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hyacinth",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hyacinth",
+      "title": "Muscari",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Miocene (?) - Pliocene (?) - Pleistocene - present$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Muscari",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hyacinth"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hyacinth",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

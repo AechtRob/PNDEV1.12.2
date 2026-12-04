@@ -1,0 +1,39 @@
+{
+  "name": "Ktalenia",
+  "read_by_default": true,
+  "icon": "lepidodendron:ktalenia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ktalenia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ktalenia",
+      "title": "Ktalenia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Ktalenia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ktalenia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:ktalenia_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ktalenia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

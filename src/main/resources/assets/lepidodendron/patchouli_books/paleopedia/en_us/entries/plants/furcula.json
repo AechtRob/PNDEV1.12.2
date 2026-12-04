@@ -18,27 +18,66 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
           ],
           [
-            "A"
+            "  A  ",
+            "  A  ",
+            "AAAAA",
+            "  A  ",
+            "  A  "
           ],
           [
-            "A"
+            "  A  ",
+            "     ",
+            "A B A",
+            "     ",
+            "  A  "
           ],
           [
-            "A"
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
           ],
           [
-            "A"
+            "     ",
+            "  A  ",
+            " ABA ",
+            "  A  ",
+            "     "
           ],
           [
-            "0"
+            "     ",
+            "  A  ",
+            " ABA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:furcula_log",
-          "A": "lepidodendron:furcula_log"
+          "0": "lepidodendron:furcula_log[facing=north]",
+          "A": "lepidodendron:furcula_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:furcula_log[facing=north]"
         }
       }
     },

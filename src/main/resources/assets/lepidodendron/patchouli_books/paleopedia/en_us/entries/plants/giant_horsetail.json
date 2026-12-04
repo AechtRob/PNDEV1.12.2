@@ -1,0 +1,39 @@
+{
+  "name": "Horsetail, Giant",
+  "read_by_default": true,
+  "icon": "lepidodendron:giant_horsetail",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_giant_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_giant_horsetail",
+      "title": "Giant Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Giant Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:giant_horsetail[age=0]",
+          "A": "lepidodendron:giant_horsetail_shoot[age=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_giant_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

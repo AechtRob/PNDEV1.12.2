@@ -1,0 +1,40 @@
+{
+  "name": "Orontium",
+  "read_by_default": true,
+  "icon": "lepidodendron:orontium_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orontium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orontium",
+      "title": "Orontium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene (?)$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed at water surface of water up to 5 blocks deep; spreads if there is light."
+    },
+    {
+      "type": "multiblock",
+      "name": "Orontium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:orontium"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orontium",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

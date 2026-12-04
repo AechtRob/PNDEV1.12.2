@@ -1,0 +1,35 @@
+{
+  "name": "Belemnopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:belemnopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_belemnopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_belemnopteris",
+      "title": "Belemnopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Belemnopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:belemnopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_belemnopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

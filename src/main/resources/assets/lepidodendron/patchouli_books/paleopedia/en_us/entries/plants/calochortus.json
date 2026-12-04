@@ -1,0 +1,35 @@
+{
+  "name": "Calochortus",
+  "read_by_default": true,
+  "icon": "lepidodendron:calochortus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calochortus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calochortus",
+      "title": "Calochortus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene (Miocene) (?) - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calochortus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calochortus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

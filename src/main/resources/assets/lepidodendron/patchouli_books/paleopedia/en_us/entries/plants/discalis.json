@@ -1,0 +1,35 @@
+{
+  "name": "Discalis",
+  "read_by_default": true,
+  "icon": "lepidodendron:discalis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_discalis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_discalis",
+      "title": "Discalis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Discalis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:discalis"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_discalis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

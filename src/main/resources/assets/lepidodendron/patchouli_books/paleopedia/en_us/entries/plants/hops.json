@@ -1,0 +1,35 @@
+{
+  "name": "Hops",
+  "read_by_default": true,
+  "icon": "lepidodendron:hops",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hops",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hops",
+      "title": "Hops",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
+    },
+    {
+      "type": "multiblock",
+      "name": "Hops",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hops[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hops",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

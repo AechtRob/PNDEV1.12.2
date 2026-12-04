@@ -1,0 +1,35 @@
+{
+  "name": "Zingiberopsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:zingiberopsis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_zingiberopsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_zingiberopsis",
+      "title": "Zingiberopsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene (Eocene)$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Zingiberopsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:zingiberopsis"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_zingiberopsis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

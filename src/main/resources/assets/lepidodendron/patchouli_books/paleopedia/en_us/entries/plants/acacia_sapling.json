@@ -1,0 +1,144 @@
+{
+  "name": "Acacia",
+  "read_by_default": true,
+  "icon": "minecraft:sapling:4",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_acacia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_acacia",
+      "title": "Acacia",
+      "type": "quest",
+      "text": "$(l)Growth:$() Grows from the matching vanilla sapling."
+    },
+    {
+      "type": "multiblock",
+      "name": "Acacia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            " AAAAA ",
+            "  AAA  ",
+            "  AAA  ",
+            "  AAA  ",
+            "  AAA  ",
+            "       "
+          ],
+          [
+            " AAAAA ",
+            "AAAAAAA",
+            "AAAAAAA",
+            "AAABAAA",
+            "AAAAAAA",
+            "AAAAAAA",
+            " AABAA ",
+            " AAAAA ",
+            "  AAA  "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:log2[axis=y,variant=acacia]",
+          "A": "minecraft:leaves2[check_decay=false,decayable=true,variant=acacia]",
+          "B": "minecraft:log2[axis=y,variant=acacia]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_acacia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

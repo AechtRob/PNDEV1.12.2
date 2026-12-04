@@ -1,0 +1,104 @@
+{
+  "name": "Spruce",
+  "read_by_default": true,
+  "icon": "minecraft:sapling:1",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_spruce",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_spruce",
+      "title": "Spruce",
+      "type": "quest",
+      "text": "$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
+    },
+    {
+      "type": "multiblock",
+      "name": "Spruce",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " ABA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            " AAA ",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            " AAA "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " ABA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            " AAA ",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            " AAA "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " ABA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            " AAA ",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            " AAA "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:log[axis=y,variant=spruce]",
+          "A": "minecraft:leaves[check_decay=false,decayable=true,variant=spruce]",
+          "B": "minecraft:log[axis=y,variant=spruce]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_spruce",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

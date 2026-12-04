@@ -1,0 +1,35 @@
+{
+  "name": "Flabellopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:flabellopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_flabellopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_flabellopteris",
+      "title": "Flabellopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Flabellopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:flabellopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_flabellopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

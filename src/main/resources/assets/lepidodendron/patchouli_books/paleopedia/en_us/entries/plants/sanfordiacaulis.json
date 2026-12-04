@@ -18,22 +18,45 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "  E  ",
+            "  I  ",
+            "CG0HD",
+            "  F  ",
+            "  B  "
           ],
           [
-            "A"
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
           ],
           [
-            "A"
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
           ],
           [
-            "0"
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:sanfordiacaulis_log",
-          "A": "lepidodendron:sanfordiacaulis_log",
-          "B": "lepidodendron:sanfordiacaulis_shoot_worldgen"
+          "0": "lepidodendron:sanfordiacaulis_shoot_worldgen[check_decay=true,decayable=true]",
+          "A": "lepidodendron:sanfordiacaulis_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:sanfordiacaulis_shoot_side02[facing=east]",
+          "C": "lepidodendron:sanfordiacaulis_shoot_side02[facing=north]",
+          "D": "lepidodendron:sanfordiacaulis_shoot_side02[facing=south]",
+          "E": "lepidodendron:sanfordiacaulis_shoot_side02[facing=west]",
+          "F": "lepidodendron:sanfordiacaulis_shoot_side[facing=east]",
+          "G": "lepidodendron:sanfordiacaulis_shoot_side[facing=north]",
+          "H": "lepidodendron:sanfordiacaulis_shoot_side[facing=south]",
+          "I": "lepidodendron:sanfordiacaulis_shoot_side[facing=west]"
         }
       }
     },

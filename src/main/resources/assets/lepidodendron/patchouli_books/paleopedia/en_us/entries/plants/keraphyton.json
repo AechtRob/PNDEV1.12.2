@@ -1,0 +1,43 @@
+{
+  "name": "Keraphyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:keraphyton",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_keraphyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_keraphyton",
+      "title": "Keraphyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Keraphyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:keraphyton[check_decay=false,decayable=false,var=2]",
+          "A": "lepidodendron:keraphyton_centre[check_decay=false,decayable=false,var=2]",
+          "B": "lepidodendron:keraphyton_top[check_decay=false,decayable=false,var=2]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_keraphyton",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

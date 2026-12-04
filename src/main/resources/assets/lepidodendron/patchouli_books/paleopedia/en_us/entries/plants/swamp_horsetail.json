@@ -1,0 +1,40 @@
+{
+  "name": "Horsetail, Swamp",
+  "read_by_default": true,
+  "icon": "lepidodendron:swamp_horsetail_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_swamp_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_swamp_horsetail",
+      "title": "Swamp Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Swamp Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:swamp_horsetail_water_nospore"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_swamp_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Xinhangia",
+  "read_by_default": true,
+  "icon": "lepidodendron:xinhangia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_xinhangia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_xinhangia",
+      "title": "Xinhangia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Xinhangia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:xinhangia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_xinhangia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

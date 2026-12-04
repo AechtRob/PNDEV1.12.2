@@ -1,0 +1,63 @@
+{
+  "name": "Lophosoria",
+  "read_by_default": true,
+  "icon": "lepidodendron:lophosoria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lophosoria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lophosoria",
+      "title": "Lophosoria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Lophosoria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " PO",
+            "LJM",
+            " KN"
+          ],
+          [
+            "EIH",
+            "CAF",
+            "DBG"
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lophosoria[check_decay=false,decayable=false]",
+          "A": "lepidodendron:lophosoria_centre[check_decay=false,decayable=false]",
+          "B": "lepidodendron:lophosoria_centre_east[check_decay=false,decayable=false]",
+          "C": "lepidodendron:lophosoria_centre_north[check_decay=false,decayable=false]",
+          "D": "lepidodendron:lophosoria_centre_north_east[check_decay=false,decayable=false]",
+          "E": "lepidodendron:lophosoria_centre_north_west[check_decay=false,decayable=false]",
+          "F": "lepidodendron:lophosoria_centre_south[check_decay=false,decayable=false]",
+          "G": "lepidodendron:lophosoria_centre_south_east[check_decay=false,decayable=false]",
+          "H": "lepidodendron:lophosoria_centre_south_west[check_decay=false,decayable=false]",
+          "I": "lepidodendron:lophosoria_centre_west[check_decay=false,decayable=false]",
+          "J": "lepidodendron:lophosoria_top[check_decay=false,decayable=false]",
+          "K": "lepidodendron:lophosoria_top_east[check_decay=false,decayable=false]",
+          "L": "lepidodendron:lophosoria_top_north[check_decay=false,decayable=false]",
+          "M": "lepidodendron:lophosoria_top_south[check_decay=false,decayable=false]",
+          "N": "lepidodendron:lophosoria_top_south_east[check_decay=false,decayable=false]",
+          "O": "lepidodendron:lophosoria_top_south_west[check_decay=false,decayable=false]",
+          "P": "lepidodendron:lophosoria_top_west[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lophosoria",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

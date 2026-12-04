@@ -18,16 +18,72 @@
       "multiblock": {
         "pattern": [
           [
+            "   A ",
+            "     ",
+            "   A ",
+            "A    ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "   A ",
+            " A A ",
+            "   A ",
+            "AA A ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "    A",
+            " AAA ",
             "  A  ",
+            " AAA ",
+            "     ",
+            "     ",
+            "    A"
+          ],
+          [
+            "    A",
+            "  A A",
             "  A  ",
-            "AA0AA",
-            "  A  ",
-            "  A  "
+            "  A A",
+            "     ",
+            "  A A",
+            "    A"
+          ],
+          [
+            "     ",
+            "    A",
+            "  A A",
+            "   0A",
+            "  A A",
+            "  A A",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AAA",
+            "     ",
+            "  AAA",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "   A ",
+            "   A ",
+            "   A ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dinophyton_leaves",
-          "A": "lepidodendron:dinophyton_leaves"
+          "0": "AIR",
+          "A": "lepidodendron:dinophyton_leaves[check_decay=false,decayable=false]"
         }
       }
     },

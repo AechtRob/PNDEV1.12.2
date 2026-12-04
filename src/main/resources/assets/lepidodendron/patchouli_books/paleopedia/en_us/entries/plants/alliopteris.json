@@ -1,0 +1,35 @@
+{
+  "name": "Alliopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:alliopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_alliopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_alliopteris",
+      "title": "Alliopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Alliopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:alliopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_alliopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

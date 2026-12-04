@@ -1,0 +1,35 @@
+{
+  "name": "Horsetail, Field",
+  "read_by_default": true,
+  "icon": "lepidodendron:field_horsetail",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_field_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_field_horsetail",
+      "title": "Field Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding grass and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Field Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:field_horsetail"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_field_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

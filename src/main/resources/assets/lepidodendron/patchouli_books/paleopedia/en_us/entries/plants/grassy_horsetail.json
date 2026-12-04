@@ -1,0 +1,35 @@
+{
+  "name": "Horsetail, Grassy",
+  "read_by_default": true,
+  "icon": "lepidodendron:grassy_horsetail",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_grassy_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_grassy_horsetail",
+      "title": "Grassy Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Grassy Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:grassy_horsetail"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_grassy_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

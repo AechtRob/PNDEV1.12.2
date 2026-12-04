@@ -1,0 +1,35 @@
+{
+  "name": "Nematophyta",
+  "read_by_default": true,
+  "icon": "lepidodendron:nematophyta",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nematophyta",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nematophyta",
+      "title": "Nematophyta",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding blocks."
+    },
+    {
+      "type": "multiblock",
+      "name": "Nematophyta",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nematophyta[down=true,east=false,facing=up,north=false,south=false,spreadable=true,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nematophyta",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

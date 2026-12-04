@@ -1,5 +1,5 @@
 {
-  "name": "Dicroidium",
+  "name": "Dicroidium zuberi",
   "read_by_default": true,
   "icon": "lepidodendron:dicroidium_sapling",
   "category": "lepidodendron:plants",
@@ -7,79 +7,90 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_dicroidium",
-      "title": "Dicroidium",
+      "title": "Dicroidium zuberi",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Dicroidium",
+      "name": "Dicroidium zuberi",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
             "     ",
             "     ",
-            "  A  ",
+            "  N  ",
             "     ",
             "     "
           ],
           [
             "     ",
             "     ",
-            "  B  ",
+            "  O  ",
             "     ",
             "     "
           ],
           [
             "     ",
-            "  D  ",
-            " DCD ",
-            "  D  ",
+            "  E  ",
+            " CAD ",
+            "  B  ",
             "     "
           ],
           [
-            "  A  ",
-            "  B  ",
-            "ABCBA",
-            "  B  ",
-            "  A  "
+            "  I  ",
+            "  M  ",
+            "GKALH",
+            "  J  ",
+            "  F  "
           ],
           [
             "     ",
-            "  D  ",
-            " DCD ",
-            "  D  ",
+            "  E  ",
+            " CAD ",
+            "  B  ",
             "     "
           ],
           [
-            "  A  ",
-            "  B  ",
-            "ABCBA",
-            "  B  ",
-            "  A  "
+            "  I  ",
+            "  M  ",
+            "GKALH",
+            "  J  ",
+            "  F  "
           ],
           [
             "     ",
-            "  D  ",
-            " DCD ",
-            "  D  ",
+            "  E  ",
+            " CAD ",
+            "  B  ",
             "     "
           ],
           [
-            "  A  ",
-            "  B  ",
-            "AB0BA",
-            "  B  ",
-            "  A  "
+            "  I  ",
+            "  M  ",
+            "GK0LH",
+            "  J  ",
+            "  F  "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dicroidium_stem",
-          "A": "lepidodendron:dicroidium_leaves_top",
-          "B": "lepidodendron:dicroidium_leaves_worldgen",
-          "C": "lepidodendron:dicroidium_stem",
-          "D": "lepidodendron:dicroidium_leaves_small_worldgen"
+          "0": "lepidodendron:dicroidium_stem[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dicroidium_stem[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dicroidium_leaves_small_worldgen[check_decay=true,decayable=true,facing=east]",
+          "C": "lepidodendron:dicroidium_leaves_small_worldgen[check_decay=true,decayable=true,facing=north]",
+          "D": "lepidodendron:dicroidium_leaves_small_worldgen[check_decay=true,decayable=true,facing=south]",
+          "E": "lepidodendron:dicroidium_leaves_small_worldgen[check_decay=true,decayable=true,facing=west]",
+          "F": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=east]",
+          "G": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=north]",
+          "H": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=south]",
+          "I": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=west]",
+          "J": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "K": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "L": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "M": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
+          "N": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=up]",
+          "O": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=up]"
         }
       }
     },

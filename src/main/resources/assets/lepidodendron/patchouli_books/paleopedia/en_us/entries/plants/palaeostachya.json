@@ -13,12 +13,15 @@
     },
     {
       "type": "multiblock",
-      "name": "Palaeostachya, shorter form",
+      "name": "Palaeostachya",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "T"
+            "C"
+          ],
+          [
+            "A"
           ],
           [
             "B"
@@ -28,36 +31,10 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:palaeostachya_stem",
-          "B": "lepidodendron:palaeostachya_bottom",
-          "T": "lepidodendron:palaeostachya_top"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Palaeostachya, taller form",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "T"
-          ],
-          [
-            "B"
-          ],
-          [
-            "S"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "lepidodendron:palaeostachya_stem",
-          "S": "lepidodendron:palaeostachya_stem",
-          "B": "lepidodendron:palaeostachya_bottom",
-          "T": "lepidodendron:palaeostachya_top"
+          "0": "lepidodendron:palaeostachya_stem[check_decay=false,decayable=false]",
+          "A": "lepidodendron:palaeostachya_bottom[check_decay=false,decayable=false]",
+          "B": "lepidodendron:palaeostachya_stem[check_decay=false,decayable=false]",
+          "C": "lepidodendron:palaeostachya_top[check_decay=false,decayable=false]"
         }
       }
     },

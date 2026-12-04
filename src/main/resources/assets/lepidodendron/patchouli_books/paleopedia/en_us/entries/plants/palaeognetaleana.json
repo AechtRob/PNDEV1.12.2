@@ -1,0 +1,35 @@
+{
+  "name": "Palaeognetaleana",
+  "read_by_default": true,
+  "icon": "lepidodendron:palaeognetaleana",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_palaeognetaleana",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_palaeognetaleana",
+      "title": "Palaeognetaleana",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Palaeognetaleana",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:palaeognetaleana[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_palaeognetaleana",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

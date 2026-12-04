@@ -1,5 +1,5 @@
 {
-  "name": "Equisetites",
+  "name": "Equisetites, Shrubby",
   "read_by_default": true,
   "icon": "lepidodendron:equisetites_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_equisetites",
-      "title": "Equisetites",
+      "title": "Shrubby Equisetites",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Equisetites",
+      "name": "Shrubby Equisetites",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -27,63 +27,63 @@
           [
             "     ",
             "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "  B  ",
-            "  A  ",
-            "BAAAB",
-            "  A  ",
-            "  B  "
-          ],
-          [
-            "     ",
-            "     ",
             "  A  ",
             "     ",
             "     "
           ],
           [
             "     ",
+            "  C  ",
+            " CAC ",
+            "  C  ",
+            "     "
+          ],
+          [
             "     ",
+            " CA  ",
+            " AAA ",
             "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            " DB  ",
+            " BAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  C  ",
+            "  B  ",
+            "CBABC",
+            "  B  ",
+            "  C  "
+          ],
+          [
+            "  D  ",
+            "  K  ",
+            "FIBJG",
+            "  H  ",
+            "  E  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
             "     ",
             "     "
           ],
           [
             "     ",
             "     ",
-            "  A  ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
             "     ",
             "     "
           ],
@@ -96,10 +96,18 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:equisetites_stem",
-          "A": "lepidodendron:equisetites_stem",
-          "B": "lepidodendron:equisetites_shoot_worldgen",
-          "C": "lepidodendron:equisetites_strobilus"
+          "0": "lepidodendron:equisetites_stem[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:equisetites_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "B": "lepidodendron:equisetites_stem[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "C": "lepidodendron:equisetites_strobilus[facing=up]",
+          "D": "lepidodendron:equisetites_shoot_worldgen[check_decay=true,decayable=true,facing=west]",
+          "E": "lepidodendron:equisetites_shoot_worldgen[check_decay=true,decayable=true,facing=east]",
+          "F": "lepidodendron:equisetites_shoot_worldgen[check_decay=true,decayable=true,facing=north]",
+          "G": "lepidodendron:equisetites_shoot_worldgen[check_decay=true,decayable=true,facing=south]",
+          "H": "lepidodendron:equisetites_stem[down=false,east=false,facing=east,north=false,south=false,up=false,west=false]",
+          "I": "lepidodendron:equisetites_stem[down=false,east=false,facing=north,north=false,south=false,up=false,west=false]",
+          "J": "lepidodendron:equisetites_stem[down=false,east=false,facing=south,north=false,south=false,up=false,west=false]",
+          "K": "lepidodendron:equisetites_stem[down=false,east=false,facing=west,north=false,south=false,up=false,west=false]"
         }
       }
     },

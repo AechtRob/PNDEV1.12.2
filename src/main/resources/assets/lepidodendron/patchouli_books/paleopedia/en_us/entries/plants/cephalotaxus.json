@@ -18,49 +18,56 @@
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " A ",
-            "   "
+            "    ",
+            "  A ",
+            "    "
           ],
           [
-            " A ",
-            "AAA",
-            " A "
+            "  A ",
+            " ABA",
+            "  A "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            " A  ",
+            "ACB ",
+            "    "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "  A ",
+            " ABA",
+            "  A "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "  A ",
+            " ABA",
+            "  A "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "    ",
+            "  B ",
+            "    "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "    ",
+            "  B ",
+            "    "
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "    ",
+            "  B ",
+            "    "
+          ],
+          [
+            "    ",
+            "  0 ",
+            "    "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:cephalotaxus_log",
-          "A": "lepidodendron:cephalotaxus_log"
+          "0": "lepidodendron:cephalotaxus_log[facing=north]",
+          "A": "lepidodendron:cephalotaxus_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cephalotaxus_log[facing=north]",
+          "C": "lepidodendron:cephalotaxus_log[facing=west]"
         }
       }
     },

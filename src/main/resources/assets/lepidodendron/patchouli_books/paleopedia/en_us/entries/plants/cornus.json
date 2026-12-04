@@ -1,5 +1,5 @@
 {
-  "name": "Cornus",
+  "name": "Dogwood, Flowering",
   "read_by_default": true,
   "icon": "lepidodendron:cornus_sapling",
   "category": "lepidodendron:plants",
@@ -7,60 +7,108 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_cornusmas",
-      "title": "Cornus",
+      "title": "Flowering Dogwood",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Neogene (Pliocene?) - Pleistocene [- present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Cornus",
+      "name": "Flowering Dogwood",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " A ",
-            "   "
+            "         ",
+            "    A    ",
+            "    A    ",
+            "     AA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
           ],
           [
-            " A ",
-            "AAA",
-            " A "
+            "   DA    ",
+            "  GAAAD  ",
+            "   CIAAE ",
+            "  AAFHAAE",
+            "   AIAAE ",
+            "   AAAC  ",
+            "   GAC   ",
+            "    C    "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "    B    ",
+            "  DB     ",
+            " DAA  B  ",
+            "GAAHF  B ",
+            " CAAA B  ",
+            "     B   ",
+            "    B    ",
+            "         "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "         ",
+            "         ",
+            "  B A    ",
+            "   AFA   ",
+            "   AAAE  ",
+            "   GAE   ",
+            "         ",
+            "         "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "    D    ",
+            "   DAD   ",
+            "  DAAA   ",
+            " GAAFAAE ",
+            "  CAEAC  ",
+            "   C     ",
+            "         ",
+            "         "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "         ",
+            "    B    ",
+            "   B B   ",
+            "    F B  ",
+            "   B B   ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "         ",
+            "         ",
+            "         ",
+            "    F    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:hironoia_log",
-          "A": "lepidodendron:hironoia_log"
+          "0": "lepidodendron:hironoia_log[facing=north]",
+          "A": "lepidodendron:cornus_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cornus_flower[facing=down]",
+          "C": "lepidodendron:cornus_flower[facing=east]",
+          "D": "lepidodendron:cornus_flower[facing=west]",
+          "E": "lepidodendron:cornus_flower[facing=south]",
+          "F": "lepidodendron:hironoia_log[facing=north]",
+          "G": "lepidodendron:cornus_flower[facing=north]",
+          "H": "lepidodendron:hironoia_log[facing=east]",
+          "I": "lepidodendron:hironoia_log[facing=up]"
         }
       }
     },

@@ -1,0 +1,35 @@
+{
+  "name": "Callistophytales",
+  "read_by_default": true,
+  "icon": "lepidodendron:callistophytales",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_callistophytales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_callistophytales",
+      "title": "Callistophytales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Callistophytales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:callistophytales[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_callistophytales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

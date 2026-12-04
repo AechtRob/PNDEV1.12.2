@@ -1,0 +1,39 @@
+{
+  "name": "Horsetail, Jurassic",
+  "read_by_default": true,
+  "icon": "lepidodendron:jurassic_horsetail",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_jurassic_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_jurassic_horsetail",
+      "title": "Jurassic Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Jurassic Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:jurassic_horsetail[age=0]",
+          "A": "lepidodendron:jurassic_horsetail_shoot[age=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_jurassic_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

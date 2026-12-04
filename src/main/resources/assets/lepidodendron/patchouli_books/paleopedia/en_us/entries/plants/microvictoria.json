@@ -1,0 +1,54 @@
+{
+  "name": "Microvictoria",
+  "read_by_default": true,
+  "icon": "lepidodendron:microvictoria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_microvictoria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_microvictoria",
+      "title": "Microvictoria waterlily",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Microvictoria waterlily",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " A ",
+            "A A",
+            " A "
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " B ",
+            "B B",
+            " B "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:microvictoria[level=0]",
+          "A": "lepidodendron:microvictoria_leaves",
+          "B": "lepidodendron:microvictoria_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_microvictoria",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

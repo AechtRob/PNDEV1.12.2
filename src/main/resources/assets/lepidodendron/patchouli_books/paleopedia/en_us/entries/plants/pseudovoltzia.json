@@ -1,0 +1,51 @@
+{
+  "name": "Pseudovoltzia",
+  "read_by_default": true,
+  "icon": "lepidodendron:pseudovoltzia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pseudovoltzia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pseudovoltzia",
+      "title": "Pseudovoltzia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pseudovoltzia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "D"
+          ],
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pseudovoltzia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:pseudovoltzia2[check_decay=false,decayable=false]",
+          "B": "lepidodendron:pseudovoltzia3[check_decay=false,decayable=false]",
+          "C": "lepidodendron:pseudovoltzia4[check_decay=false,decayable=false]",
+          "D": "lepidodendron:pseudovoltzia5[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pseudovoltzia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

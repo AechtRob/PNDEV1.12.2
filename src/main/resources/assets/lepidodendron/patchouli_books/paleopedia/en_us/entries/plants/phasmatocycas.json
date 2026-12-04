@@ -18,6 +18,21 @@
       "multiblock": {
         "pattern": [
           [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
             "A"
           ],
           [
@@ -28,8 +43,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:phasmatocycas_log",
-          "A": "lepidodendron:phasmatocycas_log"
+          "0": "lepidodendron:phasmatocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:phasmatocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:phasmatocycas_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

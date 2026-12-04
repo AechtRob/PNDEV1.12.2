@@ -1,0 +1,43 @@
+{
+  "name": "Baikalophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:baikalophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_baikalophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_baikalophyllum",
+      "title": "Baikalophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Baikalophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:baikalophyllum[check_decay=false,decayable=false]",
+          "A": "lepidodendron:baikalophyllum_centre[check_decay=false,decayable=false]",
+          "B": "lepidodendron:baikalophyllum_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_baikalophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

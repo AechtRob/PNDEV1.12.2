@@ -1,0 +1,35 @@
+{
+  "name": "Sanmiguelia",
+  "read_by_default": true,
+  "icon": "lepidodendron:sanmiguelia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sanmiguelia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sanmiguelia",
+      "title": "Sanmiguelia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Sanmiguelia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sanmiguelia[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sanmiguelia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

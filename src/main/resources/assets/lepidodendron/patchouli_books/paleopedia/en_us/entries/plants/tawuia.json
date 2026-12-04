@@ -1,40 +1,44 @@
 {
-	"name": "Tawuia",
-	"read_by_default": true,
-	"icon": "lepidodendron:tawuia",
-	"category": "lepidodendron:plants",
-	"turnin": "lepidodendron:pf_adv_book_tawuia",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_tawuia",
-			"title": "Tawuia",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Paleoproterozoic (Statherian) - Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "multiblock",
-			"name": "T. dalensis",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tawuia",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_tawuia",
-			"type": "text",
-			"text": "Tawuia hails from the late Paleoproterozoic right into the lowermost Cambrian, with fossils being found in formations across the globe. They are small, sausage-shaped forms, growing up to 2.5 cm in height. They are most commonly found as organic compressions on a rock surface, and its true affinity has been difficult to place since its discovery. Some researchers suggest it to be simple microbial structures, like Stromatolites, whilst others suggest them to be"
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_tawuia",
-			"type": "text",
-			"text": "similar to modern slime molds. These two ideas were upheld for many decades by their respective parties, but recent evidence shows that Tawuia may instead be a macroalgae, and one that may also be coenocytic, which is where a single celled organism contains multiple nuclei, and multiple nuclei within in a single cell of a multicellular organism."
-		}
-	]
+  "name": "Tawuia",
+  "read_by_default": true,
+  "icon": "lepidodendron:tawuia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tawuia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tawuia",
+      "title": "Tawuia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Paleoproterozoic (Statherian) - Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "multiblock",
+      "name": "Tawuia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "1": "lepidodendron:tawuia",
+          "0": "minecraft:air"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tawuia",
+      "type": "text",
+      "text": "Tawuia hails from the late Paleoproterozoic right into the lowermost Cambrian, with fossils being found in formations across the globe. They are small, sausage-shaped forms, growing up to 2.5 cm in height. They are most commonly found as organic compressions on a rock surface, and its true affinity has been difficult to place since its discovery. Some researchers suggest it to be simple microbial structures, like Stromatolites, whilst others suggest them to be"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tawuia",
+      "type": "text",
+      "text": "similar to modern slime molds. These two ideas were upheld for many decades by their respective parties, but recent evidence shows that Tawuia may instead be a macroalgae, and one that may also be coenocytic, which is where a single celled organism contains multiple nuclei, and multiple nuclei within in a single cell of a multicellular organism."
+    }
+  ]
 }

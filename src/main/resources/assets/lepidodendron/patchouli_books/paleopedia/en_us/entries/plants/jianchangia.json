@@ -1,0 +1,35 @@
+{
+  "name": "Jianchangia",
+  "read_by_default": true,
+  "icon": "lepidodendron:jianchangia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_jianchangia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_jianchangia",
+      "title": "Jianchangia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Jianchangia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:jianchangia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_jianchangia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

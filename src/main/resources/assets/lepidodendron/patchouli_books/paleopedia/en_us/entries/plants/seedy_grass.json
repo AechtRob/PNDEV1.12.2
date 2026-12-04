@@ -1,0 +1,40 @@
+{
+  "name": "Grass, Seedy",
+  "read_by_default": true,
+  "icon": "lepidodendron:seedy_grass_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_seedy_grass",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_seedy_grass",
+      "title": "Seedy Grass",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "multiblock",
+      "name": "Seedy Grass",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:seedy_grass_water"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_seedy_grass",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

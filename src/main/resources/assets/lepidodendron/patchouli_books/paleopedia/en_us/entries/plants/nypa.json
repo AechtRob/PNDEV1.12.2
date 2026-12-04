@@ -1,5 +1,5 @@
 {
-  "name": "Nypa",
+  "name": "Palm, Nypa",
   "read_by_default": true,
   "icon": "lepidodendron:nypa_sapling",
   "category": "lepidodendron:plants",
@@ -18,48 +18,83 @@
       "multiblock": {
         "pattern": [
           [
-            "MNM",
-            "NON",
-            "MNM"
+            "jfi",
+            "dbe",
+            "hcg"
           ],
           [
-            "JKJ",
-            "KLK",
-            "JKJ"
+            "aWZ",
+            "USV",
+            "YTX"
           ],
           [
-            "GHG",
-            "HIH",
-            "GHG"
+            "RNQ",
+            "LJM",
+            "PKO"
           ],
           [
-            "DED",
-            "EFE",
-            "DED"
+            "IEH",
+            "CAD",
+            "GBF"
           ],
           [
-            "ABA",
-            "B0B",
-            "ABA"
+            "rnq",
+            "lsm",
+            "pko"
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:nypa_shoot_worldgen",
-          "A": "lepidodendron:nypa_shoot_side_corner",
-          "B": "lepidodendron:nypa_shoot_side",
-          "C": "lepidodendron:nypa_shoot_worldgen",
-          "D": "lepidodendron:nypa_shoot_02_side_corner",
-          "E": "lepidodendron:nypa_shoot_02_side",
-          "F": "lepidodendron:nypa_shoot_02",
-          "G": "lepidodendron:nypa_shoot_03_side_corner",
-          "H": "lepidodendron:nypa_shoot_03_side",
-          "I": "lepidodendron:nypa_shoot_03",
-          "J": "lepidodendron:nypa_shoot_04_side_corner",
-          "K": "lepidodendron:nypa_shoot_04_side",
-          "L": "lepidodendron:nypa_shoot_04",
-          "M": "lepidodendron:nypa_shoot_05_side_corner",
-          "N": "lepidodendron:nypa_shoot_05_side",
-          "O": "lepidodendron:nypa_shoot_05"
+          "0": "lepidodendron:nypa_log[facing=south,roots_east=false,roots_north=false,roots_south=false,roots_west=false]",
+          "A": "lepidodendron:nypa_shoot_02[check_decay=true,decayable=true,var=false]",
+          "B": "lepidodendron:nypa_shoot_02_side[facing=east,var=false]",
+          "C": "lepidodendron:nypa_shoot_02_side[facing=north,var=false]",
+          "D": "lepidodendron:nypa_shoot_02_side[facing=south,var=false]",
+          "E": "lepidodendron:nypa_shoot_02_side[facing=west,var=false]",
+          "F": "lepidodendron:nypa_shoot_02_side_corner[facing=east,var=false]",
+          "G": "lepidodendron:nypa_shoot_02_side_corner[facing=north,var=false]",
+          "H": "lepidodendron:nypa_shoot_02_side_corner[facing=south,var=false]",
+          "I": "lepidodendron:nypa_shoot_02_side_corner[facing=west,var=false]",
+          "J": "lepidodendron:nypa_shoot_03[check_decay=true,decayable=true,var=false]",
+          "K": "lepidodendron:nypa_shoot_03_side[facing=east,var=false]",
+          "L": "lepidodendron:nypa_shoot_03_side[facing=north,var=false]",
+          "M": "lepidodendron:nypa_shoot_03_side[facing=south,var=false]",
+          "N": "lepidodendron:nypa_shoot_03_side[facing=west,var=false]",
+          "O": "lepidodendron:nypa_shoot_03_side_corner[facing=east,var=false]",
+          "P": "lepidodendron:nypa_shoot_03_side_corner[facing=north,var=false]",
+          "Q": "lepidodendron:nypa_shoot_03_side_corner[facing=south,var=false]",
+          "R": "lepidodendron:nypa_shoot_03_side_corner[facing=west,var=false]",
+          "S": "lepidodendron:nypa_shoot_04[check_decay=true,decayable=true,var=false]",
+          "T": "lepidodendron:nypa_shoot_04_side[facing=east,var=false]",
+          "U": "lepidodendron:nypa_shoot_04_side[facing=north,var=false]",
+          "V": "lepidodendron:nypa_shoot_04_side[facing=south,var=false]",
+          "W": "lepidodendron:nypa_shoot_04_side[facing=west,var=false]",
+          "X": "lepidodendron:nypa_shoot_04_side_corner[facing=east,var=false]",
+          "Y": "lepidodendron:nypa_shoot_04_side_corner[facing=north,var=false]",
+          "Z": "lepidodendron:nypa_shoot_04_side_corner[facing=south,var=false]",
+          "a": "lepidodendron:nypa_shoot_04_side_corner[facing=west,var=false]",
+          "b": "lepidodendron:nypa_shoot_05[check_decay=true,decayable=true,var=false]",
+          "c": "lepidodendron:nypa_shoot_05_side[facing=east,var=false]",
+          "d": "lepidodendron:nypa_shoot_05_side[facing=north,var=false]",
+          "e": "lepidodendron:nypa_shoot_05_side[facing=south,var=false]",
+          "f": "lepidodendron:nypa_shoot_05_side[facing=west,var=false]",
+          "g": "lepidodendron:nypa_shoot_05_side_corner[facing=east,var=false]",
+          "h": "lepidodendron:nypa_shoot_05_side_corner[facing=north,var=false]",
+          "i": "lepidodendron:nypa_shoot_05_side_corner[facing=south,var=false]",
+          "j": "lepidodendron:nypa_shoot_05_side_corner[facing=west,var=false]",
+          "k": "lepidodendron:nypa_shoot_side[facing=east,var=false]",
+          "l": "lepidodendron:nypa_shoot_side[facing=north,var=false]",
+          "m": "lepidodendron:nypa_shoot_side[facing=south,var=false]",
+          "n": "lepidodendron:nypa_shoot_side[facing=west,var=false]",
+          "o": "lepidodendron:nypa_shoot_side_corner[facing=east,var=false]",
+          "p": "lepidodendron:nypa_shoot_side_corner[facing=north,var=false]",
+          "q": "lepidodendron:nypa_shoot_side_corner[facing=south,var=false]",
+          "r": "lepidodendron:nypa_shoot_side_corner[facing=west,var=false]",
+          "s": "lepidodendron:nypa_shoot_worldgen[check_decay=true,decayable=true,var=false]"
         }
       }
     },

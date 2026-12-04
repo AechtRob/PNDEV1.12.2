@@ -1,0 +1,35 @@
+{
+  "name": "Crossotheca",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenopteris",
+      "title": "Crossotheca",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Devonian (?) - Carboniferous - Permian - Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Crossotheca",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sphenopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Hemp",
+  "read_by_default": true,
+  "icon": "lepidodendron:hemp",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hemp",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hemp",
+      "title": "Hemp",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Hemp",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hemp[age=0]",
+          "A": "lepidodendron:hemp_top[age=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hemp",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

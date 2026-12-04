@@ -1,0 +1,43 @@
+{
+  "name": "Baiera",
+  "read_by_default": true,
+  "icon": "lepidodendron:baiera",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_baiera",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_baiera",
+      "title": "Baiera",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Baiera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:baiera[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:baiera_centre[check_decay=false,decayable=false,var=true]",
+          "B": "lepidodendron:baiera_top[check_decay=false,decayable=false,var=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_baiera",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

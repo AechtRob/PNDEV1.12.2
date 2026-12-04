@@ -1,5 +1,5 @@
 {
-  "name": "Gigantopterid Climbing",
+  "name": "Gigantopterid, Climbing",
   "read_by_default": true,
   "icon": "lepidodendron:gigantopterid_climbing_sapling",
   "category": "lepidodendron:plants",
@@ -7,65 +7,107 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_gigantopterid_climbing",
-      "title": "Gigantopterid Climbing",
+      "title": "Climbing Gigantopterid",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Gigantopterid Climbing",
+      "name": "Climbing Gigantopterid",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "       AB",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            " E "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "      AB ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            " C "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "     AB  ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            "EA ",
+            " C "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    0B   ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            " E ",
+            "DAE",
+            " C "
+          ],
+          [
+            " F ",
+            "DAB",
+            " G "
+          ],
+          [
+            " F ",
+            "DAB",
+            "   "
+          ],
+          [
+            " F ",
+            "DAB",
+            "   "
+          ],
+          [
+            " F ",
+            "DAB",
+            "   "
+          ],
+          [
+            " L ",
+            "DAI",
+            " M "
+          ],
+          [
+            " E ",
+            "DAE",
+            " C "
+          ],
+          [
+            " F ",
+            "HAB",
+            " C "
+          ],
+          [
+            " F ",
+            " AB",
+            " C "
+          ],
+          [
+            " J ",
+            " AB",
+            " C "
+          ],
+          [
+            "   ",
+            " AB",
+            " K "
+          ],
+          [
+            "   ",
+            " A0",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:gigantopterid_climbing_stem_se",
-          "A": "lepidodendron:gigantopterid_climbing_stem_se",
-          "B": "lepidodendron:gigantopterid_climbing_stem_nw"
+          "0": "lepidodendron:gigantopterid_climbing_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:gigantopterid_climbing_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "C": "lepidodendron:gigantopterid_climbing_stem[east=true,facing=east,north=true,south=true,topshoot=false,west=true]",
+          "D": "lepidodendron:gigantopterid_climbing_stem[east=true,facing=north,north=true,south=true,topshoot=false,west=true]",
+          "E": "lepidodendron:gigantopterid_climbing_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "F": "lepidodendron:gigantopterid_climbing_stem[east=true,facing=west,north=true,south=true,topshoot=false,west=true]",
+          "G": "lepidodendron:gigantopterid_climbing_stem_ne[facing=east]",
+          "H": "lepidodendron:gigantopterid_climbing_stem_ne[facing=north]",
+          "I": "lepidodendron:gigantopterid_climbing_stem_ne[facing=south]",
+          "J": "lepidodendron:gigantopterid_climbing_stem_ne[facing=west]",
+          "K": "lepidodendron:gigantopterid_climbing_stem_nw[facing=east,joined=true]",
+          "L": "lepidodendron:gigantopterid_climbing_stem_nw[facing=west,joined=true]",
+          "M": "lepidodendron:gigantopterid_climbing_stem_sw[facing=east,joined=true]"
         }
       }
     },

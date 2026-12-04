@@ -1,0 +1,35 @@
+{
+  "name": "Seagrass",
+  "read_by_default": true,
+  "icon": "lepidodendron:sea_grass",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_seagrass",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_seagrass",
+      "title": "Seagrass",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Seeds$(br2)$(l)Growth:$() Planted up to 10 blocks under water on sand. Spreads to adjacent blocks"
+    },
+    {
+      "type": "multiblock",
+      "name": "Seagrass",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sea_grass[level=0,spreadable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_seagrass",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

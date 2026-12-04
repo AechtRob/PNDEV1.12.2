@@ -1,0 +1,35 @@
+{
+  "name": "Fen Orchid",
+  "read_by_default": true,
+  "icon": "lepidodendron:orchid_fen",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orchid_fen",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orchid_fen",
+      "title": "Fen Orchid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Pleistocene [- present]$(br2)$(l)Propagation:$() Flowers and collection envelope"
+    },
+    {
+      "type": "multiblock",
+      "name": "Fen Orchid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:orchid_fen[seeds=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orchid_fen",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

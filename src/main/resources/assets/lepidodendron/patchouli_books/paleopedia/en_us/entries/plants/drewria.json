@@ -1,0 +1,35 @@
+{
+  "name": "Drewria",
+  "read_by_default": true,
+  "icon": "lepidodendron:drewria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_drewria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_drewria",
+      "title": "Drewria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Drewria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:drewria"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_drewria",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

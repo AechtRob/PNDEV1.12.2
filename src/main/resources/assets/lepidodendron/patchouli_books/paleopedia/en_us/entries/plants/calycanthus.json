@@ -18,21 +18,68 @@
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "    B    ",
-            "  BBABB  ",
-            "  AAAAA  ",
-            " BAA0AAB ",
-            " AAAAAAA ",
-            "  AAAAA  ",
-            "  AAAAA  ",
-            "    A    "
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAAA ",
+            "  DAB  ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "  BBB  ",
+            " B AA  ",
+            "AAAAAA ",
+            "  AAA  ",
+            " BCB   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   E   ",
+            "   A   ",
+            " AAAAA ",
+            " ACAAC ",
+            "AAA0AAA",
+            " CAAAAC",
+            " AAAAA ",
+            "   A C ",
+            "   C   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:calycanthus_flower",
-          "A": "lepidodendron:calycanthus_flower",
-          "B": "lepidodendron:calycanthus_leaves"
+          "0": "lepidodendron:calycanthus_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:calycanthus_leaves[check_decay=false,decayable=false]",
+          "B": "lepidodendron:calycanthus_flower[facing=up]",
+          "C": "lepidodendron:calycanthus_flower[facing=east]",
+          "D": "lepidodendron:calycanthus_flower[facing=north]",
+          "E": "lepidodendron:calycanthus_flower[facing=west]"
         }
       }
     },

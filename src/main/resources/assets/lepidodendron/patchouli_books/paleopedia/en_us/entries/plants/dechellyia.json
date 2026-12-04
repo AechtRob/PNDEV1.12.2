@@ -1,0 +1,47 @@
+{
+  "name": "Dechellyia",
+  "read_by_default": true,
+  "icon": "lepidodendron:dechellyia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dechellyia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dechellyia",
+      "title": "Dechellyia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Dechellyia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dechellyia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:dechellyia2[check_decay=false,decayable=false]",
+          "B": "lepidodendron:dechellyia3[check_decay=false,decayable=false]",
+          "C": "lepidodendron:dechellyia4[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dechellyia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

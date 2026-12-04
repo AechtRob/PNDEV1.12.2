@@ -1,0 +1,35 @@
+{
+  "name": "Vitis",
+  "read_by_default": true,
+  "icon": "lepidodendron:vitis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_vitis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_vitis",
+      "title": "Vitis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
+    },
+    {
+      "type": "multiblock",
+      "name": "Vitis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:vitis[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_vitis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

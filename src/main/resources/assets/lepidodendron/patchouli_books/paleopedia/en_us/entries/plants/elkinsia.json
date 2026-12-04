@@ -1,0 +1,35 @@
+{
+  "name": "Elkinsia",
+  "read_by_default": true,
+  "icon": "lepidodendron:elkinsia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_elkinsia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_elkinsia",
+      "title": "Elkinsia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Elkinsia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:elkinsia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_elkinsia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

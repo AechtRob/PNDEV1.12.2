@@ -18,16 +18,15 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:ladinia_log",
-          "A": "lepidodendron:ladinia_log",
-          "B": "lepidodendron:ladinia_shoot_male_worldgen"
+          "0": "lepidodendron:ladinia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:ladinia_shoot_male_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

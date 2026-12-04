@@ -1,0 +1,153 @@
+{
+  "name": "Macrocystis Kelp",
+  "read_by_default": true,
+  "icon": "lepidodendron:macrocystis_kelp",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_kelp",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_kelp",
+      "title": "Macrocystis Kelp",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Macrocystis Kelp",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:macrocystis_kelp[age=0,level=0]",
+          "A": "lepidodendron:macrocystis_kelp[age=0,level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_kelp",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

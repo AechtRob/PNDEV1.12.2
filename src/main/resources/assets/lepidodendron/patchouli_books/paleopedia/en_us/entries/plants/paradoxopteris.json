@@ -19,11 +19,11 @@
         "pattern": [
           [
             " B ",
-            "BBB",
-            " B "
+            "DFE",
+            " C "
           ],
           [
-            "   ",
+            " B ",
             " A ",
             "   "
           ],
@@ -69,9 +69,13 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:paradoxopteris_log_water",
-          "A": "lepidodendron:paradoxopteris_log_water",
-          "B": "lepidodendron:paradoxopteris_leaves_worldgen"
+          "0": "lepidodendron:paradoxopteris_log[down=true,east=false,north=false,roots=true,roots_below=false,shoot=false,south=false,up=true,water=true,west=false]",
+          "A": "lepidodendron:paradoxopteris_log[down=false,east=false,north=false,roots=true,roots_below=true,shoot=false,south=false,up=false,water=true,west=false]",
+          "B": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
+          "C": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "D": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "E": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "F": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=up]"
         }
       }
     },

@@ -1,0 +1,43 @@
+{
+  "name": "Thucydia",
+  "read_by_default": true,
+  "icon": "lepidodendron:thucydia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_thucydia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_thucydia",
+      "title": "Thucydia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Thucydia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:thucydia[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:thucydia2[check_decay=false,decayable=false,var=true]",
+          "B": "lepidodendron:thucydia3[check_decay=false,decayable=false,var=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_thucydia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

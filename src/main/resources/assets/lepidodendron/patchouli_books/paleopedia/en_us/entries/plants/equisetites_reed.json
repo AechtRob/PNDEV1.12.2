@@ -1,0 +1,50 @@
+{
+  "name": "Equisetites, Reed-like",
+  "read_by_default": true,
+  "icon": "lepidodendron:equisetites_reed_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_equisetites_reed",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_equisetites_reed",
+      "title": "Reed-like Equisetites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Cretaceous$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+    },
+    {
+      "type": "multiblock",
+      "name": "Reed-like Equisetites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
+          ],
+          [
+            "C"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:equisetites_reed_stem[level=0]",
+          "A": "lepidodendron:equisetites_reed[age=0,water=true]",
+          "B": "lepidodendron:equisetites_reed_shoot[age=0]",
+          "C": "lepidodendron:equisetites_reed_stem[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_equisetites_reed",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -19,16 +19,23 @@
         "pattern": [
           [
             "     ",
+            "  B  ",
             "     ",
-            "  A  ",
             "     ",
             "     "
           ],
           [
             "     ",
             "  A  ",
+            "     ",
+            " BA  ",
+            "     "
+          ],
+          [
+            "  B  ",
+            " BA  ",
+            " ABAB",
             " AAA ",
-            "  A  ",
             "     "
           ],
           [
@@ -40,8 +47,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:jerseyanthus_leaves",
-          "A": "lepidodendron:jerseyanthus_leaves"
+          "0": "lepidodendron:jerseyanthus_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:jerseyanthus_leaves[check_decay=false,decayable=false]",
+          "B": "lepidodendron:jerseyanthus_flower[facing=up]"
         }
       }
     },

@@ -1,0 +1,35 @@
+{
+  "name": "Fern",
+  "read_by_default": true,
+  "icon": "minecraft:tallgrass:2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_fern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_fern",
+      "title": "Fern",
+      "type": "quest",
+      "text": "$(l)Propagation:$() Collect with shears. Bone meal grows a fern into a large fern."
+    },
+    {
+      "type": "multiblock",
+      "name": "Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:tallgrass[type=fern]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_fern",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

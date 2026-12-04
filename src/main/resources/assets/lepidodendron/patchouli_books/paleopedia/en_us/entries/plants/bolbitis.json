@@ -1,0 +1,35 @@
+{
+  "name": "Bolbitis",
+  "read_by_default": true,
+  "icon": "lepidodendron:bolbitis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bolbitis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bolbitis",
+      "title": "Bolbitis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted 2-3 blocks under water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Bolbitis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bolbitis[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bolbitis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

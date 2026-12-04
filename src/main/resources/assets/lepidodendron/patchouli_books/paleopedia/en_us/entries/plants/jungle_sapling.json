@@ -1,0 +1,125 @@
+{
+  "name": "Jungle Tree",
+  "read_by_default": true,
+  "icon": "minecraft:sapling:3",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_jungle",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_jungle",
+      "title": "Jungle Tree",
+      "type": "quest",
+      "text": "$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
+    },
+    {
+      "type": "multiblock",
+      "name": "Jungle Tree",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            " AA  ",
+            " ABA ",
+            "  AA ",
+            "     "
+          ],
+          [
+            "AAAA ",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            "AAAA "
+          ],
+          [
+            " AAAA",
+            "AAAAA",
+            "AABAA",
+            "AAAAA",
+            " AAAA"
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  B  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:log[axis=y,variant=jungle]",
+          "A": "minecraft:leaves[check_decay=false,decayable=true,variant=jungle]",
+          "B": "minecraft:log[axis=y,variant=jungle]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_jungle",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

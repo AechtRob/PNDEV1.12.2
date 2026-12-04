@@ -1,0 +1,39 @@
+{
+  "name": "Sphenopteris Seed-Plant",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenopteris_seed",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenopteris_seed",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenopteris_seed",
+      "title": "Sphenopteris Seed-Plant",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous [- Permian] - Triassic [- Jurassic] - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Sphenopteris Seed-Plant",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sphenopteris_seed[var=true]",
+          "A": "lepidodendron:sphenopteris_seed_top[var=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenopteris_seed",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

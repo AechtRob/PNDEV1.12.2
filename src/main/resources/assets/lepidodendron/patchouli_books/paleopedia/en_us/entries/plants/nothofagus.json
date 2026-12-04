@@ -18,15 +18,331 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     A    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
           ],
           [
-            "0"
+            "          ",
+            "          ",
+            "          ",
+            "     A    ",
+            "    ABA   ",
+            "     A    ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "    AAA   ",
+            "    AA A  ",
+            "    ABAA  ",
+            "   A A A  ",
+            "    AA    ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "     A    ",
+            "    AAA   ",
+            "   AACAA  ",
+            "   ADBDAA ",
+            "   AACAA  ",
+            "    AA    ",
+            "     A    ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "     A A  ",
+            "    ABAA  ",
+            "   AAA    ",
+            "    A A   ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     BAA  ",
+            "     A    ",
+            "     A    ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "    A     ",
+            "    AA    ",
+            "   AAA  A ",
+            "   AABAA  ",
+            "     AA A ",
+            "     A    ",
+            "    A     ",
+            "          "
+          ],
+          [
+            "     A    ",
+            "    AAA   ",
+            "   AACAA  ",
+            "  AAACAA  ",
+            "  ADDBDDAA",
+            "   AACAAA ",
+            "    ACAA  ",
+            "     AA   ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "     AA   ",
+            "   AAAA   ",
+            "  AAABAA  ",
+            "    AAAAA ",
+            "     AA   ",
+            "     A    ",
+            "          "
+          ],
+          [
+            "          ",
+            "    AAA   ",
+            "  AAAAA   ",
+            "  AAAA    ",
+            "  AAABAAA ",
+            "  AAAAAAA ",
+            "     AAA  ",
+            "     AAA  ",
+            "          "
+          ],
+          [
+            "     A    ",
+            "   AAAA   ",
+            "  AADBAA  ",
+            " AACAAAA A",
+            "  ABABABAA",
+            " AAAAAACA ",
+            "   AABDA  ",
+            "    AAAA  ",
+            "    AAA   "
+          ],
+          [
+            "    AAA   ",
+            "   AACA   ",
+            "  AAACA   ",
+            "  AAACAAA ",
+            "AADDDBDDDA",
+            "  AAACAAA ",
+            "    ACAA  ",
+            "    ACAA  ",
+            "    AA    "
+          ],
+          [
+            "          ",
+            "     AA   ",
+            "    AA    ",
+            "   A AA  A",
+            "  AAABAAA ",
+            "   AAAAAA ",
+            "    AAA   ",
+            "    AAA   ",
+            "    AA    "
+          ],
+          [
+            "          ",
+            "          ",
+            "     A    ",
+            "     A    ",
+            "  AA B AA ",
+            "     A    ",
+            "     A    ",
+            "     A    ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    AAA   ",
+            "    ABA   ",
+            "     AA   ",
+            "      A   ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "     AA   ",
+            "   AACAA  ",
+            "  AADBDA  ",
+            "    ACAA  ",
+            "     AA   ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "     AA   ",
+            "    ABA   ",
+            "   AAA    ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "     A    ",
+            "    AB    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     0    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:nothofagus_log",
-          "A": "lepidodendron:nothofagus_log"
+          "0": "lepidodendron:nothofagus_log[facing=north]",
+          "A": "lepidodendron:nothofagus_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:nothofagus_log[facing=north]",
+          "C": "lepidodendron:nothofagus_log[facing=up]",
+          "D": "lepidodendron:nothofagus_log[facing=west]"
         }
       }
     },

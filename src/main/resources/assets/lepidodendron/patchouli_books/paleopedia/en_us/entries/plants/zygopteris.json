@@ -39,16 +39,13 @@
             "A"
           ],
           [
-            "A"
-          ],
-          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:zygopteris_log",
-          "A": "lepidodendron:zygopteris_log",
-          "B": "lepidodendron:zygopteris_shoot_worldgen"
+          "0": "lepidodendron:zygopteris_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:zygopteris_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:zygopteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

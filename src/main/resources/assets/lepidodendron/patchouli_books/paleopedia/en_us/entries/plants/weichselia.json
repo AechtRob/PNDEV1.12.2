@@ -1,0 +1,49 @@
+{
+  "name": "Weichselia",
+  "read_by_default": true,
+  "icon": "lepidodendron:pachypteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_weichselia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_weichselia",
+      "title": "Weichselia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted under water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Weichselia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            " "
+          ],
+          [
+            " "
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pachypteris[deep=true,level=0]",
+          "A": "lepidodendron:pachypteris_stem",
+          "B": "lepidodendron:pachypteris_top"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_weichselia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

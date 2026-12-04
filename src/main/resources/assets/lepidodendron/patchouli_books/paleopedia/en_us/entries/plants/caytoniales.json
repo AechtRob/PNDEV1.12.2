@@ -1,0 +1,39 @@
+{
+  "name": "Red-Seeded Caytoniales",
+  "read_by_default": true,
+  "icon": "lepidodendron:caytoniales",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_caytoniales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_caytoniales",
+      "title": "Red-Seeded Caytoniales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Red-Seeded Caytoniales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:caytoniales[check_decay=false,decayable=false]",
+          "A": "lepidodendron:caytoniales_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_caytoniales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

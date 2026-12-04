@@ -1,5 +1,5 @@
 {
-  "name": "Dicroidium H",
+  "name": "Dicroidium hughesii",
   "read_by_default": true,
   "icon": "lepidodendron:dicroidium_h_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_dicroidium_h",
-      "title": "Dicroidium H",
+      "title": "Dicroidium hughesii",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Dicroidium H",
+      "name": "Dicroidium hughesii",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -43,9 +43,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dicroidium_h_log",
-          "A": "lepidodendron:dicroidium_h_log",
-          "B": "lepidodendron:dicroidium_h_shoot_worldgen"
+          "0": "lepidodendron:dicroidium_h_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dicroidium_h_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dicroidium_h_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

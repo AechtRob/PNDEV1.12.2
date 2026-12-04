@@ -1,0 +1,35 @@
+{
+  "name": "Skaaripteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:skaaripteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_skaaripteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_skaaripteris",
+      "title": "Skaaripteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Skaaripteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:skaaripteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_skaaripteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -18,34 +18,42 @@
       "multiblock": {
         "pattern": [
           [
-            " A ",
-            " A ",
-            " A "
+            "     ",
+            " AAA ",
+            "     "
           ],
           [
-            " A ",
-            " A ",
-            " A "
+            " AAA ",
+            "ABABA",
+            " AAC "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            " ACA ",
+            "ADBDC",
+            " AAA "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "     ",
+            "  B  ",
+            "     "
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "     ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  0  ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:czekanowskia_log",
-          "A": "lepidodendron:czekanowskia_log"
+          "0": "lepidodendron:czekanowskia_log[facing=north]",
+          "A": "lepidodendron:desmiophyllum_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:czekanowskia_log[facing=north]",
+          "C": "lepidodendron:desmiophyllum_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "D": "lepidodendron:czekanowskia_log[facing=east]"
         }
       }
     },

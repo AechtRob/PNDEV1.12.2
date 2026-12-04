@@ -1,0 +1,35 @@
+{
+  "name": "Mosacaulis",
+  "read_by_default": true,
+  "icon": "lepidodendron:mosacaulis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_mosacaulis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_mosacaulis",
+      "title": "Mosacaulis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted up to 10 blocks under water on sand"
+    },
+    {
+      "type": "multiblock",
+      "name": "Mosacaulis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:mosacaulis[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_mosacaulis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

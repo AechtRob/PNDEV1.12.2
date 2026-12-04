@@ -1,5 +1,5 @@
 {
-  "name": "Bristlecone",
+  "name": "Pine, Stunted",
   "read_by_default": true,
   "icon": "lepidodendron:bristlecone_sapling",
   "category": "lepidodendron:plants",
@@ -7,63 +7,113 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_bristlecone",
-      "title": "Bristlecone",
+      "title": "Stunted Pine",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Bristlecone",
+      "name": "Stunted Pine",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            "  B   ",
+            "      ",
+            "      "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "      ",
+            "  B   ",
+            "      ",
+            "      ",
+            "  B   ",
+            " BAB  ",
+            "  B   ",
+            "      "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            " BB   ",
+            "   B  ",
+            "  BB  ",
+            "      ",
+            "      ",
+            "  A   ",
+            "      ",
+            "      "
           ],
           [
-            "  B  ",
-            "  A  ",
-            "BAAAB",
-            "  A  ",
-            "  B  "
+            "  CB  ",
+            "BDCD  ",
+            "  CB  ",
+            "  C   ",
+            "  C   ",
+            "  A   ",
+            "      ",
+            "      "
           ],
           [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
+            "  BB  ",
+            " BBB  ",
+            " B    ",
+            "      ",
+            "  A   ",
+            "BDADB ",
+            "  C   ",
+            "  B   "
           ],
           [
-            "     ",
-            "     ",
-            "  0  ",
-            "     ",
-            "     "
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            "  A   ",
+            " AAA  ",
+            "  A   ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            "  A   ",
+            " AAA  ",
+            "  A   ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            "  A   ",
+            " AAA  ",
+            " BA   ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            " BA   ",
+            " AAA  ",
+            "AA0AAB",
+            " AAA  ",
+            "  A   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:bristlecone_log",
-          "A": "lepidodendron:bristlecone_log",
-          "B": "lepidodendron:bristlecone_leaves"
+          "0": "lepidodendron:bristlecone_log[facing=north]",
+          "A": "lepidodendron:bristlecone_log[facing=north]",
+          "B": "lepidodendron:bristlecone_leaves[check_decay=true,decayable=true]",
+          "C": "lepidodendron:bristlecone_log[facing=up]",
+          "D": "lepidodendron:bristlecone_log[facing=west]"
         }
       }
     },

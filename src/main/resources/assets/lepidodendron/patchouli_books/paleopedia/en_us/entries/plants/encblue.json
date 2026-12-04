@@ -1,5 +1,5 @@
 {
-  "name": "Encblue",
+  "name": "Cycad, Blue",
   "read_by_default": true,
   "icon": "lepidodendron:encblue_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_encblue",
-      "title": "Encblue",
+      "title": "Blue Cycad",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Early Cretaceous (?) - Late Cretaceous (?) - Paleogene (?) - ] Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Encblue",
+      "name": "Blue Cycad",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -24,13 +24,16 @@
             "A"
           ],
           [
+            "A"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:encblue_log",
-          "A": "lepidodendron:encblue_log",
-          "B": "lepidodendron:encblue_shoot_worldgen"
+          "0": "lepidodendron:encblue_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:encblue_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:encblue_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

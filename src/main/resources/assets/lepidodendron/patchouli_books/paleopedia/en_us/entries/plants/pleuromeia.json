@@ -18,23 +18,23 @@
       "multiblock": {
         "pattern": [
           [
-            "C"
+            "A"
           ],
           [
             "B"
           ],
           [
-            "A"
+            "C"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:pleuromeia_stem",
-          "A": "lepidodendron:pleuromeia_stem",
-          "B": "lepidodendron:pleuromeia_shoot_worldgen",
-          "C": "lepidodendron:pleuromeia_shoot_top_flower"
+          "0": "lepidodendron:pleuromeia_stem[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:pleuromeia_shoot_top_flower[check_decay=false,decayable=false]",
+          "B": "lepidodendron:pleuromeia_shoot_worldgen[check_decay=true,decayable=true]",
+          "C": "lepidodendron:pleuromeia_stem[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]"
         }
       }
     },

@@ -18,31 +18,49 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "   ",
+            " E ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            "DAB",
+            "   "
           ],
           [
-            "A"
+            " F ",
+            "DAB",
+            " C "
           ],
           [
-            "A"
+            "   ",
+            " AB",
+            " C "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "0"
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:tempskya_log",
-          "A": "lepidodendron:tempskya_log",
-          "B": "lepidodendron:tempskya_leaves_worldgen"
+          "0": "lepidodendron:tempskya_log[facing=north]",
+          "A": "lepidodendron:tempskya_log[facing=north]",
+          "B": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "C": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "D": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "E": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "F": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
       }
     },

@@ -1,0 +1,39 @@
+{
+  "name": "Todea",
+  "read_by_default": true,
+  "icon": "lepidodendron:todea",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_todea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_todea",
+      "title": "Todea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Todea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:todea[check_decay=false,decayable=false]",
+          "A": "lepidodendron:todea_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_todea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

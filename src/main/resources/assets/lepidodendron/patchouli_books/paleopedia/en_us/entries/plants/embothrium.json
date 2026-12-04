@@ -18,138 +18,145 @@
       "multiblock": {
         "pattern": [
           [
-            "       ",
-            "       ",
-            "   A   ",
-            "  A0A  ",
-            "   A   ",
-            "       ",
-            "       "
+            "         ",
+            "         ",
+            "    F    ",
+            "   FF    ",
+            "    F    ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AAAAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "         ",
+            "   FF    ",
+            "   FADF  ",
+            "  EAADF  ",
+            "   BA    ",
+            "    BF   ",
+            "         ",
+            "         "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AAAAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "   CC    ",
+            "  EAAAD  ",
+            " EAAAAAD ",
+            "  AAAAAD ",
+            "  AAAAAD ",
+            "   AAA   ",
+            "     B   ",
+            "         "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AABAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "   CCC   ",
+            "  CAAA   ",
+            "  AAAAA  ",
+            "  AAAAAD ",
+            " EAAAAAD ",
+            "  BAAABF ",
+            "   B FF  ",
+            "         "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AABAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "   C C   ",
+            "  FAAAD  ",
+            " EAAAAAC ",
+            " EAAAAAA ",
+            "  BAAAAA ",
+            "  FAAAAA ",
+            "   BAAAB ",
+            "     BB  "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AABAA ",
-            " AAAAA ",
-            " AAAAA ",
-            "  AAA  "
+            "  CC     ",
+            " EAADCC  ",
+            "EAAAAAA  ",
+            "EAAAAAAAD",
+            " FAAAAAA ",
+            "  AAABAA ",
+            "  B AAAD ",
+            "     BB  "
           ],
           [
-            "       ",
-            " AAA   ",
-            "AAAAA  ",
-            "AAABAA ",
-            "AAAAAA ",
-            " AAAAA ",
-            "  AAA  "
+            "  CCC    ",
+            " CAAAD   ",
+            "EAAAAAD  ",
+            "EADAAAA  ",
+            "EAAAAAA  ",
+            " BAAAAA  ",
+            "   BAAB  ",
+            "    B    "
           ],
           [
-            "       ",
-            " AAAA  ",
-            "AAAAAA ",
-            "AAABAA ",
-            "AAACAA ",
-            " AAAA  ",
-            "       "
+            "   C C   ",
+            "   AAAD  ",
+            " EAAAAF  ",
+            " EAAAAAD ",
+            " EAAAAAD ",
+            " EAAAAAD ",
+            "  BAAAB  ",
+            "   B B   "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " ADBAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "    CC   ",
+            "  EAAAC  ",
+            "  EAAAA  ",
+            "  CAAAA  ",
+            " EAAAAAD ",
+            "  BAAAB  ",
+            "   BBB   ",
+            "         "
           ],
           [
-            "       ",
-            "  AAA  ",
-            " AAAAA ",
-            " AABAA ",
-            " AAAAA ",
-            "  AAA  ",
-            "       "
+            "         ",
+            "         ",
+            "    AD   ",
+            "    GAD  ",
+            "   EA    ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "       ",
-            "       ",
-            "   A   ",
-            "  ABA  ",
-            "   A   ",
-            "       ",
-            "       "
+            "         ",
+            "         ",
+            "         ",
+            "    G    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "       ",
-            "       ",
-            "       ",
-            "   B   ",
-            "       ",
-            "       ",
-            "       "
+            "         ",
+            "         ",
+            "         ",
+            "    G    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ],
           [
-            "       ",
-            "       ",
-            "       ",
-            "   B   ",
-            "       ",
-            "       ",
-            "       "
-          ],
-          [
-            "       ",
-            "       ",
-            "       ",
-            "   B   ",
-            "       ",
-            "       ",
-            "       "
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
           "0": "lepidodendron:embothrium_log[facing=north]",
-          "A": "lepidodendron:embothrium_leaves",
-          "B": "lepidodendron:embothrium_log[facing=north]",
-          "C": "lepidodendron:embothrium_log[facing=west]",
-          "D": "lepidodendron:embothrium_log[facing=up]"
+          "A": "lepidodendron:embothrium_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:embothrium_flower[facing=east]",
+          "C": "lepidodendron:embothrium_flower[facing=west]",
+          "D": "lepidodendron:embothrium_flower[facing=south]",
+          "E": "lepidodendron:embothrium_flower[facing=north]",
+          "F": "lepidodendron:embothrium_flower[facing=up]",
+          "G": "lepidodendron:embothrium_log[facing=north]"
         }
       }
     },

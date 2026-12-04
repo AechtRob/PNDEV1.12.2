@@ -18,42 +18,101 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "         ",
+            "         ",
+            "  A   A  ",
+            "         ",
+            "         "
           ],
           [
-            "A"
+            "         ",
+            "  A   A  ",
+            " ABA ABA ",
+            "  A   A  ",
+            "         "
           ],
           [
-            "A"
+            "  A   A  ",
+            " AAA AAA ",
+            "AA BAABAA",
+            " AAA AAA ",
+            "  A   A  "
           ],
           [
-            "A"
+            "  A   A  ",
+            "  A   A  ",
+            "AA BAB AA",
+            "  A   A  ",
+            "  A   A  "
           ],
           [
-            "A"
+            "  A   A  ",
+            "         ",
+            "A   B   A",
+            "         ",
+            "  A   A  "
           ],
           [
-            "A"
+            "  A   A  ",
+            "         ",
+            "A   B   A",
+            "         ",
+            "  A   A  "
           ],
           [
-            "A"
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
           ],
           [
-            "A"
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
           ],
           [
-            "A"
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
           ],
           [
-            "A"
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
           ],
           [
-            "0"
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:phoenicopsis_log",
-          "A": "lepidodendron:phoenicopsis_log"
+          "0": "lepidodendron:phoenicopsis_log[facing=north]",
+          "A": "lepidodendron:phoenicopsis_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:phoenicopsis_log[facing=north]"
         }
       }
     },

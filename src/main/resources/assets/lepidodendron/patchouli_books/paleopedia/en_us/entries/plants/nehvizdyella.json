@@ -19,72 +19,6 @@
         "pattern": [
           [
             "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    B    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "    A    ",
-            "    B    ",
-            "  ABBBA  ",
-            "    B    ",
-            "    A    ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "   AAA   ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    A    ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
-            "         ",
-            "    A    ",
-            "    A    ",
-            "  AAAAA  ",
-            "    A    ",
-            "    A    ",
-            "         ",
-            "         "
-          ],
-          [
-            "         ",
             "    A    ",
             "         ",
             "         ",
@@ -96,21 +30,106 @@
           ],
           [
             "    A    ",
+            "   AAA   ",
+            "    A    ",
+            " A     A ",
+            "AAA A AAA",
+            " A     A ",
+            "    A    ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "  A A A  ",
+            " ACAAACA ",
+            "  A A A  ",
+            "   ABA   ",
+            "    A    ",
+            "         "
+          ],
+          [
             "         ",
             "         ",
             "         ",
-            "A       A",
+            "    B    ",
+            "   CBC   ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
             "         ",
             "         ",
             "         ",
-            "    0    "
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C    ",
+            "    C    ",
+            "    BDD  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "   D   B ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "         ",
+            "         ",
+            " D       ",
+            "  0 E   B",
+            " D       ",
+            "    C    ",
+            "   C C   ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:nehvizdyella_log",
-          "A": "lepidodendron:nehvizdyella_log",
-          "B": "lepidodendron:nehvizdyella_leaves"
-        }
+          "0": "lepidodendron:nehvizdyella_log[facing=east]",
+          "A": "lepidodendron:nehvizdyella_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:nehvizdyella_log[facing=north]",
+          "C": "lepidodendron:nehvizdyella_log[facing=up]",
+          "D": "lepidodendron:nehvizdyella_log[facing=east]",
+          "E": "AIR"
+        },
+        "offset": [
+          0,
+          0,
+          2
+        ]
       }
     },
     {

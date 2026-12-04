@@ -1,0 +1,35 @@
+{
+  "name": "Ortiseia",
+  "read_by_default": true,
+  "icon": "lepidodendron:ortiseia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ortiseia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ortiseia",
+      "title": "Ortiseia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Ortiseia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ortiseia[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ortiseia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

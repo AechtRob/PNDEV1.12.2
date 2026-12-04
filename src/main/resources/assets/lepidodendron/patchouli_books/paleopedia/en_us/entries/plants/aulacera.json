@@ -18,7 +18,7 @@
       "multiblock": {
         "pattern": [
           [
-            "A"
+            "B"
           ],
           [
             "A"
@@ -52,8 +52,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:aulacera",
-          "A": "lepidodendron:aulacera"
+          "0": "lepidodendron:aulacera[down=true,east=false,level=0,north=false,south=false,up=true,west=false]",
+          "A": "lepidodendron:aulacera[down=true,east=false,level=0,north=false,south=false,up=true,west=false]",
+          "B": "lepidodendron:aulacera[down=true,east=false,level=0,north=false,south=false,up=false,west=false]"
         }
       }
     },

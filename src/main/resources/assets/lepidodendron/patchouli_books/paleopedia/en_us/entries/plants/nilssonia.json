@@ -18,6 +18,24 @@
       "multiblock": {
         "pattern": [
           [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
             "A"
           ],
           [
@@ -28,8 +46,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:nilssonia_log",
-          "A": "lepidodendron:nilssonia_log"
+          "0": "lepidodendron:nilssonia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:nilssonia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:nilssonia_shoot_cone[check_decay=true,decayable=true]"
         }
       }
     },

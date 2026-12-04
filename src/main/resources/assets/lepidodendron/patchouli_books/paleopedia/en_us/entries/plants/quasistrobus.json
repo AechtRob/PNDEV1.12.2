@@ -1,0 +1,73 @@
+{
+  "name": "Quasistrobus",
+  "read_by_default": true,
+  "icon": "lepidodendron:quasistrobus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_quasistrobus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_quasistrobus",
+      "title": "Quasistrobus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Quasistrobus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "RUW",
+            "SZX",
+            "TVY"
+          ],
+          [
+            "JMO",
+            "KAP",
+            "LNQ"
+          ],
+          [
+            "BEG",
+            "C0H",
+            "DFI"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:quasistrobus[check_decay=false,decayable=false]",
+          "A": "lepidodendron:quasistrobus_centre[check_decay=false,decayable=false]",
+          "B": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=0]",
+          "C": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=1]",
+          "D": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=2]",
+          "E": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=3]",
+          "F": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=4]",
+          "G": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=5]",
+          "H": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=6]",
+          "I": "lepidodendron:quasistrobus_side[check_decay=false,decayable=false,side=7]",
+          "J": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=0]",
+          "K": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=1]",
+          "L": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=2]",
+          "M": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=3]",
+          "N": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=4]",
+          "O": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=5]",
+          "P": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=6]",
+          "Q": "lepidodendron:quasistrobus_side_centre[check_decay=false,decayable=false,side=7]",
+          "R": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=0]",
+          "S": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=1]",
+          "T": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=2]",
+          "U": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=3]",
+          "V": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=4]",
+          "W": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=5]",
+          "X": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=6]",
+          "Y": "lepidodendron:quasistrobus_side_top[check_decay=false,decayable=false,side=7]",
+          "Z": "lepidodendron:quasistrobus_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_quasistrobus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

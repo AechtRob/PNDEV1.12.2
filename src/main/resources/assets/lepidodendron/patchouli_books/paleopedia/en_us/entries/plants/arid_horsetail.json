@@ -1,0 +1,35 @@
+{
+  "name": "Horsetail, Arid",
+  "read_by_default": true,
+  "icon": "lepidodendron:arid_horsetail",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_arid_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_arid_horsetail",
+      "title": "Arid Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Arid Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:arid_horsetail"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_arid_horsetail",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

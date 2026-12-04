@@ -1,0 +1,35 @@
+{
+  "name": "Porongodendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:porongodendron",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_porongodendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_porongodendron",
+      "title": "Porongodendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Porongodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:porongodendron"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_porongodendron",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Pseudoctenis",
+  "read_by_default": true,
+  "icon": "lepidodendron:pseudoctenis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pseudoctenis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pseudoctenis",
+      "title": "Pseudoctenis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pseudoctenis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pseudoctenis[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pseudoctenis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

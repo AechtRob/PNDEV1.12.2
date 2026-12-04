@@ -1,0 +1,43 @@
+{
+  "name": "Trichopitys",
+  "read_by_default": true,
+  "icon": "lepidodendron:trichopitys",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_trichopitys",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_trichopitys",
+      "title": "Trichopitys",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Trichopitys",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:trichopitys[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:trichopitys_centre[check_decay=false,decayable=false,var=true]",
+          "B": "lepidodendron:trichopitys_top[check_decay=false,decayable=false,var=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_trichopitys",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

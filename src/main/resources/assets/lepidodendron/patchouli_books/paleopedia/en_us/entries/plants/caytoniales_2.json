@@ -1,0 +1,39 @@
+{
+  "name": "Yellow-Seeded Caytoniales",
+  "read_by_default": true,
+  "icon": "lepidodendron:caytoniales_2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_caytoniales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_caytoniales",
+      "title": "Yellow-Seeded Caytoniales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Yellow-Seeded Caytoniales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:caytoniales_2[check_decay=false,decayable=false]",
+          "A": "lepidodendron:caytoniales_2_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_caytoniales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

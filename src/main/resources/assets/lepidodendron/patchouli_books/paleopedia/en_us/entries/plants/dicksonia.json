@@ -22,22 +22,22 @@
             "         ",
             "         ",
             "         ",
-            "    B    ",
+            "    Q    ",
             "         ",
             "         ",
             "         ",
             "         "
           ],
           [
+            "    M    ",
+            "    I    ",
             "    E    ",
-            "    D    ",
-            "    C    ",
+            "    R    ",
+            "KGCOAPDHL",
+            "    N    ",
             "    B    ",
-            "EDCBABCDE",
-            "    B    ",
-            "    C    ",
-            "    D    ",
-            "    E    "
+            "    F    ",
+            "    J    "
           ],
           [
             "         ",
@@ -140,12 +140,25 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:dicksonia_log",
-          "A": "lepidodendron:dicksonia_log",
-          "B": "lepidodendron:dicksonia_leaves_worldgen",
-          "C": "lepidodendron:dicksonia_leaves_2",
-          "D": "lepidodendron:dicksonia_leaves_3",
-          "E": "lepidodendron:dicksonia_leaves_4"
+          "0": "lepidodendron:dicksonia_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dicksonia_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=east]",
+          "C": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=north]",
+          "D": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=south]",
+          "E": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=west]",
+          "F": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=east]",
+          "G": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=north]",
+          "H": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=south]",
+          "I": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=west]",
+          "J": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=east]",
+          "K": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=north]",
+          "L": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=south]",
+          "M": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=west]",
+          "N": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "O": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "P": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "Q": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "R": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
       }
     },

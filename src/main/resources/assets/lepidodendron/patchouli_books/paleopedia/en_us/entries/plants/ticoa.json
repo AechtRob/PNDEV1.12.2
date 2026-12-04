@@ -18,12 +18,92 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "   B B ",
+            "       ",
+            "     B ",
+            "  B B  ",
+            "C      ",
+            "  B B  ",
+            "   B   "
+          ],
+          [
+            "   A A ",
+            "      B",
+            "     A ",
+            "  A A  ",
+            "A      ",
+            "  A A  ",
+            "   A   "
+          ],
+          [
+            "   A A ",
+            "   B CA",
+            "     A ",
+            "  ACA  ",
+            "AB     ",
+            "  ABA  ",
+            "   A   "
+          ],
+          [
+            "   ACA ",
+            "   ABAA",
+            "   B A ",
+            "  AAA  ",
+            "AABB0  ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "    A  ",
+            "   AAA ",
+            "    B  ",
+            "  BA   ",
+            " AACA  ",
+            "  CA   ",
+            "       "
+          ],
+          [
+            "       ",
+            "    A  ",
+            "    A  ",
+            "   BB  ",
+            "  AAAB ",
+            "   BB  ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            "   CAB ",
+            "   ABA ",
+            "   BAB ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "    A  ",
+            "   AAA ",
+            "    A  ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "    A  ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:ticoa_log",
-          "A": "lepidodendron:ticoa_log"
+          "0": "lepidodendron:ticoa_shoot_worldgen[check_decay=true,decayable=true]",
+          "A": "lepidodendron:ticoa_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:ticoa_shoot_worldgen[check_decay=true,decayable=true]",
+          "C": "lepidodendron:ticoa_shoot_cone[check_decay=true,decayable=true]"
         }
       }
     },

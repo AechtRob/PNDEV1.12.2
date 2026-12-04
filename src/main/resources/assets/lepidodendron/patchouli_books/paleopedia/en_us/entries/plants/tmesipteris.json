@@ -1,0 +1,35 @@
+{
+  "name": "Tmesipteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:tmesipteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tmesipteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tmesipteris",
+      "title": "Tmesipteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Tmesipteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:tmesipteris[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tmesipteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

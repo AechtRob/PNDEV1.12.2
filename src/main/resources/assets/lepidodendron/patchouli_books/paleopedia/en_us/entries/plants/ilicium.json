@@ -18,32 +18,86 @@
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "    A    ",
-            "  AABAA  ",
-            "  BBBBB  ",
-            " ABBBBBA ",
-            " BBBBBBB ",
-            "  BBBBB  ",
-            "  BBBBB  ",
-            "    B    "
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
           ],
           [
-            "    A    ",
-            "  AAAAA  ",
-            " AAAAAAA ",
-            " AAAAAAA ",
-            "AAAA0AAAA",
-            " AAAAAAA ",
-            " AAAAAAA ",
-            "  AAAAA  ",
-            "    A    "
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            " D     ",
+            "    D  ",
+            "   A   ",
+            "       ",
+            "   D   ",
+            "       "
+          ],
+          [
+            "       ",
+            " A  A  ",
+            "   EA  ",
+            " FAAB  ",
+            " A     ",
+            "   AC  ",
+            "       "
+          ],
+          [
+            "       ",
+            " A  A  ",
+            "  EAD  ",
+            "A AA   ",
+            " D  A  ",
+            "   AC  ",
+            "       "
+          ],
+          [
+            "   A   ",
+            " A BAC ",
+            " BAAAC ",
+            "AFAAB A",
+            " ACBAA ",
+            "   AA  ",
+            "   B   "
+          ],
+          [
+            "   A   ",
+            " AAAAA ",
+            " AAAAA ",
+            "AAA0AAA",
+            " AAAAA ",
+            " AAAAA ",
+            "   A   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:ilicium_leaves",
-          "A": "lepidodendron:ilicium_leaves",
-          "B": "lepidodendron:ilicium_flower"
+          "0": "lepidodendron:ilicium_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:ilicium_leaves[check_decay=false,decayable=false]",
+          "B": "lepidodendron:ilicium_flower[facing=east]",
+          "C": "lepidodendron:ilicium_flower[facing=south]",
+          "D": "lepidodendron:ilicium_flower[facing=up]",
+          "E": "lepidodendron:ilicium_flower[facing=north]",
+          "F": "lepidodendron:ilicium_flower[facing=west]"
         }
       }
     },

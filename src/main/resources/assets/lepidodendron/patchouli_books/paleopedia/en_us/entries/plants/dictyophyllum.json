@@ -1,0 +1,35 @@
+{
+  "name": "Dictyophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:dictyophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dictyophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dictyophyllum",
+      "title": "Dictyophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Dictyophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dictyophyllum"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dictyophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

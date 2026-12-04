@@ -1,5 +1,5 @@
 {
-  "name": "Banksia 2",
+  "name": "Banksia, Yellow",
   "read_by_default": true,
   "icon": "lepidodendron:banksia_2_sapling",
   "category": "lepidodendron:plants",
@@ -7,23 +7,101 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_banksia_2",
-      "title": "Banksia 2",
+      "title": "Yellow Banksia",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Banksia 2",
+      "name": "Yellow Banksia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "B   B",
+            "     ",
+            "     ",
+            " B B ",
+            "     ",
+            " B B "
+          ],
+          [
+            "A   A",
+            "     ",
+            "     ",
+            " A A ",
+            "     ",
+            " A A "
+          ],
+          [
+            "AA AA",
+            "     ",
+            "     ",
+            " AAA ",
+            "     ",
+            " AAA "
+          ],
+          [
+            " AAA ",
+            "     ",
+            "     ",
+            "  A  ",
+            "  A  ",
+            "  A  "
+          ],
+          [
+            "  A  ",
+            "     ",
+            "     ",
+            "     ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  A  ",
+            "  A  ",
+            "     ",
+            "  A  ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            "  A  ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:banksia_2_log",
-          "A": "lepidodendron:banksia_2_log"
+          "0": "lepidodendron:banksia_2_log[down=false,east=false,north=false,shoot=true,south=false,up=false,west=false]",
+          "A": "lepidodendron:banksia_2_log[down=false,east=false,north=false,shoot=true,south=false,up=false,west=false]",
+          "B": "lepidodendron:banksia_2_flower[facing=up]"
         }
       }
     },

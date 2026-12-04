@@ -1,0 +1,35 @@
+{
+  "name": "Pyramidal Orchid",
+  "read_by_default": true,
+  "icon": "lepidodendron:orchid_pyramidal",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orchid_pyramidal",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orchid_pyramidal",
+      "title": "Pyramidal Orchid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Pleistocene - present$(br2)$(l)Propagation:$() Flowers and collection envelope"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pyramidal Orchid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:orchid_pyramidal[seeds=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orchid_pyramidal",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

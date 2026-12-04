@@ -1,0 +1,43 @@
+{
+  "name": "Brasilodendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:brasilodendron",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_brasilodendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_brasilodendron",
+      "title": "Brasilodendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Brasilodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:brasilodendron[check_decay=false,decayable=false]",
+          "A": "lepidodendron:brasilodendron_centre[check_decay=false,decayable=false]",
+          "B": "lepidodendron:brasilodendron_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_brasilodendron",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

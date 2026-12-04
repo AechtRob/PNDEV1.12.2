@@ -1,0 +1,35 @@
+{
+  "name": "Liverwort",
+  "read_by_default": true,
+  "icon": "lepidodendron:liverwort",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_liverwort",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_liverwort",
+      "title": "Liverwort",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician - Silurian - Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding blocks."
+    },
+    {
+      "type": "multiblock",
+      "name": "Liverwort",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:liverwort[east=false,north=false,south=false,spreadable=true,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_liverwort",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

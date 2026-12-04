@@ -1,5 +1,5 @@
 {
-  "name": "Spiny Cycad",
+  "name": "Cycad, Spiny",
   "read_by_default": true,
   "icon": "lepidodendron:spiny_cycad_sapling",
   "category": "lepidodendron:plants",
@@ -18,16 +18,15 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:spiny_cycad_log",
-          "A": "lepidodendron:spiny_cycad_log",
-          "B": "lepidodendron:spiny_cycad_shoot_worldgen"
+          "0": "lepidodendron:spiny_cycad_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:spiny_cycad_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

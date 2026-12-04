@@ -1,0 +1,35 @@
+{
+  "name": "Protognetum",
+  "read_by_default": true,
+  "icon": "lepidodendron:protognetum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_protognetum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_protognetum",
+      "title": "Protognetum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Protognetum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:protognetum"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_protognetum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

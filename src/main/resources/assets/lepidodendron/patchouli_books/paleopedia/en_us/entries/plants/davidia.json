@@ -18,140 +18,350 @@
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " B ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " B ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    ABA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    ABA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    ABA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    ABA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            " A "
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   AABAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            " B ",
-            "BAB",
-            " B "
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   AABAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   AABAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   AAAAA   ",
+            "  AAABAAA  ",
+            "   AAAAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "   A A A   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   A A A   ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "   A A A   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   A A A   ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   AAAAA   ",
+            "  AAAAAAA  ",
+            " AAAABAAAA ",
+            "  AAAAAAA  ",
+            "   AAAAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "    AAA    ",
+            "   AAAAA   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   AAAAA   ",
+            "    AAA    ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "   A A A   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   A A A   ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   A A A   ",
+            "  A AAA A  ",
+            " AAAABAAAA ",
+            "  A AAA A  ",
+            "   A A A   ",
+            "    AAA    ",
+            "     A     ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "     A     ",
+            "    ADA    ",
+            "   ACACA   ",
+            "  AAAAAAA  ",
+            " ADAAAAADA ",
+            "ACAAABAAACA",
+            " ADAAAAADA ",
+            "  AAAAAAA  ",
+            "   ACACA   ",
+            "    ADA    ",
+            "     A     "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "    AAA    ",
+            "     A     ",
+            "   AAA A   ",
+            " A AAAAA A ",
+            " AAAABAAAA ",
+            " A AAAAA A ",
+            "   AAA A   ",
+            "     A     ",
+            "    AAA    ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "   A A A   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   A A A   ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "     A     ",
+            "   A A A   ",
+            "    AAA    ",
+            "  AAABAAA  ",
+            "    AAA    ",
+            "   A A A   ",
+            "     A     ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " A ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:davidia_log",
-          "A": "lepidodendron:davidia_log",
-          "B": "lepidodendron:davidia_leaves"
+          "0": "lepidodendron:davidia_log[facing=south]",
+          "A": "lepidodendron:davidia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:davidia_log[facing=south]",
+          "C": "lepidodendron:davidia_log[facing=east]",
+          "D": "lepidodendron:davidia_log[facing=up]"
         }
       }
     },

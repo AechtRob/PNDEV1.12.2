@@ -1,0 +1,40 @@
+{
+  "name": "Algae, Coralline",
+  "read_by_default": true,
+  "icon": "lepidodendron:coralline_algae_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_coralline_algae",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_coralline_algae",
+      "title": "Coralline Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Ordovician - Silurian - Devonian - Carboniferous - Permian - ] Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over stone, dirt, clay or sand."
+    },
+    {
+      "type": "multiblock",
+      "name": "Coralline Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:coralline_algae"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_coralline_algae",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

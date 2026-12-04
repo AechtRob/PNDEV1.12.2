@@ -1,0 +1,35 @@
+{
+  "name": "Gansufructus",
+  "read_by_default": true,
+  "icon": "lepidodendron:gansufructus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_gansufructus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_gansufructus",
+      "title": "Gansufructus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Gansufructus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:gansufructus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_gansufructus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

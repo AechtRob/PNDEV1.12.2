@@ -1,0 +1,39 @@
+{
+  "name": "Guangdedendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:guangdedendron",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_guangdedendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_guangdedendron",
+      "title": "Guangdedendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Plant next to water"
+    },
+    {
+      "type": "multiblock",
+      "name": "Guangdedendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]",
+          "A": "lepidodendron:guangdedendron_shoot_nospore[age=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_guangdedendron",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

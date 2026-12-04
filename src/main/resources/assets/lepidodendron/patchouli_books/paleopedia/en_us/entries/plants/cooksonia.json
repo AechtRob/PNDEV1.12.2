@@ -1,0 +1,35 @@
+{
+  "name": "Cooksonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:cooksonia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cooksonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cooksonia",
+      "title": "Cooksonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Silurian - Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, clay, grass and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Cooksonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cooksonia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cooksonia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

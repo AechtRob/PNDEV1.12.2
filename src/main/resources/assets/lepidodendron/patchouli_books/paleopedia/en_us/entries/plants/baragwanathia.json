@@ -1,0 +1,40 @@
+{
+  "name": "Baragwanathia",
+  "read_by_default": true,
+  "icon": "lepidodendron:baragwanathia_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_baragwanathia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_baragwanathia",
+      "title": "Baragwanathia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Silurian - Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay, stone or sand; spreads if there is light."
+    },
+    {
+      "type": "multiblock",
+      "name": "Baragwanathia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:baragwanathia"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_baragwanathia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Aristolochia",
+  "read_by_default": true,
+  "icon": "lepidodendron:aristolochia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_aristolochia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_aristolochia",
+      "title": "Aristolochia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Aristolochia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:aristolochia[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_aristolochia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

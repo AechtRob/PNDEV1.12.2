@@ -1,5 +1,5 @@
 {
-  "name": "Rattan",
+  "name": "Palm, Rattan",
   "read_by_default": true,
   "icon": "lepidodendron:rattan_sapling",
   "category": "lepidodendron:plants",
@@ -7,65 +7,157 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_rattan",
-      "title": "Rattan",
+      "title": "Rattan Palm",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Rattan",
+      "name": "Rattan Palm",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "       AB",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            " H ",
+            "   "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "      AB ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            "FBG",
+            " E "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "     AB  ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            " B ",
+            "   "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    0B   ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            " A ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            "PA ",
+            " I ",
+            "   "
+          ],
+          [
+            " R ",
+            "JA ",
+            "   ",
+            "   "
+          ],
+          [
+            " D ",
+            " A ",
+            "   ",
+            "   "
+          ],
+          [
+            " D ",
+            " A ",
+            "   ",
+            "   "
+          ],
+          [
+            " L ",
+            " AQ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AK",
+            " O ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " AN",
+            " M ",
+            "   "
+          ],
+          [
+            "   ",
+            " AC",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AC",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AC",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AC",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AC",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " A0",
+            "   ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:rattan_stem_se",
-          "A": "lepidodendron:rattan_stem_se",
-          "B": "lepidodendron:rattan_stem_nw"
+          "0": "lepidodendron:rattan_stem[facing=south,topshoot=false]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:rattan_stem[facing=east,topshoot=false]",
+          "C": "lepidodendron:rattan_stem[facing=south,topshoot=false]",
+          "D": "lepidodendron:rattan_stem[facing=west,topshoot=false]",
+          "E": "lepidodendron:rattan_fruit_bunch[facing=east]",
+          "F": "lepidodendron:rattan_fruit_bunch[facing=north]",
+          "G": "lepidodendron:rattan_fruit_bunch[facing=south]",
+          "H": "lepidodendron:rattan_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "I": "lepidodendron:rattan_stem_ne[facing=east]",
+          "J": "lepidodendron:rattan_stem_ne[facing=north]",
+          "K": "lepidodendron:rattan_stem_ne[facing=south]",
+          "L": "lepidodendron:rattan_stem_ne[facing=west]",
+          "M": "lepidodendron:rattan_stem_nw[facing=east,joined=true]",
+          "N": "lepidodendron:rattan_stem_se[facing=south]",
+          "O": "lepidodendron:rattan_stem_sw[facing=east,joined=true]",
+          "P": "lepidodendron:rattan_stem_sw[facing=north,joined=true]",
+          "Q": "lepidodendron:rattan_stem_sw[facing=south,joined=true]",
+          "R": "lepidodendron:rattan_stem_sw[facing=west,joined=true]"
         }
       }
     },

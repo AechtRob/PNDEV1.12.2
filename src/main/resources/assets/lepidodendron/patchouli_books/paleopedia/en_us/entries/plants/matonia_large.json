@@ -1,0 +1,35 @@
+{
+  "name": "Large Matonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:matonia_large",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_matonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_matonia",
+      "title": "Large Matonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Large Matonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:matonia_large[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_matonia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

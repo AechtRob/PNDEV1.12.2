@@ -1,0 +1,35 @@
+{
+  "name": "Daisy",
+  "read_by_default": true,
+  "icon": "lepidodendron:daisy",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_daisy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_daisy",
+      "title": "Daisy",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Daisy",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:daisy"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_daisy",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "name": "Silver Treefern",
+  "name": "Treefern, Silver",
   "read_by_default": true,
   "icon": "lepidodendron:silver_treefern_sapling",
   "category": "lepidodendron:plants",
@@ -18,61 +18,112 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "RJQ",
+            "HBI",
+            "PGO"
           ],
           [
-            "A"
+            "NFM",
+            "DSE",
+            "LCK"
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            "0"
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:silver_treefern_log",
-          "A": "lepidodendron:silver_treefern_log",
-          "B": "lepidodendron:silver_treefern_shoot_worldgen"
+          "0": "lepidodendron:silver_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:silver_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:silver_treefern_shoot_02[check_decay=true,decayable=true]",
+          "C": "lepidodendron:silver_treefern_shoot_side[facing=east]",
+          "D": "lepidodendron:silver_treefern_shoot_side[facing=north]",
+          "E": "lepidodendron:silver_treefern_shoot_side[facing=south]",
+          "F": "lepidodendron:silver_treefern_shoot_side[facing=west]",
+          "G": "lepidodendron:silver_treefern_shoot_side_02[facing=east]",
+          "H": "lepidodendron:silver_treefern_shoot_side_02[facing=north]",
+          "I": "lepidodendron:silver_treefern_shoot_side_02[facing=south]",
+          "J": "lepidodendron:silver_treefern_shoot_side_02[facing=west]",
+          "K": "lepidodendron:silver_treefern_shoot_side_diag[facing=east]",
+          "L": "lepidodendron:silver_treefern_shoot_side_diag[facing=north]",
+          "M": "lepidodendron:silver_treefern_shoot_side_diag[facing=south]",
+          "N": "lepidodendron:silver_treefern_shoot_side_diag[facing=west]",
+          "O": "lepidodendron:silver_treefern_shoot_side_diag_02[facing=east]",
+          "P": "lepidodendron:silver_treefern_shoot_side_diag_02[facing=north]",
+          "Q": "lepidodendron:silver_treefern_shoot_side_diag_02[facing=south]",
+          "R": "lepidodendron:silver_treefern_shoot_side_diag_02[facing=west]",
+          "S": "lepidodendron:silver_treefern_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

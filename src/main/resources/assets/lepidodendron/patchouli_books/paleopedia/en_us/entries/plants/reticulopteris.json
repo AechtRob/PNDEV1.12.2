@@ -1,0 +1,35 @@
+{
+  "name": "Reticulopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:reticulopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_reticulopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_reticulopteris",
+      "title": "Reticulopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Reticulopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:reticulopteris[age=0,base=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_reticulopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

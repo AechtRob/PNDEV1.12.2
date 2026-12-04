@@ -1,0 +1,35 @@
+{
+  "name": "Kajanthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:kajanthus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_kajanthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_kajanthus",
+      "title": "Kajanthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Kajanthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:kajanthus[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_kajanthus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

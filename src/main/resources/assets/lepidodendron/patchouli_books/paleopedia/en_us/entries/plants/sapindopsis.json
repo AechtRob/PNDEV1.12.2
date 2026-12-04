@@ -1,0 +1,35 @@
+{
+  "name": "Sapindopsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:sapindopsis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sapindopsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sapindopsis",
+      "title": "Sapindopsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Sapindopsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sapindopsis[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sapindopsis",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Paleoenkianthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:paleoenkianthus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_paleoenkianthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_paleoenkianthus",
+      "title": "Paleoenkianthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Paleoenkianthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:paleoenkianthus[flowers=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_paleoenkianthus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

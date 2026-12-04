@@ -18,14 +18,92 @@
       "multiblock": {
         "pattern": [
           [
-            "   ",
-            " 0 ",
-            " A "
+            "         ",
+            "         ",
+            "  C      ",
+            "         ",
+            "      A  ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "  A      ",
+            "  A      ",
+            "AAACA A  ",
+            "  A   A  ",
+            "  A AAAAA",
+            "   A  C  ",
+            "      A  ",
+            "         "
+          ],
+          [
+            "  A      ",
+            "         ",
+            "C B A A  ",
+            "   A     ",
+            "  CAC B A",
+            " AAAAA   ",
+            "   A  C  ",
+            "   A     "
+          ],
+          [
+            "         ",
+            "         ",
+            "  B      ",
+            "   C     ",
+            "      B  ",
+            " A B A   ",
+            "         ",
+            "   A     "
+          ],
+          [
+            "         ",
+            "         ",
+            "   B     ",
+            "         ",
+            "      B  ",
+            "   B     ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   B     ",
+            "         ",
+            "     B   ",
+            "   B     ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "   B B   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "    0    ",
+            "   BDB   ",
+            "         ",
+            "         ",
+            "         "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:pentoxylales_log",
-          "A": "lepidodendron:pentoxylales_log"
+          "0": "lepidodendron:pentoxylales_log[facing=up]",
+          "A": "lepidodendron:pentoxylales_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:pentoxylales_log[facing=north]",
+          "C": "lepidodendron:pentoxylales_leaves_seeds[check_decay=true,decayable=true]",
+          "D": "lepidodendron:pentoxylales_log[facing=west]"
         }
       }
     },

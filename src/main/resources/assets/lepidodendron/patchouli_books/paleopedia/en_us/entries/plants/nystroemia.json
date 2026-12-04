@@ -1,0 +1,43 @@
+{
+  "name": "Nystroemia",
+  "read_by_default": true,
+  "icon": "lepidodendron:nystroemia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nystroemia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nystroemia",
+      "title": "Nystroemia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Nystroemia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nystroemia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:nystroemia_centre[check_decay=false,decayable=false]",
+          "B": "lepidodendron:nystroemia_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nystroemia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

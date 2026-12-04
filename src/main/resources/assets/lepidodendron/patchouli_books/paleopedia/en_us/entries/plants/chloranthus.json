@@ -1,0 +1,35 @@
+{
+  "name": "Chloranthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:chloranthus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_chloranthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_chloranthus",
+      "title": "Chloranthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Chloranthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:chloranthus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_chloranthus",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

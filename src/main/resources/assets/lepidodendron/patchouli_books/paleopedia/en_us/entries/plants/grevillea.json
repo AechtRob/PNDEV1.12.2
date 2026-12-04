@@ -1,0 +1,35 @@
+{
+  "name": "Grevillea",
+  "read_by_default": true,
+  "icon": "lepidodendron:grevillea",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_grevillea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_grevillea",
+      "title": "Grevillea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Grevillea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:grevillea[flowers=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_grevillea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Dizeugotheca",
+  "read_by_default": true,
+  "icon": "lepidodendron:scolecopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_scolecopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_scolecopteris",
+      "title": "Dizeugotheca",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Dizeugotheca",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:scolecopteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_scolecopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

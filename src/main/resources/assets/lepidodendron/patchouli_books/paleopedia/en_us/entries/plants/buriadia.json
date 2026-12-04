@@ -1,0 +1,39 @@
+{
+  "name": "Buriadia",
+  "read_by_default": true,
+  "icon": "lepidodendron:buriadia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_buriadia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_buriadia",
+      "title": "Buriadia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Buriadia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:buriadia[check_decay=false,decayable=false]",
+          "A": "lepidodendron:buriadia_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_buriadia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

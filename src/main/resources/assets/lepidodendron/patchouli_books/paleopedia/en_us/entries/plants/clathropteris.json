@@ -1,0 +1,35 @@
+{
+  "name": "Clathropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:clathropteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_clathropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_clathropteris",
+      "title": "Clathropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Clathropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:clathropteris"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_clathropteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

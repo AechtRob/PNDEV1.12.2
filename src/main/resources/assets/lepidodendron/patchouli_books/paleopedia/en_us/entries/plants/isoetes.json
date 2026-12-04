@@ -1,0 +1,40 @@
+{
+  "name": "Isoetes",
+  "read_by_default": true,
+  "icon": "lepidodendron:isoetes_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_isoetes",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_isoetes",
+      "title": "Isoetes",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "multiblock",
+      "name": "Isoetes",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:isoetes"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_isoetes",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

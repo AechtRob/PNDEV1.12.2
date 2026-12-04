@@ -18,23 +18,23 @@
       "multiblock": {
         "pattern": [
           [
-            "  L  ",
+            "  K  ",
             "     ",
-            "I J K",
+            "I C J",
             "     ",
             "  H  "
           ],
           [
             "  G  ",
             "     ",
-            "D E F",
+            "E B F",
             "     ",
-            "  C  "
+            "  D  "
           ],
           [
             "     ",
             "     ",
-            "  B  ",
+            "  L  ",
             "     ",
             "     "
           ],
@@ -110,19 +110,19 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:wattieza_log",
-          "A": "lepidodendron:wattieza_log",
-          "B": "lepidodendron:wattieza_shoot_worldgen",
-          "C": "lepidodendron:wattieza_shoot_side_02[facing=north]",
-          "D": "lepidodendron:wattieza_shoot_side_02[facing=west]",
-          "E": "lepidodendron:wattieza_shoot_02",
-          "F": "lepidodendron:wattieza_shoot_side_02[facing=east]",
-          "G": "lepidodendron:wattieza_shoot_side_02[facing=south]",
-          "H": "lepidodendron:wattieza_shoot_side_03[facing=north]",
-          "I": "lepidodendron:wattieza_shoot_side_03[facing=west]",
-          "J": "lepidodendron:wattieza_shoot_03",
-          "K": "lepidodendron:wattieza_shoot_side_03[facing=east]",
-          "L": "lepidodendron:wattieza_shoot_side_03[facing=south]"
+          "0": "lepidodendron:wattieza_log[down=true,east=false,ground=true,leaves=false,north=false,south=false,up=true,west=false]",
+          "A": "lepidodendron:wattieza_log[down=false,east=false,ground=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:wattieza_shoot_02[check_decay=true,decayable=true]",
+          "C": "lepidodendron:wattieza_shoot_03[check_decay=true,decayable=true]",
+          "D": "lepidodendron:wattieza_shoot_side_02[facing=east]",
+          "E": "lepidodendron:wattieza_shoot_side_02[facing=north]",
+          "F": "lepidodendron:wattieza_shoot_side_02[facing=south]",
+          "G": "lepidodendron:wattieza_shoot_side_02[facing=west]",
+          "H": "lepidodendron:wattieza_shoot_side_03[facing=east]",
+          "I": "lepidodendron:wattieza_shoot_side_03[facing=north]",
+          "J": "lepidodendron:wattieza_shoot_side_03[facing=south]",
+          "K": "lepidodendron:wattieza_shoot_side_03[facing=west]",
+          "L": "lepidodendron:wattieza_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

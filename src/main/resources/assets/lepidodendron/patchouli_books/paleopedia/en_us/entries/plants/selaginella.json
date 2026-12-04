@@ -1,0 +1,35 @@
+{
+  "name": "Selaginella",
+  "read_by_default": true,
+  "icon": "lepidodendron:selaginella",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_selaginella",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_selaginella",
+      "title": "Selaginella",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding block faces and over liquids."
+    },
+    {
+      "type": "multiblock",
+      "name": "Selaginella",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:selaginella[down=true,east=false,facing=up,north=false,south=false,spreadable=true,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_selaginella",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

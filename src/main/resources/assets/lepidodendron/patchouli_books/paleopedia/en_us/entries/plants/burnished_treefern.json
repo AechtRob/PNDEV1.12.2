@@ -1,5 +1,5 @@
 {
-  "name": "Burnished Treefern",
+  "name": "Treefern, Burnished",
   "read_by_default": true,
   "icon": "lepidodendron:burnished_treefern_sapling",
   "category": "lepidodendron:plants",
@@ -36,13 +36,22 @@
             "A"
           ],
           [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:burnished_treefern_log",
-          "A": "lepidodendron:burnished_treefern_log",
-          "B": "lepidodendron:burnished_treefern_shoot_worldgen"
+          "0": "lepidodendron:burnished_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:burnished_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:burnished_treefern_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

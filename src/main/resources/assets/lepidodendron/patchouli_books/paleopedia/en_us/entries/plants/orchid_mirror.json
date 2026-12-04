@@ -1,0 +1,35 @@
+{
+  "name": "Mirror Orchid",
+  "read_by_default": true,
+  "icon": "lepidodendron:orchid_mirror",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orchid_mirror",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orchid_mirror",
+      "title": "Mirror Orchid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Pleistocene - present$(br2)$(l)Propagation:$() Flowers and collection envelope"
+    },
+    {
+      "type": "multiblock",
+      "name": "Mirror Orchid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:orchid_mirror[seeds=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orchid_mirror",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

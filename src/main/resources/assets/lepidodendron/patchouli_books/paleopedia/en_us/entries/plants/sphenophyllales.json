@@ -1,0 +1,35 @@
+{
+  "name": "Sphenophyllales, Climbing",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenophyllales",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenophyllales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenophyllales",
+      "title": "Climbing Sphenophyllales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Climbing Sphenophyllales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sphenophyllales[east=false,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenophyllales",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

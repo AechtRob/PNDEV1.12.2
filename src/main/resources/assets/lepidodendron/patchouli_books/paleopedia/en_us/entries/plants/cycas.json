@@ -1,5 +1,5 @@
 {
-  "name": "Cycas",
+  "name": "Cycad, Bushy",
   "read_by_default": true,
   "icon": "lepidodendron:cycas_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_cycas",
-      "title": "Cycas",
+      "title": "Bushy Cycad",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Permian - Triassic - ] Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",
-      "name": "Cycas",
+      "name": "Bushy Cycad",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -34,9 +34,9 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:cycas_log",
-          "A": "lepidodendron:cycas_log",
-          "B": "lepidodendron:cycas_shoot_worldgen"
+          "0": "lepidodendron:cycas_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:cycas_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:cycas_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

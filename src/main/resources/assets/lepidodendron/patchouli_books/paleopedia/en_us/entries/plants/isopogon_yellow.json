@@ -1,0 +1,35 @@
+{
+  "name": "Isopogon, Yellow",
+  "read_by_default": true,
+  "icon": "lepidodendron:isopogon_yellow",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_isopogon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_isopogon",
+      "title": "Yellow Isopogon",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "multiblock",
+      "name": "Yellow Isopogon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:isopogon_yellow[flowers=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_isopogon",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

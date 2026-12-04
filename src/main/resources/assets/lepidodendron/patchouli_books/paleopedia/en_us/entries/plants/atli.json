@@ -18,54 +18,86 @@
       "multiblock": {
         "pattern": [
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "       AB",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            "   ",
+            "  E",
+            "   "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "      AB ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            " E ",
+            "EAF",
+            " E "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "     AB  ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            " D ",
+            "CAF",
+            " B "
           ],
           [
-            "         ",
-            "         ",
-            "         ",
-            "         ",
-            "    0B   ",
-            "         ",
-            "         ",
-            "         ",
-            "         "
+            " D ",
+            "CAK",
+            " B "
+          ],
+          [
+            " D ",
+            "CA ",
+            " B "
+          ],
+          [
+            " D ",
+            "CAL",
+            " H "
+          ],
+          [
+            " G ",
+            "CAF",
+            " E "
+          ],
+          [
+            " E ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "JAI",
+            " B "
+          ],
+          [
+            " G ",
+            " AM",
+            " B "
+          ],
+          [
+            "   ",
+            " A0",
+            " H "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:atli_stem_se",
-          "A": "lepidodendron:atli_stem_se",
-          "B": "lepidodendron:atli_stem_nw"
+          "0": "lepidodendron:atli_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:atli_stem[east=true,facing=east,north=true,south=true,topshoot=false,west=true]",
+          "C": "lepidodendron:atli_stem[east=true,facing=north,north=true,south=true,topshoot=false,west=true]",
+          "D": "lepidodendron:atli_stem[east=true,facing=west,north=true,south=true,topshoot=false,west=true]",
+          "E": "lepidodendron:atli_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "F": "lepidodendron:atli_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "G": "lepidodendron:atli_stem_ne[facing=west]",
+          "H": "lepidodendron:atli_stem_nw[facing=east,joined=true]",
+          "I": "lepidodendron:atli_stem_ne[facing=south]",
+          "J": "lepidodendron:atli_stem_nw[facing=north,joined=true]",
+          "K": "lepidodendron:atli_stem_nw[facing=south,joined=true]",
+          "L": "lepidodendron:atli_stem_se[facing=south]",
+          "M": "lepidodendron:atli_stem_sw[facing=south,joined=true]"
         }
       }
     },

@@ -1,0 +1,39 @@
+{
+  "name": "Tongchuanophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:tongchuanophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tongchuanophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tongchuanophyllum",
+      "title": "Tongchuanophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Tongchuanophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:tongchuanophyllum[check_decay=false,decayable=false,var=3]",
+          "A": "lepidodendron:tongchuanophyllum_top[check_decay=false,decayable=false,var=3]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tongchuanophyllum",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

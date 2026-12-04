@@ -1,0 +1,39 @@
+{
+  "name": "Ischnophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:ischnophyton",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ischnophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ischnophyton",
+      "title": "Ischnophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Ischnophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ischnophyton[check_decay=false,decayable=false]",
+          "A": "lepidodendron:ischnophyton_top[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ischnophyton",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

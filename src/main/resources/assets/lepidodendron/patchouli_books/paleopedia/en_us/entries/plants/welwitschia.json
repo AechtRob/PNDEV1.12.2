@@ -1,0 +1,35 @@
+{
+  "name": "Welwitschia",
+  "read_by_default": true,
+  "icon": "lepidodendron:welwitschia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_welwitschia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_welwitschia",
+      "title": "Welwitschia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Welwitschia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:welwitschia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_welwitschia",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

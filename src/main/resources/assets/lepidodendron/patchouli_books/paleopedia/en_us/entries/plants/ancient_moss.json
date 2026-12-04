@@ -1,0 +1,35 @@
+{
+  "name": "Moss",
+  "read_by_default": true,
+  "icon": "lepidodendron:ancient_moss",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ancient_moss",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ancient_moss",
+      "title": "Moss",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Silurian (?) - Devonian (?) - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding blocks."
+    },
+    {
+      "type": "multiblock",
+      "name": "Moss",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ancient_moss[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ancient_moss",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -18,12 +18,100 @@
       "multiblock": {
         "pattern": [
           [
-            "0"
+            "     B ",
+            " B B   ",
+            "B B  B ",
+            " B     ",
+            "B      ",
+            "   B  B",
+            "B      "
+          ],
+          [
+            "     A ",
+            " A A B ",
+            "ABA  A ",
+            " A     ",
+            "A      ",
+            "  BA  A",
+            "A      "
+          ],
+          [
+            "     A ",
+            " A A A ",
+            "AAA  A ",
+            " A     ",
+            "A      ",
+            "ABAAA A",
+            "A      "
+          ],
+          [
+            "       ",
+            "   AAA ",
+            " A     ",
+            "       ",
+            "       ",
+            "AAABAAA",
+            "       "
+          ],
+          [
+            "       ",
+            "    A  ",
+            " A  A  ",
+            " A     ",
+            "   0   ",
+            " A ABA ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            " A  A  ",
+            " AB    ",
+            " A AAA ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "    A  ",
+            " AABA  ",
+            "    A  ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "  AAA  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:komlopteris_log",
-          "A": "lepidodendron:komlopteris_log"
+          "0": "AIR",
+          "A": "lepidodendron:komlopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:komlopteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

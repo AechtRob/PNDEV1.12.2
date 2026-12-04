@@ -1,0 +1,35 @@
+{
+  "name": "Bellendena",
+  "read_by_default": true,
+  "icon": "lepidodendron:bellendena",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bellendena",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bellendena",
+      "title": "Bellendena",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Produces envelopaable seeds on a flowering and fruiting cycle"
+    },
+    {
+      "type": "multiblock",
+      "name": "Bellendena",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bellendena[flowers=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bellendena",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Bumbudendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:bumbudendron_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bumbudendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bumbudendron",
+      "title": "Bumbudendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "multiblock",
+      "name": "Bumbudendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bumbudendron_water"
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bumbudendron",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

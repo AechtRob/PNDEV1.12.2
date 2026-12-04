@@ -1,0 +1,35 @@
+{
+  "name": "Cosmosperma",
+  "read_by_default": true,
+  "icon": "lepidodendron:cosmosperma",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cosmosperma",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cosmosperma",
+      "title": "Cosmosperma",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "multiblock",
+      "name": "Cosmosperma",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cosmosperma"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cosmosperma",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Dark Oak",
+  "read_by_default": true,
+  "icon": "minecraft:sapling:5",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dark_oak",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dark_oak",
+      "title": "Dark Oak",
+      "type": "quest",
+      "text": "$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
+    },
+    {
+      "type": "multiblock",
+      "name": "Dark Oak",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "        ",
+            "        ",
+            "        ",
+            "   AA   ",
+            "   AA   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "   AA   ",
+            "  AAAA  ",
+            " AAAAAA ",
+            " AAAAAA ",
+            "  AAAA  ",
+            "   AA   ",
+            "        "
+          ],
+          [
+            " AAAAA  ",
+            "AAAAAAAA",
+            "AAAAAAAA",
+            "AAABBAAA",
+            "AAABBAAA",
+            "AAAAAAAA",
+            " AAAAAA ",
+            " AAAAA  "
+          ],
+          [
+            " AAAAA  ",
+            "AAAAAAA ",
+            "AABABAA ",
+            "AABBBAA ",
+            "AABBBAAA",
+            "AAAABBAA",
+            " AAAAAAA",
+            "   AAAA "
+          ],
+          [
+            "        ",
+            "        ",
+            "  B B   ",
+            "  BBB   ",
+            "  BBB   ",
+            "    BB  ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "  B     ",
+            "  BBB   ",
+            "  BBB   ",
+            "     B  ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "  B     ",
+            "  BBB   ",
+            "  BBB   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "   BB   ",
+            "   BB   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "   BB   ",
+            "   BB   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "   BB   ",
+            "   BB   ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "   0B   ",
+            "   BB   ",
+            "        ",
+            "        ",
+            "        "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:log2[axis=y,variant=dark_oak]",
+          "A": "minecraft:leaves2[check_decay=false,decayable=true,variant=dark_oak]",
+          "B": "minecraft:log2[axis=y,variant=dark_oak]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dark_oak",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

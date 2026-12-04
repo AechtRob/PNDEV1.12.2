@@ -18,22 +18,21 @@
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "A"
           ],
           [
-            "B"
+            "A"
           ],
           [
-            "B"
+            "A"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:emplectopteris_log",
-          "A": "lepidodendron:emplectopteris_log",
-          "B": "lepidodendron:emplectopteris_shoot_worldgen"
+          "0": "lepidodendron:emplectopteris_log[attachment=false,down=false,east=false,north=false,roots=true,south=false,up=false,water=true,west=false]",
+          "A": "lepidodendron:emplectopteris_shoot_worldgen[check_decay=true,decayable=true,water=false]"
         }
       }
     },

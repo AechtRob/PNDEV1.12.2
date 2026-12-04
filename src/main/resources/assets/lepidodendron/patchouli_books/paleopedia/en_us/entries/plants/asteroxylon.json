@@ -1,0 +1,35 @@
+{
+  "name": "Asteroxylon",
+  "read_by_default": true,
+  "icon": "lepidodendron:asteroxylon",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_asteroxylon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_asteroxylon",
+      "title": "Asteroxylon",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding sand and dirt"
+    },
+    {
+      "type": "multiblock",
+      "name": "Asteroxylon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:asteroxylon"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_asteroxylon",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

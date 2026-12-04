@@ -27,19 +27,13 @@
             "A"
           ],
           [
-            "A"
-          ],
-          [
-            "A"
-          ],
-          [
             "0"
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:bjuvia_log",
-          "A": "lepidodendron:bjuvia_log",
-          "B": "lepidodendron:bjuvia_shoot_worldgen"
+          "0": "lepidodendron:bjuvia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:bjuvia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:bjuvia_shoot_cone[check_decay=true,decayable=true]"
         }
       }
     },

@@ -1,0 +1,35 @@
+{
+  "name": "Cinnamon Fern",
+  "read_by_default": true,
+  "icon": "lepidodendron:cinnamon_fern",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cinnamon_fern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cinnamon_fern",
+      "title": "Cinnamon Fern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "multiblock",
+      "name": "Cinnamon Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cinnamon_fern"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cinnamon_fern",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

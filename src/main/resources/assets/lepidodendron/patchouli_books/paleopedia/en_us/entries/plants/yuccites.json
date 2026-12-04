@@ -18,13 +18,13 @@
       "multiblock": {
         "pattern": [
           [
-            "D"
-          ],
-          [
             "C"
           ],
           [
             "B"
+          ],
+          [
+            "D"
           ],
           [
             "A"
@@ -43,11 +43,11 @@
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:yuccites_log",
-          "A": "lepidodendron:yuccites_log",
-          "B": "lepidodendron:yuccites_shoot_worldgen",
-          "C": "lepidodendron:yuccites_shoot_centre",
-          "D": "lepidodendron:yuccites_shoot_top"
+          "0": "lepidodendron:yuccites_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:yuccites_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:yuccites_shoot_centre[check_decay=false,decayable=false]",
+          "C": "lepidodendron:yuccites_shoot_top[check_decay=false,decayable=false]",
+          "D": "lepidodendron:yuccites_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

@@ -1,0 +1,35 @@
+{
+  "name": "Arlenea",
+  "read_by_default": true,
+  "icon": "lepidodendron:arlenea",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_arlenea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_arlenea",
+      "title": "Arlenea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "multiblock",
+      "name": "Arlenea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:arlenea"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_arlenea",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

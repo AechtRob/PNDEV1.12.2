@@ -19,19 +19,35 @@
         "pattern": [
           [
             "   ",
-            " A ",
+            " D ",
+            " D ",
+            " D ",
+            "   ",
+            " D ",
+            "   ",
+            " D ",
             "   "
           ],
           [
-            " A ",
-            "A0A",
-            " A "
+            " F ",
+            "ACB",
+            "ACB",
+            "ACB",
+            "A0B",
+            "ACB",
+            "ACB",
+            "ACB",
+            " E "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:gunnera_shoot_flower",
-          "A": "lepidodendron:gunnera_leaves",
-          "B": "lepidodendron:gunnera_shoot_flower"
+          "0": "lepidodendron:gunnera_shoot_flower[east=true,north=true,south=true,up=true,west=true]",
+          "A": "lepidodendron:gunnera_leaves[facing=north]",
+          "B": "lepidodendron:gunnera_leaves[facing=south]",
+          "C": "lepidodendron:gunnera_shoot_flower[east=true,north=true,south=true,up=true,west=true]",
+          "D": "lepidodendron:gunnera_leaves[facing=up]",
+          "E": "lepidodendron:gunnera_leaves[facing=east]",
+          "F": "lepidodendron:gunnera_leaves[facing=west]"
         }
       }
     },
