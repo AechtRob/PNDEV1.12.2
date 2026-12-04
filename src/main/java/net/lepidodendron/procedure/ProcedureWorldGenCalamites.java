@@ -127,9 +127,9 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 			}
 
 			world.setBlockToAir(new BlockPos((int) x, (int) y, (int) z));
-			//Trunk: 10-36 blocks, but more likely to be smaller:
-			TrunkHeight = 10 + Math.round(Math.random() * 26);
-			if ((TrunkHeight>=23) && (Math.random() >=0.65)) TrunkHeight = TrunkHeight * 0.6;
+			//Trunk: 6-36 blocks, but more likely to be smaller:
+			TrunkHeight = 6 + Math.round(Math.random() * 30);
+			if ((TrunkHeight>=23) && (Math.random() >=0.685)) TrunkHeight = TrunkHeight * 0.6;
 
 			if (world.provider.getDimension() == LepidodendronConfig.dimPermian) {
 				//Only generate small ones in the Permian
@@ -151,7 +151,7 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 
 				int layer = 3;
 				if (TrunkHeight > 30) layer = 4;
-				int sectdepth = Math.round((int)TrunkHeight/layer);
+				int sectdepth = Math.round((int)(TrunkHeight * 0.5)/layer);
 
 				//Top three layers always the same:
 				//Sometimes use a strobilus:
@@ -341,164 +341,119 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 
 				//Now apply the layers in proportion:
 				counter = TrunkHeight - 4;
-				while (counter >= sectdepth * (layer-1)) {
-					//Top layer style:
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+				while (counter >= (int)(TrunkHeight/2D) + (sectdepth * (layer-1))) {
 
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+					if (counter >= TrunkHeight * 0.5) {
+						//Top layer style:
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
 
-					//Sometimes use a strobilus:
-					if (Math.random() >= 0.8) {
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesStrobilus.block, EnumFacing.NORTH);
-						if (!world.isRemote) {
-							BlockPos _bp = new BlockPos((int) x, (int) (y + counter), (int) z - 3);
-							TileEntity _tileEntity = world.getTileEntity(_bp);
-							IBlockState _bs = world.getBlockState(_bp);
-							if (_tileEntity != null)
-								_tileEntity.getTileData().setBoolean("decayable", (true));
-							world.notifyBlockUpdate(_bp, _bs, _bs, 3);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+						//Sometimes use a strobilus:
+						if (Math.random() >= 0.8) {
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesStrobilus.block, EnumFacing.NORTH);
+							if (!world.isRemote) {
+								BlockPos _bp = new BlockPos((int) x, (int) (y + counter), (int) z - 3);
+								TileEntity _tileEntity = world.getTileEntity(_bp);
+								IBlockState _bs = world.getBlockState(_bp);
+								if (_tileEntity != null)
+									_tileEntity.getTileData().setBoolean("decayable", (true));
+								world.notifyBlockUpdate(_bp, _bs, _bs, 3);
 							}
-					}
-					else {
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-					}
-					if (Math.random() >= 0.8) {
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesStrobilus.block, EnumFacing.SOUTH);
-						if (!world.isRemote) {
-							BlockPos _bp = new BlockPos((int) x, (int) (y + counter), (int) z + 3);
-							TileEntity _tileEntity = world.getTileEntity(_bp);
-							IBlockState _bs = world.getBlockState(_bp);
-							if (_tileEntity != null)
-								_tileEntity.getTileData().setBoolean("decayable", (true));
-							world.notifyBlockUpdate(_bp, _bs, _bs, 3);
+						} else {
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+						}
+						if (Math.random() >= 0.8) {
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesStrobilus.block, EnumFacing.SOUTH);
+							if (!world.isRemote) {
+								BlockPos _bp = new BlockPos((int) x, (int) (y + counter), (int) z + 3);
+								TileEntity _tileEntity = world.getTileEntity(_bp);
+								IBlockState _bs = world.getBlockState(_bp);
+								if (_tileEntity != null)
+									_tileEntity.getTileData().setBoolean("decayable", (true));
+								world.notifyBlockUpdate(_bp, _bs, _bs, 3);
 							}
-					}
-					else {
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-					}
-					if (Math.random() >= 0.8) {
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesStrobilus.block, EnumFacing.EAST);
-						if (!world.isRemote) {
-							BlockPos _bp = new BlockPos((int) x + 3, (int) (y + counter), (int) z);
-							TileEntity _tileEntity = world.getTileEntity(_bp);
-							IBlockState _bs = world.getBlockState(_bp);
-							if (_tileEntity != null)
-								_tileEntity.getTileData().setBoolean("decayable", (true));
-							world.notifyBlockUpdate(_bp, _bs, _bs, 3);
+						} else {
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+						}
+						if (Math.random() >= 0.8) {
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesStrobilus.block, EnumFacing.EAST);
+							if (!world.isRemote) {
+								BlockPos _bp = new BlockPos((int) x + 3, (int) (y + counter), (int) z);
+								TileEntity _tileEntity = world.getTileEntity(_bp);
+								IBlockState _bs = world.getBlockState(_bp);
+								if (_tileEntity != null)
+									_tileEntity.getTileData().setBoolean("decayable", (true));
+								world.notifyBlockUpdate(_bp, _bs, _bs, 3);
 							}
-					}
-					else {
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-					}
-					if (Math.random() >= 0.8) {
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesStrobilus.block, EnumFacing.WEST);
-						if (!world.isRemote) {
-							BlockPos _bp = new BlockPos((int) x - 3, (int) (y + counter), (int) z);
-							TileEntity _tileEntity = world.getTileEntity(_bp);
-							IBlockState _bs = world.getBlockState(_bp);
-							if (_tileEntity != null)
-								_tileEntity.getTileData().setBoolean("decayable", (true));
-							world.notifyBlockUpdate(_bp, _bs, _bs, 3);
+						} else {
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+						}
+						if (Math.random() >= 0.8) {
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesStrobilus.block, EnumFacing.WEST);
+							if (!world.isRemote) {
+								BlockPos _bp = new BlockPos((int) x - 3, (int) (y + counter), (int) z);
+								TileEntity _tileEntity = world.getTileEntity(_bp);
+								IBlockState _bs = world.getBlockState(_bp);
+								if (_tileEntity != null)
+									_tileEntity.getTileData().setBoolean("decayable", (true));
+								world.notifyBlockUpdate(_bp, _bs, _bs, 3);
 							}
+						} else {
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+						}
 					}
-					else {
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
-					}
-						
 					counter = counter - 2;
 				}
 
-				while (counter >= sectdepth * (layer - 2)) {
-					//Second layer style:
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+				while (counter >= (int)(TrunkHeight/2D) + (sectdepth * (layer - 2))) {
 
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+					if  (counter >= TrunkHeight * 0.5) {
+						//Second layer style:
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
 
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-					//No strobili here - just higher up!
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
+						//No strobili here - just higher up!
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+					}
 					counter = counter - 2;
 				}
 
-				while ((counter >= sectdepth * (layer - 3) && counter >= 2)) {
-					//Third layer style:
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+				while ((counter >= (int)(TrunkHeight/2D) + (sectdepth * (layer - 3)))) {
 
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-					
-					ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-
-					ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					
-					ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-					
-					//No strobili here - just higher up!
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-					ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-					ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
-
-					counter = counter - 3;
-				}
-
-				//Finally a fourth layer on really big trees, but maybe not al teh way to he ground:
-				if (layer == 4) {
-					StemHeight = (Math.random() * sectdepth);
-					
-					while ((counter >= sectdepth * (layer - 4) && counter >= StemHeight)) {
-						
+					if  (counter >= TrunkHeight * 0.5) {
+						//Third layer style:
 						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
 						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
 						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
@@ -519,116 +474,161 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
 						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-	
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-	
-						//Leaves:!
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 7, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 7, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 7, (int) (y + counter + 1), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 7, (int) (y + counter + 1), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						
-						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-	
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
 
-						//Leaves:
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
-						
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
-	
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z - 2, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z + 2, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-						
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z - 2, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z + 2, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
 
-						//Zigzag diagonal branches:
-						//North
-						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						//Leaves:
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+						//No strobili here - just higher up!
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+					}
+					counter = counter - 3;
+				}
 
-						//South
-						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						//Leaves:
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+				//Finally a fourth layer on really big trees, but maybe not al teh way to he ground:
+				if (layer == 4) {
+					
+					while ((counter >= (int)(TrunkHeight/2D) + sectdepth * (layer - 4))) {
 
-						//West
-						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
-						//Leaves:
-						ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
-						ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+						if  (counter >= TrunkHeight * 0.5) {
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
-						//East
-						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
-						ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
-						//Leaves:
-						ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
-						ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
 
 
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.UP);
 
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							//Leaves:!
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z - 7, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter + 1), (int) z + 7, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 7, (int) (y + counter + 1), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 7, (int) (y + counter + 1), (int) z, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+
+							//Leaves:
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 5, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 5, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z - 2, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter), (int) z + 2, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z - 2, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter), (int) z + 2, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+
+							//Zigzag diagonal branches:
+							//North
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							//Leaves:
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+
+							//South
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							//Leaves:
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+
+							//West
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 1, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 2, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 2, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z - 3, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 3, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x - 5, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesBranch.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 5, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
+							//Leaves:
+							ProcedureTreeLog.executeProcedure((int) x - 6, (int) (y + counter + 1), (int) z - 4, world, BlockCalamitesLeaves.block, EnumFacing.WEST);
+							ProcedureTreeLog.executeProcedure((int) x - 4, (int) (y + counter + 1), (int) z - 6, world, BlockCalamitesLeaves.block, EnumFacing.NORTH);
+
+							//East
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 1, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 2, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 2, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z + 3, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 3, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.UP);
+							ProcedureTreeLog.executeProcedure((int) x + 5, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesBranch.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 5, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);
+							//Leaves:
+							ProcedureTreeLog.executeProcedure((int) x + 6, (int) (y + counter + 1), (int) z + 4, world, BlockCalamitesLeaves.block, EnumFacing.EAST);
+							ProcedureTreeLog.executeProcedure((int) x + 4, (int) (y + counter + 1), (int) z + 6, world, BlockCalamitesLeaves.block, EnumFacing.SOUTH);
+						}
 
 						counter = counter - 3;
 					}
@@ -640,12 +640,19 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 				//Do a smaller tree
 				counter = 0;
 				while (counter <= TrunkHeight) {
+					if (counter <= TrunkHeight * 0.6666666) {
+						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z, world, BlockCalamitesBranchNoLeaves.block, EnumFacing.UP);
+					}
+					else {
 					ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z, world, BlockCalamitesBranch.block, EnumFacing.UP);
+					}
 					counter = counter + 1;
 				}
 				if (TrunkHeight <=12) {
 					//Simple stem:
-					counter = Math.round(TrunkHeight/2);
+
+					counter = Math.round(TrunkHeight * 0.6666666);
+					//counter = Math.round(TrunkHeight/2);
 					while (counter <= TrunkHeight) {
 						//Sometimes use a strobilus:
 						if (Math.random() >= 0.8) {
@@ -709,7 +716,8 @@ public class ProcedureWorldGenCalamites extends ElementsLepidodendronMod.ModElem
 				}
 				else {
 					//Complex stem:
-					counter = (Math.random() * 4) + 2;
+					//counter = (Math.random() * 4) + 2;
+					counter = Math.round(TrunkHeight * 0.6666666);
 					while (counter <= Math.round(TrunkHeight * 0.8)) {
 						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z - 1, world, BlockCalamitesBranch.block, EnumFacing.NORTH);
 						ProcedureTreeLog.executeProcedure((int) x, (int) (y + counter), (int) z + 1, world, BlockCalamitesBranch.block, EnumFacing.SOUTH);

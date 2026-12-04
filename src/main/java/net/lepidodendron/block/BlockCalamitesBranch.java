@@ -61,10 +61,10 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 	@Override
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		OreDictionary.registerOre("plantdnaPNlepidodendron:calamites_sapling", BlockCalamitesBranch.block);
-		OreDictionary.registerOre("stemHorsetail", BlockCalamitesBranch.block);
-		OreDictionary.registerOre("plantPrehistoric", BlockCalamitesBranch.block);
-		OreDictionary.registerOre("plant", BlockCalamitesBranch.block);
+		OreDictionary.registerOre("plantdnaPNlepidodendron:calamites_sapling", BlockCalamitesBranchNoLeaves.block);
+		OreDictionary.registerOre("stemHorsetail", BlockCalamitesBranchNoLeaves.block);
+		OreDictionary.registerOre("plantPrehistoric", BlockCalamitesBranchNoLeaves.block);
+		OreDictionary.registerOre("plant", BlockCalamitesBranchNoLeaves.block);
 	}
 
 	public static class BlockCustom extends Block implements IAdvancementGranter {
@@ -90,6 +90,8 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 			//setTickRandomly(true);
 		}
 
+
+
 		@Nullable
 		@Override
 		public CustomTrigger getModTrigger() {
@@ -109,14 +111,14 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public IBlockState getActualState(IBlockState state, IBlockAccess worldIn, BlockPos pos){
-			
-	    	Block block = worldIn.getBlockState(pos.down()).getBlock();
-	        Block block1 = worldIn.getBlockState(pos.up()).getBlock();
-	        Block block2 = worldIn.getBlockState(pos.north()).getBlock();
-	        Block block3 = worldIn.getBlockState(pos.east()).getBlock();
-	        Block block4 = worldIn.getBlockState(pos.south()).getBlock();
-	        Block block5 = worldIn.getBlockState(pos.west()).getBlock();
-	        
+
+			Block block = worldIn.getBlockState(pos.down()).getBlock();
+			Block block1 = worldIn.getBlockState(pos.up()).getBlock();
+			Block block2 = worldIn.getBlockState(pos.north()).getBlock();
+			Block block3 = worldIn.getBlockState(pos.east()).getBlock();
+			Block block4 = worldIn.getBlockState(pos.south()).getBlock();
+			Block block5 = worldIn.getBlockState(pos.west()).getBlock();
+
 			Boolean Tjoin = false;
 			Boolean Tjoin1 = false;
 			Boolean Tjoin2 = false;
@@ -126,270 +128,270 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 
 			//If we are facing UD then we can join *to* NSEW blocks:
 			if (((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.UP)
-				|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN))
+					|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN))
 			{
-				if (block2 == this)
+				if (block2 == this || block2 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.north()) == EnumFacing.NORTH) {
+					}.getEnumFacing(pos.north()) == EnumFacing.NORTH) {
 						Tjoin2 = true;
 					}
 				}
-				
-				if (block3 == this)
+
+				if (block3 == this || block3 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.east()) == EnumFacing.EAST) {
+					}.getEnumFacing(pos.east()) == EnumFacing.EAST) {
 						Tjoin3 = true;
 					}
 				}
-				
-				if (block4 == this)
+
+				if (block4 == this || block4 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.south()) == EnumFacing.SOUTH) {
+					}.getEnumFacing(pos.south()) == EnumFacing.SOUTH) {
 						Tjoin4 = true;
 					}
 				}
-				
-				if (block5 == this)
+
+				if (block5 == this || block5 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.west()) == EnumFacing.WEST) {
+					}.getEnumFacing(pos.west()) == EnumFacing.WEST) {
 						Tjoin5 = true;
 					}
 				}
 			}
-			
+
 			//If we are facing EW then we can join *to* NSUD blocks:
 			if (((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.EAST)
-				|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.WEST))
+					|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.WEST))
 			{
-				if (block2 == this)
+				if (block2 == this || block2 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.north()) == EnumFacing.NORTH) {
+					}.getEnumFacing(pos.north()) == EnumFacing.NORTH) {
 						Tjoin2 = true;
 					}
 				}
-				
-				if (block == this)
+
+				if (block == this || block == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.down()) == EnumFacing.DOWN) {
+					}.getEnumFacing(pos.down()) == EnumFacing.DOWN) {
 						Tjoin = true;
 					}
 				}
-				
-				if (block4 == this)
+
+				if (block4 == this || block4 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.south()) == EnumFacing.SOUTH) {
+					}.getEnumFacing(pos.south()) == EnumFacing.SOUTH) {
 						Tjoin4 = true;
 					}
 				}
-				
-				if (block1 == this)
+
+				if (block1 == this || block1 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.up()) == EnumFacing.UP) {
+					}.getEnumFacing(pos.up()) == EnumFacing.UP) {
 						Tjoin1 = true;
 					}
 				}
 			}
 
-			
+
 			//If we are facing NS then we can join *to* UDEW blocks:
 			if (((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.NORTH)
-				|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.SOUTH))
+					|| ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.SOUTH))
 			{
-				if (block == this)
+				if (block == this || block == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.down()) == EnumFacing.DOWN) {
+					}.getEnumFacing(pos.down()) == EnumFacing.DOWN) {
 						Tjoin = true;
 					}
 				}
-				
-				if (block3 == this)
+
+				if (block3 == this || block3 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.east()) == EnumFacing.EAST) {
+					}.getEnumFacing(pos.east()) == EnumFacing.EAST) {
 						Tjoin3 = true;
 					}
 				}
-				
-				if (block1 == this)
+
+				if (block1 == this || block1 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.up()) == EnumFacing.UP) {
+					}.getEnumFacing(pos.up()) == EnumFacing.UP) {
 						Tjoin1 = true;
 					}
 				}
-				
-				if (block5 == this)
+
+				if (block5 == this || block5 == BlockCalamitesBranchNoLeaves.block)
 				{
 					if (new Object() {
-					public EnumFacing getEnumFacing(BlockPos pos1) {
-						try {
-							IBlockState _bs = worldIn.getBlockState(pos1);
-							for (IProperty<?> prop : _bs.getProperties().keySet()) {
-								if (prop.getName().equals("facing"))
-									return _bs.getValue((PropertyDirection) prop);
+						public EnumFacing getEnumFacing(BlockPos pos1) {
+							try {
+								IBlockState _bs = worldIn.getBlockState(pos1);
+								for (IProperty<?> prop : _bs.getProperties().keySet()) {
+									if (prop.getName().equals("facing"))
+										return _bs.getValue((PropertyDirection) prop);
+								}
+								return EnumFacing.NORTH;
+							} catch (Exception e) {
+								return EnumFacing.NORTH;
 							}
-							return EnumFacing.NORTH;
-						} catch (Exception e) {
-							return EnumFacing.NORTH;
 						}
-					}
-				}.getEnumFacing(pos.west()) == EnumFacing.WEST) {
+					}.getEnumFacing(pos.west()) == EnumFacing.WEST) {
 						Tjoin5 = true;
 					}
 				}
 			}
-			
-	        return state.withProperty(DOWN, Tjoin).withProperty(UP, Tjoin1).withProperty(NORTH, Tjoin2).withProperty(EAST, Tjoin3).withProperty(SOUTH, Tjoin4).withProperty(WEST, Tjoin5);
-	    }
+
+			return state.withProperty(DOWN, Tjoin).withProperty(UP, Tjoin1).withProperty(NORTH, Tjoin2).withProperty(EAST, Tjoin3).withProperty(SOUTH, Tjoin4).withProperty(WEST, Tjoin5);
+		}
 
 		@SideOnly(Side.CLIENT)
 		@Override
-    public BlockRenderLayer getRenderLayer()
-    {
-        return BlockRenderLayer.CUTOUT;
-    }
-		
+		public BlockRenderLayer getRenderLayer()
+		{
+			return BlockRenderLayer.CUTOUT;
+		}
+
 		@Override
 		public boolean canRenderInLayer(IBlockState state, BlockRenderLayer layer) {
 			return layer == BlockRenderLayer.CUTOUT_MIPPED;
@@ -401,17 +403,17 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 		}
 
 		public boolean isFullCube(IBlockState state)
-	    {
-	        return false;
-	    }
+		{
+			return false;
+		}
 
 		@Override
 		public AxisAlignedBB getBoundingBox(IBlockState state, IBlockAccess source, BlockPos pos) {
 			if (source instanceof World)
-	        {
-	            state = state.getActualState(source, pos);
-	        }
-	        switch ((EnumFacing) state.getValue(BlockDirectional.FACING)) {
+			{
+				state = state.getActualState(source, pos);
+			}
+			switch ((EnumFacing) state.getValue(BlockDirectional.FACING)) {
 				case SOUTH :
 				default :
 					return new AxisAlignedBB(0.25D, 0.25D, 0D, 0.75D, 0.75D, 1D);
@@ -430,11 +432,11 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public void addCollisionBoxToList(IBlockState state, World worldIn, BlockPos pos, AxisAlignedBB entityBox, List<AxisAlignedBB> collidingBoxes, @Nullable Entity entityIn, boolean isActualState)
-		{	
+		{
 
-	            state = state.getActualState(worldIn, pos);
-	        
-				switch ((EnumFacing) state.getValue(BlockDirectional.FACING)) {
+			state = state.getActualState(worldIn, pos);
+
+			switch ((EnumFacing) state.getValue(BlockDirectional.FACING)) {
 				case SOUTH :
 				default :
 					addCollisionBoxToList(pos, entityBox, collidingBoxes, new AxisAlignedBB(0.25D, 0.25D, 0D, 0.75D, 0.75D, 1D));
@@ -478,7 +480,7 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public IBlockState getStateForPlacement(World worldIn, BlockPos pos, EnumFacing facing, float hitX, float hitY, float hitZ, int meta,
-				EntityLivingBase placer) {
+												EntityLivingBase placer) {
 			return this.getDefaultState().withProperty(FACING, facing);
 		}
 
@@ -494,22 +496,22 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public void breakBlock(World worldIn, BlockPos pos, IBlockState state)
-	    {
-	        int i = 4;
-	        int j = 5;
-	
-	        if (worldIn.isAreaLoaded(pos.add(-5, -5, -5), pos.add(5, 5, 5)))
-	        {
-	            for (BlockPos blockpos : BlockPos.getAllInBox(pos.add(-4, -4, -4), pos.add(4, 4, 4)))
-	            {
-	                IBlockState iblockstate = worldIn.getBlockState(blockpos);
-	
-	                if (iblockstate.getBlock().isLeaves(iblockstate, worldIn, blockpos))
-	                {
-	                    iblockstate.getBlock().beginLeavesDecay(iblockstate, worldIn, blockpos);
-	                }
-	            }
-	        }
+		{
+			int i = 4;
+			int j = 5;
+
+			if (worldIn.isAreaLoaded(pos.add(-5, -5, -5), pos.add(5, 5, 5)))
+			{
+				for (BlockPos blockpos : BlockPos.getAllInBox(pos.add(-4, -4, -4), pos.add(4, 4, 4)))
+				{
+					IBlockState iblockstate = worldIn.getBlockState(blockpos);
+
+					if (iblockstate.getBlock().isLeaves(iblockstate, worldIn, blockpos))
+					{
+						iblockstate.getBlock().beginLeavesDecay(iblockstate, worldIn, blockpos);
+					}
+				}
+			}
 
 			//Propagate the destruction if we have actually broken it (rather than a world-gen type replace event):
 			if (worldIn.isAirBlock(pos)) {
@@ -520,80 +522,80 @@ public class BlockCalamitesBranch extends ElementsLepidodendronMod.ModElement {
 				Block block4 = worldIn.getBlockState(pos.south()).getBlock();
 				Block block5 = worldIn.getBlockState(pos.west()).getBlock();
 
-				if (block == this) {
+				if (block == this || block == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.down(), true);
 				}
-				if (block1 == this) {
+				if (block1 == this || block1 == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.up(), true);
 				}
-				if (block2 == this) {
+				if (block2 == this || block2 == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.north(), true);
 				}
-				if (block3 == this) {
+				if (block3 == this || block3 == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.east(), true);
 				}
-				if (block4 == this) {
+				if (block4 == this || block4 == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.south(), true);
 				}
-				if (block5 == this) {
+				if (block5 == this || block5 == BlockCalamitesBranchNoLeaves.block) {
 					worldIn.destroyBlock(pos.west(), true);
 				}
 			}
 
-	    }
-	    
- 		//@Override
+		}
+
+		//@Override
 		public void neighborChanged(IBlockState state, World world, BlockPos pos, Block neighborBlock, BlockPos fromPos) {
 			super.neighborChanged(state, world, pos, neighborBlock, fromPos);
 
 			//System.err.println("Neighbour changed!");
-			
+
 			if ((world.isAirBlock(pos.down())) && (fromPos.getY() == pos.getY()-1)
-				&& (
+					&& (
 					(((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.UP)
-					//|| (EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN)
+							//|| (EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN)
 					)
-				))
+			))
 				world.destroyBlock(pos, true);
 
 			if ((world.isAirBlock(pos.up())) && (fromPos.getY() == pos.getY()+1)
-				&& (
+					&& (
 					(((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN)
-					//|| (EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN)
+							//|| (EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.DOWN)
 					)
-				))
+			))
 				world.destroyBlock(pos, true);
 
 			if ((world.isAirBlock(pos.north())) && (fromPos.getZ() == pos.getZ()-1)
-				&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.SOUTH)
-				)
+					&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.SOUTH)
+			)
 				world.destroyBlock(pos, true);
 
 			if ((world.isAirBlock(pos.south())) && (fromPos.getZ() == pos.getZ()+1)
-				&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.NORTH)
-				)
+					&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.NORTH)
+			)
 				world.destroyBlock(pos, true);
 
 			if ((world.isAirBlock(pos.east())) && (fromPos.getX() == pos.getX()+1)
-				&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.WEST)
-				)
+					&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.WEST)
+			)
 				world.destroyBlock(pos, true);
 
 			if ((world.isAirBlock(pos.west())) && (fromPos.getX() == pos.getX()-1)
-				&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.EAST)
-				)
+					&& ((EnumFacing) state.getValue(BlockDirectional.FACING) == EnumFacing.EAST)
+			)
 				world.destroyBlock(pos, true);
-				
+
 		}
-		    
+
 		@Override
 		public boolean canSustainLeaves(IBlockState state, IBlockAccess world, BlockPos pos) {
 			return true;
 		}
 
-		@Override public boolean isWood(net.minecraft.world.IBlockAccess world, BlockPos pos){ 
-				return true;
-			}
-			
+		@Override public boolean isWood(IBlockAccess world, BlockPos pos){
+			return true;
+		}
+
 	}
 }

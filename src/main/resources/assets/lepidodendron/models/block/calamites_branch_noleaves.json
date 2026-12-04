@@ -1,0 +1,22 @@
+{
+	"parent": "lepidodendron:block/cube_noao",
+	"textures": {
+		"up": "lepidodendron:blocks/calamites_branch_end",
+		"particle": "lepidodendron:blocks/calamites_branch",
+		"east": "lepidodendron:blocks/calamites_branch"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 5],
+			"to": [11, 16, 11],
+			"faces": {
+				"north": {"uv": [5, 0, 11, 16], "texture": "#east"},
+				"east": {"uv": [5, 0, 11, 16], "texture": "#east"},
+				"south": {"uv": [5, 0, 11, 16], "texture": "#east"},
+				"west": {"uv": [5, 0, 11, 16], "texture": "#east"},
+				"up": {"uv": [5, 10, 11, 16], "texture": "#up"},
+				"down": {"uv": [5, 10, 11, 16], "texture": "#up", "cullface": "down"}
+			}
+		}
+	]
+}
