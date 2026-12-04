@@ -29,7 +29,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:cooksonia",
+          "1": "lepidodendron:cooksonia_spore",
           "A": "minecraft:air"
         }
       }
