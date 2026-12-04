@@ -21,7 +21,7 @@
             "1"
           ],
           [
-            "0"
+            "A"
           ],
           [
             "0"
@@ -29,7 +29,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:coralline_algae"
+          "1": "lepidodendron:coralline_algae",
+          "A": "minecraft:air"
         }
       }
     },

@@ -32,7 +32,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:isopogon_yellow[flowers=true]"
+          "1": "lepidodendron:isopogon_yellow[flowers=true]",
+          "A": "minecraft:air"
         }
       }
     },

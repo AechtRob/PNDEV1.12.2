@@ -18,11 +18,11 @@
       "multiblock": {
         "pattern": [
           [
-            "1"
+            "0"
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:horodyskia"
+          "0": "lepidodendron:horodyskia"
         }
       }
     },
