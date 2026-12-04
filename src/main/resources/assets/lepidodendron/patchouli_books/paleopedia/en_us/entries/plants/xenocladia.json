@@ -18,6 +18,10 @@
       "multiblock": {
         "pattern": [
           [
+            "  ",
+            "  "
+          ],
+          [
             "AC",
             "  "
           ],

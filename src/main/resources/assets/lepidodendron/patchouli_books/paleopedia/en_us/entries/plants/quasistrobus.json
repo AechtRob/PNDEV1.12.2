@@ -18,6 +18,11 @@
       "multiblock": {
         "pattern": [
           [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
             "RUW",
             "SZX",
             "TVY"

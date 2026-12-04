@@ -18,6 +18,11 @@
       "multiblock": {
         "pattern": [
           [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
             "jfi",
             "dbe",
             "hcg"
