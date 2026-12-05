@@ -1,8 +1,5 @@
 {
   "variants": {
-  	"inventory": [
-		{ "model": "lepidodendron:anomozamites_leaves_inventory" }
-    ],
   	"normal": [
 		{ "model": "lepidodendron:anomozamites_leaves", "weight": 3 },
 		{ "model": "lepidodendron:anomozamites_flower", "weight": 2 }

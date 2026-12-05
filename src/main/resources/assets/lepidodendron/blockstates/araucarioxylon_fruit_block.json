@@ -3,10 +3,6 @@
     "normal": [
       {"model": "lepidodendron:araucarioxylon_fruit_1"},
       {"model": "lepidodendron:araucarioxylon_fruit_2"}
-    ],
-    
-    "inventory": {
-      "model": "lepidodendron:araucarioxylon_fruit_block_inventory"
-    }
+    ]
   }
 }

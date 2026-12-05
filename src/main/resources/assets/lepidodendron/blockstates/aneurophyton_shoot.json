@@ -6,10 +6,6 @@
       {"model": "lepidodendron:aneurophyton_shoot_flipped" },
       {"model": "lepidodendron:aneurophyton_shoot_flipped", "y": 90 }
       
-    ],
-    
-    "inventory": {
-      "model": "lepidodendron:aneurophyton_shoot_inventory"
-    }
+    ]
   }
 }
