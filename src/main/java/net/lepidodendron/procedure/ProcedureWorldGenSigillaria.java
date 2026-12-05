@@ -92,7 +92,7 @@ public class ProcedureWorldGenSigillaria extends ElementsLepidodendronMod.ModEle
 				ProcedureTreeLog.executeProcedure((int) x, (int) (TrunkHeight + y + counter), (int) z, world, BlockSigillariaStem.block, EnumFacing.NORTH);
 				counter = counter + 1;
 			}
-			if (branchpos <= 3) {
+			if (branchpos <= 3 || world.rand.nextBoolean()) {
 				// We did not branch
 				while (counter <= StemHeight) {
 					ProcedureTreeLog.executeProcedure((int) x, (int) (TrunkHeight + y + counter), (int) z, world, BlockSigillariaStem.block, EnumFacing.NORTH);
