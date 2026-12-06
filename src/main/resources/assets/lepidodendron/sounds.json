@@ -17088,6 +17088,59 @@
     ]
   },
 
+  "tupandactylusnavigans_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:tupandactylusnavigans_living01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:tupandactylusnavigans_living02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:tupandactylusnavigans_living03",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:tupandactylusnavigans_living04",
+        "stream": false
+      }
+    ]
+  },
+  "tupandactylusnavigans_hurt": {
+    "sounds": [
+      {
+        "name": "lepidodendron:tupandactylusnavigans_hurt01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:tupandactylusnavigans_hurt02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:tupandactylusnavigans_hurt03",
+        "stream": false
+      }
+    ]
+  },
+  "tupandactylusnavigans_death": {
+    "sounds": [
+      {
+        "name": "lepidodendron:tupandactylusnavigans_death",
+        "stream": false
+      }
+    ]
+  },
+  "tupandactylusnavigans_alarm": {
+    "sounds": [
+      {
+        "name": "lepidodendron:tupandactylusnavigans_alarm01",
+        "stream": false
+      }
+    ]
+  },
+
   "noripterus_idle": {
     "sounds": [
       {

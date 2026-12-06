@@ -268,6 +268,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 	            .getObject(new ResourceLocation("lepidodendron:saltriovenator_hurt"));
 	}
 
+
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
@@ -291,15 +292,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 		if (this.isEntityAlive() && this.rand.nextInt(1000) < this.ambientSoundTime++ && !this.world.isRemote)
 		{
 			this.ambientSoundTime = -this.getAmbientTalkInterval();
-			SoundEvent soundevent = this.getAmbientAmbientSound();
-			if (soundevent != null)
-			{
-				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
-					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
-					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
-				}
-			}
+
 		}
 
 		//Sometimes stand up and look around:
