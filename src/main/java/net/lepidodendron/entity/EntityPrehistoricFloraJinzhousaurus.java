@@ -11,7 +11,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraBiQuadLandBase;
-import net.lepidodendron.entity.render.entity.RenderElrhazosaurus;
 import net.lepidodendron.entity.render.entity.RenderJinzhousaurus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.IBluffer;
@@ -313,24 +312,24 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:mantellisaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:scelidosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:mantellisaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:scelidosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:mantellisaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:scelidosaurus_death"));
 	}
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:mantellisaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:scelidosaurus_alarm"));
 	}
 
 	public void playAlarmSound()

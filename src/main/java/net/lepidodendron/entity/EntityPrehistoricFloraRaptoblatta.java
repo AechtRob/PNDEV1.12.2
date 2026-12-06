@@ -243,6 +243,7 @@ public class EntityPrehistoricFloraRaptoblatta extends EntityPrehistoricFloraLea
 		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation(""));
 	}
 
+
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation("entity.generic.hurt"));
@@ -252,6 +253,8 @@ public class EntityPrehistoricFloraRaptoblatta extends EntityPrehistoricFloraLea
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation("entity.generic.death"));
 	}
+
+
 
 	@Override
 	protected float getSoundVolume() {

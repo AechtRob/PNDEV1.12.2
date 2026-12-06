@@ -10,7 +10,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandCarnivoreBase;
-import net.lepidodendron.entity.render.entity.RenderSinotyrannus;
 import net.lepidodendron.entity.render.entity.RenderSpicomellus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -403,26 +402,26 @@ public class EntityPrehistoricFloraSpicomellus extends EntityPrehistoricFloraLan
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:spicomellus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:borealopelta_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:spicomellus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:borealopelta_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:spicomellus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:borealopelta_death"));
 	}
 
 	@Nullable
 	@Override
 	public SoundEvent getRoarSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:spicomellus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:borealopelta_idle"));
 	}
 
 	@Override

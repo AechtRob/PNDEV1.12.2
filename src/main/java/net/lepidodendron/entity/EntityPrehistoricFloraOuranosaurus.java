@@ -328,24 +328,24 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ouranosaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:kamuysaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:ouranosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:kamuysaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:ouranosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:kamuysaurus_death"));
 	}
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ouranosaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:kamuysaurus_alarm"));
 	}
 
 	public void playAlarmSound()

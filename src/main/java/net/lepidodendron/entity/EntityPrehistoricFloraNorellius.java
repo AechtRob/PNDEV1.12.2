@@ -227,13 +227,13 @@ public class EntityPrehistoricFloraNorellius extends EntityPrehistoricFloraLandC
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:norellius_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:eichstaettisaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:norellius_death"));
+	            .getObject(new ResourceLocation("lepidodendron:eichstaettisaurus_death"));
 	}
 
 	@Override

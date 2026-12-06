@@ -12,7 +12,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandCarnivoreBase;
-import net.lepidodendron.entity.render.entity.RenderSinosauropteryx;
 import net.lepidodendron.entity.render.entity.RenderSinotyrannus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -305,25 +304,25 @@ public class EntityPrehistoricFloraSinotyrannus extends EntityPrehistoricFloraLa
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:koleken_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:eocarcharia_roar"));
 	}
 
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:koleken_idle"));
+				.getObject(new ResourceLocation("lepidodendron:eocarcharia_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:koleken_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:eocarcharia_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:koleken_death"));
+	            .getObject(new ResourceLocation("lepidodendron:eocarcharia_death"));
 	}
 
 	public SoundEvent getDisplaySound() {
@@ -333,7 +332,7 @@ public class EntityPrehistoricFloraSinotyrannus extends EntityPrehistoricFloraLa
 
 	public SoundEvent getAlertSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:koleken_alert"));
+				.getObject(new ResourceLocation("lepidodendron:eocarcharia_alert"));
 	}
 
 	public void playAlertSound()
