@@ -61,6 +61,12 @@ public class ItemBucketOfMob extends ElementsLepidodendronMod.ModElement {
 		//ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:brasilodendron_spores", "inventory"));
 
 		ModelBakery.registerItemVariants(block,
+				new ModelResourceLocation("lepidodendron:entities/aquatic_nymph_argentinala_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/aquatic_nymph_damselfly_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/aquatic_nymph_mayfly_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/aquatic_nymph_stonefly_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/aquatic_nymph_velisoptera_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/namurotypus_nymph_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/aegirosaurus_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/afrocascudo_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/americaspis_bucket", "inventory"),
@@ -421,7 +427,6 @@ public class ItemBucketOfMob extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:entities/dapedium_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/dastilbe_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/dasyceps_bucket", "inventory"),
-				new ModelResourceLocation("lepidodendron:entities/daurlong_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/debeerius_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/decacuminaster_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/deiroceras_bucket", "inventory"),
@@ -1351,6 +1356,9 @@ public class ItemBucketOfMob extends ElementsLepidodendronMod.ModElement {
 					String mobname = resourcelocation.toString().replace(LepidodendronMod.MODID + ":prehistoric_flora_", "");
 					if (entityNBT.hasKey("PNType")) {
 						mobname = mobname + "_" + entityNBT.getString("PNType").toString();
+					}
+					if (mobname.startsWith("aquaticnymph_")) {
+						mobname = "aquatic_nymph_" + mobname.substring("aquaticnymph_".length());
 					}
 					ModelResourceLocation model =  new ModelResourceLocation(LepidodendronMod.MODID +":entities/" + mobname + "_bucket", "inventory");
 					List<IResource> list = null;
