@@ -14,6 +14,7 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraSwimmingAmphibianBase
 import net.lepidodendron.entity.render.entity.RenderAnkylosphenodon;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
+import net.lepidodendron.entity.util.ITrappableWater;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.client.model.ModelBase;
@@ -36,7 +37,7 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableLand, IAdvancementGranter {
+public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableLand, ITrappableWater, IAdvancementGranter {
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -79,17 +80,12 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 
 	@Override
 	public boolean isSmall() {
-		return false;
+		return true;
 	}
 
 	@Override
 	public Animation[] getAnimations() {
 		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION, DIG_ANIMATION, NOISE2_ANIMATION};
-	}
-
-	@Override
-	public String getBucketMessage() {
-		return "will not go into buckets";
 	}
 
 	public static String getPeriod() {
