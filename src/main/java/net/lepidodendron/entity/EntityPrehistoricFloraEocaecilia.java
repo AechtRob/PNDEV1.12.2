@@ -14,7 +14,6 @@ import net.lepidodendron.entity.render.entity.RenderEocaecilia;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.INeedsWater;
 import net.lepidodendron.entity.util.ITrappableLand;
-import net.lepidodendron.entity.util.ITrappableWater;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.client.model.ModelBase;
@@ -37,7 +36,7 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraEocaecilia extends EntityPrehistoricFloraLandBase implements ITrappableWater, ITrappableLand, IAdvancementGranter, INeedsWater {
+public class EntityPrehistoricFloraEocaecilia extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter, INeedsWater {
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
