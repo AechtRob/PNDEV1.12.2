@@ -1,6 +1,5 @@
 package net.lepidodendron.entity.render.tile;
 
-import net.lepidodendron.block.BlockAncientMoss;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraCrawlingFlyingInsectBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraInsectFlyingBase;
@@ -14,7 +13,7 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.common.registry.EntityEntry;
 import net.minecraftforge.fml.common.registry.ForgeRegistries;
 
-public class RenderEggsInBlock extends TileEntitySpecialRenderer<BlockAncientMoss.TileEntityCustom> {
+public class RenderEggsInBlock extends TileEntitySpecialRenderer<TileEntity> {
 
     private final ModelEggSmall small_egg;
     private final ModelEggMedium medium_egg;
@@ -34,8 +33,16 @@ public class RenderEggsInBlock extends TileEntitySpecialRenderer<BlockAncientMos
         this.insect_eggs = new ModelInsectEggs();
     }
 
+    @Override
+    public void render(TileEntity entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
+        renderEggs(entity, x, y, z, false);
+    }
+
     public void renderEggs(TileEntity entity, double x, double y, double z, boolean isLog) {
-        int eggType = 0;
+        if (!entity.hasWorld()) {
+            return;
+        }
+        int eggType = -1;
         //splice in something obvious so we can see it is broken!
         ResourceLocation TEXTURE_EGG = new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png");;
 
@@ -52,12 +59,14 @@ public class RenderEggsInBlock extends TileEntitySpecialRenderer<BlockAncientMos
         if (i >= 1) {
             creatureType = eggRenderType.substring(eggRenderType.indexOf("@") + 1);
             eggRenderType = eggRenderType.substring(0, eggRenderType.indexOf("@"));
+        } else if (tileEntity != null) {
+            creatureType = tileEntity.getTileData().getString("PNType");
         }
 
         if (!eggRenderType.equalsIgnoreCase("")) {
             EntityEntry ee = ForgeRegistries.ENTITIES.getValue(new ResourceLocation(eggRenderType));
             if (ee != null) {
-                Entity entityEggs = ee.newInstance(null);
+                Entity entityEggs = ee.newInstance(entity.getWorld());
                 if (entityEggs instanceof EntityPrehistoricFloraAgeableBase) {
                     EntityPrehistoricFloraAgeableBase entityBase = (EntityPrehistoricFloraAgeableBase) entityEggs;
                     if (entityBase.hasPNVariants() && !creatureType.equalsIgnoreCase("")) {

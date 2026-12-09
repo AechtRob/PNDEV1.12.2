@@ -10,9 +10,9 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraInsectFlyingBase;
 import net.lepidodendron.entity.render.entity.RenderPalaeontinid;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableAir;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.item.entities.spawneggs.*;
 import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.EggLayingConditions;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.IEntityLivingData;
@@ -23,9 +23,12 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
 import net.minecraft.network.datasync.EntityDataManager;
+import net.minecraft.tileentity.TileEntity;
+import net.minecraft.init.SoundEvents;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
+import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.util.text.translation.I18n;
 import net.minecraft.world.DifficultyInstance;
@@ -663,23 +666,61 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 	//public static String getHabitat() {return "Terrestrial";}
 
 	@Override
-	public boolean dropsEggs() {
-		return true;
+	public ResourceLocation getEggTexture(@Nullable String variant) {
+		return super.getEggTexture(null);
 	}
 
 	@Override
-	public ItemStack getDroppedEggItemStack() {
-		ItemStack stack = new ItemStack(ItemUnknownEggLand.block, (int) (1));
-		NBTTagCompound variantNBT = new NBTTagCompound();
-		variantNBT.setString("PNType", this.getPNType().getName());
-		variantNBT.setString("creature", "lepidodendron:prehistoric_fora_palaeontinid");
-		stack.setTagCompound(variantNBT);
-		return stack;
+	public boolean dropsEggs() {
+		return false;
 	}
 
 	@Override
 	public boolean laysEggs() {
-		return false;
+		return true;
+	}
+
+	@Override
+	public boolean laysInBlock() {
+		return true;
+	}
+
+	@Override
+	public boolean testLay(World world, BlockPos pos) {
+		return world.isBlockLoaded(pos) && EggLayingConditions.testLayMossAndWoodInsectFlying(this, world, pos);
+	}
+
+	@Override
+	public void onLivingUpdate() {
+		super.onLivingUpdate();
+		if (world.isRemote || !getLaying() || !getCanBreed()) {
+			return;
+		}
+
+		BlockPos pos = getPosition();
+		if (!layEggAt(pos)) {
+			layEggAt(pos.down());
+		}
+	}
+
+	private boolean layEggAt(BlockPos pos) {
+		if (!testLay(world, pos)) {
+			return false;
+		}
+		TileEntity tile = world.getTileEntity(pos);
+		if (tile == null || !tile.getTileData().getString("creature").isEmpty()) {
+			return false;
+		}
+
+		// The creature ID includes the parent's variant for phial collection and hatching.
+		tile.getTileData().setString("creature", getEntityId(this));
+		tile.getTileData().setString("PNType", getPNTypeName());
+		tile.markDirty();
+		world.notifyBlockUpdate(pos, world.getBlockState(pos), world.getBlockState(pos), 3);
+		playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, 1.0F);
+		setLaying(false);
+		setTicks(0);
+		return true;
 	}
 
 	@Override

@@ -223,6 +223,10 @@ public class ItemPhial extends ElementsLepidodendronMod.ModElement {
 					else {
 						phial.getTagCompound().setString("id_eggs", eggRenderType);
 					}
+					String eggVariant = ItemPhialFull.ItemCustom.getTypeFromStack(phial);
+					if (!eggVariant.isEmpty()) {
+						phial.getTagCompound().setString("PNType", eggVariant);
+					}
 					phial.getTagCompound().setBoolean("water", isWater);
 					phial.getTagCompound().setBoolean("surface", isSurface);
 

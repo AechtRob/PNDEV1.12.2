@@ -69,6 +69,8 @@ public class RenderEggsWater extends TileEntitySpecialRenderer<BlockEggsWater.Ti
                 if (i >= 1) {
                     creatureType = eggRenderType.substring(eggRenderType.indexOf("@") + 1);
                     eggRenderType = eggRenderType.substring(0, eggRenderType.indexOf("@"));
+                } else {
+                    creatureType = tileEntity.getTileData().getString("PNType");
                 }
             }
             if (!eggRenderType.equals("")) {

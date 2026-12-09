@@ -217,7 +217,41 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_santanmantis", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_valdotriton", "inventory"),
                 new ModelResourceLocation("lepidodendron:entities/phial_eggs_tadpole_kururubatrachus", "inventory"),
-                new ModelResourceLocation("lepidodendron:entities/phial_eggs_tadpole_gaiasia", "inventory"),//why tadpole?
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_archaboilus_gendered", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_brachydectes", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_campylocephalus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_diplodoselache", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_erettopterus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_eusarcana", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_gaiasia", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_gerobatrachus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_hallipterus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_idmonarachne", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_leptostyrax", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_lethiscus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_mooreodontus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_myriapod_fulmenocursor", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_myriapod_latzelia", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_orthacanthus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeodictyoptera_nymph_homoioptera", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeodictyoptera_nymph_maizothairos", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_pycnophlebia_gendered", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_rhinocarcinosoma", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_sarcoprion_gendered", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_austroprosboloides", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_baeocossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_colossocossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_fletcheriana", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_talbragarocossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_daohugoucossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_eocicada", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_ilerdocossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_miracossus", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_pachypsyche", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_palaeontinid_papiliontina", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_stenokranio", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_trypanognathus", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_diplocaulus_minimus", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_saharastega", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_plesioblattogryllus", "inventory"),
@@ -230,11 +264,11 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_tadpole_genibatrachus", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_cretosaja", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_hangingfly", "inventory"),
-				new ModelResourceLocation("lepidodendron:entities/phial_eggs_scorpionfly", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_scorpionfly_gendered", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_aquaticnymph_mayfly", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_aquaticnymph_stonefly", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_aquaticnymph_damselfly", "inventory"),
-				new ModelResourceLocation("lepidodendron:entities/phial_eggs_fortiholcorpa", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/phial_eggs_fortiholcorpa_gendered", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_juracimbrophlebia", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_aquaticnymph_argentinala", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/phial_eggs_aquaticnymph_velisoptera", "inventory"),
@@ -295,7 +329,7 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 			if (isBlockFromItemStack(stack)) {
 				String resourcelocation = stack.getTagCompound().getString("id_eggs");
 				String variant = getTypeFromStack(stack);
-				if (!variant.equalsIgnoreCase("")) {
+				if (!variant.isEmpty() && !hasGenderedEggs(resourcelocation)) {
 					return I18n.translateToLocal("item.pf_phial_eggs_full.name").trim()
 							+ ": "
 							+ I18n.translateToLocal("tile." + getEggStrForName(resourcelocation) + "_" + variant + ".name").trim();
@@ -352,10 +386,7 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 					return EnumActionResult.FAIL; //The phial is empty!
 				}
 				String resourcelocation = itemstack.getTagCompound().getString("id_eggs");
-				String PNVariant = "";
-				if (itemstack.getTagCompound().hasKey("PNType")) {
-					PNVariant = itemstack.getTagCompound().getString("PNType");
-				}
+				String PNVariant = getTypeFromStack(itemstack);
 				if (!PNVariant.equals("")) {
 					resourcelocation = resourcelocation + "@" + PNVariant;
 				}
@@ -450,13 +481,27 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 			return string;
 		}
 
-		public static String getTypeFromStack(ItemStack stack) {
-			if (stack.hasTagCompound()) {
-				if (stack.getTagCompound().hasKey("PNType")) {
-					return stack.getTagCompound().getString("PNType");
-				}
+		private static boolean hasGenderedEggs(String eggId) {
+			switch (getEggStr(eggId)) {
+				case "archaboilus":
+				case "pycnophlebia":
+				case "sarcoprion":
+				case "scorpionfly":
+				case "fortiholcorpa":
+					return true;
+				default:
+					return false;
 			}
-			return "";
+		}
+
+		public static String getTypeFromStack(ItemStack stack) {
+			if (!stack.hasTagCompound()) {
+				return "";
+			}
+			if (hasGenderedEggs(stack.getTagCompound().getString("id_eggs"))) {
+				return "gendered";
+			}
+			return stack.getTagCompound().getString("PNType");
 		}
 
 	}

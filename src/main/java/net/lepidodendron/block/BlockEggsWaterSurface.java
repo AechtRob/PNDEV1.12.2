@@ -5,7 +5,7 @@ import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronFogSubscribers;
 import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
-import net.lepidodendron.util.patchouli.SpawnLocations;
+import net.lepidodendron.world.gen.BiomeEggVariants;
 import net.lepidodendron.world.gen.MobSpawnSurfaceGenerator;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockLilyPad;
@@ -82,58 +82,14 @@ public class BlockEggsWaterSurface extends ElementsLepidodendronMod.ModElement {
 			int i11 = random.nextInt(128);
 			int l14 = chunkZ + random.nextInt(16) + 8;
 			Biome biome = world.getBiome(new BlockPos(l6, i11, l14));
+			BiomeEggVariants variants = new BiomeEggVariants(biome);
 			for (String mob : waterLayingMobs) {
-				String spawnMob = mob;
-				if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_aquaticnymph@stonefly")) {
-					spawnMob = "lepidodendron:prehistoric_flora_stonefly";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_aquaticnymph@mayfly")) {
-					spawnMob = "lepidodendron:prehistoric_flora_mayfly";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_aquaticnymph@velisoptera")) {
-					spawnMob = "lepidodendron:prehistoric_flora_velisoptera";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_aquaticnymph@argentinala")) {
-					spawnMob = "lepidodendron:prehistoric_flora_argentinala";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_aquaticnymph@damselfly")) {
-					spawnMob = "lepidodendron:prehistoric_flora_damselfly";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@cratopipa")) {
-					spawnMob = "lepidodendron:prehistoric_flora_cratopipa";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@prosalirus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_prosalirus";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@notobatrachus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_notobatrachus";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@rhadinosteus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_rhadinosteus";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@hygobatrachus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_hygobatrachus";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@kururubatrachus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_kururubatrachus";
-				}
-				else if (spawnMob.equalsIgnoreCase("lepidodendron:prehistoric_flora_tadpole@genibatrachus")) {
-					spawnMob = "lepidodendron:prehistoric_flora_kururubatrachus";
-				}
-				else if (spawnMob.indexOf("_nymph") >= 1) {
-					spawnMob = spawnMob.replace("_nymph", "");
-				}
-				else if (mob.contains("lepidodendron:prehistoric_flora_dragonfly")) {
-					spawnMob = "lepidodendron:prehistoric_flora_dragonfly";
-				}
-				if (SpawnLocations.spawnsHere(spawnMob, biome.getRegistryName().toString())) {
-					String pnVariant = null;
-					int v = mob.indexOf("@");
-					if (v > 0) {
-						pnVariant = mob.substring(v + 1);
-						mob = mob.substring(0, v);
-					}
-					(new MobSpawnSurfaceGenerator(mob)).generate(world, random, new BlockPos(l6, i11, l14), pnVariant);
+				String egg = variants.select(mob, random);
+				if (egg != null) {
+					int separator = egg.indexOf("@");
+					String creature = separator < 0 ? egg : egg.substring(0, separator);
+					String variant = separator < 0 ? null : egg.substring(separator + 1);
+					new MobSpawnSurfaceGenerator(creature).generate(world, random, new BlockPos(l6, i11, l14), variant);
 				}
 			}
 		}

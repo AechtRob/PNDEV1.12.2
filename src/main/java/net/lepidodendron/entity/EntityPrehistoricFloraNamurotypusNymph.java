@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraNamurotypusNymph extends EntityPrehistoricFlo
 
 	@Override
 	public ResourceLocation getEggTexture(@Nullable String variantIn) {
-		return new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/eggs_naumrotypus.png");
+		return new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/eggs_namurotypus.png");
 	}
 
 	@Nullable
