@@ -83,6 +83,11 @@ public class EntityPrehistoricFloraMeganeuropsisNymph extends EntityPrehistoricF
 	//public static String getHabitat() {return "Aquatic";}
 
 	@Override
+	protected boolean canBreed() {
+		return false;
+	}
+
+	@Override
 	public boolean dropsEggs() {
 		return false;
 	}

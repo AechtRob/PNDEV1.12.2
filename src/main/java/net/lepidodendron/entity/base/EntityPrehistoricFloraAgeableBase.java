@@ -695,12 +695,16 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         this.dataManager.set(MATEABLE, ticks);
     }
 
+    protected boolean canBreed() {
+        return true;
+    }
+
     public boolean getCanBreed() {
         int breedCooldown = LepidodendronConfig.breedCooldown;
         if (breedCooldown < 1) {
             breedCooldown = 1;
         }
-        return (this.isPFAdult() &&
+        return (this.canBreed() && this.isPFAdult() &&
                 (this.getTicks() > breedCooldown || this.getTicks() < 0)); //If the mob has done not bred for a MC day
     }
 
@@ -2172,7 +2176,8 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
 
         if (!itemstack.isEmpty())
         {
-            if (this.isBreedingItem(itemstack) && this.isPFAdult() && this.inPFLove <= 0 && this.getMateable() == 0)
+            if (this.canBreed() && this.isBreedingItem(itemstack)
+                    && this.isPFAdult() && this.inPFLove <= 0 && this.getMateable() == 0)
             {
                 boolean canBreed = true;
                 if (this instanceof EntityPrehistoricFloraLandClimbingFlyingWalkingBase) {
@@ -2281,7 +2286,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
     @Override
     public boolean isInLove()
     {
-        return this.inPFLove > 0;
+        return this.canBreed() && this.inPFLove > 0;
     }
 
     @Override

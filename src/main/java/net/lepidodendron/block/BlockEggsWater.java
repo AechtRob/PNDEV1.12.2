@@ -190,7 +190,7 @@ public class BlockEggsWater extends ElementsLepidodendronMod.ModElement {
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@homoioptera",
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@lithomantis",
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@lycocercus",
-			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@maizothairos",
+			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@mazothairos",
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@psychroptilus",
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@sinodunbaria",
 			"lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@stenodictya",

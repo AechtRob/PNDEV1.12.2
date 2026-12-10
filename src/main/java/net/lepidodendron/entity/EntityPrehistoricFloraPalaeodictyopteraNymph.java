@@ -267,6 +267,11 @@ public class EntityPrehistoricFloraPalaeodictyopteraNymph extends EntityPrehisto
 	//public static String getHabitat() {return "Terrestrial";}
 
 	@Override
+	protected boolean canBreed() {
+		return false;
+	}
+
+	@Override
 	public boolean dropsEggs() {
 		return false;
 	}

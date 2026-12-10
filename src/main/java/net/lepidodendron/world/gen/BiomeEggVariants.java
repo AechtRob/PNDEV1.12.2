@@ -1,5 +1,6 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.GenderedEggs;
 import net.lepidodendron.util.patchouli.SpawnLocations;
 import net.lepidodendron.world.biome.EntityLists;
 import net.minecraft.world.biome.Biome;
@@ -71,25 +72,12 @@ public final class BiomeEggVariants {
         if (!hasBareSpawn && variants.isEmpty() && !SpawnLocations.spawnsHere(adult, biomeId)) {
             return null;
         }
-        if (usesGenderedEggs(creature)) {
+        if (GenderedEggs.forCreature(creature)) {
             return creature + "@gendered";
         }
         if (variants.isEmpty()) {
             return egg;
         }
         return creature + "@" + new ArrayList<>(variants).get(random.nextInt(variants.size()));
-    }
-
-    private static boolean usesGenderedEggs(String creature) {
-        switch (creature) {
-            case PREFIX + "archaboilus":
-            case PREFIX + "fortiholcorpa":
-            case PREFIX + "pycnophlebia":
-            case PREFIX + "sarcoprion":
-            case PREFIX + "scorpionfly":
-                return true;
-            default:
-                return false;
-        }
     }
 }

@@ -44,8 +44,6 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 	private int animationTick;
 	private int stepSoundTick;
 	private Animation animation = NO_ANIMATION;
-	@SideOnly(Side.CLIENT)
-
 	public EntityPrehistoricFloraJuramantophasma(World world) {
 		super(world);
 		setSize(0.2F, 0.15F);

@@ -10,7 +10,7 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraSwimmingBottomWalkingWaterBase;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.ITrappableWater;
-import net.lepidodendron.item.entities.ItemNautiloidEggsArcestes;
+import net.lepidodendron.item.entities.ItemNautiloidEggsDactylioceras;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.entity.IEntityLivingData;
@@ -283,7 +283,7 @@ public class EntityPrehistoricFloraAmmonite_Dactylioceras extends EntityPrehisto
 
 	@Override
 	public ItemStack getPropagule() {
-		return new ItemStack(ItemNautiloidEggsArcestes.block, (int) (1));
+		return new ItemStack(ItemNautiloidEggsDactylioceras.block, (int) (1));
 	}
 
 	@Nullable

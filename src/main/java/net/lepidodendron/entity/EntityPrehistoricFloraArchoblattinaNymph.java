@@ -80,8 +80,13 @@ public class EntityPrehistoricFloraArchoblattinaNymph extends EntityPrehistoricF
 	//public static String getHabitat() {return "Terrestrial";}
 
 	@Override
+	protected boolean canBreed() {
+		return false;
+	}
+
+	@Override
 	public boolean dropsEggs() {
-		return true;
+		return false;
 	}
 
 	@Override

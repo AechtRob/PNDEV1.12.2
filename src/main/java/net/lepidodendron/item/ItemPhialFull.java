@@ -1,6 +1,7 @@
 
 package net.lepidodendron.item;
 
+import net.lepidodendron.util.GenderedEggs;
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
@@ -482,16 +483,8 @@ public class ItemPhialFull extends ElementsLepidodendronMod.ModElement {
 		}
 
 		private static boolean hasGenderedEggs(String eggId) {
-			switch (getEggStr(eggId)) {
-				case "archaboilus":
-				case "pycnophlebia":
-				case "sarcoprion":
-				case "scorpionfly":
-				case "fortiholcorpa":
-					return true;
-				default:
-					return false;
-			}
+			String mobId = getEggStr(eggId);
+			return !mobId.isEmpty() && GenderedEggs.forCreature("lepidodendron:prehistoric_flora_" + mobId);
 		}
 
 		public static String getTypeFromStack(ItemStack stack) {
