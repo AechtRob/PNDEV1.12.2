@@ -205,19 +205,19 @@ public class EntityPrehistoricFloraCratoavis extends EntityPrehistoricFloraLandC
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:cratoavis_idle"));
+			.getObject(new ResourceLocation("lepidodendron:caihong_idle"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:cratoavis_hurt"));
+			.getObject(new ResourceLocation("lepidodendron:caihong_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:cratoavis_death"));
+			.getObject(new ResourceLocation("lepidodendron:caihong_death"));
 	}
 
 	@Override

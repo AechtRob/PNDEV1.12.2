@@ -10,7 +10,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
-import net.lepidodendron.entity.render.entity.RenderEpoidesuchus;
 import net.lepidodendron.entity.render.entity.RenderHamadasuchus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -243,19 +242,19 @@ public class EntityPrehistoricFloraHamadasuchus extends EntityPrehistoricFloraLa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:largecroc_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:vancleavea_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:largecroc_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:vancleavea_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:largecroc_death"));
+	            .getObject(new ResourceLocation("lepidodendron:vancleavea_death"));
 	}
 
 	@Override

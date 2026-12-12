@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderStruthiocephalus;
-import net.lepidodendron.entity.render.entity.RenderVenetoraptor;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
@@ -271,24 +270,24 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:struthiocephalus_roar"));
+				.getObject(new ResourceLocation("lepidodendron:criocephalosaurus_roar"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:struthiocephalus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:criocephalosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:struthiocephalus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:criocephalosaurus_death"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:struthiocephalus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:criocephalosaurus_idle"));
 	}
 
 	@Override

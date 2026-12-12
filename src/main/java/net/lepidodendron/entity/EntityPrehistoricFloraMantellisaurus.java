@@ -307,24 +307,24 @@ public class EntityPrehistoricFloraMantellisaurus extends EntityPrehistoricFlora
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:mantellisaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:tenontosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:mantellisaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:tenontosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:mantellisaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:tenontosaurus_death"));
 	}
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:mantellisaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:tenontosaurus_alarm"));
 	}
 
 	public void playAlarmSound()

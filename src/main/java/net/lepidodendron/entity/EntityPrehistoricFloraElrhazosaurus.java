@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderElrhazosaurus;
-import net.lepidodendron.entity.render.entity.RenderEpoidesuchus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.IScreamer;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -365,29 +364,29 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:dryosaurid_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:tietasaura_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:dryosaurid_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:tietasaura_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:dryosaurid_death"));
+	            .getObject(new ResourceLocation("lepidodendron:tietasaura_death"));
 	}
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:dryosaurid_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:tietasaura_alarm"));
 	}
 
 	public SoundEvent getChatterSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:dryosaurid_chatter"));
+				.getObject(new ResourceLocation("lepidodendron:tietasaura_chatter"));
 	}
 
 	public void playAlarmSound()

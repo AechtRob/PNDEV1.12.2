@@ -314,19 +314,19 @@ public class EntityPrehistoricFloraIberobatrachus extends EntityPrehistoricFlora
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:iberobatrachus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:rhadinosteus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:iberobatrachus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:rhadinosteus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:iberobatrachus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:rhadinosteus_death"));
 	}
 
 	@Override

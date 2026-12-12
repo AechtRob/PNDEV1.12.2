@@ -117,19 +117,19 @@ public class EntityPrehistoricFloraTeinolophos extends EntityPrehistoricFloraHal
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:kayentatherium_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:repenomamus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:kayentatherium_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:repenomamus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:kayentatherium_death"));
+	            .getObject(new ResourceLocation("lepidodendron:repenomamus_death"));
 	}
 
 	@Nullable

@@ -342,24 +342,24 @@ public class EntityPrehistoricFloraBajadasaurus extends EntityPrehistoricFloraLa
     @Override
     public SoundEvent getAmbientSound() {
         return (SoundEvent) SoundEvent.REGISTRY
-                .getObject(new ResourceLocation("lepidodendron:malawisaurus_roar"));
+                .getObject(new ResourceLocation("lepidodendron:amargasaurus_roar"));
     }
 
     public SoundEvent getAmbientAmbientSound() {
         return (SoundEvent) SoundEvent.REGISTRY
-                .getObject(new ResourceLocation("lepidodendron:malawisaurus_idle"));
+                .getObject(new ResourceLocation("lepidodendron:amargasaurus_idle"));
     }
 
     @Override
     public SoundEvent getHurtSound(DamageSource ds) {
         return (SoundEvent) SoundEvent.REGISTRY
-                .getObject(new ResourceLocation("lepidodendron:malawisaurus_hurt"));
+                .getObject(new ResourceLocation("lepidodendron:amargasaurus_hurt"));
     }
 
     @Override
     public SoundEvent getDeathSound() {
         return (SoundEvent) SoundEvent.REGISTRY
-                .getObject(new ResourceLocation("lepidodendron:malawisaurus_idle"));
+                .getObject(new ResourceLocation("lepidodendron:amargasaurus_idle"));
     }
 
     @Override
