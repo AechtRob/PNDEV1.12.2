@@ -247,25 +247,25 @@ public class EntityPrehistoricFloraYutyrannus extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:yutyrannus_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:lusovenator_roar"));
 	}
 
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:yutyrannus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:lusovenator_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:yutyrannus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:megalosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:yutyrannus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:megalosaurus_death"));
 	}
 
 	@Override

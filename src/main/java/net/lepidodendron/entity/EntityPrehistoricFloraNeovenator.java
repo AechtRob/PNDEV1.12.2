@@ -253,30 +253,26 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:saltriovenator_roar"));
 	}
 
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:tarbosaurus_idle"));
-	}
-
-	public SoundEvent getAmbientAmbientSound() {
-		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:tarbosaurus_idle2"));
+				.getObject(new ResourceLocation("lepidodendron:ceratosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:saltriovenator_hurt"));
 	}
+
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:saltriovenator_death"));
 	}
 
 	@Override
@@ -296,15 +292,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 		if (this.isEntityAlive() && this.rand.nextInt(1000) < this.ambientSoundTime++ && !this.world.isRemote)
 		{
 			this.ambientSoundTime = -this.getAmbientTalkInterval();
-			SoundEvent soundevent = this.getAmbientAmbientSound();
-			if (soundevent != null)
-			{
-				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
-					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
-					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
-				}
-			}
+
 		}
 
 		//Sometimes stand up and look around:

@@ -10,7 +10,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandWadingBase;
-import net.lepidodendron.entity.render.entity.RenderDaurlong;
 import net.lepidodendron.entity.render.entity.RenderDemandasaurus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -417,24 +416,24 @@ public class EntityPrehistoricFloraDemandasaurus extends EntityPrehistoricFloraL
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:brachytrachelopan_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:dicraeosaurus_idle"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:brachytrachelopan_idle"));
+				.getObject(new ResourceLocation("lepidodendron:dicraeosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:brachytrachelopan_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:dicraeosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:brachytrachelopan_death"));
+	            .getObject(new ResourceLocation("lepidodendron:dicraeosaurus_death"));
 	}
 
 	@Override

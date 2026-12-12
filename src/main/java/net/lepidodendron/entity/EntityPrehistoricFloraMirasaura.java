@@ -273,7 +273,7 @@ public class EntityPrehistoricFloraMirasaura extends EntityPrehistoricFloraLandC
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation(""));
+	            .getObject(new ResourceLocation("lepidodendron:longisquama_idle"));
 	}
 
 	@Override

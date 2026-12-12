@@ -8,7 +8,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
-import net.lepidodendron.entity.render.entity.RenderDimetrodon;
 import net.lepidodendron.entity.render.entity.RenderDimetrodon_teutonis;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -196,19 +195,19 @@ public class EntityPrehistoricFloraDimetrodon_teutonis extends EntityPrehistoric
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:remigiomontanus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:edaphosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:remigiomontanus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:edaphosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:remigiomontanus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:edaphosaurus_death"));
 	}
 
 	@Override

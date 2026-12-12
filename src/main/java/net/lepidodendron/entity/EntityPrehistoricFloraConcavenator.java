@@ -243,24 +243,24 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:concavenator_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:koleken_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:concavenator_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:koleken_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:concavenator_death"));
+	            .getObject(new ResourceLocation("lepidodendron:koleken_death"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:concavenator_idle"));
+				.getObject(new ResourceLocation("lepidodendron:koleken_idle"));
 	}
 
 	@Override

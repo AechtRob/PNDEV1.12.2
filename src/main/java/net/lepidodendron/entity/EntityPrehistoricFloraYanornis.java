@@ -280,19 +280,19 @@ public class EntityPrehistoricFloraYanornis extends EntityPrehistoricFloraLandCl
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yanornis_idle"));
+			.getObject(new ResourceLocation("lepidodendron:tietasaura_idle"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yanornis_hurt"));
+			.getObject(new ResourceLocation("lepidodendron:tietasaura_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yanornis_death"));
+			.getObject(new ResourceLocation("lepidodendron:tietasaura_death"));
 	}
 
 	@Override
