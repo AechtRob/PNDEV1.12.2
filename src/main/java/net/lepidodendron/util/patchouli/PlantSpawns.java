@@ -203,10 +203,6 @@ public class PlantSpawns {
                 || plantStr.equalsIgnoreCase("small_fern")) {
             return "fern";
         }
-        if (plantStr.equalsIgnoreCase("banksia_1")
-                || plantStr.equalsIgnoreCase("banksia_2")) {
-            return "banksia";
-        }
         if (plantStr.equalsIgnoreCase("sapling")
                 || plantStr.equalsIgnoreCase("lepidodendron")) {
             return "lepidodendron";
@@ -226,10 +222,6 @@ public class PlantSpawns {
         if (plantStr.equalsIgnoreCase("algal_reef")
                 || plantStr.equalsIgnoreCase("algal_reef_sticky")) {
             return "reef_algal";
-        }
-        if (plantStr.equalsIgnoreCase("protea")
-                || plantStr.equalsIgnoreCase("protea_1")) {
-            return "protea";
         }
         if (plantStr.equalsIgnoreCase("green_algae_mat")
                 || plantStr.equalsIgnoreCase("green_codium_algae")
@@ -312,7 +304,9 @@ public class PlantSpawns {
    }
 
     public static String getHyperlink(String plantStr) {
-        //Anything we need to her do here for some reason:
+        if (plantStr.equalsIgnoreCase("seaweed")) {
+            return "algae_green";
+        }
 
         plantStr = plantStr.replace("_item", "");
         return plantStr;
@@ -354,6 +348,16 @@ public class PlantSpawns {
     }
 
     public static String getAmendedAdv(String string) {
+        if (string.equalsIgnoreCase("sea_grass")) {
+            return "seagrass";
+        }
+        if (string.equalsIgnoreCase("seaweed")) {
+            return "algae_green";
+        }
+        if (string.equalsIgnoreCase("macrocystis_kelp")
+                || string.equalsIgnoreCase("nereocystis_kelp")) {
+            return "kelp";
+        }
         if (string.equalsIgnoreCase("green_algae_mat")
                 || string.equalsIgnoreCase("green_codium_algae")
                 || string.equalsIgnoreCase("green_crusted_algae")

@@ -291,6 +291,44 @@
 			"imageid12": "4",
 			"imageid13": "4",
 			"imageid14": "4"
+		},
+		{
+			"type": "lepidodendron:dimensionspawns16",
+			"dimid": "4",
+			"imageid0": "4",
+			"imageid1": "4",
+			"imageid2": "4",
+			"imageid3": "4",
+			"imageid4": "4",
+			"imageid5": "4",
+			"imageid6": "4",
+			"imageid7": "4",
+			"imageid8": "4",
+			"imageid9": "4",
+			"imageid10": "4",
+			"imageid11": "4",
+			"imageid12": "4",
+			"imageid13": "4",
+			"imageid14": "4"
+		},
+		{
+			"type": "lepidodendron:dimensionspawns17",
+			"dimid": "4",
+			"imageid0": "4",
+			"imageid1": "4",
+			"imageid2": "4",
+			"imageid3": "4",
+			"imageid4": "4",
+			"imageid5": "4",
+			"imageid6": "4",
+			"imageid7": "4",
+			"imageid8": "4",
+			"imageid9": "4",
+			"imageid10": "4",
+			"imageid11": "4",
+			"imageid12": "4",
+			"imageid13": "4",
+			"imageid14": "4"
 		}
 	]
 }
