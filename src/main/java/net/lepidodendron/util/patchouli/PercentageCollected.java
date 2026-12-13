@@ -301,8 +301,8 @@ public class PercentageCollected {
                                 if (name.indexOf(")") >= 0) {
                                     nameSimple = name.substring(name.indexOf(")"));
                                 }
-                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)))) {
-                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)));
+                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)))) {
+                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)));
                                 }
                             }
                         }
@@ -620,8 +620,8 @@ public class PercentageCollected {
                                 if (name.indexOf(")") >= 0) {
                                     nameSimple = name.substring(name.indexOf(")"));
                                 }
-                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)))) {
-                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)));
+                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)))) {
+                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)));
                                 }
                             }
                         }
@@ -876,8 +876,8 @@ public class PercentageCollected {
                                 if (name.indexOf(")") >= 0) {
                                     nameSimple = name.substring(name.indexOf(")"));
                                 }
-                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)))) {
-                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(entry)));
+                                if (!DimensionSpawns.alreadyInList(spawnListInterim, new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)))) {
+                                    spawnListInterim.add(new DimensionSpawns.PPEntry(nameSimple, name, DimensionSpawns.getIconPath(name)));
                                 }
                             }
                         }
