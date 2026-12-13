@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_venetoraptor"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "lepidodendron:venetoraptor_raw"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_venetoraptor.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_venetoraptor.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

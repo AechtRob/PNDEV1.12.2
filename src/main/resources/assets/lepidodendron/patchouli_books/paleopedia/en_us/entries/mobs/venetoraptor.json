@@ -1,0 +1,27 @@
+{
+	"name": "Venetoraptor",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/venetoraptor_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_venetoraptor",
+	"pages": [
+		{
+			"type": "quest",
+			"trigger": "lepidodendron:pf_adv_book_venetoraptor",
+			"title": "Venetoraptor",
+			"text": "$(l)Temporal Range:$() Late Triassic"
+		},
+		{
+			"type": "entity",
+			"name": "Venetoraptor",
+			"entity": "lepidodendron:prehistoric_flora_venetoraptor",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"type": "text",
+			"advancement": "lepidodendron:pf_adv_book_venetoraptor",
+			"text": ""
+		}
+	]
+}
