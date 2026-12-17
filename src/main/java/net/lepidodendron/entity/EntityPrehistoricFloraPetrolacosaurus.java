@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraPetrolacosaurus extends EntityPrehistoricFlor
 		minWidth = 0.10F;
 		maxWidth = 0.30F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 3.0D;
+		maxHealthAgeable = 5.0D;
 	}
 
 	@Override

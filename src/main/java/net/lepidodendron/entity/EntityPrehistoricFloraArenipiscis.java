@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraArenipiscis extends EntityPrehistoricFloraAge
 		minWidth = 0.2F;
 		maxWidth = 0.8F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 8.0D;
 	}
 
 

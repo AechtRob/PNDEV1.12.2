@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraLangobardisaurus extends EntityPrehistoricFlo
 		minWidth = 0.10F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

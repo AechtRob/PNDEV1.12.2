@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 		minWidth = 0.20F;
 		maxWidth = 0.8F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 18.0D;
 		GRAPPLE_ANIMATION = Animation.create(getGrappleLength());
 		GRAPPLE_ANIMATION_FEMALE = Animation.create(getGrappleLength());
 		PREEN_ANIMATION = Animation.create(100);

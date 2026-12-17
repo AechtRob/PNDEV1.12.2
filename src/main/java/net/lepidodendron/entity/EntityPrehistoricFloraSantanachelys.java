@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraSantanachelys extends EntityPrehistoricFloraS
 		minWidth = 0.1F;
 		maxWidth = 0.7F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 23.0D;
+		maxHealthAgeable = 5.0D;
 		EAT_ANIMATION = Animation.create(40);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

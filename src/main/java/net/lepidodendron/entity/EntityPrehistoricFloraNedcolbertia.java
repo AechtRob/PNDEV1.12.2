@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraNedcolbertia extends EntityPrehistoricFloraLa
 		minWidth = 0.18F;
 		maxWidth = 0.5F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 15;
+		maxHealthAgeable = 12.0D;
 		SCRATCH_LEFT_ANIMATION = Animation.create(140);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

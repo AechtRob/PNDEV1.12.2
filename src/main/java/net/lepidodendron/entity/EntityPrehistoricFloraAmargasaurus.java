@@ -60,7 +60,7 @@ public class EntityPrehistoricFloraAmargasaurus extends EntityPrehistoricFloraLa
         minWidth = 0.1F;
         maxWidth = 1.8F;
         maxHeight = 2.7F;
-        maxHealthAgeable = 75.0D;
+        maxHealthAgeable = 100.0D;
         NOISE_ANIMATION = Animation.create(30);
         if (FMLCommonHandler.instance().getSide().isClient()) {
             tailBuffer = new ChainBuffer();

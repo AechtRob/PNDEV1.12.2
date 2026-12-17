@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraDickosteus extends EntityPrehistoricFloraAgea
 		minWidth = 0.2F;
 		maxWidth = 0.3F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 4.0D;
 	}
 
 

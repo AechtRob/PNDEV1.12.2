@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraDiandongosuchus extends EntityPrehistoricFlor
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 23.0D;
+		maxHealthAgeable = 16.0D;
 		EAT_ANIMATION = Animation.create(20);
 		STAND_ANIMATION = Animation.create(400);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraSquatina extends EntityPrehistoricFloraAgeabl
 		minWidth = 0.2F;
 		maxWidth = 0.7F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 12.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

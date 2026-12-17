@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraOtwayemys extends EntityPrehistoricFloraLandB
 		minWidth = 0.2F;
 		maxWidth = 0.6F;
 		maxHeight = 0.45F;
-		maxHealthAgeable = 7.0D;
+		maxHealthAgeable = 5.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 	}
 

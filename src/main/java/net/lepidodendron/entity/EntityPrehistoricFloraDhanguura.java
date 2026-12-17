@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraDhanguura extends EntityPrehistoricFloraAgeab
 		minWidth = 0.2F;
 		maxWidth = 0.8F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 

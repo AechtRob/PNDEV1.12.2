@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraRiojasuchus extends EntityPrehistoricFloraLan
 		minWidth = 0.15F;
 		maxWidth = 0.85F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 23.0D;
+		maxHealthAgeable = 15.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

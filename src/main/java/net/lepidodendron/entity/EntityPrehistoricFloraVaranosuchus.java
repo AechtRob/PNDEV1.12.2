@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraVaranosuchus extends EntityPrehistoricFloraLa
 		minWidth = 0.15F;
 		maxWidth = 0.2F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 6.0D;
+		maxHealthAgeable = 12.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

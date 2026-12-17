@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraConcavotectum extends EntityPrehistoricFloraA
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 18.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

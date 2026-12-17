@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraAustralovenator extends EntityPrehistoricFlor
 		minWidth = 0.20F;
 		maxWidth = 1F;
 		maxHeight = 2F;
-		maxHealthAgeable = 70.0D;
+		maxHealthAgeable = 55.0D;
 		STAND_ANIMATION = Animation.create(280);
 		NOISE_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

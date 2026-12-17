@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraLaganosuchus extends EntityPrehistoricFloraSw
 		minWidth = 0.1F;
 		maxWidth = 0.7F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 32.0D;
 		EAT_ANIMATION = Animation.create(35);
 		BASK_ANIMATION = Animation.create(560);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraMyobradypterygius extends EntityPrehistoricFl
 		minWidth = 0.15F;
 		maxWidth = 1.2F;
 		maxHeight = 0.85F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 35.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

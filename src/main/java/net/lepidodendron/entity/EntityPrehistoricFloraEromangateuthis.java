@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraEromangateuthis extends EntityPrehistoricFlor
 		minWidth = 0.2F;
 		maxWidth = 1.5F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 	@Override

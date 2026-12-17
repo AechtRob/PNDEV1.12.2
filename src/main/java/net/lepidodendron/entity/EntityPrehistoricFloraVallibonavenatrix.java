@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraVallibonavenatrix extends EntityPrehistoricFl
 		minWidth = 0.20F;
 		maxWidth = 0.95F;
 		maxHeight = 1.6F;
-		maxHealthAgeable = 70;
+		maxHealthAgeable = 50.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

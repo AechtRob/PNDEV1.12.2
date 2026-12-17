@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraGaiasia extends EntityPrehistoricFloraSwimmin
 		minWidth = 0.12F;
 		maxWidth = 1.5F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 13.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

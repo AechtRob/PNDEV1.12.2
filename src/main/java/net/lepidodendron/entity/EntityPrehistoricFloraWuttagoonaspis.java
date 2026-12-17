@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraWuttagoonaspis extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.75F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 14.0D;
 	}
 
 	@Override

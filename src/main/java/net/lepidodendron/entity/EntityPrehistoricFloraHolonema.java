@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraHolonema extends EntityPrehistoricFloraSwimmi
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 2.0D;
+		maxHealthAgeable = 10.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

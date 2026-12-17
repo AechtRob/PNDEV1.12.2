@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraKujdanowiaspis extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 0.55F;
 		maxHeight = 0.40F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 	}
 
 	@Override

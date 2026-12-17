@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraArizonasaurus extends EntityPrehistoricFloraL
 		minWidth = 0.15F;
 		maxWidth = 0.85F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 35.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

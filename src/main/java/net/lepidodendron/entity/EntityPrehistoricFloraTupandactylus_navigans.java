@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 		minWidth = 0.10F;
 		maxWidth = 0.9F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 18.0;
+		maxHealthAgeable = 15.0D;
 		setNoAI(!true);
 		enablePersistence();
 		STAND_ANIMATION = Animation.create(105);

@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraPholidosteus extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 8.0D;
 	}
 
 	@Override

@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraAustrosaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.1F;
 		maxWidth = 3.0F;
 		maxHeight = 5F;
-		maxHealthAgeable = 250.0D;
+		maxHealthAgeable = 160.0D;
 		LOOK_ANIMATION = Animation.create(160);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

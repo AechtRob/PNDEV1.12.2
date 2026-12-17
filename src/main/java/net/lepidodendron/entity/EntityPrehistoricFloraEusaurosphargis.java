@@ -60,7 +60,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 		minWidth = 0.10F;
 		maxWidth = 0.3F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 		IDLE1 = Animation.create(15);
 		IDLE2 = Animation.create(760); //Burrow
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 		minWidth = 0.20F;
 		maxWidth = 1.75F;
 		maxHeight = 2.3F;
-		maxHealthAgeable = 80.0D;
+		maxHealthAgeable = 50.0D;
 		STAND_ANIMATION = Animation.create(36);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
 		minWidth = 0.2F;
 		maxWidth = 0.85F;
 		maxHeight = 1.1F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 30.0D;
 		STAND_ANIMATION = Animation.create(60);
         ALERT_ANIMATION = Animation.create(60);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

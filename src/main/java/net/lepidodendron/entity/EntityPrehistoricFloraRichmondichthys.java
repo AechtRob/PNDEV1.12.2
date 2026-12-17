@@ -39,7 +39,7 @@ public class EntityPrehistoricFloraRichmondichthys extends EntityPrehistoricFlor
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 5.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	@Override

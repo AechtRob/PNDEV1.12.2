@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 		minWidth = 0.05F;
 		maxWidth = 1.0F;
 		maxHeight = 1.52F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 20.0D;
 		STAND_ANIMATION = Animation.create(125);
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 		minWidth = 0.20F;
 		maxWidth = 2.5F;
 		maxHeight = 3.5F;
-		maxHealthAgeable = 100.0D;
+		maxHealthAgeable = 75.0D;
 		STAND_ANIMATION = Animation.create(280);
 		NOISE_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

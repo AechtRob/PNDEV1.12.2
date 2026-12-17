@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraNeoceratodus extends EntityPrehistoricFloraSw
 		minWidth = 0.4F;
 		maxWidth = 0.8F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	public static String getHabitat() {

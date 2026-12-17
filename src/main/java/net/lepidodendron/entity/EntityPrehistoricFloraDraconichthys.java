@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraA
 		minWidth = 0.15F;
 		maxWidth = 0.5F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 15.0D;
 	}
 
 	@Override

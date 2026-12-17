@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraRetodus extends EntityPrehistoricFloraSwimmin
 		minWidth = 0.4F;
 		maxWidth = .9F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	public static String getHabitat() {

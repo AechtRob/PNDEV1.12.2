@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.20F;
 		maxWidth = 2F;
 		maxHeight = 2.5F;
-		maxHealthAgeable = 170;
+		maxHealthAgeable = 100.0D;
 		STAND_ANIMATION = Animation.create(550);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraCallawayasaurus extends EntityPrehistoricFlor
 		minWidth = 0.1F;
 		maxWidth = 1.5F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 55.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraEukaia extends EntityPrehistoricFloraAgeableF
 		minWidth = 0.2F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 4.0D;
 	}
 
 

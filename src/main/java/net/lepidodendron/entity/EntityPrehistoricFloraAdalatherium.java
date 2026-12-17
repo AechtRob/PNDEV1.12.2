@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 		minWidth = 0.1F;
 		maxWidth = 0.2F;
 		maxHeight = 0.1F;
-		maxHealthAgeable = 4.0D;
+		maxHealthAgeable = 8.0D;
 		STAND_ANIMATION = Animation.create(110);
 	}
 
