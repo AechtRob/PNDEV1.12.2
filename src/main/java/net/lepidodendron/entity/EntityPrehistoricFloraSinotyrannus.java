@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraSinotyrannus extends EntityPrehistoricFloraLa
 		minWidth = 0.20F;
 		maxWidth = 1.75F;
 		maxHeight = 1.8F;
-		maxHealthAgeable = 70.0D;
+		maxHealthAgeable = 80.0D;
 		STAND_ANIMATION = Animation.create(150);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

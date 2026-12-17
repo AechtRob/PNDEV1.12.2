@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraEastmanosteus extends EntityPrehistoricFloraA
 		minWidth = 0.2F;
 		maxWidth = 0.7F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 18.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

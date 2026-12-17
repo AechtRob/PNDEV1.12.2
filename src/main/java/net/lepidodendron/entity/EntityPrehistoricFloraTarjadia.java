@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTarjadia extends EntityPrehistoricFloraLandBa
 		minWidth = 0.15F;
 		maxWidth = 0.85F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 36.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

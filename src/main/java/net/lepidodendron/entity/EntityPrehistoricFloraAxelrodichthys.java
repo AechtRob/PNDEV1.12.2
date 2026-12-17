@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraAxelrodichthys extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 1.5F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 50.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	@Override

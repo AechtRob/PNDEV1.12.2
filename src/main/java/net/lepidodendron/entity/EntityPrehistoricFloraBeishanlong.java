@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 		minWidth = 0.05F;
 		maxWidth = 0.49F;
 		maxHeight = 0.52F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 80.0D;
 		STAND_ANIMATION = Animation.create(105);
 		SAND_ANIMATION = Animation.create(605);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

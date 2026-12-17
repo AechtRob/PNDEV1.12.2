@@ -58,10 +58,10 @@ public class EntityPrehistoricFloraWaeringoscorpio extends EntityPrehistoricFlor
 		maxWidth = 0.30F;
 		maxHeight = 0.30F;
 		if (getIsBaby()) {
-			maxHealthAgeable = 1.0D;
+			maxHealthAgeable = 2.0D;
 		}
 		else {
-			maxHealthAgeable = 3.0D;
+			maxHealthAgeable = 2.0D;
 		}
 	}
 	@Override

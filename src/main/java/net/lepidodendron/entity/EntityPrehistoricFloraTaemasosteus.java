@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraTaemasosteus extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 0.8F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 8.0D;
 	}
 
 

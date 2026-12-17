@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTypothorax extends EntityPrehistoricFloraLand
 		minWidth = 0.3F;
 		maxWidth = 0.99F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 25.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraEosinopteryx extends EntityPrehistoricFloraLa
 		minWidth = 0.20F;
 		maxWidth = 0.5F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 5.0D;
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

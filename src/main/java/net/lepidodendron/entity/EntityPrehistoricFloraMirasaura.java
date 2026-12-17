@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraMirasaura extends EntityPrehistoricFloraLandC
 		minWidth = 0.10F;
 		maxWidth = 0.30F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 6.0D;
+		maxHealthAgeable = 3.0D;
 	}
 
 	@Override

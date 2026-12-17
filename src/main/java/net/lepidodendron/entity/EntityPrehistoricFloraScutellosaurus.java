@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraScutellosaurus extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 0.85F;
 		maxHeight = 1.1F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 14.0D;
 		STAND_ANIMATION = Animation.create(60);
         ALERT_ANIMATION = Animation.create(200);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

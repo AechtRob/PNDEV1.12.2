@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraShachemys extends EntityPrehistoricFloraSwimm
 		minWidth = 0.1F;
 		maxWidth = 0.4F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 6.0D;
+		maxHealthAgeable = 4.0D;
 		EAT_ANIMATION = Animation.create(40);
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 		STAND_ANIMATION = Animation.create(480);

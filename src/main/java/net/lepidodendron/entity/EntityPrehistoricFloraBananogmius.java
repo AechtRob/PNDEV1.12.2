@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraBananogmius extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 14.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraLurdusaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.2F;
 		maxWidth = 0.85F;
 		maxHeight = 1.1F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 80.0D;
 		STAND_ANIMATION = Animation.create(70);
         ALERT_ANIMATION = Animation.create(110);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -39,7 +39,7 @@ public class EntityPrehistoricFloraTeinolophos extends EntityPrehistoricFloraHal
 		minWidth = 0.12F;
 		maxWidth = 0.7F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 4.0D;
 	}
 
     @Override

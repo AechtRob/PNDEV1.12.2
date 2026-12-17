@@ -39,7 +39,7 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 		minWidth = 0.12F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 5.0D;
 		STAND_ANIMATION = Animation.create(30);
 		ALERT_ANIMATION = Animation.create(35);
 	}

@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraRemigiomontanus extends EntityPrehistoricFlor
 		minWidth = 0.10F;
 		maxWidth = 0.46F;
 		maxHeight = 0.55F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 8.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

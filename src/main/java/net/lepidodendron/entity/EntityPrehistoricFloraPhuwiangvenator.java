@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraPhuwiangvenator extends EntityPrehistoricFlor
 		minWidth = 0.20F;
 		maxWidth = 0.8F;
 		maxHeight = 1.4F;
-		maxHealthAgeable = 40.0D;
+		maxHealthAgeable = 55.0D;
 		GRAPPLE_ANIMATION = Animation.create(getGrappleLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

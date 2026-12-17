@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraMontsecosuchus extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 7.0D;
 		EAT_ANIMATION = Animation.create(30);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(80);

@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraYanornis extends EntityPrehistoricFloraLandCl
 		minWidth = 0.3F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 4.0D;
+		maxHealthAgeable = 6.0D;
 	}
 
 	@Override

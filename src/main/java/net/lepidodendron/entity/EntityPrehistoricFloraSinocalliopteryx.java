@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraSinocalliopteryx extends EntityPrehistoricFlo
 		minWidth = 0.20F;
 		maxWidth = 0.5F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 4;
+		maxHealthAgeable = 18.0D;
 		STAND_ANIMATION = Animation.create(390);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

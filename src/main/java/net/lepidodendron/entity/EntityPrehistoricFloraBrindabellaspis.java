@@ -41,7 +41,7 @@ public class EntityPrehistoricFloraBrindabellaspis extends EntityPrehistoricFlor
 		minWidth = 0.2F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 	}
 
 	@Override

@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraParringtonia extends EntityPrehistoricFloraLa
 		minWidth = 0.15F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 21.0D;
+		maxHealthAgeable = 15.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

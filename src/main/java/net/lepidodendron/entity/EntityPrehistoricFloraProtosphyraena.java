@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraProtosphyraena extends EntityPrehistoricFlora
 		minWidth = 0.5F;
 		maxWidth = 1F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

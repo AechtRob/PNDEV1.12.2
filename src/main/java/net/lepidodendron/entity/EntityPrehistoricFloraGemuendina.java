@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraGemuendina extends EntityPrehistoricFloraAgea
 		minWidth = 0.2F;
 		maxWidth = 0.47F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 4.0D;
+		maxHealthAgeable = 8.0D;
 	}
 
 	@Override
