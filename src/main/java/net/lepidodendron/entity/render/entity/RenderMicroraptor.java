@@ -35,7 +35,7 @@ public class RenderMicroraptor extends RenderLivingBaseWithBook<EntityPrehistori
                 break;
 
             case EAST: case SOUTH: case WEST: case NORTH:
-                GlStateManager.translate(0.0F, 0.05F, 0.4F);
+                GlStateManager.translate(0.0F, 0.05F, 0.44F);
                 GlStateManager.rotate(0.0F, 1.0F, 0.0F, 0.0F);
                 break;
 

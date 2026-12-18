@@ -38,7 +38,7 @@ public class RenderXianglong extends RenderLivingBaseWithBook<EntityPrehistoricF
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0F, 0.05F, -0.07F);
+                GlStateManager.translate(0.0F, 0.05F, -entityLiving.width * 0.5F);
                 GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
             case UP:

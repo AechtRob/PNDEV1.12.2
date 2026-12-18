@@ -33,7 +33,7 @@ public class RenderNorellius extends RenderLivingBaseWithBook<EntityPrehistoricF
             default:
                 break;
 
-            case EAST: case WEST: case NORTH: case SOUTH: case DOWN:
+            case EAST: case WEST: case NORTH: case SOUTH:
                 GlStateManager.translate(0.0F, 0.05F, -0.1F);
                 GlStateManager.rotate(0, 1.0F, 0.0F, 0.0F);
                 break;

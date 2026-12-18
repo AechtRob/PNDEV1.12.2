@@ -33,8 +33,8 @@ public class RenderVenetoraptor extends RenderLivingBaseWithBook<EntityPrehistor
             default:
                 break;
 
-            case EAST: case WEST: case NORTH: case SOUTH: case DOWN:
-                GlStateManager.translate(0.0F, 0.05F, 0.15F);
+            case EAST: case WEST: case NORTH: case SOUTH:
+                GlStateManager.translate(0.0F, 0.05F, 0.342F);
                 GlStateManager.rotate(0, 1.0F, 0.0F, 0.0F);
                 break;
 

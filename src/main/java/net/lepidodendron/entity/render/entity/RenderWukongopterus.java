@@ -63,7 +63,7 @@ public class RenderWukongopterus extends RenderLivingBaseWithBook<EntityPrehisto
     @Override
     protected void applyRotations(EntityPrehistoricFloraWukongopterus entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
-        float getOffset = 0.37F;
+        float getOffset = entityLiving.width * 0.5F + 0.03F * entityLiving.getAgeScale();
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN: case UP:
             default:
