@@ -35,10 +35,12 @@ public class RenderOzimek extends RenderLivingBaseWithBook<EntityPrehistoricFlor
 
         switch (entityLiving.getClimbFacing()) {
             case DOWN:
+                GlStateManager.translate(0.0F, 0.012F * entityLiving.getAgeScale(), 0.0F);
+                break;
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0F, 0.05F, -0.15F);
+                GlStateManager.translate(0.0F, 0.05F, -entityLiving.width * 0.5F);
                 GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
             case UP:

@@ -94,6 +94,8 @@ public class RenderLacewing extends RenderLivingBaseVariantModels<EntityPrehisto
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN:
+                GlStateManager.translate(0.0F, 0.018F, 0.0F);
+                break;
             default:
                 break;
             case EAST:

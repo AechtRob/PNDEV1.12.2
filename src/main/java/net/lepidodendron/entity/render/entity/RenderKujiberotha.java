@@ -31,7 +31,7 @@ public class RenderKujiberotha extends RenderLivingBaseWithBook<EntityPrehistori
     protected void applyRotations(EntityPrehistoricFloraKujiberotha entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
 
-        float getOffset = 0.08F;
+        float getOffset = entityLiving.width * 0.5F;
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN:
             default:

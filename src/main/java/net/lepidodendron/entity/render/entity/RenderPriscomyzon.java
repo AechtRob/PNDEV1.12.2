@@ -31,6 +31,11 @@ public class RenderPriscomyzon extends RenderLivingBaseWithBook<EntityPrehistori
 
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN:
+                if (entityLiving.isSitting()) {
+                    // The underside is at model Y 21, three units above the floor.
+                    GlStateManager.translate(0.0F, -3.0F * getScaler() / 16.0F, 0.0F);
+                }
+                break;
             default:
                 break;
             case EAST:

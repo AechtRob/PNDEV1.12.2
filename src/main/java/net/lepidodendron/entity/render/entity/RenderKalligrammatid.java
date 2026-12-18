@@ -66,6 +66,8 @@ public class RenderKalligrammatid extends RenderLivingBaseWithBook<EntityPrehist
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN:
+                GlStateManager.translate(0.0F, 0.02F, 0.0F);
+                break;
             default:
                 break;
             case EAST:
