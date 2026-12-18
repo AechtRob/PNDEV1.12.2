@@ -15,6 +15,7 @@ import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
 import net.minecraft.network.datasync.EntityDataManager;
 import net.minecraft.util.DamageSource;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.World;
@@ -174,6 +175,11 @@ public abstract class EntityPrehistoricFloraLeapingInsectBase extends EntityPreh
 			if(this.getJumpCooldown() <= 0 && !this.getIsFlying() && this.isOnGround() && this.getIsMoving() && !this.isReallyInWater() && !this.getIsLaunching() && !this.getIsClimbing()){
 				this.jump();
 				this.setJumpCooldown(rand.nextInt(jumpCooldown()));
+			}
+
+			if (((!this.onGround) || this.getIsJumping()) && (!this.getIsClimbing()) && this.canFly() && this.ticksExisted % 20 == 0 && !world.isRemote) {
+				this.playSound((net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
+						.getObject(new ResourceLocation("lepidodendron:bug_flight")), this.getSoundVolume(), 1);
 			}
 		}
 
