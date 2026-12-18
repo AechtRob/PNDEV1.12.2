@@ -96,7 +96,7 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 		return new Animation[]{ATTACK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, GRAPPLE_ANIMATION};
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Late Cretaceous";}
 
 	@Override
 	public int getEatLength() {

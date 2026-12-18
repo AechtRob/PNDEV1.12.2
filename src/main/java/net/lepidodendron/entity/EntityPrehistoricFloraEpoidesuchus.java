@@ -11,7 +11,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraFishBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraSwimmingAmphibianBase;
-import net.lepidodendron.entity.render.entity.RenderAntarctopelta;
 import net.lepidodendron.entity.render.entity.RenderEpoidesuchus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -90,7 +89,7 @@ public class EntityPrehistoricFloraEpoidesuchus extends EntityPrehistoricFloraSw
 
 
 	public static String getPeriod() {
-		return "Triassic";
+		return "Late Cretaceous";
 	}
 
 	//public static String getHabitat() {

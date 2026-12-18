@@ -255,7 +255,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 		return 2; //large
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Late Cretaceous";}
 
 	@Override
 	public int getEatLength() {
