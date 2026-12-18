@@ -858,7 +858,7 @@ public class ModelStruthiomimus extends ModelBasePalaeopedia {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         } else if (ee.getAnimation() == ee.LAY_ANIMATION) {
             animLay(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
-        } else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The noise anim
+        } else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The noise anim "call"
             animNoise(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.STAND_ANIMATION) {
@@ -5594,6 +5594,7 @@ public class ModelStruthiomimus extends ModelBasePalaeopedia {
         this.setRotateAngle(head, head.rotateAngleX + (float) Math.toRadians(0), head.rotateAngleY + (float) Math.toRadians(0), head.rotateAngleZ + (float) Math.toRadians(0));
 
     }
+
     public void animDisp(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraStruthiomimus entity = (EntityPrehistoricFloraStruthiomimus) entitylivingbaseIn;
         int animCycle = 160;

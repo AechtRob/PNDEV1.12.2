@@ -11,6 +11,7 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderStruthiomimus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
+import net.lepidodendron.entity.util.IScreamer;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.Functions;
@@ -20,6 +21,7 @@ import net.minecraft.block.material.Material;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.EnumCreatureAttribute;
 import net.minecraft.entity.SharedMonsterAttributes;
 import net.minecraft.entity.player.EntityPlayer;
@@ -38,11 +40,13 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 import java.util.List;
 
-public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
+public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraLandBase implements IScreamer, IAdvancementGranter, ITrappableLand {
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
+	private boolean screaming;
+	private int alarmCooldown;
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
 	public Animation GRAPPLE_ANIMATION;
@@ -72,14 +76,45 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 
 	}
 
+	public int getPanicLength() {
+		return 20;
+	}
+
 	@Override
 	public Animation[] getAnimations() {
 		return new Animation[]{DRINK_ANIMATION, ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, GRAPPLE_ANIMATION, STAND_ANIMATION};
 	}
 
 	@Override
+	public boolean attackEntityFrom(DamageSource ds, float i) {
+		Entity e = ds.getTrueSource();
+		if (e instanceof EntityLivingBase && (!(this instanceof EntityPrehistoricFloraStruthiomimus))) {
+			EntityLivingBase ee = (EntityLivingBase) e;
+			this.setAlarmTarget(ee);
+			List<EntityPrehistoricFloraStruthiomimus> Struthiomimus = this.world.getEntitiesWithinAABB(EntityPrehistoricFloraStruthiomimus.class, new AxisAlignedBB(this.getPosition().add(-8, -4, -8), this.getPosition().add(8, 4, 8)));
+			for (EntityPrehistoricFloraStruthiomimus currentStruthiomimus : Struthiomimus) {
+				if (!(currentStruthiomimus instanceof EntityPrehistoricFloraStruthiomimus)) {
+					currentStruthiomimus.setAnimation(NO_ANIMATION);
+					currentStruthiomimus.setRevengeTarget(ee);
+					currentStruthiomimus.setAlarmTarget(ee);
+					currentStruthiomimus.alarmCooldown = rand.nextInt(20);
+				}
+			}
+		}
+		return super.attackEntityFrom(ds, i);
+	}
+
+	@Override
 	public int getEggType(@Nullable String PNType) {
 		return 0; //small
+	}
+
+	public void setScreaming(boolean screaming) {
+		this.screaming = screaming;
+	}
+
+	public boolean getScreaming() {
+		return this.screaming;
 	}
 
 	@Override
@@ -229,19 +264,29 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 	public void onEntityUpdate() {
 		super.onEntityUpdate();
 
+		if (this.alarmCooldown > 0) {
+			this.alarmCooldown -= 1;
+		}
+		if (this.getScreaming() && alarmCooldown <= 0) {
+			this.playAlarmSound();
+		}
+
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null && this.getAlarmTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			int num = this.rand.nextInt(10);
 
-			if(num < 5) {
+			if (num < 5) {
 				this.setAnimation(STAND_ANIMATION);
 			} else  {
 				 {
 					this.setAnimation(STAND_ANIMATION);
 				}
 			}
-
+			SoundEvent soundevent = this.getAlertSound();
+			if (soundevent != null) {
+				this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
+			}
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
@@ -280,13 +325,14 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 		tasks.addTask(1, new EntityTemptAI(this, 1, false, true, (float) this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE).getAttributeValue() * 0.33F));
 		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, false));
 		tasks.addTask(3, new AttackAI(this, 1.0D, false, this.getAttackLength()));
-		tasks.addTask(4, new GrappleAI(this, 1.0D, false, this.getGrappleLength(), this.getGrappleAnimation(), 0.25));
-		tasks.addTask(5, new LandWanderNestAI(this));
-		tasks.addTask(6, new LandWanderFollowParent(this, 1.05D));
-		tasks.addTask(7, new LandWanderAvoidWaterAI(this, 1.0D, 40));
-		tasks.addTask(8, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));
-		tasks.addTask(9, new EntityWatchClosestAI(this, EntityPrehistoricFloraAgeableBase.class, 8.0F));
-		tasks.addTask(10, new EntityLookIdleAI(this));
+		tasks.addTask(4, new PanicAI(this, 1.0));
+		tasks.addTask(5, new GrappleAI(this, 1.0D, false, this.getGrappleLength(), this.getGrappleAnimation(), 0.25));
+		tasks.addTask(6, new LandWanderNestAI(this));
+		tasks.addTask(7, new LandWanderFollowParent(this, 1.05D));
+		tasks.addTask(8, new LandWanderAvoidWaterAI(this, 1.0D, 40));
+		tasks.addTask(9, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));
+		tasks.addTask(10, new EntityWatchClosestAI(this, EntityPrehistoricFloraAgeableBase.class, 8.0F));
+		tasks.addTask(11, new EntityLookIdleAI(this));
 		this.targetTasks.addTask(0, new EatItemsEntityPrehistoricFloraAgeableBaseAI(this, 1));
 		this.targetTasks.addTask(1, new EntityHurtByTargetSmallerThanMeAI(this, false));
 		//this.targetTasks.addTask(2, new HuntForDietEntityPrehistoricFloraAgeableBaseAI(this, EntityLivingBase.class, true, (Predicate<Entity>) entity -> entity instanceof EntityLivingBase, 0.1F, 1.2F, false));
@@ -297,6 +343,10 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 		return ArrayUtils.addAll(DietString.PLANTS);
 	}
 
+	@Override
+	public boolean panics() {
+		return true;
+	}
 
 	@Override
 	public int grappleChance() {
@@ -331,7 +381,6 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 	public boolean grappleEntityAsMob(Entity entity) {
 		if (this.getAnimation() == NO_ANIMATION) {
 			this.setAnimation(this.getGrappleAnimation());
-			//System.err.println("set attack");
 		}
 		return false;
 	}
@@ -474,6 +523,34 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 		}
 		return LepidodendronMod.STRUTHIOMIMUS_LOOT;
 	}
+
+
+
+	public SoundEvent getAlarmSound() {
+		return (SoundEvent) SoundEvent.REGISTRY
+				.getObject(new ResourceLocation("lepidodendron:struthiomimus_alarm"));
+	}
+
+	public SoundEvent getAlertSound() {
+		return (SoundEvent) SoundEvent.REGISTRY
+				.getObject(new ResourceLocation("lepidodendron:struthiomimus_alert"));
+	}
+
+
+	public void playAlarmSound()
+	{
+		SoundEvent soundevent = this.getAlarmSound();
+		//System.err.println("looking for alarm sound");
+		if (soundevent != null && this.getAnimation() == NO_ANIMATION)
+		{
+			//System.err.println("playing alarm sound");
+			this.setAnimation(ROAR_ANIMATION);
+			this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
+			this.alarmCooldown = 20;
+		}
+	}
+	
+	
 	//Rendering taxidermy:
 	//--------------------
     public static double offsetWall(@Nullable String variant) {

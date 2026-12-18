@@ -183,7 +183,10 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 	public boolean grappleEntityAsMob(Entity entity) {
 		if (this.getAnimation() == NO_ANIMATION) {
 			this.setAnimation(this.getGrappleAnimation());
-			//System.err.println("set attack");
+			SoundEvent soundevent = this.getDisplaySound();
+			if (soundevent != null) {
+				this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
+			}
 		}
 		return false;
 	}
@@ -390,13 +393,13 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:olorotitan_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:muttaburrasaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:olorotitan_death"));
+	            .getObject(new ResourceLocation("lepidodendron:muttaburrasaurus_death"));
 	}
 
 	@Override
@@ -416,6 +419,10 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			if (this.getAnimation() == NO_ANIMATION) {
 				this.setAnimation(STAND_ANIMATION);
+				SoundEvent soundevent = this.getAlertSound();
+				if (soundevent != null) {
+					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
+				}
 			}
 			this.standCooldown = 2000;
 		}
@@ -424,6 +431,16 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 			this.setAnimation(NO_ANIMATION);
 		}
 
+	}
+
+	public SoundEvent getAlertSound() {
+		return (SoundEvent) SoundEvent.REGISTRY
+				.getObject(new ResourceLocation("lepidodendron:olorotitan_alert"));
+	}
+
+	public SoundEvent getDisplaySound() {
+		return (SoundEvent) SoundEvent.REGISTRY
+				.getObject(new ResourceLocation("lepidodendron:olorotitan_display"));
 	}
 
 	@Override
@@ -475,9 +492,9 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 		//Propagate alert from the roar signal:
 		if ((!this.world.isRemote) && this.getAnimation() == ROAR_ANIMATION && this.getWarnTarget() != null
 			&& this.getAnimationTick() > this.ROAR_ANIMATION.getDuration() * 0.75) {
-			List<EntityPrehistoricFloraOlorotitan> Camptosaurus = this.world.getEntitiesWithinAABB(EntityPrehistoricFloraOlorotitan.class, new AxisAlignedBB(this.getPosition().add(-12, -6, -12), this.getPosition().add(12, 6, 12)));
-			for (EntityPrehistoricFloraOlorotitan currentCamptosaurus : Camptosaurus) {
-				currentCamptosaurus.setRevengeTarget(this.getWarnTarget());
+			List<EntityPrehistoricFloraOlorotitan> Olorotitan = this.world.getEntitiesWithinAABB(EntityPrehistoricFloraOlorotitan.class, new AxisAlignedBB(this.getPosition().add(-12, -6, -12), this.getPosition().add(12, 6, 12)));
+			for (EntityPrehistoricFloraOlorotitan currentOlorotitan : Olorotitan) {
+				currentOlorotitan.setRevengeTarget(this.getWarnTarget());
 			}
 		}
 

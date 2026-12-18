@@ -18045,5 +18045,161 @@
         "stream": false
       }
     ]
+  },
+
+  "struthiomimus_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:struthiomimus_call",
+        "stream": false
+      }
+    ]
+  },
+  "struthiomimus_hurt": {
+    "sounds": [
+      {
+        "name": "lepidodendron:struthiomimus_hurt01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:struthiomimus_hurt02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:struthiomimus_hurt03",
+        "stream": false
+      }
+    ]
+  },
+  "struthiomimus_death": {
+    "sounds": [
+      {
+        "name": "lepidodendron:struthiomimus_death",
+        "stream": false
+      }
+    ]
+  },
+  "struthiomimus_alarm": {
+    "sounds": [
+      {
+        "name": "lepidodendron:struthiomimus_alarm01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:struthiomimus_alarm02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:struthiomimus_alarm03",
+        "stream": false
+      }
+    ]
+  },
+  "struthiomimus_alert": {
+    "sounds": [
+      {
+        "name": "lepidodendron:struthiomimus_alert",
+        "stream": false
+      }
+    ]
+  },
+
+  "olorotitan_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:olorotitan_call",
+        "stream": false
+      }
+    ]
+  },
+  "olorotitan_display": {
+    "sounds": [
+      {
+        "name": "lepidodendron:olorotitan_display",
+        "stream": false
+      }
+    ]
+  },
+  "olorotitan_alert": {
+    "sounds": [
+      {
+        "name": "lepidodendron:olorotitan_alert",
+        "stream": false
+      }
+    ]
+  },
+
+  "adalatherium_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:adalatherium_call",
+        "stream": false
+      }
+    ]
+  },
+  "adalatherium_hurt": {
+    "sounds": [
+      {
+        "name": "lepidodendron:adalatherium_hurt01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:adalatherium_hurt02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:adalatherium_hurt03",
+        "stream": false
+      }
+    ]
+  },
+  "adalatherium_death": {
+    "sounds": [
+      {
+        "name": "lepidodendron:adalatherium_death",
+        "stream": false
+      }
+    ]
+  },
+
+  "thalassodromeus_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:thalassodromeus_call",
+        "stream": false
+      }
+    ]
+  },
+  "thalassodromeus_hurt": {
+    "sounds": [
+      {
+        "name": "lepidodendron:thalassodromeus_hurt01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:thalassodromeus_hurt02",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:thalassodromeus_hurt03",
+        "stream": false
+      }
+    ]
+  },
+  "thalassodromeus_death": {
+    "sounds": [
+      {
+        "name": "lepidodendron:thalassodromeus_death",
+        "stream": false
+      }
+    ]
+  },
+  "thalassodromeus_alarm": {
+    "sounds": [
+      {
+        "name": "lepidodendron:thalassodromeus_alarm",
+        "stream": false
+      }
+    ]
   }
 }
