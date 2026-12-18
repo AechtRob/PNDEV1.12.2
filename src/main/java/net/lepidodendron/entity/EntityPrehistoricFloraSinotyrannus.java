@@ -332,7 +332,7 @@ public class EntityPrehistoricFloraSinotyrannus extends EntityPrehistoricFloraLa
 
 	public SoundEvent getAlertSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:eocarcharia_alert"));
+				.getObject(new ResourceLocation("lepidodendron:eocarcharia_roar"));
 	}
 
 	public void playAlertSound()

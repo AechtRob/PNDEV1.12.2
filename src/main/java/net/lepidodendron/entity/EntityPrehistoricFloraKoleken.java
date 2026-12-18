@@ -301,7 +301,7 @@ public class EntityPrehistoricFloraKoleken extends EntityPrehistoricFloraLandCar
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:koleken_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:koleken_alert"));
 	}
 
 	@Override

@@ -262,13 +262,13 @@ public class EntityPrehistoricFloraTrilophosaurus extends EntityPrehistoricFlora
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:trilophosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:teraterpeton_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:trilophosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:teraterpeton_death"));
 	}
 
 

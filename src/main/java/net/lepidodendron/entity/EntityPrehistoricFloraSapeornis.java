@@ -285,7 +285,7 @@ public class EntityPrehistoricFloraSapeornis extends EntityPrehistoricFloraLandC
 
 	public SoundEvent getDisplaySound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:sapeornis_display"));
+				.getObject(new ResourceLocation("lepidodendron:eoconfuciusornis_display"));
 	}
 
 	public void playAlarmSound()

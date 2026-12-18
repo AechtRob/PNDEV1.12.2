@@ -193,19 +193,19 @@ public class EntityPrehistoricFloraJeholotriton extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:chunerpeton_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:chunerpeton_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:hyogobatrachus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:chunerpeton_death"));
+	            .getObject(new ResourceLocation("lepidodendron:hyogobatrachus_death"));
 	}
 
 	@Override

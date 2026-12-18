@@ -255,7 +255,7 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 
 	public SoundEvent getRoarSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:anteosaurus_roar"));
+				.getObject(new ResourceLocation("lepidodendron:anteosaurus_threat"));
 	}
 
 	@Override

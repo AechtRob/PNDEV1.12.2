@@ -378,24 +378,24 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beishanlong_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannomimus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beishanlong_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannomimus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beishanlong_death"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannomimus_death"));
 	}
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:beishanlong_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:tyrannomimus_alarm"));
 	}
 
 

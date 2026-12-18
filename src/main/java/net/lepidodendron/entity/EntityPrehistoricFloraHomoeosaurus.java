@@ -159,7 +159,7 @@ public class EntityPrehistoricFloraHomoeosaurus extends EntityPrehistoricFloraLa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:clevosaurus_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override

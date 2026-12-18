@@ -363,7 +363,7 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 
 	@Override
 	public SoundEvent getAmbientSound() {
-		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation("lepidodendron:orthoptera_idle"));
+		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation("lepidodendron:archaboilus_chirp"));
 	}
 
 	@Override

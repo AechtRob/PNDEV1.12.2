@@ -313,19 +313,19 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:protoceratops_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:liaoceratops_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:protoceratops_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:liaoceratops_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:protoceratops_death"));
+	            .getObject(new ResourceLocation("lepidodendron:liaoceratops_death"));
 	}
 
 

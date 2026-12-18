@@ -206,19 +206,19 @@ public class EntityPrehistoricFloraTemnodontosaurus extends EntityPrehistoricFlo
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:temnodontosaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:shonisaurus_idle"));
 	}
 
 	public SoundEvent getBlowholeSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:temnodontosaurus_blowhole"));
+				.getObject(new ResourceLocation("lepidodendron:shonisaurus_blowhole"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		if (this.isReallyInWater()) {
 			return (SoundEvent) SoundEvent.REGISTRY
-					.getObject(new ResourceLocation("lepidodendron:temnodontosaurus_hurt"));
+					.getObject(new ResourceLocation("lepidodendron:shonisaurus_hurt"));
 		}
 		else {
 			return this.getBlowholeSound();
@@ -228,7 +228,7 @@ public class EntityPrehistoricFloraTemnodontosaurus extends EntityPrehistoricFlo
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:temnodontosaurus_death"));
+				.getObject(new ResourceLocation("lepidodendron:shonisaurus_death"));
 	}
 
 	@Override

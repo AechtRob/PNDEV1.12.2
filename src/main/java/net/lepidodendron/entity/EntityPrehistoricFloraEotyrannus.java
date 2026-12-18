@@ -274,24 +274,24 @@ public class EntityPrehistoricFloraEotyrannus extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:eotyrannus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:guanlong_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:eotyrannus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:guanlong_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:eotyrannus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:guanlong_death"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:eotyrannus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:guanlong_idle"));
 	}
 
 	@Override

@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraPantylus extends EntityPrehistoricFloraSwimmi
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:pantylus_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override

@@ -269,7 +269,7 @@ public class EntityPrehistoricFloraSinocalliopteryx extends EntityPrehistoricFlo
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:coelophysis_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:compsognathus_alarm"));
 	}
 
 	public void playAlarmSound()

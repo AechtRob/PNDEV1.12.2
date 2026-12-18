@@ -221,7 +221,7 @@ public class EntityPrehistoricFloraEoraptor extends EntityPrehistoricFloraLandBa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:eoraptor_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:eoraptor_idle"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {

@@ -240,19 +240,19 @@ public class EntityPrehistoricFloraMonjurosuchus extends EntityPrehistoricFloraS
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hyphalosaurus_idle"));
+				.getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hyphalosaurus_hurt"));
+				.getObject(new ResourceLocation("lepidodendron:kaganaias_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hyphalosaurus_death"));
+				.getObject(new ResourceLocation("lepidodendron:kaganaias_death"));
 	}
 
 	@Override

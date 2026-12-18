@@ -252,7 +252,7 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:mussaurus_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:plateosaurus_roar"));
 	}
 
 	@Override

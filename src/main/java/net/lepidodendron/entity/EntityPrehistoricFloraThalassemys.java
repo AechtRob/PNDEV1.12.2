@@ -168,13 +168,13 @@ public class EntityPrehistoricFloraThalassemys extends EntityPrehistoricFloraSwi
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:thalassemys_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:thalassemys_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:turtle_hurt"));
 	}
 
 	//@Override
@@ -185,7 +185,7 @@ public class EntityPrehistoricFloraThalassemys extends EntityPrehistoricFloraSwi
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:thalassemys_death"));
+	            .getObject(new ResourceLocation("lepidodendron:turtle_death"));
 	}
 
 	//@Override

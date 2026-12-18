@@ -233,7 +233,7 @@ public class EntityPrehistoricFloraShaochilong extends EntityPrehistoricFloraLan
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:megalosaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:megalosaurus_roar"));
 	}
 
 	public void playAlarmSound()

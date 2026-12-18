@@ -386,7 +386,7 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 
 	public SoundEvent getChatterSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:tietasaura_chatter"));
+				.getObject(new ResourceLocation("lepidodendron:tietasaura_idle"));
 	}
 
 	public void playAlarmSound()
