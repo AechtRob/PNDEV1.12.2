@@ -36,10 +36,10 @@ public class EntityPrehistoricFloraAustelliscus extends EntityPrehistoricFloraAg
 
 	public EntityPrehistoricFloraAustelliscus(World world) {
 		super(world);
-		setSize(0.5F, 0.4F);
-		minWidth = 0.1F;
-		maxWidth = 0.5F;
-		maxHeight = 0.4F;
+		setSize(0.254858F, 0.203887F);
+		minWidth = 0.050972F;
+		maxWidth = 0.254858F;
+		maxHeight = 0.203887F;
 		maxHealthAgeable = 7.0D;
 	}
 

@@ -11,7 +11,7 @@ import net.minecraft.util.ResourceLocation;
 public class RenderElrhazosaurus extends RenderLivingBaseWithBook<EntityPrehistoricFloraElrhazosaurus> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/elrhazosaurus.png");
 
-    public static float getScaler() {return 0.7f;}
+    public static float getScaler() {return 0.517799F;}
     public RenderElrhazosaurus(RenderManager mgr) {
         super(mgr, new ModelElrhazosaurus(), 0.3f);
     }

@@ -35,10 +35,10 @@ public class EntityPrehistoricFloraOzimek extends EntityPrehistoricFloraLandClim
 
 	public EntityPrehistoricFloraOzimek(World world) {
 		super(world);
-		setSize(0.3F, 0.3F);
-		minWidth = 0.3F;
-		maxWidth = 0.3F;
-		maxHeight = 0.3F;
+		setSize(0.51F, 0.51F);
+		minWidth = 0.51F;
+		maxWidth = 0.51F;
+		maxHeight = 0.51F;
 		maxHealthAgeable = 4.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

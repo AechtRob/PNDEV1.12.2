@@ -52,10 +52,10 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 
 	public EntityPrehistoricFloraElrhazosaurus(World world) {
 		super(world);
-		setSize(0.375F, 0.6F);
-		minWidth = 0.12F;
-		maxWidth = 0.375F;
-		maxHeight = 0.5F;
+		setSize(0.277393F, 0.443828F);
+		minWidth = 0.088766F;
+		maxWidth = 0.277393F;
+		maxHeight = 0.369857F;
 		maxHealthAgeable = 14.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

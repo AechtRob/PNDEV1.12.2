@@ -50,10 +50,10 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 
 	public EntityPrehistoricFloraBernissartia(World world) {
 		super(world);
-		setSize(0.3F, 0.3F);
-		minWidth = 0.1F;
-		maxWidth = 0.3F;
-		maxHeight = 0.3F;
+		setSize(0.201117F, 0.201117F);
+		minWidth = 0.067039F;
+		maxWidth = 0.201117F;
+		maxHeight = 0.201117F;
 		maxHealthAgeable = 8.0D;
 		EAT_ANIMATION = Animation.create(30);
 		BASK_ANIMATION = Animation.create(600);

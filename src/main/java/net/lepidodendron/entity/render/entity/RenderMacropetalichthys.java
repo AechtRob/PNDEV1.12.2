@@ -12,7 +12,7 @@ public class RenderMacropetalichthys extends RenderLivingBaseWithBook<EntityPreh
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/macropetalichthys.png");
 
     public static float getScaler() {
-        return 0.75F;
+        return 0.491468F;
     }
     public RenderMacropetalichthys(RenderManager mgr) {
         super(mgr, new ModelMacropetalichthys(), 0.3f);

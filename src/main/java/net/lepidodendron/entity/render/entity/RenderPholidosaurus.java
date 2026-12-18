@@ -11,7 +11,7 @@ import net.minecraft.util.ResourceLocation;
 public class RenderPholidosaurus extends RenderLivingBaseWithBook<EntityPrehistoricFloraPholidosaurus> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/pholidosaurus.png");
 
-    public static float getScaler() {return 0.75f;}
+    public static float getScaler() {return 0.6F;}
     public RenderPholidosaurus(RenderManager mgr) {
         super(mgr, new ModelPholidosaurus(), 0.3f);
     }

@@ -37,10 +37,10 @@ public class EntityPrehistoricFloraIstiodactylus extends EntityPrehistoricFloraL
 
 	public EntityPrehistoricFloraIstiodactylus(World world) {
 		super(world);
-		setSize(0.85F, 0.5F);
-		minWidth = 0.10F;
-		maxWidth = 0.85F;
-		maxHeight = 0.5F;
+		setSize(1.275F, 0.75F);
+		minWidth = 0.15F;
+		maxWidth = 1.275F;
+		maxHeight = 0.75F;
 		maxHealthAgeable = 10.0D;
 		setNoAI(!true);
 		enablePersistence();

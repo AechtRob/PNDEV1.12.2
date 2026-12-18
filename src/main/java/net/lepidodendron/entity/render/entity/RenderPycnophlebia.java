@@ -13,9 +13,7 @@ public class RenderPycnophlebia extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE_F = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/pycnophlebia.png");
 
 
-    public static float getScaler() {
-        return 0.7F * 0.14F;
-    }
+    public static float getScaler() { return 0.1813F;}
     public RenderPycnophlebia(RenderManager mgr) {
         super(mgr, new ModelPycnophlebia(), 0.0f);
         this.addLayer(new LayerPycnophlebiaWing(this));

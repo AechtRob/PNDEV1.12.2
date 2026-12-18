@@ -17,7 +17,7 @@ public class RenderStruthiomimus extends RenderLivingBaseWithBook<EntityPrehisto
     }
 
     public static float getScaler() {
-        return 0.9F;
+        return 0.692974F;
     }
 
     @Override

@@ -45,10 +45,10 @@ public class EntityPrehistoricFloraArenipiscis extends EntityPrehistoricFloraAge
 			this.moveHelper = new EntityPrehistoricFloraArenipiscis.SwimmingMoveHelperBase();
 			this.navigator = new PathNavigateSwimmer(this, world);
 		}
-		setSize(0.8F, 0.3F);
-		minWidth = 0.2F;
-		maxWidth = 0.8F;
-		maxHeight = 0.3F;
+		setSize(0.556498F, 0.208687F);
+		minWidth = 0.139124F;
+		maxWidth = 0.556498F;
+		maxHeight = 0.208687F;
 		maxHealthAgeable = 8.0D;
 	}
 

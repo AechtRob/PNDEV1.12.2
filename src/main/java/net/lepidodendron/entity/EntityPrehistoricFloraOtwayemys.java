@@ -48,10 +48,10 @@ public class EntityPrehistoricFloraOtwayemys extends EntityPrehistoricFloraLandB
 
 	public EntityPrehistoricFloraOtwayemys(World world) {
 		super(world);
-		setSize(0.6F, 0.45F);
-		minWidth = 0.2F;
-		maxWidth = 0.6F;
-		maxHeight = 0.45F;
+		setSize(0.36F, 0.27F);
+		minWidth = 0.12F;
+		maxWidth = 0.36F;
+		maxHeight = 0.27F;
 		maxHealthAgeable = 5.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 	}

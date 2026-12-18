@@ -12,7 +12,7 @@ public class RenderBernissartia extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/bernissartia.png");
 
     public static float getScaler() {
-        return 0.4F;
+        return 0.268156F;
     }
     public RenderBernissartia(RenderManager mgr) {
         super(mgr, new ModelBernissartia(), 0.0f);

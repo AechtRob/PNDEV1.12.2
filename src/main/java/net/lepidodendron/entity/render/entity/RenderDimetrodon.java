@@ -15,7 +15,7 @@ public class RenderDimetrodon extends RenderLivingBaseWithBook<EntityPrehistoric
         super(mgr, new ModelDimetrodon(), 0.5f);
     }
 
-    public static float getScaler() {return 0.8f; }
+    public static float getScaler() {return 0.672799F; }
 
     @Override
     public ResourceLocation getEntityTexture(EntityPrehistoricFloraDimetrodon entity) {

@@ -38,10 +38,10 @@ public class EntityPrehistoricFloraAxelrodichthys extends EntityPrehistoricFlora
 
 	public EntityPrehistoricFloraAxelrodichthys(World world) {
 		super(world);
-		setSize(1.5F, 0.95F);
-		minWidth = 0.2F;
-		maxWidth = 1.5F;
-		maxHeight = 0.95F;
+		setSize(0.762195F, 0.482724F);
+		minWidth = 0.101626F;
+		maxWidth = 0.762195F;
+		maxHeight = 0.482724F;
 		maxHealthAgeable = 12.0D;
 	}
 

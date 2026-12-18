@@ -49,10 +49,10 @@ public class EntityPrehistoricFloraPholidosaurus extends EntityPrehistoricFloraS
 
 	public EntityPrehistoricFloraPholidosaurus(World world) {
 		super(world);
-		setSize(0.8F, 0.6F);
-		minWidth = 0.1F;
-		maxWidth = 0.8F;
-		maxHeight = 0.6F;
+		setSize(0.64F, 0.48F);
+		minWidth = 0.08F;
+		maxWidth = 0.64F;
+		maxHeight = 0.48F;
 		maxHealthAgeable = 18.0D;
 		EAT_ANIMATION = Animation.create(35);
 		STAND_ANIMATION = Animation.create(600);

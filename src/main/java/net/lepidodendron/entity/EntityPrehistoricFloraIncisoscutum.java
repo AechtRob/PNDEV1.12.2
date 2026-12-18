@@ -44,10 +44,10 @@ public class EntityPrehistoricFloraIncisoscutum extends EntityPrehistoricFloraAg
 
 	public EntityPrehistoricFloraIncisoscutum(World world) {
 		super(world);
-		setSize(0.3F, 0.2F);
-		minWidth = 0.2F;
-		maxWidth = 0.3F;
-		maxHeight = 0.2F;
+		setSize(0.200837F, 0.133891F);
+		minWidth = 0.133891F;
+		maxWidth = 0.200837F;
+		maxHeight = 0.133891F;
 		maxHealthAgeable = 6.0D;
 	}
 

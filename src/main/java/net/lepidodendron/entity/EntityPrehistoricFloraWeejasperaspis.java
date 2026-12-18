@@ -45,10 +45,10 @@ public class EntityPrehistoricFloraWeejasperaspis extends EntityPrehistoricFlora
 			this.moveHelper = new EntityPrehistoricFloraWeejasperaspis.SwimmingMoveHelperBase();
 			this.navigator = new PathNavigateSwimmer(this, world);
 		}
-		setSize(0.4F, 0.3F);
-		minWidth = 0.2F;
-		maxWidth = 0.4F;
-		maxHeight = 0.3F;
+		setSize(0.259298F, 0.194474F);
+		minWidth = 0.129649F;
+		maxWidth = 0.259298F;
+		maxHeight = 0.194474F;
 		maxHealthAgeable = 6.0D;
 	}
 

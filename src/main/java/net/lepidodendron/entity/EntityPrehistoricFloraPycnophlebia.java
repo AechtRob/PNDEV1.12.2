@@ -56,10 +56,10 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 
 	public EntityPrehistoricFloraPycnophlebia(World world) {
 		super(world);
-		setSize(0.2F, 0.2F);
-		minWidth = 0.1F;
-		maxWidth = 0.2F;
-		maxHeight = 0.2F;
+		setSize(0.37F, 0.37F);
+		minWidth = 0.185F;
+		maxWidth = 0.37F;
+		maxHeight = 0.37F;
 		maxHealthAgeable = 2.0D;
 	}
 

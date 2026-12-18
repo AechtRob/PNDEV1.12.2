@@ -12,7 +12,7 @@ public class RenderTaemasosteus extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/taemasosteus.png");
 
     public static float getScaler() {
-        return 0.68F;
+        return 0.288939F;
     }
     public RenderTaemasosteus(RenderManager mgr) {
         super(mgr, new ModelTaemasosteus(), 0.0f);

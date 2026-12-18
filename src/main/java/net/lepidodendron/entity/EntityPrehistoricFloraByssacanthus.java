@@ -43,10 +43,10 @@ public class EntityPrehistoricFloraByssacanthus extends EntityPrehistoricFloraSw
 
 	public EntityPrehistoricFloraByssacanthus(World world) {
 		super(world);
-		setSize(0.2F, 0.2F);
-		minWidth = 0.1F;
-		maxWidth = 0.2F;
-		maxHeight = 0.2F;
+		setSize(0.122605F, 0.122605F);
+		minWidth = 0.061303F;
+		maxWidth = 0.122605F;
+		maxHeight = 0.122605F;
 		maxHealthAgeable = 4.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

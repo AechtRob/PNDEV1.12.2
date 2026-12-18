@@ -44,10 +44,10 @@ public class EntityPrehistoricFloraMacropetalichthys extends EntityPrehistoricFl
 
 	public EntityPrehistoricFloraMacropetalichthys(World world) {
 		super(world);
-		setSize(0.6F, 0.2F);
-		minWidth = 0.1F;
-		maxWidth = 0.6F;
-		maxHeight = 0.2F;
+		setSize(0.393174F, 0.131058F);
+		minWidth = 0.065529F;
+		maxWidth = 0.393174F;
+		maxHeight = 0.131058F;
 		maxHealthAgeable = 10.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

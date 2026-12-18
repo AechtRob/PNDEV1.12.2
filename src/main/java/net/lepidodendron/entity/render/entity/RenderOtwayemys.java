@@ -15,7 +15,7 @@ public class RenderOtwayemys extends RenderLivingBaseWithBook<EntityPrehistoricF
         super(mgr, new ModelOtwayemys(), 0.0f);
     }
 
-    public static float getScaler() {return 0.38f; }
+    public static float getScaler() {return 0.228F; }
 
     @Override
     public ResourceLocation getEntityTexture(EntityPrehistoricFloraOtwayemys entity) {

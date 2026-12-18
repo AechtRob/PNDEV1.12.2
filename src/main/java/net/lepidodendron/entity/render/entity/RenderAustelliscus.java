@@ -12,7 +12,7 @@ public class RenderAustelliscus extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/austelliscus.png");
 
     public static float getScaler() {
-        return 0.43F;
+        return 0.219178F;
     }
     public RenderAustelliscus(RenderManager mgr) {
         super(mgr, new ModelAustelliscus(), 0.0f);

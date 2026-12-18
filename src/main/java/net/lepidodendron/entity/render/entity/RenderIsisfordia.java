@@ -12,7 +12,7 @@ public class RenderIsisfordia extends RenderLivingBaseWithBook<EntityPrehistoric
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/isisfordia.png");
 
     public static float getScaler() {
-        return 0.695F;
+        return 0.373673F;
     }
     public RenderIsisfordia(RenderManager mgr) {
         super(mgr, new ModelIsisfordia(), 0.0f);

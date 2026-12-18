@@ -12,7 +12,7 @@ public class RenderByssacanthus extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/byssacanthus.png");
 
     public static float getScaler() {
-        return 0.45F;
+        return 0.275862F;
     }
     public RenderByssacanthus(RenderManager mgr) {
         super(mgr, new ModelByssacanthus(), 0.0f);

@@ -51,10 +51,10 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 
 	public EntityPrehistoricFloraDimetrodon(World world) {
 		super(world);
-		setSize(1.75F, 2.3F);
-		minWidth = 0.20F;
-		maxWidth = 1.75F;
-		maxHeight = 2.3F;
+		setSize(1.471748F, 1.934297F);
+		minWidth = 0.1682F;
+		maxWidth = 1.471748F;
+		maxHeight = 1.934297F;
 		maxHealthAgeable = 50.0D;
 		STAND_ANIMATION = Animation.create(36);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

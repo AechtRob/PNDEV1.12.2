@@ -13,9 +13,7 @@ public class RenderArchaboilus extends RenderLivingBaseWithBook<EntityPrehistori
     public static final ResourceLocation TEXTURE_F = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/archaboilus.png");
 
 
-    public static float getScaler() {
-        return 0.7F * 0.14F;
-    }
+    public static float getScaler() { return 0.1813F;}
     public RenderArchaboilus(RenderManager mgr) {
         super(mgr, new ModelArchaboilus(), 0.0f);
         this.addLayer(new LayerArchaboilusWing(this));

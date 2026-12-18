@@ -37,7 +37,7 @@ public class EntityPrehistoricFloraChronocancer extends EntityPrehistoricFloraTr
 
 	public EntityPrehistoricFloraChronocancer(World world) {
 		super(world);
-		setSize(0.15F, 0.1F);
+		setSize(0.225F, 0.15F);
 	}
 
 	@Override
