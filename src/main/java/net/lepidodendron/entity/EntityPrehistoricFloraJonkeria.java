@@ -207,7 +207,7 @@ public class EntityPrehistoricFloraJonkeria extends EntityPrehistoricFloraLandBa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:jonkeria_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:jonkeria_idle"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {

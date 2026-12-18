@@ -175,7 +175,7 @@ public class EntityPrehistoricFloraKeichousaurus extends EntityPrehistoricFloraS
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:keichousaurus_idle"));
+				.getObject(new ResourceLocation(""));
 	}
 
 	@Override

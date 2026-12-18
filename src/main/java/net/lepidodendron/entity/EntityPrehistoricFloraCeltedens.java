@@ -162,19 +162,19 @@ public class EntityPrehistoricFloraCeltedens extends EntityPrehistoricFloraLandB
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:celtedens_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:celtedens_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:hyogobatrachus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:celtedens_death"));
+	            .getObject(new ResourceLocation("lepidodendron:hyogobatrachus_death"));
 	}
 
 	@Override

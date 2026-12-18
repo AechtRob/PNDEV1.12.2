@@ -329,7 +329,7 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:scelidosaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:tenontosaurus_alarm"));
 	}
 
 	public void playAlarmSound()

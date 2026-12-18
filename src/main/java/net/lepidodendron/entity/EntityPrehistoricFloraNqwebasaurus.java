@@ -357,19 +357,19 @@ public class EntityPrehistoricFloraNqwebasaurus extends EntityPrehistoricFloraLa
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:nqwebasaurus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:pelecanimimus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:nqwebasaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:pelecanimimus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:nqwebasaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:pelecanimimus_death"));
 	}
 
 

@@ -244,7 +244,7 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:dimetrodon_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:dimetrodon_idle"));
 	}
 
 	@Override

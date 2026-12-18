@@ -253,30 +253,30 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 	@Override
 	public SoundEvent getRoarSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_roar"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannotitan_roar"));
 	}
 
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:tarbosaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:tyrannotitan_idle"));
 	}
 
 	public SoundEvent getAmbientAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:tarbosaurus_idle2"));
+				.getObject(new ResourceLocation("lepidodendron:tyrannotitan_idle2"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannotitan_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tarbosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:tyrannotitan_death"));
 	}
 
 	@Override

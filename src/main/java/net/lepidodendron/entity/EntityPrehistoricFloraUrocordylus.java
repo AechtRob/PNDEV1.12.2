@@ -183,19 +183,19 @@ public class EntityPrehistoricFloraUrocordylus extends EntityPrehistoricFloraSwi
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:urocordylus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:phlegethontia_idle"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:urocordylus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:phlegethontia_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:urocordylus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:phlegethontia_death"));
 	}
 
 	@Override

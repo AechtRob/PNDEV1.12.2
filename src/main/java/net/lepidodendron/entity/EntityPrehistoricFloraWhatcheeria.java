@@ -169,19 +169,19 @@ public class EntityPrehistoricFloraWhatcheeria extends EntityPrehistoricFloraSwi
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:whatcheeria_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:pederpes_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:whatcheeria_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:pederpes_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:whatcheeria_death"));
+	            .getObject(new ResourceLocation("lepidodendron:pederpes_death"));
 	}
 
 	@Override

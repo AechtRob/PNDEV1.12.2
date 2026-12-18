@@ -212,19 +212,19 @@ public class EntityPrehistoricFloraIchthyosaurus extends EntityPrehistoricFloraA
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ophthalmosaurus_idle"));
+				.getObject(new ResourceLocation(""));
 	}
 
 	public SoundEvent getBlowholeSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ophthalmosaurus_blowhole"));
+				.getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		if (this.isReallyInWater()) {
 			return (SoundEvent) SoundEvent.REGISTRY
-					.getObject(new ResourceLocation("lepidodendron:ophthalmosaurus_hurt"));
+					.getObject(new ResourceLocation(""));
 		}
 		else {
 			return this.getBlowholeSound();
@@ -234,7 +234,7 @@ public class EntityPrehistoricFloraIchthyosaurus extends EntityPrehistoricFloraA
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ophthalmosaurus_death"));
+				.getObject(new ResourceLocation(""));
 	}
 
 	@Override

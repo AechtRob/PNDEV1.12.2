@@ -245,7 +245,7 @@ public class EntityPrehistoricFloraScleromochlus extends EntityPrehistoricFloraL
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:scleromochlus_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override

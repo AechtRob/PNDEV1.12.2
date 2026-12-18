@@ -192,13 +192,13 @@ public class EntityPrehistoricFloraCaerorhachis extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:caerorhchis_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:caerorhachis_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:caerorhchis_death"));
+	            .getObject(new ResourceLocation("lepidodendron:caerorhachis_death"));
 	}
 
 	@Override

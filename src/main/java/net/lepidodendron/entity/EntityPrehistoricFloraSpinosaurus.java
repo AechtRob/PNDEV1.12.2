@@ -384,30 +384,30 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:spinosaurus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:torvosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getRoarSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:spinosaurus_roar"));
+				.getObject(new ResourceLocation("lepidodendron:torvosaurus_roar"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:spinosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:torvosaurus_hurt"));
 	}
 
 	public SoundEvent getDisplaySound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:spinosaurus_display"));
+				.getObject(new ResourceLocation("lepidodendron:phuwiangvenator_display"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:spinosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:torvosaurus_death"));
 	}
 
 	@Override

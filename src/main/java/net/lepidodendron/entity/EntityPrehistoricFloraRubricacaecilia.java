@@ -205,19 +205,19 @@ public class EntityPrehistoricFloraRubricacaecilia extends EntityPrehistoricFlor
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:balanerpeton_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:balanerpeton_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:phlegethontia_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:balanerpeton_death"));
+	            .getObject(new ResourceLocation("lepidodendron:phlegethontia_death"));
 	}
 
 	@Override

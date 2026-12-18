@@ -336,25 +336,25 @@ public class EntityPrehistoricFloraBeipiaosaurus extends EntityPrehistoricFloraL
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beipiaosaurus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:falcarius_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beipiaosaurus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:falcarius_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:beipiaosaurus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:falcarius_death"));
 	}
 
 
 	public SoundEvent getAlarmSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:beipiaosaurus_alarm"));
+				.getObject(new ResourceLocation("lepidodendron:incisivosaurus_alarm"));
 	}
 
 	public void playAlarmSound()

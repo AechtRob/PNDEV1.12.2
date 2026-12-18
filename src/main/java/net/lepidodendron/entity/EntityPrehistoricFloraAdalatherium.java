@@ -217,19 +217,19 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hakusanobaatar_idle"));
+				.getObject(new ResourceLocation("lepidodendron:adalatherium_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hakusanobaatar_hurt"));
+				.getObject(new ResourceLocation("lepidodendron:adalatherium_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:hakusanobaatar_death"));
+				.getObject(new ResourceLocation("lepidodendron:adalatherium_death"));
 	}
 
 	@Override

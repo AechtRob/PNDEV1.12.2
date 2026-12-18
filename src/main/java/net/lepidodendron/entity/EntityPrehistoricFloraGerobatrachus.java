@@ -174,19 +174,19 @@ public class EntityPrehistoricFloraGerobatrachus extends EntityPrehistoricFloraS
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:gerobatrachus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:amphibamus_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:gerobatrachus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:amphibamus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:gerobatrachus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:amphibamus_death"));
 	}
 
 	@Override

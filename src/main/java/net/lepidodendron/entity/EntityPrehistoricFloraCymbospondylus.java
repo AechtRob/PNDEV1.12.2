@@ -214,7 +214,7 @@ public class EntityPrehistoricFloraCymbospondylus extends EntityPrehistoricFlora
 
 	public SoundEvent getBlowholeSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:cymbospondylus_blowhole"));
+				.getObject(new ResourceLocation("lepidodendron:shonisaurus_blowhole"));
 	}
 
 	@Override

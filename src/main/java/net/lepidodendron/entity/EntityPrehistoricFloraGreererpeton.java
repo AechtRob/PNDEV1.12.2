@@ -173,13 +173,13 @@ public class EntityPrehistoricFloraGreererpeton extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:greererpeton_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:pholidogaster_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:greererpeton_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:pholidogaster_hurt"));
 	}
 
 	//@Override
@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraGreererpeton extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:greererpeton_death"));
+	            .getObject(new ResourceLocation("lepidodendron:pholidogaster_death"));
 	}
 
 	//@Override

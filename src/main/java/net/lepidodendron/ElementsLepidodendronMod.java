@@ -2286,8 +2286,8 @@ public class ElementsLepidodendronMod implements IFuelHandler, IWorldGenerator {
 				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "tupandactylusnavigans_death")));
 		sounds.put(new ResourceLocation("lepidodendron", "tupandactylusnavigans_alarm"),
 				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "tupandactylusnavigans_alarm")));
-		sounds.put(new ResourceLocation("lepidodendron", "struthiomimums_idle"),
-				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimums_idle")));
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_idle"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_idle")));
 		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_hurt"),
 				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_hurt")));
 		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_death"),

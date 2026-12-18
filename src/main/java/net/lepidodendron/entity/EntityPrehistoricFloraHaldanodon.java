@@ -218,13 +218,13 @@ public class EntityPrehistoricFloraHaldanodon extends EntityPrehistoricFloraSwim
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:haldanodon_idle"));
+				.getObject(new ResourceLocation("lepidodendron:castorocauda_idle"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:haldanodon_hurt"));
+				.getObject(new ResourceLocation("lepidodendron:castorocauda_hurt"));
 	}
 
 	//@Override
@@ -235,7 +235,7 @@ public class EntityPrehistoricFloraHaldanodon extends EntityPrehistoricFloraSwim
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:haldanodon_death"));
+				.getObject(new ResourceLocation("lepidodendron:castorocauda_death"));
 	}
 
 	//@Override

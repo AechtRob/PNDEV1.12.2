@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraCyamodus extends EntityPrehistoricFloraSwimmi
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:cyamodus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:henodus_idle"));
 	}
 
 	@Override

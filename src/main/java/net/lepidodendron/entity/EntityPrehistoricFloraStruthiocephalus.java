@@ -270,7 +270,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:criocephalosaurus_roar"));
+				.getObject(new ResourceLocation("lepidodendron:criocephalosaurus_idle"));
 	}
 
 	@Override

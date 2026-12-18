@@ -357,25 +357,25 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:baryonyx_idle"));
+				.getObject(new ResourceLocation("lepidodendron:eustreptospondylus_idle"));
 	}
 
 	@Override
 	public SoundEvent getRoarSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:baryonyx_roar"));
+				.getObject(new ResourceLocation("lepidodendron:eustreptospondylus_roar"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:baryonyx_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:eustreptospondylus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:baryonyx_death"));
+	            .getObject(new ResourceLocation("lepidodendron:eustreptospondylus_death"));
 	}
 
 	@Override

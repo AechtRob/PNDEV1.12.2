@@ -385,25 +385,25 @@ public class EntityPrehistoricFloraSuchomimus extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:suchomimus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:torvosaurus_idle"));
 	}
 
 	@Override
 	public SoundEvent getRoarSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:suchomimus_roar"));
+				.getObject(new ResourceLocation("lepidodendron:torvosaurus_roar"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:suchomimus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:torvosaurus_hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:suchomimus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:torvosaurus_death"));
 	}
 
 	@Override

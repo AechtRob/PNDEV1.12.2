@@ -197,19 +197,19 @@ public class EntityPrehistoricFloraPlacodus extends EntityPrehistoricFloraSwimmi
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:placodus_idle"));
+	            .getObject(new ResourceLocation("lepidodendron:henodus_idle"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:placodus_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:henodus_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 	    return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:placodus_death"));
+	            .getObject(new ResourceLocation("lepidodendron:henodus_death"));
 	}
 
 	@Override

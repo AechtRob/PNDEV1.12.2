@@ -247,7 +247,7 @@ public class EntityPrehistoricFloraIkechosaurus extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ikechosaurus_hurt"));
+				.getObject(new ResourceLocation("lepidodendron:smallcroc_hurt"));
 	}
 
 	//@Override
@@ -258,7 +258,7 @@ public class EntityPrehistoricFloraIkechosaurus extends EntityPrehistoricFloraSw
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:ikechosaurus_death"));
+				.getObject(new ResourceLocation("lepidodendron:smallcroc_death"));
 	}
 
 	//@Override

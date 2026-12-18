@@ -173,13 +173,13 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tiktaalik_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tiktaalik_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:acanthostega_hurt"));
 	}
 
 	//@Override
@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:tiktaalik_death"));
+	            .getObject(new ResourceLocation("lepidodendron:acanthostega_death"));
 	}
 
 	//@Override

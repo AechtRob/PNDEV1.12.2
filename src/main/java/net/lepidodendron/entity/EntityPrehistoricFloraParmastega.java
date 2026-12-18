@@ -171,13 +171,13 @@ public class EntityPrehistoricFloraParmastega extends EntityPrehistoricFloraSwim
 	@Override
 	public SoundEvent getAmbientSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:parmastega_idle"));
+	            .getObject(new ResourceLocation(""));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:parmastega_hurt"));
+	            .getObject(new ResourceLocation("lepidodendron:acanthostega_hurt"));
 	}
 
 	//@Override
@@ -188,7 +188,7 @@ public class EntityPrehistoricFloraParmastega extends EntityPrehistoricFloraSwim
 	@Override
 	public SoundEvent getDeathSound() {
 	    return (SoundEvent) SoundEvent.REGISTRY
-	            .getObject(new ResourceLocation("lepidodendron:parmastega_death"));
+	            .getObject(new ResourceLocation("lepidodendron:acanthostega_death"));
 	}
 
 	//@Override

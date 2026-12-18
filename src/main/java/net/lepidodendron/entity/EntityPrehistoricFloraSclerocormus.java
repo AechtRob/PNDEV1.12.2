@@ -189,19 +189,19 @@ public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAg
 	@Override
 	public SoundEvent getAmbientSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:sclerocormus_idle"));
+				.getObject(new ResourceLocation("lepidodendron:cartorhynchus_idle"));
 	}
 
 	public SoundEvent getBlowholeSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:sclerocormus_blowhole"));
+				.getObject(new ResourceLocation("lepidodendron:shonisaurus_blowhole"));
 	}
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
 		if (this.isReallyInWater()) {
 			return (SoundEvent) SoundEvent.REGISTRY
-					.getObject(new ResourceLocation("lepidodendron:sclerocormus_hurt"));
+					.getObject(new ResourceLocation("lepidodendron:cartorhynchus_hurt"));
 		}
 		else {
 			return this.getBlowholeSound();
@@ -211,7 +211,7 @@ public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAg
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY
-				.getObject(new ResourceLocation("lepidodendron:sclerocormus_death"));
+				.getObject(new ResourceLocation("lepidodendron:cartorhynchus_death"));
 	}
 
 	@Override
