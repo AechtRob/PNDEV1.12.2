@@ -113,7 +113,7 @@ public class EntityPrehistoricFloraManidens extends EntityPrehistoricFloraLandBa
 		return null;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Jurassic";}
 
 	//public static String getHabitat() {return "Terrestrial Therapsid";}
 

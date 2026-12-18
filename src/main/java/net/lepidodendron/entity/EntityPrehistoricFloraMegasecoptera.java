@@ -309,7 +309,7 @@ public class EntityPrehistoricFloraMegasecoptera extends EntityPrehistoricFloraI
 		return true;
 	}
 
-	public static String getPeriod() {return "Carboniferous - Permian";}
+	public static String getPeriod() {return "Permian";}
 
 	//public static String getHabitat() {return "Terrestrial";}
 

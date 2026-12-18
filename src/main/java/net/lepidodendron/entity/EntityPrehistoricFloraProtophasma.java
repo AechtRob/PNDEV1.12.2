@@ -131,7 +131,7 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 		return 20 + rand.nextInt(40);
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Carboniferous";}
 
 	@Override
 	public int getAdultAge() {

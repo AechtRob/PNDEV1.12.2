@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraAngustidontus extends EntityPrehistoricFloraA
 		return true;
 	}
 
-	public static String getPeriod() {return "Devonian - Carboniferous";}
+	public static String getPeriod() {return "Devonian";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

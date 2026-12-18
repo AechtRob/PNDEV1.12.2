@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraMacromyzon extends EntityPrehistoricFloraTril
 		return true;
 	}
 
-	public static String getPeriod() {return "Devonian";}
+	public static String getPeriod() {return "Silurian";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraDicynodon extends EntityPrehistoricFloraLandB
 		}
 	}
 
-	public static String getPeriod() {return "Triassic";}
+	public static String getPeriod() {return "Permian";}
 
 	//public static String getHabitat() {return "Terrestrial Therapsid";}
 

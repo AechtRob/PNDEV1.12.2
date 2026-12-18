@@ -121,7 +121,7 @@ public class EntityPrehistoricFloraVenetoraptor extends EntityPrehistoricFloraLa
 		}
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Triassic";}
 
 	//public static String getHabitat() {return "Arboreal Therapsid";}
 

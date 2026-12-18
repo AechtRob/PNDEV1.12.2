@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraEctenaspis extends EntityPrehistoricFloraTril
 		return true;
 	}
 
-	public static String getPeriod() {return "Cambrian";}
+	public static String getPeriod() {return "Ordovician";}
 
 	public static String getSize() {return "M";}
 

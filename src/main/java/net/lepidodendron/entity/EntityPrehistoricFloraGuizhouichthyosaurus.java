@@ -70,7 +70,7 @@ public class EntityPrehistoricFloraGuizhouichthyosaurus extends EntityPrehistori
 		return this.getAgeScale() < 0.25;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Triassic";}
 
 	@Override
 	public int airTime() {

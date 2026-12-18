@@ -132,7 +132,7 @@ public class EntityPrehistoricFloraLajasvenator extends EntityPrehistoricFloraLa
 		return 45;
 	}
 
-	public static String getPeriod() {return "Jurassic";}
+	public static String getPeriod() {return "Early Cretaceous";}
 
 	//public static String getHabitat() {return "Terrestrial Therapod Dinosaur";}
 

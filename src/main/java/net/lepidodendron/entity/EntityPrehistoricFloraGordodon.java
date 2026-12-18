@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraGordodon extends EntityPrehistoricFloraLandBa
 		);
 	}
 
-	public static String getPeriod() {return "Carboniferous";}
+	public static String getPeriod() {return "Permian";}
 
 	//public static String getHabitat() {return "Terrestrial Synapsid";}
 

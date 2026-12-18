@@ -108,7 +108,7 @@ public class EntityPrehistoricFloraEosinopteryx extends EntityPrehistoricFloraLa
 		return 40;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Jurassic";}
 
 	//public static String getHabitat() {return "Terrestrial Therapod Dinosaur";}
 
