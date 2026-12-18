@@ -12,7 +12,7 @@ public class RenderArenipiscis extends RenderLivingBaseWithBook<EntityPrehistori
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/arenipiscis.png");
 
     public static float getScaler() {
-        return 0.51F;
+        return 0.354767F;
     }
     public RenderArenipiscis(RenderManager mgr) {
         super(mgr, new ModelArenipiscis(), 0.0f);

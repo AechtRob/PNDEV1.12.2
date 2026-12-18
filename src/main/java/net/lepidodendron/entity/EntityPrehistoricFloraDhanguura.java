@@ -45,10 +45,10 @@ public class EntityPrehistoricFloraDhanguura extends EntityPrehistoricFloraAgeab
 			this.moveHelper = new EntityPrehistoricFloraDhanguura.SwimmingMoveHelperBase();
 			this.navigator = new PathNavigateSwimmer(this, world);
 		}
-		setSize(0.8F, 0.3F);
-		minWidth = 0.2F;
-		maxWidth = 0.8F;
-		maxHeight = 0.3F;
+		setSize(0.432725F, 0.162272F);
+		minWidth = 0.108181F;
+		maxWidth = 0.432725F;
+		maxHeight = 0.162272F;
 		maxHealthAgeable = 12.0D;
 	}
 

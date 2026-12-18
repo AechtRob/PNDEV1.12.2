@@ -15,7 +15,7 @@ public class RenderAragochersis extends RenderLivingBaseWithBook<EntityPrehistor
         super(mgr, new ModelAragochersis(), 0.0f);
     }
 
-    public static float getScaler() {return 0.429f; }
+    public static float getScaler() {return 0.3003F; }
 
     @Override
     public ResourceLocation getEntityTexture(EntityPrehistoricFloraAragochersis entity) {

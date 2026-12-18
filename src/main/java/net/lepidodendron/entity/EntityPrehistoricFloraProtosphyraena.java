@@ -40,10 +40,10 @@ public class EntityPrehistoricFloraProtosphyraena extends EntityPrehistoricFlora
 
 	public EntityPrehistoricFloraProtosphyraena(World world) {
 		super(world);
-		setSize(0.5F, 0.3F);
-		minWidth = 0.5F;
-		maxWidth = 1F;
-		maxHeight = 0.9F;
+		setSize(0.476985F, 0.286191F);
+		minWidth = 0.476985F;
+		maxWidth = 0.953971F;
+		maxHeight = 0.858574F;
 		maxHealthAgeable = 20.0D;
 	}
 

@@ -11,7 +11,7 @@ import net.minecraft.util.ResourceLocation;
 public class RenderNedcolbertia extends RenderLivingBaseWithBook<EntityPrehistoricFloraNedcolbertia> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/nedcolbertia.png");
 
-    public static float getScaler() {return 0.5169F;}
+    public static float getScaler() {return 0.338983F;}
 
     public RenderNedcolbertia(RenderManager mgr) {
         super(mgr, new ModelNedcolbertia(), 0.5f);

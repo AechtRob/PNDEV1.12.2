@@ -12,7 +12,7 @@ public class RenderIncisoscutum extends RenderLivingBaseWithBook<EntityPrehistor
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/incisoscutum.png");
 
     public static float getScaler() {
-        return 0.5f;
+        return 0.334728F;
     }
     public RenderIncisoscutum(RenderManager mgr) {
         super(mgr, new ModelIncisoscutum(), 0.0f);

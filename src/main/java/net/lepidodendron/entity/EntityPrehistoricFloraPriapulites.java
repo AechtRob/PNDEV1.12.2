@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraPriapulites extends EntityPrehistoricFloraTri
 
 	public EntityPrehistoricFloraPriapulites(World world) {
 		super(world);
-		setSize(0.25F, 0.2F);
+		setSize(0.375F, 0.3F);
 	}
 
 	@Override
@@ -130,10 +130,10 @@ public class EntityPrehistoricFloraPriapulites extends EntityPrehistoricFloraTri
 		if (!this.world.isRemote) {
 			if (buried) {
 				this.moveToBlockPosAndAngles(this.getPosition(), this.rotationYaw, this.rotationPitch);
-				this.setSize(0, 0.35F);
+				this.setSize(0F, 0.525F);
 			}
 			else {
-				this.setSize(0.6F, 0.35F);
+				this.setSize(0.9F, 0.525F);
 			}
 			this.dataManager.set(BURIED, buried);
 		}

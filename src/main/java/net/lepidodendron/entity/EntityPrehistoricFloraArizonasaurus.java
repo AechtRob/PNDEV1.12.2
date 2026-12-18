@@ -45,10 +45,10 @@ public class EntityPrehistoricFloraArizonasaurus extends EntityPrehistoricFloraL
 
 	public EntityPrehistoricFloraArizonasaurus(World world) {
 		super(world);
-		setSize(0.85F, 0.65F);
-		minWidth = 0.15F;
-		maxWidth = 0.85F;
-		maxHeight = 0.65F;
+		setSize(0.595F, 0.455F);
+		minWidth = 0.105F;
+		maxWidth = 0.595F;
+		maxHeight = 0.455F;
 		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

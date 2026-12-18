@@ -51,10 +51,10 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 
 	public EntityPrehistoricFloraStruthiomimus(World world) {
 		super(world);
-		setSize(0.49F, 0.52F);
-		minWidth = 0.05F;
-		maxWidth = 1.0F;
-		maxHeight = 1.52F;
+		setSize(0.377286F, 0.400385F);
+		minWidth = 0.038499F;
+		maxWidth = 0.769971F;
+		maxHeight = 1.170356F;
 		maxHealthAgeable = 20.0D;
 		STAND_ANIMATION = Animation.create(125);
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());

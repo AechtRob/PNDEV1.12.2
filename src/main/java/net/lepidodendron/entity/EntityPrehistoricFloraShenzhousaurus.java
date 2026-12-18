@@ -54,10 +54,10 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 
 	public EntityPrehistoricFloraShenzhousaurus(World world) {
 		super(world);
-		setSize(0.5F, 0.9F);
-		minWidth = 0.18F;
-		maxWidth = 0.5F;
-		maxHeight = 0.9F;
+		setSize(0.316717F, 0.57009F);
+		minWidth = 0.114018F;
+		maxWidth = 0.316717F;
+		maxHeight = 0.57009F;
 		maxHealthAgeable = 12.0D;
 		SCRATCH_LEFT_ANIMATION = Animation.create(140);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

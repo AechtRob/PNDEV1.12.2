@@ -11,7 +11,7 @@ import net.minecraft.util.ResourceLocation;
 public class RenderShenzhousaurus extends RenderLivingBaseWithBook<EntityPrehistoricFloraShenzhousaurus> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/shenzhousaurus.png");
 
-    public static float getScaler() {return 0.5169F;}
+    public static float getScaler() {return 0.327422F;}
 
     public RenderShenzhousaurus(RenderManager mgr) {
         super(mgr, new ModelShenzhousaurus(), 0.5f);

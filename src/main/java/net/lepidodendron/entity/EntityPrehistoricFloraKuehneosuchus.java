@@ -35,10 +35,10 @@ public class EntityPrehistoricFloraKuehneosuchus extends EntityPrehistoricFloraL
 
 	public EntityPrehistoricFloraKuehneosuchus(World world) {
 		super(world);
-		setSize(0.3F, 0.3F);
-		minWidth = 0.3F;
-		maxWidth = 0.3F;
-		maxHeight = 0.3F;
+		setSize(0.525F, 0.525F);
+		minWidth = 0.525F;
+		maxWidth = 0.525F;
+		maxHeight = 0.525F;
 		maxHealthAgeable = 4.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

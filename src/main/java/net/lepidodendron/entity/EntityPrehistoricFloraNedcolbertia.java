@@ -54,10 +54,10 @@ public class EntityPrehistoricFloraNedcolbertia extends EntityPrehistoricFloraLa
 
 	public EntityPrehistoricFloraNedcolbertia(World world) {
 		super(world);
-		setSize(0.5F, 0.9F);
-		minWidth = 0.18F;
-		maxWidth = 0.5F;
-		maxHeight = 0.9F;
+		setSize(0.3279F, 0.59022F);
+		minWidth = 0.118044F;
+		maxWidth = 0.3279F;
+		maxHeight = 0.59022F;
 		maxHealthAgeable = 12.0D;
 		SCRATCH_LEFT_ANIMATION = Animation.create(140);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -45,10 +45,10 @@ public class EntityPrehistoricFloraTaemasosteus extends EntityPrehistoricFloraAg
 			this.moveHelper = new EntityPrehistoricFloraTaemasosteus.SwimmingMoveHelperBase();
 			this.navigator = new PathNavigateSwimmer(this, world);
 		}
-		setSize(0.8F, 0.3F);
-		minWidth = 0.2F;
-		maxWidth = 0.8F;
-		maxHeight = 0.3F;
+		setSize(0.339928F, 0.127473F);
+		minWidth = 0.084982F;
+		maxWidth = 0.339928F;
+		maxHeight = 0.127473F;
 		maxHealthAgeable = 8.0D;
 	}
 

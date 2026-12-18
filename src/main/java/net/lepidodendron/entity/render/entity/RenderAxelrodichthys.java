@@ -12,7 +12,7 @@ public class RenderAxelrodichthys extends RenderLivingBaseWithBook<EntityPrehist
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/axelrodichthys.png");
 
     public static float getScaler() {
-        return 0.8F;
+        return 0.406504F;
     }
     public RenderAxelrodichthys(RenderManager mgr) {
         super(mgr, new ModelAxelrodichthys(), 0.0f);

@@ -37,10 +37,10 @@ public class EntityPrehistoricFloraBrindabellaspis extends EntityPrehistoricFlor
 
 	public EntityPrehistoricFloraBrindabellaspis(World world) {
 		super(world);
-		setSize(0.5F, 0.3F);
-		minWidth = 0.2F;
-		maxWidth = 0.5F;
-		maxHeight = 0.3F;
+		setSize(0.25F, 0.15F);
+		minWidth = 0.1F;
+		maxWidth = 0.25F;
+		maxHeight = 0.15F;
 		maxHealthAgeable = 6.0D;
 	}
 

@@ -12,7 +12,7 @@ public class RenderBrindabellaspis extends RenderLivingBaseWithBook<EntityPrehis
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/brindabellaspis.png");
 
     public static float getScaler() {
-        return 0.7F * 0.63F;
+        return 0.2205F;
     }
     public RenderBrindabellaspis(RenderManager mgr) {
         super(mgr, new ModelBrindabellaspis(), 0.0f);

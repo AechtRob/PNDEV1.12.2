@@ -10,7 +10,7 @@ import net.minecraft.util.ResourceLocation;
 
 public class RenderPriapulites extends RenderLivingBaseWithBook<EntityPrehistoricFloraPriapulites> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/priapulites.png");
-    public static float getScaler() {return 0.25F;}
+    public static float getScaler() {return 0.375F;}
 
     public RenderPriapulites(RenderManager mgr) {
         super(mgr, new ModelPriapulites(), 0.0f);

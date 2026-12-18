@@ -50,11 +50,11 @@ public class EntityPrehistoricFloraIsisfordia extends EntityPrehistoricFloraSwim
 
 	public EntityPrehistoricFloraIsisfordia(World world) {
 		super(world);
-		setSize(0.6F, 0.6F);
-		minWidth = 0.1F;
-		maxWidth = 0.6F;
-		maxHeight = 0.6F;
-		maxHealthAgeable = 15.0D;
+		setSize(0.322595F, 0.322595F);
+		minWidth = 0.053766F;
+		maxWidth = 0.322595F;
+		maxHeight = 0.322595F;
+		maxHealthAgeable = 10.0D;
 		EAT_ANIMATION = Animation.create(30);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(80);
