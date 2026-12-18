@@ -29,7 +29,12 @@ public class RenderNoripterus extends RenderLivingBaseWithBook<EntityPrehistoric
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
         float getOffset = 0.0F;
         switch (entityLiving.getAttachmentFacing()) {
-            case DOWN: case UP:
+            case UP:
+                if (entityLiving.getAttachmentPos() != null) {
+                    GlStateManager.translate(0.0F, 0.014F * entityLiving.getAgeScale(), 0.0F);
+                }
+                break;
+            case DOWN:
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:

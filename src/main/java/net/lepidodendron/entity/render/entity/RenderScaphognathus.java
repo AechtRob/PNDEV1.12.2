@@ -27,7 +27,7 @@ public class RenderScaphognathus extends RenderLivingBaseWithBook<EntityPrehisto
     @Override
     protected void applyRotations(EntityPrehistoricFloraScaphognathus entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
-        float getOffset = 0.175F;
+        float getOffset = 0.135F * entityLiving.getAgeScale();
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN: case UP:
             default:

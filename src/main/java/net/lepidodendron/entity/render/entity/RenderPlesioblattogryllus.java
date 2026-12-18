@@ -37,8 +37,8 @@ public class RenderPlesioblattogryllus extends RenderLivingBaseWithBook<EntityPr
             case WEST:
             case NORTH:
             case SOUTH:
-                GlStateManager.translate(0.0F, 0.1F, -0.05F);
-                GlStateManager.rotate(0.0F, 1.0F, 0.0F, 0.0F);
+                GlStateManager.translate(0.0F, 0.1F, -entityLiving.width * 0.5F);
+                GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
             case UP:
                 GlStateManager.translate(0.0F, 0.5F, 0.0F);

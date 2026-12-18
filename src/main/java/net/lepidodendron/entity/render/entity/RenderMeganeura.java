@@ -30,7 +30,7 @@ public class RenderMeganeura extends RenderLivingBaseWithBook<EntityPrehistoricF
     @Override
     protected void applyRotations(EntityPrehistoricFloraMeganeura entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
-        float getOffset = 0.250F;
+        float getOffset = entityLiving.width * 0.5F;
 
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN:
