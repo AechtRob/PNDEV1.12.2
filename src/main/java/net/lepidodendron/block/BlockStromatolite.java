@@ -96,7 +96,9 @@ public class BlockStromatolite extends ElementsLepidodendronMod.ModElement {
 		if (dimID == LepidodendronConfig.dimOrdovician || dimID == LepidodendronConfig.dimSilurian
 				|| dimID == LepidodendronConfig.dimCambrian
 				|| dimID == LepidodendronConfig.dimTriassic
-				|| dimID == LepidodendronConfig.dimPrecambrian) {
+				|| dimID == LepidodendronConfig.dimPrecambrian
+				|| dimID == LepidodendronConfig.dimJurassic
+				|| dimID == LepidodendronConfig.dimCretaceousEarly) {
 			dimensionCriteria = true;
 		}
 		if (!dimensionCriteria)

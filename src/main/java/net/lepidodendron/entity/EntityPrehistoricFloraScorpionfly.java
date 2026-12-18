@@ -243,7 +243,7 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 		return new ResourceLocation("lepidodendron:bug_flight");
 	}
 
-	public static String getPeriod() {return "Jurassic";}
+	public static String getPeriod() {return "Jurassic - Early Cretaceous";}
 
 	//public static String getHabitat() {return "Terrestrial";}
 

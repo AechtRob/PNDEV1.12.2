@@ -346,7 +346,7 @@ public class BlockBisoniaSapling extends ElementsLepidodendronMod.ModElement {
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Flowering tree");
-				tooltip.add("Periods: Early Cretaceous - Late Cretaceous");
+				tooltip.add("Periods: Late Cretaceous");
 			}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

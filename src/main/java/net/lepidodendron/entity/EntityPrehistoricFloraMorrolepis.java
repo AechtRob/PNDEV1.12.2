@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraMorrolepis extends EntityPrehistoricFloraFish
 		return true;
 	}
 
-	public static String getPeriod() {return "Jurassic";}
+	public static String getPeriod() {return "Jurassic - Early Cretaceous";}
 
 	//public static String getSize() {return "S";}
 
