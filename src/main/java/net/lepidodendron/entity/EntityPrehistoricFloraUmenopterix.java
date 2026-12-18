@@ -67,11 +67,6 @@ public class EntityPrehistoricFloraUmenopterix extends EntityPrehistoricFloraLea
 			launchAttack();
 		}
 
-		if ((!this.onGround) && this.ticksExisted % 20 == 0 && !world.isRemote) {
-			this.playSound((net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-					.getObject(new ResourceLocation("lepidodendron:palaeodictyoptera_flight")), this.getSoundVolume(), 1);
-		}
-
 		AnimationHandler.INSTANCE.updateAnimations(this);
 
 	}

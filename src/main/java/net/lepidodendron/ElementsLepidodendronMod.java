@@ -2286,7 +2286,38 @@ public class ElementsLepidodendronMod implements IFuelHandler, IWorldGenerator {
 				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "tupandactylusnavigans_death")));
 		sounds.put(new ResourceLocation("lepidodendron", "tupandactylusnavigans_alarm"),
 				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "tupandactylusnavigans_alarm")));
-
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimums_idle"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimums_idle")));
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_hurt"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_hurt")));
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_death"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_death")));
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_alarm"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_alarm")));
+		sounds.put(new ResourceLocation("lepidodendron", "struthiomimus_alert"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "struthiomimus_alert")));
+		sounds.put(new ResourceLocation("lepidodendron", "olorotitan_idle"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "olorotitan_idle")));
+		sounds.put(new ResourceLocation("lepidodendron", "olorotitan_alert"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "olorotitan_alert")));
+		sounds.put(new ResourceLocation("lepidodendron", "olorotitan_display"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "olorotitan_display")));
+		sounds.put(new ResourceLocation("lepidodendron", "adalatherium_idle"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "adalatherium_idle")));
+		sounds.put(new ResourceLocation("lepidodendron", "adalatherium_hurt"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "adalatherium_hurt")));
+		sounds.put(new ResourceLocation("lepidodendron", "adalatherium_death"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "adalatherium_death")));
+		sounds.put(new ResourceLocation("lepidodendron", "thalassodromeus_idle"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "thalassodromeus_idle")));
+		sounds.put(new ResourceLocation("lepidodendron", "thalassodromeus_hurt"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "thalassodromeus_hurt")));
+		sounds.put(new ResourceLocation("lepidodendron", "thalassodromeus_death"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "thalassodromeus_death")));
+		sounds.put(new ResourceLocation("lepidodendron", "thalassodromeus_alarm"),
+				new net.minecraft.util.SoundEvent(new ResourceLocation("lepidodendron", "thalassodromeus_alarm")));
+		
+		
 	}
 
 
