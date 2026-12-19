@@ -1,0 +1,52 @@
+{
+  "name": "Asilisaurus",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/asilisaurus_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_asilisaurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_asilisaurus",
+      "title": "Asilisaurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Archosauria$(br)>Dinosauriformes$(br)>Silesauridae"
+    },
+    {
+      "type": "entity",
+      "name": "A. kongwe",
+      "entity": "lepidodendron:prehistoric_flora_asilisaurus",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_asilisaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_asilisaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_asilisaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_asilisaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_asilisaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_asilisaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_asilisaurus"
+    }
+  ]
+}

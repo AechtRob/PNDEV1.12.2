@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/ikechaoamia_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_ikechaoamia ",
+	"turnin": "lepidodendron:pf_adv_book_ikechaoamia",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_ikechaoamia",

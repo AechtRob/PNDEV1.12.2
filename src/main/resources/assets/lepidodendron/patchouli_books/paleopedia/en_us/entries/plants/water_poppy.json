@@ -3,10 +3,10 @@
   "read_by_default": true,
   "icon": "lepidodendron:water_poppy_item",
   "category": "lepidodendron:plants",
-  "turnin": "lepidodendron:pf_adv_book_water_clover",
+  "turnin": "lepidodendron:pf_adv_book_water_poppy",
   "pages": [
     {
-      "trigger": "lepidodendron:pf_adv_book_water_clover",
+      "trigger": "lepidodendron:pf_adv_book_water_poppy",
       "title": "Water Poppy",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() seeds$(br2)$(l)Growth:$() placed at water surface of water 1 block deep; spreads if there is light."
@@ -34,7 +34,7 @@
       }
     },
     {
-      "advancement": "lepidodendron:pf_adv_book_water_clover",
+      "advancement": "lepidodendron:pf_adv_book_water_poppy",
       "type": "text",
       "text": ""
     }

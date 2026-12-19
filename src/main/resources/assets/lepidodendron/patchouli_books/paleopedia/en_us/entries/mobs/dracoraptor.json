@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/dracoraptor_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_dracoraptor ",
+	"turnin": "lepidodendron:pf_adv_book_dracoraptor",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_dracoraptor",

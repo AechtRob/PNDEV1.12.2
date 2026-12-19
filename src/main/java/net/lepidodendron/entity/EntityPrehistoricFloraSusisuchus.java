@@ -381,7 +381,7 @@ public class EntityPrehistoricFloraSusisuchus extends EntityPrehistoricFloraSwim
 	@Nullable
 	@Override
 	public CustomTrigger getModTrigger() {
-		return ModTriggers.CLICK_PIETRAROIASUCHUS;
+		return ModTriggers.CLICK_SUSISUCHUS;
 	}
 	@Nullable
 	protected ResourceLocation getLootTable() {

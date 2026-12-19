@@ -1,0 +1,329 @@
+{
+  "name": "Stony Corals",
+  "read_by_default": true,
+  "icon": "lepidodendron:coral_blue_staghorn",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_coral",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_coral",
+      "title": "Stony Corals",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa"
+    },
+    {
+      "type": "multiblock",
+      "name": "Bamboo Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_bamboo"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Blue Crust Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_blue_crust"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Blue Staghorn Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_blue_staghorn"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Brain Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_brain"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Carnation Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_carnation"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Red Tree Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_red_tree"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Soft Fan Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_soft_fan"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Blooming Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_blooming"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Fractal Branching Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_fractal_branching"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Lumpy Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_lumpy"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Pipe Stack Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_pipe_stack"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Puffy Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_puffy"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Rough Branching Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_rough_branching"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Sparse Branching Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_sparse_branching"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Tubular Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_tubular"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Tan Staghorn Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_tan_staghorn"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_coral",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_coral",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

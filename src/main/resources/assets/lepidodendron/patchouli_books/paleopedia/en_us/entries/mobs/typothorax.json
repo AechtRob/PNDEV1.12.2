@@ -1,0 +1,52 @@
+{
+  "name": "Typothorax",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/typothorax_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_typothorax",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_typothorax",
+      "title": "Typothorax",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Archosauria$(br)>Pseudosuchia$(br)>Aetosauria"
+    },
+    {
+      "type": "entity",
+      "name": "Typothorax sp.",
+      "entity": "lepidodendron:prehistoric_flora_typothorax",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_typothorax",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_typothorax",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_typothorax"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_typothorax"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_typothorax"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_typothorax"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_typothorax"
+    }
+  ]
+}

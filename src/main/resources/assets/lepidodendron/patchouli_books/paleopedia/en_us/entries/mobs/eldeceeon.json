@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/eldeceeon_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_eldeceeon ",
+	"turnin": "lepidodendron:pf_adv_book_eldeceeon",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_eldeceeon",

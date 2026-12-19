@@ -175,7 +175,7 @@ public class BlockWaterPoppy extends ElementsLepidodendronMod.ModElement {
 		@Nullable
 		@Override
 		public CustomTrigger getModTrigger() {
-			return ModTriggers.CLICK_WATER_CLOVER;
+			return ModTriggers.CLICK_WATER_POPPY;
 		}
 
 		@Override

@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/carbotubulus_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_carbotubulus ",
+	"turnin": "lepidodendron:pf_adv_book_carbotubulus",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_carbotubulus",

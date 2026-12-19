@@ -1,0 +1,52 @@
+{
+  "name": "Eusaurosphargis",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/eusaurosphargis_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_eusaurosphargis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_eusaurosphargis",
+      "title": "Eusaurosphargis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Diapsida"
+    },
+    {
+      "type": "entity",
+      "name": "E. dalsassoi",
+      "entity": "lepidodendron:prehistoric_flora_eusaurosphargis",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eusaurosphargis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eusaurosphargis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_eusaurosphargis"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_eusaurosphargis"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_eusaurosphargis"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_eusaurosphargis"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_eusaurosphargis"
+    }
+  ]
+}

@@ -385,7 +385,7 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 	@Nullable
 	@Override
 	public CustomTrigger getModTrigger() {
-		return ModTriggers.CLICK_PIETRAROIASUCHUS;
+		return ModTriggers.CLICK_BERNISSARTIA;
 	}
 	@Nullable
 	protected ResourceLocation getLootTable() {

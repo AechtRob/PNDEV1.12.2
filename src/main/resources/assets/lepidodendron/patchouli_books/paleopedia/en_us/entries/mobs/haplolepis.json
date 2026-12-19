@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/haplolepis_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_haplolepis ",
+	"turnin": "lepidodendron:pf_adv_book_haplolepis",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_haplolepis",

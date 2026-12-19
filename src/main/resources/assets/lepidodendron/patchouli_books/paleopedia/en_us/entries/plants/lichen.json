@@ -1,0 +1,39 @@
+{
+  "name": "Lichen",
+  "read_by_default": true,
+  "icon": "lepidodendron:lichen",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lichen",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lichen",
+      "title": "Lichen",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Devonian - ] Carboniferous - Permian [ - Triassic - Jurassic - ] Early Cretaceous - Present$(br2)$(l)Habitat:$() Terrestrial$(br2)>Fungi$(br)>Lichenised fungi"
+    },
+    {
+      "type": "multiblock",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lichen",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

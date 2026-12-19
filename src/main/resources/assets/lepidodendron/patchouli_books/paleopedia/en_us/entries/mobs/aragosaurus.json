@@ -1,0 +1,52 @@
+{
+  "name": "Aragosaurus",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/aragosaurus_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_aragosaurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_aragosaurus",
+      "title": "Aragosaurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Sauropoda$(br)>Macronaria"
+    },
+    {
+      "type": "entity",
+      "name": "A. ischiaticus",
+      "entity": "lepidodendron:prehistoric_flora_aragosaurus",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_aragosaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_aragosaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_aragosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_aragosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_aragosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_aragosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_aragosaurus"
+    }
+  ]
+}

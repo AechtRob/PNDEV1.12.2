@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_symplocopteris"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "lepidodendron:symplocopteris"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_symplocopteris.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_symplocopteris.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

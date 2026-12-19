@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/silvanerpeton_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_silvanerpeton ",
+	"turnin": "lepidodendron:pf_adv_book_silvanerpeton",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_silvanerpeton",

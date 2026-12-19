@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/eoherpeton_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_eoherpeton ",
+	"turnin": "lepidodendron:pf_adv_book_eoherpeton",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_eoherpeton",

@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/spinophorosaurus_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_spinophorosaurus ",
+	"turnin": "lepidodendron:pf_adv_book_spinophorosaurus",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_spinophorosaurus",

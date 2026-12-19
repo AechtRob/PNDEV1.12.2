@@ -1,6 +1,10 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronConfigPlants;
@@ -72,7 +76,12 @@ public class BlockFungus10 extends ElementsLepidodendronMod.ModElement {
 		OreDictionary.registerOre("pndietFungus", BlockFungus10.block);
 	}
 
-	public static class BlockCustom extends Block implements net.minecraftforge.common.IShearable  {
+	public static class BlockCustom extends Block implements net.minecraftforge.common.IShearable, IAdvancementGranter {
+		@Override
+		public CustomTrigger getModTrigger() {
+			return ModTriggers.CLICK_FUNGI;
+		}
+
 
 		public static final PropertyDirection FACING = BlockDirectional.FACING;
 		public static final PropertyBool NORTH = PropertyBool.create("north");

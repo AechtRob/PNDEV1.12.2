@@ -1,0 +1,52 @@
+{
+  "name": "Marshosaurus",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/marshosaurus_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_marshosaurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_marshosaurus",
+      "title": "Marshosaurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Megalosauroidea$(br)>Piatnitzkysauridae"
+    },
+    {
+      "type": "entity",
+      "name": "M. bicentesimus",
+      "entity": "lepidodendron:prehistoric_flora_marshosaurus",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_marshosaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_marshosaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_marshosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_marshosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_marshosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_marshosaurus"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_marshosaurus"
+    }
+  ]
+}

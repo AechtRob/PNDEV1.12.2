@@ -1,0 +1,52 @@
+{
+  "name": "Liaoningotitan",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/liaoningotitan_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_liaoningotitan",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_liaoningotitan",
+      "title": "Liaoningotitan",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Sauropoda$(br)>Titanosauriformes"
+    },
+    {
+      "type": "entity",
+      "name": "L. sinensis",
+      "entity": "lepidodendron:prehistoric_flora_liaoningotitan",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_liaoningotitan",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_liaoningotitan",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_liaoningotitan"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_liaoningotitan"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_liaoningotitan"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_liaoningotitan"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_liaoningotitan"
+    }
+  ]
+}

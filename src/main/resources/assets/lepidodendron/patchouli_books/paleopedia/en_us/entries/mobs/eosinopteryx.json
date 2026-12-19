@@ -1,0 +1,52 @@
+{
+  "name": "Eosinopteryx",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/eosinopteryx_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_eosinopteryx",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_eosinopteryx",
+      "title": "Eosinopteryx",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Paraves"
+    },
+    {
+      "type": "entity",
+      "name": "E. brevipenna",
+      "entity": "lepidodendron:prehistoric_flora_eosinopteryx",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eosinopteryx",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eosinopteryx",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_eosinopteryx"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_eosinopteryx"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_eosinopteryx"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_eosinopteryx"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_eosinopteryx"
+    }
+  ]
+}

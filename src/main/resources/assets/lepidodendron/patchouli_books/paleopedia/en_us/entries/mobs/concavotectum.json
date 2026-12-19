@@ -1,0 +1,52 @@
+{
+  "name": "Concavotectum",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/concavotectum_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_concavotectum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_concavotectum",
+      "title": "Concavotectum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Tselfatiiformes"
+    },
+    {
+      "type": "entity",
+      "name": "C. moroccensis",
+      "entity": "lepidodendron:prehistoric_flora_concavotectum",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_concavotectum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_concavotectum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_concavotectum"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_concavotectum"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_concavotectum"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_concavotectum"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_concavotectum"
+    }
+  ]
+}

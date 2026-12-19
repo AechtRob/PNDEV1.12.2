@@ -233,6 +233,7 @@ public class ModTriggers
     public static final CustomTrigger CLICK_CHAUNOGRAPTUS = new CustomTrigger("pf_book_chaunograptus");
     public static final CustomTrigger CLICK_CINNAMON_FERN = new CustomTrigger("pf_book_cinnamon_fern");
     public static final CustomTrigger CLICK_CLADOPHLEBIS = new CustomTrigger("pf_book_cladophlebis");
+    public static final CustomTrigger CLICK_FUNGI = new CustomTrigger("pf_book_fungi");
     public static final CustomTrigger CLICK_LICHEN = new CustomTrigger("pf_book_lichen");
     public static final CustomTrigger CLICK_CLATHROPTERIS = new CustomTrigger("pf_book_clathropteris");
     public static final CustomTrigger CLICK_ONYCHIOPSIS = new CustomTrigger("pf_book_onychiopsis");
@@ -2684,6 +2685,7 @@ public class ModTriggers
             CLICK_CLADOPHLEBIS,
             CLICK_CLATHROPTERIS,
             CLICK_ONYCHIOPSIS,
+            CLICK_FUNGI,
             CLICK_LICHEN,
             CLICK_CLAYTOSMUNDA,
             CLICK_DIPTERIS,

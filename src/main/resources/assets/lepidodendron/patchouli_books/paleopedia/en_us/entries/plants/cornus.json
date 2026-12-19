@@ -3,10 +3,10 @@
   "read_by_default": true,
   "icon": "lepidodendron:cornus_sapling",
   "category": "lepidodendron:plants",
-  "turnin": "lepidodendron:pf_adv_book_cornusmas",
+  "turnin": "lepidodendron:pf_adv_book_cornus",
   "pages": [
     {
-      "trigger": "lepidodendron:pf_adv_book_cornusmas",
+      "trigger": "lepidodendron:pf_adv_book_cornus",
       "title": "Flowering Dogwood",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Neogene (Pliocene?) - Pleistocene [- present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
@@ -113,7 +113,7 @@
       }
     },
     {
-      "advancement": "lepidodendron:pf_adv_book_cornusmas",
+      "advancement": "lepidodendron:pf_adv_book_cornus",
       "type": "text",
       "text": ""
     }

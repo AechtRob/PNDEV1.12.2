@@ -1,0 +1,52 @@
+{
+  "name": "Taeniaster",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/taeniaster_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_taeniaster",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_taeniaster",
+      "title": "Taeniaster",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician - Silurian - Devonian$(br2)>Echinodermata$(br)>Ophiuroidea"
+    },
+    {
+      "type": "entity",
+      "name": "Taeniaster sp.",
+      "entity": "lepidodendron:prehistoric_flora_taeniaster",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_taeniaster",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_taeniaster",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_taeniaster"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_taeniaster"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_taeniaster"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_taeniaster"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_taeniaster"
+    }
+  ]
+}

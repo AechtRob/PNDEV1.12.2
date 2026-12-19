@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/rhynchonkos_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_rhynchonkos ",
+	"turnin": "lepidodendron:pf_adv_book_rhynchonkos",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_rhynchonkos",

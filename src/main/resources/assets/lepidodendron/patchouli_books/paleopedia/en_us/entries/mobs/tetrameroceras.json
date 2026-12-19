@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/tetrameroceras_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_tetrameroceras ",
+	"turnin": "lepidodendron:pf_adv_book_tetrameroceras",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_tetrameroceras",

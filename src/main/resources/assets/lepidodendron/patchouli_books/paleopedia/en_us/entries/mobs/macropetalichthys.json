@@ -1,0 +1,52 @@
+{
+  "name": "Macropetalichthys",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/macropetalichthys_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_macropetalichthys",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_macropetalichthys",
+      "title": "Macropetalichthys",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Petalichthyida"
+    },
+    {
+      "type": "entity",
+      "name": "Macropetalichthys sp.",
+      "entity": "lepidodendron:prehistoric_flora_macropetalichthys",
+      "rotate": false,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_macropetalichthys",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_macropetalichthys",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_macropetalichthys"
+    },
+    {
+      "type": "lepidodendron:biomelocations1",
+      "mob": "lepidodendron:prehistoric_flora_macropetalichthys"
+    },
+    {
+      "type": "lepidodendron:biomelocations2",
+      "mob": "lepidodendron:prehistoric_flora_macropetalichthys"
+    },
+    {
+      "type": "lepidodendron:biomelocations3",
+      "mob": "lepidodendron:prehistoric_flora_macropetalichthys"
+    },
+    {
+      "type": "lepidodendron:biomelocations4",
+      "mob": "lepidodendron:prehistoric_flora_macropetalichthys"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/khoratamia_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_khoratamia ",
+	"turnin": "lepidodendron:pf_adv_book_khoratamia",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_khoratamia",

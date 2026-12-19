@@ -1,0 +1,43 @@
+{
+  "name": "Symplocopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:symplocopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_symplocopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_symplocopteris",
+      "title": "Symplocopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous [ - Permian]$(br2)$(l)Habitat:$() Terrestrial$(br2)>Tracheophyta$(br)>Zygopteridales"
+    },
+    {
+      "type": "multiblock",
+      "name": "S. wyattii",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "2"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:symplocopteris",
+          "2": "lepidodendron:symplocopteris_top"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_symplocopteris",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

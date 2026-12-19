@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/qianosuchus_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_qianosuchus ",
+	"turnin": "lepidodendron:pf_adv_book_qianosuchus",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_qianosuchus",

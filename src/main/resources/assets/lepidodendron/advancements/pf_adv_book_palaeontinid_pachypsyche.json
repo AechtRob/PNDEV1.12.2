@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_palaeontinid_pachypsyche"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "lepidodendron:palaeontinid_pachypsyche_raw"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_palaeontinid_pachypsyche.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_palaeontinid_pachypsyche.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

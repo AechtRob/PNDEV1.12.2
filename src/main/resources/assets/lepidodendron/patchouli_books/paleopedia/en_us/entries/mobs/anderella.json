@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/anderella_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_anderella ",
+	"turnin": "lepidodendron:pf_adv_book_anderella",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_anderella",

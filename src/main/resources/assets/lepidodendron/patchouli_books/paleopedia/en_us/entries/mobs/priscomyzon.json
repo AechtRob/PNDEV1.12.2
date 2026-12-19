@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/priscomyzon_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_priscomyzon ",
+	"turnin": "lepidodendron:pf_adv_book_priscomyzon",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_priscomyzon",

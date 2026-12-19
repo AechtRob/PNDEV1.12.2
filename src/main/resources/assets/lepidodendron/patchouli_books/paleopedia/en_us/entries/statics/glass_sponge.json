@@ -1,0 +1,44 @@
+{
+  "name": "Glass Sponge",
+  "read_by_default": true,
+  "icon": "lepidodendron:glass_sponge",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_glass_sponge",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_glass_sponge",
+      "title": "Glass Sponge",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Neoproterozoic (Ediacaran) - Triassic - ] Jurassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>Hexactinellida"
+    },
+    {
+      "type": "multiblock",
+      "name": "Hexactinellida",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:glass_sponge"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glass_sponge",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_glass_sponge",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

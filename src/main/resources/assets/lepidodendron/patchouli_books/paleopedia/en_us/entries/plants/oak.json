@@ -3,7 +3,7 @@
   "read_by_default": true,
   "icon": "lepidodendron:mighty_oak_sapling",
   "category": "lepidodendron:plants",
-  "turnin": "lepidodendron:pf_adv_book_mighty_oak",
+  "turnin": "lepidodendron:pf_adv_book_oak",
   "pages": [
     {
       "type": "multiblock",
@@ -1129,13 +1129,13 @@
       }
     },
     {
-      "trigger": "lepidodendron:pf_adv_book_mighty_oak",
+      "trigger": "lepidodendron:pf_adv_book_oak",
       "title": "Oak",
       "type": "quest",
       "text": "$(l)Temporal Range:$() [Late Cretaceous (?) - ] Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "advancement": "lepidodendron:pf_adv_book_mighty_oak",
+      "advancement": "lepidodendron:pf_adv_book_oak",
       "type": "text",
       "text": ""
     }

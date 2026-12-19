@@ -3,10 +3,10 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/myriapod_pneumodesmus_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_pneumodesmus",
+	"turnin": "lepidodendron:pf_adv_book_myriapod_pneumodesmus",
 	"pages": [
 		{
-			"trigger": "lepidodendron:pf_adv_book_pneumodesmus",
+			"trigger": "lepidodendron:pf_adv_book_myriapod_pneumodesmus",
 			"title": "Pneumodesmus",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Myriapoda$(br)>Archipolypoda$(br)$(o)>incertae sedis"
@@ -18,7 +18,7 @@
 			"text": ""
 		},
 		{
-			"advancement": "lepidodendron:pf_adv_book_pneumodesmus",
+			"advancement": "lepidodendron:pf_adv_book_myriapod_pneumodesmus",
 			"type": "text",
 			"text": "Pneumodesmus is a prehistoric myriapod known from a single specimen found in Scotland from a site which straddles the Silurian-Devonian boundary. It looked similar to modern myriapods and had a long body and slender legs. Although it resembled a millipede, it did not belong to the same branch as modern millipedes and it is the oldest known myriapod, as well as one of the first oxygen breathing animals on land."
 		},

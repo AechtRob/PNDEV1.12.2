@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/cratoamia_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_cratoamia ",
+	"turnin": "lepidodendron:pf_adv_book_cratoamia",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_cratoamia",

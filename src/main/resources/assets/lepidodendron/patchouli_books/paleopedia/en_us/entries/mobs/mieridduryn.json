@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/mieridduryn_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_mieridduryn ",
+	"turnin": "lepidodendron:pf_adv_book_mieridduryn",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_mieridduryn",

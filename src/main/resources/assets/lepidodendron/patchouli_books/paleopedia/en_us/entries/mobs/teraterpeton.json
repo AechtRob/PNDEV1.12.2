@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/teraterpeton_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_teraterpeton ",
+	"turnin": "lepidodendron:pf_adv_book_teraterpeton",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_teraterpeton",

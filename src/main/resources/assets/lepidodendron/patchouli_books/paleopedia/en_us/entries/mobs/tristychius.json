@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/tristychius_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_tristychius ",
+	"turnin": "lepidodendron:pf_adv_book_tristychius",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_tristychius",

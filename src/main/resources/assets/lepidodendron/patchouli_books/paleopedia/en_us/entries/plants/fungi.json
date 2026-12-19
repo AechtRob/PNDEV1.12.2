@@ -1,0 +1,267 @@
+{
+  "name": "Small Fungi",
+  "read_by_default": true,
+  "icon": "lepidodendron:fungus_1",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_fungi",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_fungi",
+      "title": "Small Fungi",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Pleistocene [ - present]$(br2)$(l)Habitat:$() Terrestrial$(br2)>Fungi"
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Spotted Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_1[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Tufting Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_2[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Yellow Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_3[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Russet Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_4[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Firey Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_5[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Pale Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_6[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Beige Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_7[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Brown Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_8[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Gray Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_9[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Orange Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_10[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Trumpet Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_11[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Creamy Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_12[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Small Ball Fungus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fungus_13[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_fungi",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

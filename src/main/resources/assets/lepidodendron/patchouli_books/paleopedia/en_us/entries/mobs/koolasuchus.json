@@ -3,7 +3,7 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/koolasuchus_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_koolasuchus ",
+	"turnin": "lepidodendron:pf_adv_book_koolasuchus",
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_koolasuchus",
