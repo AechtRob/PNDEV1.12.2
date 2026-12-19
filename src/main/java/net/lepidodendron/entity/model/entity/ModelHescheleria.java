@@ -275,8 +275,8 @@ public class ModelHescheleria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -.3F;
-        this.main.offsetX = 0.038F;
+        this.main.offsetY = -0.60625F;
+        this.main.offsetX = 0.24425F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(18);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -332,7 +332,7 @@ public class ModelHescheleria extends ModelBasePalaeopedia {
             this.chainWave(Neck, 0.5F * 2, -0.02F, 0.5F, f2, 0.8F);
         }
         else {
-            if (!proteros.isReallyInWater()) {
+            if (isBeached(proteros)) {
 
                 if (f3 == 0.0F || !proteros.getIsMoving()) {
                     this.chainWave(Tail, (0.15F * 0.35F), 0.125F * 0.15F, 0.2F, f2, 1F);
@@ -352,7 +352,7 @@ public class ModelHescheleria extends ModelBasePalaeopedia {
         this.eye.setScale(1,1,1);
         EntityPrehistoricFloraHescheleria ee = (EntityPrehistoricFloraHescheleria) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeach(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

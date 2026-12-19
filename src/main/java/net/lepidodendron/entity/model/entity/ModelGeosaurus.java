@@ -316,8 +316,8 @@ public class ModelGeosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.0F;
-        this.Body.offsetX = 0.5F;
+        this.Body.offsetY = -0.02273F;
+        this.Body.offsetX = 0.51136F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -428,7 +428,7 @@ public class ModelGeosaurus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finPelvicLeft = {this.UpperLegL, this.LowerLegL, this.FootL};
         AdvancedModelRenderer[] finPelvicRight = {this.UpperLegR, this.LowerLegR, this.FootR};
 
-        if (!Dako.isReallyInWater()) { //will never happen as it should not be on land
+        if (isBeached(Dako)) { //will never happen as it should not be on land
             float speed = 0.3F;
             float outOfWater = 1.45f;
 
@@ -462,7 +462,7 @@ public class ModelGeosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraGeosaurus ee = (EntityPrehistoricFloraGeosaurus) entitylivingbaseIn;
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking

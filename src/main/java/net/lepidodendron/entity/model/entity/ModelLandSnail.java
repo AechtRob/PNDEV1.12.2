@@ -72,8 +72,8 @@ public class ModelLandSnail extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Snail.offsetY = -0.1F;
-        this.Snail.offsetX = 0.1F;
+        this.Snail.offsetY = -0.14062F;
+        this.Snail.offsetX = 0.12813F;
         this.Snail.offsetZ = 2.0F;
         this.Snail.rotateAngleY = (float)Math.toRadians(120);
         this.Snail.rotateAngleX = (float)Math.toRadians(1);

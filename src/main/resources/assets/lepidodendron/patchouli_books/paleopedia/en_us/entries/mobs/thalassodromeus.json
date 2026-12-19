@@ -16,6 +16,7 @@
             "name": "T. sethi",
             "entity": "lepidodendron:prehistoric_flora_thalassodromeus",
             "rotate": false,
+            "offset": -0.017812,
             "default_rotation": 0
        	},
 		{

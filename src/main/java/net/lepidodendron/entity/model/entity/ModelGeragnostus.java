@@ -134,13 +134,13 @@ public class ModelGeragnostus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.geragnostus.offsetY = -1.77139F;
-        this.geragnostus.offsetX = -0.076F;
-        this.geragnostus.rotateAngleY = (float)Math.toRadians(247.0);
-        this.geragnostus.rotateAngleX = (float)Math.toRadians(22);
-        this.geragnostus.rotateAngleZ = (float)Math.toRadians(-12);
+        this.geragnostus.offsetY = -1.765975F;
+        this.geragnostus.offsetX = -0.062749F;
+        this.geragnostus.rotateAngleY = (float) Math.toRadians(180);
+        this.geragnostus.rotateAngleX = (float) Math.toRadians(61);
+        this.geragnostus.rotateAngleZ = (float) Math.toRadians(-52);
         this.geragnostus.scaleChildren = true;
-        float scaler = 5.30504F;
+        float scaler = 6.973277F;
         this.geragnostus.setScale(scaler, scaler, scaler);
         //Start of pose:
 

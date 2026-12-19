@@ -16,6 +16,7 @@
 			"name": "Ceratites sp.",
 			"entity": "lepidodendron:prehistoric_flora_ammonite_ceratites",
 			"rotate": false,
+			"scale": 1.8,
 			"default_rotation": 0
 		},
 		{

@@ -244,17 +244,16 @@ public class ModelEryon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.2F;
-        this.body.offsetX = -0.6F;
+        this.body.offsetY = -2.510531F;
+        this.body.offsetX = -0.444544F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(1);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 3.477408F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.body.render(f);
         //Reset rotations, positions and sizing:
@@ -272,6 +271,7 @@ public class ModelEryon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 0F;
@@ -279,7 +279,7 @@ public class ModelEryon extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.belly};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         EntityPrehistoricFloraTrilobiteBottomBase ee = (EntityPrehistoricFloraTrilobiteBottomBase) e;
@@ -306,7 +306,7 @@ public class ModelEryon extends ModelBasePalaeopedia {
                 speedArm = 0.3F;
                 bob = 0.1F;
             }
-            if(ee.isInWater()) {
+            if(!beached) {
                 this.chainWave(Tail, speed*0.6F, tailVdegree, -3, f2, 1);
                 this.swing(clawL, 0.08F, 0.3F, false, 0f, 0f, f2, 1F);
                 this.swing(clawR, 0.08F, -0.3F, false, 1.5f, -0f, f2, 1F);
@@ -326,7 +326,7 @@ public class ModelEryon extends ModelBasePalaeopedia {
                 }
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 0F;
             }
             else {

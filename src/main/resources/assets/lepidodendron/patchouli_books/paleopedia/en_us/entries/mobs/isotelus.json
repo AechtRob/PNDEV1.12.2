@@ -16,7 +16,7 @@
 			"name": "I. rex",
 			"entity": "lepidodendron:prehistoric_flora_isotelus",
 			"rotate": false,
-			"default_rotation": 0
+			"default_rotation": 3
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_isotelus",

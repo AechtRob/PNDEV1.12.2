@@ -355,8 +355,8 @@ public class ModelProtoischnurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Protoischnurus.offsetY = -2.0F;
-        this.Protoischnurus.offsetX = 0.0F;
+        this.Protoischnurus.offsetY = -2.24414F;
+        this.Protoischnurus.offsetX = -0.04883F;
         this.Protoischnurus.offsetZ = 2.0F;
         this.Protoischnurus.rotateAngleY = (float)Math.toRadians(120);
         this.Protoischnurus.rotateAngleX = (float)Math.toRadians(0);

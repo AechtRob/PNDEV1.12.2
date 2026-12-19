@@ -16,6 +16,7 @@
             "name": "L. infundibulum",
             "entity": "lepidodendron:prehistoric_flora_lesueurilla",
             "rotate": false,
+            "scale": 1.883721,
             "default_rotation": 0
        	},
 		{

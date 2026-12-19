@@ -16,6 +16,8 @@
 			"name": "P. dubei",
 			"entity": "lepidodendron:prehistoric_flora_prosictodon",
 			"rotate": false,
+			"offset": -0.078125,
+			"scale": 1.191176,
 			"default_rotation": 0
 		},
 		{

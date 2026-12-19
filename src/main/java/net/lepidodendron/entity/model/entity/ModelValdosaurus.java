@@ -633,8 +633,8 @@ public class ModelValdosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = 0.30F;
-        this.Root.offsetX = 0.1F;
+        this.Root.offsetY = 0.27179F;
+        this.Root.offsetX = 0.07743F;
         this.Root.rotateAngleY = (float)Math.toRadians(130);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
         this.Root.rotateAngleZ = (float)Math.toRadians(0);

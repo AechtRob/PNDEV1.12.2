@@ -218,8 +218,8 @@ public class ModelKeichousaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Keichousaurus.offsetY = -1.4F;
-        this.Keichousaurus.offsetX = -0.4F;
+        this.Keichousaurus.offsetY = -1.675F;
+        this.Keichousaurus.offsetX = -0.3F;
         this.Keichousaurus.offsetZ = 2.0F;
         this.Keichousaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Keichousaurus.rotateAngleX = (float)Math.toRadians(1);

@@ -171,8 +171,8 @@ public class ModelOrnithoprion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.ornithoprion.offsetY = -1.4F;
-        this.ornithoprion.offsetX = 1.2F;
+        this.ornithoprion.offsetY = -1.32385F;
+        this.ornithoprion.offsetX = 1.26092F;
         this.ornithoprion.offsetZ = 2.0F;
         this.ornithoprion.rotateAngleY = (float)Math.toRadians(120);
         this.ornithoprion.rotateAngleX = (float)Math.toRadians(1);
@@ -225,6 +225,7 @@ public class ModelOrnithoprion extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -241,7 +242,7 @@ public class ModelOrnithoprion extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -249,7 +250,7 @@ public class ModelOrnithoprion extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.29F * still, -0.85, f2, 0.5F * still);
             this.swing(ornithoprion, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -263,7 +264,7 @@ public class ModelOrnithoprion extends ModelBasePalaeopedia {
         this.swing(pectoralL2, (float) (speed * 0.65), -0.18F, true, 0, 0, f2, 0.5F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.ornithoprion.rotateAngleZ = (float) Math.toRadians(90);
             this.ornithoprion.offsetY = -0.05F;
             this.bob(ornithoprion, -speed * 3.9F, 1.2F, false, f2, 1);

@@ -376,8 +376,8 @@ public class ModelEulithota extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.49583F;
+        this.main.offsetX = -0.03125F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -404,6 +404,7 @@ public class ModelEulithota extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -425,7 +426,7 @@ public class ModelEulithota extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] tentacle11 = {this.tentacleA13, this.tentacleA14, this.tentacleA15};
         AdvancedModelRenderer[] tentacle12 = {this.tentacleA16, this.tentacleA17, this.tentacleA18};
         float speed = 0.1F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -453,7 +454,7 @@ public class ModelEulithota extends ModelBasePalaeopedia {
 
             this.bob(main, -speed * 0.5F, 1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 //this.main.offsetY = 1.2F;

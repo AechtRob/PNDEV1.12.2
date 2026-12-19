@@ -724,8 +724,8 @@ public class ModelOpabinia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.4F;
-        this.head.offsetX = -0.2F;
+        this.head.offsetY = -1.38798F;
+        this.head.offsetX = -0.27212F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(1);
@@ -807,6 +807,7 @@ public class ModelOpabinia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.1F;
@@ -815,7 +816,7 @@ public class ModelOpabinia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Trunk = {this.nozzle, this.nozzle2, this.nozzle, this.nozzle4, this.nozzle5, this.nozzle6, this.nozzle7};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -904,7 +905,7 @@ public class ModelOpabinia extends ModelBasePalaeopedia {
                 this.jawR.swing(speed * 0.5F, 0.2F, false, 0F, 0.2F, f2, 1F);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(head, -speed * 1.5F, 2F, false, f2, 1);
             } else {
                 if (f3 == 0.0F) {

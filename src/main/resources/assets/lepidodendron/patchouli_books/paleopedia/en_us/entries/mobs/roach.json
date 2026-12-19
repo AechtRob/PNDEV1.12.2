@@ -16,6 +16,7 @@
 			"name": "Roachoid (Arid)",
 			"entity": "lepidodendron:prehistoric_flora_roachoid_arid",
 			"rotate": false,
+			"scale": 1.486239,
 			"default_rotation": 0
 		},
 		{
@@ -23,6 +24,7 @@
 			"name": "Roachoid (Forest)",
 			"entity": "lepidodendron:prehistoric_flora_roachoid_forest",
 			"rotate": false,
+			"scale": 1.486239,
 			"default_rotation": 0
 		},
 		{
@@ -30,6 +32,7 @@
 			"name": "Roachoid (Swamp)",
 			"entity": "lepidodendron:prehistoric_flora_roachoid_swamp",
 			"rotate": false,
+			"scale": 1.486239,
 			"default_rotation": 0
 		},
 		{

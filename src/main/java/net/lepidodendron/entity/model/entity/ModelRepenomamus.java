@@ -409,8 +409,8 @@ public class ModelRepenomamus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.8F;
-        this.hips.offsetX = -0.4F;
+        this.hips.offsetY = -0.84861F;
+        this.hips.offsetX = -0.30972F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(120);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

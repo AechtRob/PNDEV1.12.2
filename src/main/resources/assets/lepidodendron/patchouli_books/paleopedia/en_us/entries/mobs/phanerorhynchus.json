@@ -16,6 +16,7 @@
             "name": "P. armatus",
             "entity": "lepidodendron:prehistoric_flora_phanerorhynchus",
             "rotate": false,
+            "scale": 1.5,
             "default_rotation": 0
        	},
 		{

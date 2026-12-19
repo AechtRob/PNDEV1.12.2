@@ -445,7 +445,7 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.root.offsetY = -3.18835F;
-        this.root.offsetX = 0.7674F;
+        this.root.offsetX = 0.69796F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -478,6 +478,7 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.18F;
@@ -488,7 +489,7 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
         float tailSwing = 0.75F * 0.2F;
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         }
 
@@ -534,7 +535,7 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
 
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             //this.root.offsetY = 1.2F - 1.18F;
             this.bob(root, -speed * 3F, 2F, false, f2, 1);

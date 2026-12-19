@@ -16,6 +16,7 @@
             "name": "S. lewisii",
             "entity": "lepidodendron:prehistoric_flora_scapanorhynchus",
             "rotate": false,
+            "scale": 1.208955,
             "default_rotation": 0
        	},
 		{

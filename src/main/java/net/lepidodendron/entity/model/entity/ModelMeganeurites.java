@@ -250,8 +250,8 @@ public class ModelMeganeurites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.6F;
-        this.body.offsetX = 0.15F;
+        this.body.offsetY = -1.60612F;
+        this.body.offsetX = 0.11326F;
         this.body.rotateAngleY = (float)Math.toRadians(-10);
         this.body.rotateAngleX = (float)Math.toRadians(60);
         this.body.rotateAngleZ = (float)Math.toRadians(-50);

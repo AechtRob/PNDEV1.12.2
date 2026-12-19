@@ -369,8 +369,8 @@ public class ModelPerisphinctes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.2F;
-        this.Root.offsetX = -0.4F;
+        this.Root.offsetY = -1.24464F;
+        this.Root.offsetX = -0.56369F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
@@ -467,7 +467,7 @@ public class ModelPerisphinctes extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Perisphinctes ee = (EntityPrehistoricFloraAmmonite_Perisphinctes) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0f;
         }

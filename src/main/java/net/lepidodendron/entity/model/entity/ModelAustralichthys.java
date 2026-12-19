@@ -198,8 +198,8 @@ public class ModelAustralichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.5F;
-        this.base.offsetX = 0.25F;
+        this.base.offsetY = -0.46032F;
+        this.base.offsetX = 0.39881F;
         this.base.offsetZ = 0.5F;
         this.base.rotateAngleY = (float)Math.toRadians(262);
         this.base.rotateAngleX = (float)Math.toRadians(12);
@@ -252,6 +252,7 @@ public class ModelAustralichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 0F;
@@ -259,7 +260,7 @@ public class ModelAustralichthys extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body3, this.body4};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -277,7 +278,7 @@ public class ModelAustralichthys extends ModelBasePalaeopedia {
 
 
             this.swing(base, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.base.rotateAngleZ = (float) Math.toRadians(90);
                 this.base.offsetY = -0.1F;
                  this.base.offsetX = -0.2F;

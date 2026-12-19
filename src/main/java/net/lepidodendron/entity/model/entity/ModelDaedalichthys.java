@@ -167,8 +167,8 @@ public class ModelDaedalichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.8F;
-        this.head.offsetX = 0.0F;
+        this.head.offsetY = -0.46867F;
+        this.head.offsetX = -0.12207F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(1);
@@ -199,13 +199,14 @@ public class ModelDaedalichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.2F;
 
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3};
         float speed = 0.46F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.89F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -221,7 +222,7 @@ public class ModelDaedalichthys extends ModelBasePalaeopedia {
             this.swing(pectoralfinR, speed * 0.8F, 0.65F, false, 0F, -0.2F, f2, 1F);
             this.swing(pectoralfinL, speed * 0.8F, -0.65F, false, 0F, 0.2F, f2, 1F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.head.rotateAngleZ = (float) Math.toRadians(90);
                 //this.head.offsetY = 1.20F;
                 this.bob(head, -speed, 5F, false, f2, 1);

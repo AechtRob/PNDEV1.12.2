@@ -576,7 +576,7 @@ public class ModelPachydesmoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Pachydesmoceras ee = (EntityPrehistoricFloraAmmonite_Pachydesmoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = -0.1F;
             this.root.offsetX = -0.6F;

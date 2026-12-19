@@ -16,6 +16,7 @@
             "name": "M. atherfieldensis",
             "entity": "lepidodendron:prehistoric_flora_mantellisaurus",
             "rotate": false,
+            "scale": 1.109589,
             "default_rotation": 0
        	},
 		{

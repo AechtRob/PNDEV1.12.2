@@ -317,8 +317,8 @@ public class ModelDrepanosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Drepanosaurus.offsetY = -1.7F;
-        this.Drepanosaurus.offsetX = 1.0F;
+        this.Drepanosaurus.offsetY = -2.95F;
+        this.Drepanosaurus.offsetX = 1.20833F;
         this.Drepanosaurus.rotateAngleY = (float)Math.toRadians(230);
         this.Drepanosaurus.rotateAngleX = (float)Math.toRadians(8);
         this.Drepanosaurus.rotateAngleZ = (float)Math.toRadians(-8);

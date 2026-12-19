@@ -294,8 +294,8 @@ public class ModelFallacosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.6F;
-        this.Root.offsetX = 0.0F;
+        this.Root.offsetY = -1.68929F;
+        this.Root.offsetX = -0.01488F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(1);
@@ -352,6 +352,7 @@ public class ModelFallacosteus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Gills.rotateAngleY = f3 / (180F / (float) Math.PI);
@@ -360,7 +361,7 @@ public class ModelFallacosteus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body3, this.Tail, this.Tail2, this.Tail3};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -374,7 +375,7 @@ public class ModelFallacosteus extends ModelBasePalaeopedia {
             this.swing(LPelvic, (float) (speed * 0.6), 0.1F, true, 0, 0, f2, 1);
             this.walk(RPelvic, (float) (speed * 0.6), 0.1F, true, 0, 0, f2, 1);
             this.swing(RPelvic, (float) (speed * 0.6), 0.1F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.rotateAngleZ = (float) Math.toRadians(90);
             } else {
                 this.chainWave(fishTail, speed, 0.03F, -3, f2, 1);

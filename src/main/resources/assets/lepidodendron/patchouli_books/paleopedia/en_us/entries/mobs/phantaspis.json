@@ -16,6 +16,7 @@
 			"name": "P. auritus",
 			"entity": "lepidodendron:prehistoric_flora_phantaspis",
 			"rotate": false,
+			"scale": 1.102564,
 			"default_rotation": 0
 		},
 		{

@@ -190,17 +190,16 @@ public class ModelOpolanka extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.4F;
-        this.carapace.offsetX = 0.0F;
+        this.carapace.offsetY = -0.484497F;
+        this.carapace.offsetX = -0.017638F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float)Math.toRadians(120);
-        this.carapace.rotateAngleX = (float)Math.toRadians(1);
-        this.carapace.rotateAngleZ = (float)Math.toRadians(0);
+        this.carapace.rotateAngleY = (float) Math.toRadians(180);
+        this.carapace.rotateAngleX = (float) Math.toRadians(73);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(-32);
         this.carapace.scaleChildren = true;
-        float scaler = 1.2F;
+        float scaler = 1.37217F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(carapace, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.carapace.render(f);
         //Reset rotations, positions and sizing:

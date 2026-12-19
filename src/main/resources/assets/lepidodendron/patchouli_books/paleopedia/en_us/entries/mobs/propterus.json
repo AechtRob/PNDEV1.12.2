@@ -16,6 +16,7 @@
 			"name": "P. microstomus",
 			"entity": "lepidodendron:prehistoric_flora_propterus",
 			"rotate": false,
+			"scale": 1.486239,
 			"default_rotation": 0
 		},
 		{

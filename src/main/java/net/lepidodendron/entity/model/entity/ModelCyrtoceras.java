@@ -241,8 +241,8 @@ public class ModelCyrtoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = -1.075F;
+        this.body.offsetX = 0.0625F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -269,6 +269,7 @@ public class ModelCyrtoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -287,7 +288,7 @@ public class ModelCyrtoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.leg10, this.cube_r9};
 
         float speed = 0.09F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -313,7 +314,7 @@ public class ModelCyrtoceras extends ModelBasePalaeopedia {
         //Right upper top:
         this.chainSwing(tentacle9, speed, 0.3F, -2, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(body, 0.1F, 2.0F, false, f2, 2);
             this.body.offsetZ = this.moveBoxExtended(speed, 0.15F, false, 0, f2, 1) + zOffset;
         }

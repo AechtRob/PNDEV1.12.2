@@ -331,8 +331,8 @@ public class ModelCynognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.2F;
-        this.Hips.offsetX = -0.1F;
+        this.Hips.offsetY = -0.27353F;
+        this.Hips.offsetX = -0.0895F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);

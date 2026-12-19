@@ -999,8 +999,8 @@ public class ModelHeterodontosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.4F;
-        this.Hips.offsetX = 0.25F;
+        this.Hips.offsetY = -0.54423F;
+        this.Hips.offsetX = 0.34615F;
         this.Hips.rotateAngleY = (float)Math.toRadians(225);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);
         this.Hips.rotateAngleZ = (float)Math.toRadians(0);

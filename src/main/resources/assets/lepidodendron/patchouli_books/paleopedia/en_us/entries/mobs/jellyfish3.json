@@ -16,6 +16,8 @@
 			"name": "C. fuscescens",
 			"entity": "lepidodendron:prehistoric_flora_jellyfish3",
 			"rotate": false,
+			"offset": -0.05,
+			"scale": 1.038462,
 			"default_rotation": 0
 		},
 		{

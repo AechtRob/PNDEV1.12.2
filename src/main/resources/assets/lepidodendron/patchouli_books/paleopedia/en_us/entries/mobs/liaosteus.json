@@ -16,6 +16,7 @@
             "name": "L. hongi",
             "entity": "lepidodendron:prehistoric_flora_liaosteus",
             "rotate": false,
+            "scale": 1.365079,
             "default_rotation": 0
        	},
 		{

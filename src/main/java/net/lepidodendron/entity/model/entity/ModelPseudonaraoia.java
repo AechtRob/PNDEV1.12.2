@@ -114,13 +114,13 @@ public class ModelPseudonaraoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.pseudonaraoia.offsetY = -1.7476F;
-        this.pseudonaraoia.offsetX = -0.10054F;
-        this.pseudonaraoia.rotateAngleY = (float)Math.toRadians(247.0);
-        this.pseudonaraoia.rotateAngleX = (float)Math.toRadians(32);
-        this.pseudonaraoia.rotateAngleZ = (float)Math.toRadians(-12);
+        this.pseudonaraoia.offsetY = -1.814999F;
+        this.pseudonaraoia.offsetX = -0.117777F;
+        this.pseudonaraoia.rotateAngleY = (float) Math.toRadians(180);
+        this.pseudonaraoia.rotateAngleX = (float) Math.toRadians(61);
+        this.pseudonaraoia.rotateAngleZ = (float) Math.toRadians(-52);
         this.pseudonaraoia.scaleChildren = true;
-        float scaler = 5.44998F;
+        float scaler = 6.76184F;
         this.pseudonaraoia.setScale(scaler, scaler, scaler);
         //Start of pose:
 

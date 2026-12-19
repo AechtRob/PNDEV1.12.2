@@ -318,8 +318,8 @@ public class ModelCacops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hip.offsetY = -1.4F;
-        this.Hip.offsetX = -0.1F;
+        this.Hip.offsetY = -1.40781F;
+        this.Hip.offsetX = -0.15469F;
         this.Hip.offsetZ = 2.0F;
         this.Hip.rotateAngleY = (float)Math.toRadians(120);
         this.Hip.rotateAngleX = (float)Math.toRadians(1);

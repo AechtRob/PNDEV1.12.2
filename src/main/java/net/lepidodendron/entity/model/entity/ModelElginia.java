@@ -496,8 +496,8 @@ public class ModelElginia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.elginia.offsetY = -0.7F;
-        this.elginia.offsetX = 0.2F;
+        this.elginia.offsetY = -0.74464F;
+        this.elginia.offsetX = 0.2372F;
         this.elginia.offsetZ = 2.0F;
         this.elginia.rotateAngleY = (float)Math.toRadians(120);
         this.elginia.rotateAngleX = (float)Math.toRadians(1);

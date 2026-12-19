@@ -353,8 +353,8 @@ public class ModelDugaldia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -2.0F;
-        this.head.offsetX = 0.8F;
+        this.head.offsetY = -1.78125F;
+        this.head.offsetX = 0.9875F;
         this.head.offsetZ = 1.0F;
         this.head.rotateAngleY = (float)Math.toRadians(225);
         this.head.rotateAngleX = (float)Math.toRadians(8);
@@ -1232,7 +1232,7 @@ public class ModelDugaldia extends ModelBasePalaeopedia {
         EntityPrehistoricFloraDugaldia ee = (EntityPrehistoricFloraDugaldia) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.head.rotateAngleZ = (float) Math.toRadians(90);
             this.head.offsetY = 0.35F;
             this.bob(head, 0.5f, 2.5F, false, f2, 1);

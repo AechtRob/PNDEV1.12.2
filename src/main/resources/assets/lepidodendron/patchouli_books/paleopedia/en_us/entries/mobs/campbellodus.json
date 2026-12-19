@@ -16,6 +16,7 @@
 			"name": "C. decipiens",
 			"entity": "lepidodendron:prehistoric_flora_campbellodus",
 			"rotate": false,
+			"scale": 1.157143,
 			"default_rotation": 0
 		},
 		{

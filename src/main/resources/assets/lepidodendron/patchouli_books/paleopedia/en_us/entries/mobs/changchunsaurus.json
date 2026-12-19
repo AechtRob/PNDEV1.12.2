@@ -16,6 +16,7 @@
             "name": "C. parvus",
             "entity": "lepidodendron:prehistoric_flora_changchunsaurus",
             "rotate": false,
+            "scale": 1.045161,
             "default_rotation": 0
        	},
 		{

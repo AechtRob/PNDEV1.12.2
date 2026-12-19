@@ -366,8 +366,8 @@ public class ModelPalaeoechinastacus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.F;
-        this.bone.offsetX = 0.2F;
+        this.bone.offsetY = -1.6875F;
+        this.bone.offsetX = 0.18958F;
         this.bone.rotateAngleY = (float)Math.toRadians(220);
         this.bone.rotateAngleX = (float)Math.toRadians(8);
         this.bone.rotateAngleZ = (float)Math.toRadians(-8);
@@ -433,7 +433,7 @@ public class ModelPalaeoechinastacus extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -449,7 +449,7 @@ public class ModelPalaeoechinastacus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPalaeoechinastacus ee = (EntityPrehistoricFloraPalaeoechinastacus) entitylivingbaseIn;
         //Swimming pose:
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 //Walk pose:
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);

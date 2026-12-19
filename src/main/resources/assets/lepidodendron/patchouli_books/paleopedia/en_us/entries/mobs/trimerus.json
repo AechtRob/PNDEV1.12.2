@@ -16,6 +16,7 @@
 			"name": "T. dekayi",
 			"entity": "lepidodendron:prehistoric_flora_trimerus",
 			"rotate": false,
+			"scale": 1.514019,
 			"default_rotation": 0
 		},
 		{

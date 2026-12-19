@@ -344,17 +344,16 @@ public class ModelOlenellus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.4F;
-        this.Body.offsetX = -0.4F;
+        this.Body.offsetY = -2.127418F;
+        this.Body.offsetX = -0.348116F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(1);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(73);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
         this.Body.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 2.044611F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body4, 0.0F, 0.1F, 0.0F);
@@ -390,7 +389,7 @@ public class ModelOlenellus extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraOlenellus ee = (EntityPrehistoricFloraOlenellus) e;
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 this.chainSwing(bodyF, 0.1F, 0.06F, -3, f2, 1.0F);
 

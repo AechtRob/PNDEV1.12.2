@@ -16,6 +16,7 @@
 			"name": "V. cuneata",
 			"entity": "lepidodendron:prehistoric_flora_vetulicola",
 			"rotate": false,
+			"scale": 1.408696,
 			"default_rotation": 0
 		},
 		{

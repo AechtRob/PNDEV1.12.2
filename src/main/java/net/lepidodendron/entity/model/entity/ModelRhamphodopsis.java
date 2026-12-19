@@ -238,6 +238,7 @@ public class ModelRhamphodopsis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -247,7 +248,7 @@ public class ModelRhamphodopsis extends ModelBasePalaeopedia {
         float speed = 0.3F;
         float taildegree = 0.2F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -278,7 +279,7 @@ public class ModelRhamphodopsis extends ModelBasePalaeopedia {
             this.walk(RPelvic, (float) (speed * 0.75), 0.11F, true, 1.5F, 0, f2, 1);
             this.swing(RPelvic, (float) (speed * 0.75), 0.11F, true, 1.5F, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.offsetY = -0.1F;
                 this.chainWave(fishTail, speed, 0.05F, -3, f2, 1);
             }

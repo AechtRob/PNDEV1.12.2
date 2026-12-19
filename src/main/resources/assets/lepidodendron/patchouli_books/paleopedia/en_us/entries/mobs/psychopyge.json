@@ -16,6 +16,7 @@
 			"name": "P. elegans",
 			"entity": "lepidodendron:prehistoric_flora_psychopyge",
 			"rotate": false,
+			"scale": 1.472727,
 			"default_rotation": 0
 		},
 		{

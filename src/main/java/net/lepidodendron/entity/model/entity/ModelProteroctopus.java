@@ -351,8 +351,8 @@ public class ModelProteroctopus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.4F;
-        this.Body.offsetX = -0.8F;
+        this.Body.offsetY = -2.6381F;
+        this.Body.offsetX = -0.81488F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(0);
@@ -405,6 +405,7 @@ public class ModelProteroctopus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
         //this.Body.offsetY = -0.5F;
@@ -422,7 +423,7 @@ public class ModelProteroctopus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraProteroctopus prot = (EntityPrehistoricFloraProteroctopus) e;
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -456,7 +457,7 @@ public class ModelProteroctopus extends ModelBasePalaeopedia {
             this.chainSwing(t4, speed, 0.2F, -2, f2, 0.5F);
             this.chainSwing(tent2, speed, 0.1F, -2, f2, 0.5F);
 
-            if (e.isInWater()) {
+            if (!beached) {
                 float bobSpeed = 0.1F;
                 this.bob(Body, bobSpeed, 0.8F, false, f2, 2);
                 this.Body.offsetZ = this.moveBoxExtended(speed, 0.35F, false, 1F, f2, 1);

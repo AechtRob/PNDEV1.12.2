@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 		maxWidth = 0.9F;
 		maxHeight = 0.7F;
 		maxHealthAgeable = 40.0D;
-		ALERT_ANIMATION = Animation.create(140);
+		ALERT_ANIMATION = Animation.create(205);
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
@@ -73,12 +73,12 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 
 	@Override
 	public int getEatLength() {
-		return 35;
+		return 20;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 40;
 	}
 
 	@Override
@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 
 	@Override
 	public int getDrinkLength() {
-		return 205;  //grazes, does not drink
+		return 125;  //grazes, does not drink
 	}
 
 	@Override

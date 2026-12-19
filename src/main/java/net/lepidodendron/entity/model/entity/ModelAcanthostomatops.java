@@ -358,8 +358,8 @@ public class ModelAcanthostomatops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -0.75F;
-        this.bone.offsetX = 0.5F;
+        this.bone.offsetY = -1.52297F;
+        this.bone.offsetX = 0.45583F;
         this.bone.rotateAngleY = (float) Math.toRadians(210);
         this.bone.rotateAngleX = (float) Math.toRadians(35);
         this.bone.rotateAngleZ = (float) Math.toRadians(-1);

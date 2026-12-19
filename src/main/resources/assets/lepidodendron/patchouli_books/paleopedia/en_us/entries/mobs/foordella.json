@@ -16,6 +16,7 @@
             "name": "F. hibernica",
             "entity": "lepidodendron:prehistoric_flora_foordella",
             "rotate": false,
+            "scale": 2.0,
             "default_rotation": 0
        	},
 		{

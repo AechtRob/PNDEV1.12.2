@@ -626,8 +626,8 @@ public class ModelCaihong extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Anchiornis.offsetY = -2.0F;
-        this.Anchiornis.offsetX = -0.6F;
+        this.Anchiornis.offsetY = -2.65878F;
+        this.Anchiornis.offsetX = 0.00811F;
         this.Anchiornis.rotateAngleY = (float)Math.toRadians(120);
         this.Anchiornis.rotateAngleX = (float)Math.toRadians(3);
         this.Anchiornis.rotateAngleZ = (float)Math.toRadians(0);

@@ -445,6 +445,7 @@ public class ModelScheenstia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Bodyfront.offsetY = 1.4F;
@@ -452,7 +453,7 @@ public class ModelScheenstia extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Bodyend, this.Tailbase, this.Tailmiddlebase, this.Tailmiddleend, this.Tailend};
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.6F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -471,7 +472,7 @@ public class ModelScheenstia extends ModelBasePalaeopedia {
 
 
             this.swing(Bodyfront, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bodyfront.offsetY = 2.1F;
                 this.bob(Bodyfront, -speed*0.8F, 5F, false, f2, 1);

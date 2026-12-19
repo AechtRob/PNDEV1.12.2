@@ -236,8 +236,8 @@ public class ModelCartorhynchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.2F;
-        this.root.offsetX = -0.05F;
+        this.root.offsetY = 0.24063F;
+        this.root.offsetX = -0.01875F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(202);
         this.root.rotateAngleX = (float)Math.toRadians(32);

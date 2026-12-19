@@ -586,7 +586,14 @@ public class LepidodendronBookSubscribers {
 
 		String nestString = "";
 		BlockPos nestPos = null;
-		if (entity instanceof EntityPrehistoricFloraScorpion
+		// These drops come from the mating AI and burrow respectively, outside the generic egg logic.
+		if (entity instanceof EntityPrehistoricFloraSelkirkia) {
+			nestString = " drops egg items after mating";
+		}
+		else if (entity instanceof EntityPrehistoricFloraWebsteroprion) {
+			nestString = " can drop egg items when its burrow is broken";
+		}
+		else if (entity instanceof EntityPrehistoricFloraScorpion
 				|| entity instanceof EntityPrehistoricFloraEramoscorpius
 				|| entity instanceof EntityPrehistoricFloraPraearcturus) {
 			nestString = " carries eggs";

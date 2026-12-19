@@ -16,6 +16,8 @@
 			"name": "T. theridion",
 			"entity": "lepidodendron:prehistoric_flora_tyrannophontes",
 			"rotate": false,
+			"offset": -0.015625,
+			"scale": 1.045161,
 			"default_rotation": 0
 		},
 		{

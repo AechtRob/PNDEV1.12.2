@@ -16,6 +16,8 @@
             "name": "Tetrameroceras sp.",
             "entity": "lepidodendron:prehistoric_flora_tetrameroceras",
             "rotate": false,
+            "scale": 1.54955,
+            "offset": 0.009375,
             "default_rotation": 0
        	},
 		{

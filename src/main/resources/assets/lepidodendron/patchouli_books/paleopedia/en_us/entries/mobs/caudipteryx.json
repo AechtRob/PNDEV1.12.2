@@ -16,6 +16,7 @@
             "name": "C. zoui",
             "entity": "lepidodendron:prehistoric_flora_caudipteryx",
             "rotate": false,
+            "scale": 2.025,
             "default_rotation": 0
        	},
 		{

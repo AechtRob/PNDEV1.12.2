@@ -16,6 +16,7 @@
 			"name": "W. laticeps",
 			"entity": "lepidodendron:prehistoric_flora_willwerathia",
 			"rotate": false,
+			"scale": 1.35,
 			"default_rotation": 0
 		},
 		{

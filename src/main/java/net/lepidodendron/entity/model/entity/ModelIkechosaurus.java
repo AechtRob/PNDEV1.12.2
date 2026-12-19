@@ -427,8 +427,8 @@ public class ModelIkechosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = -0.8F;
-        this.chest.offsetX = 0.3F;
+        this.chest.offsetY = -0.87161F;
+        this.chest.offsetX = 0.37161F;
         this.chest.offsetZ = 2.0F;
         this.chest.rotateAngleY = (float)Math.toRadians(210);
         this.chest.rotateAngleX = (float)Math.toRadians(14);

@@ -16,6 +16,7 @@
             "name": "P. woodwardi",
             "entity": "lepidodendron:prehistoric_flora_paracoccodus",
             "rotate": false,
+            "scale": 1.317073,
             "default_rotation": 0
        	},
 		{

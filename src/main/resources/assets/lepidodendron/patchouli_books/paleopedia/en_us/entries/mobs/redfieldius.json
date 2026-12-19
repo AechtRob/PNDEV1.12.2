@@ -16,6 +16,7 @@
 			"name": "R. gracilis",
 			"entity": "lepidodendron:prehistoric_flora_redfieldius",
 			"rotate": false,
+			"scale": 1.572816,
 			"default_rotation": 0
 		},
 		{

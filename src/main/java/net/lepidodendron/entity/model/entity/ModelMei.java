@@ -856,8 +856,8 @@ public class ModelMei extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.650F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = -1.50227F;
+        this.hips.offsetX = 0.38409F;
         this.hips.rotateAngleY = (float)Math.toRadians(225);
         this.hips.rotateAngleX = (float)Math.toRadians(-10);
         this.hips.rotateAngleZ = (float)Math.toRadians(3);

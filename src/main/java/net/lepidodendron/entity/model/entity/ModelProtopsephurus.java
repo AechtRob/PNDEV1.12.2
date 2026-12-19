@@ -371,8 +371,8 @@ public class ModelProtopsephurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.65F;
-        this.main.offsetX = 0.238F;
+        this.main.offsetY = -0.83495F;
+        this.main.offsetX = 0.25713F;
         this.main.rotateAngleY = (float)Math.toRadians(245);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -580,7 +580,7 @@ public class ModelProtopsephurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraProtopsephurus ee = (EntityPrehistoricFloraProtopsephurus) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.main.rotateAngleZ = (float) Math.toRadians(90);
             this.main.offsetY = -0.2F;
             this.bob(main, 0.5f, 2.5F, false, f2, 1);

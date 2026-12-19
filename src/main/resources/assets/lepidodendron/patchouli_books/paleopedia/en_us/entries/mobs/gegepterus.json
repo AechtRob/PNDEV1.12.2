@@ -16,6 +16,7 @@
             "name": "C. changi",
             "entity": "lepidodendron:prehistoric_flora_gegepterus",
             "rotate": false,
+            "scale": 1.421053,
             "default_rotation": 0
        	},
 		{

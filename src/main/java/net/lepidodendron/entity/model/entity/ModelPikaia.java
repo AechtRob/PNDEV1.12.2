@@ -295,8 +295,8 @@ public class ModelPikaia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = 2.638F;
+        this.body.offsetY = -2.55288F;
+        this.body.offsetX = 2.75819F;
         this.body.rotateAngleX = (float)Math.toRadians(25);
         this.body.rotateAngleY = (float)Math.toRadians(240);
         this.body.rotateAngleZ = (float)Math.toRadians(-20);
@@ -321,6 +321,7 @@ public class ModelPikaia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = -0.2F;
@@ -328,7 +329,7 @@ public class ModelPikaia extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body3, this.body4, this.body5, this.body6};
         float speed = 0.525F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.85F;
         }
 
@@ -346,7 +347,7 @@ public class ModelPikaia extends ModelBasePalaeopedia {
             //this.swing(Leftantenna, 0.5F, -0.2F, false, 0, -0.1F, f2, 0.8F);
             //this.swing(Rightantenna, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = -0.4F;
                 this.bob(body, -speed, 2F, false, f2, 1);

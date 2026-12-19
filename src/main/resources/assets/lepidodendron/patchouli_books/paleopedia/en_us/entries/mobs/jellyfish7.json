@@ -16,6 +16,8 @@
 			"name": "C. quinquecirrha",
 			"entity": "lepidodendron:prehistoric_flora_jellyfish7",
 			"rotate": false,
+			"offset": -0.05,
+			"scale": 1.038462,
 			"default_rotation": 0
 		},
 		{

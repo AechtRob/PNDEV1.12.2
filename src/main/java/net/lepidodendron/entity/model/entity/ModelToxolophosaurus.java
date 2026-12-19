@@ -305,8 +305,8 @@ public class ModelToxolophosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.pelvis.offsetY = -1.6F;
-        this.pelvis.offsetX = 0.0F;
+        this.pelvis.offsetY = -1.90682F;
+        this.pelvis.offsetX = -0.05682F;
         this.pelvis.offsetZ = 2.0F;
         this.pelvis.rotateAngleY = (float)Math.toRadians(120);
         this.pelvis.rotateAngleX = (float)Math.toRadians(0);

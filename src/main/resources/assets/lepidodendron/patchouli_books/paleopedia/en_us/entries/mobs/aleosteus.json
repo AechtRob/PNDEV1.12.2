@@ -16,6 +16,7 @@
             "name": "A. eganensis",
             "entity": "lepidodendron:prehistoric_flora_aleosteus",
             "rotate": false,
+            "scale": 2.076923,
             "default_rotation": 0
        	},
 		{

@@ -440,7 +440,7 @@ public class ModelTetrameroceras extends ModelBasePalaeopedia {
         //this.root.offsetY = 1.2F;
         //this.root.offsetZ = -1F;
 
-        if(!e.isInWater()) {
+        if(isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = -0.3F;
             this.root.offsetX = -1F;
@@ -457,7 +457,7 @@ public class ModelTetrameroceras extends ModelBasePalaeopedia {
 
         if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
             //Walk pose:
-            if(ee.isInWater()) {
+            if(!isBeached(ee)) {
                 animWalk(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }
 

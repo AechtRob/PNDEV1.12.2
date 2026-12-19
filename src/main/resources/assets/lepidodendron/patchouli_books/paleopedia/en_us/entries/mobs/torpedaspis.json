@@ -16,6 +16,7 @@
 			"name": "T. elongata",
 			"entity": "lepidodendron:prehistoric_flora_torpedaspis",
 			"rotate": false,
+			"scale": 1.472727,
 			"default_rotation": 0
 		},
 		{

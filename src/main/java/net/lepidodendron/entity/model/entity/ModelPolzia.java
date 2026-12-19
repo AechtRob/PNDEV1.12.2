@@ -163,8 +163,8 @@ public class ModelPolzia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.5F;
-        this.body.offsetX = -0.1F;
+        this.body.offsetY = -1.91667F;
+        this.body.offsetX = -0.14167F;
         this.body.rotateAngleY = (float)Math.toRadians(220);
         this.body.rotateAngleX = (float)Math.toRadians(28);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -190,12 +190,13 @@ public class ModelPolzia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 0.2F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -221,7 +222,7 @@ public class ModelPolzia extends ModelBasePalaeopedia {
             this.flap(gill4, speedLeg, -degreeLeg, false, 3.0F, -0.0F, f2, 0.7F);
             this.flap(gill5, speedLeg, -degreeLeg, false, 3.5F, -0.0F, f2, 0.7F);
             this.flap(gill6, speedLeg, -degreeLeg, false, 4.0F, -0.0F, f2, 0.7F);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 0.4F;
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
             }

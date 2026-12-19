@@ -472,8 +472,8 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Brachytrachelopan.offsetY = 0.8F;
-        this.Brachytrachelopan.offsetX = 0.35F;
+        this.Brachytrachelopan.offsetY = 0.53646F;
+        this.Brachytrachelopan.offsetX = 0.43785F;
         this.Brachytrachelopan.rotateAngleY = (float)Math.toRadians(240);
         this.Brachytrachelopan.rotateAngleX = (float)Math.toRadians(0);
         this.Brachytrachelopan.rotateAngleZ = (float)Math.toRadians(00);

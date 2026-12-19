@@ -302,7 +302,7 @@ public class ModelSymphysops extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.Thorax1, this.Thorax2, this.Thorax3};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

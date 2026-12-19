@@ -267,8 +267,8 @@ public class ModelPantylus extends ModelBasePalaeopedia {
 
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Pantylus.offsetY = -0.2F;
-        this.Pantylus.offsetX = 0.0F;
+        this.Pantylus.offsetY = -0.35938F;
+        this.Pantylus.offsetX = -0.00313F;
         this.Pantylus.offsetZ = 2.0F;
         this.Pantylus.rotateAngleY = (float)Math.toRadians(120);
         this.Pantylus.rotateAngleX = (float)Math.toRadians(0);

@@ -566,8 +566,8 @@ public class ModelAnthracosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.3F;
-        this.root.offsetX = 0.4F;
+        this.root.offsetY = 0.10691F;
+        this.root.offsetX = 0.41524F;
         this.root.offsetZ = 1.5F;
         this.root.rotateAngleY = (float)Math.toRadians(110);
         this.root.rotateAngleX = (float)Math.toRadians(2);

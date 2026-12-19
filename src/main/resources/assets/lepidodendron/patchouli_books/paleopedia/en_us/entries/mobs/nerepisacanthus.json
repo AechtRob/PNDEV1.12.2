@@ -16,6 +16,7 @@
 			"name": "N. denisoni",
 			"entity": "lepidodendron:prehistoric_flora_nerepisacanthus",
 			"rotate": false,
+			"scale": 1.557692,
 			"default_rotation": 0
 		},
 		{

@@ -383,8 +383,8 @@ public class ModelAetosauroides extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.37994F;
+        this.main.offsetX = 0.15822F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(222);
         this.main.rotateAngleX = (float)Math.toRadians(8);

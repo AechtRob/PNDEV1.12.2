@@ -327,7 +327,7 @@ public class ModelAraxoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.8F;
+        this.base.offsetY = -0.9375F;
         this.base.offsetX = -0.4F;
         this.base.rotateAngleY = (float)Math.toRadians(310);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
@@ -498,7 +498,7 @@ public class ModelAraxoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAraxoceras ee = (EntityPrehistoricFloraAraxoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.9f;
         }

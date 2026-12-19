@@ -410,8 +410,8 @@ public class ModelTawa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.0F;
-        this.hips.offsetX = 0.3F;
+        this.hips.offsetY = -0.1875F;
+        this.hips.offsetX = 0.28864F;
         this.hips.rotateAngleY = (float)Math.toRadians(225);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

@@ -461,8 +461,8 @@ public class ModelSclerocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.8F;
-        this.hip.offsetX = -0.2F;
+        this.hip.offsetY = -0.95902F;
+        this.hip.offsetX = -0.11012F;
         this.hip.rotateAngleY = (float)Math.toRadians(140);
         this.hip.rotateAngleX = (float)Math.toRadians(24);
         this.hip.rotateAngleZ = (float)Math.toRadians(5);

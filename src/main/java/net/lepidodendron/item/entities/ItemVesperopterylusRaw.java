@@ -37,7 +37,7 @@ public class ItemVesperopterylusRaw extends ElementsLepidodendronMod.ModElement 
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_anurognathid@vesperopterylus", ItemVesperopterylusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemVesperopterylusRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemVesperopterylusRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemVesperopterylusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemVesperopterylusRaw.block);
 	}
 

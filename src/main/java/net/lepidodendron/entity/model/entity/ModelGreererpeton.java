@@ -349,8 +349,8 @@ public class ModelGreererpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.2F;
-        this.Hips.offsetX = 0.2F;
+        this.Hips.offsetY = -1.28036F;
+        this.Hips.offsetX = 0.28929F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);

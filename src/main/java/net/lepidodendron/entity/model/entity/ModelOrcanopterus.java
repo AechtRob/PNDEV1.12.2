@@ -310,8 +310,8 @@ public class ModelOrcanopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 0.55F;
+        this.body.offsetY = -0.86042F;
+        this.body.offsetX = 0.37292F;
         this.body.rotateAngleY = (float)Math.toRadians(200);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -392,7 +392,7 @@ public class ModelOrcanopterus extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -407,7 +407,7 @@ public class ModelOrcanopterus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraOrcanopterus ee = (EntityPrehistoricFloraOrcanopterus) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

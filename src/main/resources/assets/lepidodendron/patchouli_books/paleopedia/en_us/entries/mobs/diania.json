@@ -16,6 +16,7 @@
 			"name": "D. cactiformis",
 			"entity": "lepidodendron:prehistoric_flora_diania",
 			"rotate": false,
+			"scale": 1.072848,
 			"default_rotation": 0
 		},
 		{

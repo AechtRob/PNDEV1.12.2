@@ -230,8 +230,8 @@ public class ModelThrinaxodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = 0.1F;
-        this.chest.offsetX = 0.1F;
+        this.chest.offsetY = 0.1125F;
+        this.chest.offsetX = 0.05938F;
         this.chest.offsetZ = 2.0F;
         this.chest.rotateAngleY = (float)Math.toRadians(120);
         this.chest.rotateAngleX = (float)Math.toRadians(0);

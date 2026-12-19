@@ -404,8 +404,8 @@ public class ModelGlacialisaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.2F;
-        this.root.offsetX = 0.3F;
+        this.root.offsetY = 0.12077F;
+        this.root.offsetX = 0.32377F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(8);

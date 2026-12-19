@@ -270,17 +270,16 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.15F;
-        this.carapace.offsetX = 0.05F;
+        this.carapace.offsetY = -0.228255F;
+        this.carapace.offsetX = 0.031073F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float)Math.toRadians(120);
-        this.carapace.rotateAngleX = (float)Math.toRadians(1);
-        this.carapace.rotateAngleZ = (float)Math.toRadians(0);
+        this.carapace.rotateAngleY = (float) Math.toRadians(180);
+        this.carapace.rotateAngleX = (float) Math.toRadians(73);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(-32);
         this.carapace.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.4962F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(carapace, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.carapace.render(f);
         //Reset rotations, positions and sizing:
@@ -298,6 +297,7 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.carapace.offsetY = 0.9F;
@@ -322,7 +322,7 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
         float paddleHdegree = 0.4F;
         float tailSwing = 0.50F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -390,7 +390,7 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
             this.swing(legL1, speed * 2F, 0.3F, false, 0F, 0.4F, f2, 0.8F);
             this.swing(legR1, speed * 2F, 0.3F, true, 0F, 0.4F, f2, 0.8F);
 
-            if (e.isInWater()) {
+            if (!beached) {
                 if (!isAtBottom) { //Swimming
                     this.flap(legL2, speed, 0.2F, false, 3F, 0.5F, f2, 1F);
                     this.flap(legL3, speed, 0.2F, false, 0F, 0.5F, f2, 1F);
@@ -440,7 +440,7 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(carapace, -speed * 0.5F, 0.5F, false, f2, 0.8F);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.carapace.offsetY = 0.92F;
                 this.bob(carapace, -speed * 1.5F, 2F, false, f2, 1);

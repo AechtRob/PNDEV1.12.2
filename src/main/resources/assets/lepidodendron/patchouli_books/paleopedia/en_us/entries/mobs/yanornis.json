@@ -16,6 +16,7 @@
             "name": "Y. martini",
             "entity": "lepidodendron:prehistoric_flora_yanornis",
             "rotate": false,
+            "scale": 1.265625,
             "default_rotation": 0
        	},
 		{

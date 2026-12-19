@@ -16,6 +16,7 @@
 			"name": "P. prisca",
 			"entity": "lepidodendron:prehistoric_flora_pricyclopyge",
 			"rotate": false,
+			"scale": 1.653061,
 			"default_rotation": 0
 		},
 		{

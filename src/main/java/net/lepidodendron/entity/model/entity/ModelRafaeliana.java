@@ -251,8 +251,8 @@ public class ModelRafaeliana extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.thorax.offsetY = -2.30F;
-        this.thorax.offsetX = -0.05F;
+        this.thorax.offsetY = -2.59412F;
+        this.thorax.offsetX = 0.70368F;
         this.thorax.rotateAngleY = (float)Math.toRadians(210);
         this.thorax.rotateAngleX = (float)Math.toRadians(20);
         this.thorax.rotateAngleZ = (float)Math.toRadians(-8);

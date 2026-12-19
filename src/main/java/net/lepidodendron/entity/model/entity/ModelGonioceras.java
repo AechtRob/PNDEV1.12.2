@@ -216,8 +216,8 @@ public class ModelGonioceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.2F;
-        this.bone.offsetX = 0.0F;
+        this.bone.offsetY = -1.31285F;
+        this.bone.offsetX = 0.02604F;
         this.bone.offsetZ = 2.0F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(1);
@@ -244,6 +244,7 @@ public class ModelGonioceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bone.offsetY = 0.95F;
@@ -260,7 +261,7 @@ public class ModelGonioceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] TentacleDRR = {this.tentacle6, this.tentacleA6};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -299,7 +300,7 @@ public class ModelGonioceras extends ModelBasePalaeopedia {
             this.chainSwing(TentacleDRR, (float)0.45 *  feedModifier, -0.3F, 0.1, f2, 0.5F);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(bone, -speed * 1.5F, 0.6F, false, f2, 1);
             } else {
                 if (f3 == 0.0F) {

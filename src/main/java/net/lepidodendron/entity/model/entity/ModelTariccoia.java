@@ -273,13 +273,13 @@ public class ModelTariccoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.tariccoia.offsetY = -3.04176F;
-        this.tariccoia.offsetX = -0.34943F;
-        this.tariccoia.rotateAngleY = (float)Math.toRadians(247.0);
-        this.tariccoia.rotateAngleX = (float)Math.toRadians(32);
-        this.tariccoia.rotateAngleZ = (float)Math.toRadians(-12);
+        this.tariccoia.offsetY = -3.70689F;
+        this.tariccoia.offsetX = -0.354986F;
+        this.tariccoia.rotateAngleY = (float) Math.toRadians(180);
+        this.tariccoia.rotateAngleX = (float) Math.toRadians(61);
+        this.tariccoia.rotateAngleZ = (float) Math.toRadians(-52);
         this.tariccoia.scaleChildren = true;
-        float scaler = 6.3846F;
+        float scaler = 7.386785F;
         this.tariccoia.setScale(scaler, scaler, scaler);
         //Start of pose:
 

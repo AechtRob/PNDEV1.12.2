@@ -16,6 +16,7 @@
 			"name": "C. davidii",
 			"entity": "lepidodendron:prehistoric_flora_cyclomedusa",
 			"rotate": false,
+			"scale": 1.372881,
 			"default_rotation": 0
 		},
 		{

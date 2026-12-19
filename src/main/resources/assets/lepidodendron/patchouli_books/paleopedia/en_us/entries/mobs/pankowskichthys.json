@@ -16,6 +16,7 @@
             "name": "P. libanicus",
             "entity": "lepidodendron:prehistoric_flora_pankowskichthys",
             "rotate": false,
+            "scale": 1.165468,
             "default_rotation": 0
        	},
 		{

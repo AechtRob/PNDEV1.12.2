@@ -358,8 +358,8 @@ public class ModelSuminia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.4F;
-        this.root.offsetX = 1.4F;
+        this.root.offsetY = -3.42083F;
+        this.root.offsetX = 1.44167F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);

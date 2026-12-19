@@ -530,7 +530,7 @@ public class ModelTanycolagreus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.Root.offsetY = 0.2F;
-        this.Root.offsetX = 0.55F;
+        this.Root.offsetX = 0.58125F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);

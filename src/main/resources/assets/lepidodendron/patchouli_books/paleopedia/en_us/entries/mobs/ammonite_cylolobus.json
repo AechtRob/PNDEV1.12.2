@@ -16,6 +16,7 @@
 			"name": "Cyclolobus sp.",
 			"entity": "lepidodendron:prehistoric_flora_ammonite_cylolobus",
 			"rotate": false,
+			"scale": 1.670103,
 			"default_rotation": 0
 		},
 		{

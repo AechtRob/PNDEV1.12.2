@@ -413,8 +413,8 @@ public class ModelPlesiosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.85F;
-        this.Hips.offsetX = -0.60F;
+        this.Hips.offsetY = -0.93327F;
+        this.Hips.offsetX = -0.57729F;
         this.Hips.rotateAngleY = (float)Math.toRadians(-130);
         this.Hips.rotateAngleX = (float)Math.toRadians(45);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-10);
@@ -490,7 +490,7 @@ public class ModelPlesiosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPlesiosaurus ee = (EntityPrehistoricFloraPlesiosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

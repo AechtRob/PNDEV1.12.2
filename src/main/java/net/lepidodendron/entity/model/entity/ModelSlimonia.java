@@ -259,17 +259,16 @@ public class ModelSlimonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 0.4F;
+        this.body.offsetY = -0.729896F;
+        this.body.offsetX = 0.48967F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(0);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 0.985217F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(tergite1, -0.07F, 0.0F, 0.0F);
         this.setRotateAngle(tergite2_3, -0.05F, 0.0F, 0.0F);
         this.setRotateAngle(tergite4_5, 0.04F, 0.0F, 0.0F);
@@ -338,7 +337,7 @@ public class ModelSlimonia extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -353,7 +352,7 @@ public class ModelSlimonia extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraSlimonia ee = (EntityPrehistoricFloraSlimonia) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

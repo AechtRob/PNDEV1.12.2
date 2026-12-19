@@ -188,7 +188,7 @@ public class ModelPentameroceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.4F;
+        this.base.offsetY = -1.23631F;
         this.base.offsetX = -0.2F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
@@ -219,7 +219,7 @@ public class ModelPentameroceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPentameroceras ee = (EntityPrehistoricFloraPentameroceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -261,7 +261,7 @@ public class ModelPentameroceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraPentameroceras ee = (EntityPrehistoricFloraPentameroceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

@@ -265,7 +265,7 @@ public class ModelIsoxys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.68546F;
+        this.base.offsetY = -0.46225F;
         this.base.offsetX = 0.31522F;
         this.base.rotateAngleY = (float)Math.toRadians(200);
         this.base.rotateAngleX = (float)Math.toRadians(8);
@@ -299,7 +299,7 @@ public class ModelIsoxys extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.tail1};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

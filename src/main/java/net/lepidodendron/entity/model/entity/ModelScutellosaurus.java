@@ -995,8 +995,8 @@ public class ModelScutellosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.6F;
-        this.hip.offsetX = 0.3F;
+        this.hip.offsetY = -1.73056F;
+        this.hip.offsetX = 0.63403F;
         this.hip.offsetZ = 2.0F;
         this.hip.rotateAngleY = (float)Math.toRadians(220);
         this.hip.rotateAngleX = (float)Math.toRadians(0);

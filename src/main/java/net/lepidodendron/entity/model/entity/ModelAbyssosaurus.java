@@ -466,8 +466,8 @@ public class ModelAbyssosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.2F;
-        this.Hips.offsetX = -0.2F;
+        this.Hips.offsetY = -0.70625F;
+        this.Hips.offsetX = -0.29375F;
         this.Hips.rotateAngleY = (float)Math.toRadians(220);
         this.Hips.rotateAngleX = (float)Math.toRadians(18);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-8);
@@ -508,7 +508,7 @@ public class ModelAbyssosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraAbyssosaurus ee = (EntityPrehistoricFloraAbyssosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

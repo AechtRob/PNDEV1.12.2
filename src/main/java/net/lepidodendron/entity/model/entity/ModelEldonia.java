@@ -104,17 +104,16 @@ public class ModelEldonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.0F;
-        this.main.offsetX = -0.1F;
+        this.main.offsetY = -1.158334F;
+        this.main.offsetX = 0.030266F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(1);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 3.0F;
+        float scaler = 3.129638F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.main.render(f);
         //Reset rotations, positions and sizing:
@@ -132,6 +131,7 @@ public class ModelEldonia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -142,7 +142,7 @@ public class ModelEldonia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] tentacle1 = {this.tentacle5, this.tentacle6, this.tentacle7, this.tentacle8};
 
         float speed = 0.1F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -153,7 +153,7 @@ public class ModelEldonia extends ModelBasePalaeopedia {
 
             this.bob(main, -speed * 0.5F, 1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 //this.main.offsetY = 1.2F;

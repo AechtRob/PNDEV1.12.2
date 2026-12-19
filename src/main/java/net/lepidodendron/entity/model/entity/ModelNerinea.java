@@ -86,8 +86,8 @@ public class ModelNerinea extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.8F;
-        this.snail.offsetX = -0.4F;
+        this.snail.offsetY = -1.92755F;
+        this.snail.offsetX = -0.32028F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);

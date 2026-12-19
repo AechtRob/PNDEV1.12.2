@@ -16,6 +16,7 @@
 			"name": "T. distos",
 			"entity": "lepidodendron:prehistoric_flora_thanahita",
 			"rotate": false,
+			"scale": 1.236641,
 			"default_rotation": 0
 		},
 		{

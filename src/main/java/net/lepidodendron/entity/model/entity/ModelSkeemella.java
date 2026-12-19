@@ -79,8 +79,8 @@ public class ModelSkeemella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -2.0F;
-        this.Root.offsetX = 2.4F;
+        this.Root.offsetY = -1.91667F;
+        this.Root.offsetX = 2.35833F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
@@ -114,6 +114,7 @@ public class ModelSkeemella extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Root.offsetY = 1.1F;
@@ -121,14 +122,14 @@ public class ModelSkeemella extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Tail, this.Tail2, this.Tail3, this.Tail4, this.Tail5, this.Tail6, this.Tail7};
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
             this.chainWave(fishTail, speed, 0.03F, -0.2, f2, 1);
             this.chainSwing(fishTail, speed, 0.48F, -3, f2, 0.5F);
             this.swing(Root, speed, 0.25F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.rotateAngleZ = (float) Math.toRadians(90);
                 this.Root.offsetY = 1.22F - 1.1F;
                 this.bob(Root, -speed, 5F, false, f2, 1);

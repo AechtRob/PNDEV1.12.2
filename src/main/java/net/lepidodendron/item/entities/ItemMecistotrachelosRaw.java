@@ -38,7 +38,7 @@ public class ItemMecistotrachelosRaw extends ElementsLepidodendronMod.ModElement
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_mecistotrachelos", ItemMecistotrachelosRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemMecistotrachelosRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemMecistotrachelosRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemMecistotrachelosRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemMecistotrachelosRaw.block);
 	}
 

@@ -98,16 +98,15 @@ public class ModelWaagenella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.whole.offsetY = -1.5F;
-        this.whole.offsetX = -0.15F;
-        this.whole.rotateAngleY = (float)Math.toRadians(220);
-        this.whole.rotateAngleX = (float)Math.toRadians(9);
-        this.whole.rotateAngleZ = (float)Math.toRadians(0);
-        float scaler = 3.5F;
+        this.whole.offsetY = -2.476602F;
+        this.whole.offsetX = -0.239179F;
+        this.whole.rotateAngleY = (float) Math.toRadians(180);
+        this.whole.rotateAngleX = (float) Math.toRadians(73);
+        this.whole.rotateAngleZ = (float) Math.toRadians(-32);
+        float scaler = 3.864315F;
         this.whole.scaleChildren = true;
         this.whole.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(whole, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.whole.render(f);
         //Reset rotations, positions and sizing:

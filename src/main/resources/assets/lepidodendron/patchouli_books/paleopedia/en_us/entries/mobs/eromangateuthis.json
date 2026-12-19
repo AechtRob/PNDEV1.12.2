@@ -16,6 +16,7 @@
             "name": "E. soniae",
             "entity": "lepidodendron:prehistoric_flora_eromangateuthis",
             "rotate": false,
+            "scale": 1.542857,
             "default_rotation": 0
        	},
 		{

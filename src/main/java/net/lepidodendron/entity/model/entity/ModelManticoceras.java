@@ -443,8 +443,8 @@ public class ModelManticoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.2F;
-        this.root.offsetX = -0.4F;
+        this.root.offsetY = -0.93437F;
+        this.root.offsetX = -0.54063F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -661,7 +661,7 @@ public class ModelManticoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Manticoceras ee = (EntityPrehistoricFloraAmmonite_Manticoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = 0f;
         }

@@ -356,17 +356,16 @@ public class ModelPlatypeltoides extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Asaphellus.offsetY = -1.2F;
-        this.Asaphellus.offsetX = 0.2F;
+        this.Asaphellus.offsetY = -1.604959F;
+        this.Asaphellus.offsetX = 0.099005F;
         this.Asaphellus.offsetZ = 2.0F;
-        this.Asaphellus.rotateAngleY = (float)Math.toRadians(120);
-        this.Asaphellus.rotateAngleX = (float)Math.toRadians(0);
-        this.Asaphellus.rotateAngleZ = (float)Math.toRadians(0);
+        this.Asaphellus.rotateAngleY = (float) Math.toRadians(180);
+        this.Asaphellus.rotateAngleX = (float) Math.toRadians(73);
+        this.Asaphellus.rotateAngleZ = (float) Math.toRadians(-18);
         this.Asaphellus.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.698805F;
         this.Asaphellus.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Asaphellus, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Thorax1, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Thorax2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Thorax3, 0.0F, 0.1F, 0.0F);

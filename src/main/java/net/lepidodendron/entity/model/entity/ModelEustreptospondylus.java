@@ -385,8 +385,8 @@ public class ModelEustreptospondylus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.3F;
-        this.hips.offsetX = -0.7F;
+        this.hips.offsetY = 0.02408F;
+        this.hips.offsetX = -0.71452F;
         this.hips.rotateAngleY = (float)Math.toRadians(-150);
         this.hips.rotateAngleX = (float)Math.toRadians(6);
         this.hips.rotateAngleZ = (float)Math.toRadians(-2);

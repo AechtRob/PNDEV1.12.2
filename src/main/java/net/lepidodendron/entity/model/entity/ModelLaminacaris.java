@@ -526,8 +526,8 @@ public class ModelLaminacaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.5F;
-        this.body.offsetX = 0.45F;
+        this.body.offsetY = -0.50943F;
+        this.body.offsetX = 0.51599F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -558,13 +558,14 @@ public class ModelLaminacaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 0.68F;
         this.body.offsetZ = -0.15F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -644,7 +645,7 @@ public class ModelLaminacaris extends ModelBasePalaeopedia {
             this.chainSwing(bodyF, 0.16F, 0.2F, -3, f2, 0.5F);
             this.chainWave(bodyF, 0.23F, 0.17f, -3, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 0.02F;
                 this.bob(body, -speed * 1.5F, 2.5F, false, f2, 1);
             }

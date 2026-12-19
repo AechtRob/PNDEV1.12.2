@@ -223,8 +223,8 @@ public class ModelPhlegethontia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.4F;
-        this.root.offsetX = 1.8F;
+        this.root.offsetY = -3.025F;
+        this.root.offsetX = 1.925F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);

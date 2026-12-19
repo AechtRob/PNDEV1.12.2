@@ -16,6 +16,7 @@
 			"name": "B. bubovicensis",
 			"entity": "lepidodendron:prehistoric_flora_bohemoharpes",
 			"rotate": false,
+			"scale": 1.058824,
 			"default_rotation": 0
 		},
 		{

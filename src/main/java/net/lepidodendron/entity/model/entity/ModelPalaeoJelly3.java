@@ -112,8 +112,8 @@ public class ModelPalaeoJelly3 extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.19F;
-        this.body.offsetX = 0;
+        this.body.offsetY = -0.24F;
+        this.body.offsetX = -0.01562F;
         this.body.rotateAngleY = (float)Math.toRadians(125);
         this.body.rotateAngleX = (float)Math.toRadians(-6);
         this.body.rotateAngleZ = (float)Math.toRadians(-2);
@@ -143,6 +143,7 @@ public class ModelPalaeoJelly3 extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.setScaleX(1.0F);
@@ -156,7 +157,7 @@ public class ModelPalaeoJelly3 extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] tentacle4 = {this.tentacle4, this.tentacleA4, this.tentacleB4};
 
         float speed = 0.07F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -169,7 +170,7 @@ public class ModelPalaeoJelly3 extends ModelBasePalaeopedia {
             this.chainWave(tentacle4, speed, -0.3F, -3.5, f2, 1);
             this.bob(body, -speed * 0.5F, 1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 0.74F;

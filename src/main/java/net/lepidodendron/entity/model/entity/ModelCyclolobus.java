@@ -448,7 +448,7 @@ public class ModelCyclolobus extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Cylolobus ee = (EntityPrehistoricFloraAmmonite_Cylolobus) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0f;
         }

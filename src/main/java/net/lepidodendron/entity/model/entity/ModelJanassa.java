@@ -191,17 +191,16 @@ public class ModelJanassa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.0F;
-        this.body.offsetX = 0.4F;
+        this.body.offsetY = -1.348772F;
+        this.body.offsetX = 0.6115F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(1);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 2.2F;
+        float scaler = 2.024951F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body2, -0.02F, 0.3F, 0.0F);
         this.setRotateAngle(body3, -0.04F, -0.2F, 0.0F);
         this.setRotateAngle(body4, -0.06F, -0.2F, 0.0F);
@@ -223,6 +222,7 @@ public class ModelJanassa extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.05F;
@@ -233,7 +233,7 @@ public class ModelJanassa extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -263,7 +263,7 @@ public class ModelJanassa extends ModelBasePalaeopedia {
             this.flap(pelvicfinR, (float) (speed * 0.75), -0.07F, true, 0, 0, f2, 1);
             this.swing(pelvicfinR, (float) (speed * 0.75), 0.07F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = -0.05F;
                 this.bob(body, -speed, 2F, false, f2, 1);

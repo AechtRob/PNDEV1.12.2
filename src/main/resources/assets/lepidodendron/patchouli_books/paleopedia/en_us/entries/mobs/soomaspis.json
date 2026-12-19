@@ -16,6 +16,7 @@
             "name": "S. splendida",
             "entity": "lepidodendron:prehistoric_flora_soomaspis",
             "rotate": false,
+            "scale": 1.208955,
             "default_rotation": 0
        	},
 		{

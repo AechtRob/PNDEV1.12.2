@@ -253,17 +253,16 @@ public class ModelAnderella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = 1.8F;
+        this.body.offsetY = -1.92472F;
+        this.body.offsetX = 1.465087F;
         this.body.offsetZ = 1.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(220);
-        this.body.rotateAngleX = (float)Math.toRadians(28);
-        this.body.rotateAngleZ = (float)Math.toRadians(-8);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 6.63F;
+        float scaler = 5.888664F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.2F, 3.8F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
@@ -298,7 +297,7 @@ public class ModelAnderella extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3, this.tail};
         AdvancedModelRenderer[] Gills = {this.bookgill1, this.bookgill2, this.bookgill3, this.bookgill4, this.bookgill5, this.bookgill6};
 
-        if (isAtBottom || !e.isInWater()) {
+        if (isAtBottom || isBeached(e)) {
             this.chainWave(Gills, 0.5F, 0.05f, -2, f2, 0F);
             //Left
             this.swing(legleft, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);

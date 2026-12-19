@@ -181,8 +181,8 @@ public class ModelThrinacodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Thrinacodus.offsetY = 0.0F;
-        this.Thrinacodus.offsetX = 0.35F;
+        this.Thrinacodus.offsetY = -0.05312F;
+        this.Thrinacodus.offsetX = 0.34687F;
         this.Thrinacodus.offsetZ = 2.0F;
         this.Thrinacodus.rotateAngleY = (float)Math.toRadians(120);
         this.Thrinacodus.rotateAngleX = (float)Math.toRadians(0);
@@ -216,6 +216,7 @@ public class ModelThrinacodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -229,7 +230,7 @@ public class ModelThrinacodus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.66F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
         }
 
@@ -237,7 +238,7 @@ public class ModelThrinacodus extends ModelBasePalaeopedia {
         //this.tohead.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             //this.chainWave(fishTail, speed * still, 0.03F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * 1.3F, 0.5F, -3, f2, 0.5F);
 /*
@@ -264,7 +265,7 @@ public class ModelThrinacodus extends ModelBasePalaeopedia {
         this.flap(RPelvic, (float) (speed * 0.65), -0.4F, false, 1.8F, 0, f2, 0.75F);
         this.swing(RPelvic, (float) (speed * 0.65), -0.3F, true, 1, 0, f2, 0.75F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Thrinacodus.rotateAngleZ = (float) Math.toRadians(90);
             this.Thrinacodus.offsetY = 1.33F;
             this.bob(Thrinacodus, -speed * 1.8F, 0.5F, false, f2, 1);

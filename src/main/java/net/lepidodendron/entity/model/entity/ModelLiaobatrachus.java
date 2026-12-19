@@ -313,8 +313,8 @@ public class ModelLiaobatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.8F;
-        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -2.89375F;
+        this.hips.offsetX = -0.13889F;
         this.hips.rotateAngleY = (float)Math.toRadians(200);
         this.hips.rotateAngleX = (float)Math.toRadians(48);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

@@ -16,6 +16,7 @@
             "name": "J. pandora",
             "entity": "lepidodendron:prehistoric_flora_jagorina",
             "rotate": false,
+            "scale": 1.125,
             "default_rotation": 0
        	},
 		{

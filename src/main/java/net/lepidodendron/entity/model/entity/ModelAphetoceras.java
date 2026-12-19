@@ -288,8 +288,8 @@ public class ModelAphetoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.shellbase.offsetY = -1.5F;
-        this.shellbase.offsetX = -1.5F;
+        this.shellbase.offsetY = -1.55682F;
+        this.shellbase.offsetX = -1.64205F;
         this.shellbase.rotateAngleY = (float)Math.toRadians(120);
         this.shellbase.rotateAngleX = (float)Math.toRadians(1);
         this.shellbase.rotateAngleZ = (float)Math.toRadians(0);
@@ -315,6 +315,7 @@ public class ModelAphetoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -332,7 +333,7 @@ public class ModelAphetoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.tentacle10a, this.tentacle10b};
 
         float speed = 0.13F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -358,7 +359,7 @@ public class ModelAphetoceras extends ModelBasePalaeopedia {
         //Right upper top:
         this.chainWave(tentacle9, speed, -0.3F, -2, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(shellbase, 0.18F, 1.0F, false, f2, 2);
             this.walk(shellbase, 0.3F, 0.2F, false, 0,0.2F,1.5F,1.0F);
             this.shellbase.offsetZ = this.moveBoxExtended(speed, 0.5F, false, 3, f2, 1);

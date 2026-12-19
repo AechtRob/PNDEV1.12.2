@@ -239,8 +239,8 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.55F;
+        this.body.offsetY = -0.13934F;
+        this.body.offsetX = 0.57757F;
         this.body.offsetZ = 2.25F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -287,6 +287,7 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         EntityPrehistoricFloraBarbclabornia entity = (EntityPrehistoricFloraBarbclabornia) e;
@@ -298,7 +299,7 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
         float inwater = 1f;
         if (f3 == 0.0F) {
             still = 0.3F;}
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
             inwater = 0.5F;
         }
@@ -313,7 +314,7 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
 
         this.chainWave(fishTail, speed * still, 0.02F * still, -3, f2, 0.8F * still);
         this.chainSwing(fishTail, speed * still, 0.4F * still, -3, f2, 0.6F * still);
-        if (e.isInWater()) {
+        if (!beached) {
             this.swing(body, speed * 0.6F, 0.15F, true, 0, 0, f2, 1);
         }
         else {
@@ -329,7 +330,7 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
         this.flap(pelvicfinR, (float) (speed * 0.65), -0.3F * inwater, true, 0.8F, -0.1F, f2, 1 * inwater);
         this.swing(pelvicfinR, (float) (speed * 0.65), -0.2F * inwater, true, 0, 0, f2, 1 * inwater);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = 0.4F;
             this.bob(body, -speed * 1.8F, 1.5F, false, f2, 1);

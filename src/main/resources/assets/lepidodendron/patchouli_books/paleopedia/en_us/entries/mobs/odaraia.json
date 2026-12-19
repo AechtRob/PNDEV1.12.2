@@ -16,6 +16,7 @@
 			"name": "O. alata",
 			"entity": "lepidodendron:prehistoric_flora_odaraia",
 			"rotate": false,
+			"scale": 1.072848,
 			"default_rotation": 0
 		},
 		{

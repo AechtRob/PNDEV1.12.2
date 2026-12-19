@@ -525,8 +525,8 @@ public class ModelShokawa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.0F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = -1.91033F;
+        this.main.offsetX = 0.21359F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(205);
         this.main.rotateAngleX = (float)Math.toRadians(8);

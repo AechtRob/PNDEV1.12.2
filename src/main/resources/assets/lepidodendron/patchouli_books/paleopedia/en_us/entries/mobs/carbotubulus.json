@@ -16,7 +16,8 @@
             "name": "C. waloszeki",
             "entity": "lepidodendron:prehistoric_flora_carbotubulus",
             "rotate": false,
-            "default_rotation": 0
+            "scale": 1.228571,
+            "default_rotation": 2
        	},
 		{
 			"advancement": "lepidodendron:pf_adv_book_carbotubulus",

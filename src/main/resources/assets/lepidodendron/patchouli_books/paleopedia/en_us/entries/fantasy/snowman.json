@@ -14,6 +14,7 @@
 			"name": "R. nivalis",
 			"entity": "minecraft:snowman",
 			"rotate": false,
+			"offset": 0.02375,
 			"default_rotation": -30
 		},
 		{

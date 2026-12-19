@@ -38,7 +38,7 @@ public class ItemKuehneosuchusRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_kuehneosuchus", ItemKuehneosuchusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemKuehneosuchusRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemKuehneosuchusRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemKuehneosuchusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemKuehneosuchusRaw.block);
 	}
 

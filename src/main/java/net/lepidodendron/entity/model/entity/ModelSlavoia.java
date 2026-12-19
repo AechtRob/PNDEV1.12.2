@@ -422,8 +422,8 @@ public class ModelSlavoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.6F;
-        this.root.offsetX = 0.6F;
+        this.root.offsetY = -4.65729F;
+        this.root.offsetX = -0.51979F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);

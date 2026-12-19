@@ -433,8 +433,8 @@ public class ModelSordes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.7F;
-        this.root.offsetX = -0.2F;
+        this.root.offsetY = -2.96136F;
+        this.root.offsetX = -0.15455F;
         this.root.rotateAngleY = (float)Math.toRadians(125);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

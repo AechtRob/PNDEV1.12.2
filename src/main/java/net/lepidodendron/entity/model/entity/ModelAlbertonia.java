@@ -167,8 +167,8 @@ public class ModelAlbertonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodyfront.offsetY = -2.5F;
-        this.Bodyfront.offsetX = 0.5F;
+        this.Bodyfront.offsetY = -2.70833F;
+        this.Bodyfront.offsetX = 0.39583F;
         this.Bodyfront.rotateAngleY = (float) Math.toRadians(210);
         this.Bodyfront.rotateAngleX = (float) Math.toRadians(8);
         this.Bodyfront.rotateAngleZ = (float) Math.toRadians(-4);
@@ -197,6 +197,7 @@ public class ModelAlbertonia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Bodyfront.offsetY = 1.35F;
@@ -204,7 +205,7 @@ public class ModelAlbertonia extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Tailbase, this.Tailend, this.Tailfin};
         float speed = 0.7F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.9F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -224,7 +225,7 @@ public class ModelAlbertonia extends ModelBasePalaeopedia {
             this.swing(Analfin, (float) (speed * 0.75), 0.95F, true, 1.5F, 0, f2, 1);
 
             this.swing(Bodyfront, speed, 0.3F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bodyfront.offsetY = 1.05F;
                 this.bob(Bodyfront, -speed, 5F, false, f2, 1);

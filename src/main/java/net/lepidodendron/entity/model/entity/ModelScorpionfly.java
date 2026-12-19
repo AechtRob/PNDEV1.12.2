@@ -302,8 +302,8 @@ public class ModelScorpionfly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.scorpionfly.offsetY = -3.2F;
-        this.scorpionfly.offsetX = 0.2F;
+        this.scorpionfly.offsetY = -3.69716F;
+        this.scorpionfly.offsetX = 0.34205F;
         this.scorpionfly.rotateAngleY = (float)Math.toRadians(230);
         this.scorpionfly.rotateAngleX = (float)Math.toRadians(10);
         this.scorpionfly.rotateAngleZ = (float)Math.toRadians(0);

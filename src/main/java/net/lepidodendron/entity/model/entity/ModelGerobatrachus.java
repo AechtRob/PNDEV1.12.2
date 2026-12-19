@@ -323,8 +323,8 @@ public class ModelGerobatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.25F;
-        this.root.offsetX = 0.5F;
+        this.root.offsetY = -2.04545F;
+        this.root.offsetX = 0.27273F;
         this.root.offsetZ = 1.8F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);

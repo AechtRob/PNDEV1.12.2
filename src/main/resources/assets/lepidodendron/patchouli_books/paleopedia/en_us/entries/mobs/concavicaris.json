@@ -16,6 +16,7 @@
 			"name": "C. submarinus",
 			"entity": "lepidodendron:prehistoric_flora_concavicaris",
 			"rotate": false,
+			"scale": 1.285714,
 			"default_rotation": 0
 		},
 		{

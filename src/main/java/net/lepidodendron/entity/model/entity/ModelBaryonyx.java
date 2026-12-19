@@ -853,8 +853,8 @@ public class ModelBaryonyx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 1.0F;
-        this.hips.offsetX = 0.36F;
+        this.hips.offsetY = 1.07406F;
+        this.hips.offsetX = 0.39703F;
         this.hips.rotateAngleY = (float)Math.toRadians(-150);
         this.hips.rotateAngleX = (float)Math.toRadians(6);
         this.hips.rotateAngleZ = (float)Math.toRadians(-2);

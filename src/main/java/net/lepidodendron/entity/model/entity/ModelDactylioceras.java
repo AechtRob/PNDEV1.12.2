@@ -377,8 +377,8 @@ public class ModelDactylioceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.8F;
-        this.root.offsetX = -0.4F;
+        this.root.offsetY = -1.83125F;
+        this.root.offsetX = -0.47813F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -411,7 +411,7 @@ public class ModelDactylioceras extends ModelBasePalaeopedia {
         EntityPrehistoricFloraAmmonite_Dactylioceras ee = (EntityPrehistoricFloraAmmonite_Dactylioceras) entitylivingbaseIn;
 
             if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) { //Running
-                if (ee.isInWater()) {
+                if (!isBeached(ee)) {
                     animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 }
             } else {
@@ -568,7 +568,7 @@ public class ModelDactylioceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Dactylioceras ee = (EntityPrehistoricFloraAmmonite_Dactylioceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = -0.1F;
         }

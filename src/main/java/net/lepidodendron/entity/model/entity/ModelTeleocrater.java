@@ -194,8 +194,8 @@ public class ModelTeleocrater extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.4F;
-        this.body.offsetX = 0.4F;
+        this.body.offsetY = -0.73976F;
+        this.body.offsetX = 0.47111F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

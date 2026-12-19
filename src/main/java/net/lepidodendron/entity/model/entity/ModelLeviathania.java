@@ -99,8 +99,8 @@ public class ModelLeviathania extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -0.4F;
-        this.snail.offsetX = 0.0F;
+        this.snail.offsetY = -0.36181F;
+        this.snail.offsetX = -0.02431F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);

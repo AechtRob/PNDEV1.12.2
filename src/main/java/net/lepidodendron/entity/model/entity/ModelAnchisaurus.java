@@ -413,8 +413,8 @@ public class ModelAnchisaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.55F;
-        this.root.offsetX = 0.15F;
+        this.root.offsetY = 0.5113F;
+        this.root.offsetX = 0.12098F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(-2);
         this.root.rotateAngleZ = (float)Math.toRadians(2);

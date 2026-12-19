@@ -346,8 +346,8 @@ public class ModelGephyrostegus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.gephyrostegus.offsetY = -1.6F;
-        this.gephyrostegus.offsetX = -0.1F;
+        this.gephyrostegus.offsetY = -1.82321F;
+        this.gephyrostegus.offsetX = -0.12976F;
         this.gephyrostegus.offsetZ = 2.0F;
         this.gephyrostegus.rotateAngleY = (float)Math.toRadians(120);
         this.gephyrostegus.rotateAngleX = (float)Math.toRadians(1);

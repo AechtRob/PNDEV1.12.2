@@ -2108,17 +2108,16 @@ public class ModelKootenayscolex extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body1.offsetY = -3.2F;
-        this.body1.offsetX = 3.8F;
+        this.body1.offsetY = -3.778854F;
+        this.body1.offsetX = 3.661341F;
         this.body1.offsetZ = 2.0F;
-        this.body1.rotateAngleY = (float)Math.toRadians(120);
-        this.body1.rotateAngleX = (float)Math.toRadians(1);
-        this.body1.rotateAngleZ = (float)Math.toRadians(0);
+        this.body1.rotateAngleY = (float) Math.toRadians(180);
+        this.body1.rotateAngleX = (float) Math.toRadians(73);
+        this.body1.rotateAngleZ = (float) Math.toRadians(-18);
         this.body1.scaleChildren = true;
-        float scaler = 5.4F;
+        float scaler = 5.154887F;
         this.body1.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body1, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body4, 0.0F, 0.2F, 0.0F);
@@ -2147,6 +2146,7 @@ public class ModelKootenayscolex extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.17F;
@@ -2158,11 +2158,11 @@ public class ModelKootenayscolex extends ModelBasePalaeopedia {
         //AdvancedModelRenderer[] legsL = {this.headLegLeft, this.bottomLegleft, this.bottomLegleft2, this.bottomLegleft3, this.bottomLegleft4, this.bottomLegleft5, this.bottomLegleft6, this.bottomLegleft7, this.bottomLegleft8, this.bottomLegleft9, this.bottomLegleft10};
         //AdvancedModelRenderer[] legsR = {this.headLegRight, this.bottomLegright, this.bottomLegright2, this.bottomLegright3, this.bottomLegright4, this.bottomLegright5, this.bottomLegright6, this.bottomLegright7, this.bottomLegright8, this.bottomLegright9, this.bottomLegright10};
         float speed = 0.18F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.2F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (e.isInWater()) {
+            if (!beached) {
                 this.chainWave(fishTail, speed, 0.01F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, 0.05F, -7, f2, 3.5F);
                 //this.chainSwing(legsL, speed, 0.1F, -3, f2, 0.7F);

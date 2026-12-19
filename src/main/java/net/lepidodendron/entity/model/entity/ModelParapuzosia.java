@@ -387,8 +387,8 @@ public class ModelParapuzosia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.4F;
-        this.root.offsetX = -0.35F;
+        this.root.offsetY = 0.475F;
+        this.root.offsetX = -0.31875F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -2057,7 +2057,7 @@ public class ModelParapuzosia extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Parapuzosia ee = (EntityPrehistoricFloraAmmonite_Parapuzosia) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = 1.1F;
         }

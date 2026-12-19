@@ -279,8 +279,8 @@ public class ModelRetodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.3F;
-        this.main.offsetX = 0.3F;
+        this.main.offsetY = -0.26484F;
+        this.main.offsetX = 0.39766F;
         this.main.offsetZ = 10.19F;
         this.main.rotateAngleY = (float)Math.toRadians(240);
         this.main.rotateAngleX = (float)Math.toRadians(8);
@@ -306,6 +306,7 @@ public class ModelRetodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 1F;
@@ -318,10 +319,10 @@ public class ModelRetodus extends ModelBasePalaeopedia {
 
         float speed = 0.15F;
         float outOfWater = 1;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
-        if (!((EntityPrehistoricFloraRetodus) e).isReallyInWater()) {
+        if (beached) {
             outOfWater = 1.45f;
             this.main.bob(speed, 0.35F, false, f2, 1F);
             //this.main.offsetY = 1.1F;

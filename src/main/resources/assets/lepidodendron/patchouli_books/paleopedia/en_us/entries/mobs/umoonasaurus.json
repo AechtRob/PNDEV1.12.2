@@ -7,7 +7,7 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_umoonasaurus",
-			"title": "Mob_name",
+			"title": "Umoonasaurus",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Sauropterygia$(br)>Plesiosauria$(br)>Plesiosauroidea$(br)>Leptocleididae"
 		},

@@ -331,8 +331,8 @@ public class ModelEucritta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -1.7F;
-        this.hip.offsetX = 0.2F;
+        this.hip.offsetY = -1.60741F;
+        this.hip.offsetX = 0.2463F;
         this.hip.offsetZ = 2.0F;
         this.hip.rotateAngleY = (float)Math.toRadians(200);
         this.hip.rotateAngleX = (float)Math.toRadians(8);

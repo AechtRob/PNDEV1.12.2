@@ -16,6 +16,7 @@
 			"name": "P. paradoxissimus",
 			"entity": "lepidodendron:prehistoric_flora_paradoxides",
 			"rotate": false,
+			"scale": 1.670103,
 			"default_rotation": 0
 		},
 		{

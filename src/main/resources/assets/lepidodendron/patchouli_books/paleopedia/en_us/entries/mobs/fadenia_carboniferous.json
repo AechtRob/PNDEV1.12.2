@@ -16,6 +16,7 @@
 			"name": "F. gigas",
 			"entity": "lepidodendron:prehistoric_flora_fadenia_carboniferous",
 			"rotate": false,
+			"offset": 0.629062,
 			"default_rotation": 0
 		},
 		{

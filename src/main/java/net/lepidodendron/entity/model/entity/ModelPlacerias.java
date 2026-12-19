@@ -336,7 +336,7 @@ public class ModelPlacerias extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.3F;
+        this.root.offsetY = 0.32983F;
         this.root.offsetX = -0.1F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);

@@ -158,13 +158,13 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.60F;
-        this.main.offsetX = 0.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(202);
-        this.main.rotateAngleX = (float)Math.toRadians(22);
-        this.main.rotateAngleZ = (float)Math.toRadians(-12);
+        this.main.offsetY = -1.842957F;
+        this.main.offsetX = -0.034864F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 4.80F;
+        float scaler = 4.891346F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

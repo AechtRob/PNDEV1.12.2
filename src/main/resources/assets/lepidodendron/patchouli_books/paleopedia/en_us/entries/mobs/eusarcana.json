@@ -16,6 +16,7 @@
             "name": "E. scorpionis",
             "entity": "lepidodendron:prehistoric_flora_eusarcana",
             "rotate": false,
+            "scale": 1.528302,
             "default_rotation": 0
        	},
 		{

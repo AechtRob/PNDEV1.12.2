@@ -37,8 +37,7 @@ public class ItemPhantaspisRaw extends ElementsLepidodendronMod.ModElement {
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_phantaspis", ItemPhantaspisRaw.block);
-		OreDictionary.registerOre("listAllfishraw", ItemPhantaspisRaw.block);
-		OreDictionary.registerOre("pnfurnaceFish", ItemPhantaspisRaw.block);
+		OreDictionary.registerOre("pnfurnaceCrustacean", ItemPhantaspisRaw.block);
 		OreDictionary.registerOre("pndietCrustacean", ItemPhantaspisRaw.block);
 	}
 

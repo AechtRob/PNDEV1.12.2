@@ -312,8 +312,8 @@ public class ModelNeoceratodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.75F;
-        this.root.offsetX = 0.19F;
+        this.root.offsetY = -0.64583F;
+        this.root.offsetX = 0.20302F;
         this.root.rotateAngleY = (float)Math.toRadians(240);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -338,6 +338,7 @@ public class ModelNeoceratodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.root.offsetY = 1F;
@@ -350,10 +351,10 @@ public class ModelNeoceratodus extends ModelBasePalaeopedia {
 
         float speed = 0.15F;
         float outOfWater = 1;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
-        if (!((EntityPrehistoricFloraNeoceratodus) e).isReallyInWater()) {
+        if (beached) {
             outOfWater = 1.45f;
             this.root.bob(speed, 0.35F, false, f2, 1F);
             //this.root.offsetY = 1.1F;

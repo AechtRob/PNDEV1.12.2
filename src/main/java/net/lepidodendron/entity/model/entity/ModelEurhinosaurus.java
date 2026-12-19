@@ -348,8 +348,8 @@ public class ModelEurhinosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Eurhinosaurus.offsetY = -0.0F;
-        this.Eurhinosaurus.offsetX = 0.2F;
+        this.Eurhinosaurus.offsetY = 0.0554F;
+        this.Eurhinosaurus.offsetX = 0.21705F;
         this.Eurhinosaurus.offsetZ = 2.0F;
         this.Eurhinosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Eurhinosaurus.rotateAngleX = (float)Math.toRadians(1);
@@ -429,6 +429,7 @@ public class ModelEurhinosaurus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -446,7 +447,7 @@ public class ModelEurhinosaurus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.18F;
         }
 
@@ -454,7 +455,7 @@ public class ModelEurhinosaurus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
 
             if (!ee.getIsFast()) {
                 this.chainSwing(fishTail, speed * still, 0.35F * still, -3, f2, 0.5F * still);
@@ -484,7 +485,7 @@ public class ModelEurhinosaurus extends ModelBasePalaeopedia {
         this.swing(HindlimbR, (float) (speed * 0.65), 0.2F, false, 1, 0, f2, 0.5F);
         this.walk(HindlimbR, (float) (speed * 0.65), 0.2F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.Eurhinosaurus.offsetY = 0.15F;
             this.bob(Eurhinosaurus, -speed * 1.8F, 0.02F, false, f2, 1);

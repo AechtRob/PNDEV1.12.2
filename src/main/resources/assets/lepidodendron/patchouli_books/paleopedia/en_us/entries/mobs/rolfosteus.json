@@ -16,6 +16,8 @@
 			"name": "R. canningensis",
 			"entity": "lepidodendron:prehistoric_flora_rolfosteus",
 			"rotate": false,
+			"scale": 1.038462,
+			"offset": -0.009375,
 			"default_rotation": 0
 		},
 		{

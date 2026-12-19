@@ -610,8 +610,8 @@ public class ModelTupandactylus_imperator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.22645F;
-        this.main.offsetX = -0.50358F;
+        this.main.offsetY = 0.11931F;
+        this.main.offsetX = -0.38453F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(250.0);
         this.main.rotateAngleX = (float)Math.toRadians(-35);

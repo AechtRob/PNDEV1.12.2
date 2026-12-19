@@ -16,6 +16,7 @@
             "name": "A. macer",
             "entity": "lepidodendron:prehistoric_flora_archaeogracilidens",
             "rotate": false,
+            "scale": 1.30303,
             "default_rotation": 0
        	},
 		{

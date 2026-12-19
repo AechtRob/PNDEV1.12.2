@@ -1,5 +1,5 @@
 {
-	"name": "Dimetrodon",
+	"name": "Dimetrodon giganhomogenes",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/dimetrodon_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,7 +7,7 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_dimetrodon",
-			"title": "Dimetrodon",
+			"title": "Dimetrodon giganhomogenes",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacodontidae"
 		},
@@ -16,6 +16,7 @@
 			"name": "D. giganhomogenes",
 			"entity": "lepidodendron:prehistoric_flora_dimetrodon",
 			"rotate": false,
+			"scale": 1.065789,
 			"default_rotation": 0
 		},
 		{

@@ -597,13 +597,13 @@ public class ModelDigonus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Digonus.offsetY = -0.35F;
-        this.Digonus.offsetX = 0.07F;
-        this.Digonus.rotateAngleX = (float)Math.toRadians(45);
-        this.Digonus.rotateAngleY = (float)Math.toRadians(220);
-        this.Digonus.rotateAngleZ = (float)Math.toRadians(-20);
+        this.Digonus.offsetY = -0.42222F;
+        this.Digonus.offsetX = 0.022376F;
+        this.Digonus.rotateAngleX = (float) Math.toRadians(73);
+        this.Digonus.rotateAngleY = (float) Math.toRadians(180);
+        this.Digonus.rotateAngleZ = (float) Math.toRadians(-52);
         this.Digonus.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.653833F;
         this.Digonus.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -634,7 +634,7 @@ public class ModelDigonus extends ModelBasePalaeopedia {
         this.swing(leftAntenna, 0.5F, -0.2F, false, 0, -0.1F, f2, 0.8F);
         this.swing(rightAntenna, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 this.flap(leftLeg2, 0.5F, -0.5F, false, 1.0F, -0.5F, f2, 0.3F);
                 this.flap(rightLeg2, 0.5F, 0.5F, false, 1.0F, 0.5F, f2, 0.3F);

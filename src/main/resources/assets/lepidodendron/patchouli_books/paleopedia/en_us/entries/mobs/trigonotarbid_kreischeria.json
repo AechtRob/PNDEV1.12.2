@@ -16,6 +16,7 @@
 			"name": "K. wiedei",
 			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_kreischeria",
 			"rotate": false,
+			"offset": -0.021875,
 			"default_rotation": 0
 		},
 		{

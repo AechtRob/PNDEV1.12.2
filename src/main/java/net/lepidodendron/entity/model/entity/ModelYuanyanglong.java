@@ -830,8 +830,8 @@ public class ModelYuanyanglong extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.4F;
-        this.root.offsetX = 0.1F;
+        this.root.offsetY = -0.46016F;
+        this.root.offsetX = 0.17735F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(2);
         this.root.rotateAngleX = (float)Math.toRadians(0);

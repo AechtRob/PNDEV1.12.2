@@ -323,8 +323,8 @@ public class ModelBaculites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = 0.1F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = 0.07159F;
+        this.base.offsetX = 0.25114F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -355,7 +355,7 @@ public class ModelBaculites extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraBaculites ee = (EntityPrehistoricFloraBaculites) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -472,6 +472,7 @@ public class ModelBaculites extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
 
@@ -480,14 +481,14 @@ public class ModelBaculites extends ModelBasePalaeopedia {
         EntityPrehistoricFloraBaculites ee = (EntityPrehistoricFloraBaculites) e;
 
         this.base.rotateAngleX = (float) Math.toRadians(((EntityPrehistoricFloraBaculites) e).bodyAngle - 90);
-        if(e.isInWater() && !ee.canBeVertical()) {
+        if(!beached && !ee.canBeVertical()) {
             //this.base.rotateAngleX = (float) Math.toRadians(270);
             this.base.rotateAngleY = (float) Math.toRadians(180);
             this.base.offsetZ = 1f;
             this.base.offsetY = -0.5f;
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -1f;
         }

@@ -38,13 +38,13 @@ public class ModelPodolimirus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.12816F;
-        this.main.offsetX = -0.24743F;
-        this.main.rotateAngleY = (float)Math.toRadians(245.0);
-        this.main.rotateAngleX = (float)Math.toRadians(25);
-        this.main.rotateAngleZ = (float)Math.toRadians(-8);
+        this.main.offsetY = -1.348312F;
+        this.main.offsetX = -0.104797F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 2.33345F;
+        float scaler = 2.57775F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

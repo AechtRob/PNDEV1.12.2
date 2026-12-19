@@ -16,6 +16,7 @@
             "name": "U. ruthveni",
             "entity": "lepidodendron:prehistoric_flora_urasterella",
             "rotate": false,
+            "scale": 1.34375,
             "default_rotation": 0
        	},
 		{

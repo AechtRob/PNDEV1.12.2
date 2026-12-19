@@ -340,8 +340,8 @@ public class ModelMayfly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.mayfly.offsetY = -1.6F;
-        this.mayfly.offsetX = -0.6F;
+        this.mayfly.offsetY = -2.62371F;
+        this.mayfly.offsetX = 0.6931F;
         this.mayfly.offsetZ = 2.0F;
         this.mayfly.rotateAngleY = (float)Math.toRadians(220);
         this.mayfly.rotateAngleX = (float)Math.toRadians(20);

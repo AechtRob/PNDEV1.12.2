@@ -17,6 +17,7 @@
             "entity": "lepidodendron:prehistoric_flora_eichstaettisaurus",
             "rotate": false,
             "offset": -0.3375,
+            "scale": 1.146667,
             "default_rotation": 0
        	},
 		{

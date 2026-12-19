@@ -16,6 +16,7 @@
 			"name": "P. concentrica",
 			"entity": "lepidodendron:prehistoric_flora_phyllolepis",
 			"rotate": false,
+			"scale": 1.327869,
 			"default_rotation": 0
 		},
 		{

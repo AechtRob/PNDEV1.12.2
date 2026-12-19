@@ -328,8 +328,8 @@ public class ModelCervifurca extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.0F;
-        this.root.offsetX = 0.2F;
+        this.root.offsetY = -0.83766F;
+        this.root.offsetX = 0.21353F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);
@@ -356,6 +356,7 @@ public class ModelCervifurca extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.root.offsetY = 1.2F;
@@ -364,12 +365,12 @@ public class ModelCervifurca extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finRight = {this.rightpectoral};
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4, this.tail5};
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 1.2F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
 
-            if (f3 != 0 || !(e.isInWater())) {
+            if (f3 != 0 || !(!beached)) {
                 this.chainWave(fishTail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, 0.3F, -3, f2, 1);
                 this.swing(root, speed, 0.1F, true, 0, 0, f2, 1);
@@ -393,7 +394,7 @@ public class ModelCervifurca extends ModelBasePalaeopedia {
             this.swing(rightpelvic, (float) (speed * 0.75), -0.2F, true, 3, 0, f2, 1);
             this.flap(rightpelvic, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.root.rotateAngleZ = (float) Math.toRadians(90);
                 this.root.offsetY = 0.07F;
                 this.bob(root, -speed, 2F, false, f2, 1);

@@ -188,8 +188,8 @@ public class ModelPtychoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.2F;
-        this.base.offsetX = 1.2F;
+        this.base.offsetY = -1.0125F;
+        this.base.offsetX = 0.49687F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -291,7 +291,7 @@ public class ModelPtychoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraPtychoceras ee = (EntityPrehistoricFloraPtychoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetY = 0f;
             this.base.offsetX = -0.4F;

@@ -365,8 +365,8 @@ public class ModelThecodontosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Thecodontosaurus.offsetY = 0.0F;
-        this.Thecodontosaurus.offsetX = -0.2F;
+        this.Thecodontosaurus.offsetY = -0.25931F;
+        this.Thecodontosaurus.offsetX = -0.16011F;
         this.Thecodontosaurus.offsetZ = 2.0F;
         this.Thecodontosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Thecodontosaurus.rotateAngleX = (float)Math.toRadians(0);

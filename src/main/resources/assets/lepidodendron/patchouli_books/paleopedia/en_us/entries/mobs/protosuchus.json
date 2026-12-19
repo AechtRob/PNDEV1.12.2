@@ -17,6 +17,7 @@
             "entity": "lepidodendron:prehistoric_flora_protosuchus",
             "rotate": false,
             "offset": -0.45,
+            "scale": 1.23741,
             "default_rotation": 0
        	},
 		{

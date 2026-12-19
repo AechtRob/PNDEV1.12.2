@@ -16,6 +16,7 @@
             "name": "W. lizziae",
             "entity": "lepidodendron:prehistoric_flora_westlothiana",
             "rotate": false,
+            "scale": 1.162162,
             "default_rotation": 0
        	},
 		{

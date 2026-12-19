@@ -941,8 +941,8 @@ public class ModelXenusion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodyl5.offsetY = -0.1F;
-        this.bodyl5.offsetX = 0.05F;
+        this.bodyl5.offsetY = -0.13009F;
+        this.bodyl5.offsetX = 0.03843F;
         this.bodyl5.offsetZ = 2.0F;
         this.bodyl5.rotateAngleY = (float)Math.toRadians(120);
         this.bodyl5.rotateAngleX = (float)Math.toRadians(0);

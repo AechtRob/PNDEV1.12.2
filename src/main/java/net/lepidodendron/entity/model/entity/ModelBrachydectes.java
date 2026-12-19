@@ -211,8 +211,8 @@ public class ModelBrachydectes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.5F;
-        this.root.offsetX = 0.8F;
+        this.root.offsetY = -1.67135F;
+        this.root.offsetX = 0.56745F;
         this.root.rotateAngleY = (float)Math.toRadians(245);
         this.root.rotateAngleX = (float)Math.toRadians(28);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);

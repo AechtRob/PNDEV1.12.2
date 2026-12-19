@@ -16,6 +16,7 @@
             "name": "I. angelae",
             "entity": "lepidodendron:prehistoric_flora_iberobatrachus",
             "rotate": false,
+            "scale": 1.5,
             "default_rotation": 0
        	},
 		{

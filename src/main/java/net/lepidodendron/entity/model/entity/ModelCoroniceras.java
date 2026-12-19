@@ -421,8 +421,8 @@ public class ModelCoroniceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.0F;
-        this.Root.offsetX = -0.6F;
+        this.Root.offsetY = -1.19345F;
+        this.Root.offsetX = -0.77857F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
@@ -527,7 +527,7 @@ public class ModelCoroniceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Coroniceras ee = (EntityPrehistoricFloraAmmonite_Coroniceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0f;
         }

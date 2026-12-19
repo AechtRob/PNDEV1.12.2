@@ -207,8 +207,8 @@ public class ModelGoodrichthys extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
 
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.55F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.53512F;
+        this.main.offsetX = -0.03968F;
         this.main.rotateAngleY = (float)Math.toRadians(-68);
         this.main.rotateAngleX = (float)Math.toRadians(15);
         this.main.rotateAngleZ = (float)Math.toRadians(-10);
@@ -260,6 +260,7 @@ public class ModelGoodrichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -276,7 +277,7 @@ public class ModelGoodrichthys extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -284,7 +285,7 @@ public class ModelGoodrichthys extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.29F * still, -0.85, f2, 0.5F * still);
             this.swing(main, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -300,7 +301,7 @@ public class ModelGoodrichthys extends ModelBasePalaeopedia {
         this.flap(backrightfin, (float) (speed * 0.65), -0.28F, false, 0.8F, 0, f2, 0.5F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.main.rotateAngleZ = (float) Math.toRadians(90);
             this.main.offsetX = -0.5F;
             this.main.offsetY = -0.5F;

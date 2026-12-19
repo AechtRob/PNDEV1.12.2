@@ -377,8 +377,8 @@ public class ModelApateon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.5F;
-        this.base.offsetX = 0.4F;
+        this.base.offsetY = -1.60938F;
+        this.base.offsetX = 0.49375F;
         this.base.rotateAngleY = (float)Math.toRadians(220);
         this.base.rotateAngleX = (float)Math.toRadians(17);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);

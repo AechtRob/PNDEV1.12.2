@@ -16,9 +16,9 @@
 			"name": "Palaeontinidea",
 			"entity": "lepidodendron:prehistoric_flora_palaeontinid",
 			"rotate": false,
-			"default_rotation": -62,
-			"scale": 7.5,
-			"offset": -0.48
+			"default_rotation": 0,
+			"scale": 15.521391,
+			"offset": -0.48125
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid",

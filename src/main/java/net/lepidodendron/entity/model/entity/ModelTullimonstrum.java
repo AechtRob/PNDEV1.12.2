@@ -190,8 +190,8 @@ public class ModelTullimonstrum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -0.6F;
-        this.bone.offsetX = 0.1F;
+        this.bone.offsetY = -0.65469F;
+        this.bone.offsetX = 0.11563F;
         this.bone.offsetZ = 2.0F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(0);
@@ -232,6 +232,7 @@ public class ModelTullimonstrum extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bone.offsetY = 0.9F;
@@ -244,7 +245,7 @@ public class ModelTullimonstrum extends ModelBasePalaeopedia {
         if (Tullimonstrum.getIsFeeding()) {
             speed = 0.15F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -260,7 +261,7 @@ public class ModelTullimonstrum extends ModelBasePalaeopedia {
         this.upperjaw.walk(speed * 0.5F, -0.2F, false, 0F, -0.2F, f2, 1F);
         this.lowerjaw.walk(speed * 0.5F, 0.2F, false, 0F, 0.2F, f2, 1F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.bone.rotateAngleZ = (float) Math.toRadians(90);
             this.bone.offsetY = -0.2F;
             this.bob(bone, -speed, 5F, false, f2, 1);

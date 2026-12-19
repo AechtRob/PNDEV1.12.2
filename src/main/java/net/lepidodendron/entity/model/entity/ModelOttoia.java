@@ -147,8 +147,8 @@ public class ModelOttoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.tail.offsetY = -2.2F;
-        this.tail.offsetX = -1.4F;
+        this.tail.offsetY = -2.8F;
+        this.tail.offsetX = -0.85F;
         this.tail.offsetZ = 2.0F;
         this.tail.rotateAngleY = (float)Math.toRadians(120);
         this.tail.rotateAngleX = (float)Math.toRadians(1);
@@ -181,6 +181,7 @@ public class ModelOttoia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         float offsetV = 1.0F - 1.5F;
@@ -204,7 +205,7 @@ public class ModelOttoia extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.3F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -246,7 +247,7 @@ public class ModelOttoia extends ModelBasePalaeopedia {
 
         float bobber = 2.5F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             this.tail.offsetY =- 0.05F - 0.76F - 2.0F;
             bobber = 1.0F;

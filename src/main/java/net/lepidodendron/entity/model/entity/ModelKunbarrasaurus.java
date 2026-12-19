@@ -1749,8 +1749,8 @@ public class ModelKunbarrasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = 0.16F;
-        this.base.offsetX = -0.03F;
+        this.base.offsetY = -0.2775F;
+        this.base.offsetX = -0.04042F;
         this.base.rotateAngleY = (float)Math.toRadians(150);
         this.base.rotateAngleX = (float)Math.toRadians(2);
         this.base.rotateAngleZ = (float)Math.toRadians(0);

@@ -16,6 +16,7 @@
             "name": "A. cristinae",
             "entity": "lepidodendron:prehistoric_flora_argentinala",
             "rotate": false,
+            "scale": 1.264706,
             "default_rotation": 0
        	},
 		{

@@ -636,17 +636,16 @@ public class ModelBundenbachiellus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.4F;
-        this.Body.offsetX = 0.4F;
+        this.Body.offsetY = -1.909187F;
+        this.Body.offsetX = 0.38727F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(1);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(61);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
         this.Body.scaleChildren = true;
-        float scaler = 2.25F;
+        float scaler = 2.229968F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(ArmfillamentL1, 0.0F, 0.2618F, 0.0F);
         this.setRotateAngle(ArmfillamentL2, 0.0F, -0.2618F, 0.0873F);
         this.setRotateAngle(ArmfillamentL3, 0.0F, -0.7854F, 0.2618F);
@@ -738,6 +737,7 @@ public class ModelBundenbachiellus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Body.offsetY = 0F;
@@ -753,13 +753,13 @@ public class ModelBundenbachiellus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] handL = {this.HeadlegL, this.HeadlegL2};
         AdvancedModelRenderer[] handR = {this.HeadlegR, this.HeadlegR2};
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
             this.swing(ArmL, speed, 0.5F, false, 3, -0.5F, f2, 0.3F);
             this.swing(ArmR, speed, 0.5F, false, 0, -0.5F, f2, 0.3F);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Body.offsetY = 0F;
 
             } else {

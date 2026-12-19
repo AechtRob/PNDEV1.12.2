@@ -210,16 +210,15 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.0F;
-        this.root.offsetX = -0.4F;
-        this.root.rotateAngleY = (float)Math.toRadians(242);
-        this.root.rotateAngleX = (float)Math.toRadians(8);
-        this.root.rotateAngleZ = (float)Math.toRadians(-8);
+        this.root.offsetY = -2.495495F;
+        this.root.offsetX = -0.085315F;
+        this.root.rotateAngleY = (float) Math.toRadians(180);
+        this.root.rotateAngleX = (float) Math.toRadians(73);
+        this.root.rotateAngleZ = (float) Math.toRadians(-52);
         this.root.scaleChildren = true;
-        float scaler = 3.63F;
+        float scaler = 3.388578F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.root.render(f);
         //Reset rotations, positions and sizing:
@@ -251,6 +250,7 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 0F;
@@ -258,7 +258,7 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.tail, this.tail2};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -275,7 +275,7 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
 
 
             this.swing(root, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.root.rotateAngleZ = (float) Math.toRadians(90);
                 this.root.offsetY = -0.1F;
                 this.bob(root, -speed, 5F, false, f2, 1);

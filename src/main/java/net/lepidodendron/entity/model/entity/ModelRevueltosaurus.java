@@ -312,8 +312,8 @@ public class ModelRevueltosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.30F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.7375F;
+        this.main.offsetX = 0.13472F;
         this.main.rotateAngleY = (float)Math.toRadians(240);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

@@ -371,17 +371,16 @@ public class ModelDuslia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.6F;
-        this.Body.offsetX = -0.4F;
+        this.Body.offsetY = -2.170743F;
+        this.Body.offsetX = -0.374771F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(1);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(73);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
         this.Body.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 3.373658F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Body.render(f);
         //Reset rotations, positions and sizing:

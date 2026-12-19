@@ -511,8 +511,8 @@ public class ModelHoyasemys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.8F;
-        this.main.offsetX = -0.2F;
+        this.main.offsetY = -2.175F;
+        this.main.offsetX = -0.375F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(140);
         this.main.rotateAngleX = (float)Math.toRadians(5);

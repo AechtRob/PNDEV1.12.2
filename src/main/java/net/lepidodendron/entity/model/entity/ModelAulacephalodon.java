@@ -312,8 +312,8 @@ public class ModelAulacephalodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.aulacephalodon.offsetY = -0.2F;
-        this.aulacephalodon.offsetX = -0.05F;
+        this.aulacephalodon.offsetY = -0.29375F;
+        this.aulacephalodon.offsetX = 0.00312F;
         this.aulacephalodon.rotateAngleY = (float)Math.toRadians(120);
         this.aulacephalodon.rotateAngleX = (float)Math.toRadians(1);
         this.aulacephalodon.rotateAngleZ = (float)Math.toRadians(0);

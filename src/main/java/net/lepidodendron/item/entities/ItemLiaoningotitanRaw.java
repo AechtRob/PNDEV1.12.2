@@ -32,7 +32,7 @@ public class ItemLiaoningotitanRaw extends ElementsLepidodendronMod.ModElement {
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_liaoningotitan", ItemLiaoningotitanRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemLiaoningotitanRaw.block);
 		OreDictionary.registerOre("pnfurnaceMeat", ItemLiaoningotitanRaw.block);
-		OreDictionary.registerOre("pndietMeItemAllosaurusRawat", ItemLiaoningotitanRaw.block);
+		OreDictionary.registerOre("pndietMeat", ItemLiaoningotitanRaw.block);
 	}
 	@SideOnly(Side.CLIENT)
 	@Override

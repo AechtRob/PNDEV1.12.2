@@ -412,8 +412,8 @@ public class ModelMontecaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.1625F;
+        this.body.offsetX = 0.11875F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -447,7 +447,7 @@ public class ModelMontecaris extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.seg, this.seg2, this.seg3, this.seg4, this.seg5};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
             this.body.offsetY = 1.08F;
         }

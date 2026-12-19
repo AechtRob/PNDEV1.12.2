@@ -185,8 +185,8 @@ public class ModelMiguashaia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.8F;
-        this.Body.offsetX = 0.2F;
+        this.Body.offsetY = -0.73304F;
+        this.Body.offsetX = 0.28929F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -229,6 +229,7 @@ public class ModelMiguashaia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Gills.rotateAngleY = f3 / (180F / (float) Math.PI);
@@ -237,7 +238,7 @@ public class ModelMiguashaia extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Body4};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.9F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -252,7 +253,7 @@ public class ModelMiguashaia extends ModelBasePalaeopedia {
             this.swing(PelvicfinL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.walk(PelvicfinR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(PelvicfinR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Body.offsetY = -0.2F;
                 this.Body.rotateAngleZ = (float) Math.toRadians(90);
             }

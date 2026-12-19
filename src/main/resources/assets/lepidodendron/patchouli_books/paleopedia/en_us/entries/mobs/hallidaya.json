@@ -16,6 +16,7 @@
 			"name": "H. brueri",
 			"entity": "lepidodendron:prehistoric_flora_hallidaya",
 			"rotate": false,
+			"scale": 1.30303,
 			"default_rotation": 0
 		},
 		{

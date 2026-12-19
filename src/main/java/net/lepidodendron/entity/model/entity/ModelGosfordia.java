@@ -299,6 +299,7 @@ public class ModelGosfordia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Gills.rotateAngleY = f3 / (180F / (float) Math.PI);
@@ -308,10 +309,10 @@ public class ModelGosfordia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.Tail, this.Tail2, this.Tail3};
         float speed = 0.3F;
         float outOfWater = 1.0F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.9F;
         }
-        if (!((EntityPrehistoricFloraGosfordia) e).isReallyInWater()) {
+        if (beached) {
             outOfWater = 1.45f;
             this.main.bob(speed, 0.35F, false, f2, 1F);
             //this.main.offsetY = 1.1F;

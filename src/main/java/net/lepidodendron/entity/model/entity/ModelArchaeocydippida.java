@@ -463,8 +463,8 @@ public class ModelArchaeocydippida extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.6F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = 0.56875F;
+        this.main.offsetX = 0.0625F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
@@ -547,7 +547,7 @@ public class ModelArchaeocydippida extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);        this.resetToDefaultPose();
         EntityPrehistoricFloraArchaeocydippida ee = (EntityPrehistoricFloraArchaeocydippida) entitylivingbaseIn;
         this.main.scaleChildren = true;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 

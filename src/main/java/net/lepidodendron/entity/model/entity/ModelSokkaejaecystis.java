@@ -339,17 +339,16 @@ public class ModelSokkaejaecystis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.3F;
-        this.main.offsetX = -1.5F;
+        this.main.offsetY = -2.338082F;
+        this.main.offsetX = -1.52283F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(0);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(61);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 4.216355F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(arm1, 0.0F, 0.4F, 0.0F);
         this.setRotateAngle(arm2, 0.0F, -0.4F, 0.0F);
         this.setRotateAngle(arm3, 0.0F, -0.7F, 0.0F);
@@ -370,6 +369,7 @@ public class ModelSokkaejaecystis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.1F;
@@ -380,11 +380,11 @@ public class ModelSokkaejaecystis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.arm1, this.arm2, this.arm3};
         //AdvancedModelRenderer[] appendage = {this.arm, this.arm2, this.arm3, this.arm4};
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (!e.isInWater()) {
+            if (beached) {
                 this.main.offsetY = -0;
                 return;
                 //this.body.rotateAngleZ = (float) Math.toRadians(90);

@@ -493,8 +493,8 @@ public class ModelRechnisaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.3F;
-        this.hips.offsetX = -0.3F;
+        this.hips.offsetY = 0.2449F;
+        this.hips.offsetX = -0.23266F;
         this.hips.rotateAngleY = (float)Math.toRadians(130);
         this.hips.rotateAngleX = (float)Math.toRadians(2);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

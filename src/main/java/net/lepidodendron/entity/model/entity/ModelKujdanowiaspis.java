@@ -415,17 +415,16 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.61712F;
-        this.main.offsetX = 0.99682F;
+        this.main.offsetY = -0.259777F;
+        this.main.offsetX = 0.327262F;
         this.main.offsetZ = 3.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(1);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 2.8F;
+        float scaler = 2.028287F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(jaw, 0.5672F, 0.0F, 0.0F);
         this.setRotateAngle(spike2, 0.0F, -0.2618F, 0.0F);
         this.setRotateAngle(spike3, 0.0F, 0.2618F, 0.0F);
@@ -453,6 +452,7 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -464,7 +464,7 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
         float speed = 0.3F;
         float taildegree = 0.17F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -482,7 +482,7 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
         }
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if(e.isInWater()) {
+            if(!beached) {
                 this.chainWave(fishTail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, taildegree, -2.33, f2, 1);
             }
@@ -498,7 +498,7 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
             this.swing(rightbackfin, (float) (speed * 0.75), 0.12F, true, 0, 0, f2, 1);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.chainSwing(fishTail, speed, 0.2F, -3, f2, 1);
             }

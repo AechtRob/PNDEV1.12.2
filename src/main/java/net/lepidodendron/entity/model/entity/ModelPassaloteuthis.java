@@ -284,8 +284,8 @@ public class ModelPassaloteuthis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = -0.5F;
+        this.body.offsetY = -2.26786F;
+        this.body.offsetX = -0.44048F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -333,6 +333,7 @@ public class ModelPassaloteuthis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -353,7 +354,7 @@ public class ModelPassaloteuthis extends ModelBasePalaeopedia {
 
 
         float speed = 0.13F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -374,7 +375,7 @@ public class ModelPassaloteuthis extends ModelBasePalaeopedia {
 
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bobExtended(body, bobSpeed, 0.5F, false, 0.1F, f2, 2);
             this.body.offsetZ = this.moveBoxExtended(speed, 0.50F, false, 3, f2, 1);

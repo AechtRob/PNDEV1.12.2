@@ -16,6 +16,7 @@
             "name": "L. angelini",
             "entity": "lepidodendron:prehistoric_flora_lytospira",
             "rotate": false,
+            "scale": 1.472727,
             "default_rotation": 0
        	},
 		{

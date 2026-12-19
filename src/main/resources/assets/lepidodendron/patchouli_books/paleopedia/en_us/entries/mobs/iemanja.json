@@ -16,6 +16,7 @@
             "name": "I. palma",
             "entity": "lepidodendron:prehistoric_flora_iemanja",
             "rotate": false,
+            "scale": 1.361345,
             "default_rotation": 0
        	},
 		{

@@ -16,6 +16,7 @@
 			"name": "M. americana",
 			"entity": "lepidodendron:prehistoric_flora_meganeuropsis",
 			"rotate": false,
+			"offset": 0.03125,
 			"default_rotation": 0
 		},
 		{

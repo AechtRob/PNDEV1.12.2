@@ -682,8 +682,8 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Malawisaurus.offsetY = 0.6F;
-        this.Malawisaurus.offsetX = 0.F;
+        this.Malawisaurus.offsetY = 0.47344F;
+        this.Malawisaurus.offsetX = 0.10125F;
         this.Malawisaurus.rotateAngleY = (float)Math.toRadians(225);
         this.Malawisaurus.rotateAngleX = (float)Math.toRadians(0);
         this.Malawisaurus.rotateAngleZ = (float)Math.toRadians(0);

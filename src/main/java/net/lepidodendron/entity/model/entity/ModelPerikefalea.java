@@ -119,8 +119,8 @@ public class ModelPerikefalea extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.6F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = -1.86042F;
+        this.main.offsetX = -0.22708F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(410);
         this.main.rotateAngleX = (float)Math.toRadians(-40);
@@ -158,7 +158,7 @@ public class ModelPerikefalea extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPerikefalea ee = (EntityPrehistoricFloraPerikefalea) entitylivingbaseIn;
 
-        if (ee.isInWater()) {//swimming
+        if (!isBeached(ee)) {//swimming
             //if (ee.getIsMoving()) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             //}

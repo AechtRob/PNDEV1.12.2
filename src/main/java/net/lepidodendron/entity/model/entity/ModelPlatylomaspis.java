@@ -239,17 +239,16 @@ public class ModelPlatylomaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Platylomaspis.offsetY = -1.4F;
-        this.Platylomaspis.offsetX = 0.0F;
+        this.Platylomaspis.offsetY = -2.644752F;
+        this.Platylomaspis.offsetX = 0.790569F;
         this.Platylomaspis.offsetZ = 2.0F;
-        this.Platylomaspis.rotateAngleY = (float)Math.toRadians(120);
-        this.Platylomaspis.rotateAngleX = (float)Math.toRadians(0);
-        this.Platylomaspis.rotateAngleZ = (float)Math.toRadians(0);
+        this.Platylomaspis.rotateAngleY = (float) Math.toRadians(180);
+        this.Platylomaspis.rotateAngleX = (float) Math.toRadians(61);
+        this.Platylomaspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.Platylomaspis.scaleChildren = true;
-        float scaler = 3.0F;
+        float scaler = 2.55819F;
         this.Platylomaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Platylomaspis, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Body2, 0.1F, 0.05F, 0.0F);
         this.setRotateAngle(Body3, 0.1F, 0.1F, 0.0F);
         this.setRotateAngle(Body4, 0.2F, -0.1F, 0.0F);
@@ -271,6 +270,7 @@ public class ModelPlatylomaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Platylomaspis.offsetY = 1.25F;
@@ -304,7 +304,7 @@ public class ModelPlatylomaspis extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -325,7 +325,7 @@ public class ModelPlatylomaspis extends ModelBasePalaeopedia {
             this.chainWave(fishTail, speed, 0.05F, -2.5, f2, 1);
             this.chainSwing(fishTail, speed, taildegree, -2.5, f2, 1);
             this.swing(Platylomaspis, speed, 0.3F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Platylomaspis.offsetY = 1.25F - 1.25F;
                 this.bob(Platylomaspis, -speed, 2F, false, f2, 1);

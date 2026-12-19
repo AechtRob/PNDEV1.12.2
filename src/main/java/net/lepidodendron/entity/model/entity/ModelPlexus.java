@@ -178,8 +178,8 @@ public class ModelPlexus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -2.4F;
-        this.bone.offsetX = -1.8F;
+        this.bone.offsetY = -2.8125F;
+        this.bone.offsetX = -1.7625F;
         this.bone.offsetZ = 2.0F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(0);

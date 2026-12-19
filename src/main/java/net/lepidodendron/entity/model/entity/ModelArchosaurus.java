@@ -314,8 +314,8 @@ public class ModelArchosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Archosaurus.offsetY = -0.5F;
-        this.Archosaurus.offsetX = 0.8F;
+        this.Archosaurus.offsetY = -0.61364F;
+        this.Archosaurus.offsetX = 0.76212F;
         this.Archosaurus.offsetZ = 3.25F;
         this.Archosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Archosaurus.rotateAngleX = (float)Math.toRadians(1);

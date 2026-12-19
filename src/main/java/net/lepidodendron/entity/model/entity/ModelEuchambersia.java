@@ -266,8 +266,8 @@ public class ModelEuchambersia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Euchambersia.offsetY = -1.2F;
-        this.Euchambersia.offsetX = 1.0F;
+        this.Euchambersia.offsetY = -1.37992F;
+        this.Euchambersia.offsetX = 1.01894F;
         this.Euchambersia.offsetZ = 2.0F;
         this.Euchambersia.rotateAngleY = (float)Math.toRadians(120);
         this.Euchambersia.rotateAngleX = (float)Math.toRadians(1);

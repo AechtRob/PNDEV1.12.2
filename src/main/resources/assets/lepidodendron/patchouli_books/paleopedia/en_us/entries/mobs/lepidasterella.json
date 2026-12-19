@@ -16,6 +16,7 @@
             "name": "L. gyalum",
             "entity": "lepidodendron:prehistoric_flora_lepidasterella",
             "rotate": false,
+            "scale": 1.031847,
             "default_rotation": 0
        	},
 		{

@@ -16,6 +16,7 @@
             "name": "C. youngi",
             "entity": "lepidodendron:prehistoric_flora_connemarraspis",
             "rotate": false,
+            "scale": 1.148936,
             "default_rotation": 0
        	},
 		{

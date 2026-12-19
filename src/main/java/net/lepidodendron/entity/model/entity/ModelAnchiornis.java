@@ -601,8 +601,8 @@ public class ModelAnchiornis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Anchiornis.offsetY = -1.0F;
-        this.Anchiornis.offsetX = 0.2F;
+        this.Anchiornis.offsetY = -1.27027F;
+        this.Anchiornis.offsetX = 0.21689F;
         this.Anchiornis.rotateAngleY = (float)Math.toRadians(150);
         this.Anchiornis.rotateAngleX = (float)Math.toRadians(3);
         this.Anchiornis.rotateAngleZ = (float)Math.toRadians(0);

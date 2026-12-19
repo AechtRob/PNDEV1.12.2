@@ -488,17 +488,16 @@ public class ModelHeliopeltis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Heliopeltis.offsetY = -3.4F;
-        this.Heliopeltis.offsetX = 0.0F;
+        this.Heliopeltis.offsetY = -3.092283F;
+        this.Heliopeltis.offsetX = -0.155804F;
         this.Heliopeltis.offsetZ = 2.0F;
-        this.Heliopeltis.rotateAngleY = (float)Math.toRadians(120);
-        this.Heliopeltis.rotateAngleX = (float)Math.toRadians(1);
-        this.Heliopeltis.rotateAngleZ = (float)Math.toRadians(0);
+        this.Heliopeltis.rotateAngleY = (float) Math.toRadians(180);
+        this.Heliopeltis.rotateAngleX = (float) Math.toRadians(73);
+        this.Heliopeltis.rotateAngleZ = (float) Math.toRadians(-32);
         this.Heliopeltis.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 4.120989F;
         this.Heliopeltis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Heliopeltis, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Heliopeltis.render(f);
         //Reset rotations, positions and sizing:

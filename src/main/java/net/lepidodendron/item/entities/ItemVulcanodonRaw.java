@@ -38,7 +38,7 @@ public class ItemVulcanodonRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_vulcanodon", ItemVulcanodonRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemVulcanodonRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemVulcanodonRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemVulcanodonRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemVulcanodonRaw.block);
 	}
 

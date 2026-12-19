@@ -263,8 +263,8 @@ public class ModelZenaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.2F;
-        this.head.offsetX = 0.0F;
+        this.head.offsetY = -1.28681F;
+        this.head.offsetX = -0.08681F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(0);
@@ -296,6 +296,7 @@ public class ModelZenaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.05F;
@@ -306,7 +307,7 @@ public class ModelZenaspis extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -331,7 +332,7 @@ public class ModelZenaspis extends ModelBasePalaeopedia {
             this.swing(finLeft, (float) (speed * 0.75), 0.12F, true, 0, 0, f2, 1);
             this.flap(finRight, (float) (speed * 0.75), -0.12F, true, 0, 0, f2, 1);
             this.swing(finRight, (float) (speed * 0.75), 0.12F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.head.offsetY = 1.0F;
                 this.bob(head, -speed, 2F, false, f2, 1);

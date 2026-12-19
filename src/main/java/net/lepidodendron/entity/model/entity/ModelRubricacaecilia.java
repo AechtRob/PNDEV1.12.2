@@ -328,8 +328,8 @@ public class ModelRubricacaecilia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = 1.0F;
+        this.body.offsetY = -3.02083F;
+        this.body.offsetX = 1.5625F;
         this.body.offsetZ = 6.0F;
         this.body.rotateAngleY = (float)Math.toRadians(230);
         this.body.rotateAngleX = (float)Math.toRadians(10);

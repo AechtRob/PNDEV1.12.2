@@ -677,7 +677,7 @@ public class ModelAegirocassis extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.body.offsetY = -0.48655F;
-        this.body.offsetX = 0.03753F;
+        this.body.offsetX = 0.13412F;
         this.body.rotateAngleY = (float) Math.toRadians(210);
         this.body.rotateAngleX = (float) Math.toRadians(8);
         this.body.rotateAngleZ = (float) Math.toRadians(-4);
@@ -757,6 +757,7 @@ public class ModelAegirocassis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 0F;
@@ -767,7 +768,7 @@ public class ModelAegirocassis extends ModelBasePalaeopedia {
         float still = 1f;
         if (f3 == 0.0F) {
             still = 0.3F;}
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
         }
 
@@ -852,7 +853,7 @@ public class ModelAegirocassis extends ModelBasePalaeopedia {
 
         this.bob(body, -speed, 0.6F, false, f2, 1);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = 0F;
             this.chainWave(Body, speed * 2F, 0.3F, -3, f2, 0.2F);

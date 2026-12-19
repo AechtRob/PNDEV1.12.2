@@ -296,7 +296,7 @@ public class ModelJonkeria extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.body1.offsetY = -0.2F;
-        this.body1.offsetX = -0.2F;
+        this.body1.offsetX = -0.2375F;
         this.body1.offsetZ = 2.0F;
         this.body1.rotateAngleY = (float)Math.toRadians(120);
         this.body1.rotateAngleX = (float)Math.toRadians(0);

@@ -254,8 +254,8 @@ public class ModelBobasatrania extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bobasatrania.offsetY = 0.09388F;
-        this.Bobasatrania.offsetX = 0.40554F;
+        this.Bobasatrania.offsetY = 0.09869F;
+        this.Bobasatrania.offsetX = 0.33823F;
         this.Bobasatrania.offsetZ = 1.0F;
         this.Bobasatrania.rotateAngleY = (float)Math.toRadians(120);
         this.Bobasatrania.rotateAngleX = (float)Math.toRadians(1);
@@ -287,6 +287,7 @@ public class ModelBobasatrania extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Bobasatrania.offsetY = 0.55F - 0.55F;
@@ -294,7 +295,7 @@ public class ModelBobasatrania extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3,this.Body4,this.Body5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -304,7 +305,7 @@ public class ModelBobasatrania extends ModelBasePalaeopedia {
             this.swing(PectoralL, (float) (speed * 0.65), 0.3F, true, 0, 0, f2, 1);
             this.swing(PectoralR, (float) (speed * 0.65), -0.3F, true, 0, 0, f2, 1);
             this.walk(jaw, (float) (speed * 0.75), 0.2F, true, 0, -0.2F, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Bobasatrania.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bobasatrania.offsetY = 0.40F;
                 this.bob(Bobasatrania, -speed, 5F, false, f2, 1);

@@ -579,8 +579,8 @@ public class ModelKoolasuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.375F;
-        this.body.offsetX = -0.12F;
+        this.body.offsetY = -0.41875F;
+        this.body.offsetX = -0.11063F;
         this.body.rotateAngleY = (float)Math.toRadians(210);
         this.body.rotateAngleX = (float)Math.toRadians(18);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);

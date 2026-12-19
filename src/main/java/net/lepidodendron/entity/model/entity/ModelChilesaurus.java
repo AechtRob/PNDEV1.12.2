@@ -708,8 +708,8 @@ public class ModelChilesaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.250F;
-        this.root.offsetX = 0.15F;
+        this.root.offsetY = 0.39857F;
+        this.root.offsetX = 0.17049F;
         this.root.offsetZ = 1.0F;
         this.root.rotateAngleY = (float)Math.toRadians(225);
         this.root.rotateAngleX = (float)Math.toRadians(-2);

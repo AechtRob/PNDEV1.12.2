@@ -1154,16 +1154,15 @@ public class ModelLepidasterella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.60F;
-        this.root.offsetX = 0.0F;
-        this.root.rotateAngleY = (float)Math.toRadians(202);
-        this.root.rotateAngleX = (float)Math.toRadians(22);
-        this.root.rotateAngleZ = (float)Math.toRadians(-12);
+        this.root.offsetY = -3.540418F;
+        this.root.offsetX = 0.002897F;
+        this.root.rotateAngleY = (float) Math.toRadians(180);
+        this.root.rotateAngleX = (float) Math.toRadians(73);
+        this.root.rotateAngleZ = (float) Math.toRadians(-32);
         this.root.scaleChildren = true;
-        float scaler = 4.00F;
+        float scaler = 4.396809F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(arma, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(arma2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(arma3, 0.0F, 0.2F, 0.0F);

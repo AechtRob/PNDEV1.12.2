@@ -457,8 +457,8 @@ public class ModelDesmatosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Desmatosuchus.offsetY = 0.2F;
-        this.Desmatosuchus.offsetX = 0.3F;
+        this.Desmatosuchus.offsetY = 0.00141F;
+        this.Desmatosuchus.offsetX = 0.30946F;
         this.Desmatosuchus.offsetZ = 2.0F;
         this.Desmatosuchus.rotateAngleY = (float)Math.toRadians(120);
         this.Desmatosuchus.rotateAngleX = (float)Math.toRadians(1);

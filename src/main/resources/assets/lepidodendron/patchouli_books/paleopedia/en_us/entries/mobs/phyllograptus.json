@@ -16,6 +16,7 @@
             "name": "Phyllograptus sp.",
             "entity": "lepidodendron:prehistoric_flora_phyllograptus",
             "rotate": false,
+            "scale": 1.208955,
             "default_rotation": 0
        	},
 		{

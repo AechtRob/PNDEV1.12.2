@@ -374,7 +374,7 @@ public class ModelCricosaurus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finPelvicLeft = {this.UpperLegL, this.LowerLegL};
         AdvancedModelRenderer[] finPelvicRight = {this.UpperLegR, this.LowerLegR};
 
-        if (!Dako.isReallyInWater()) { //will never happen as it should not be on land
+        if (isBeached(Dako)) { //will never happen as it should not be on land
             float speed = 0.3F;
             float outOfWater = 1.45f;
             this.Body.offsetY = -0.05F;
@@ -410,7 +410,7 @@ public class ModelCricosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraCricosaurus ee = (EntityPrehistoricFloraCricosaurus) entitylivingbaseIn;
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking

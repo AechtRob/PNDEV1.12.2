@@ -212,16 +212,15 @@ public class ModelSaperion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.9611F;
-        this.main.offsetX = -0.01951F;
-        this.main.rotateAngleY = (float)Math.toRadians(200);
-        this.main.rotateAngleX = (float)Math.toRadians(8);
-        this.main.rotateAngleZ = (float)Math.toRadians(-8);
+        this.main.offsetY = -2.423381F;
+        this.main.offsetX = -0.269806F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(61);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 5.49275F;
+        float scaler = 5.380963F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, -0.9F, 0.5F, -0.3F);
         this.setRotateAngle(leftAntennae, 0.0F, 0.05F, 0.2F);
         this.setRotateAngle(rightAntennae, 0.0F, -0.05F, 0.3F);
         //End of pose, now render the model:

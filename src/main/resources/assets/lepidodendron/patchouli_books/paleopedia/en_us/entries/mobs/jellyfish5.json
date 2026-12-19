@@ -16,6 +16,8 @@
 			"name": "P. noctiluca",
 			"entity": "lepidodendron:prehistoric_flora_jellyfish5",
 			"rotate": false,
+			"offset": 0.2625,
+			"scale": 1.472727,
 			"default_rotation": 0
 		},
 		{

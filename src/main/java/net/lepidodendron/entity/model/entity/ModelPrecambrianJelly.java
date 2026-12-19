@@ -60,8 +60,8 @@ public class ModelPrecambrianJelly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.35F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.34332F;
+        this.main.offsetX = 0.035F;
         this.main.rotateAngleY = (float)Math.toRadians(165);
         this.main.rotateAngleX = (float)Math.toRadians(22);
         this.main.rotateAngleZ = (float)Math.toRadians(-28);
@@ -95,7 +95,7 @@ public class ModelPrecambrianJelly extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
 
         float speed = 0.05F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !isBeached(e)) {
             this.main.scaleChildren = true;
             this.main.setScale(1.0F, 1.0F, 1.0F);
             if (e instanceof EntityPrehistoricFloraSlitheringWaterBase) {

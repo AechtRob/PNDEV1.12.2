@@ -194,8 +194,8 @@ public class ModelProthysanostoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = -0.4F;
+        this.main.offsetY = -0.66042F;
+        this.main.offsetX = -0.31667F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(0);
@@ -247,6 +247,7 @@ public class ModelProthysanostoma extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -263,7 +264,7 @@ public class ModelProthysanostoma extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] arm3 = {this.tentacle19, this.tentacle20, this.tentacle21};
         AdvancedModelRenderer[] arm4 = {this.tentacle22, this.tentacle23, this.tentacle24};
         float speed = 0.07F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -280,7 +281,7 @@ public class ModelProthysanostoma extends ModelBasePalaeopedia {
             this.chainWave(arm4, speed, -0.4F, -3, f2, 1);
             this.bob(main, -speed * 0.5F, 1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 //this.main.offsetY = 1.2F;

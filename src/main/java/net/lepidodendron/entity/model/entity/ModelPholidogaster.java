@@ -473,8 +473,8 @@ public class ModelPholidogaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -1.2F;
-        this.hip.offsetX = -0.1F;
+        this.hip.offsetY = -1.20727F;
+        this.hip.offsetX = -0.06366F;
         this.hip.rotateAngleY = (float)Math.toRadians(200);
         this.hip.rotateAngleX = (float)Math.toRadians(8);
         this.hip.rotateAngleZ = (float)Math.toRadians(-8);

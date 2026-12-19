@@ -261,7 +261,7 @@ public class ModelTorpedaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
+        this.body.offsetY = -1.54461F;
         this.body.offsetX = 0.3F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
@@ -293,6 +293,7 @@ public class ModelTorpedaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 0.95F;
@@ -303,7 +304,7 @@ public class ModelTorpedaspis extends ModelBasePalaeopedia {
         float speed = 0.422F;
         float taildegree = 0.325F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -327,7 +328,7 @@ public class ModelTorpedaspis extends ModelBasePalaeopedia {
                 this.swing(body, speed, 0.12F, true, 0, 0, f2, 1);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 0.15F;
                 this.bob(body, -speed, 2F, false, f2, 1);

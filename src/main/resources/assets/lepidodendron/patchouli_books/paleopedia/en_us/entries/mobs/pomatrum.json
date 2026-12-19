@@ -16,6 +16,7 @@
 			"name": "P. ventralis",
 			"entity": "lepidodendron:prehistoric_flora_pomatrum",
 			"rotate": false,
+			"scale": 1.306452,
 			"default_rotation": 0
 		},
 		{

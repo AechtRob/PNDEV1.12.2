@@ -16,6 +16,7 @@
 			"name": "M. schaefferi",
 			"entity": "lepidodendron:prehistoric_flora_morrolepis",
 			"rotate": false,
+			"scale": 1.227273,
 			"default_rotation": 0
 		},
 		{

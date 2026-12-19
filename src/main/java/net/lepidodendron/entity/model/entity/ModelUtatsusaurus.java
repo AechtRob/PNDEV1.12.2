@@ -240,8 +240,8 @@ public class ModelUtatsusaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.7F;
-        this.base.offsetX = 0.1F;
+        this.base.offsetY = -0.80227F;
+        this.base.offsetX = 0.12273F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(120);
         this.base.rotateAngleX = (float)Math.toRadians(0);
@@ -315,12 +315,13 @@ public class ModelUtatsusaurus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         //this.Mixosaurus.offsetY = 1F;
         //this.Mixosaurus.offsetZ = 1.0F;
-        if(e.isInWater()) {
+        if(!beached) {
 
             //this.Mixosaurus.offsetY = -0.2F;
 
@@ -339,7 +340,7 @@ public class ModelUtatsusaurus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.5F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         ((EntityPrehistoricFloraUtatsusaurus)e).tailBuffer.applyChainSwingBuffer(fishTail);
@@ -350,7 +351,7 @@ public class ModelUtatsusaurus extends ModelBasePalaeopedia {
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
         //if (e.isInWater()) {
 
-         if(!e.isInWater()) {
+         if(beached) {
 
              this.bob(base, -speed, 1.5F, false, f2, 1);
 
@@ -363,7 +364,7 @@ public class ModelUtatsusaurus extends ModelBasePalaeopedia {
             }
             */
         //Animation values need tweaking
-        if (e.isInWater()) {
+        if (!beached) {
             if (!ee.getIsFast()) {
                 this.chainSwing(fishTail, speed * still, 0.35F * still, -3, f2, 0.5F * still);
             }

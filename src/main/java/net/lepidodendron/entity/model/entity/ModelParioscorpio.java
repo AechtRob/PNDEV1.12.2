@@ -354,6 +354,7 @@ public class ModelParioscorpio extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -363,7 +364,7 @@ public class ModelParioscorpio extends ModelBasePalaeopedia {
         float speed = 0.3F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -419,7 +420,7 @@ public class ModelParioscorpio extends ModelBasePalaeopedia {
             this.flap(rightleg13, 0.5F, 0.4F, true, 7.0F, 0.5F, f2, 0.3F);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Lunaspis.offsetY = 1.05F;
                 this.bob(head, -speed, 2F, false, f2, 1);

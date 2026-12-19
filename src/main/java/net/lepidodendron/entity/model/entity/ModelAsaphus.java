@@ -207,16 +207,15 @@ public class ModelAsaphus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.0F;
-        this.body.offsetX = -0.1F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(1);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.offsetY = -1.491567F;
+        this.body.offsetX = -0.10614F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 2.5F;
+        float scaler = 2.616144F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.2F, 3.8F, 0.0F);
         //End of pose, now render the model:
         this.body.render(f);
         //Reset rotations, positions and sizing:

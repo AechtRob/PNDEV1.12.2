@@ -389,8 +389,8 @@ public class ModelEudimorphodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = 0.3F;
-        this.chest.offsetX = 0.05F;
+        this.chest.offsetY = 0.33125F;
+        this.chest.offsetX = 0.04375F;
         this.chest.offsetZ = 2.0F;
         this.chest.rotateAngleY = (float)Math.toRadians(120);
         this.chest.rotateAngleX = (float)Math.toRadians(1);

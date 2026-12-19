@@ -420,8 +420,8 @@ public class ModelYohoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = -0.4F;
+        this.body.offsetY = -2.29297F;
+        this.body.offsetX = -0.26328F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -475,6 +475,7 @@ public class ModelYohoia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.262F;
@@ -482,7 +483,7 @@ public class ModelYohoia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] BodyF = {this.body4, this.body5, this.body6, this.body7, this.body8};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -550,7 +551,7 @@ public class ModelYohoia extends ModelBasePalaeopedia {
             this.flap(legL12, speedLeg, -degreeLeg, false, 5.5F, -0.5F, f2, 0.7F);
             this.flap(legR12, speedLeg, degreeLeg, false, 5.5F, 0.5F, f2, 0.7F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(body, -speed * 1.5F, 1.5F, false, f2, 1);
             } else {
                 if (f3 == 0.0F) {

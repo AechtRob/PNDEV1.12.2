@@ -35,8 +35,7 @@ public class ItemCanadaspisRaw extends ElementsLepidodendronMod.ModElement {
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_canadaspis", ItemCanadaspisRaw.block);
-		OreDictionary.registerOre("listAllfishraw", ItemCanadaspisRaw.block);
-		OreDictionary.registerOre("pnfurnaceFish", ItemCanadaspisRaw.block);
+		OreDictionary.registerOre("pnfurnaceCrustacean", ItemCanadaspisRaw.block);
 		OreDictionary.registerOre("pndietCrustacean", ItemCanadaspisRaw.block);
 	}
 	public static class ItemFoodCustom extends ItemPNTaxidermyItem {

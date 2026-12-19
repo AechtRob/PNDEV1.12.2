@@ -372,8 +372,8 @@ public class ModelProcompsognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Procompsognathus.offsetY = -0.650F;
-        this.Procompsognathus.offsetX = 0.2F;
+        this.Procompsognathus.offsetY = -1.04179F;
+        this.Procompsognathus.offsetX = 0.2653F;
         this.Procompsognathus.offsetZ = 2.0F;
         this.Procompsognathus.rotateAngleY = (float)Math.toRadians(225);
         this.Procompsognathus.rotateAngleX = (float)Math.toRadians(0);

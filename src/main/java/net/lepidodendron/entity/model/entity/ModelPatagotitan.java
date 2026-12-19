@@ -922,8 +922,8 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Patagotitan.offsetY = 1.8F;
-        this.Patagotitan.offsetX = 0.2F;
+        this.Patagotitan.offsetY = 1.81563F;
+        this.Patagotitan.offsetX = 0.2625F;
         this.Patagotitan.rotateAngleY = (float)Math.toRadians(-68);
         this.Patagotitan.rotateAngleX = (float)Math.toRadians(15);
         this.Patagotitan.rotateAngleZ = (float)Math.toRadians(-10);

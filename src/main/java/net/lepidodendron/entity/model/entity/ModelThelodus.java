@@ -137,17 +137,16 @@ public class ModelThelodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.2F;
-        this.body.offsetX = 0.6F;
+        this.body.offsetY = -0.169136F;
+        this.body.offsetX = 1.110123F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(0);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.859311F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body4, 0.0F, -0.4F, 0.0F);
@@ -169,6 +168,7 @@ public class ModelThelodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 0.7F;
@@ -176,7 +176,7 @@ public class ModelThelodus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5};
         float speed = 0.42F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.68F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -191,7 +191,7 @@ public class ModelThelodus extends ModelBasePalaeopedia {
             this.finL2.swing(speed * 0.5F, 0.2F, true, -0.2F,0.5F,f2, 0.5f);
 
             this.swing(body, speed, 0.3F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 0.7F - 0.7F;
                 this.bob(body, -speed, 5F, false, f2, 1);

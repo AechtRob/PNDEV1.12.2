@@ -231,8 +231,8 @@ public class ModelJeppssonoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.0F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = -1.01488F;
+        this.base.offsetX = 0.37857F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -262,7 +262,7 @@ public class ModelJeppssonoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraJeppssonoceras ee = (EntityPrehistoricFloraJeppssonoceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -312,7 +312,7 @@ public class ModelJeppssonoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraJeppssonoceras ee = (EntityPrehistoricFloraJeppssonoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

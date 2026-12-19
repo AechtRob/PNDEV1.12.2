@@ -279,13 +279,13 @@ public class ModelUmenopterix extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.thorax.offsetY = -2.30F;
-        this.thorax.offsetX = -0.05F;
-        this.thorax.rotateAngleY = (float)Math.toRadians(210);
-        this.thorax.rotateAngleX = (float)Math.toRadians(40);
-        this.thorax.rotateAngleZ = (float)Math.toRadians(-8);
+        this.thorax.offsetY = -3.053147F;
+        this.thorax.offsetX = 0.136476F;
+        this.thorax.rotateAngleY = (float) Math.toRadians(180);
+        this.thorax.rotateAngleX = (float) Math.toRadians(73);
+        this.thorax.rotateAngleZ = (float) Math.toRadians(-32);
         this.thorax.scaleChildren = true;
-        float scaler = 3.9F;
+        float scaler = 4.054508F;
         this.thorax.setScale(scaler, scaler, scaler);
         //Start of pose:
 

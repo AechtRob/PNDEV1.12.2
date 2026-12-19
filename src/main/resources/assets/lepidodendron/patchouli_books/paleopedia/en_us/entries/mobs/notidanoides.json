@@ -16,6 +16,7 @@
 			"name": "N. muensteri",
 			"entity": "lepidodendron:prehistoric_flora_notidanoides",
 			"rotate": false,
+			"offset": 0.009375,
 			"default_rotation": 0
 		},
 		{

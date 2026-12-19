@@ -36,8 +36,8 @@ public class ItemPalaeoSeafood extends ElementsLepidodendronMod.ModElement {
 
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		OreDictionary.registerOre("listAllfishcooked", ItemPalaeoCalamari.block);
-		OreDictionary.registerOre("foodCooked", ItemPalaeoCalamari.block);
+		OreDictionary.registerOre("listAllfishcooked", ItemPalaeoSeafood.block);
+		OreDictionary.registerOre("foodCooked", ItemPalaeoSeafood.block);
 	}
 
 	public static class ItemFoodCustom extends ItemFood {

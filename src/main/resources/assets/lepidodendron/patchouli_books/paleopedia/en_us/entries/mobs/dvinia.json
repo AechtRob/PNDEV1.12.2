@@ -16,6 +16,7 @@
 			"name": "D. prima",
 			"entity": "lepidodendron:prehistoric_flora_dvinia",
 			"rotate": false,
+			"scale": 1.396552,
 			"default_rotation": 0
 		},
 		{

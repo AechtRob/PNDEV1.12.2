@@ -236,8 +236,8 @@ public class ModelBasiloceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.05F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.04375F;
+        this.body.offsetX = -0.04063F;
         this.body.offsetZ = 1.8F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -264,6 +264,7 @@ public class ModelBasiloceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -281,7 +282,7 @@ public class ModelBasiloceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.top10, this.low10};
 
         float speed = 0.15F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -304,7 +305,7 @@ public class ModelBasiloceras extends ModelBasePalaeopedia {
         this.chainFlap(tentacle7, speed, 0.3F, -2, f2, 1F);
         this.chainFlap(tentacle9, speed, 0.3F, -2, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(body, speed, 3.0F, false, f2, 2);
             this.flap(body, speed*0.5F, 0.06F, false, 0, 0, f2, 2);
             this.walk(body, speed*0.5F, 0.06F, false, 0, 0, f2, 2);

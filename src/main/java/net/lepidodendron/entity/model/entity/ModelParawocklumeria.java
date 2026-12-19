@@ -457,7 +457,7 @@ public class ModelParawocklumeria extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraParawocklumeria ee = (EntityPrehistoricFloraParawocklumeria) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Shell.rotateAngleZ = (float) Math.toRadians(90);
             this.Shell.offsetY = 0f;
         }

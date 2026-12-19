@@ -301,17 +301,16 @@ public class ModelPsychopyge extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.6F;
-        this.main.offsetX = -0.2F;
+        this.main.offsetY = -1.924021F;
+        this.main.offsetX = -0.146591F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(0);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 3.0F;
+        float scaler = 2.68145F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body, 0.0F, -0.1F, 0.0F);
         //End of pose, now render the model:
         this.main.render(f);

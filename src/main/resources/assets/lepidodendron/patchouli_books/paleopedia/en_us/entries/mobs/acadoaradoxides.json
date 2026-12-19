@@ -16,6 +16,7 @@
 			"name": "A. nobilis",
 			"entity": "lepidodendron:prehistoric_flora_acadoaradoxides",
 			"rotate": false,
+			"scale": 1.191176,
 			"default_rotation": 0
 		},
 		{

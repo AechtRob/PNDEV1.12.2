@@ -325,8 +325,8 @@ public class ModelSclerodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Sclerodus.offsetY = -1.4F;
-        this.Sclerodus.offsetX = 0.8F;
+        this.Sclerodus.offsetY = -1.50593F;
+        this.Sclerodus.offsetX = 0.85297F;
         this.Sclerodus.offsetZ = 2.0F;
         this.Sclerodus.rotateAngleY = (float)Math.toRadians(120);
         this.Sclerodus.rotateAngleX = (float)Math.toRadians(0);
@@ -377,6 +377,7 @@ public class ModelSclerodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Sclerodus.offsetY = 0F;
@@ -384,7 +385,7 @@ public class ModelSclerodus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.tail2, this.tail3, this.tail4, this.tail5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -392,7 +393,7 @@ public class ModelSclerodus extends ModelBasePalaeopedia {
 
 
             this.swing(Sclerodus, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 //this.Sclerodus.offsetY = 0.58F;
                 this.bob(Sclerodus, -speed, 5F, false, f2, 1);
             }

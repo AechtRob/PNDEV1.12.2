@@ -16,6 +16,7 @@
 			"name": "I. hunsrueckianus",
 			"entity": "lepidodendron:prehistoric_flora_ivoites",
 			"rotate": false,
+			"scale": 1.065789,
 			"default_rotation": 0
 		},
 		{

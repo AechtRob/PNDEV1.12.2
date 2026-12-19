@@ -172,8 +172,8 @@ public class ModelCongophiopsis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Congophiopsis.offsetY = -1.0F;
-        this.Congophiopsis.offsetX = 0.8F;
+        this.Congophiopsis.offsetY = -0.6875F;
+        this.Congophiopsis.offsetX = 0.77024F;
         this.Congophiopsis.offsetZ = 2.0F;
         this.Congophiopsis.rotateAngleY = (float)Math.toRadians(120);
         this.Congophiopsis.rotateAngleX = (float)Math.toRadians(1);
@@ -225,6 +225,7 @@ public class ModelCongophiopsis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Congophiopsis.offsetY = 0F;
@@ -232,7 +233,7 @@ public class ModelCongophiopsis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Body4, this.Body5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -250,7 +251,7 @@ public class ModelCongophiopsis extends ModelBasePalaeopedia {
 
 
             this.swing(Congophiopsis, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Congophiopsis.rotateAngleZ = (float) Math.toRadians(90);
                 //this.root.offsetY = 0.58F;
                 this.bob(Congophiopsis, -speed, 5F, false, f2, 1);

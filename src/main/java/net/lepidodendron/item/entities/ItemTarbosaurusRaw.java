@@ -37,8 +37,9 @@ public class ItemTarbosaurusRaw extends ElementsLepidodendronMod.ModElement {
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_tarbosaurus", ItemTarbosaurusRaw.block);
-		OreDictionary.registerOre("pnfurnaceCrustacean", ItemTarbosaurusRaw.block);
-		OreDictionary.registerOre("pndietCrustacean", ItemTarbosaurusRaw.block);
+		OreDictionary.registerOre("listAllmeatraw", ItemTarbosaurusRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemTarbosaurusRaw.block);
+		OreDictionary.registerOre("pndietMeat", ItemTarbosaurusRaw.block);
 	}
 
 	public static class ItemFoodCustom extends ItemPNTaxidermyItem {

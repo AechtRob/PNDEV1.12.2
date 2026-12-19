@@ -427,8 +427,8 @@ public class ModelYunguisaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Yunguisaurus.offsetY = -0.4F;
-        this.Yunguisaurus.offsetX = -0.23F;
+        this.Yunguisaurus.offsetY = -0.38047F;
+        this.Yunguisaurus.offsetX = -0.21828F;
         this.Yunguisaurus.rotateAngleY = (float)Math.toRadians(-210);
         this.Yunguisaurus.rotateAngleX = (float)Math.toRadians(20);
         this.Yunguisaurus.rotateAngleZ = (float)Math.toRadians(5);
@@ -481,7 +481,7 @@ public class ModelYunguisaurus extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
         EntityPrehistoricFloraYunguisaurus ee = (EntityPrehistoricFloraYunguisaurus) entitylivingbaseIn;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsFast()) {
                 animSwimmingFast(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }

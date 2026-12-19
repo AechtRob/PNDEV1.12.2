@@ -396,8 +396,8 @@ public class ModelAmphibamus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.5F;
-        this.Hips.offsetX = 0.3F;
+        this.Hips.offsetY = -1.55208F;
+        this.Hips.offsetX = 0.3625F;
         this.Hips.rotateAngleY = (float) Math.toRadians(210);
         this.Hips.rotateAngleX = (float) Math.toRadians(8);
         this.Hips.rotateAngleZ = (float) Math.toRadians(-4);

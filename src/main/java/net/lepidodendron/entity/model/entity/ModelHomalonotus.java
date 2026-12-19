@@ -357,16 +357,15 @@ public class ModelHomalonotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.8F;
-        this.main.offsetX = -0.2F;
-        this.main.rotateAngleX = (float)Math.toRadians(45);
-        this.main.rotateAngleY = (float)Math.toRadians(220);
-        this.main.rotateAngleZ = (float)Math.toRadians(-20);
+        this.main.offsetY = -0.85018F;
+        this.main.offsetX = -0.241455F;
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.555957F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(thorax, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(thorax2, 0.0F, -0.2F, 0.0F);
         //End of pose, now render the model:
@@ -396,7 +395,7 @@ public class ModelHomalonotus extends ModelBasePalaeopedia {
         this.swing(anntennae, 0.5F, -0.2F, false, 0, -0.1F, f2, 0.8F);
         this.swing(anntennae2, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 this.flap(leftLeg1, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);
                 this.flap(rightLeg1, 0.5F, 0.5F, false, 0, 0.5F, f2, 0.3F);

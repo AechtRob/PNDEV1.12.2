@@ -510,7 +510,7 @@ public class ModelMegapterygius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.25F;
+        this.main.offsetY = 0.34375F;
         this.main.offsetX = 0.5F;
         this.main.offsetZ = 1.0F;
         this.main.rotateAngleY = (float)Math.toRadians(140);
@@ -555,7 +555,7 @@ public class ModelMegapterygius extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraMegapterygius ee = (EntityPrehistoricFloraMegapterygius) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

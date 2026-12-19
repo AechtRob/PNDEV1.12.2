@@ -539,8 +539,8 @@ public class ModelLongisquama extends ModelBasePalaeopedia {
     }
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.8F;
-        this.root.offsetX = 1.2F;
+        this.root.offsetY = -2.11696F;
+        this.root.offsetX = -0.07232F;
         this.root.rotateAngleY = (float)Math.toRadians(245);
         this.root.rotateAngleX = (float)Math.toRadians(10);
         this.root.rotateAngleZ = (float)Math.toRadians(-10);

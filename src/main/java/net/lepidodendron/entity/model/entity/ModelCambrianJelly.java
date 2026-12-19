@@ -43,8 +43,8 @@ public class ModelCambrianJelly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.8875F;
+        this.main.offsetX = -0.016F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -71,13 +71,14 @@ public class ModelCambrianJelly extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
 
 
         float speed = 0.07F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         else {
@@ -94,7 +95,7 @@ public class ModelCambrianJelly extends ModelBasePalaeopedia {
             this.bob(main, -speed * 0.5F, 0.5F, false, f2, 0.6F);
             EntityPrehistoricFloraEoandromeda ee = (EntityPrehistoricFloraEoandromeda) e;
             this.main.rotateAngleY = (float) Math.toRadians(ee.getRotationDegree());
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 //this.main.offsetY = 0.2F;

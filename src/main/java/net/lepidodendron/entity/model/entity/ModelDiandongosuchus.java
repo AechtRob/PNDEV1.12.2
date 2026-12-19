@@ -289,8 +289,8 @@ public class ModelDiandongosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.20F;
-        this.root.offsetX = 0.075F;
+        this.root.offsetY = -0.69333F;
+        this.root.offsetX = 0.01262F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(212);
         this.root.rotateAngleX = (float)Math.toRadians(22);

@@ -284,8 +284,8 @@ public class ModelHangingfly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hangingfly.offsetY = -3.2F;
-        this.Hangingfly.offsetX = 0.2F;
+        this.Hangingfly.offsetY = -3.325F;
+        this.Hangingfly.offsetX = 0.03333F;
         this.Hangingfly.rotateAngleY = (float)Math.toRadians(272);
         this.Hangingfly.rotateAngleX = (float)Math.toRadians(0);
         this.Hangingfly.rotateAngleZ = (float)Math.toRadians(0);

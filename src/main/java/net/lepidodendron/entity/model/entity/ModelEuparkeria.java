@@ -210,8 +210,8 @@ public class ModelEuparkeria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase1.offsetY = -0.3F;
-        this.bodybase1.offsetX = 0.25F;
+        this.bodybase1.offsetY = -0.32222F;
+        this.bodybase1.offsetX = 0.27778F;
         this.bodybase1.offsetZ = 2.0F;
         this.bodybase1.rotateAngleY = (float)Math.toRadians(120);
         this.bodybase1.rotateAngleX = (float)Math.toRadians(1);

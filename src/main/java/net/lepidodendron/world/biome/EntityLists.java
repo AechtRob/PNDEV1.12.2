@@ -414,7 +414,6 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_rhinobatos:0:0:0",
                         "lepidodendron:prehistoric_flora_ptychoceras:0:0:0",
                         "lepidodendron:prehistoric_flora_mariella:0:0:0",
-                        "lepidodendron:prehistoric_flora_bathrotomaria:0:0:0",
                         "lepidodendron:prehistoric_flora_chuhsiungichthys:0:0:0",
                         "lepidodendron:prehistoric_flora_ducrotayichthys:0:0:0",
                         "lepidodendron:prehistoric_flora_joinvillichthys:0:0:0",
@@ -441,7 +440,54 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_erfoudichthys:0:0:0",
                         "lepidodendron:prehistoric_flora_ellimmichthys:0:0:0",
                         "lepidodendron:prehistoric_flora_retodus:0:0:0",
-
+                        "lepidodendron:prehistoric_flora_ancyloceras:0:0:0",
+                        "lepidodendron:prehistoric_flora_aragochersis:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_jungle:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_rocky:0:0:0",
+                        "lepidodendron:prehistoric_flora_austropotamobius:0:0:0",
+                        "lepidodendron:prehistoric_flora_bananogmius:0:0:0",
+                        "lepidodendron:prehistoric_flora_celtedens:0:0:0",
+                        "lepidodendron:prehistoric_flora_changchunsaurus:0:0:0",
+                        "lepidodendron:prehistoric_flora_concavotectum:0:0:0",
+                        "lepidodendron:prehistoric_flora_cratoamia:0:0:0",
+                        "lepidodendron:prehistoric_flora_cratochelone:0:0:0",
+                        "lepidodendron:prehistoric_flora_cyclurus:0:0:0",
+                        "lepidodendron:prehistoric_flora_desmatochelys:0:0:0",
+                        "lepidodendron:prehistoric_flora_disaster:0:0:0",
+                        "lepidodendron:prehistoric_flora_epoidesuchus:0:0:0",
+                        "lepidodendron:prehistoric_flora_gyrodus:0:0:0",
+                        "lepidodendron:prehistoric_flora_hamadasuchus:0:0:0",
+                        "lepidodendron:prehistoric_flora_handuichthys:0:0:0",
+                        "lepidodendron:prehistoric_flora_heckelichthys:0:0:0",
+                        "lepidodendron:prehistoric_flora_homarus:0:0:0",
+                        "lepidodendron:prehistoric_flora_hyphalosaurus:0:0:0",
+                        "lepidodendron:prehistoric_flora_iansan:0:0:0",
+                        "lepidodendron:prehistoric_flora_isisfordia:0:0:0",
+                        "lepidodendron:prehistoric_flora_kostensuchus:0:0:0",
+                        "lepidodendron:prehistoric_flora_laganosuchus:0:0:0",
+                        "lepidodendron:prehistoric_flora_leviathania:0:0:0",
+                        "lepidodendron:prehistoric_flora_lycoptera:0:0:0",
+                        "lepidodendron:prehistoric_flora_lytoceras:0:0:0",
+                        "lepidodendron:prehistoric_flora_maiaspondylus:0:0:0",
+                        "lepidodendron:prehistoric_flora_melvius:0:0:0",
+                        "lepidodendron:prehistoric_flora_motlayoichthys:0:0:0",
+                        "lepidodendron:prehistoric_flora_muhichthys:0:0:0",
+                        "lepidodendron:prehistoric_flora_murex:0:0:0",
+                        "lepidodendron:prehistoric_flora_myobradypterygius:0:0:0",
+                        "lepidodendron:prehistoric_flora_naomichelys:0:0:0",
+                        "lepidodendron:prehistoric_flora_neovenator:0:0:0",
+                        "lepidodendron:prehistoric_flora_pachyamia:0:0:0",
+                        "lepidodendron:prehistoric_flora_pentanogmius:0:0:0",
+                        "lepidodendron:prehistoric_flora_santanachelys:0:0:0",
+                        "lepidodendron:prehistoric_flora_sarcosuchus:0:0:0",
+                        "lepidodendron:prehistoric_flora_schizodactylus:0:0:0",
+                        "lepidodendron:prehistoric_flora_strombus:0:0:0",
+                        "lepidodendron:prehistoric_flora_struthiomimus:0:0:0",
+                        "lepidodendron:prehistoric_flora_tethybatis:0:0:0",
+                        "lepidodendron:prehistoric_flora_thryptodus:0:0:0",
+                        "lepidodendron:prehistoric_flora_tietasaura:0:0:0",
+                        "lepidodendron:prehistoric_flora_umenopterix:0:0:0",
+                        "lepidodendron:prehistoric_flora_velociraptor:0:0:0"
                 };
 
 
@@ -476,10 +522,22 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_cretalamna:0:0:0",
                         "lepidodendron:prehistoric_flora_adocus:0:0:0",
                         "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"gendered\"}:0:0:0",
-                        "lepidodendron:prehistoric_flora_hexanchus:0:0:0",
                         "lepidodendron:prehistoric_flora_squatina:0:0:0",
                         "lepidodendron:prehistoric_flora_turritella:0:0:0",
-                        "lepidodendron:prehistoric_flora_dragonfly:0:0:0"
+                        "lepidodendron:prehistoric_flora_dragonfly:0:0:0",
+                        "lepidodendron:prehistoric_flora_ammonite_pachydiscus:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_jungle:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_rocky:0:0:0",
+                        "lepidodendron:prehistoric_flora_austropotamobius:0:0:0",
+                        "lepidodendron:prehistoric_flora_cyclurus:0:0:0",
+                        "lepidodendron:prehistoric_flora_ferussina:0:0:0",
+                        "lepidodendron:prehistoric_flora_homarus:0:0:0",
+                        "lepidodendron:prehistoric_flora_murex:0:0:0",
+                        "lepidodendron:prehistoric_flora_neoceratodus:0:0:0",
+                        "lepidodendron:prehistoric_flora_notopala:0:0:0",
+                        "lepidodendron:prehistoric_flora_schizodactylus:0:0:0",
+                        "lepidodendron:prehistoric_flora_shachemys:0:0:0",
+                        "lepidodendron:prehistoric_flora_strombus:0:0:0"
                 };
 
             case 12: //Neogene
@@ -509,10 +567,16 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_myriapod{PNType:\"juliform\"}@{PNType:\"polydesmid\"}:0:0:0",
                         "lepidodendron:prehistoric_flora_rhinobatos:0:0:0",
                         "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"gendered\"}:0:0:0",
-                        "lepidodendron:prehistoric_flora_hexanchus:0:0:0",
                         "lepidodendron:prehistoric_flora_squatina:0:0:0",
                         "lepidodendron:prehistoric_flora_turritella:0:0:0",
-                        "lepidodendron:prehistoric_flora_ischyodus:0:0:0"
+                        "lepidodendron:prehistoric_flora_ischyodus:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_jungle:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_rocky:0:0:0",
+                        "lepidodendron:prehistoric_flora_austropotamobius:0:0:0",
+                        "lepidodendron:prehistoric_flora_homarus:0:0:0",
+                        "lepidodendron:prehistoric_flora_murex:0:0:0",
+                        "lepidodendron:prehistoric_flora_schizodactylus:0:0:0",
+                        "lepidodendron:prehistoric_flora_strombus:0:0:0"
                 };
 
             case 13: //Pleistocene
@@ -541,10 +605,17 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_myriapod{PNType:\"juliform\"}@{PNType:\"polydesmid\"}:0:0:0",
                         "lepidodendron:prehistoric_flora_rhinobatos:0:0:0",
                         "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"gendered\"}:0:0:0",
-                        "lepidodendron:prehistoric_flora_hexanchus:0:0:0",
                         "lepidodendron:prehistoric_flora_squatina:0:0:0",
                         "lepidodendron:prehistoric_flora_turritella:0:0:0",
-                        "lepidodendron:prehistoric_flora_neoceratodus:0:0:0"
+                        "lepidodendron:prehistoric_flora_neoceratodus:0:0:0",
+                        "lepidodendron:prehistoric_flora_albanerpeton:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_jungle:0:0:0",
+                        "lepidodendron:prehistoric_flora_archaeognatha_rocky:0:0:0",
+                        "lepidodendron:prehistoric_flora_austropotamobius:0:0:0",
+                        "lepidodendron:prehistoric_flora_homarus:0:0:0",
+                        "lepidodendron:prehistoric_flora_murex:0:0:0",
+                        "lepidodendron:prehistoric_flora_schizodactylus:0:0:0",
+                        "lepidodendron:prehistoric_flora_strombus:0:0:0"
                 };
 
             case 14:

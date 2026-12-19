@@ -16,6 +16,7 @@
 			"name": "V. rogeri",
 			"entity": "lepidodendron:prehistoric_flora_vachonisia",
 			"rotate": false,
+			"scale": 1.8,
 			"default_rotation": 0
 		},
 		{

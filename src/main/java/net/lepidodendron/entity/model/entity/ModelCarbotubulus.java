@@ -251,8 +251,8 @@ public class ModelCarbotubulus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.4F;
-        this.body.offsetX = 1.7F;
+        this.body.offsetY = -3.53839F;
+        this.body.offsetX = 1.52143F;
         this.body.rotateAngleY = (float)Math.toRadians(225);
         this.body.rotateAngleX = (float)Math.toRadians(25);
         this.body.rotateAngleZ = (float)Math.toRadians(-25);

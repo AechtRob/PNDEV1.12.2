@@ -323,8 +323,8 @@ public class ModelCaridosuctor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.8F;
-        this.main.offsetX = 0.3F;
+        this.main.offsetY = -0.8625F;
+        this.main.offsetX = 0.26875F;
         this.main.offsetZ = 1.0F;
         this.main.rotateAngleY = (float)Math.toRadians(200);
         this.main.rotateAngleX = (float)Math.toRadians(8);
@@ -354,13 +354,14 @@ public class ModelCaridosuctor extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.2F;
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.89F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -380,7 +381,7 @@ public class ModelCaridosuctor extends ModelBasePalaeopedia {
             this.walk(dorsalfin2, speed * 0.5F, -0.3F, false, 0F, 0F, f2, 1F);
             this.walk(analfin, speed * 0.5F, 0.3F, false, 0F, 0.2F, f2, 1F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 this.main.offsetX = -0.50F;
                 this.main.offsetY = -0.30F;

@@ -237,8 +237,8 @@ public class ModelAnaethalion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Anaethalion.offsetY = -2.0F;
-        this.Anaethalion.offsetX = 0.5F;
+        this.Anaethalion.offsetY = -1.61364F;
+        this.Anaethalion.offsetX = 0.40909F;
         this.Anaethalion.rotateAngleY = (float) Math.toRadians(210);
         this.Anaethalion.rotateAngleX = (float) Math.toRadians(8);
         this.Anaethalion.rotateAngleZ = (float) Math.toRadians(-4);
@@ -267,6 +267,7 @@ public class ModelAnaethalion extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Anaethalion.offsetY = 0F;
@@ -274,7 +275,7 @@ public class ModelAnaethalion extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Body4};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -292,7 +293,7 @@ public class ModelAnaethalion extends ModelBasePalaeopedia {
 
 
             this.swing(Anaethalion, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Anaethalion.rotateAngleZ = (float) Math.toRadians(90);
                 this.Anaethalion.offsetY = -0.15F;
                 this.bob(Anaethalion, -speed, 5F, false, f2, 1);

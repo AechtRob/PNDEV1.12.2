@@ -16,6 +16,7 @@
             "name": "I. ritchiei",
             "entity": "lepidodendron:prehistoric_flora_incisoscutum",
             "rotate": false,
+            "scale": 2.293333,
             "default_rotation": 0
        	},
 		{

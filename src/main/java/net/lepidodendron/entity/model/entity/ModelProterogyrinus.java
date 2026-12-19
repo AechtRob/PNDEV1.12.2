@@ -300,8 +300,8 @@ public class ModelProterogyrinus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.25F;
+        this.main.offsetY = -0.55377F;
+        this.main.offsetX = 0.26984F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(0);

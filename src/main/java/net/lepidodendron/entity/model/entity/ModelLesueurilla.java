@@ -66,8 +66,8 @@ public class ModelLesueurilla extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.8F;
-        this.snail.offsetX = -0.2F;
+        this.snail.offsetY = -1.85208F;
+        this.snail.offsetX = -0.46042F;
         this.snail.rotateAngleY = (float)Math.toRadians(-68);
         this.snail.rotateAngleX = (float)Math.toRadians(15);
         this.snail.rotateAngleZ = (float)Math.toRadians(-10);

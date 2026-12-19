@@ -341,8 +341,8 @@ public class ModelErythrosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = 1.3F;
-        this.Hips.offsetX = -0.25F;
+        this.Hips.offsetY = 1.33981F;
+        this.Hips.offsetX = -0.25498F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);

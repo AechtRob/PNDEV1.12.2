@@ -440,8 +440,8 @@ public class ModelPiatnitzkysaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.0F;
-        this.root.offsetX = 0.275F;
+        this.root.offsetY = -0.18571F;
+        this.root.offsetX = 0.28661F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);

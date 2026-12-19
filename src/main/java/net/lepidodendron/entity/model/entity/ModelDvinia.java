@@ -211,8 +211,8 @@ public class ModelDvinia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.basin.offsetY = -0.8F;
-        this.basin.offsetX = -0.1F;
+        this.basin.offsetY = -1.25833F;
+        this.basin.offsetX = -0.30833F;
         this.basin.offsetZ = 2.0F;
         this.basin.rotateAngleY = (float)Math.toRadians(120);
         this.basin.rotateAngleX = (float)Math.toRadians(1);

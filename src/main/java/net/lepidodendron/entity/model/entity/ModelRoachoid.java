@@ -157,8 +157,8 @@ public class ModelRoachoid extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.thorax.offsetY = -2.4F;
-        this.thorax.offsetX = -0.4F;
+        this.thorax.offsetY = -2.75985F;
+        this.thorax.offsetX = -0.57045F;
         this.thorax.offsetZ = 2.0F;
         this.thorax.rotateAngleY = (float)Math.toRadians(120);
         this.thorax.rotateAngleX = (float)Math.toRadians(0);

@@ -184,8 +184,8 @@ public class ModelAkmonistion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.0F;
-        this.body.offsetX = 1.35F;
+        this.body.offsetY = -0.96094F;
+        this.body.offsetX = 1.39883F;
         this.body.rotateAngleY = (float) Math.toRadians(210);
         this.body.rotateAngleX = (float) Math.toRadians(8);
         this.body.rotateAngleZ = (float) Math.toRadians(-4);
@@ -215,6 +215,7 @@ public class ModelAkmonistion extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.0F;
@@ -225,7 +226,7 @@ public class ModelAkmonistion extends ModelBasePalaeopedia {
         if (ee.getIsFast()) {
             speed = speed * 3F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -239,7 +240,7 @@ public class ModelAkmonistion extends ModelBasePalaeopedia {
             this.walk(fin2L, (float) (speed * 0.75), 0.1F, true, 1, 0, f2, 0.5F);
             this.walk(fin2R, (float) (speed * 0.75), 0.1F, true, 1, 0, f2, 0.5F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 //this.body.offsetY = 1.0F;
                 this.bob(body, -speed, 5F, false, f2, 1);

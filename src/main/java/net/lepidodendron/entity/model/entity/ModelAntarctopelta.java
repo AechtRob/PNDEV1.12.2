@@ -1068,8 +1068,8 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = 0.16F;
-        this.hip.offsetX = -0.03F;
+        this.hip.offsetY = 0.14047F;
+        this.hip.offsetX = -0.02219F;
         this.hip.rotateAngleY = (float)Math.toRadians(150);
         this.hip.rotateAngleX = (float)Math.toRadians(2);
         this.hip.rotateAngleZ = (float)Math.toRadians(0);
@@ -1151,6 +1151,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
     public void setLivingAnimations(EntityLivingBase entitylivinghipIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         super.setLivingAnimations(entitylivinghipIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
+        this.eyes.setScale(1F, 1F, 1F);
 
         EntityPrehistoricFloraAntarctopelta ee = (EntityPrehistoricFloraAntarctopelta) entitylivinghipIn;
 
@@ -1502,86 +1503,6 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             zz = 0;
         }
         this.setRotateAngle(jaw, jaw.rotateAngleX + (float) Math.toRadians(xx), jaw.rotateAngleY + (float) Math.toRadians(yy), jaw.rotateAngleZ + (float) Math.toRadians(zz));
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 40) {
-            xx = 0 + (((tickAnim - 0) / 40) * (-33.75-(0)));
-            yy = 0 + (((tickAnim - 0) / 40) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 40) * (0-(0)));
-        }
-        else if (tickAnim >= 40 && tickAnim < 93) {
-            xx = -33.75 + (((tickAnim - 40) / 53) * (-33.75-(-33.75)));
-            yy = 0 + (((tickAnim - 40) / 53) * (0-(0)));
-            zz = 0 + (((tickAnim - 40) / 53) * (0-(0)));
-        }
-        else if (tickAnim >= 93 && tickAnim < 125) {
-            xx = -33.75 + (((tickAnim - 93) / 32) * (0-(-33.75)));
-            yy = 0 + (((tickAnim - 93) / 32) * (0-(0)));
-            zz = 0 + (((tickAnim - 93) / 32) * (0-(0)));
-        }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
-        }
-        this.setRotateAngle(rightArm10, rightArm10.rotateAngleX + (float) Math.toRadians(xx), rightArm10.rotateAngleY + (float) Math.toRadians(yy), rightArm10.rotateAngleZ + (float) Math.toRadians(zz));
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 40) {
-            xx = 0 + (((tickAnim - 0) / 40) * (34.36521-(0)));
-            yy = 0 + (((tickAnim - 0) / 40) * (-1.86102-(0)));
-            zz = 0 + (((tickAnim - 0) / 40) * (7.01036-(0)));
-        }
-        else if (tickAnim >= 40 && tickAnim < 93) {
-            xx = 34.36521 + (((tickAnim - 40) / 53) * (34.36521-(34.36521)));
-            yy = -1.86102 + (((tickAnim - 40) / 53) * (-1.86102-(-1.86102)));
-            zz = 7.01036 + (((tickAnim - 40) / 53) * (7.01036-(7.01036)));
-        }
-        else if (tickAnim >= 93 && tickAnim < 125) {
-            xx = 34.36521 + (((tickAnim - 93) / 32) * (0-(34.36521)));
-            yy = -1.86102 + (((tickAnim - 93) / 32) * (0-(-1.86102)));
-            zz = 7.01036 + (((tickAnim - 93) / 32) * (0-(7.01036)));
-        }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
-        }
-        this.setRotateAngle(rightArm11, rightArm11.rotateAngleX + (float) Math.toRadians(xx), rightArm11.rotateAngleY + (float) Math.toRadians(yy), rightArm11.rotateAngleZ + (float) Math.toRadians(zz));
-
-
-        if (tickAnim >= 0 && tickAnim < 19) {
-            xx = 0 + (((tickAnim - 0) / 19) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 19) * (1.125-(0)));
-            zz = 0 + (((tickAnim - 0) / 19) * (-0.36-(0)));
-        }
-        else if (tickAnim >= 19 && tickAnim < 40) {
-            xx = 0 + (((tickAnim - 19) / 21) * (0-(0)));
-            yy = 1.125 + (((tickAnim - 19) / 21) * (0-(1.125)));
-            zz = -0.36 + (((tickAnim - 19) / 21) * (-0.75-(-0.36)));
-        }
-        else if (tickAnim >= 40 && tickAnim < 93) {
-            xx = 0 + (((tickAnim - 40) / 53) * (0-(0)));
-            yy = 0 + (((tickAnim - 40) / 53) * (0-(0)));
-            zz = -0.75 + (((tickAnim - 40) / 53) * (-0.75-(-0.75)));
-        }
-        else if (tickAnim >= 93 && tickAnim < 125) {
-            xx = 0 + (((tickAnim - 93) / 32) * (0-(0)));
-            yy = 0 + (((tickAnim - 93) / 32) * (0-(0)));
-            zz = -0.75 + (((tickAnim - 93) / 32) * (0-(-0.75)));
-        }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
-        }
-        this.rightArm11.rotationPointX = this.rightArm11.rotationPointX + (float)(xx);
-        this.rightArm11.rotationPointY = this.rightArm11.rotationPointY - (float)(yy);
-        this.rightArm11.rotationPointZ = this.rightArm11.rotationPointZ + (float)(zz);
 
 
 
@@ -2391,7 +2312,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             yy = 0;
             zz = 0;
         }
-        this.setRotateAngle(rightLeg9, rightLeg9.rotateAngleX + (float) Math.toRadians(xx), rightLeg9.rotateAngleY + (float) Math.toRadians(yy), rightLeg9.rotateAngleZ + (float) Math.toRadians(zz));
+        this.setRotateAngle(rightLeg10, rightLeg10.rotateAngleX + (float) Math.toRadians(xx), rightLeg10.rotateAngleY + (float) Math.toRadians(yy), rightLeg10.rotateAngleZ + (float) Math.toRadians(zz));
 
 
 
@@ -3106,7 +3027,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             yy = 0;
             zz = 0;
         }
-        this.setRotateAngle(rightLeg9, rightLeg9.rotateAngleX + (float) Math.toRadians(xx), rightLeg9.rotateAngleY + (float) Math.toRadians(yy), rightLeg9.rotateAngleZ + (float) Math.toRadians(zz));
+        this.setRotateAngle(rightLeg10, rightLeg10.rotateAngleX + (float) Math.toRadians(xx), rightLeg10.rotateAngleY + (float) Math.toRadians(yy), rightLeg10.rotateAngleZ + (float) Math.toRadians(zz));
 
 
 
@@ -4806,7 +4727,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             yy = 0;
             zz = 0;
         }
-        this.setRotateAngle(rightLeg9, rightLeg9.rotateAngleX + (float) Math.toRadians(xx), rightLeg9.rotateAngleY + (float) Math.toRadians(yy), rightLeg9.rotateAngleZ + (float) Math.toRadians(zz));
+        this.setRotateAngle(rightLeg10, rightLeg10.rotateAngleX + (float) Math.toRadians(xx), rightLeg10.rotateAngleY + (float) Math.toRadians(yy), rightLeg10.rotateAngleZ + (float) Math.toRadians(zz));
 
 
 
@@ -5605,7 +5526,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             yy = 0;
             zz = 0;
         }
-        this.setRotateAngle(rightLeg9, rightLeg9.rotateAngleX + (float) Math.toRadians(xx), rightLeg9.rotateAngleY + (float) Math.toRadians(yy), rightLeg9.rotateAngleZ + (float) Math.toRadians(zz));
+        this.setRotateAngle(rightLeg10, rightLeg10.rotateAngleX + (float) Math.toRadians(xx), rightLeg10.rotateAngleY + (float) Math.toRadians(yy), rightLeg10.rotateAngleZ + (float) Math.toRadians(zz));
 
 
 
@@ -6324,57 +6245,38 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
 
 
 
-        if (tickAnim >= 0 && tickAnim < 2) {
-            xx = 35.5 + (((tickAnim - 0) / 2) * (57.25-(35.5)));
-            yy = 0 + (((tickAnim - 0) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 2) * (0-(0)));
+        // Preserve sub-tick spacing between adjacent foot keyframes.
+        if (tickAnim < 1.666) {
+            xx = 35.5 + (tickAnim - 0.0) / 1.666 * (57.25 - (35.5));
         }
-        else if (tickAnim >= 2 && tickAnim < 5) {
-            xx = 57.25 + (((tickAnim - 2) / 3) * (77.02-(57.25)));
-            yy = 0 + (((tickAnim - 2) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 2) / 3) * (0-(0)));
+        else if (tickAnim < 5.0) {
+            xx = 57.25 + (tickAnim - 1.666) / 3.334 * (77.02 - (57.25));
         }
-        else if (tickAnim >= 5 && tickAnim < 7) {
-            xx = 77.02 + (((tickAnim - 5) / 2) * (77.02-(77.02)));
-            yy = 0 + (((tickAnim - 5) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 5) / 2) * (0-(0)));
+        else if (tickAnim < 6.666) {
+            xx = 77.02 + (tickAnim - 5.0) / 1.666 * (77.02 - (77.02));
         }
-        else if (tickAnim >= 7 && tickAnim < 8) {
-            xx = 77.02 + (((tickAnim - 7) / 1) * (43.85-(77.02)));
-            yy = 0 + (((tickAnim - 7) / 1) * (0-(0)));
-            zz = 0 + (((tickAnim - 7) / 1) * (0-(0)));
+        else if (tickAnim < 7.5) {
+            xx = 77.02 + (tickAnim - 6.666) / 0.834 * (43.85 - (77.02));
         }
-        else if (tickAnim >= 8 && tickAnim < 8) {
-            xx = 43.85 + (((tickAnim - 8) / 0) * (27-(43.85)));
-            yy = 0 + (((tickAnim - 8) / 0) * (0-(0)));
-            zz = 0 + (((tickAnim - 8) / 0) * (0-(0)));
+        else if (tickAnim < 8.334) {
+            xx = 43.85 + (tickAnim - 7.5) / 0.834 * (27.0 - (43.85));
         }
-        else if (tickAnim >= 8 && tickAnim < 9) {
-            xx = 27 + (((tickAnim - 8) / 1) * (20.25-(27)));
-            yy = 0 + (((tickAnim - 8) / 1) * (0-(0)));
-            zz = 0 + (((tickAnim - 8) / 1) * (0-(0)));
+        else if (tickAnim < 9.166) {
+            xx = 27.0 + (tickAnim - 8.334) / 0.832 * (20.25 - (27.0));
         }
-        else if (tickAnim >= 9 && tickAnim < 14) {
-            xx = 20.25 + (((tickAnim - 9) / 5) * (-5.26-(20.25)));
-            yy = 0 + (((tickAnim - 9) / 5) * (0-(0)));
-            zz = 0 + (((tickAnim - 9) / 5) * (0-(0)));
+        else if (tickAnim < 14.166) {
+            xx = 20.25 + (tickAnim - 9.166) / 5.0 * (-5.26 - (20.25));
         }
-        else if (tickAnim >= 14 && tickAnim < 18) {
-            xx = -5.26 + (((tickAnim - 14) / 4) * (-6.47-(-5.26)));
-            yy = 0 + (((tickAnim - 14) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 14) / 4) * (0-(0)));
+        else if (tickAnim < 17.5) {
+            xx = -5.26 + (tickAnim - 14.166) / 3.334 * (-6.47 - (-5.26));
         }
-        else if (tickAnim >= 18 && tickAnim < 20) {
-            xx = -6.47 + (((tickAnim - 18) / 2) * (35.5-(-6.47)));
-            yy = 0 + (((tickAnim - 18) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 18) / 2) * (0-(0)));
+        else if (tickAnim < 20.0) {
+            xx = -6.47 + (tickAnim - 17.5) / 2.5 * (35.5 - (-6.47));
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 35.5;
         }
-        this.setRotateAngle(leftLeg4, leftLeg4.rotateAngleX + (float) Math.toRadians(xx), leftLeg4.rotateAngleY + (float) Math.toRadians(yy), leftLeg4.rotateAngleZ + (float) Math.toRadians(zz));
+        this.leftLeg4.rotateAngleX += (float) Math.toRadians(xx);
 
 
         if (tickAnim >= 0 && tickAnim < 2) {
@@ -6484,7 +6386,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
             yy = 0;
             zz = 0;
         }
-        this.setRotateAngle(rightLeg9, rightLeg9.rotateAngleX + (float) Math.toRadians(xx), rightLeg9.rotateAngleY + (float) Math.toRadians(yy), rightLeg9.rotateAngleZ + (float) Math.toRadians(zz));
+        this.setRotateAngle(rightLeg10, rightLeg10.rotateAngleX + (float) Math.toRadians(xx), rightLeg10.rotateAngleY + (float) Math.toRadians(yy), rightLeg10.rotateAngleZ + (float) Math.toRadians(zz));
 
 
 
@@ -6564,52 +6466,35 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
 
 
 
-        if (tickAnim >= 0 && tickAnim < 5) {
-            xx = 27.5 + (((tickAnim - 0) / 5) * (-13.97-(27.5)));
-            yy = 0 + (((tickAnim - 0) / 5) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 5) * (0-(0)));
+        // Preserve sub-tick spacing between adjacent foot keyframes.
+        if (tickAnim < 5.0) {
+            xx = 27.5 + (tickAnim - 0.0) / 5.0 * (-13.97 - (27.5));
         }
-        else if (tickAnim >= 5 && tickAnim < 10) {
-            xx = -13.97 + (((tickAnim - 5) / 5) * (45.5-(-13.97)));
-            yy = 0 + (((tickAnim - 5) / 5) * (0-(0)));
-            zz = 0 + (((tickAnim - 5) / 5) * (0-(0)));
+        else if (tickAnim < 10.0) {
+            xx = -13.97 + (tickAnim - 5.0) / 5.0 * (45.5 - (-13.97));
         }
-        else if (tickAnim >= 10 && tickAnim < 12) {
-            xx = 45.5 + (((tickAnim - 10) / 2) * (57.25-(45.5)));
-            yy = 0 + (((tickAnim - 10) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 10) / 2) * (0-(0)));
+        else if (tickAnim < 11.666) {
+            xx = 45.5 + (tickAnim - 10.0) / 1.666 * (57.25 - (45.5));
         }
-        else if (tickAnim >= 12 && tickAnim < 15) {
-            xx = 57.25 + (((tickAnim - 12) / 3) * (77.02-(57.25)));
-            yy = 0 + (((tickAnim - 12) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 12) / 3) * (0-(0)));
+        else if (tickAnim < 15.0) {
+            xx = 57.25 + (tickAnim - 11.666) / 3.334 * (77.02 - (57.25));
         }
-        else if (tickAnim >= 15 && tickAnim < 16) {
-            xx = 77.02 + (((tickAnim - 15) / 1) * (77.02-(77.02)));
-            yy = 0 + (((tickAnim - 15) / 1) * (0-(0)));
-            zz = 0 + (((tickAnim - 15) / 1) * (0-(0)));
+        else if (tickAnim < 15.834) {
+            xx = 77.02 + (tickAnim - 15.0) / 0.834 * (77.02 - (77.02));
         }
-        else if (tickAnim >= 16 && tickAnim < 18) {
-            xx = 77.02 + (((tickAnim - 16) / 2) * (43.85-(77.02)));
-            yy = 0 + (((tickAnim - 16) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 16) / 2) * (0-(0)));
+        else if (tickAnim < 17.5) {
+            xx = 77.02 + (tickAnim - 15.834) / 1.666 * (43.85 - (77.02));
         }
-        else if (tickAnim >= 18 && tickAnim < 18) {
-            xx = 43.85 + (((tickAnim - 18) / 0) * (51.75-(43.85)));
-            yy = 0 + (((tickAnim - 18) / 0) * (0-(0)));
-            zz = 0 + (((tickAnim - 18) / 0) * (0-(0)));
+        else if (tickAnim < 18.334) {
+            xx = 43.85 + (tickAnim - 17.5) / 0.834 * (51.75 - (43.85));
         }
-        else if (tickAnim >= 18 && tickAnim < 20) {
-            xx = 51.75 + (((tickAnim - 18) / 2) * (27.5-(51.75)));
-            yy = 0 + (((tickAnim - 18) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 18) / 2) * (0-(0)));
+        else if (tickAnim < 20.0) {
+            xx = 51.75 + (tickAnim - 18.334) / 1.666 * (27.5 - (51.75));
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 27.5;
         }
-        this.setRotateAngle(rightLeg12, rightLeg12.rotateAngleX + (float) Math.toRadians(xx), rightLeg12.rotateAngleY + (float) Math.toRadians(yy), rightLeg12.rotateAngleZ + (float) Math.toRadians(zz));
+        this.rightLeg12.rotateAngleX += (float) Math.toRadians(xx);
 
 
         if (tickAnim >= 0 && tickAnim < 5) {

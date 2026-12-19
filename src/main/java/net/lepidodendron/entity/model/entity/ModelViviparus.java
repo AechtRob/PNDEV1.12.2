@@ -86,8 +86,8 @@ public class ModelViviparus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.0F;
-        this.snail.offsetX = -0.1F;
+        this.snail.offsetY = -1.18083F;
+        this.snail.offsetX = -0.21302F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(0);

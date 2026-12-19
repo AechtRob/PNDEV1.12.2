@@ -16,6 +16,7 @@
             "name": "I. hardestii",
             "entity": "lepidodendron:prehistoric_flora_ianthasaurus",
             "rotate": false,
+            "scale": 1.508772,
             "default_rotation": 0
        	},
 		{

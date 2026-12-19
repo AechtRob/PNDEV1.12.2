@@ -16,6 +16,7 @@
             "name": "T. wellnhoferi",
             "entity": "lepidodendron:prehistoric_flora_tapejara",
             "rotate": false,
+            "scale": 1.045161,
             "default_rotation": 0
        	},
 		{

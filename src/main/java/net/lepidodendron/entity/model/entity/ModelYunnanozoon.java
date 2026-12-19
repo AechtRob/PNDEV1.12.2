@@ -101,8 +101,8 @@ public class ModelYunnanozoon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.1F;
-        this.body.offsetX = 0.4F;
+        this.body.offsetY = -0.1625F;
+        this.body.offsetX = 0.40313F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -137,6 +137,7 @@ public class ModelYunnanozoon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 1.25F;
@@ -145,7 +146,7 @@ public class ModelYunnanozoon extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTailH = {this.body5, this.body6, this.body7, this.body8, this.body9};
         AdvancedModelRenderer[] fishTailV = {this.body, this.body2, this.body3, this.body4, this.body5, this.body6, this.body7, this.body8, this.body9};
         float speed = 0.525F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.85F;
         }
 
@@ -161,7 +162,7 @@ public class ModelYunnanozoon extends ModelBasePalaeopedia {
             this.swing(body, speed, 0.22F, true, 0, 0, f2, 1);
             this.walk(body, speed, 0.1F, true, 1, 0, f2, 0.8F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 1.30F;
                 this.bob(body, -speed, 2F, false, f2, 1);

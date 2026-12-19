@@ -16,6 +16,7 @@
 			"name": "I. sagittaria",
 			"entity": "lepidodendron:prehistoric_flora_iowacystis",
 			"rotate": false,
+			"scale": 1.255814,
 			"default_rotation": 0
 		},
 		{

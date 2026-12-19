@@ -677,8 +677,8 @@ public class ModelVallibonavenatrix extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.3F;
-        this.hips.offsetX = .23F;
+        this.hips.offsetY = 0.195F;
+        this.hips.offsetX = 0.24F;
         this.hips.offsetZ = 1.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(-150);
         this.hips.rotateAngleX = (float)Math.toRadians(6);

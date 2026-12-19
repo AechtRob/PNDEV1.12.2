@@ -170,8 +170,8 @@ public class ModelMicrobrachius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.0F;
-        this.Body.offsetX = 0.8F;
+        this.Body.offsetY = -2.15133F;
+        this.Body.offsetX = 0.90593F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -213,6 +213,7 @@ public class ModelMicrobrachius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Body.offsetY = -0.08F;
@@ -223,7 +224,7 @@ public class ModelMicrobrachius extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.6F;
         }
 
@@ -246,7 +247,7 @@ public class ModelMicrobrachius extends ModelBasePalaeopedia {
             this.swing(Body, speed, 0.3F, true, 0, 0, f2, 1);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.bob(Body, -speed, 2F, false, f2, 1);
                 this.Body.offsetY = 0.08F;

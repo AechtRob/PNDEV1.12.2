@@ -31,7 +31,7 @@ public class ItemNoripterusRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_noripterus", ItemNoripterusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemNoripterusRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemNoripterusRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemNoripterusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemNoripterusRaw.block);
 	}
 	@SideOnly(Side.CLIENT)

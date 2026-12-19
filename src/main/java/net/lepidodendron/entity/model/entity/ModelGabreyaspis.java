@@ -210,17 +210,16 @@ public class ModelGabreyaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.gabreyaspis.offsetY = -0.8F;
-        this.gabreyaspis.offsetX = 0.2F;
+        this.gabreyaspis.offsetY = -0.927596F;
+        this.gabreyaspis.offsetX = 0.361536F;
         this.gabreyaspis.offsetZ = 2.0F;
-        this.gabreyaspis.rotateAngleY = (float)Math.toRadians(120);
-        this.gabreyaspis.rotateAngleX = (float)Math.toRadians(1);
-        this.gabreyaspis.rotateAngleZ = (float)Math.toRadians(0);
+        this.gabreyaspis.rotateAngleY = (float) Math.toRadians(180);
+        this.gabreyaspis.rotateAngleX = (float) Math.toRadians(61);
+        this.gabreyaspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.gabreyaspis.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 2.532785F;
         this.gabreyaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(gabreyaspis, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(tail, -0.2F, -0.4F, 0.0F);
         this.setRotateAngle(tail2, 0.3F, -0.3F, 0.0F);
         this.setRotateAngle(tail3, 0.1F, 0.05F, 0.0F);
@@ -242,6 +241,7 @@ public class ModelGabreyaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.gabreyaspis.offsetY = 0.95F;
@@ -252,7 +252,7 @@ public class ModelGabreyaspis extends ModelBasePalaeopedia {
         float speed = 0.422F;
         float taildegree = 0.325F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -276,7 +276,7 @@ public class ModelGabreyaspis extends ModelBasePalaeopedia {
                 this.swing(gabreyaspis, speed, 0.12F, true, 0, 0, f2, 1);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.gabreyaspis.offsetY = 0.95F;
                 this.bob(gabreyaspis, -speed, 2F, false, f2, 1);

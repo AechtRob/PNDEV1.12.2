@@ -350,8 +350,8 @@ public class ModelSaurosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = 0.3F;
-        this.Root.offsetX = 0.0F;
+        this.Root.offsetY = 0.33539F;
+        this.Root.offsetX = -0.02022F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);

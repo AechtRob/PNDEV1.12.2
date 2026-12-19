@@ -2391,8 +2391,8 @@ public class ModelSauropelta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.4F;
-        this.hips.offsetX = 0.03F;
+        this.hips.offsetY = 0.49063F;
+        this.hips.offsetX = 0.08625F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(2);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

@@ -16,6 +16,7 @@
 			"name": "A. vorax",
 			"entity": "lepidodendron:prehistoric_flora_acanthostomatops",
 			"rotate": false,
+			"scale": 1.34375,
 			"default_rotation": 0
 		},
 		{

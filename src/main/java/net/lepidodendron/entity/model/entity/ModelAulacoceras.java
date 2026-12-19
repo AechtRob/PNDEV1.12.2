@@ -197,8 +197,8 @@ public class ModelAulacoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.35F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.3625F;
+        this.body.offsetX = 0.11563F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
@@ -224,6 +224,7 @@ public class ModelAulacoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -243,7 +244,7 @@ public class ModelAulacoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] topLeftT = {this.arm6, this.armb6};
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -278,7 +279,7 @@ public class ModelAulacoceras extends ModelBasePalaeopedia {
         this.chainWaveExtended(topRightT, speed, -0.25F, -2, 0 ,f2, 1F);
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bob(body, bobSpeed, 0.8F, false, f2, 2);
             this.body.offsetZ = this.moveBoxExtended(speed, 0.125F, false, 0, f2, 1);

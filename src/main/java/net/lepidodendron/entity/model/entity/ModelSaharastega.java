@@ -422,8 +422,8 @@ public class ModelSaharastega extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.50331F;
+        this.main.offsetX = 0.0954F;
         this.main.rotateAngleY = (float)Math.toRadians(230);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

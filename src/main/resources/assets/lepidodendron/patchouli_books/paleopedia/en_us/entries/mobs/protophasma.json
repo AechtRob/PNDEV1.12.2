@@ -16,6 +16,8 @@
             "name": "P. dumasii",
             "entity": "lepidodendron:prehistoric_flora_protophasma",
             "rotate": false,
+            "scale": 1.60396,
+            "offset": -0.005845,
             "default_rotation": 0
        	},
 		{

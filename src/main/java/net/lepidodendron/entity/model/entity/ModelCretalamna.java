@@ -480,8 +480,8 @@ public class ModelCretalamna extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = 0.2F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = 0.2221F;
+        this.base.offsetX = 0.21578F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(268);
         this.base.rotateAngleX = (float)Math.toRadians(20);
@@ -659,7 +659,7 @@ public class ModelCretalamna extends ModelBasePalaeopedia {
         EntityPrehistoricFloraCretalamna ee = (EntityPrehistoricFloraCretalamna) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

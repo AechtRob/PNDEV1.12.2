@@ -357,7 +357,7 @@ public class ModelGriphognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.8F;
+        this.body.offsetY = 0.96507F;
         this.body.offsetX = -0.4F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
@@ -421,6 +421,7 @@ public class ModelGriphognathus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetZ = 0.5F;
@@ -431,7 +432,7 @@ public class ModelGriphognathus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body3, this.body4, this.body5};
         float speed = 0.35F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.6F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -446,7 +447,7 @@ public class ModelGriphognathus extends ModelBasePalaeopedia {
             this.swing(pelvicfins1, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.walk(pelvicfins2, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(pelvicfins2, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 1.33F;
                 this.bob(body, speed, 0.07F, false, f2, 1);

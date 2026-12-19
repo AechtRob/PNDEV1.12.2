@@ -650,8 +650,8 @@ public class ModelPhuwiangosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 1.3F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = 0.925F;
+        this.main.offsetX = 0.37188F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

@@ -213,8 +213,8 @@ public class ModelBelantsea extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodyfront.offsetY = -0.3F;
-        this.Bodyfront.offsetX = 0.4F;
+        this.Bodyfront.offsetY = -0.18462F;
+        this.Bodyfront.offsetX = 0.40962F;
         this.Bodyfront.offsetZ = 0.0F;
         this.Bodyfront.rotateAngleY = (float)Math.toRadians(120);
         this.Bodyfront.rotateAngleX = (float)Math.toRadians(1);
@@ -245,6 +245,7 @@ public class ModelBelantsea extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Bodyfront.offsetY = 0.8F;
@@ -255,7 +256,7 @@ public class ModelBelantsea extends ModelBasePalaeopedia {
         float speed = 0.485F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -280,7 +281,7 @@ public class ModelBelantsea extends ModelBasePalaeopedia {
             this.walk(Leftpelvicfin, (float) (speed * 0.65), 0.3F, true, 0, 0, f2, 1);
             this.walk(Rightpelvicfin, (float) (speed * 0.65), 0.3F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bodyfront.offsetY = 1F;
                 this.bob(Bodyfront, -speed, 2F, false, f2, 1);

@@ -37,7 +37,7 @@ public class ItemCascocaudaRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_anurognathid@cascocauda", ItemCascocaudaRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemCascocaudaRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemCascocaudaRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemCascocaudaRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemCascocaudaRaw.block);
 	}
 

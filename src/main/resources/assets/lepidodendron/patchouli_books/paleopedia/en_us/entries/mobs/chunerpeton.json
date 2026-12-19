@@ -16,6 +16,7 @@
 			"name": "C. tianyiensis",
 			"entity": "lepidodendron:prehistoric_flora_chunerpeton",
 			"rotate": false,
+			"scale": 1.087248,
 			"default_rotation": 0
 		},
 		{

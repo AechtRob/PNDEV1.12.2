@@ -377,8 +377,8 @@ public class ModelFutabasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.2F;
-        this.Hips.offsetX = -0.3F;
+        this.Hips.offsetY = -0.3125F;
+        this.Hips.offsetX = -0.26719F;
         this.Hips.offsetZ = 1.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);
@@ -423,7 +423,7 @@ public class ModelFutabasaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraFutabasaurus ee = (EntityPrehistoricFloraFutabasaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

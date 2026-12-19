@@ -207,8 +207,8 @@ public class ModelMacromesodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Macromesodon.offsetY = -0.16148F;
-        this.Macromesodon.offsetX = 0.92388F;
+        this.Macromesodon.offsetY = -0.2971F;
+        this.Macromesodon.offsetX = 0.77695F;
         this.Macromesodon.offsetZ = 2.0F;
         this.Macromesodon.rotateAngleY = (float)Math.toRadians(120);
         this.Macromesodon.rotateAngleX = (float)Math.toRadians(1);
@@ -305,6 +305,7 @@ public class ModelMacromesodon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Macromesodon.offsetY = 0;
@@ -313,7 +314,7 @@ public class ModelMacromesodon extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body3, this.Body4, this.Body5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -327,7 +328,7 @@ public class ModelMacromesodon extends ModelBasePalaeopedia {
 
 
             this.swing(Macromesodon, speed, 0.3F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Macromesodon.rotateAngleZ = (float) Math.toRadians(90);
                 this.Macromesodon.offsetY = 0.65F;
                  this.Macromesodon.offsetZ = -0.65F;

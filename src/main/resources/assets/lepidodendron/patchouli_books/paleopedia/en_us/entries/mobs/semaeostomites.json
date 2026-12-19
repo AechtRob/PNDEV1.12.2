@@ -16,6 +16,7 @@
 			"name": "S. zitteli",
 			"entity": "lepidodendron:prehistoric_flora_semaeostomites",
 			"rotate": false,
+			"scale": 1.372881,
 			"default_rotation": 0
 		},
 		{

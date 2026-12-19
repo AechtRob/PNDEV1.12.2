@@ -337,8 +337,8 @@ public class ModelAttenborosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = -0.1F;
+        this.main.offsetY = -0.37813F;
+        this.main.offsetX = -0.09688F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(20);
         this.main.rotateAngleZ = (float)Math.toRadians(5);
@@ -366,7 +366,7 @@ public class ModelAttenborosaurus extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
         EntityPrehistoricFloraAttenborosaurus ee = (EntityPrehistoricFloraAttenborosaurus) entitylivingbaseIn;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsFast()) {
                 animSwimmingFast(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }

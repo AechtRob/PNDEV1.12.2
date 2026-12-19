@@ -16,6 +16,7 @@
 			"name": "P. windermerensis",
 			"entity": "lepidodendron:prehistoric_flora_pseudodiscophyllum",
 			"rotate": false,
+			"scale": 1.542857,
 			"default_rotation": 0
 		},
 		{

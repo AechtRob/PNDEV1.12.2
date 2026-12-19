@@ -305,8 +305,8 @@ public class ModelEntelognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.8F;
-        this.Root.offsetX = -0.4F;
+        this.Root.offsetY = -1.75052F;
+        this.Root.offsetX = -0.62135F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(1);
@@ -364,6 +364,7 @@ public class ModelEntelognathus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.headshield.offsetZ = -0.4F;
@@ -376,7 +377,7 @@ public class ModelEntelognathus extends ModelBasePalaeopedia {
         float taildegree = 0.25F;
         float inwater = 1F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
             inwater = 0.65F;
         }
@@ -429,7 +430,7 @@ public class ModelEntelognathus extends ModelBasePalaeopedia {
             this.flap(pectralfinright, (float) (speed * 0.45 * (bottomModifier * 2.5F)), -0.15F * inwater, true, 0.1F, -0.1F, f2, 1 * inwater);
             this.swing(pectralfinright, (float) (speed * 0.45 * (bottomModifier * 2.5F)), -0.1F * inwater, true, 0, 0, f2, 1 * inwater);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Root.offsetY = -0.02F;
                 this.chainWave(fishTail, speed, 0.05F, -1, f2, 1);

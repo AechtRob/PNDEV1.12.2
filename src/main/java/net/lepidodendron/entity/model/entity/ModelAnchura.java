@@ -76,8 +76,8 @@ public class ModelAnchura extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.foot.offsetY = -1.2F;
-        this.foot.offsetX = -0.238F;
+        this.foot.offsetY = -1.5125F;
+        this.foot.offsetX = -0.56612F;
         this.foot.rotateAngleY = (float)Math.toRadians(200);
         this.foot.rotateAngleX = (float)Math.toRadians(8);
         this.foot.rotateAngleZ = (float)Math.toRadians(-8);

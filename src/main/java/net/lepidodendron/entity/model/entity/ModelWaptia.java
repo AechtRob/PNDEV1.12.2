@@ -357,7 +357,7 @@ public class ModelWaptia extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.base.offsetY = -1.4F;
-        this.base.offsetX = 0.6F;
+        this.base.offsetX = 0.73393F;
         this.base.rotateAngleY = (float)Math.toRadians(200);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -393,7 +393,7 @@ public class ModelWaptia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3, this.body4};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

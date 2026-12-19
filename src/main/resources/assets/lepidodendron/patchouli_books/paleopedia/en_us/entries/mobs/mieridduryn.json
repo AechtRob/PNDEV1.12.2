@@ -16,6 +16,7 @@
             "name": "M. bonniae",
             "entity": "lepidodendron:prehistoric_flora_mieridduryn",
             "rotate": false,
+            "scale": 1.76087,
             "default_rotation": 0
        	},
 		{

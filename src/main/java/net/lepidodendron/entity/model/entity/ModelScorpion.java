@@ -291,8 +291,8 @@ public class ModelScorpion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.8F;
-        this.body.offsetX = -0.2F;
+        this.body.offsetY = -0.85385F;
+        this.body.offsetX = -0.1362F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);

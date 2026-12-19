@@ -16,6 +16,7 @@
             "name": "M. emiliae",
             "entity": "lepidodendron:prehistoric_flora_mesiteia",
             "rotate": false,
+            "scale": 1.246154,
             "default_rotation": 0
        	},
 		{

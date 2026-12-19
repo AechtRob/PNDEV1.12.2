@@ -191,8 +191,8 @@ public class ModelLethiscus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.5F;
-        this.root.offsetX = 1.85F;
+        this.root.offsetY = -1.53289F;
+        this.root.offsetX = 1.96513F;
         this.root.rotateAngleY = (float)Math.toRadians(245);
         this.root.rotateAngleX = (float)Math.toRadians(28);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);

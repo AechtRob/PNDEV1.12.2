@@ -16,6 +16,7 @@
 			"name": "K. gondwanicus",
 			"entity": "lepidodendron:prehistoric_flora_kururubatrachus",
 			"rotate": false,
+			"scale": 1.365079,
 			"default_rotation": 0
 		},
 		{

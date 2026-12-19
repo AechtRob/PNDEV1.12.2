@@ -309,8 +309,8 @@ public class ModelDakosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.1F;
-        this.Body.offsetX = 0.4F;
+        this.Body.offsetY = -0.08798F;
+        this.Body.offsetX = 0.36995F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -488,7 +488,7 @@ public class ModelDakosaurus extends ModelBasePalaeopedia {
         //AdvancedModelRenderer[] BL = {this.Rightthigh, this.Rightshin, this.Righthindfoot};
         //AdvancedModelRenderer[] BR = {this.Leftthigh, this.Leftshin, this.Lefthindfoot};
 
-        if (!Dako.isReallyInWater()) { //will never happen as it should not be on land
+        if (isBeached(Dako)) { //will never happen as it should not be on land
             //this.leftarm.rotateAngleZ = (float) Math.toRadians(15.6125);
             //this.rightarm3.rotateAngleZ = (float) Math.toRadians(-18.662);
 
@@ -504,7 +504,7 @@ public class ModelDakosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraDakosaurus ee = (EntityPrehistoricFloraDakosaurus) entitylivingbaseIn;
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);

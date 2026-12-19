@@ -218,8 +218,8 @@ public class ModelPharyngolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -0.58125F;
+        this.body.offsetX = 0.25938F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -249,6 +249,7 @@ public class ModelPharyngolepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 1.1F;
@@ -259,7 +260,7 @@ public class ModelPharyngolepis extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -281,7 +282,7 @@ public class ModelPharyngolepis extends ModelBasePalaeopedia {
             this.chainSwing(fishTail, speed, taildegree, -2, f2, 1);
             this.swing(body, speed, 0.3F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 0.98F;
                 this.bob(body, -speed, 2F, false, f2, 1);

@@ -61,16 +61,15 @@ public class ModelEoandromeda extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.4F;
-        this.main.offsetX = -0.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(200);
-        this.main.rotateAngleX = (float)Math.toRadians(25);
-        this.main.rotateAngleZ = (float)Math.toRadians(-8);
+        this.main.offsetY = -1.585479F;
+        this.main.offsetX = -0.038723F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 8.33F;
+        float scaler = 8.891618F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, -0.5F, 0.5F, 0.0F);
         this.setRotateAngle(bone, 0.5F, 0.0F, 0.0F);
         this.setRotateAngle(bone2, 0.0F, 0.0F, -0.5F);
         this.setRotateAngle(bone3, -0.5F, 0.0F, 0.0F);
@@ -102,7 +101,7 @@ public class ModelEoandromeda extends ModelBasePalaeopedia {
         main.offsetY = 0.2F;
 
         float speed = 0.1F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !isBeached(e)) {
             this.main.scaleChildren = true;
             this.main.setScale(1.0F, 1.0F, 1.0F);
             this.swing(main, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);

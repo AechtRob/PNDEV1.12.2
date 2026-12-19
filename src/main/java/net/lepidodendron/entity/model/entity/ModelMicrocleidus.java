@@ -345,8 +345,8 @@ public class ModelMicrocleidus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.8F;
-        this.Hips.offsetX = -0.2F;
+        this.Hips.offsetY = -0.73125F;
+        this.Hips.offsetX = -0.18125F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);
@@ -474,7 +474,7 @@ public class ModelMicrocleidus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraMicrocleidus ee = (EntityPrehistoricFloraMicrocleidus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

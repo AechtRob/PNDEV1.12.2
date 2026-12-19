@@ -16,7 +16,9 @@
 			"name": "A. fimbriunguis",
 			"entity": "lepidodendron:prehistoric_flora_attercopus",
 			"rotate": false,
-			"default_rotation": 0
+			"offset": 0.05,
+			"scale": 1.396552,
+			"default_rotation": -14
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_attercopus",

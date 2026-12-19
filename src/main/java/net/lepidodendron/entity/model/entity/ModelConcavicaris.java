@@ -260,7 +260,7 @@ public class ModelConcavicaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.8F;
+        this.body.offsetY = -2.08274F;
         this.body.offsetX = 0.4F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
@@ -294,7 +294,7 @@ public class ModelConcavicaris extends ModelBasePalaeopedia {
 
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

@@ -576,8 +576,8 @@ public class ModelPtychodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = 0.03378F;
-        this.head.offsetX = 0.23109F;
+        this.head.offsetY = 0.04378F;
+        this.head.offsetX = 0.16109F;
         this.head.rotateAngleY = (float)Math.toRadians(250);
         this.head.rotateAngleX = (float)Math.toRadians(8);
         this.head.rotateAngleZ = (float)Math.toRadians(-8);
@@ -832,7 +832,7 @@ public class ModelPtychodus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPtychodus ee = (EntityPrehistoricFloraPtychodus) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

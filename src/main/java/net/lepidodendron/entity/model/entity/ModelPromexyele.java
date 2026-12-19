@@ -333,8 +333,8 @@ public class ModelPromexyele extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Promexyele.offsetY = 0.0F;
-        this.Promexyele.offsetX = 0.4F;
+        this.Promexyele.offsetY = -0.29385F;
+        this.Promexyele.offsetX = 0.4226F;
         this.Promexyele.offsetZ = 2.0F;
         this.Promexyele.rotateAngleY = (float)Math.toRadians(120);
         this.Promexyele.rotateAngleX = (float)Math.toRadians(0);
@@ -369,6 +369,7 @@ public class ModelPromexyele extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Promexyele.offsetY = 1.1F;
@@ -377,12 +378,12 @@ public class ModelPromexyele extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finRight = {this.PectoralR};
         AdvancedModelRenderer[] fishTail = {this.Body3, this.Body4, this.Body5};
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.6F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
 
-            if (f3 != 0 || !(e.isInWater())) {
+            if (f3 != 0 || !(!beached)) {
                 this.chainWave(fishTail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, 0.5F, -3, f2, 1);
                 this.swing(Promexyele, speed, 0.3F, true, 0, 0, f2, 1);
@@ -406,7 +407,7 @@ public class ModelPromexyele extends ModelBasePalaeopedia {
             this.swing(AnalR, (float) (speed * 0.75), -0.2F, true, 3, 0, f2, 1);
             this.flap(AnalR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Promexyele.rotateAngleZ = (float) Math.toRadians(90);
                 this.Promexyele.offsetY = -0.7F;
                 this.Promexyele.offsetX = -0.7F;

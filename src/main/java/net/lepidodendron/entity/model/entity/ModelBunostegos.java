@@ -428,8 +428,8 @@ public class ModelBunostegos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bunostegos.offsetY = 0.0F;
-        this.bunostegos.offsetX = 0.05F;
+        this.bunostegos.offsetY = -0.06663F;
+        this.bunostegos.offsetX = 0.02545F;
         this.bunostegos.offsetZ = 2.0F;
         this.bunostegos.rotateAngleY = (float)Math.toRadians(120);
         this.bunostegos.rotateAngleX = (float)Math.toRadians(1);

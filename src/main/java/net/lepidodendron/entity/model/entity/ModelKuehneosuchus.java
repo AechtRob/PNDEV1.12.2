@@ -454,7 +454,7 @@ public class ModelKuehneosuchus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.root.offsetY = -1.79494F;
-        this.root.offsetX = 0.86881F;
+        this.root.offsetX = 0.91643F;
         this.root.rotateAngleY = (float)Math.toRadians(230);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);

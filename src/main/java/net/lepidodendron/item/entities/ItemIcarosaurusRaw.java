@@ -38,7 +38,7 @@ public class ItemIcarosaurusRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_icarosaurus", ItemIcarosaurusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemIcarosaurusRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemIcarosaurusRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemIcarosaurusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemIcarosaurusRaw.block);
 	}
 

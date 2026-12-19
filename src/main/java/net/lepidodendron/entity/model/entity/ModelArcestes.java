@@ -614,8 +614,8 @@ public class ModelArcestes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.0F;
-        this.root.offsetX = -0.338F;
+        this.root.offsetY = -2.28125F;
+        this.root.offsetX = -0.4005F;
         this.root.rotateAngleY = (float)Math.toRadians(40);
         this.root.rotateAngleX = (float)Math.toRadians(-28);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -641,6 +641,7 @@ public class ModelArcestes extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
         //this.Body.offsetY = -0.5F;
@@ -649,7 +650,7 @@ public class ModelArcestes extends ModelBasePalaeopedia {
         EntityPrehistoricFloraArcestes prot = (EntityPrehistoricFloraArcestes) e;
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -657,7 +658,7 @@ public class ModelArcestes extends ModelBasePalaeopedia {
 
 
 
-            if (e.isInWater()) {
+            if (!beached) {
                 float bobSpeed = 0.1F;
                 this.bob(root, bobSpeed, 0.8F, false, f2, 2);
                 this.root.offsetZ = this.moveBoxExtended(speed, 0.35F, false, 1F, f2, 1);
@@ -742,7 +743,7 @@ public class ModelArcestes extends ModelBasePalaeopedia {
             this.setRotateAngle(Tentacle6a, -0.2319F, 0.0859F, -0.0152F);
             this.setRotateAngle(Tentacle6b, -0.336F, 0.0F, 0.0F);
 
-            if (ee.isInWater()) {
+            if (!isBeached(ee)) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getIsMoving());
             }
 

@@ -16,6 +16,7 @@
             "name": "S. hamata",
             "entity": "lepidodendron:prehistoric_flora_stenoprotome",
             "rotate": false,
+            "scale": 1.372881,
             "default_rotation": 0
        	},
 		{

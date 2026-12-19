@@ -286,8 +286,8 @@ public class ModelArcheria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
     //Rotations, positions and sizing:
-        this.hips.offsetY = -0.6F;
-        this.hips.offsetX = 0.09F;
+        this.hips.offsetY = -0.69962F;
+        this.hips.offsetX = 0.09586F;
         this.hips.rotateAngleY = (float)Math.toRadians(232);
         this.hips.rotateAngleX = (float)Math.toRadians(12);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

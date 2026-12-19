@@ -322,8 +322,8 @@ public class ModelCenoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.shell.offsetY = -0.7F;
-        this.shell.offsetX = 0.0F;
+        this.shell.offsetY = -0.73348F;
+        this.shell.offsetX = -0.04464F;
         this.shell.offsetZ = 2.0F;
         this.shell.rotateAngleY = (float)Math.toRadians(120);
         this.shell.rotateAngleX = (float)Math.toRadians(1);
@@ -350,6 +350,7 @@ public class ModelCenoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         float zOffset = 0.35F;
 
@@ -371,7 +372,7 @@ public class ModelCenoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle12 = {this.cirri12, this.cirria12};
 
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.2F;
         }
 
@@ -406,7 +407,7 @@ public class ModelCenoceras extends ModelBasePalaeopedia {
 
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(shell, 0.1F, 2.0F, false, f2, 2);
             this.shell.offsetZ = this.moveBoxExtended(speed, 0.40F, false, 3, f2, 1) + zOffset;
         }

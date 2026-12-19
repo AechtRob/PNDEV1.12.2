@@ -16,6 +16,7 @@
             "name": "P. fukuiensis",
             "entity": "lepidodendron:prehistoric_flora_petropterix",
             "rotate": false,
+            "scale": 1.60396,
             "default_rotation": 0
        	},
 		{

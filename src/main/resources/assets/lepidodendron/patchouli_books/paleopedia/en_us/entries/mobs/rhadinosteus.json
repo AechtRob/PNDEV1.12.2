@@ -16,6 +16,7 @@
             "name": "R. parvus",
             "entity": "lepidodendron:prehistoric_flora_rhadinosteus",
             "rotate": false,
+            "scale": 1.194444,
             "default_rotation": 0
        	},
 		{

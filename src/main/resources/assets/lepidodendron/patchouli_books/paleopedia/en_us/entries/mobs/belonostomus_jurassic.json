@@ -16,7 +16,7 @@
 			"name": "B. kochii",
 			"entity": "lepidodendron:prehistoric_flora_belonostomus_jurassic",
 			"rotate": false,
-			"default_rotation": 0
+			"default_rotation": -4
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_belonostomus_jurassic",

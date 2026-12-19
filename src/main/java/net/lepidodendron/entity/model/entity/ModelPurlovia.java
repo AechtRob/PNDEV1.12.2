@@ -233,8 +233,8 @@ public class ModelPurlovia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.PurloviaBase.offsetY = -0.6F;
-        this.PurloviaBase.offsetX = -0.3F;
+        this.PurloviaBase.offsetY = -0.83437F;
+        this.PurloviaBase.offsetX = -0.21477F;
         this.PurloviaBase.offsetZ = 2.0F;
         this.PurloviaBase.rotateAngleY = (float)Math.toRadians(120);
         this.PurloviaBase.rotateAngleX = (float)Math.toRadians(0);

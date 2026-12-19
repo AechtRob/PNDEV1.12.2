@@ -592,8 +592,8 @@ public class ModelYiQi extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.5F;
-        this.root.offsetX = -0.0F;
+        this.root.offsetY = -1.51689F;
+        this.root.offsetX = 0.15203F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(3);
         this.root.rotateAngleZ = (float)Math.toRadians(-2);

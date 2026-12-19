@@ -213,8 +213,8 @@ public class ModelOsteolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Osteolepis.offsetY = -0.84979F;
-        this.Osteolepis.offsetX = 1.37301F;
+        this.Osteolepis.offsetY = -0.91229F;
+        this.Osteolepis.offsetX = 0.84176F;
         this.Osteolepis.offsetZ = 2.0F;
         this.Osteolepis.rotateAngleY = (float)Math.toRadians(120);
         this.Osteolepis.rotateAngleX = (float)Math.toRadians(1);
@@ -246,6 +246,7 @@ public class ModelOsteolepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Osteolepis.offsetY = 1.1F;
@@ -255,7 +256,7 @@ public class ModelOsteolepis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Body4, this.Bady5};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.55F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -271,7 +272,7 @@ public class ModelOsteolepis extends ModelBasePalaeopedia {
             this.swing(VentralL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.walk(VentralR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(VentralR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Osteolepis.rotateAngleZ = (float) Math.toRadians(90);
                 this.Osteolepis.offsetY = 0.15F;
                 this.bob(Osteolepis, -speed, 5F, false, f2, 1);

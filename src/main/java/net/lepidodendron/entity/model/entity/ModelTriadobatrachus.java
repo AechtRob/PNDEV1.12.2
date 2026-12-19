@@ -372,8 +372,8 @@ public class ModelTriadobatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.4F;
-        this.Hips.offsetX = -0.0F;
+        this.Hips.offsetY = -1.80509F;
+        this.Hips.offsetX = 0.05787F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);
         this.Hips.rotateAngleZ = (float)Math.toRadians(0);

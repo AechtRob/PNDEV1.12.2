@@ -232,8 +232,8 @@ public class ModelAllenypterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Allenypterus.offsetY = -3.0F;
-        this.Allenypterus.offsetX = 0.9F;
+        this.Allenypterus.offsetY = -3.125F;
+        this.Allenypterus.offsetX = 0.85F;
         this.Allenypterus.offsetZ = 2.8F;
         this.Allenypterus.rotateAngleY = (float) Math.toRadians(210);
         this.Allenypterus.rotateAngleX = (float) Math.toRadians(8);
@@ -263,6 +263,7 @@ public class ModelAllenypterus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Allenypterus.offsetY = 1.3F;
@@ -273,7 +274,7 @@ public class ModelAllenypterus extends ModelBasePalaeopedia {
         float speed = 0.485F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -300,7 +301,7 @@ public class ModelAllenypterus extends ModelBasePalaeopedia {
             this.walk(PectoralL, (float) (speed * 0.65), 0.3F, true, 0, 0, f2, 1);
             this.walk(PectoralR, (float) (speed * 0.65), 0.3F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Allenypterus.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Allenypterus.offsetY = 1.3F;
                 this.bob(Allenypterus, -speed, 2F, false, f2, 1);

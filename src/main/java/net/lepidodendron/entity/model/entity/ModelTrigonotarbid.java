@@ -444,7 +444,7 @@ public class ModelTrigonotarbid extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.5F;
+        this.body.offsetY = -2.3125F;
         this.body.offsetX = 0.4F;
         this.body.rotateAngleY = (float)Math.toRadians(-120);
         this.body.rotateAngleX = (float)Math.toRadians(15);

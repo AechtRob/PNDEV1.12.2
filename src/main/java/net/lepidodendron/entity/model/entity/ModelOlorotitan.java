@@ -810,8 +810,8 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.9F;
-        this.hips.offsetX = -0.F;
+        this.hips.offsetY = 0.75F;
+        this.hips.offsetX = 0.05625F;
         this.hips.rotateAngleY = (float)Math.toRadians(235);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

@@ -299,6 +299,18 @@ public class DimensionSpawns {
         if (mobStr.contains("_roachoid_")) {
             return "roach";
         }
+        if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_ammonite_pachydiscus")) {
+            return "pachydiscus";
+        }
+        if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_ellimmichthys")) {
+            return "ellimichthys";
+        }
+        if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_isisfordia")) {
+            return "isifordia";
+        }
+        if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_epoidesuchus")) {
+            return "epiodesuchus";
+        }
         return mobStr.substring(mobStr.indexOf(":") + 1, mobStr.length()).replace("prehistoric_flora_", "");
     }
 
@@ -306,6 +318,18 @@ public class DimensionSpawns {
         mobStr = mobStr.replace("$(l:mobs/", "");
         if (mobStr.indexOf(")") >= 0){
             mobStr = mobStr.substring(0, mobStr.indexOf(")"));
+        }
+        if (mobStr.equals("pachydiscus")) {
+            mobStr = "ammonite_pachydiscus";
+        }
+        if (mobStr.equals("ellimichthys")) {
+            mobStr = "ellimmichthys";
+        }
+        if (mobStr.equals("isifordia")) {
+            mobStr = "isisfordia";
+        }
+        if (mobStr.equals("epiodesuchus")) {
+            mobStr = "epoidesuchus";
         }
         return "paleopedia:textures/items/" + mobStr + "_icon.png";
     }

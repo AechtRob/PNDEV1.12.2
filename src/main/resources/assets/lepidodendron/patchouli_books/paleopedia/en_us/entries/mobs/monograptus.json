@@ -16,6 +16,7 @@
 			"name": "M. spiralis",
 			"entity": "lepidodendron:prehistoric_flora_monograptus",
 			"rotate": false,
+			"scale": 1.35,
 			"default_rotation": 0
 		},
 		{

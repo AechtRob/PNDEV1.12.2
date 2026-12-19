@@ -815,8 +815,8 @@ public class ModelIberospinus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.5F;
-        this.hips.offsetX = 0.3F;
+        this.hips.offsetY = 0.695F;
+        this.hips.offsetX = 0.3525F;
         this.hips.offsetZ = 10.4F;
         this.hips.rotateAngleY = (float)Math.toRadians(-150);
         this.hips.rotateAngleX = (float)Math.toRadians(6);

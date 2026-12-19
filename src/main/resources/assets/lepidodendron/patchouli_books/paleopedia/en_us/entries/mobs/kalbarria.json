@@ -16,6 +16,7 @@
 			"name": "K. brimmellae",
 			"entity": "lepidodendron:prehistoric_flora_kalbarria",
 			"rotate": false,
+			"scale": 1.2,
 			"default_rotation": 0
 		},
 		{

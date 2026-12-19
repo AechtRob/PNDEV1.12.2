@@ -348,7 +348,7 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Besanosaurus.offsetY = -1.51252F;
+        this.Besanosaurus.offsetY = -1.57252F;
         this.Besanosaurus.offsetX = 1.1577F;
         this.Besanosaurus.offsetZ = 5.0F;
         this.Besanosaurus.rotateAngleY = (float)Math.toRadians(120);
@@ -525,6 +525,7 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -541,7 +542,7 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.18F;
         }
 
@@ -549,7 +550,7 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
 
             this.setRotateAngle(ArmL, (float) Math.toRadians(0), (float) Math.toRadians(0), -(float) Math.toRadians(-45));
             this.setRotateAngle(ArmR, (float) Math.toRadians(0), (float) Math.toRadians(0), (float) Math.toRadians(-45));
@@ -581,7 +582,7 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
         this.swing(LegR, (float) (speed * 0.65), 0.2F, false, 1, 0, f2, 0.5F);
         this.walk(LegR, (float) (speed * 0.65), 0.2F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.Besanosaurus.offsetY = 0.15F;
             this.bob(Besanosaurus, -speed * 1.8F, 0.02F, false, f2, 1);

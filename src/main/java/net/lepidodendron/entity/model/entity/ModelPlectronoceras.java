@@ -168,7 +168,7 @@ public class ModelPlectronoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPlectronoceras ee = (EntityPrehistoricFloraPlectronoceras) entitylivingbaseIn;
 
-        if (!ee.isInWater()) {
+        if (isBeached(ee)) {
         }
         else {
             //Swimming pose:

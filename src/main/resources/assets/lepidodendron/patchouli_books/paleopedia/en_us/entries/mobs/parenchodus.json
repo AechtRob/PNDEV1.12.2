@@ -16,6 +16,7 @@
             "name": "P. longipterygius",
             "entity": "lepidodendron:prehistoric_flora_parenchodus",
             "rotate": false,
+            "scale": 1.384615,
             "default_rotation": 0
        	},
 		{

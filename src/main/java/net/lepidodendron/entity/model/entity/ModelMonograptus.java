@@ -154,8 +154,8 @@ public class ModelMonograptus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Floatingpiece.offsetY = 0.7F;
-        this.Floatingpiece.offsetX = 0.1F;
+        this.Floatingpiece.offsetY = 0.6625F;
+        this.Floatingpiece.offsetX = 0.07812F;
         this.Floatingpiece.offsetZ = 2.0F;
         this.Floatingpiece.rotateAngleY = (float)Math.toRadians(120);
         this.Floatingpiece.rotateAngleX = (float)Math.toRadians(1);
@@ -182,6 +182,7 @@ public class ModelMonograptus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -189,7 +190,7 @@ public class ModelMonograptus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraMonograptus ee = (EntityPrehistoricFloraMonograptus) e;
 
         float speed = 0.13F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !beached) {
             this.swing(Floatingpiece, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);
             this.walk(Floatingpiece, speed * 0.3F, 0.4F, true, 0, 0, f2, 0.6F);
             this.flap(Floatingpiece, speed * 0.2F, 0.4F, true, 0, 0, f2, 0.6F);
@@ -200,7 +201,7 @@ public class ModelMonograptus extends ModelBasePalaeopedia {
             this.Floatingpiece.rotateAngleY = (float) Math.toRadians(ee.getRotationDegree());
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.resetToDefaultPose();
             this.Floatingpiece.rotateAngleZ = (float) Math.toRadians(90);
             this.Floatingpiece.offsetY = 1.47F;

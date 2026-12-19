@@ -72,8 +72,8 @@ public class ModelPriscomyzon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -4.4F;
-        this.body.offsetX = 2.8F;
+        this.body.offsetY = -4.91339F;
+        this.body.offsetX = 2.77768F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(310);
         this.body.rotateAngleX = (float)Math.toRadians(-80);
@@ -122,6 +122,7 @@ public class ModelPriscomyzon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 0F;
@@ -129,7 +130,7 @@ public class ModelPriscomyzon extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         EntityPrehistoricFloraAquaticSticker EntitySticker = (EntityPrehistoricFloraAquaticSticker) e;
@@ -143,7 +144,7 @@ public class ModelPriscomyzon extends ModelBasePalaeopedia {
             }
 
 
-             if (!e.isInWater()) {
+             if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = -0.1F;
                 this.bob(body, -speed, 5F, false, f2, 1);

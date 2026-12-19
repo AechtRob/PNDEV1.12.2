@@ -266,8 +266,8 @@ public class ModelAntineosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Antineosteus.offsetY = -0.11849F;
-        this.Antineosteus.offsetX = 0.54378F;
+        this.Antineosteus.offsetY = -0.13314F;
+        this.Antineosteus.offsetX = 0.46566F;
         this.Antineosteus.rotateAngleY = (float)Math.toRadians(120);
         this.Antineosteus.rotateAngleX = (float)Math.toRadians(25);
         this.Antineosteus.rotateAngleZ = (float)Math.toRadians(-10);
@@ -305,6 +305,7 @@ public class ModelAntineosteus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Antineosteus.offsetZ = -0.4F;
@@ -317,7 +318,7 @@ public class ModelAntineosteus extends ModelBasePalaeopedia {
         float taildegree = 0.25F;
         float inwater = 1F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
             inwater = 0.65F;
         }
@@ -356,7 +357,7 @@ public class ModelAntineosteus extends ModelBasePalaeopedia {
             this.flap(AnalfinR, (float) (speed * 0.65 * (bottomModifier * 2.5F)), -0.15F * inwater, true, 0.1F, -0.1F, f2, 1 * inwater);
             this.swing(AnalfinR, (float) (speed * 0.65 * (bottomModifier * 2.5F)), -0.1F * inwater, true, 0, 0, f2, 1 * inwater);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Antineosteus.offsetY = 0.2F;
                 this.bob(Antineosteus, -speed, 1F, false, f2, 1);

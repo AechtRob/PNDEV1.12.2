@@ -360,7 +360,7 @@ public class ModelHupehsuchus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraHupehsuchus ee = (EntityPrehistoricFloraHupehsuchus) entitylivingbaseIn;
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

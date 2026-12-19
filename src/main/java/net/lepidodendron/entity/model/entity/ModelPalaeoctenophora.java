@@ -550,8 +550,8 @@ public class ModelPalaeoctenophora extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.1F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.1625F;
+        this.main.offsetX = 0.24286F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -631,7 +631,7 @@ public class ModelPalaeoctenophora extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);        this.resetToDefaultPose();
         EntityPrehistoricFloraPalaeoctenophora ee = (EntityPrehistoricFloraPalaeoctenophora) entitylivingbaseIn;
         this.main.scaleChildren = true;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 

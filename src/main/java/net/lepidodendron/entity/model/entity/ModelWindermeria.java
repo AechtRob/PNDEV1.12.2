@@ -31,13 +31,13 @@ public class ModelWindermeria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.71896F;
-        this.main.offsetX = -0.04442F;
-        this.main.rotateAngleY = (float)Math.toRadians(245.0);
-        this.main.rotateAngleX = (float)Math.toRadians(25);
-        this.main.rotateAngleZ = (float)Math.toRadians(-8);
+        this.main.offsetY = -1.826643F;
+        this.main.offsetX = 0.067184F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(61);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 5.6148F;
+        float scaler = 6.662578F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

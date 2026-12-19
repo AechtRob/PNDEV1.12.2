@@ -16,6 +16,7 @@
             "name": "I. cozarti",
             "entity": "lepidodendron:prehistoric_flora_illinichthys",
             "rotate": false,
+            "scale": 1.131579,
             "default_rotation": 0
        	},
 		{

@@ -323,8 +323,8 @@ public class ModelHallucigenia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -3.8F;
-        this.body.offsetX = 0.8F;
+        this.body.offsetY = -3.425F;
+        this.body.offsetX = 1.2375F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);

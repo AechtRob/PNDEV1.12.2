@@ -273,8 +273,8 @@ public class ModelCanadaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.4F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -1.7125F;
+        this.body.offsetX = 0.06094F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -301,13 +301,14 @@ public class ModelCanadaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.15F;
 
         AdvancedModelRenderer[] TailF = {this.body2,this.body3,this.body4};
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -342,7 +343,7 @@ public class ModelCanadaspis extends ModelBasePalaeopedia {
             this.chainWave(TailF, 0.25F, 0.015F, -1.5, f2, 0.8F);
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
         } else {
             if (f3 == 0.0F) {

@@ -16,6 +16,8 @@
             "name": "P. novokshonovi",
             "entity": "lepidodendron:prehistoric_flora_permarachne",
             "rotate": false,
+            "offset": 0.0375,
+            "scale": 1.072848,
             "default_rotation": 0
        	},
 		{

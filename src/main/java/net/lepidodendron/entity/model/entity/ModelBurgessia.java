@@ -182,16 +182,15 @@ public class ModelBurgessia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Burgessia.offsetY = -2.0F;
-        this.Burgessia.offsetX = 0.0F;
-        this.Burgessia.rotateAngleY = (float)Math.toRadians(200);
-        this.Burgessia.rotateAngleX = (float)Math.toRadians(8);
-        this.Burgessia.rotateAngleZ = (float)Math.toRadians(-8);
+        this.Burgessia.offsetY = -3.141161F;
+        this.Burgessia.offsetX = 0.166231F;
+        this.Burgessia.rotateAngleY = (float) Math.toRadians(180);
+        this.Burgessia.rotateAngleX = (float) Math.toRadians(61);
+        this.Burgessia.rotateAngleZ = (float) Math.toRadians(-52);
         this.Burgessia.scaleChildren = true;
-        float scaler = 6.2F;
+        float scaler = 5.095809F;
         this.Burgessia.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Burgessia, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(tail, 0.2F, 0.3F, 0.0F);
         this.setRotateAngle(leftAntenna, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(rightAntenna, 0.0F, 0.2F, 0.0F);

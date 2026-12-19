@@ -347,8 +347,8 @@ public class ModelRaptoblatta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.thorax.offsetY = -1.4F;
-        this.thorax.offsetX = 0.0F;
+        this.thorax.offsetY = -2.98088F;
+        this.thorax.offsetX = -0.56985F;
         this.thorax.offsetZ = 2.0F;
         this.thorax.rotateAngleY = (float)Math.toRadians(120);
         this.thorax.rotateAngleX = (float)Math.toRadians(0);

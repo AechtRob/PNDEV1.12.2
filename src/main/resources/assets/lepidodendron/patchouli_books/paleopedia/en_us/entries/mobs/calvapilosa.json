@@ -16,6 +16,7 @@
 			"name": "C. kroegeri",
 			"entity": "lepidodendron:prehistoric_flora_calvapilosa",
 			"rotate": false,
+			"scale": 1.246377,
 			"default_rotation": 0
 		},
 		{

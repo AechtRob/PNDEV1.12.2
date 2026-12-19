@@ -414,8 +414,8 @@ public class ModelHadranax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.8F;
-        this.head.offsetX = 0.0F;
+        this.head.offsetY = -1.70625F;
+        this.head.offsetX = -0.04688F;
         this.head.rotateAngleY = (float)Math.toRadians(200);
         this.head.rotateAngleX = (float)Math.toRadians(8);
         this.head.rotateAngleZ = (float)Math.toRadians(-8);

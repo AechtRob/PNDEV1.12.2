@@ -16,6 +16,7 @@
 			"name": "E. bilobus",
 			"entity": "lepidodendron:prehistoric_flora_erettopterus",
 			"rotate": false,
+			"scale": 1.102041,
 			"default_rotation": 0
 		},
 		{

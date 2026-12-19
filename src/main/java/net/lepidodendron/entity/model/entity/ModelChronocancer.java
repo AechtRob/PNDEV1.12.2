@@ -237,14 +237,14 @@ public class ModelChronocancer extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.16823F;
-        this.body.offsetX = 0.29107F;
+        this.body.offsetY = -1.792201F;
+        this.body.offsetX = 0.059416F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(220);
-        this.body.rotateAngleX = (float)Math.toRadians(20);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-18);
         this.body.scaleChildren = true;
-        float scaler = 6.8F;
+        float scaler = 5.938665F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
        
@@ -269,7 +269,7 @@ public class ModelChronocancer extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraChronocancer ee = (EntityPrehistoricFloraChronocancer) entitylivingbaseIn;
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }
@@ -501,7 +501,7 @@ public class ModelChronocancer extends ModelBasePalaeopedia {
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         EntityPrehistoricFloraChronocancer ee = (EntityPrehistoricFloraChronocancer) e;
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 //Do the BB animation
             }

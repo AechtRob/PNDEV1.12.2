@@ -446,8 +446,8 @@ public class ModelDicynodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.8F;
-        this.hip.offsetX = -0.5F;
+        this.hip.offsetY = -0.82976F;
+        this.hip.offsetX = -0.37351F;
         this.hip.rotateAngleY = (float)Math.toRadians(130);
         this.hip.rotateAngleX = (float)Math.toRadians(0);
         this.hip.rotateAngleZ = (float)Math.toRadians(0);

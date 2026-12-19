@@ -445,8 +445,8 @@ public class ModelSynophalos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.13279F;
-        this.body.offsetX = 0.57682F;
+        this.body.offsetY = -0.25466F;
+        this.body.offsetX = 0.28307F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -538,7 +538,7 @@ public class ModelSynophalos extends ModelBasePalaeopedia {
             break;
         }
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.bob(body, 1.2F, 2F, false, f2, 1);
         }
 

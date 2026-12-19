@@ -239,8 +239,8 @@ public class ModelTristychius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.4F;
-        this.base.offsetX = 0.1F;
+        this.base.offsetY = -1.375F;
+        this.base.offsetX = 0.275F;
         this.base.rotateAngleY = (float)Math.toRadians(225);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -290,7 +290,7 @@ public class ModelTristychius extends ModelBasePalaeopedia {
             }
 
 
-            if (!e.isInWater()) {//on land
+            if (isBeached(e)) {//on land
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.Root.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -305,7 +305,7 @@ public class ModelTristychius extends ModelBasePalaeopedia {
         EntityPrehistoricFloraTristychius ee = (EntityPrehistoricFloraTristychius) entitylivingbaseIn;
         //Swimming pose:
 
-        if ((ee.isReallyInWater())) {
+        if ((!isBeached(ee))) {
             //Walk pose:
             if(ee.isAtBottom()) {
                 if(ee.getIsMoving()) {

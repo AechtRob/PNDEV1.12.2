@@ -16,6 +16,7 @@
             "name": "H. gentryii",
             "entity": "lepidodendron:prehistoric_flora_harpactognathus",
             "rotate": false,
+            "scale": 1.125,
             "default_rotation": 0
        	},
 		{

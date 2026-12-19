@@ -649,8 +649,8 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.6F;
-        this.root.offsetX = 0.F;
+        this.root.offsetY = 0.48187F;
+        this.root.offsetX = 0.32063F;
         this.root.rotateAngleY = (float)Math.toRadians(215);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

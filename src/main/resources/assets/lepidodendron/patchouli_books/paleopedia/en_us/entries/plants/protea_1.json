@@ -17,6 +17,7 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
+          ["     ", "     ", "     ", "     ", "     ", "     ", "     ", "     "],
           [
             "  B  ",
             "     ",
@@ -96,7 +97,8 @@
             "   A ",
             "   A ",
             "     "
-          ]
+          ],
+          ["     ", "     ", "     ", "     ", "     ", "     ", "     ", "     "]
         ],
         "mapping": {
           "0": "lepidodendron:protea_leaves_1[check_decay=false,decayable=false]",

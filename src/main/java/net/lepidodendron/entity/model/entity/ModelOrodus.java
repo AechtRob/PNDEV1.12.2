@@ -332,8 +332,8 @@ public class ModelOrodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Orodus.offsetY = 0.2F;
-        this.Orodus.offsetX = 0.8F;
+        this.Orodus.offsetY = 0.325F;
+        this.Orodus.offsetX = 0.79342F;
         this.Orodus.offsetZ = 2.0F;
         this.Orodus.rotateAngleY = (float)Math.toRadians(120);
         this.Orodus.rotateAngleX = (float)Math.toRadians(1);
@@ -388,6 +388,7 @@ public class ModelOrodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -404,7 +405,7 @@ public class ModelOrodus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -412,7 +413,7 @@ public class ModelOrodus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.2F * still, -0.85, f2, 0.6F * still);
             this.swing(Orodus, speed*0.85F, 0.2F, true, 0, 0, f2, 0.8F);
@@ -430,7 +431,7 @@ public class ModelOrodus extends ModelBasePalaeopedia {
         this.flap(AnalR, (float) (speed * 0.65), -0.2F, false, 1.8F, 0, f2, 0.5F);
         this.swing(AnalR, (float) (speed * 0.65), -0.1F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Orodus.rotateAngleZ = (float) Math.toRadians(90);
             this.Orodus.offsetY = 1.1F - 0.75F;
             this.bob(Orodus, -speed * 1.8F, 2.5F, false, f2, 1);

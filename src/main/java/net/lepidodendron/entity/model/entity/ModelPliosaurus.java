@@ -517,7 +517,7 @@ public class ModelPliosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        if (entity.isInWater()) {
+        if (!isBeached(entity)) {
             this.Hips.offsetY = this.Hips.offsetY + 0.7F;
         }
         this.Hips.render(f5);
@@ -527,8 +527,8 @@ public class ModelPliosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = 0.0F;
-        this.Hips.offsetX = -0.4F;
+        this.Hips.offsetY = -0.17719F;
+        this.Hips.offsetX = -0.38313F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);
@@ -590,7 +590,7 @@ public class ModelPliosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPliosaurus ee = (EntityPrehistoricFloraPliosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

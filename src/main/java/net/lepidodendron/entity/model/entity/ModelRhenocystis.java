@@ -98,8 +98,8 @@ public class ModelRhenocystis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.6F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -1.85298F;
+        this.body.offsetX = 0.24464F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

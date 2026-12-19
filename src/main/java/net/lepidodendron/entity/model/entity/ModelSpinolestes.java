@@ -405,8 +405,8 @@ public class ModelSpinolestes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -2.6F;
-        this.hips.offsetX = 0.4F;
+        this.hips.offsetY = -3.43333F;
+        this.hips.offsetX = 0.31667F;
         this.hips.offsetZ = 3.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(1);

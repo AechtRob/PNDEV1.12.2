@@ -247,8 +247,8 @@ public class ModelHenodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.henodus.offsetY = -0.9F;
-        this.henodus.offsetX = 0.1F;
+        this.henodus.offsetY = -1.04583F;
+        this.henodus.offsetX = 0.09306F;
         this.henodus.offsetZ = 2.0F;
         this.henodus.rotateAngleY = (float)Math.toRadians(120);
         this.henodus.rotateAngleX = (float)Math.toRadians(1);

@@ -492,8 +492,8 @@ public class ModelCarnufex extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Main.offsetY = 0.00F;
-        this.Main.offsetX = 0.0F;
+        this.Main.offsetY = -0.08929F;
+        this.Main.offsetX = 0.03348F;
         this.Main.rotateAngleY = (float)Math.toRadians(310);
         this.Main.rotateAngleX = (float)Math.toRadians(0);
         this.Main.rotateAngleZ = (float)Math.toRadians(0);

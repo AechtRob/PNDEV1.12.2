@@ -385,8 +385,8 @@ public class ModelTropaeum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = 0.1F;
-        this.Root.offsetX = -0.038F;
+        this.Root.offsetY = 0.05833F;
+        this.Root.offsetX = -0.06925F;
         this.Root.rotateAngleY = (float)Math.toRadians(40);
         this.Root.rotateAngleX = (float)Math.toRadians(-28);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -517,7 +517,7 @@ public class ModelTropaeum extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraTropaeum ee = (EntityPrehistoricFloraTropaeum) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0.7F;
             this.Root.offsetZ = 0.5F;

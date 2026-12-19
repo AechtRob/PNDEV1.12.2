@@ -87,8 +87,8 @@ public class ModelMacromyzon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.sucker.offsetY = -0.9F;
-        this.sucker.offsetX = -0.6F;
+        this.sucker.offsetY = -1.8375F;
+        this.sucker.offsetX = -0.96458F;
         this.sucker.offsetZ = 2.0F;
         this.sucker.rotateAngleY = (float)Math.toRadians(230);
         this.sucker.rotateAngleX = (float)Math.toRadians(20);
@@ -127,7 +127,7 @@ public class ModelMacromyzon extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraMacromyzon ee = (EntityPrehistoricFloraMacromyzon) entitylivingbaseIn;
 
-        if (ee.isInWater()) {//swimming
+        if (!isBeached(ee)) {//swimming
             if (ee.getIsMoving()) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }

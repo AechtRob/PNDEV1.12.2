@@ -16,6 +16,7 @@
             "name": "R. boliviana",
             "entity": "lepidodendron:prehistoric_flora_ramirosuarezia",
             "rotate": false,
+            "scale": 1.132867,
             "default_rotation": 0
        	},
 		{

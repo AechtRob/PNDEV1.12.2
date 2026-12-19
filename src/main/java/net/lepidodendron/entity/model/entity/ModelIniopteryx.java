@@ -227,8 +227,8 @@ public class ModelIniopteryx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodyfront.offsetY = -0.8F;
-        this.Bodyfront.offsetX = 0.2F;
+        this.Bodyfront.offsetY = -0.90938F;
+        this.Bodyfront.offsetX = 0.2625F;
         this.Bodyfront.offsetZ = 2.0F;
         this.Bodyfront.rotateAngleY = (float)Math.toRadians(120);
         this.Bodyfront.rotateAngleX = (float)Math.toRadians(1);
@@ -264,6 +264,7 @@ public class ModelIniopteryx extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Bodyfront.offsetY = 0.5F;
@@ -272,12 +273,12 @@ public class ModelIniopteryx extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finRight = {this.Rightpectoralfinbase, this.Rightpectoralfin};
         AdvancedModelRenderer[] fishTail = {this.Bodymiddle, this.Bodyend, this.Tailstart, this.Tailend};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
 
-            if (f3 != 0 || !(e.isInWater())) {
+            if (f3 != 0 || !(!beached)) {
                 this.chainWave(fishTail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, 0.5F, -3, f2, 1);
                 this.swing(Bodyfront, speed, 0.3F, true, 0, 0, f2, 1);
@@ -301,7 +302,7 @@ public class ModelIniopteryx extends ModelBasePalaeopedia {
             this.swing(Rightpelvicfin, (float) (speed * 0.75), -0.2F, true, 3, 0, f2, 1);
             this.flap(Rightpelvicfin, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bodyfront.offsetY = 1.25F;
                 this.bob(Bodyfront, -speed, 5F, false, f2, 1);

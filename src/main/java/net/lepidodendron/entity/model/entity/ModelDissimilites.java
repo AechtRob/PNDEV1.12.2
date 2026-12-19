@@ -834,8 +834,8 @@ public class ModelDissimilites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.2F;
-        this.Root.offsetX = 0.2F;
+        this.Root.offsetY = -1.81198F;
+        this.Root.offsetX = 0.33021F;
         this.Root.rotateAngleY = (float)Math.toRadians(260);
         this.Root.rotateAngleX = (float)Math.toRadians(-18);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -930,7 +930,7 @@ public class ModelDissimilites extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraDissimilites ee = (EntityPrehistoricFloraDissimilites) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0f;
         }

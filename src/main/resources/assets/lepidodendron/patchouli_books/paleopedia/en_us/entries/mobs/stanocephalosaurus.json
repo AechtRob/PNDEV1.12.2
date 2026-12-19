@@ -16,6 +16,7 @@
 			"name": "S. birdi",
 			"entity": "lepidodendron:prehistoric_flora_stanocephalosaurus",
 			"rotate": false,
+			"offset": -0.009375,
 			"default_rotation": 0
 		},
 		{

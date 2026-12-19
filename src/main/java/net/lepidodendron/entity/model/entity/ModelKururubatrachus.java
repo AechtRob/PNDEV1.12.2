@@ -304,8 +304,8 @@ public class ModelKururubatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.8F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetY = -2.61597F;
+        this.hips.offsetX = 0.21736F;
         this.hips.rotateAngleY = (float)Math.toRadians(200);
         this.hips.rotateAngleX = (float)Math.toRadians(48);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

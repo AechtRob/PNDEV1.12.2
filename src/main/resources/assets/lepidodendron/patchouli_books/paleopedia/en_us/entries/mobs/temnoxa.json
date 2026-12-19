@@ -16,6 +16,7 @@
 			"name": "T. molluscula",
 			"entity": "lepidodendron:prehistoric_flora_temnoxa",
 			"rotate": false,
+			"scale": 1.557692,
 			"default_rotation": 0
 		},
 		{

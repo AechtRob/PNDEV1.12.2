@@ -326,8 +326,8 @@ public class ModelCaviramus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.2F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetY = -1.15192F;
+        this.hips.offsetX = 0.34423F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(120);
         this.hips.rotateAngleX = (float)Math.toRadians(1);

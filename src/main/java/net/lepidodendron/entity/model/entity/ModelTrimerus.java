@@ -546,13 +546,13 @@ public class ModelTrimerus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Trimerus.offsetY = -0.35F;
-        this.Trimerus.offsetX = 0.07F;
-        this.Trimerus.rotateAngleX = (float)Math.toRadians(45);
-        this.Trimerus.rotateAngleY = (float)Math.toRadians(220);
-        this.Trimerus.rotateAngleZ = (float)Math.toRadians(-20);
+        this.Trimerus.offsetY = -0.326491F;
+        this.Trimerus.offsetX = -0.060987F;
+        this.Trimerus.rotateAngleX = (float) Math.toRadians(73);
+        this.Trimerus.rotateAngleY = (float) Math.toRadians(180);
+        this.Trimerus.rotateAngleZ = (float) Math.toRadians(-32);
         this.Trimerus.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.681327F;
         this.Trimerus.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -583,7 +583,7 @@ public class ModelTrimerus extends ModelBasePalaeopedia {
         this.swing(leftAntenna, 0.5F, -0.2F, false, 0, -0.1F, f2, 0.8F);
         this.swing(rightAntenna, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 this.flap(leftLeg1, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);
                 this.flap(rightLeg1, 0.5F, 0.5F, false, 0, 0.5F, f2, 0.3F);

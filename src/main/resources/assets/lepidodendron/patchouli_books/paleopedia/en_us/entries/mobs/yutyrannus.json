@@ -16,6 +16,7 @@
             "name": "Y. huali",
             "entity": "lepidodendron:prehistoric_flora_yutyrannus",
             "rotate": false,
+            "scale": 1.045161,
             "default_rotation": 0
        	},
 		{

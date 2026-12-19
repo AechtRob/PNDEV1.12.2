@@ -16,6 +16,8 @@
 			"name": "G. willsi",
 			"entity": "lepidodendron:prehistoric_flora_scorpion_gigantoscorpio",
 			"rotate": false,
+			"offset": -0.190625,
+			"scale": 1.327869,
 			"default_rotation": 0
 		},
 		{

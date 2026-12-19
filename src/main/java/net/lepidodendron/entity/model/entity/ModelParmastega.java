@@ -320,8 +320,8 @@ public class ModelParmastega extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Parmastega.offsetY = -0.8F;
-        this.Parmastega.offsetX = 0.6F;
+        this.Parmastega.offsetY = -0.87042F;
+        this.Parmastega.offsetX = 0.64401F;
         this.Parmastega.offsetZ = 2.0F;
         this.Parmastega.rotateAngleY = (float)Math.toRadians(120);
         this.Parmastega.rotateAngleX = (float)Math.toRadians(0);

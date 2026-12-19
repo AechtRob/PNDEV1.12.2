@@ -16,6 +16,8 @@
 			"name": "Y. kootenayi",
 			"entity": "lepidodendron:prehistoric_flora_yawunik",
 			"rotate": false,
+			"offset": 0.0,
+			"scale": 1.317073,
 			"default_rotation": 0
 		},
 		{

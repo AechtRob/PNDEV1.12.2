@@ -1973,7 +1973,7 @@ public class ModelBorealopelta extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.hips.offsetY = 0.35F;
-        this.hips.offsetX = 0.05F;
+        this.hips.offsetX = 0.0375F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(150);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

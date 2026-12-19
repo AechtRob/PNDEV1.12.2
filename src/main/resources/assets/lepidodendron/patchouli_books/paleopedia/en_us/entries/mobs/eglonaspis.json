@@ -16,6 +16,7 @@
 			"name": "E. rostrata",
 			"entity": "lepidodendron:prehistoric_flora_eglonaspis",
 			"rotate": false,
+			"scale": 1.08,
 			"default_rotation": 0
 		},
 		{

@@ -16,6 +16,7 @@
 			"name": "D. altus",
 			"entity": "lepidodendron:prehistoric_flora_dryosaurus",
 			"rotate": false,
+			"offset": 0.04375,
 			"default_rotation": 0
 		},
 		{

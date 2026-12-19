@@ -446,7 +446,7 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.2F;
+        this.root.offsetY = -0.00625F;
         this.root.offsetX = 0.6F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(220);

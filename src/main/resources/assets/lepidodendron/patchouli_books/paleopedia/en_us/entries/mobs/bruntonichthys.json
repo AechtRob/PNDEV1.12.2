@@ -16,6 +16,7 @@
             "name": "B. multidens",
             "entity": "lepidodendron:prehistoric_flora_bruntonichthys",
             "rotate": false,
+            "scale": 1.306452,
             "default_rotation": 0
        	},
 		{

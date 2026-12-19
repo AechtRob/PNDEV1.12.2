@@ -16,6 +16,7 @@
 			"name": "C. hysoscella",
 			"entity": "lepidodendron:prehistoric_flora_jellyfish2",
 			"rotate": false,
+			"scale": 1.157143,
 			"default_rotation": 0
 		},
 		{

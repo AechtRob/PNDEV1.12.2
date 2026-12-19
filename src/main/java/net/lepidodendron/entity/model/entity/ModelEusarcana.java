@@ -323,17 +323,16 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Eusarcana.offsetY = -1.0F;
-        this.Eusarcana.offsetX = 0.0F;
+        this.Eusarcana.offsetY = -1.039684F;
+        this.Eusarcana.offsetX = 0.25992F;
         this.Eusarcana.offsetZ = 2.0F;
-        this.Eusarcana.rotateAngleY = (float)Math.toRadians(120);
-        this.Eusarcana.rotateAngleX = (float)Math.toRadians(1);
-        this.Eusarcana.rotateAngleZ = (float)Math.toRadians(0);
+        this.Eusarcana.rotateAngleY = (float) Math.toRadians(180);
+        this.Eusarcana.rotateAngleX = (float) Math.toRadians(61);
+        this.Eusarcana.rotateAngleZ = (float) Math.toRadians(-52);
         this.Eusarcana.scaleChildren = true;
-        float scaler = 1.F;
+        float scaler = 1.130668F;
         this.Eusarcana.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Eusarcana, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Eusarcana.render(f);
         //Reset rotations, positions and sizing:
@@ -351,6 +350,7 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
        // this.body.offsetY = 0.4F;
@@ -370,7 +370,7 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if ((!ciurc.getIsMoving()) && ciurc.isReallyInWater()) {
+            if ((!ciurc.getIsMoving()) && !beached) {
                 this.chainWave(fishBody, speed, 0.02F, -0.2F, f2, 0.2F);
                 this.chainSwing(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
                 this.chainWave(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
@@ -385,7 +385,7 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 this.bob(Eusarcana, -speed * 5.0F, 2F, false, f2, 1);
@@ -400,7 +400,7 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraEusarcana ee = (EntityPrehistoricFloraEusarcana) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

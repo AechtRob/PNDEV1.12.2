@@ -375,8 +375,8 @@ public class ModelTitanites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.35F;
-        this.root.offsetX = -0.6F;
+        this.root.offsetY = -0.24844F;
+        this.root.offsetX = -0.57656F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -1768,7 +1768,7 @@ public class ModelTitanites extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Titanites ee = (EntityPrehistoricFloraAmmonite_Titanites) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = -0.175F;
             this.root.offsetX = -1F;

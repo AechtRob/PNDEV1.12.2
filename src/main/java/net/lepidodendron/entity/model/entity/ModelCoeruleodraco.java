@@ -330,8 +330,8 @@ public class ModelCoeruleodraco extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -2.0F;
-        this.Root.offsetX = 1.0F;
+        this.Root.offsetY = -2.29605F;
+        this.Root.offsetX = 1.29605F;
         this.Root.rotateAngleY = (float)Math.toRadians(230);
         this.Root.rotateAngleX = (float)Math.toRadians(18);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);

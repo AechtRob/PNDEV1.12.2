@@ -329,8 +329,8 @@ public class ModelPeltobatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.35F;
+        this.main.offsetY = -1.16484F;
+        this.main.offsetX = -0.09688F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(1);

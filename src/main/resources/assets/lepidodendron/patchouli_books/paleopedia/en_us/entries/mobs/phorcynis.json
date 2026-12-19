@@ -16,6 +16,8 @@
 			"name": "P. catulina",
 			"entity": "lepidodendron:prehistoric_flora_phorcynis",
 			"rotate": false,
+			"scale": 1.6875,
+			"offset": -0.00625,
 			"default_rotation": 0
 		},
 		{

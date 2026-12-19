@@ -408,8 +408,8 @@ public class ModelUranocentrodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body4.offsetY = -0.8F;
-        this.body4.offsetX = 0.1F;
+        this.body4.offsetY = -0.94375F;
+        this.body4.offsetX = 0.06875F;
         this.body4.offsetZ = 2.0F;
         this.body4.rotateAngleY = (float)Math.toRadians(120);
         this.body4.rotateAngleX = (float)Math.toRadians(0);

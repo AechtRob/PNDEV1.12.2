@@ -480,16 +480,15 @@ public class ModelTitanokorys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Titanokorys.offsetY = -1.12124F;
-        this.Titanokorys.offsetX = 0.03356F;
-        this.Titanokorys.rotateAngleY = (float)Math.toRadians(200);
-        this.Titanokorys.rotateAngleX = (float)Math.toRadians(8);
-        this.Titanokorys.rotateAngleZ = (float)Math.toRadians(-8);
+        this.Titanokorys.offsetY = -1.048522F;
+        this.Titanokorys.offsetX = -0.243983F;
+        this.Titanokorys.rotateAngleY = (float) Math.toRadians(180);
+        this.Titanokorys.rotateAngleX = (float) Math.toRadians(61);
+        this.Titanokorys.rotateAngleZ = (float) Math.toRadians(-52);
         this.Titanokorys.scaleChildren = true;
-        float scaler = 1.59444F;
+        float scaler = 1.906488F;
         this.Titanokorys.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Titanokorys, 0.15F, -4.3854F, -0.1F);
         this.setRotateAngle(body1, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(body2, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.2F, 0.0F);
@@ -511,6 +510,7 @@ public class ModelTitanokorys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Titanokorys.offsetY = 0.5F;
@@ -527,7 +527,7 @@ public class ModelTitanokorys extends ModelBasePalaeopedia {
         }
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -574,7 +574,7 @@ public class ModelTitanokorys extends ModelBasePalaeopedia {
 
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(Titanokorys, -speed * 1.75F, 0.5F, false, f2, 1);
             } else {
                 if (!isAtBottom) {

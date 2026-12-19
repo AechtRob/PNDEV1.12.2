@@ -16,7 +16,8 @@
             "name": "C. juji",
             "entity": "lepidodendron:prehistoric_flora_caihong",
             "rotate": false,
-            "default_rotation": 0
+            "scale": 1.2,
+            "default_rotation": 30
        	},
 		{
 			"advancement": "lepidodendron:pf_adv_book_caihong",

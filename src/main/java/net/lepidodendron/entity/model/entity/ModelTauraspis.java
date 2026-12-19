@@ -287,17 +287,16 @@ public class ModelTauraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Tauraspis.offsetY = -1.8F;
-        this.Tauraspis.offsetX = 0.6F;
+        this.Tauraspis.offsetY = -2.751603F;
+        this.Tauraspis.offsetX = 0.776818F;
         this.Tauraspis.offsetZ = 2.0F;
-        this.Tauraspis.rotateAngleY = (float)Math.toRadians(120);
-        this.Tauraspis.rotateAngleX = (float)Math.toRadians(0);
-        this.Tauraspis.rotateAngleZ = (float)Math.toRadians(0);
+        this.Tauraspis.rotateAngleY = (float) Math.toRadians(180);
+        this.Tauraspis.rotateAngleX = (float) Math.toRadians(61);
+        this.Tauraspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.Tauraspis.scaleChildren = true;
-        float scaler = 2.4F;
+        float scaler = 2.38498F;
         this.Tauraspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Tauraspis, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body, 0.0436F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r1, 0.2269F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r10, 0.2161F, -0.0936F, 0.0939F);
@@ -342,6 +341,7 @@ public class ModelTauraspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Tauraspis.offsetY = 1.05F;
@@ -352,7 +352,7 @@ public class ModelTauraspis extends ModelBasePalaeopedia {
         float speed = 0.4F;
         float taildegree = 0.35F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -377,7 +377,7 @@ public class ModelTauraspis extends ModelBasePalaeopedia {
             this.swing(PectoralL, (float) (speed * 0.75), 0.12F, true, 0, 0, f2, 1);
             this.flap(PectoralR, (float) (speed * 0.75), -0.12F, true, 0, 0, f2, 1);
             this.swing(PectoralR, (float) (speed * 0.75), 0.12F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.head.offsetY = 1.0F;
                 this.bob(Tauraspis, -speed, 2F, false, f2, 1);

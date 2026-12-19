@@ -129,13 +129,13 @@ public class ModelSpriggina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body1.offsetY = -1.2F;
-        this.body1.offsetX = 0.7F;
-        this.body1.rotateAngleY = (float)Math.toRadians(210);
-        this.body1.rotateAngleX = (float)Math.toRadians(29);
-        this.body1.rotateAngleZ = (float)Math.toRadians(-8);
+        this.body1.offsetY = -1.997904F;
+        this.body1.offsetX = 0.950363F;
+        this.body1.rotateAngleY = (float) Math.toRadians(180);
+        this.body1.rotateAngleX = (float) Math.toRadians(61);
+        this.body1.rotateAngleZ = (float) Math.toRadians(-52);
         this.body1.scaleChildren = true;
-        float scaler = 4.93F;
+        float scaler = 4.377277F;
         this.body1.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -176,7 +176,7 @@ public class ModelSpriggina extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] body = {this.body2, this.body3, this.body4, this.body5, this.body6, this.body7, this.body8, this.body9, this.body10, this.body11, this.body12, this.body13};
 
-        if (e.isInWater()) {
+        if (!isBeached(e)) {
             if (isAtBottom) {
                 this.chainSwing(body, 0.1F, 0.08F, 0.5, f2, 0.3F);
                 this.chainWave(body, 0.1F, 0.0f, 0.5, f2, 0F);

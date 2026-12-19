@@ -507,8 +507,8 @@ public class ModelAcanthostega extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.2F;
-        this.root.offsetX = 0.2F;
+        this.root.offsetY = -1.43437F;
+        this.root.offsetX = 0.24464F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);

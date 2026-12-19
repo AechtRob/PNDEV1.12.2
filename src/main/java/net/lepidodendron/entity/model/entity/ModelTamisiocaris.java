@@ -659,17 +659,16 @@ public class ModelTamisiocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.4F;
-        this.Root.offsetX = 0.4F;
+        this.Root.offsetY = -1.17788F;
+        this.Root.offsetX = 0.507297F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float)Math.toRadians(120);
-        this.Root.rotateAngleX = (float)Math.toRadians(0);
-        this.Root.rotateAngleZ = (float)Math.toRadians(0);
+        this.Root.rotateAngleY = (float) Math.toRadians(180);
+        this.Root.rotateAngleX = (float) Math.toRadians(61);
+        this.Root.rotateAngleZ = (float) Math.toRadians(-52);
         this.Root.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.791457F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Root, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(TailR3, 0.0F, 1.2217F, 0.1309F);
         this.setRotateAngle(TailR2, 0.0F, 0.8727F, 0.1309F);
         this.setRotateAngle(TailR1, 0.0F, 0.7418F, 0.1309F);
@@ -742,11 +741,12 @@ public class ModelTamisiocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.Root.offsetY = -0.1F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -834,7 +834,7 @@ public class ModelTamisiocaris extends ModelBasePalaeopedia {
             this.chainSwing(bodyF, 0.2F, 0.2F, -3, f2, 0.5F);
             this.chainWave(bodyF, 0.28F, 0.18f, -3, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.body.offsetY = 0F;
                 this.bob(Root, -speed * 1.5F, 2.5F, false, f2, 1);
                 this.walk(AppendageL, 1F, -0.16F, false, -2F, 0F, f2, 0.7F);
@@ -855,7 +855,7 @@ public class ModelTamisiocaris extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraTamisiocaris ee = (EntityPrehistoricFloraTamisiocaris) entitylivingbaseIn;
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             //if (ee.getIsMoving()) {//swimming
                 animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             //}

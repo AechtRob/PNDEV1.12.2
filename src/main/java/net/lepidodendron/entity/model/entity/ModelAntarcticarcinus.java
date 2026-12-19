@@ -356,16 +356,15 @@ public class ModelAntarcticarcinus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.3F;
-        this.body.offsetX = 0.1F;
-        this.body.rotateAngleY = (float) Math.toRadians(210);
-        this.body.rotateAngleX = (float) Math.toRadians(8);
-        this.body.rotateAngleZ = (float) Math.toRadians(-4);
+        this.body.offsetY = -0.491256F;
+        this.body.offsetX = 0.113308F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 0.987108F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.4F, 3.7F, -0.2F);
         this.setRotateAngle(body2, 0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body3, 0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body5, 0.1F, 0.0F, 0.0F);

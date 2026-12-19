@@ -373,8 +373,8 @@ public class ModelDollocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = -0.8F;
+        this.body.offsetY = -0.16652F;
+        this.body.offsetX = -0.84464F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -401,13 +401,14 @@ public class ModelDollocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.1F;
 
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -451,7 +452,7 @@ public class ModelDollocaris extends ModelBasePalaeopedia {
 
             this.bob(body, -speed, 0.3F, false, f2, 2);
 
-            if(!e.isInWater()){
+            if(beached){
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetX = -0.5F;
             }

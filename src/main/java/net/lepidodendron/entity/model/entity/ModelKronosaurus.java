@@ -472,8 +472,8 @@ public class ModelKronosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = -0.45F;
+        this.main.offsetY = -0.36841F;
+        this.main.offsetX = -0.42678F;
         this.main.rotateAngleY = (float)Math.toRadians(230);
         this.main.rotateAngleX = (float)Math.toRadians(20);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -588,7 +588,7 @@ public class ModelKronosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraKronosaurus ee = (EntityPrehistoricFloraKronosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

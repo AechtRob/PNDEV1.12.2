@@ -415,8 +415,8 @@ public class ModelMortoniceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.2F;
-        this.root.offsetX = 0.2F;
+        this.root.offsetY = -1.06538F;
+        this.root.offsetX = 0.33462F;
         this.root.rotateAngleY = (float)Math.toRadians(302);
         this.root.rotateAngleX = (float)Math.toRadians(-18);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -550,7 +550,7 @@ public class ModelMortoniceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraMortoniceras ee = (EntityPrehistoricFloraMortoniceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = 0f;
         }

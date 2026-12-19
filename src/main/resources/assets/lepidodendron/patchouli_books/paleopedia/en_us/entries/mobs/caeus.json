@@ -16,6 +16,7 @@
             "name": "C. leopoldi",
             "entity": "lepidodendron:prehistoric_flora_caeus",
             "rotate": false,
+            "scale": 1.686275,
             "default_rotation": 0
        	},
 		{

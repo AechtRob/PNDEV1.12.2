@@ -94,8 +94,8 @@ public class ModelNipponomaria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -2.2F;
-        this.snail.offsetX = -0.2F;
+        this.snail.offsetY = -2.06772F;
+        this.snail.offsetX = -0.41495F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);

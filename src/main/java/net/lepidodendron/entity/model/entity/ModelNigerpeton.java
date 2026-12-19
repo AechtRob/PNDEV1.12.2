@@ -711,8 +711,8 @@ public class ModelNigerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.40F;
-        this.hips.offsetX = -0.10F;
+        this.hips.offsetY = -0.43375F;
+        this.hips.offsetX = -0.0925F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(12);
         this.hips.rotateAngleZ = (float)Math.toRadians(-2);

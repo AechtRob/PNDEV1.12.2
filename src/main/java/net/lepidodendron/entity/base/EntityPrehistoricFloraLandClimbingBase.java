@@ -56,10 +56,7 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
 
     @Override
     public boolean isEntityInsideOpaqueBlock() {
-        // Treat any intersecting block collision shape as an obstruction.
-        // Glass panes and similar partial blocks collide even though they do
-        // not cause suffocation.
-        return !this.world.getCollisionBoxes(this, this.getEntityBoundingBox()).isEmpty();
+        return hasSuffocatingCollision();
     }
 
     private boolean moveOutOfWallIfClear(EnumFacing preferredDirection) {

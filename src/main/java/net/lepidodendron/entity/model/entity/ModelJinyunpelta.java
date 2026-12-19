@@ -1014,8 +1014,8 @@ public class ModelJinyunpelta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.16F;
-        this.hips.offsetX = -0.03F;
+        this.hips.offsetY = 0.13812F;
+        this.hips.offsetX = -0.03625F;
         this.hips.rotateAngleY = (float)Math.toRadians(150);
         this.hips.rotateAngleX = (float)Math.toRadians(2);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

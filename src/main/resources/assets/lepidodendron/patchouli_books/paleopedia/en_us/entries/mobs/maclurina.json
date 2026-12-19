@@ -16,6 +16,7 @@
 			"name": "M. manitobensis",
 			"entity": "lepidodendron:prehistoric_flora_maclurina",
 			"rotate": false,
+			"scale": 2.0,
 			"default_rotation": 0
 		},
 		{

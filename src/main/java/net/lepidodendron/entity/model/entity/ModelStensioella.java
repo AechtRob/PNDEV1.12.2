@@ -299,8 +299,8 @@ public class ModelStensioella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.3625F;
+        this.main.offsetX = 0.07188F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(20);
@@ -404,13 +404,14 @@ public class ModelStensioella extends ModelBasePalaeopedia {
     }
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.main.offsetY = 1.15F;
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4};
         float speed = 0.3F;
-        if (!e.isInWater()) { // if not in water
+        if (beached) { // if not in water
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -418,7 +419,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
 
 
 
-            if(f3>0 || !e.isInWater()) { //if moving, slap fins
+            if(f3>0 || beached) { //if moving, slap fins
 
             } else { //if not accelerating swing fins instead
                 this.swing(frontLeftFin, (float)(speed*0.15), (float)Math.toRadians(5), false, 0, -0.3F, f2, 1);
@@ -437,7 +438,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
 
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.main.offsetY = 1.15F;
                 this.bob(main, -speed, 5F, false, f2, 1);
             }

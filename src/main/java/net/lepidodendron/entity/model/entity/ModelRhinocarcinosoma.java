@@ -293,17 +293,16 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Rhinocarcinosoma.offsetY = -1.0F;
-        this.Rhinocarcinosoma.offsetX = 0.4F;
+        this.Rhinocarcinosoma.offsetY = -1.497194F;
+        this.Rhinocarcinosoma.offsetX = 0.93029F;
         this.Rhinocarcinosoma.offsetZ = 2.0F;
-        this.Rhinocarcinosoma.rotateAngleY = (float)Math.toRadians(120);
-        this.Rhinocarcinosoma.rotateAngleX = (float)Math.toRadians(1);
-        this.Rhinocarcinosoma.rotateAngleZ = (float)Math.toRadians(0);
+        this.Rhinocarcinosoma.rotateAngleY = (float) Math.toRadians(180);
+        this.Rhinocarcinosoma.rotateAngleX = (float) Math.toRadians(61);
+        this.Rhinocarcinosoma.rotateAngleZ = (float) Math.toRadians(-52);
         this.Rhinocarcinosoma.scaleChildren = true;
-        float scaler = 3.F;
+        float scaler = 3.076802F;
         this.Rhinocarcinosoma.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Rhinocarcinosoma, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Rhinocarcinosoma.render(f);
         //Reset rotations, positions and sizing:
@@ -321,6 +320,7 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
        // this.body.offsetY = 0.4F;
@@ -340,7 +340,7 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if ((!ciurc.getIsMoving()) && ciurc.isReallyInWater()) {
+            if ((!ciurc.getIsMoving()) && !beached) {
                 this.chainWave(fishBody, speed, 0.02F, -0.2F, f2, 0.2F);
                 this.chainSwing(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
                 this.chainWave(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
@@ -355,7 +355,7 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 this.bob(Rhinocarcinosoma, -speed * 5.0F, 2F, false, f2, 1);
@@ -370,7 +370,7 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraRhinocarcinosoma ee = (EntityPrehistoricFloraRhinocarcinosoma) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

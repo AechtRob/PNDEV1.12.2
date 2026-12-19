@@ -386,8 +386,8 @@ public class ModelBerthasaura extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.20F;
-        this.hips.offsetX = 0.8F;
+        this.hips.offsetY = -1.44207F;
+        this.hips.offsetX = 0.78847F;
         this.hips.offsetZ = 1.5F;
         this.hips.rotateAngleY = (float)Math.toRadians(130);
         this.hips.rotateAngleX = (float)Math.toRadians(-6);

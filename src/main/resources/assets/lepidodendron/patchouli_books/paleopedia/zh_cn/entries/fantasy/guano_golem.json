@@ -14,7 +14,9 @@
 			"name": "R. wanuensis",
 			"entity": "lepidodendron:prehistoric_flora_guano_golem",
 			"rotate": false,
-			"default_rotation": -30
+			"offset": -0.09625,
+			"scale": 1.109589,
+			"default_rotation": -65
 		},
 		{
 			"type": "multiblock",

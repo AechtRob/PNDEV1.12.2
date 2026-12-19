@@ -16,6 +16,7 @@
 			"name": "P. variocostatus",
 			"entity": "lepidodendron:prehistoric_flora_ammonite_perisphinctes",
 			"rotate": false,
+			"scale": 1.384615,
 			"default_rotation": 0
 		},
 		{

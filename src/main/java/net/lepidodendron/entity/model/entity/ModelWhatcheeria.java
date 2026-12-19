@@ -265,8 +265,8 @@ public class ModelWhatcheeria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.whatcheeria.offsetY = 0.0F;
-        this.whatcheeria.offsetX = 0.075F;
+        this.whatcheeria.offsetY = -0.03201F;
+        this.whatcheeria.offsetX = 0.08262F;
         this.whatcheeria.offsetZ = 2.0F;
         this.whatcheeria.rotateAngleY = (float)Math.toRadians(120);
         this.whatcheeria.rotateAngleX = (float)Math.toRadians(0);

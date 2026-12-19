@@ -798,13 +798,13 @@ public class ModelTesnusocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.65F;
-        this.head.offsetX = 0.35F;
-        this.head.rotateAngleY = (float)Math.toRadians(212);
-        this.head.rotateAngleX = (float)Math.toRadians(48);
-        this.head.rotateAngleZ = (float)Math.toRadians(-28);
+        this.head.offsetY = -1.646227F;
+        this.head.offsetX = 0.001474F;
+        this.head.rotateAngleY = (float) Math.toRadians(180);
+        this.head.rotateAngleX = (float) Math.toRadians(73);
+        this.head.rotateAngleZ = (float) Math.toRadians(-32);
         this.head.scaleChildren = true;
-        float scaler = 2.7F;
+        float scaler = 2.77077F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -865,6 +865,7 @@ public class ModelTesnusocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Body.offsetY = 1.17F;
@@ -883,11 +884,11 @@ public class ModelTesnusocaris extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] handL = {this.headlegright, this.headlegright2, this.headlegright3};
         AdvancedModelRenderer[] handR = {this.headlegleft, this.headlegleft2, this.headlegleft3};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if(e.isInWater()) {
+            if(!beached) {
                 //this.chainWave(fishTail, speed, 0.05F, -3.5, f2, 1);
                 this.chainSwing(fishTail, speed * 3, 0.05F, -9, f2, 0.7F);
                 this.chainWave(handL, speed, 0.2F, -3, f2, 1);

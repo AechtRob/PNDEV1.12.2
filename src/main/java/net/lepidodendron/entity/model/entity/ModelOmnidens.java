@@ -639,8 +639,8 @@ public class ModelOmnidens extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body6.offsetY = -0.8F;
-        this.body6.offsetX = -0.4F;
+        this.body6.offsetY = -0.89549F;
+        this.body6.offsetX = -0.40868F;
         this.body6.offsetZ = 2.0F;
         this.body6.rotateAngleY = (float)Math.toRadians(120);
         this.body6.rotateAngleX = (float)Math.toRadians(1);

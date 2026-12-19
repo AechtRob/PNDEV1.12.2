@@ -406,8 +406,8 @@ public class ModelTyrannophontes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.2F;
-        this.bone.offsetX = 0.6F;
+        this.bone.offsetY = -1.34423F;
+        this.bone.offsetX = 0.43173F;
         this.bone.offsetZ = 2.0F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(0);
@@ -478,6 +478,7 @@ public class ModelTyrannophontes extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.bone.offsetY = 0F;
@@ -485,7 +486,7 @@ public class ModelTyrannophontes extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body1, this.body2, this.body3, this.body4, this.body5, this.body6, this.body7, this.body8, this.body9, this.body10, this.talson, this.talson2};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         EntityPrehistoricFloraEurypteridBase ee = (EntityPrehistoricFloraEurypteridBase) e;
@@ -514,7 +515,7 @@ public class ModelTyrannophontes extends ModelBasePalaeopedia {
                 speedArm = 0.3F;
                 bob = 0.1F;
             }
-            if(ee.isInWater()) {
+            if(!beached) {
                 this.chainWave(Tail, speed, tailVdegree, -3, f2, 1);
 
                 this.flap(armL, speedLeg, -degreeArm, false, 0, -0.5F, f2, 0.7F);
@@ -574,7 +575,7 @@ public class ModelTyrannophontes extends ModelBasePalaeopedia {
                 this.walk(talson5, speedLeg*0.4F, degreeLeg*0.4F, false, 0, 0.5F, f2, 0.7F);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bone.offsetY = 0F;
                 this.bone.rotateAngleZ = (float)Math.toRadians(90);
             }

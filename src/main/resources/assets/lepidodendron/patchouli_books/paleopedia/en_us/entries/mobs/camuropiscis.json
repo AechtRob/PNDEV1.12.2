@@ -16,6 +16,7 @@
 			"name": "C. concinnus",
 			"entity": "lepidodendron:prehistoric_flora_camuropiscis",
 			"rotate": false,
+			"scale": 1.148936,
 			"default_rotation": 0
 		},
 		{

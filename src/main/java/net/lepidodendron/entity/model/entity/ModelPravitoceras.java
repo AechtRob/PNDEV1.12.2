@@ -304,8 +304,8 @@ public class ModelPravitoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.2F;
-        this.base.offsetX = 1.2F;
+        this.base.offsetY = -1.13056F;
+        this.base.offsetX = 0.90833F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -456,7 +456,7 @@ public class ModelPravitoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraPravitoceras ee = (EntityPrehistoricFloraPravitoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(270);
             this.base.offsetY = -0.1f;
             this.base.offsetX = 0.4f;

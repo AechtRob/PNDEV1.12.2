@@ -16,6 +16,7 @@
             "name": "M. sergioi",
             "entity": "lepidodendron:prehistoric_flora_motlayoichthys",
             "rotate": false,
+            "scale": 1.384615,
             "default_rotation": 0
        	},
 		{

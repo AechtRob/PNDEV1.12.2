@@ -406,8 +406,8 @@ public class ModelColossosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.20F;
-        this.main.offsetX = 0.075F;
+        this.main.offsetY = -0.07109F;
+        this.main.offsetX = 0.05953F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(212);
         this.main.rotateAngleX = (float)Math.toRadians(22);

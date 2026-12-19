@@ -260,8 +260,8 @@ public class ModelIvoites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Shell1.offsetY = -2.6F;
-        this.Shell1.offsetX = 0.0F;
+        this.Shell1.offsetY = -2.80833F;
+        this.Shell1.offsetX = 0.20833F;
         this.Shell1.offsetZ = 2.0F;
         this.Shell1.rotateAngleY = (float)Math.toRadians(120);
         this.Shell1.rotateAngleX = (float)Math.toRadians(1);
@@ -288,6 +288,7 @@ public class ModelIvoites extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -305,7 +306,7 @@ public class ModelIvoites extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.Tentacles10, this.Tentacle10};
 
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -331,7 +332,7 @@ public class ModelIvoites extends ModelBasePalaeopedia {
         //Right upper top:
         this.chainWave(tentacle10, speed, 0.3F, -2, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(Shell1, 0.1F, 2.0F, false, f2, 2);
             this.Shell1.offsetZ = this.moveBoxExtended(speed, 0.40F, false, 3, f2, 1);
         }

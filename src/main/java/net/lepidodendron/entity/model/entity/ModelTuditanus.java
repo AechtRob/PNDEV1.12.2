@@ -290,8 +290,8 @@ public class ModelTuditanus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.6F;
-        this.main.offsetX = -0.6F;
+        this.main.offsetY = -3.76071F;
+        this.main.offsetX = -0.85F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(0);

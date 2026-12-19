@@ -16,6 +16,7 @@
 			"name": "F. heintzae",
 			"entity": "lepidodendron:prehistoric_flora_furcacauda",
 			"rotate": false,
+			"scale": 1.317073,
 			"default_rotation": 0
 		},
 		{

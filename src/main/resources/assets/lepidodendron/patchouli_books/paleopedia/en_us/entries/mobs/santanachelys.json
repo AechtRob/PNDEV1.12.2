@@ -17,6 +17,7 @@
             "entity": "lepidodendron:prehistoric_flora_santanachelys",
             "rotate": false,
             "offset": -0.29375,
+            "scale": 1.35,
             "default_rotation": 0
        	},
 		{

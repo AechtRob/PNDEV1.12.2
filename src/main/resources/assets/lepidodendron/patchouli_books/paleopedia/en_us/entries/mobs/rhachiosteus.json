@@ -16,6 +16,7 @@
             "name": "R. pterygiatus",
             "entity": "lepidodendron:prehistoric_flora_rhachiosteus",
             "rotate": false,
+            "scale": 1.636364,
             "default_rotation": 0
        	},
 		{

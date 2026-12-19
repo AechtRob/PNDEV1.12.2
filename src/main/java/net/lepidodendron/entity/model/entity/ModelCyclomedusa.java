@@ -42,16 +42,15 @@ public class ModelCyclomedusa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -0.6F;
-        this.bone.offsetX = -0.0F;
-        this.bone.rotateAngleY = (float)Math.toRadians(165);
-        this.bone.rotateAngleX = (float)Math.toRadians(22);
-        this.bone.rotateAngleZ = (float)Math.toRadians(-28);
+        this.bone.offsetY = -0.671641F;
+        this.bone.offsetX = 0.008583F;
+        this.bone.rotateAngleY = (float) Math.toRadians(180);
+        this.bone.rotateAngleX = (float) Math.toRadians(73);
+        this.bone.rotateAngleZ = (float) Math.toRadians(-32);
         this.bone.scaleChildren = true;
-        float scaler = 2.25F;
+        float scaler = 2.452087F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bone, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
@@ -81,7 +80,7 @@ public class ModelCyclomedusa extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraCyclomedusa ee = (EntityPrehistoricFloraCyclomedusa) e;
 
-        if (e.isInWater()) {
+        if (!isBeached(e)) {
             this.bone.scaleChildren = true;
             float scaler = ((float) (((double) ee.getSlitherStage()) / 10D) * 0.085F) + 1F;
             this.bone.setScaleZ(scaler);

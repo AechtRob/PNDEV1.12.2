@@ -17,6 +17,7 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
+          ["      ", "      ", "      ", "      ", "      ", "      ", "      ", "      "],
           [
             "      ",
             "      ",
@@ -106,7 +107,9 @@
             "AA0AAB",
             " AAA  ",
             "  A   "
-          ]
+          ],
+          ["      ", "      ", "      ", "      ", "      ", "      ", "      ", "      "],
+          ["      ", "      ", "      ", "      ", "      ", "      ", "      ", "      "]
         ],
         "mapping": {
           "0": "lepidodendron:bristlecone_log[facing=north]",

@@ -321,8 +321,8 @@ public class ModelBoreopricea extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.6F;
-        this.main.offsetX = 0.6F;
+        this.main.offsetY = -3.08611F;
+        this.main.offsetX = 0.73889F;
         this.main.offsetZ = 2.F;
         this.main.rotateAngleY = (float)Math.toRadians(130);
         this.main.rotateAngleX = (float)Math.toRadians(-10);

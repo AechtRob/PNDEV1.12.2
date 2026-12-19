@@ -16,6 +16,7 @@
             "name": "N. parvus",
             "entity": "lepidodendron:prehistoric_flora_ningxiaplatysomus",
             "rotate": false,
+            "scale": 1.705263,
             "default_rotation": 0
        	},
 		{

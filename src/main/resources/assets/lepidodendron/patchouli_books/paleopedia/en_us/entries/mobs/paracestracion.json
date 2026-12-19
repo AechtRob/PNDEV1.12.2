@@ -16,6 +16,7 @@
 			"name": "P. falcifer",
 			"entity": "lepidodendron:prehistoric_flora_paracestracion",
 			"rotate": false,
+			"scale": 1.08,
 			"default_rotation": 0
 		},
 		{

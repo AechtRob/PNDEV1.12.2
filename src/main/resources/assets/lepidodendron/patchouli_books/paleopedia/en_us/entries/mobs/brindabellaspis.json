@@ -16,6 +16,7 @@
 			"name": "B. stensioi",
 			"entity": "lepidodendron:prehistoric_flora_brindabellaspis",
 			"rotate": false,
+			"scale": 2.131579,
 			"default_rotation": 0
 		},
 		{

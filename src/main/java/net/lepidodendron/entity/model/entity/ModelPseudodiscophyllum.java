@@ -234,17 +234,16 @@ public class ModelPseudodiscophyllum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.6F;
-        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = -2.486495F;
+        this.Body.offsetX = 0.001289F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(1);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(73);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
         this.Body.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 4.634224F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Body.render(f);
         //Reset rotations, positions and sizing:
@@ -262,6 +261,7 @@ public class ModelPseudodiscophyllum extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Body.setScaleX(1.0F);
@@ -287,7 +287,7 @@ public class ModelPseudodiscophyllum extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] tentacleF16 = {this.tentacles16, this.tentacles16};
 
         float speed = 0.088F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         else {
@@ -330,7 +330,7 @@ public class ModelPseudodiscophyllum extends ModelBasePalaeopedia {
 
             this.bob(Body, -speed * 0.5F, 0.1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.Body.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Body.offsetY = 1.08F;

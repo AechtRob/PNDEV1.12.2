@@ -261,8 +261,8 @@ public class ModelLigulella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Ligulella.offsetY = -1.2F;
-        this.Ligulella.offsetX = 0.6F;
+        this.Ligulella.offsetY = -1.12857F;
+        this.Ligulella.offsetX = 0.56429F;
         this.Ligulella.offsetZ = 2.0F;
         this.Ligulella.rotateAngleY = (float)Math.toRadians(120);
         this.Ligulella.rotateAngleX = (float)Math.toRadians(1);
@@ -294,6 +294,7 @@ public class ModelLigulella extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Ligulella.offsetY = 0F;
@@ -303,7 +304,7 @@ public class ModelLigulella extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Body4, this.Body5};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -318,7 +319,7 @@ public class ModelLigulella extends ModelBasePalaeopedia {
             this.swing(PelvicL, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.walk(PelvicR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.swing(PelvicR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Ligulella.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Ligulella.offsetY = -0.25F;
                 this.bob(Ligulella, -speed, 5F, false, f2, 1);

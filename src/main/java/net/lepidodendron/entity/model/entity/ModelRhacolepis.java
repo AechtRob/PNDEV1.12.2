@@ -228,8 +228,8 @@ public class ModelRhacolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -4.6F;
-        this.root.offsetX = 0.10F;
+        this.root.offsetY = -5.00625F;
+        this.root.offsetX = 0.06875F;
         this.root.rotateAngleY = (float)Math.toRadians(250);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -275,6 +275,7 @@ public class ModelRhacolepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 0F;
@@ -282,7 +283,7 @@ public class ModelRhacolepis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.bodyend, this.tailbase, this.tailend, this.tailfin};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -300,7 +301,7 @@ public class ModelRhacolepis extends ModelBasePalaeopedia {
 
 
             this.swing(root, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.root.rotateAngleZ = (float) Math.toRadians(90);
                 this.root.offsetY = 1.4F;
                 this.root.offsetX = 1F;

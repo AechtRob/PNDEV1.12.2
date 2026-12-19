@@ -486,8 +486,8 @@ public class ModelMastodonsaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Mastodonsaurus.offsetY = -0.1F;
-        this.Mastodonsaurus.offsetX = -0.05F;
+        this.Mastodonsaurus.offsetY = -0.08909F;
+        this.Mastodonsaurus.offsetX = -0.05273F;
         this.Mastodonsaurus.offsetZ = 2.0F;
         this.Mastodonsaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Mastodonsaurus.rotateAngleX = (float)Math.toRadians(1);

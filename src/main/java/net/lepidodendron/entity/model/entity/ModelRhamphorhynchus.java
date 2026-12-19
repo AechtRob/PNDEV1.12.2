@@ -508,8 +508,8 @@ public class ModelRhamphorhynchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.5F;
-        this.root.offsetX = 0F;
+        this.root.offsetY = -0.91667F;
+        this.root.offsetX = -0.00992F;
         this.root.rotateAngleY = (float)Math.toRadians(130);
         this.root.rotateAngleX = (float)Math.toRadians(10);
         this.root.rotateAngleZ = (float)Math.toRadians(2);

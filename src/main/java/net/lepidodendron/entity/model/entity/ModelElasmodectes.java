@@ -309,8 +309,8 @@ public class ModelElasmodectes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.8F;
-        this.main.offsetX = 0.8F;
+        this.main.offsetY = -0.50615F;
+        this.main.offsetX = 0.8226F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -373,7 +373,7 @@ public class ModelElasmodectes extends ModelBasePalaeopedia {
 
 
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 this.main.offsetY = 0.15F;
                 //this.bob(main, speed*2F, 5F, false, f2, 1);
             }

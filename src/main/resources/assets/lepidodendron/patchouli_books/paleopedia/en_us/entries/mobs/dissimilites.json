@@ -16,6 +16,7 @@
             "name": "D. intermedius",
             "entity": "lepidodendron:prehistoric_flora_dissimilites",
             "rotate": false,
+            "scale": 1.951807,
             "default_rotation": 0
        	},
 		{

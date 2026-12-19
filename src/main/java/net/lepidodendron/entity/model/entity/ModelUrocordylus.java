@@ -211,8 +211,8 @@ public class ModelUrocordylus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body1.offsetY = 1.0F;
-        this.Body1.offsetX = 1.4F;
+        this.Body1.offsetY = 1.05315F;
+        this.Body1.offsetX = 1.49566F;
         this.Body1.offsetZ = 4.0F;
         this.Body1.rotateAngleY = (float)Math.toRadians(120);
         this.Body1.rotateAngleX = (float)Math.toRadians(0);

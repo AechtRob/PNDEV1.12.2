@@ -590,8 +590,8 @@ public class ModelChangchunsaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.5F;
-        this.Root.offsetX = 0.5F;
+        this.Root.offsetY = -1.26827F;
+        this.Root.offsetX = 0.34427F;
         this.Root.offsetZ = 0.7F;
         this.Root.rotateAngleY = (float)Math.toRadians(215);
         this.Root.rotateAngleX = (float)Math.toRadians(14);

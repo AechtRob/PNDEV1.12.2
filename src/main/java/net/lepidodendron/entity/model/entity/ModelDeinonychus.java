@@ -717,7 +717,7 @@ public class ModelDeinonychus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.Deinonychus.offsetY = 0.11328F;
-        this.Deinonychus.offsetX = 0.36497F;
+        this.Deinonychus.offsetX = 0.34304F;
         this.Deinonychus.rotateAngleY = (float)Math.toRadians(250.0);
         this.Deinonychus.rotateAngleX = (float)Math.toRadians(12);
         this.Deinonychus.rotateAngleZ = (float)Math.toRadians(-2);

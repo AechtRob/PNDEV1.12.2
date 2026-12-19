@@ -627,8 +627,8 @@ public class ModelCtenorhabdotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.56098F;
+        this.main.offsetX = -0.16098F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -709,7 +709,7 @@ public class ModelCtenorhabdotus extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);        this.resetToDefaultPose();
         EntityPrehistoricFloraCtenorhabdotus ee = (EntityPrehistoricFloraCtenorhabdotus) entitylivingbaseIn;
         this.main.scaleChildren = true;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 

@@ -16,6 +16,7 @@
             "name": "R. orodontus",
             "entity": "lepidodendron:prehistoric_flora_romerodus",
             "rotate": false,
+            "scale": 1.208955,
             "default_rotation": 0
        	},
 		{

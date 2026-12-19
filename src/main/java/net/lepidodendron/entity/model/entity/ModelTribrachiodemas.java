@@ -410,8 +410,8 @@ public class ModelTribrachiodemas extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Wholecumber.offsetY = -2.2F;
-        this.Wholecumber.offsetX = -0.8F;
+        this.Wholecumber.offsetY = -2.43734F;
+        this.Wholecumber.offsetX = -0.92432F;
         this.Wholecumber.offsetZ = 2.0F;
         this.Wholecumber.rotateAngleY = (float)Math.toRadians(120);
         this.Wholecumber.rotateAngleX = (float)Math.toRadians(0);

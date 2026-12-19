@@ -454,8 +454,8 @@ public class ModelSinemys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.7F;
-        this.main.offsetX = -0.2F;
+        this.main.offsetY = -2.11667F;
+        this.main.offsetX = -0.25952F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(150);
         this.main.rotateAngleX = (float)Math.toRadians(20);

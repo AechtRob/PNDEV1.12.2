@@ -16,6 +16,7 @@
             "name": "C. polli",
             "entity": "lepidodendron:prehistoric_flora_cretapantodon",
             "rotate": false,
+            "scale": 1.087248,
             "default_rotation": 0
        	},
 		{

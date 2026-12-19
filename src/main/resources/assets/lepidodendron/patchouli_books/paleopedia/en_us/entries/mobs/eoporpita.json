@@ -16,6 +16,7 @@
 			"name": "E. medusa",
 			"entity": "lepidodendron:prehistoric_flora_eoporpita",
 			"rotate": false,
+			"scale": 1.058824,
 			"default_rotation": 0
 		},
 		{

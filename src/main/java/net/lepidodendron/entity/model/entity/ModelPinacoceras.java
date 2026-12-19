@@ -312,8 +312,8 @@ public class ModelPinacoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.8F;
-        this.Root.offsetX = -0.6F;
+        this.Root.offsetY = -0.75192F;
+        this.Root.offsetX = -0.52308F;
         this.Root.rotateAngleY = (float)Math.toRadians(242);
         this.Root.rotateAngleX = (float)Math.toRadians(-18);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -343,7 +343,7 @@ public class ModelPinacoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPinacoceras ee = (EntityPrehistoricFloraPinacoceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -458,7 +458,7 @@ public class ModelPinacoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraPinacoceras ee = (EntityPrehistoricFloraPinacoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 1.1f;
         }

@@ -130,8 +130,8 @@ public class ModelIdmonarachne extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.5F;
-        this.body.offsetX = -0.5F;
+        this.body.offsetY = -3.28125F;
+        this.body.offsetX = -0.52604F;
         this.body.rotateAngleY = (float)Math.toRadians(-120);
         this.body.rotateAngleX = (float)Math.toRadians(15);
         this.body.rotateAngleZ = (float)Math.toRadians(-10);

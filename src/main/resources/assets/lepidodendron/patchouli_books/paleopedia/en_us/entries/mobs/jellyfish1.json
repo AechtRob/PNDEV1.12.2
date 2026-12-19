@@ -16,6 +16,8 @@
 			"name": "A. aurita",
 			"entity": "lepidodendron:prehistoric_flora_jellyfish1",
 			"rotate": false,
+			"offset": 0.23125,
+			"scale": 1.472727,
 			"default_rotation": 0
 		},
 		{

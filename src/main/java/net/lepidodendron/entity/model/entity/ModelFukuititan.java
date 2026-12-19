@@ -502,8 +502,8 @@ public class ModelFukuititan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Fukuititan.offsetY = -0.6F;
-        this.Fukuititan.offsetX = 0.44F;
+        this.Fukuititan.offsetY = -0.95344F;
+        this.Fukuititan.offsetX = 0.49438F;
         this.Fukuititan.offsetZ = 2.0F;
         this.Fukuititan.rotateAngleY = (float)Math.toRadians(225);
         this.Fukuititan.rotateAngleX = (float)Math.toRadians(8);

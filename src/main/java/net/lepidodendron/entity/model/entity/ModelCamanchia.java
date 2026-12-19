@@ -310,17 +310,16 @@ public class ModelCamanchia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -1.509872F;
+        this.body.offsetX = 0.470428F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(202);
-        this.body.rotateAngleX = (float)Math.toRadians(32);
-        this.body.rotateAngleZ = (float)Math.toRadians(-12);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 4.80F;
+        float scaler = 5.037668F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.body.render(f);
         //Reset rotations, positions and sizing:
@@ -352,7 +351,7 @@ public class ModelCamanchia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3, this.tail};
         AdvancedModelRenderer[] Gills = {this.bookgill1, this.bookgill2, this.bookgill3, this.bookgill4, this.bookgill5, this.bookgill6};
 
-        if (isAtBottom || !e.isInWater()) {
+        if (isAtBottom || isBeached(e)) {
             this.chainWave(Gills, 0.5F, 0.05f, -2, f2, 0F);
             //Left
             this.swing(legleft, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);

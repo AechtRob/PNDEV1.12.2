@@ -16,6 +16,7 @@
             "name": "M. long",
             "entity": "lepidodendron:prehistoric_flora_mei",
             "rotate": false,
+            "scale": 1.446429,
             "default_rotation": 0
        	},
 		{

@@ -75,8 +75,8 @@ public class ModelAkasakiella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.3F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.42747F;
+        this.body.offsetX = 0.12878F;
         this.body.rotateAngleY = (float)Math.toRadians(-68);
         this.body.rotateAngleX = (float)Math.toRadians(15);
         this.body.rotateAngleZ = (float)Math.toRadians(-10);

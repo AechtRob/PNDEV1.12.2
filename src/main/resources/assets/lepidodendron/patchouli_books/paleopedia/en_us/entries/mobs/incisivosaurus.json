@@ -16,6 +16,7 @@
             "name": "I. gauthieri",
             "entity": "lepidodendron:prehistoric_flora_incisivosaurus",
             "rotate": false,
+            "scale": 2.131579,
             "default_rotation": 0
        	},
 		{

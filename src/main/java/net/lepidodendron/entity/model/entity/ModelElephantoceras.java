@@ -245,8 +245,8 @@ public class ModelElephantoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Shell1.offsetY = -1.0F;
-        this.Shell1.offsetX = -0.6F;
+        this.Shell1.offsetY = -1.03571F;
+        this.Shell1.offsetX = -0.57321F;
         this.Shell1.offsetZ = 2.0F;
         this.Shell1.rotateAngleY = (float)Math.toRadians(120);
         this.Shell1.rotateAngleX = (float)Math.toRadians(1);
@@ -273,6 +273,7 @@ public class ModelElephantoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -289,7 +290,7 @@ public class ModelElephantoceras extends ModelBasePalaeopedia {
 
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -313,7 +314,7 @@ public class ModelElephantoceras extends ModelBasePalaeopedia {
         this.chainWave(t1, speed, -0.25F, -2, f2, 0.5F);
         this.chainSwing(t1, speed, 0.1F, -2, f2, 0.5F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bob(Shell1, bobSpeed, 0.8F, false, f2, 2);
             this.Shell1.offsetZ = this.moveBoxExtended(speed, 0.2F, false, 0.5F, f2, 1);

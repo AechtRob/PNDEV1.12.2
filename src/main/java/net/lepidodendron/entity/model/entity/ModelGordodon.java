@@ -483,8 +483,8 @@ public class ModelGordodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.32F;
-        this.main.offsetX = 0.35F;
+        this.main.offsetY = -0.59926F;
+        this.main.offsetX = 0.23032F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(240);
         this.main.rotateAngleX = (float)Math.toRadians(1);

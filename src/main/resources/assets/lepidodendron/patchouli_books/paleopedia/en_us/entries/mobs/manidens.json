@@ -16,6 +16,7 @@
             "name": "M. condorensis",
             "entity": "lepidodendron:prehistoric_flora_manidens",
             "rotate": false,
+            "scale": 1.482759,
             "default_rotation": 0
        	},
 	{

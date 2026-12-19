@@ -16,6 +16,7 @@
             "name": "T. paradoxa",
             "entity": "lepidodendron:prehistoric_flora_teyujagua",
             "rotate": false,
+            "scale": 1.116883,
             "default_rotation": 0
        	},
 		{

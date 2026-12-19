@@ -1086,8 +1086,8 @@ public class ModelYezoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Shell.offsetY = -1.2F;
-        this.Shell.offsetX = 0.8F;
+        this.Shell.offsetY = -1.43437F;
+        this.Shell.offsetX = 0.62813F;
         this.Shell.rotateAngleY = (float)Math.toRadians(242);
         this.Shell.rotateAngleX = (float)Math.toRadians(-18);
         this.Shell.rotateAngleZ = (float)Math.toRadians(-8);
@@ -1117,7 +1117,7 @@ public class ModelYezoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraYezoceras ee = (EntityPrehistoricFloraYezoceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -1262,7 +1262,7 @@ public class ModelYezoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraYezoceras ee = (EntityPrehistoricFloraYezoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Shell.rotateAngleZ = (float) Math.toRadians(90);
             this.Shell.offsetX = -0.5f;
         }

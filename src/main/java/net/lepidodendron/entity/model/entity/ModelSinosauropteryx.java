@@ -425,7 +425,7 @@ public class ModelSinosauropteryx extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.hips.offsetY = -0.2F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetX = 0.39792F;
         this.hips.offsetZ = 5.2F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

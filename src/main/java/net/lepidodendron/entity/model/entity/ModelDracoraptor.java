@@ -418,8 +418,8 @@ public class ModelDracoraptor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.2515F;
-        this.hips.offsetX = -0.38689F;
+        this.hips.offsetY = -0.27928F;
+        this.hips.offsetX = -0.373F;
         this.hips.rotateAngleY = (float)Math.toRadians(115.0);
         this.hips.rotateAngleX = (float)Math.toRadians(2);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

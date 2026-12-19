@@ -60,8 +60,8 @@ public class ModelUncus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.2F;
-        this.main.offsetX = 0.7F;
+        this.main.offsetY = -2.33095F;
+        this.main.offsetX = 0.32798F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(29);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);

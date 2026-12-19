@@ -77,8 +77,8 @@ public class ModelFoordella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = -1.26088F;
+        this.body.offsetX = -0.01015F;
         this.body.rotateAngleY = (float)Math.toRadians(220);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);

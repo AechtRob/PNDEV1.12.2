@@ -373,8 +373,8 @@ public class ModelPtyktoptychion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.3F;
-        this.body.offsetX = 0.30F;
+        this.body.offsetY = -0.30938F;
+        this.body.offsetX = 0.28437F;
         this.body.rotateAngleY = (float)Math.toRadians(240);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
@@ -552,7 +552,7 @@ public class ModelPtyktoptychion extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPtyktoptychion ee = (EntityPrehistoricFloraPtyktoptychion) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.body.rotateAngleZ = (float) Math.toRadians(90);
             //this.body.offsetY = -0.2F;
            // this.bob(body, 0.5f, 2.5F, false, f2, 1);

@@ -88,7 +88,10 @@ public class EntityPrehistoricFloraGolshanichthys extends EntityPrehistoricFlora
 
 	@Override
 	protected float getAISpeedFish() {
-		if (this.isAtBottom() && this.bottomCooldown > 0 && (!this.getIsFast()) && (!this.isInLove())) {
+		if (this.getIsFast()) {
+			return 0.3F * 1.5F;
+		}
+		if (this.isAtBottom() && this.bottomCooldown > 0 && !this.isInLove()) {
 			return 0.23F;
 		}
 		return 0.3f;

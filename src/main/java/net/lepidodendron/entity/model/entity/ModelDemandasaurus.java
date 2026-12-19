@@ -540,8 +540,8 @@ public class ModelDemandasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Demandasaurus.offsetY = 0.8F;
-        this.Demandasaurus.offsetX = 0.35F;
+        this.Demandasaurus.offsetY = 0.56281F;
+        this.Demandasaurus.offsetX = 0.34281F;
         this.Demandasaurus.rotateAngleY = (float)Math.toRadians(220);
         this.Demandasaurus.rotateAngleX = (float)Math.toRadians(0);
         this.Demandasaurus.rotateAngleZ = (float)Math.toRadians(0);

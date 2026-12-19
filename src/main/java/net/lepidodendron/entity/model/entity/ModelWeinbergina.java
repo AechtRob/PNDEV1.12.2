@@ -241,17 +241,16 @@ public class ModelWeinbergina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.6F;
-        this.Body.offsetX = -0.1F;
+        this.Body.offsetY = -0.733252F;
+        this.Body.offsetX = -0.081039F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(0);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(73);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
         this.Body.scaleChildren = true;
-        float scaler = 1.2F;
+        float scaler = 1.140422F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Body.render(f);
         //Reset rotations, positions and sizing:
@@ -283,7 +282,7 @@ public class ModelWeinbergina extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] Tail = {this.Body2, this.Body3, this.Body4, this.Tail};
 
-        if (isAtBottom || !e.isInWater()) {
+        if (isAtBottom || isBeached(e)) {
             //Left
             this.swing(legL, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);
             this.swing(legL2, 0.5F, -0.5F, false, 1.0F, -0.5F, f2, 0.3F);

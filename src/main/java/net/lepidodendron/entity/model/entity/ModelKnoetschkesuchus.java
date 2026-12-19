@@ -334,8 +334,8 @@ public class ModelKnoetschkesuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.20F;
-        this.main.offsetX = -0.7F;
+        this.main.offsetY = -1.66875F;
+        this.main.offsetX = -0.71116F;
         this.main.rotateAngleY = (float)Math.toRadians(-246);
         this.main.rotateAngleX = (float)Math.toRadians(-16);
         this.main.rotateAngleZ = (float)Math.toRadians(-14);

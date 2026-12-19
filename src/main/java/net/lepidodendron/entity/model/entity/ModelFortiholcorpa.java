@@ -345,8 +345,8 @@ public class ModelFortiholcorpa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.scorpionfly.offsetY = -1.2F;
-        this.scorpionfly.offsetX = 0.2F;
+        this.scorpionfly.offsetY = -1.29864F;
+        this.scorpionfly.offsetX = 0.49593F;
         this.scorpionfly.rotateAngleY = (float)Math.toRadians(230);
         this.scorpionfly.rotateAngleX = (float)Math.toRadians(10);
         this.scorpionfly.rotateAngleZ = (float)Math.toRadians(0);

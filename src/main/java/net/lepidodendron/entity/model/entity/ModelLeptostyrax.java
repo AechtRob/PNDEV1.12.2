@@ -474,8 +474,8 @@ public class ModelLeptostyrax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.08F;
-        this.base.offsetX = 0.408F;
+        this.base.offsetY = 0.00333F;
+        this.base.offsetX = 0.43717F;
         this.base.rotateAngleY = (float)Math.toRadians(260);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -694,7 +694,7 @@ public class ModelLeptostyrax extends ModelBasePalaeopedia {
         EntityPrehistoricFloraLeptostyrax ee = (EntityPrehistoricFloraLeptostyrax) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

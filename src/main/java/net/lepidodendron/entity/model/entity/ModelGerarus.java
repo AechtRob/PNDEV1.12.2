@@ -337,8 +337,8 @@ public class ModelGerarus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.gerarus.offsetY = -1.5F;
-        this.gerarus.offsetX = -0.5F;
+        this.gerarus.offsetY = -1.59115F;
+        this.gerarus.offsetX = -0.55208F;
         this.gerarus.rotateAngleY = (float)Math.toRadians(210);
         this.gerarus.rotateAngleX = (float)Math.toRadians(80);
         this.gerarus.rotateAngleZ = (float)Math.toRadians(-120);

@@ -391,8 +391,8 @@ public class ModelSchugurocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = -1.55714F;
+        this.body.offsetX = 0.30134F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -419,13 +419,14 @@ public class ModelSchugurocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] Tail = {this.seg, this.seg2, this.seg3, this.seg4, this.seg5};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -474,7 +475,7 @@ public class ModelSchugurocaris extends ModelBasePalaeopedia {
             this.flap(legR13, speedLeg, degreeLeg, false, 6F, 0.5F, f2, 0.7F);
             this.flap(legL14, speedLeg, -degreeLeg, false, 6.5F, -0.5F, f2, 0.7F);
             this.flap(legR14, speedLeg, degreeLeg, false, 6.5F, 0.5F, f2, 0.7F);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 0.4F;
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
             }

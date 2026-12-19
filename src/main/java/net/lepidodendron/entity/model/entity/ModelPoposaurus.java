@@ -330,8 +330,8 @@ public class ModelPoposaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Poposaurus.offsetY = 0.4F;
-        this.Poposaurus.offsetX = 0.35F;
+        this.Poposaurus.offsetY = 0.38408F;
+        this.Poposaurus.offsetX = 0.36194F;
         this.Poposaurus.offsetZ = 2.0F;
         this.Poposaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Poposaurus.rotateAngleX = (float)Math.toRadians(0);

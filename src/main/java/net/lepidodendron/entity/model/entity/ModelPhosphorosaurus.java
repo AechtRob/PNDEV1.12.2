@@ -370,8 +370,8 @@ public class ModelPhosphorosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.0F;
-        this.main.offsetX = 0.15F;
+        this.main.offsetY = -0.0125F;
+        this.main.offsetX = 0.16875F;
         this.main.offsetZ = 1.0F;
         this.main.rotateAngleY = (float)Math.toRadians(130);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -415,7 +415,7 @@ public class ModelPhosphorosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraPhosphorosaurus ee = (EntityPrehistoricFloraPhosphorosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

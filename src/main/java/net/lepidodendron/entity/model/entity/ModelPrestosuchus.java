@@ -560,8 +560,8 @@ public class ModelPrestosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.20F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = 0.1545F;
+        this.hips.offsetX = 0.13412F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(120);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

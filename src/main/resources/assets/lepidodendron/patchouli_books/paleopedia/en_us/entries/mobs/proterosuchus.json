@@ -16,6 +16,7 @@
 			"name": "P. fergusi",
 			"entity": "lepidodendron:prehistoric_flora_proterosuchus",
 			"rotate": false,
+			"scale": 1.095541,
 			"default_rotation": 0
 		},
 		{

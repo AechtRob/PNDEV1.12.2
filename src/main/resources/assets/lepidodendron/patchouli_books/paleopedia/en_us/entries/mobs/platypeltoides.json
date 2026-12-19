@@ -16,6 +16,7 @@
 			"name": "P. cuervoae",
 			"entity": "lepidodendron:prehistoric_flora_platypeltoides",
 			"rotate": false,
+			"scale": 1.095541,
 			"default_rotation": 0
 		},
 		{

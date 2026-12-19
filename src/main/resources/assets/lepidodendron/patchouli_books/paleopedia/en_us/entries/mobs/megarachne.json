@@ -16,6 +16,7 @@
 			"name": "M. servinei",
 			"entity": "lepidodendron:prehistoric_flora_megarachne",
 			"rotate": false,
+			"scale": 1.117241,
 			"default_rotation": 0
 		},
 		{

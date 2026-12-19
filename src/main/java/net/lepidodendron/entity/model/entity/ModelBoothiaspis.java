@@ -137,17 +137,16 @@ public class ModelBoothiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.25F;
-        this.head.offsetX = -0.4F;
+        this.head.offsetY = -0.882755F;
+        this.head.offsetX = 0.394642F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float)Math.toRadians(120);
-        this.head.rotateAngleX = (float)Math.toRadians(1);
-        this.head.rotateAngleZ = (float)Math.toRadians(0);
+        this.head.rotateAngleY = (float) Math.toRadians(180);
+        this.head.rotateAngleX = (float) Math.toRadians(61);
+        this.head.rotateAngleZ = (float) Math.toRadians(-52);
         this.head.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 3.966702F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(head, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(tail, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, -0.1F, 0.0F);
         this.setRotateAngle(tail3, 0.0F, -0.1F, 0.0F);
@@ -168,6 +167,7 @@ public class ModelBoothiaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.15F;
@@ -175,7 +175,7 @@ public class ModelBoothiaspis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.5F;
         float deg = 1F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 1.5F;
             deg = 1.8F;
         }
@@ -184,7 +184,7 @@ public class ModelBoothiaspis extends ModelBasePalaeopedia {
             this.chainSwing(fishTail, speed*0.5F, 0.235F * deg, -2.6, f2, 1);
             this.swing(head, speed*0.5F, 0.16F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.head.offsetY = 1.15F;
                 this.head.rotateAngleY = (float)Math.toRadians(90);
                 this.bob(head, -speed*0.75F, 2F, false, f2, 1);

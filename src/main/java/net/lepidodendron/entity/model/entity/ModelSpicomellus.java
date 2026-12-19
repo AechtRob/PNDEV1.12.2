@@ -1707,8 +1707,8 @@ public class ModelSpicomellus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.6F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = 0.27187F;
+        this.main.offsetX = 0.09531F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

@@ -425,8 +425,8 @@ public class ModelCaelestiventus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = 0.25F;
-        this.chest.offsetX = 0.0F;
+        this.chest.offsetY = 0.30625F;
+        this.chest.offsetX = 0.025F;
         this.chest.offsetZ = 2.0F;
         this.chest.rotateAngleY = (float)Math.toRadians(120);
         this.chest.rotateAngleX = (float)Math.toRadians(1);

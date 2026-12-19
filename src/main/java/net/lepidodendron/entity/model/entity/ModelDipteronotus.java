@@ -241,8 +241,8 @@ public class ModelDipteronotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.2F;
-        this.body.offsetX = 1.2F;
+        this.body.offsetY = -2.34706F;
+        this.body.offsetX = 1.32868F;
         this.body.rotateAngleY = (float)Math.toRadians(200);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -273,6 +273,7 @@ public class ModelDipteronotus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Dapedium.offsetY = 1.15F;
@@ -280,7 +281,7 @@ public class ModelDipteronotus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -298,7 +299,7 @@ public class ModelDipteronotus extends ModelBasePalaeopedia {
 
 
             this.swing(body, speed, 0.3F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(270);
                 //this.Dapedium.offsetY = 1.15F;
                 this.bob(body, -speed, 5F, false, f2, 1);

@@ -248,8 +248,8 @@ public class ModelEoproscopia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.30F;
-        this.body.offsetX = -0.05F;
+        this.body.offsetY = -2.72279F;
+        this.body.offsetX = 0.96103F;
         this.body.rotateAngleY = (float)Math.toRadians(210);
         this.body.rotateAngleX = (float)Math.toRadians(40);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);

@@ -320,8 +320,8 @@ public class ModelGuizhouichthyosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = 0.45F;
+        this.main.offsetY = -0.85438F;
+        this.main.offsetX = 0.53438F;
         this.main.rotateAngleY = (float)Math.toRadians(230);
         this.main.rotateAngleX = (float)Math.toRadians(20);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -361,7 +361,7 @@ public class ModelGuizhouichthyosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraGuizhouichthyosaurus ee = (EntityPrehistoricFloraGuizhouichthyosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
 
         }
         else {

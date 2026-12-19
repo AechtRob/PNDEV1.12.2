@@ -283,8 +283,8 @@ public class ModelCeltedens extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -2.8F;
-        this.Hips.offsetX = -1.1F;
+        this.Hips.offsetY = -3.01429F;
+        this.Hips.offsetX = -1.04643F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);

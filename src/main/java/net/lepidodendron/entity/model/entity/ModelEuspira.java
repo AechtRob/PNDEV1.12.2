@@ -68,8 +68,8 @@ public class ModelEuspira extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.4F;
-        this.snail.offsetX = -0.1F;
+        this.snail.offsetY = -1.67125F;
+        this.snail.offsetX = -0.17911F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);

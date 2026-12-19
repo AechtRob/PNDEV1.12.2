@@ -359,8 +359,8 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.55F;
-        this.hips.offsetX = 0.15F;
+        this.hips.offsetY = 0.6942F;
+        this.hips.offsetX = 0.05893F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

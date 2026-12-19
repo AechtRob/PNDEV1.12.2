@@ -212,8 +212,8 @@ public class ModelTurbomesodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 1.4F;
+        this.body.offsetY = -1.22404F;
+        this.body.offsetX = 1.54423F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(100);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -250,6 +250,7 @@ public class ModelTurbomesodon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.35F;
@@ -257,7 +258,7 @@ public class ModelTurbomesodon extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -275,7 +276,7 @@ public class ModelTurbomesodon extends ModelBasePalaeopedia {
 
 
             this.swing(body, speed, 0.3F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 //this.body.offsetY = -0.10F;
                 this.bob(body, -speed, 5F, false, f2, 1);

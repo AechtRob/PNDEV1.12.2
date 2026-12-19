@@ -408,8 +408,8 @@ public class ModelPanacanthocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.8F;
-        this.Body.offsetX = -0.6F;
+        this.Body.offsetY = -1.9511F;
+        this.Body.offsetX = -0.57253F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(0);
@@ -445,6 +445,7 @@ public class ModelPanacanthocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Body.offsetY = 1.17F;
@@ -456,7 +457,7 @@ public class ModelPanacanthocaris extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] legsL = {this.thoracopod1L, this.thoracopod2L, this.thoracopod3L, this.thoracopod4L, this.thoracopod5L, this.thoracopod6L, this.thoracopod7L, this.thoracopod8L, this.thoracopod9L};
         AdvancedModelRenderer[] legsR = {this.thoracopod1R, this.thoracopod2R, this.thoracopod3R, this.thoracopod4R, this.thoracopod5R, this.thoracopod6R, this.thoracopod7R, this.thoracopod8R, this.thoracopod9R};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -471,7 +472,7 @@ public class ModelPanacanthocaris extends ModelBasePalaeopedia {
             this.swing(antennaR, speed, -0.55F, true, 0, -0F, f2, 0.3F);
             this.swing(antennaR_2, speed, -1.25F, true, 3, 0.5F, f2, 0.3F);
             //this.swing(Body, speed, 0.15F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Body.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Body.offsetY = 1.07F;
                 this.bob(Body, -speed, 5F, false, f2, 1);

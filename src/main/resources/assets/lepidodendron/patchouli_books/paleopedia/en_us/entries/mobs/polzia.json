@@ -16,6 +16,7 @@
             "name": "P. eldoctorensis",
             "entity": "lepidodendron:prehistoric_flora_polzia",
             "rotate": false,
+            "scale": 1.6875,
             "default_rotation": 0
        	},
 		{

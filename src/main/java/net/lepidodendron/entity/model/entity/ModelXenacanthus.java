@@ -217,8 +217,8 @@ public class ModelXenacanthus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.65F;
-        this.base.offsetX = 0.5F;
+        this.base.offsetY = -0.74766F;
+        this.base.offsetX = 0.54557F;
         this.base.rotateAngleX = (float)Math.toRadians(25);
         this.base.rotateAngleY = (float)Math.toRadians(240);
         this.base.rotateAngleZ = (float)Math.toRadians(-20);
@@ -242,6 +242,7 @@ public class ModelXenacanthus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -259,7 +260,7 @@ public class ModelXenacanthus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.66F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
         }
 
@@ -267,7 +268,7 @@ public class ModelXenacanthus extends ModelBasePalaeopedia {
         //this.tohead.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.03F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.48F * still, -3, f2, 0.5F * still);
 
@@ -286,7 +287,7 @@ public class ModelXenacanthus extends ModelBasePalaeopedia {
         this.flap(pelvicfinright, (float) (speed * 0.65), -0.4F, false, 1.8F, 0, f2, 0.75F);
         this.swing(pelvicfinright, (float) (speed * 0.65), -0.3F, true, 1, 0, f2, 0.75F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetY = -0.2F;
             this.bob(base, -speed * 1.8F, 2.5F, false, f2, 1);

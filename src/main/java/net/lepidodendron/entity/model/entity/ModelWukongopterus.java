@@ -517,8 +517,8 @@ public class ModelWukongopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.5F;
-        this.root.offsetX = -0.37F;
+        this.root.offsetY = -2.60274F;
+        this.root.offsetX = -0.33575F;
         this.root.rotateAngleY = (float)Math.toRadians(130);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

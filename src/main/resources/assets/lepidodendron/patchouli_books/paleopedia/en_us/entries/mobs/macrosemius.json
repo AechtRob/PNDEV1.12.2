@@ -16,6 +16,7 @@
 			"name": "M. rostratus",
 			"entity": "lepidodendron:prehistoric_flora_macrosemius",
 			"rotate": false,
+			"scale": 1.08,
 			"default_rotation": 0
 		},
 		{

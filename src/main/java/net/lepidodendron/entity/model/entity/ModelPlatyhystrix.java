@@ -356,8 +356,8 @@ public class ModelPlatyhystrix extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hip.offsetY = -0.6F;
-        this.Hip.offsetX = -0.2F;
+        this.Hip.offsetY = -0.625F;
+        this.Hip.offsetX = -0.15625F;
         this.Hip.rotateAngleY = (float)Math.toRadians(-250);
         this.Hip.rotateAngleX = (float)Math.toRadians(3);
         this.Hip.rotateAngleZ = (float)Math.toRadians(12);

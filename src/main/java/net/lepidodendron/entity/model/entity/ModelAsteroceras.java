@@ -363,8 +363,8 @@ public class ModelAsteroceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.8F;
-        this.Root.offsetX = -0.4F;
+        this.Root.offsetY = -2.02321F;
+        this.Root.offsetX = -0.53393F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
@@ -474,7 +474,7 @@ public class ModelAsteroceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAmmonite_Asteroceras ee = (EntityPrehistoricFloraAmmonite_Asteroceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.Root.rotateAngleZ = (float) Math.toRadians(90);
             this.Root.offsetY = 0f;
         }

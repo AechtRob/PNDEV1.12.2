@@ -743,13 +743,13 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.7F;
-        this.body.offsetX = 0.6F;
-        this.body.rotateAngleY = (float) Math.toRadians(210);
-        this.body.rotateAngleX = (float) Math.toRadians(8);
-        this.body.rotateAngleZ = (float) Math.toRadians(-4);
+        this.body.offsetY = -0.725645F;
+        this.body.offsetX = 0.620708F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 0.9F;
+        float scaler = 0.89794F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(appendageL1, 0.5236F, -0.1745F, 0.0F);
@@ -813,7 +813,6 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
         this.setRotateAngle(tailR1, 0.0F, 0.5236F, 0.1745F);
         this.setRotateAngle(tailR2, 0.0F, 0.5236F, 0.2618F);
         this.setRotateAngle(tailR3, 0.0F, -0.1745F, 0.0F);
-        this.setRotateAngle(body, 0.5F, 4.0F, -0.2F);
         //End of pose, now render the model:
         this.body.render(f);
         //Reset rotations, positions and sizing:
@@ -830,12 +829,13 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 0.9F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -920,7 +920,7 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
             this.chainSwing(bodyF, 0.2F, 0.2F, -3, f2, 0.5F);
             this.chainWave(bodyF, 0.28F, 0.15f, -3, f2, 0.55F);
 
-            if (!e.isInWater()) {
+            if (beached) {
 
                 this.bob(body, -speed * 1.5F, 2.5F, false, f2, 1);
             }

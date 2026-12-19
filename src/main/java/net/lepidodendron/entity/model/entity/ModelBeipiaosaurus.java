@@ -794,8 +794,8 @@ public class ModelBeipiaosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.91627F;
+        this.main.offsetX = -0.02182F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(5);

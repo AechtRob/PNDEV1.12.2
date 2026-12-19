@@ -16,6 +16,7 @@
 			"name": "P. doylei",
 			"entity": "lepidodendron:prehistoric_flora_pituriaspis",
 			"rotate": false,
+			"scale": 1.140845,
 			"default_rotation": 0
 		},
 		{

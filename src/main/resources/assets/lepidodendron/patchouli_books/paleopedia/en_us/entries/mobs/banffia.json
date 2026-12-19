@@ -16,6 +16,7 @@
 			"name": "B. constricta",
 			"entity": "lepidodendron:prehistoric_flora_banffia",
 			"rotate": false,
+			"scale": 1.194444,
 			"default_rotation": 0
 		},
 		{

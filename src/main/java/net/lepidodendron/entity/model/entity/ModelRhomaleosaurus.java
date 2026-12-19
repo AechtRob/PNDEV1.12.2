@@ -445,8 +445,8 @@ public class ModelRhomaleosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.55F;
-        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.50395F;
+        this.root.offsetX = 0.09868F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -558,7 +558,7 @@ public class ModelRhomaleosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraRhomaleosaurus ee = (EntityPrehistoricFloraRhomaleosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

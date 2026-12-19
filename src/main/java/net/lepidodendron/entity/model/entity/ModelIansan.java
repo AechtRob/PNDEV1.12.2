@@ -178,14 +178,14 @@ public class ModelIansan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.35F;
-        this.main.offsetX = 0.5F;
+        this.main.offsetY = -1.399999F;
+        this.main.offsetX = 0.534368F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(220);
-        this.main.rotateAngleX = (float)Math.toRadians(20);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(61);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.800848F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -206,6 +206,7 @@ public class ModelIansan extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4};
@@ -216,7 +217,7 @@ public class ModelIansan extends ModelBasePalaeopedia {
 //        AdvancedModelRenderer[] leftwings = {this.leftwing, this.leftwing2, this.leftwing3, this.leftwing4};
 //        AdvancedModelRenderer[] rightwings = {this.rightwing, this.rightwing2, this.rightwing3, this.rightwing4};
         float speed = 0.1F;
-        if (!e.isInWater()) { // if not in water
+        if (beached) { // if not in water
             speed = 0.7F * 0.5F;
         } else if (!ee.getIsMoving()) {
             speed = 0.7F * 0.13F;
@@ -224,7 +225,7 @@ public class ModelIansan extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (!e.isInWater()) {
+            if (beached) {
 
                 //this.bob(body, speed, 5F, false, f2, 1);
                 this.chainWave(fishTail, speed * 0.1F, 0.05F, -3, f2, 1);
@@ -235,7 +236,7 @@ public class ModelIansan extends ModelBasePalaeopedia {
 
             this.flap(backleftfin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             //this.swing(backleftfin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (ee.getIsMoving() || e.isInWater()) { //if moving, slap fins
+            if (ee.getIsMoving() || !beached) { //if moving, slap fins
                 //this.flap(LeftPectoral, speed * 2.5F, 0.4F, true, -3, 0, f2, 1);
                 //this.flap(RightPectoral, speed* 2.5F, -0.4F, true, -3, 0, f2, 1);
 //                this.chainFlap(leftwings, speed * 2.5F, 0.15F, 0, f2, 1);

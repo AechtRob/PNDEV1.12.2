@@ -369,7 +369,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.mainbody.offsetY = 0.4F;
-        this.mainbody.offsetX = 0.2F;
+        this.mainbody.offsetX = 0.25909F;
         this.mainbody.offsetZ = 2.0F;
         this.mainbody.rotateAngleY = (float)Math.toRadians(120);
         this.mainbody.rotateAngleX = (float)Math.toRadians(0);

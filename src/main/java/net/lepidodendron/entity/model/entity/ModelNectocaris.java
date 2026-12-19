@@ -161,17 +161,16 @@ public class ModelNectocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.6F;
-        this.main.offsetX = -1.0F;
+        this.main.offsetY = -3.206345F;
+        this.main.offsetX = -0.938668F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(1);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(61);
+        this.main.rotateAngleZ = (float) Math.toRadians(-52);
         this.main.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 4.383456F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.main.render(f);
         //Reset rotations, positions and sizing:
@@ -200,6 +199,7 @@ public class ModelNectocaris extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -224,7 +224,7 @@ public class ModelNectocaris extends ModelBasePalaeopedia {
             tailHdegree = 0.3F * 0.2F;
             tailSwing = 0.6F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         } else {
             this.main.offsetY = -0.18F;
@@ -262,7 +262,7 @@ public class ModelNectocaris extends ModelBasePalaeopedia {
         this.chainSwing(fishTail, speed * 4F, tailHdegree * 3F, -3, f2, 1);
         this.chainWave(fishTail, speed * 4F, tailVdegree * 3F, -3, f2, 1);
         
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             //this.timorebestia.offsetY = 1.2F - 1.18F;
             this.bob(main, -speed * 3F, 2F, false, f2, 1);

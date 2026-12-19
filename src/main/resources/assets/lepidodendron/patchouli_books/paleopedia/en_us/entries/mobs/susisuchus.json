@@ -16,6 +16,7 @@
       "name": "Susisuchus sp.",
       "entity": "lepidodendron:prehistoric_flora_susisuchus",
       "rotate": false,
+      "scale": 0.933333,
       "default_rotation": 0
     },
     {

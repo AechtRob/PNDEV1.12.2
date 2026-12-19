@@ -258,6 +258,7 @@ public class ModelSteurbautichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
        // this.Steurbautichthys.offsetY = 0F;
@@ -265,7 +266,7 @@ public class ModelSteurbautichthys extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body3, this.Body4, this.Body5};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -283,7 +284,7 @@ public class ModelSteurbautichthys extends ModelBasePalaeopedia {
 
 
             this.swing(Steurbautichthys, speed*0.75F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Steurbautichthys.rotateAngleZ = (float) Math.toRadians(90);
                 this.Steurbautichthys.offsetY = -0.28F;
                 this.bob(Steurbautichthys, speed*1.5F, 5F, false, f2, 1);

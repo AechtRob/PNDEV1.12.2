@@ -181,8 +181,8 @@ public class ModelEbenaqua extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = 0.2F;
-        this.base.offsetX = -0F;
+        this.base.offsetY = 0.10057F;
+        this.base.offsetX = -0.24148F;
         this.base.rotateAngleY = (float)Math.toRadians(220);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -210,6 +210,7 @@ public class ModelEbenaqua extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.base.offsetY = -0.1F;
@@ -217,7 +218,7 @@ public class ModelEbenaqua extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body3};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -231,7 +232,7 @@ public class ModelEbenaqua extends ModelBasePalaeopedia {
             this.flap(pectoralfinleft, speed * 1.5F, -0.25F, false, 0F, 0.1F, f2, 1F);
             this.swing(pectoralfinright, speed * 1.5F, 0.65F, false, 0F, -0.2F, f2, 1F);
             this.swing(pectoralfinleft, speed * 1.5F, -0.65F, false, 0F, 0.2F, f2, 1F);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.base.rotateAngleZ = (float) Math.toRadians(90);
                 this.base.offsetX = -0.5F;
                 this.bob(base, -speed, 5F, false, f2, 1);

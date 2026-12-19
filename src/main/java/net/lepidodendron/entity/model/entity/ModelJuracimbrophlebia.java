@@ -305,8 +305,8 @@ public class ModelJuracimbrophlebia extends ModelBasePalaeopedia {
 
     @Override
     public void renderStaticBook(float f) {
-        this.Juracimbrophlebia.offsetY = -2.48306F;
-        this.Juracimbrophlebia.offsetX = 0.34777F;
+        this.Juracimbrophlebia.offsetY = -3.14712F;
+        this.Juracimbrophlebia.offsetX = 0.83605F;
         this.Juracimbrophlebia.rotateAngleY = (float)Math.toRadians(245.0);
         this.Juracimbrophlebia.rotateAngleX = (float)Math.toRadians(38);
         this.Juracimbrophlebia.rotateAngleZ = (float)Math.toRadians(-8);

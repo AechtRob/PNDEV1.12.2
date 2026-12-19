@@ -212,8 +212,8 @@ public class ModelCaturus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.4F;
-        this.Body.offsetX = 0.4F;
+        this.Body.offsetY = -0.15329F;
+        this.Body.offsetX = 0.44569F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -248,6 +248,7 @@ public class ModelCaturus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -264,7 +265,7 @@ public class ModelCaturus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -272,7 +273,7 @@ public class ModelCaturus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.29F * still, -0.85, f2, 0.5F * still);
             this.swing(Body, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -291,7 +292,7 @@ public class ModelCaturus extends ModelBasePalaeopedia {
         this.swing(PelvicFinR, (float) (speed * 0.65), -0.18F, true, 1, 0, f2, 0.5F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Body.rotateAngleZ = (float) Math.toRadians(90);
             this.Body.offsetY = -0.27F;
             this.bob(Body, -speed * 3.2F, 2.5F, false, f2, 1);

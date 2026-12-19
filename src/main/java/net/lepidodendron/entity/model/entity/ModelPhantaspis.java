@@ -181,17 +181,16 @@ public class ModelPhantaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Group.offsetY = -2.66687F;
-        this.Group.offsetX = -1.1694F;
+        this.Group.offsetY = -3.222781F;
+        this.Group.offsetX = -0.926049F;
         this.Group.offsetZ = 2.0F;
-        this.Group.rotateAngleY = (float)Math.toRadians(120);
-        this.Group.rotateAngleX = (float)Math.toRadians(0);
-        this.Group.rotateAngleZ = (float)Math.toRadians(0);
+        this.Group.rotateAngleY = (float) Math.toRadians(180);
+        this.Group.rotateAngleX = (float) Math.toRadians(73);
+        this.Group.rotateAngleZ = (float) Math.toRadians(-32);
         this.Group.scaleChildren = true;
-        float scaler = 2.78973F;
+        float scaler = 2.906523F;
         this.Group.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Group, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Group.render(f);
         //Reset rotations, positions and sizing:

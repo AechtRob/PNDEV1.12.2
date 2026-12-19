@@ -643,8 +643,8 @@ public class ModelEchinochimaera extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.0F;
-        this.root.offsetX = 0.8F;
+        this.root.offsetY = -1.0651F;
+        this.root.offsetX = 0.89115F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);
@@ -703,6 +703,7 @@ public class ModelEchinochimaera extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.root.offsetY = 0F;
@@ -713,7 +714,7 @@ public class ModelEchinochimaera extends ModelBasePalaeopedia {
             AdvancedModelRenderer[] fishTailM = {this.tailmale, this.tailmale2, this.tailmale3, this.tailmale4};
 
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.6F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -741,7 +742,7 @@ public class ModelEchinochimaera extends ModelBasePalaeopedia {
             }
 
             this.swing(root, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.root.rotateAngleZ = (float) Math.toRadians(90);
                 //this.root.offsetY = 0.58F;
                 this.bob(root, -speed, 5F, false, f2, 1);

@@ -491,8 +491,8 @@ public class ModelMarshosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.6F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = 0.21063F;
+        this.hips.offsetX = 0.17F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(240);
         this.hips.rotateAngleX = (float)Math.toRadians(-0);

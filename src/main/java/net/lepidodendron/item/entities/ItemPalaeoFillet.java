@@ -31,8 +31,8 @@ public class ItemPalaeoFillet extends ElementsLepidodendronMod.ModElement {
 	@Override
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		OreDictionary.registerOre("foodCooked", ItemPalaeoScampi.block);
-		OreDictionary.registerOre("listAllmeatcooked", ItemPalaeoScampi.block);
+		OreDictionary.registerOre("foodCooked", ItemPalaeoFillet.block);
+		OreDictionary.registerOre("listAllmeatcooked", ItemPalaeoFillet.block);
 	}
 
 	@SideOnly(Side.CLIENT)

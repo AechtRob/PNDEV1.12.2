@@ -154,16 +154,15 @@ public class ModelAmpyx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.AmpyxMain.offsetY = -1.98457F;
-        this.AmpyxMain.offsetX = 0.34589F;
-        this.AmpyxMain.rotateAngleY = (float) Math.toRadians(210);
-        this.AmpyxMain.rotateAngleX = (float) Math.toRadians(8);
-        this.AmpyxMain.rotateAngleZ = (float) Math.toRadians(-4);
+        this.AmpyxMain.offsetY = -1.970252F;
+        this.AmpyxMain.offsetX = 0.244324F;
+        this.AmpyxMain.rotateAngleY = (float) Math.toRadians(180);
+        this.AmpyxMain.rotateAngleX = (float) Math.toRadians(73);
+        this.AmpyxMain.rotateAngleZ = (float) Math.toRadians(-52);
         this.AmpyxMain.scaleChildren = true;
-        float scaler = 3.66535F;
+        float scaler = 3.937627F;
         this.AmpyxMain.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(AmpyxMain, 0.5F, 4.2236F, -0.2F);
         //End of pose, now render the model:
         this.AmpyxMain.render(f);
         //Reset rotations, positions and sizing:

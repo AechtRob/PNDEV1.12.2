@@ -360,8 +360,8 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = -0.44167F;
+        this.main.offsetX = 0.29896F;
         this.main.offsetZ = 2.0F;
         this.main.scaleChildren = true;
         float scaler = 0.55F;
@@ -495,12 +495,13 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         //this.Mixosaurus.offsetY = 1F;
         //this.Mixosaurus.offsetZ = 1.0F;
-        if(e.isInWater()) {
+        if(!beached) {
 
             //this.Mixosaurus.offsetY = -0.2F;
 
@@ -519,7 +520,7 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.5F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         ((EntityPrehistoricFloraCallawayia)e).tailBuffer.applyChainSwingBuffer(fishTail);
@@ -530,7 +531,7 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
         //if (e.isInWater()) {
 
-         if(!e.isInWater()) {
+         if(beached) {
 
              this.bob(main, -speed, 1.5F, false, f2, 1);
 
@@ -543,7 +544,7 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
             }
             */
         //Animation values need tweaking
-        if (e.isInWater()) {
+        if (!beached) {
             if (!ee.getIsFast()) {
                 this.chainSwing(fishTail, speed * still, 0.35F * still, -3, f2, 0.5F * still);
             }

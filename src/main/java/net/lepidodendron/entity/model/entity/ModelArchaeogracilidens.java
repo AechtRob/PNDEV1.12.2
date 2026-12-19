@@ -387,8 +387,8 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = 0.35F;
+        this.main.offsetY = -0.475F;
+        this.main.offsetX = 0.1F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -572,7 +572,7 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
         EntityPrehistoricFloraArchaeogracilidens ee = (EntityPrehistoricFloraArchaeogracilidens) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

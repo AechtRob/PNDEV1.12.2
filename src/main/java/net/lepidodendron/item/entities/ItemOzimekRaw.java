@@ -38,7 +38,7 @@ public class ItemOzimekRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_ozimek", ItemOzimekRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemOzimekRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemOzimekRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemOzimekRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemOzimekRaw.block);
 	}
 

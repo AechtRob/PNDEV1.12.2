@@ -459,8 +459,8 @@ public class ModelCamarasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = 0.50F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = 0.19062F;
+        this.base.offsetX = 0.18594F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(220);
         this.base.rotateAngleX = (float)Math.toRadians(-2);

@@ -38,7 +38,7 @@ public class ItemBorealopeltaRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_borealopelta", ItemBorealopeltaRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemBorealopeltaRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemBorealopeltaRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemBorealopeltaRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemBorealopeltaRaw.block);
 	}
 

@@ -655,7 +655,7 @@ public class ModelHexanchus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraHexanchus ee = (EntityPrehistoricFloraHexanchus) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

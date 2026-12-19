@@ -90,8 +90,8 @@ public class ModelNotopala extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.6F;
-        this.snail.offsetX = -0.08F;
+        this.snail.offsetY = -1.77188F;
+        this.snail.offsetX = -0.1425F;
         this.snail.rotateAngleY = (float)Math.toRadians(235);
         this.snail.rotateAngleX = (float)Math.toRadians(8);
         this.snail.rotateAngleZ = (float)Math.toRadians(-8);

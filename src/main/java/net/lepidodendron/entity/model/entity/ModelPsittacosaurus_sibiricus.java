@@ -386,8 +386,8 @@ public class ModelPsittacosaurus_sibiricus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.1F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.05703F;
+        this.body.offsetX = 0.01562F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(220);
         this.body.rotateAngleX = (float)Math.toRadians(12);

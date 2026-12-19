@@ -307,8 +307,8 @@ public class ModelValdotriton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.5F;
-        this.hips.offsetX = 0F;
+        this.hips.offsetY = -3.04297F;
+        this.hips.offsetX = 0.23438F;
         this.hips.offsetZ = 2.5F;
         this.hips.rotateAngleY = (float)Math.toRadians(235);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

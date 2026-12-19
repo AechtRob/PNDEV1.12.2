@@ -16,6 +16,7 @@
             "name": "X. mirabilis",
             "entity": "lepidodendron:prehistoric_flora_xiushanosteus",
             "rotate": false,
+            "scale": 2.131579,
             "default_rotation": 0
        },
 {

@@ -147,8 +147,8 @@ public class ModelArchocyrtus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -3.0F;
-        this.Body.offsetX = -0.4F;
+        this.Body.offsetY = -3.0744F;
+        this.Body.offsetX = -0.7869F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
         this.Body.rotateAngleZ = (float)Math.toRadians(0);

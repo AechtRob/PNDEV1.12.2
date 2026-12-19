@@ -16,6 +16,7 @@
             "name": "L. somnii",
             "entity": "lepidodendron:prehistoric_flora_litorosuchus",
             "rotate": false,
+            "scale": 1.109589,
             "default_rotation": 0
        	},
 		{

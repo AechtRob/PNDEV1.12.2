@@ -75,7 +75,7 @@ public class BlockCinnamonLeaves extends ElementsLepidodendronMod.ModElement {
 		@Nullable
 		@Override
 		public CustomTrigger getModTrigger() {
-			return ModTriggers.CLICK_TROCHODENDROIDES;
+			return ModTriggers.CLICK_CINNAMON;
 		}
 
 		@Override

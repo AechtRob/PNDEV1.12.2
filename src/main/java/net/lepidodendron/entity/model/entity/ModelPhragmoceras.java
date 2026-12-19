@@ -272,8 +272,8 @@ public class ModelPhragmoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 1.0F;
+        this.body.offsetY = -0.71029F;
+        this.body.offsetX = 1.07353F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -300,6 +300,7 @@ public class ModelPhragmoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //float offsetY = 1.40F;
@@ -317,7 +318,7 @@ public class ModelPhragmoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.arm10, this.armb10};
 
         float speed = 0.15F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -351,7 +352,7 @@ public class ModelPhragmoceras extends ModelBasePalaeopedia {
         this.chainWave(tentacle2, speed, -0.25F, -2, f2, 1F);
         this.chainSwing(tentacle2, speed, 0.1F, -1.5, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.body.rotateAngleX = (float) Math.toRadians(35);
             this.bob(body, speed, 0.25F, false, f2, 2);
             this.walk(body, speed, 0.15F, false, 1F, 0F, f2, 1F);

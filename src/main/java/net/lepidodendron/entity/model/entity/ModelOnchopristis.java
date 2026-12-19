@@ -277,8 +277,8 @@ public class ModelOnchopristis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.5F;
-        this.head.offsetX = 0.1F;
+        this.head.offsetY = -0.4375F;
+        this.head.offsetX = 0.09688F;
         this.head.rotateAngleY = (float)Math.toRadians(230);
         this.head.rotateAngleX = (float)Math.toRadians(18);
         this.head.rotateAngleZ = (float)Math.toRadians(-8);
@@ -975,7 +975,7 @@ public class ModelOnchopristis extends ModelBasePalaeopedia {
         EntityPrehistoricFloraOnchopristis ee = (EntityPrehistoricFloraOnchopristis) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);

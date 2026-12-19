@@ -239,6 +239,7 @@ public class ModelSemionotus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.head.offsetY = 1.2F;
@@ -248,7 +249,7 @@ public class ModelSemionotus extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.tail};
         float speed = 0.46F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.89F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -264,7 +265,7 @@ public class ModelSemionotus extends ModelBasePalaeopedia {
             this.swing(pectoralfinR, speed * 0.8F, 0.65F, false, 0F, -0.2F, f2, 1F);
             this.swing(pectoralfinL, speed * 0.8F, -0.65F, false, 0F, 0.2F, f2, 1F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.head.rotateAngleZ = (float) Math.toRadians(90);
                 this.head.offsetY = 1.20F;
                 this.bob(head, -speed, 5F, false, f2, 1);

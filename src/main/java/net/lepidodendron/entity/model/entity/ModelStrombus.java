@@ -246,8 +246,8 @@ public class ModelStrombus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -0.8F;
-        this.snail.offsetX = 0.2F;
+        this.snail.offsetY = -1.02604F;
+        this.snail.offsetX = 0.03047F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(0);
@@ -295,7 +295,7 @@ public class ModelStrombus extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
         EntityPrehistoricFloraStrombus ee = (EntityPrehistoricFloraStrombus) entitylivingbaseIn;
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                this.snail.offsetY = -0.2F;
                 animHop(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);

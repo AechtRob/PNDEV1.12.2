@@ -16,6 +16,8 @@
             "name": "C. gadiforme",
             "entity": "lepidodendron:prehistoric_flora_conchopoma",
             "rotate": false,
+            "scale": 1.102041,
+            "offset": -0.009375,
             "default_rotation": 0
        	},
 		{

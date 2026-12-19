@@ -94,8 +94,8 @@ public class ModelBathrotomaria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.2F;
-        this.snail.offsetX = -0.2F;
+        this.snail.offsetY = -1.64034F;
+        this.snail.offsetX = -0.45568F;
         this.snail.rotateAngleY = (float)Math.toRadians(-68);
         this.snail.rotateAngleX = (float)Math.toRadians(15);
         this.snail.rotateAngleZ = (float)Math.toRadians(-10);

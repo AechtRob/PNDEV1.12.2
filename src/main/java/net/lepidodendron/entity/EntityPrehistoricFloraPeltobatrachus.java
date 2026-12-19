@@ -77,6 +77,16 @@ public class EntityPrehistoricFloraPeltobatrachus extends EntityPrehistoricFlora
 	}
 
 	@Override
+	public boolean placesNest() {
+		return true;
+	}
+
+	@Override
+	public boolean isNestMound() {
+		return true;
+	}
+
+	@Override
 	public String getTexture() {
 		return this.getTexture();
 	}
@@ -88,7 +98,7 @@ public class EntityPrehistoricFloraPeltobatrachus extends EntityPrehistoricFlora
 
 	@Override
 	public boolean laysEggs() {
-		return false;
+		return true;
 	}
 
 	public float getAISpeedLand() {
@@ -146,7 +156,7 @@ public class EntityPrehistoricFloraPeltobatrachus extends EntityPrehistoricFlora
 		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, false));
 		tasks.addTask(3, new AttackAI(this, 1.6D, false, this.getAttackLength()));
 		tasks.addTask(4, new PanicAI(this, 1.0));
-		tasks.addTask(5, new LandWanderLayInWater(this));
+		tasks.addTask(5, new LandWanderNestInBlockAI(this));
 		tasks.addTask(6, new LandWanderFollowParent(this, 1.05D));
 		tasks.addTask(7, new LandWanderAvoidWaterAI(this, 1.0D, 60));
 		tasks.addTask(8, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));

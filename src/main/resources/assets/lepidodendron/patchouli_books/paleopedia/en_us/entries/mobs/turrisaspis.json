@@ -16,6 +16,7 @@
 			"name": "T. elektor",
 			"entity": "lepidodendron:prehistoric_flora_turrisaspis",
 			"rotate": false,
+			"scale": 1.255814,
 			"default_rotation": 0
 		},
 		{

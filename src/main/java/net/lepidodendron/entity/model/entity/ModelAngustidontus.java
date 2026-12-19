@@ -400,8 +400,8 @@ public class ModelAngustidontus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.6F;
-        this.bone.offsetX = -0.3F;
+        this.bone.offsetY = -2.00025F;
+        this.bone.offsetX = -0.25382F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(1);
         this.bone.rotateAngleZ = (float)Math.toRadians(0);
@@ -435,12 +435,13 @@ public class ModelAngustidontus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 0F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -516,7 +517,7 @@ public class ModelAngustidontus extends ModelBasePalaeopedia {
             this.chainSwing(bodyF, 0.2F, 0.2F, -3, f2, 0.5F);
             this.chainWave(bodyF, 0.28F, 0.18f, -3, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.body.offsetY = 0F;
                 this.bob(bone, -speed * 1.5F, 2.5F, false, f2, 1);
             } else {

@@ -367,8 +367,8 @@ public class ModelPetrolacosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.3F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetY = -2.1625F;
+        this.hips.offsetX = 0.025F;
         this.hips.offsetZ = 10.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(10);

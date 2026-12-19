@@ -249,8 +249,8 @@ public class ModelCaptorhinus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Captorhinus.offsetY = 0.0F;
-        this.Captorhinus.offsetX = 0.2F;
+        this.Captorhinus.offsetY = 0.01111F;
+        this.Captorhinus.offsetX = 0.15F;
         this.Captorhinus.offsetZ = 0.8F;
         this.Captorhinus.rotateAngleY = (float)Math.toRadians(202);
         this.Captorhinus.rotateAngleX = (float)Math.toRadians(32);

@@ -359,8 +359,8 @@ public class ModelGooloogongia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.4F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -1.39155F;
+        this.main.offsetX = 0.09291F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -518,7 +518,7 @@ public class ModelGooloogongia extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!isBeached(e)) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.3, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.43F * still, -0.7, f2, 0.5F * still);
             this.swing(main, speed, 0.1F * still, true, 0, 0, f2, 0.7F * still);

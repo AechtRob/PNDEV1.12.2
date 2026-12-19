@@ -486,8 +486,8 @@ public class ModelStruthiocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.3F;
-        this.main.offsetX = -0.1F;
+        this.main.offsetY = 0.16719F;
+        this.main.offsetX = -0.09219F;
         this.main.rotateAngleY = (float)Math.toRadians(230);
         this.main.rotateAngleX = (float)Math.toRadians(2);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

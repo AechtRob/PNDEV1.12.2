@@ -16,6 +16,7 @@
             "name": "C. dispar",
             "entity": "lepidodendron:prehistoric_flora_camptosaurus",
             "rotate": false,
+            "offset": 0.014063,
             "default_rotation": 0
        	},
 		{

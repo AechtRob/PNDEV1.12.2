@@ -233,8 +233,8 @@ public class ModelEupodophis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.4F;
-        this.main.offsetX = 0.4F;
+        this.main.offsetY = -2.51719F;
+        this.main.offsetX = 0.45859F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(90);
         this.main.rotateAngleX = (float)Math.toRadians(0);

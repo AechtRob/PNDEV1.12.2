@@ -327,17 +327,16 @@ public class ModelSaccocoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Base.offsetY = -2.4F;
-        this.Base.offsetX = 0.0F;
+        this.Base.offsetY = -2.808963F;
+        this.Base.offsetX = 0.187417F;
         this.Base.offsetZ = 2.0F;
-        this.Base.rotateAngleY = (float)Math.toRadians(120);
-        this.Base.rotateAngleX = (float)Math.toRadians(0);
-        this.Base.rotateAngleZ = (float)Math.toRadians(0);
+        this.Base.rotateAngleY = (float) Math.toRadians(180);
+        this.Base.rotateAngleX = (float) Math.toRadians(73);
+        this.Base.rotateAngleZ = (float) Math.toRadians(-32);
         this.Base.scaleChildren = true;
-        float scaler = 3.0F;
+        float scaler = 2.948893F;
         this.Base.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Base, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Arm1, 0.3F, -0.3F, 0.0F);
         this.setRotateAngle(Arm2, -0.7F, 0.3F, 0.0F);
         this.setRotateAngle(Arm3, 0.3F, -0.3F, 0.0F);
@@ -397,7 +396,7 @@ public class ModelSaccocoma extends ModelBasePalaeopedia {
         this.Armbase5.scaleChildren = false;
         this.Armbase5.setScaleY(1.0F);
 
-        if (entitySaccocoma.isReallyInWater()) {
+        if (!isBeached(entitySaccocoma)) {
             this.bob(Base, 0.2F, 2.5F, false, f2, 1);
         }
         else {
@@ -423,7 +422,7 @@ public class ModelSaccocoma extends ModelBasePalaeopedia {
     public void setLivingAnimations(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);        this.resetToDefaultPose();
         EntityPrehistoricFloraSaccocoma ee = (EntityPrehistoricFloraSaccocoma) entitylivingbaseIn;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 

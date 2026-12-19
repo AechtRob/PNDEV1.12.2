@@ -288,8 +288,8 @@ public class ModelMariella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.2F;
-        this.base.offsetX = 1.2F;
+        this.base.offsetY = -1.66875F;
+        this.base.offsetX = 0.21562F;
         this.base.rotateAngleY = (float)Math.toRadians(290);
         this.base.rotateAngleX = (float)Math.toRadians(0);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -319,7 +319,7 @@ public class ModelMariella extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraMariella ee = (EntityPrehistoricFloraMariella) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -443,7 +443,7 @@ public class ModelMariella extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraMariella ee = (EntityPrehistoricFloraMariella) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

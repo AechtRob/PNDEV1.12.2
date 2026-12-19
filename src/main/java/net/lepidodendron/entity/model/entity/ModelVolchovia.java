@@ -273,13 +273,13 @@ public class ModelVolchovia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.60F;
-        this.main.offsetX = 0.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(202);
-        this.main.rotateAngleX = (float)Math.toRadians(22);
-        this.main.rotateAngleZ = (float)Math.toRadians(-12);
+        this.main.offsetY = -0.507979F;
+        this.main.offsetX = -1.685783F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(74);
+        this.main.rotateAngleZ = (float) Math.toRadians(-25);
         this.main.scaleChildren = true;
-        float scaler = 4.80F;
+        float scaler = 4.97869F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

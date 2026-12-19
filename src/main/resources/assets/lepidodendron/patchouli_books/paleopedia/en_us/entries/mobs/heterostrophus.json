@@ -16,6 +16,7 @@
             "name": "H. latus",
             "entity": "lepidodendron:prehistoric_flora_heterostrophus",
             "rotate": false,
+            "scale": 1.094595,
             "default_rotation": 0
        	},
 		{

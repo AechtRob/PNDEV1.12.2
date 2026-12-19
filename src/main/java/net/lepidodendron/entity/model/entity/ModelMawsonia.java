@@ -335,8 +335,8 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.40F;
-        this.Body.offsetX = 0.175F;
+        this.Body.offsetY = -0.38676F;
+        this.Body.offsetX = 0.20147F;
         this.Body.rotateAngleY = (float)Math.toRadians(220);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
         this.Body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -385,6 +385,7 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
 
@@ -401,7 +402,7 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.15F;
         }
 
@@ -412,7 +413,7 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
             //this.walk(Jaw, (float) (speed * 0.5), 0.1F, true, -0.8F, -0.1F, f2, 1);
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.50F * still, -1.25, f2, 0.5F * still);
             this.swing(Body, speed*still, 0.2F, true, 0, 0, f2, 0.8F);
@@ -434,7 +435,7 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
         this.swing(PelvicFinright, (float) (speed * 0.75*still), -0.2F, true, 3, 0, f2, 1);
         this.flap(PelvicFinright, (float) (speed * 0.75*still), 0.2F, true, 3, 0, f2, 1);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Body.rotateAngleZ = (float) Math.toRadians(90);
             this.Body.offsetY = -0.3F;
             this.Body.offsetX = -0.8F;

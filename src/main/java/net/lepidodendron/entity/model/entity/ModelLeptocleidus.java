@@ -300,8 +300,8 @@ public class ModelLeptocleidus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.56783F;
+        this.main.offsetX = 0.04136F;
         this.main.rotateAngleY = (float)Math.toRadians(205);
         this.main.rotateAngleX = (float)Math.toRadians(18);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -356,7 +356,7 @@ public class ModelLeptocleidus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraLeptocleidus ee = (EntityPrehistoricFloraLeptocleidus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

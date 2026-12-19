@@ -287,8 +287,8 @@ public class ModelProtophasma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.protophasma.offsetY = -2.30F;
-        this.protophasma.offsetX = -0.05F;
+        this.protophasma.offsetY = -2.13456F;
+        this.protophasma.offsetX = 0.07868F;
         this.protophasma.rotateAngleY = (float)Math.toRadians(210);
         this.protophasma.rotateAngleX = (float)Math.toRadians(40);
         this.protophasma.rotateAngleZ = (float)Math.toRadians(-8);

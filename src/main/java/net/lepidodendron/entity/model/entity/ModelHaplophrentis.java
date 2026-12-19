@@ -137,7 +137,7 @@ public class ModelHaplophrentis extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.base.offsetY = -1.6F;
-        this.base.offsetX = -0.8F;
+        this.base.offsetX = -0.71667F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(120);
         this.base.rotateAngleX = (float)Math.toRadians(1);

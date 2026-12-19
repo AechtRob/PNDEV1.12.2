@@ -16,6 +16,7 @@
             "name": "C. minnekahtaensis",
             "entity": "lepidodendron:prehistoric_flora_concentrilepis",
             "rotate": false,
+            "scale": 1.306452,
             "default_rotation": 0
        	},
 		{

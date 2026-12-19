@@ -542,8 +542,8 @@ public class ModelRapaxavis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.30F;
-        this.base.offsetX = 0.55F;
+        this.base.offsetY = -2.44062F;
+        this.base.offsetX = -0.18437F;
         this.base.offsetZ = 2.05F;
         this.base.rotateAngleY = (float)Math.toRadians(230);
         this.base.rotateAngleX = (float)Math.toRadians(9);

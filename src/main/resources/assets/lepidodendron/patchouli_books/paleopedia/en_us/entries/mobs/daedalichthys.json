@@ -16,6 +16,7 @@
 			"name": "D. higginsi",
 			"entity": "lepidodendron:prehistoric_flora_daedalichthys",
 			"rotate": false,
+			"scale": 1.296,
 			"default_rotation": 0
 		},
 		{

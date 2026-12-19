@@ -243,7 +243,7 @@ public class ModelDeiroceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraDeiroceras ee = (EntityPrehistoricFloraDeiroceras) entitylivingbodyIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbodyIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -410,6 +410,7 @@ public class ModelDeiroceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
 
@@ -417,12 +418,12 @@ public class ModelDeiroceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraDeiroceras ee = (EntityPrehistoricFloraDeiroceras) e;
         this.body.rotateAngleX = (float) Math.toRadians(((EntityPrehistoricFloraDeiroceras) e).bodyAngle);
-        if(e.isInWater() && !((EntityPrehistoricFloraDeiroceras) e).canBeVertical()) {
+        if(!beached && !((EntityPrehistoricFloraDeiroceras) e).canBeVertical()) {
             this.body.rotateAngleY = (float) Math.toRadians(180);
         }
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetX = -1f;
             this.body.offsetY = 1f;

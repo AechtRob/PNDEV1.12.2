@@ -16,6 +16,7 @@
 			"name": "M. effusum",
 			"entity": "lepidodendron:prehistoric_flora_microdictyon",
 			"rotate": false,
+			"scale": 1.08,
 			"default_rotation": 0
 		},
 		{

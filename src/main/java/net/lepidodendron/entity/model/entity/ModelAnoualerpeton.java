@@ -394,8 +394,8 @@ public class ModelAnoualerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.5F;
-        this.root.offsetX = 0.4F;
+        this.root.offsetY = -2.65625F;
+        this.root.offsetX = 0.53672F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(20);

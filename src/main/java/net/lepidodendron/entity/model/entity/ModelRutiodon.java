@@ -463,8 +463,8 @@ public class ModelRutiodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.0F;
-        this.root.offsetX = -0.05F;
+        this.root.offsetY = -0.25641F;
+        this.root.offsetX = -0.05401F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(240);
         this.root.rotateAngleX = (float)Math.toRadians(0);

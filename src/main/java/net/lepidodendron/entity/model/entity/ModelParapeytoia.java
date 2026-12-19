@@ -1127,8 +1127,8 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.15F;
-        this.head.offsetX = -0.20F;
+        this.head.offsetY = -0.1F;
+        this.head.offsetX = -0.24375F;
         this.head.rotateAngleY = (float)Math.toRadians(115);
         this.head.rotateAngleX = (float)Math.toRadians(22);
         this.head.rotateAngleZ = (float)Math.toRadians(-12);
@@ -1165,6 +1165,7 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.head.offsetY = 1.2F;
@@ -1189,7 +1190,7 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
             tailHdegree = 0.3F * 0.2F;
             tailSwing = 0.6F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         }
 
@@ -1208,7 +1209,7 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
         this.swing(armL, speed * 3F, 0.6F, true, 0, 0.5F, f2, 0.5F);
         this.swing(armR, speed * 3F, -0.6F, true, 0, -0.5F, f2, 0.5F);
 
-        if (isAtBottom && e.isInWater()) {
+        if (isAtBottom && !beached) {
             if (f3 != 0.0) {
                 this.chainWave(legsL, 0.8F, 0.2F, -3, f2, 1);
                 this.chainWave(legsR, 0.8F, 0.2F, -3, f2, 1);
@@ -1260,7 +1261,7 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
             }
             this.chainSwing(bodyF, 0.1F, 0.03F, -3, f2, 1.0F);
         }
-        else if (e.isInWater()) {
+        else if (!beached) {
             this.chainWave(legsL, 0.4F, 0.2F, -3, f2, 1);
             this.chainWave(legsR, 0.4F, 0.2F, -3, f2, 1);
             this.flap(legL, 0.4F, -0.5F, false, 0, -0.5F, f2, 0.3F);
@@ -1311,7 +1312,7 @@ public class ModelParapeytoia extends ModelBasePalaeopedia {
         }
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             this.head.offsetY = 1.2F;
             this.bob(head, -speed * 3F, 2F, false, f2, 1);

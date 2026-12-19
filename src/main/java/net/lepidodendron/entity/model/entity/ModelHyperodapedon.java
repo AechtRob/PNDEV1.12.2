@@ -311,8 +311,8 @@ public class ModelHyperodapedon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = 0.4F;
-        this.hip.offsetX = 0.0F;
+        this.hip.offsetY = 0.36528F;
+        this.hip.offsetX = 0.02315F;
         this.hip.offsetZ = 2.0F;
         this.hip.rotateAngleY = (float)Math.toRadians(120);
         this.hip.rotateAngleX = (float)Math.toRadians(1);

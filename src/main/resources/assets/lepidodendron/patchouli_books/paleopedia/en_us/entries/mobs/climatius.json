@@ -16,6 +16,7 @@
 			"name": "C. reticulatus",
 			"entity": "lepidodendron:prehistoric_flora_climatius",
 			"rotate": false,
+			"scale": 1.323077,
 			"default_rotation": 0
 		},
 		{

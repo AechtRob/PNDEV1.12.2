@@ -278,7 +278,7 @@ public class ModelMesosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 1.1F;
+        this.body.offsetY = 1.05F;
         this.body.offsetX = 0.15F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);

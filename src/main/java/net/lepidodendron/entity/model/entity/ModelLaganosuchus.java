@@ -552,8 +552,8 @@ public class ModelLaganosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.0F;
-        this.main.offsetX = -0.038F;
+        this.main.offsetY = -0.19375F;
+        this.main.offsetX = -0.03175F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(18);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);

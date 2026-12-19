@@ -16,6 +16,7 @@
 			"name": "C. lepersonnei",
 			"entity": "lepidodendron:prehistoric_flora_congophiopsis",
 			"rotate": false,
+			"scale": 1.165468,
 			"default_rotation": 0
 		},
 		{

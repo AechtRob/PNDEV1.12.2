@@ -37,7 +37,7 @@ public class ItemDendrorhynchoidesRaw extends ElementsLepidodendronMod.ModElemen
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_anurognathid@dendrorhynchoides", ItemDendrorhynchoidesRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemDendrorhynchoidesRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemDendrorhynchoidesRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemDendrorhynchoidesRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemDendrorhynchoidesRaw.block);
 	}
 

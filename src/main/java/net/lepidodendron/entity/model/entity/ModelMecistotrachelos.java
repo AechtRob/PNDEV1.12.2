@@ -361,8 +361,8 @@ public class ModelMecistotrachelos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Mecistotrachelos.offsetY = -2.30F;
-        this.Mecistotrachelos.offsetX = -0.05F;
+        this.Mecistotrachelos.offsetY = -3.09167F;
+        this.Mecistotrachelos.offsetX = 0.075F;
         this.Mecistotrachelos.rotateAngleY = (float)Math.toRadians(210);
         this.Mecistotrachelos.rotateAngleX = (float)Math.toRadians(8);
         this.Mecistotrachelos.rotateAngleZ = (float)Math.toRadians(-8);

@@ -299,8 +299,8 @@ public class ModelBrannerion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.4F;
-        this.root.offsetX = -0.138F;
+        this.root.offsetY = -2.525F;
+        this.root.offsetX = 0.012F;
         this.root.rotateAngleY = (float)Math.toRadians(232);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -339,6 +339,7 @@ public class ModelBrannerion extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 0F;
@@ -346,7 +347,7 @@ public class ModelBrannerion extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -364,7 +365,7 @@ public class ModelBrannerion extends ModelBasePalaeopedia {
 
 
             this.swing(root, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.root.rotateAngleZ = (float) Math.toRadians(90);
                 this.root.offsetY = 1.4F;
                  this.root.offsetX = 1F;

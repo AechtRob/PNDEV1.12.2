@@ -529,8 +529,8 @@ public class ModelPelecanimimus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.0F;
-        this.main.offsetX = 0.15F;
+        this.main.offsetY = -0.11111F;
+        this.main.offsetX = 0.12222F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(-10);

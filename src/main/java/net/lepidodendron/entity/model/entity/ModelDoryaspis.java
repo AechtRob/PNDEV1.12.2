@@ -149,17 +149,16 @@ public class ModelDoryaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Doryaspis.offsetY = -2.4F;
-        this.Doryaspis.offsetX = 0.2F;
+        this.Doryaspis.offsetY = -2.932957F;
+        this.Doryaspis.offsetX = -0.015962F;
         this.Doryaspis.offsetZ = 2.0F;
-        this.Doryaspis.rotateAngleY = (float)Math.toRadians(120);
-        this.Doryaspis.rotateAngleX = (float)Math.toRadians(1);
-        this.Doryaspis.rotateAngleZ = (float)Math.toRadians(0);
+        this.Doryaspis.rotateAngleY = (float) Math.toRadians(180);
+        this.Doryaspis.rotateAngleX = (float) Math.toRadians(61);
+        this.Doryaspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.Doryaspis.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 4.575056F;
         this.Doryaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Doryaspis, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Head, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(Tail1, 0.0F, -0.2F, 0.0F);
         this.setRotateAngle(Tail2, -0.1F, 0.2F, 0.0F);
@@ -180,6 +179,7 @@ public class ModelDoryaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Doryaspis.offsetY = 1.1F;
@@ -187,14 +187,14 @@ public class ModelDoryaspis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Tail1, this.Tail2};
         float speed = 0.53F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
             this.chainWave(fishTail, speed * 2, 0.08F, -3, f2, 1);
             this.chainSwing(fishTail, speed, 0.4F, -2, f2, 0.8F);
             this.swing(Doryaspis, speed, 0.3F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Doryaspis.offsetY = 1.1F;
                 this.bob(Doryaspis, -speed, 5F, false, f2, 1);
             }

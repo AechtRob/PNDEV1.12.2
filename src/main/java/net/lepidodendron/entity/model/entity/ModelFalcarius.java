@@ -665,8 +665,8 @@ public class ModelFalcarius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.7F;
-        this.root.offsetX = 0.0F;
+        this.root.offsetY = 0.71736F;
+        this.root.offsetX = 0.02431F;
         this.root.rotateAngleY = (float)Math.toRadians(225);
         this.root.rotateAngleX = (float)Math.toRadians(-2);
         this.root.rotateAngleZ = (float)Math.toRadians(3);

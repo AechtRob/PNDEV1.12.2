@@ -343,8 +343,8 @@ public class ModelEffigia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.50F;
-        this.body.offsetX = 0.3F;
+        this.body.offsetY = -0.67606F;
+        this.body.offsetX = 0.35282F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(130);
         this.body.rotateAngleX = (float)Math.toRadians(5);

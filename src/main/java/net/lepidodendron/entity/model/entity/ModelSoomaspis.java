@@ -241,13 +241,13 @@ public class ModelSoomaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.soomaspis.offsetY = -2.2F;
-        this.soomaspis.offsetX = -0.228F;
-        this.soomaspis.rotateAngleY = (float)Math.toRadians(222);
-        this.soomaspis.rotateAngleX = (float)Math.toRadians(28);
-        this.soomaspis.rotateAngleZ = (float)Math.toRadians(-8);
+        this.soomaspis.offsetY = -3.720487F;
+        this.soomaspis.offsetX = -0.447978F;
+        this.soomaspis.rotateAngleY = (float) Math.toRadians(180);
+        this.soomaspis.rotateAngleX = (float) Math.toRadians(73);
+        this.soomaspis.rotateAngleZ = (float) Math.toRadians(-32);
         this.soomaspis.scaleChildren = true;
-        float scaler = 8.63F;
+        float scaler = 8.819336F;
         this.soomaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
 

@@ -339,8 +339,8 @@ public class ModelGerrothorax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.45F;
-        this.body.offsetX = 0.45F;
+        this.body.offsetY = -0.47331F;
+        this.body.offsetX = 0.47914F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -368,6 +368,7 @@ public class ModelGerrothorax extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = -0.50F; //72
@@ -385,14 +386,14 @@ public class ModelGerrothorax extends ModelBasePalaeopedia {
         boolean isAtBottom = Gerrothorax.isAtBottom();
         float bottomModifierTail = 1F;
         boolean atBottom = false;
-        if (Gerrothorax.isReallyInWater() && isAtBottom && !Gerrothorax.getIsFast()) {
+        if (!beached && isAtBottom && !Gerrothorax.getIsFast()) {
             //System.err.println("Animation at bottom");
             speed = 0.12F;
             bottomModifierTail = 0.3F;
             atBottom = true;
         }
 
-        if (!Gerrothorax.isReallyInWater()) {//on land
+        if (beached) {//on land
 
             if (f3 == 0.0F || !Gerrothorax.getIsMoving()) { //Not moving
                 return;

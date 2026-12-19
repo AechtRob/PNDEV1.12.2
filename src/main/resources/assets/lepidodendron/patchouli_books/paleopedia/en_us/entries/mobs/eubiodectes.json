@@ -16,6 +16,7 @@
             "name": "E. libanicus",
             "entity": "lepidodendron:prehistoric_flora_eubiodectes",
             "rotate": false,
+            "scale": 1.182482,
             "default_rotation": 0
        	},
 		{

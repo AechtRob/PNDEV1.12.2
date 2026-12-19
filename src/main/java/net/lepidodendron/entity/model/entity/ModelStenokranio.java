@@ -530,8 +530,8 @@ public class ModelStenokranio extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.4F;
-        this.hip.offsetX = -0.0F;
+        this.hip.offsetY = -0.64479F;
+        this.hip.offsetX = 0.01562F;
         this.hip.rotateAngleY = (float)Math.toRadians(-250);
         this.hip.rotateAngleX = (float)Math.toRadians(3);
         this.hip.rotateAngleZ = (float)Math.toRadians(-1);

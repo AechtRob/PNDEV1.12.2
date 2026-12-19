@@ -232,16 +232,15 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.timorebestia.offsetY = -0.8F;
-        this.timorebestia.offsetX = -0.8F;
-        this.timorebestia.rotateAngleY = (float)Math.toRadians(200);
-        this.timorebestia.rotateAngleX = (float)Math.toRadians(8);
-        this.timorebestia.rotateAngleZ = (float)Math.toRadians(-8);
+        this.timorebestia.offsetY = -2.688665F;
+        this.timorebestia.offsetX = -0.512419F;
+        this.timorebestia.rotateAngleY = (float) Math.toRadians(180);
+        this.timorebestia.rotateAngleX = (float) Math.toRadians(61);
+        this.timorebestia.rotateAngleZ = (float) Math.toRadians(-52);
         this.timorebestia.scaleChildren = true;
-        float scaler = 3.0F;
+        float scaler = 2.548245F;
         this.timorebestia.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(timorebestia, -0.9F, -0.5F, 0.2F);
         this.setRotateAngle(head, -0.1F, -0.1F, 0.0F);
         this.setRotateAngle(body1, 0.05F, 0.1F, 0.0F);
         this.setRotateAngle(body2, 0.05F, 0.1F, 0.0F);
@@ -263,6 +262,7 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -287,7 +287,7 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
             tailHdegree = 0.3F * 0.2F;
             tailSwing = 0.6F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         } else {
             this.timorebestia.offsetY = -0.18F;
@@ -337,7 +337,7 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
 
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             //this.timorebestia.offsetY = 1.2F - 1.18F;
             this.bob(timorebestia, -speed * 3F, 2F, false, f2, 1);

@@ -349,8 +349,8 @@ public class ModelCryptoclidus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.2F;
-        this.hips.offsetX = -0.2F;
+        this.hips.offsetY = -0.0353F;
+        this.hips.offsetX = -0.19578F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(18);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
@@ -391,7 +391,7 @@ public class ModelCryptoclidus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraCryptoclidus ee = (EntityPrehistoricFloraCryptoclidus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

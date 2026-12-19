@@ -473,7 +473,7 @@ public class ModelLuskhan extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraLuskhan ee = (EntityPrehistoricFloraLuskhan) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

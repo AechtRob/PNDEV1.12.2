@@ -658,8 +658,8 @@ public class ModelGiraffatitan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 2.1F;
-        this.hips.offsetX = -0.45F;
+        this.hips.offsetY = 1.9875F;
+        this.hips.offsetX = -0.15F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(8);
         this.hips.rotateAngleZ = (float)Math.toRadians(-4);

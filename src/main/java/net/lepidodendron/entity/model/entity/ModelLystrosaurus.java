@@ -246,8 +246,8 @@ public class ModelLystrosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.2F;
-        this.Hips.offsetX = -0.3F;
+        this.Hips.offsetY = -0.18512F;
+        this.Hips.offsetX = -0.31984F;
         this.Hips.rotateAngleY = (float)Math.toRadians(130);
         this.Hips.rotateAngleX = (float)Math.toRadians(9);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-2);

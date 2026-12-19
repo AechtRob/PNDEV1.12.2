@@ -16,6 +16,8 @@
 			"name": "F. crenulata",
 			"entity": "lepidodendron:prehistoric_flora_fadenia_permotriassic",
 			"rotate": false,
+			"offset": -0.15625,
+			"scale": 2.131579,
 			"default_rotation": 0
 		},
 		{

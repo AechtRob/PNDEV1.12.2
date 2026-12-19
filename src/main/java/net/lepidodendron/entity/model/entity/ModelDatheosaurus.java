@@ -261,8 +261,8 @@ public class ModelDatheosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Datheosaurus.offsetY = -0.5F;
-        this.Datheosaurus.offsetX = 0.4F;
+        this.Datheosaurus.offsetY = -0.75735F;
+        this.Datheosaurus.offsetX = 0.36324F;
         this.Datheosaurus.rotateAngleY = (float)Math.toRadians(220);
         this.Datheosaurus.rotateAngleX = (float)Math.toRadians(11);
         this.Datheosaurus.rotateAngleZ = (float)Math.toRadians(-4);

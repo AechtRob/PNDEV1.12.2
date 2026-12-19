@@ -510,8 +510,8 @@ public class ModelEusthenopteron extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.3F;
+        this.body.offsetY = -0.01908F;
+        this.body.offsetX = 0.33838F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(210);
         this.body.rotateAngleX = (float)Math.toRadians(30);
@@ -556,6 +556,7 @@ public class ModelEusthenopteron extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -574,13 +575,13 @@ public class ModelEusthenopteron extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.225F;
         }
 
         speed = speed * 1.3F;
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.40F * still, -1.05, f2, 0.5F * still);
             this.swing(body, speed, 0.16F, true, 0, 0, f2, 0.8F);
@@ -604,7 +605,7 @@ public class ModelEusthenopteron extends ModelBasePalaeopedia {
 
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = 0.1F;
             this.bob(body, -speed * 1.8F, 2.5F, false, f2, 1);

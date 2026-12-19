@@ -672,8 +672,8 @@ public class ModelHomarus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1F;
-        this.Body.offsetX = -.1F;
+        this.Body.offsetY = -0.90625F;
+        this.Body.offsetX = -0.21719F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
@@ -710,7 +710,7 @@ public class ModelHomarus extends ModelBasePalaeopedia {
                 this.chainWave(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
             }
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
 
             }
         }
@@ -723,7 +723,7 @@ public class ModelHomarus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraHomarus ee = (EntityPrehistoricFloraHomarus) entitylivingbaseIn;
         //Swimming pose:
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 //Walk pose:
                 if(ee.getIsFast()) {

@@ -241,8 +241,8 @@ public class ModelGnathorhiza extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodymiddlefront.offsetY = -0.52234F;
-        this.Bodymiddlefront.offsetX = 0.67334F;
+        this.Bodymiddlefront.offsetY = -1.83484F;
+        this.Bodymiddlefront.offsetX = 0.64209F;
         this.Bodymiddlefront.offsetZ = 2.0F;
         this.Bodymiddlefront.rotateAngleY = (float)Math.toRadians(120);
         this.Bodymiddlefront.rotateAngleX = (float)Math.toRadians(1);

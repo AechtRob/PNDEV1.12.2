@@ -526,8 +526,8 @@ public class ModelAnomalochelys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.8F;
-        this.main.offsetX = -0.1F;
+        this.main.offsetY = -0.95224F;
+        this.main.offsetX = -0.10801F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(0);

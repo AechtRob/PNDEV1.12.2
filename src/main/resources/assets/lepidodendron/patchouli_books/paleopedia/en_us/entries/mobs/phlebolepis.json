@@ -16,6 +16,7 @@
 			"name": "P. elegans",
 			"entity": "lepidodendron:prehistoric_flora_phlebolepis",
 			"rotate": false,
+			"scale": 1.194444,
 			"default_rotation": 0
 		},
 		{

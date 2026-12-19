@@ -687,8 +687,8 @@ public class ModelLiopleurodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.0F;
-        this.hips.offsetX = -0.5F;
+        this.hips.offsetY = -1.05479F;
+        this.hips.offsetX = -0.51096F;
         this.hips.rotateAngleY = (float)Math.toRadians(230);
         this.hips.rotateAngleX = (float)Math.toRadians(20);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
@@ -728,7 +728,7 @@ public class ModelLiopleurodon extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraLiopleurodon ee = (EntityPrehistoricFloraLiopleurodon) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

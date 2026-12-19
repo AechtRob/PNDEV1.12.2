@@ -448,8 +448,8 @@ public class ModelVestinautilus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.whole.offsetY = 0.15F;
-        this.whole.offsetX = 0.25F;
+        this.whole.offsetY = 0.13125F;
+        this.whole.offsetX = 0.20625F;
         this.whole.offsetZ = 2.0F;
         this.whole.rotateAngleY = (float)Math.toRadians(120);
         this.whole.rotateAngleX = (float)Math.toRadians(0);
@@ -554,7 +554,7 @@ public class ModelVestinautilus extends ModelBasePalaeopedia {
         this.chainFlap(tentacle11, speed, -lesserFloat, 1.5F, f2, 0.8F);
 
 
-        if (e.isInWater()) {
+        if (!isBeached(e)) {
             this.bob(whole, 0.22F, 0.90F, false, f2, 2);
             this.walk(whole, 0.2F, 0.15F, false, 0,0.15F,1.5F,1.0F);
             this.whole.offsetZ = this.moveBoxExtended(speed, 0.125F, false, 0.5F, f2, 1);

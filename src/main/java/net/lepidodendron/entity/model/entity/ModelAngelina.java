@@ -356,16 +356,15 @@ public class ModelAngelina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Angelina.offsetY = -1.5F;
-        this.Angelina.offsetX = -0.3F;
-        this.Angelina.rotateAngleY = (float)Math.toRadians(120);
-        this.Angelina.rotateAngleX = (float)Math.toRadians(1);
-        this.Angelina.rotateAngleZ = (float)Math.toRadians(0);
+        this.Angelina.offsetY = -1.746635F;
+        this.Angelina.offsetX = -0.37521F;
+        this.Angelina.rotateAngleY = (float) Math.toRadians(180);
+        this.Angelina.rotateAngleX = (float) Math.toRadians(73);
+        this.Angelina.rotateAngleZ = (float) Math.toRadians(-32);
         this.Angelina.scaleChildren = true;
-        float scaler = 3.5F;
+        float scaler = 3.340329F;
         this.Angelina.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Angelina, 0.5F, 3.7F, -0.4F);
         this.setRotateAngle(Thorax1, 0.0F, -0.1F, 0.0F);
         this.setRotateAngle(Thorax2, 0.0F, -0.1F, 0.0F);
         this.setRotateAngle(Thorax3, 0.0F, 0.1F, 0.0F);

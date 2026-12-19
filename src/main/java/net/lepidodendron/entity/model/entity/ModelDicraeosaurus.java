@@ -619,8 +619,8 @@ public class ModelDicraeosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.4F;
-        this.root.offsetX = 0.5F;
+        this.root.offsetY = 0.24766F;
+        this.root.offsetX = 0.59141F;
         this.root.offsetZ = 6.0F;
         this.root.rotateAngleY = (float)Math.toRadians(-68);
         this.root.rotateAngleX = (float)Math.toRadians(15);

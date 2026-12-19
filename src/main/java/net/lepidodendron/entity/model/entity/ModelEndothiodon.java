@@ -348,8 +348,8 @@ public class ModelEndothiodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.endothiodon.offsetY = -0.2F;
-        this.endothiodon.offsetX = -0.4F;
+        this.endothiodon.offsetY = -0.16503F;
+        this.endothiodon.offsetX = -0.42622F;
         this.endothiodon.offsetZ = 2.0F;
         this.endothiodon.rotateAngleY = (float)Math.toRadians(120);
         this.endothiodon.rotateAngleX = (float)Math.toRadians(1);

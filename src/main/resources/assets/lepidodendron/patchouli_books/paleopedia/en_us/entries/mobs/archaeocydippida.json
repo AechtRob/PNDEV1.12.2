@@ -16,6 +16,7 @@
 			"name": "A. hunsrueckiana",
 			"entity": "lepidodendron:prehistoric_flora_archaeocydippida",
 			"rotate": false,
+			"scale": 1.35,
 			"default_rotation": 0
 		},
 		{

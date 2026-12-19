@@ -91,8 +91,8 @@ public class ModelKirkospira extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -0.8F;
-        this.snail.offsetX = -0.2F;
+        this.snail.offsetY = -1.72188F;
+        this.snail.offsetX = -0.46563F;
         this.snail.rotateAngleY = (float)Math.toRadians(-68);
         this.snail.rotateAngleX = (float)Math.toRadians(15);
         this.snail.rotateAngleZ = (float)Math.toRadians(-10);

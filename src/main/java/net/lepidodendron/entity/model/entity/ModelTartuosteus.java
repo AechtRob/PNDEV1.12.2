@@ -201,8 +201,8 @@ public class ModelTartuosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Tartuosteus.offsetY = 0.1F;
-        this.Tartuosteus.offsetX = 0.15F;
+        this.Tartuosteus.offsetY = 0.15833F;
+        this.Tartuosteus.offsetX = 0.16042F;
         this.Tartuosteus.offsetZ = 2.0F;
         this.Tartuosteus.rotateAngleY = (float)Math.toRadians(120);
         this.Tartuosteus.rotateAngleX = (float)Math.toRadians(0);
@@ -256,7 +256,7 @@ public class ModelTartuosteus extends ModelBasePalaeopedia {
                 this.chainWave(Tail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(Tail, speed, 0.2F, -1.5, f2, 1);
             }
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 float speed = 0.72F;
                 this.chainWave(Tail, speed, 0.05F, -3, f2, 1);
                 this.chainSwing(Tail, speed, 0.2F, -1.5, f2, 1);

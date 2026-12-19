@@ -486,9 +486,9 @@ public class ModelAfrovenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = 0.30F;
+        this.hip.offsetY = -0.55313F;
         this.hip.offsetZ = 0.7F;
-        this.hip.offsetX = 0.1F;
+        this.hip.offsetX = 0.37344F;
         this.hip.rotateAngleY = (float)Math.toRadians(220);
         this.hip.rotateAngleX = (float)Math.toRadians(12);
         this.hip.rotateAngleZ = (float)Math.toRadians(-2);

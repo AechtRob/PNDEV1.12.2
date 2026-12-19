@@ -852,8 +852,8 @@ public class ModelTarbosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.60F;
-        this.hips.offsetX = 0.0F;
+        this.hips.offsetY = 0.30469F;
+        this.hips.offsetX = 0.30625F;
         this.hips.offsetZ = 5.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

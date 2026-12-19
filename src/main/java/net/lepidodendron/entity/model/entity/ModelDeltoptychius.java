@@ -295,8 +295,8 @@ public class ModelDeltoptychius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 1.0F;
-        this.body.offsetX = -0.4F;
+        this.body.offsetY = 0.94792F;
+        this.body.offsetX = -0.32708F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -351,6 +351,7 @@ public class ModelDeltoptychius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 1.45F;
@@ -358,7 +359,7 @@ public class ModelDeltoptychius extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail3, this.tail4, this.tail5};
         float speed = 0.3F;
-        if (!e.isInWater()) { // if not in water
+        if (beached) { // if not in water
             speed = 0.7F * 0.5F;
         } else if (!ee.getIsMoving()) {
             speed = 0.7F * 0.13F;
@@ -371,7 +372,7 @@ public class ModelDeltoptychius extends ModelBasePalaeopedia {
 
             this.walk(leftBackFin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(leftBackFin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if(ee.getIsMoving()|| !e.isInWater()) { //if moving, slap fins
+            if(ee.getIsMoving()|| beached) { //if moving, slap fins
                 this.flap(leftFrontFin, speed * 2.5F, 0.4F, true, -3, 0, f2, 1);
                 this.flap(rightFrontFin, speed* 2.5F, -0.4F, true, -3, 0, f2, 1);
                 this.chainWave(fishTail, speed* 2.5F, 0.05F, -3, f2, 1);
@@ -392,7 +393,7 @@ public class ModelDeltoptychius extends ModelBasePalaeopedia {
             this.swing(rightBackFin, (float) (speed), 0.2F, true, 0, 0, f2, 1);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 1.55F;
                 this.bob(body, -speed, 5F, false, f2, 1);
             }

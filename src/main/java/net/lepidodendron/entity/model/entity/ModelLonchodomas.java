@@ -159,8 +159,8 @@ public class ModelLonchodomas extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.LonchodomasMain.offsetY = -0.29273F;
-        this.LonchodomasMain.offsetX = 0.14693F;
+        this.LonchodomasMain.offsetY = -0.30199F;
+        this.LonchodomasMain.offsetX = 0.096F;
         this.LonchodomasMain.offsetZ = 2.0F;
         this.LonchodomasMain.rotateAngleY = (float)Math.toRadians(120);
         this.LonchodomasMain.rotateAngleX = (float)Math.toRadians(1);

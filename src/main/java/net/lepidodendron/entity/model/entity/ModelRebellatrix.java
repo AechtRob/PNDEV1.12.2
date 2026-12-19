@@ -267,6 +267,7 @@ public class ModelRebellatrix extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -284,13 +285,13 @@ public class ModelRebellatrix extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.225F;
         }
 
         speed = speed * 1.3F;
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.40F * still, -1.05, f2, 0.5F * still);
             this.swing(body, speed, 0.16F, true, 0, 0, f2, 0.8F);
@@ -318,7 +319,7 @@ public class ModelRebellatrix extends ModelBasePalaeopedia {
         this.walk(Seconddorsal, (float) (speed * 0.75), 0.2F, true, 0, -0.1F, f2, 0.5F);
         this.swing(Seconddorsal, (float) (speed * 0.75 * 0.5), 0.1F, true, 0, 0.05F, f2, 1);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = 1.0F;
             this.bob(body, -speed * 2.2F, 2.5F, false, f2, 1);

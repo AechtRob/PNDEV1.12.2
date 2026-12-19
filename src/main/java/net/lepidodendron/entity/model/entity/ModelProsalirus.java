@@ -314,7 +314,7 @@ public class ModelProsalirus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -2.2F;
+        this.Hips.offsetY = -2.65139F;
         this.Hips.offsetX = 0.2F;
         this.Hips.rotateAngleY = (float)Math.toRadians(200);
         this.Hips.rotateAngleX = (float)Math.toRadians(48);

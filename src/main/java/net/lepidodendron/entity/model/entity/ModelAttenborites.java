@@ -38,8 +38,8 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bb_main.offsetY = 1.45F;
-        this.bb_main.offsetX = 1.40F;
+        this.bb_main.offsetY = 1.425F;
+        this.bb_main.offsetX = 1.425F;
         this.bb_main.rotateAngleY = (float)Math.toRadians(125);
         this.bb_main.rotateAngleX = (float)Math.toRadians(2);
         this.bb_main.rotateAngleZ = (float)Math.toRadians(-2);
@@ -64,6 +64,7 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.bb_main.offsetY = 0.485F;
@@ -72,7 +73,7 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
         this.bb_main.scaleChildren = false;
 
         float speed = 0.07F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.0F;
         }
         else {
@@ -86,7 +87,7 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
             this.bob(bb_main, -speed * 0.25F, 1F, false, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.resetToDefaultPose();
                 this.bb_main.rotateAngleZ = (float) Math.toRadians(90);
                 this.bb_main.scaleChildren = true;

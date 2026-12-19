@@ -16,6 +16,7 @@
 			"name": "F. loonensis",
 			"entity": "lepidodendron:prehistoric_flora_foreyclupea",
 			"rotate": false,
+			"scale": 1.622642,
 			"default_rotation": 0
 		},
 		{

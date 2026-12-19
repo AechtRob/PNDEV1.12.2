@@ -233,8 +233,8 @@ public class ModelEorhynchochelys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.25F;
-        this.body.offsetX = 0.45F;
+        this.body.offsetY = -0.27976F;
+        this.body.offsetX = 0.42024F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);

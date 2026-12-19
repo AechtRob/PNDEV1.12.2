@@ -16,6 +16,7 @@
 			"name": "C. explanator",
 			"entity": "lepidodendron:prehistoric_flora_cassinoceras",
 			"rotate": false,
+			"scale": 1.109589,
 			"default_rotation": 0
 		},
 		{

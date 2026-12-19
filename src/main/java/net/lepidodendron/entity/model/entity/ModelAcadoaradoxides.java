@@ -555,13 +555,13 @@ public class ModelAcadoaradoxides extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = 0.4F;
-        this.head.offsetX = 0.1F;
-        this.head.rotateAngleX = (float)Math.toRadians(45);
-        this.head.rotateAngleY = (float)Math.toRadians(220);
-        this.head.rotateAngleZ = (float)Math.toRadians(-20);
+        this.head.offsetY = 0.616776F;
+        this.head.offsetX = 0.036872F;
+        this.head.rotateAngleX = (float) Math.toRadians(73);
+        this.head.rotateAngleY = (float) Math.toRadians(180);
+        this.head.rotateAngleZ = (float) Math.toRadians(-32);
         this.head.scaleChildren = true;
-        float scaler = 1.23F;
+        float scaler = 1.373527F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
 

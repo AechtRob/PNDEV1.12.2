@@ -16,6 +16,7 @@
 			"name": "P. rhombolepis",
 			"entity": "lepidodendron:prehistoric_flora_panderichthys",
 			"rotate": false,
+			"scale": 1.132867,
 			"default_rotation": 0
 		},
 		{

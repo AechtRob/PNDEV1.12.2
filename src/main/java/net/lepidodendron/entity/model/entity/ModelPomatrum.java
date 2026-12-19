@@ -193,6 +193,7 @@ public class ModelPomatrum extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 0.9F;
@@ -200,7 +201,7 @@ public class ModelPomatrum extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5, this.body6};
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -208,7 +209,7 @@ public class ModelPomatrum extends ModelBasePalaeopedia {
             this.chainSwing(fishTail, speed, 0.4F, -3, f2, 0.8F);
             this.flap(body, 0.05F, 4F, false, 0, 0, f2, 0.8F);
             this.swing(body, speed * 0.5F, 0.8F, true, 0, 0, f2, 0.8F);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = 1.0F;
                 this.bob(body, -speed, 5F, false, f2, 1);

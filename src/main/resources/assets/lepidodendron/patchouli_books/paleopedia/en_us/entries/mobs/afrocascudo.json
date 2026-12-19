@@ -16,6 +16,7 @@
             "name": "A. saharaensis",
             "entity": "lepidodendron:prehistoric_flora_afrocascudo",
             "rotate": false,
+            "scale": 1.5,
             "default_rotation": 0
        	},
 		{

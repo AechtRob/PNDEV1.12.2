@@ -16,6 +16,7 @@
             "name": "Goldringia sp.",
             "entity": "lepidodendron:prehistoric_flora_goldringia",
             "rotate": false,
+            "scale": 1.08,
             "default_rotation": 0
        	},
 		{

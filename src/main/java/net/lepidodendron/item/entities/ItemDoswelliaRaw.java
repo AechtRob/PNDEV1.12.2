@@ -5,6 +5,7 @@ import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.creativetab.TabLepidodendronMobile;
 import net.minecraft.item.Item;
+import net.minecraftforge.oredict.OreDictionary;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
@@ -30,13 +31,19 @@ public class ItemDoswelliaRaw extends ElementsLepidodendronMod.ModElement {
 	public void registerModels(ModelRegistryEvent event) {
 		//ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:entities/doswellia_raw", "inventory"));
 	}
+
+	@Override
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		//OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_doswellia", ItemDoswelliaRaw.block);
-		//OreDictionary.registerOre("listAllmeatraw", ItemDoswelliaRaw.block);
-		//OreDictionary.registerOre("pnfurnaceMeat", ItemDoswelliaRaw.block);
-		//OreDictionary.registerOre("pndietMeat", ItemDoswelliaRaw.block);
+		// This placeholder has no raw item until its registration is enabled.
+		if (block == null) {
+			return;
+		}
+		OreDictionary.registerOre("listAllmeatraw", ItemDoswelliaRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemDoswelliaRaw.block);
+		OreDictionary.registerOre("pndietMeat", ItemDoswelliaRaw.block);
 	}
+
 	public static class ItemFoodCustom extends ItemPNTaxidermyItem {
 		public ItemFoodCustom() {
 			super(2, 0.1f, false);

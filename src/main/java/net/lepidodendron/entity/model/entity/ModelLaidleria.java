@@ -363,8 +363,8 @@ public class ModelLaidleria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Laidleria.offsetY = -1.6F;
-        this.Laidleria.offsetX = -0.2F;
+        this.Laidleria.offsetY = -1.41737F;
+        this.Laidleria.offsetX = -0.22029F;
         this.Laidleria.offsetZ = 2.0F;
         this.Laidleria.rotateAngleY = (float)Math.toRadians(120);
         this.Laidleria.rotateAngleX = (float)Math.toRadians(1);

@@ -338,8 +338,8 @@ public class ModelAlacaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.3F;
-        this.head.offsetX = -0.05F;
+        this.head.offsetY = -0.3375F;
+        this.head.offsetX = -0.075F;
         this.head.rotateAngleY = (float) Math.toRadians(210);
         this.head.rotateAngleX = (float) Math.toRadians(8);
         this.head.rotateAngleZ = (float) Math.toRadians(-4);

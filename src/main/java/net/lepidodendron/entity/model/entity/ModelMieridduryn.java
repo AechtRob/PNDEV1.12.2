@@ -299,16 +299,15 @@ public class ModelMieridduryn extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.3F;
-        this.body.offsetX = 0.35F;
-        this.body.rotateAngleY = (float)Math.toRadians(200);
-        this.body.rotateAngleX = (float)Math.toRadians(8);
-        this.body.rotateAngleZ = (float)Math.toRadians(-8);
+        this.body.offsetY = -1.782026F;
+        this.body.offsetX = 0.670654F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 5.5F;
+        float scaler = 2.947969F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 2.4F, 0.6F);
         this.setRotateAngle(body2, 0.0F, 0.7F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.5F, 0.0F);
         //End of pose, now render the model:
@@ -334,7 +333,7 @@ public class ModelMieridduryn extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3, this.body4, this.body5};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
             //this.body.offsetY = 1.08F;
         }

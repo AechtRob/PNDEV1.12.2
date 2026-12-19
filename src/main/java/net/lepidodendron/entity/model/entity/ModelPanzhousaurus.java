@@ -215,8 +215,8 @@ public class ModelPanzhousaurus extends ModelBasePalaeopedia {
 
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 1.1F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = 1.08125F;
+        this.body.offsetX = 0.025F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

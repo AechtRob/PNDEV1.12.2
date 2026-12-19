@@ -447,16 +447,15 @@ public class ModelThulaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Thulaspis.offsetY = -2.35275F;
-        this.Thulaspis.offsetX = -0.93262F;
-        this.Thulaspis.rotateAngleY = (float)Math.toRadians(200);
-        this.Thulaspis.rotateAngleX = (float)Math.toRadians(8);
-        this.Thulaspis.rotateAngleZ = (float)Math.toRadians(-8);
+        this.Thulaspis.offsetY = -2.158446F;
+        this.Thulaspis.offsetX = 0.184166F;
+        this.Thulaspis.rotateAngleY = (float) Math.toRadians(180);
+        this.Thulaspis.rotateAngleX = (float) Math.toRadians(73);
+        this.Thulaspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.Thulaspis.scaleChildren = true;
-        float scaler = 6.12562F;
+        float scaler = 6.212713F;
         this.Thulaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Thulaspis, 0.5F, 1.9528F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(leftAntenna, 0.3F, 0.0F, 0.0F);
         this.setRotateAngle(rightAntenna, 0.0F, 0.0F, 0.0F);

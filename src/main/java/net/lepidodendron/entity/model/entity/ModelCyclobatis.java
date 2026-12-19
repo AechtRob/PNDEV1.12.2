@@ -316,16 +316,15 @@ public class ModelCyclobatis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.0F;
-        this.main.offsetX = -0.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(210);
-        this.main.rotateAngleX = (float)Math.toRadians(20);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.offsetY = -1.34035F;
+        this.main.offsetX = -0.007928F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 2.8F;
+        float scaler = 2.747797F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         
         //End of pose, now render the model:
         this.main.render(f);
@@ -629,7 +628,7 @@ public class ModelCyclobatis extends ModelBasePalaeopedia {
         EntityPrehistoricFloraCyclobatis ee = (EntityPrehistoricFloraCyclobatis) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
 //            this.base.rotateAngleZ = (float) Math.toRadians(90);
 //            this.base.offsetY = -0.2F;
 //            this.bob(main, 0.5f, 2.5F, false, f2, 1);

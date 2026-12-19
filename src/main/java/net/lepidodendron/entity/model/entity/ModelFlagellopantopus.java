@@ -352,7 +352,7 @@ public class ModelFlagellopantopus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.30934F;
+        this.Body.offsetY = -2.01104F;
         this.Body.offsetX = -1.58343F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
@@ -415,7 +415,7 @@ public class ModelFlagellopantopus extends ModelBasePalaeopedia {
         //this.resetToDefaultPose();
         EntityPrehistoricFloraFlagellopantopus entityFlagellopantopus = (EntityPrehistoricFloraFlagellopantopus) e;
 
-        if (!entityFlagellopantopus.isReallyInWater()) {
+        if (isBeached(entityFlagellopantopus)) {
             //this.bob(Base, 0.2F, 2.5F, false, f2, 1);
         }
 
@@ -427,7 +427,7 @@ public class ModelFlagellopantopus extends ModelBasePalaeopedia {
     public void setLivingAnimations(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);        this.resetToDefaultPose();
         EntityPrehistoricFloraFlagellopantopus ee = (EntityPrehistoricFloraFlagellopantopus) entitylivingbaseIn;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 

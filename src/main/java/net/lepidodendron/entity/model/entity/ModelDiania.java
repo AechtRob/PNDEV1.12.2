@@ -1073,8 +1073,8 @@ public class ModelDiania extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -0.4F;
-        this.bone.offsetX = 0.0F;
+        this.bone.offsetY = -0.4375F;
+        this.bone.offsetX = 0.00313F;
         this.bone.offsetZ = 2.0F;
         this.bone.rotateAngleY = (float)Math.toRadians(120);
         this.bone.rotateAngleX = (float)Math.toRadians(1);

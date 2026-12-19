@@ -16,6 +16,7 @@
 			"name": "W. corrugata",
 			"entity": "lepidodendron:prehistoric_flora_wiwaxia",
 			"rotate": false,
+			"scale": 1.421053,
 			"default_rotation": 0
 		},
 		{

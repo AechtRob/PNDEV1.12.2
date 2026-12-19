@@ -554,8 +554,8 @@ public class ModelGoldringia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -2.0F;
-        this.Root.offsetX = -1.0F;
+        this.Root.offsetY = -1.86607F;
+        this.Root.offsetX = -0.86607F;
         this.Root.rotateAngleY = (float)Math.toRadians(40);
         this.Root.rotateAngleX = (float)Math.toRadians(-28);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -581,6 +581,7 @@ public class ModelGoldringia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         float zOffset = 0.35F;
 
@@ -602,7 +603,7 @@ public class ModelGoldringia extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle12 = {this.cirri12, this.cirria12};
 
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.2F;
         }
 
@@ -637,7 +638,7 @@ public class ModelGoldringia extends ModelBasePalaeopedia {
 
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(Root, 0.1F, 2.0F, false, f2, 2);
             this.Root.offsetZ = this.moveBoxExtended(speed, 0.40F, false, 3, f2, 1) + zOffset;
         }

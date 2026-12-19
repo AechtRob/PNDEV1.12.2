@@ -207,8 +207,8 @@ public class ModelWestrichus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.0F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = -0.60938F;
+        this.base.offsetX = 0.1707F;
         this.base.rotateAngleY = (float)Math.toRadians(200);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -238,13 +238,14 @@ public class ModelWestrichus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.base.offsetZ = -0.3F;
 
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.89F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -260,7 +261,7 @@ public class ModelWestrichus extends ModelBasePalaeopedia {
             this.swing(pectoralfinright, speed * 0.8F, -0.3F, false, 0F, -0.2F, f2, 1F);
             this.swing(pectoralfinleft, speed * 0.8F, 0.3F, false, 0F, 0.2F, f2, 1F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.base.rotateAngleZ = (float) Math.toRadians(90);
                 //this.head.offsetY = 1.20F;
                 this.bob(base, -speed, 5F, false, f2, 1);

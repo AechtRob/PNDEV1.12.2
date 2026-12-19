@@ -362,8 +362,8 @@ public class ModelKosoraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.3F;
+        this.main.offsetY = -0.89167F;
+        this.main.offsetX = 0.14375F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(30);
@@ -390,6 +390,7 @@ public class ModelKosoraspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -406,7 +407,7 @@ public class ModelKosoraspis extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.8F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 //        this.main.offsetZ = -0.5F;
@@ -415,7 +416,7 @@ public class ModelKosoraspis extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.29F * still, -0.85, f2, 0.5F * still);
             this.swing(main, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -434,7 +435,7 @@ public class ModelKosoraspis extends ModelBasePalaeopedia {
         this.swing(backRightFin, (float) (speed * 0.65), -0.18F, true, 1, 0, f2, 0.5F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.main.rotateAngleZ = (float) Math.toRadians(270);
 //            this.body.offsetY = -0.05F;
             this.bob(main, -speed * 1.9F, 2.5F, false, f2, 1);

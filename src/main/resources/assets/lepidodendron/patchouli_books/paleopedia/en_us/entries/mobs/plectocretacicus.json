@@ -16,6 +16,7 @@
             "name": "P. clarae",
             "entity": "lepidodendron:prehistoric_flora_plectocretacicus",
             "rotate": false,
+            "scale": 2.076923,
             "default_rotation": 0
        	},
 		{

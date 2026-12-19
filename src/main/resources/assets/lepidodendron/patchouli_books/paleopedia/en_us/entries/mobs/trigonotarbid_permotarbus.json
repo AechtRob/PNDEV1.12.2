@@ -16,7 +16,8 @@
 			"name": "P. schuberti",
 			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_permotarbus",
 			"rotate": false,
-			"default_rotation": 0
+			"scale": 1.08,
+			"default_rotation": -14
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_permotarbus",

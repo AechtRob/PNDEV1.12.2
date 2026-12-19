@@ -2337,8 +2337,8 @@ public class ModelGastonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.6F;
-        this.root.offsetX = 0.1F;
+        this.root.offsetY = 0.34687F;
+        this.root.offsetX = 0.11406F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

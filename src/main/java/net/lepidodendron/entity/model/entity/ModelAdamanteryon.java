@@ -252,16 +252,15 @@ public class ModelAdamanteryon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.24473F;
-        this.body.offsetX = -0.65899F;
-        this.body.rotateAngleY = (float) Math.toRadians(210);
-        this.body.rotateAngleX = (float) Math.toRadians(8);
-        this.body.rotateAngleZ = (float) Math.toRadians(-4);
+        this.body.offsetY = -2.700157F;
+        this.body.offsetX = -0.340798F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 4F;
+        float scaler = 3.992943F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.5F, 4.2854F, -0.2F);
         this.setRotateAngle(belly, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(tailfan, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(clawL, 0.0F, 0.0F, 0.0F);
@@ -283,6 +282,7 @@ public class ModelAdamanteryon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 0F;
@@ -290,7 +290,7 @@ public class ModelAdamanteryon extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.belly};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         EntityPrehistoricFloraTrilobiteBottomBase ee = (EntityPrehistoricFloraTrilobiteBottomBase) e;
@@ -313,7 +313,7 @@ public class ModelAdamanteryon extends ModelBasePalaeopedia {
                 speedLeg = 0.8F;
                 bob = 0.1F;
             }
-            if(ee.isInWater()) {
+            if(!beached) {
                 this.chainWave(Tail, speed*0.6F, tailVdegree, -3, f2, 1);
                 this.swing(clawL, 0.08F, 0.3F, false, 0.1f, 0f, f2, 1F);
                 this.swing(clawR, 0.08F, -0.3F, false, 1.6f, -0f, f2, 1F);
@@ -341,7 +341,7 @@ public class ModelAdamanteryon extends ModelBasePalaeopedia {
                 }
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 0F;
             }
             else {

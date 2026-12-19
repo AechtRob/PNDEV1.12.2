@@ -339,8 +339,8 @@ public class ModelCeratodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodymiddlefront.offsetY = 0.5F;
-        this.Bodymiddlefront.offsetX = 0.2F;
+        this.Bodymiddlefront.offsetY = 0.60417F;
+        this.Bodymiddlefront.offsetX = 0.11667F;
         this.Bodymiddlefront.offsetZ = 2.0F;
         this.Bodymiddlefront.rotateAngleY = (float)Math.toRadians(210);
         this.Bodymiddlefront.rotateAngleX = (float)Math.toRadians(20);
@@ -367,6 +367,7 @@ public class ModelCeratodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Bodymiddlefront.offsetY = 1F;
@@ -378,10 +379,10 @@ public class ModelCeratodus extends ModelBasePalaeopedia {
 
         float speed = 0.15F;
         float outOfWater = 1;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
-        if (!((EntityPrehistoricFloraCeratodus) e).isReallyInWater()) {
+        if (beached) {
             outOfWater = 1.45f;
             this.Bodymiddlefront.bob(speed, 0.35F, false, f2, 1F);
             this.Bodymiddlefront.offsetY = 1.1F;

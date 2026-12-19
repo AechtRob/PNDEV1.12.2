@@ -168,7 +168,7 @@ public class ModelTrimeroceras extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.base.offsetY = -1.2F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetX = 0.40536F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -198,7 +198,7 @@ public class ModelTrimeroceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraTrimeroceras ee = (EntityPrehistoricFloraTrimeroceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -236,7 +236,7 @@ public class ModelTrimeroceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraTrimeroceras ee = (EntityPrehistoricFloraTrimeroceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

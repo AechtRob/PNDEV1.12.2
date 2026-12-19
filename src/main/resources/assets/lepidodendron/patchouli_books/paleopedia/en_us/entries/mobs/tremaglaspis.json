@@ -16,6 +16,7 @@
             "name": "T. unite",
             "entity": "lepidodendron:prehistoric_flora_tremaglaspis",
             "rotate": false,
+            "scale": 1.065789,
             "default_rotation": 0
        	},
 		{

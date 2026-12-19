@@ -573,17 +573,16 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Kleptothule.offsetY = -2.2F;
-        this.Kleptothule.offsetX = 1.6F;
+        this.Kleptothule.offsetY = -1.434396F;
+        this.Kleptothule.offsetX = 1.78471F;
         this.Kleptothule.offsetZ = 2.0F;
-        this.Kleptothule.rotateAngleY = (float)Math.toRadians(25);
-        this.Kleptothule.rotateAngleX = (float)Math.toRadians(-25);
-        this.Kleptothule.rotateAngleZ = (float)Math.toRadians(5);
+        this.Kleptothule.rotateAngleY = (float) Math.toRadians(180);
+        this.Kleptothule.rotateAngleX = (float) Math.toRadians(61);
+        this.Kleptothule.rotateAngleZ = (float) Math.toRadians(-52);
         this.Kleptothule.scaleChildren = true;
-        float scaler = 5.6F;
+        float scaler = 5.082016F;
         this.Kleptothule.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Kleptothule, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(head, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
@@ -629,6 +628,7 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Kleptothule.offsetZ = -0.5F;
@@ -641,7 +641,7 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
         float tailHdegree = 0.1F;
         float tailSwing = 0.3F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -663,7 +663,7 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if(e.isInWater()) {
+            if(!beached) {
                 this.chainWave(fishTail, speed, tailVdegree * 0.2f, 3, f2, 3);
                 this.chainSwing(fishTail, speed, tailHdegree * 0.5F, -2.5, f2, tailSwing * 0.5F);
             }
@@ -717,7 +717,7 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(Kleptothule, -speed, 0.12F, false, f2, 2);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Kleptothule.offsetY = 1.02F;
                 //this.bob(Kleptothule, -speed, 0.21F, false, f2, 1);

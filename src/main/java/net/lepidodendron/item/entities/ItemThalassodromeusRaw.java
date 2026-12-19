@@ -38,7 +38,7 @@ public class ItemThalassodromeusRaw extends ElementsLepidodendronMod.ModElement 
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_thalassodromeus", ItemThalassodromeusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemThalassodromeusRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemThalassodromeusRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemThalassodromeusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemThalassodromeusRaw.block);
 	}
 

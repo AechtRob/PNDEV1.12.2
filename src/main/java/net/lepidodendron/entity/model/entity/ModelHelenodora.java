@@ -293,8 +293,8 @@ public class ModelHelenodora extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body5.offsetY = -1.2F;
-        this.body5.offsetX = -0.1F;
+        this.body5.offsetY = -1.52776F;
+        this.body5.offsetX = -0.1113F;
         this.body5.offsetZ = 2.0F;
         this.body5.rotateAngleY = (float)Math.toRadians(120);
         this.body5.rotateAngleX = (float)Math.toRadians(1);

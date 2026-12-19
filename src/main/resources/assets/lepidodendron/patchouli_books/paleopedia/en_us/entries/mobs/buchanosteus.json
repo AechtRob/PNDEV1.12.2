@@ -16,6 +16,8 @@
             "name": "B. confertituberculatus",
             "entity": "lepidodendron:prehistoric_flora_buchanosteus",
             "rotate": false,
+            "scale": 1.208955,
+            "offset": 0.007755,
             "default_rotation": 0
        	},
 		{

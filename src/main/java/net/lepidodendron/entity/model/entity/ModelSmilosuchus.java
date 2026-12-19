@@ -385,8 +385,8 @@ public class ModelSmilosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 1.4F;
-        this.body.offsetX = 0.8F;
+        this.body.offsetY = 1.35334F;
+        this.body.offsetX = 0.82F;
         this.body.offsetZ = 4.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

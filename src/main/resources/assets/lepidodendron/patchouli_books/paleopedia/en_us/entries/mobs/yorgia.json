@@ -16,6 +16,7 @@
 			"name": "Y. waggoneri",
 			"entity": "lepidodendron:prehistoric_flora_yorgia",
 			"rotate": false,
+			"scale": 1.8,
 			"default_rotation": 0
 		},
 		{

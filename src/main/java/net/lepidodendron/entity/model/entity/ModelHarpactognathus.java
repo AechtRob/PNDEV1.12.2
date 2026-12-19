@@ -530,8 +530,8 @@ public class ModelHarpactognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.8F;
-        this.root.offsetX = 0F;
+        this.root.offsetY = -0.96098F;
+        this.root.offsetX = 0.17992F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(130);
         this.root.rotateAngleX = (float)Math.toRadians(10);

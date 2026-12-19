@@ -240,8 +240,8 @@ public class ModelVivaxosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = 0.0F;
-        this.Hips.offsetX = -0.35F;
+        this.Hips.offsetY = -0.21825F;
+        this.Hips.offsetX = -0.34504F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);

@@ -314,8 +314,8 @@ public class ModelAustriadactylus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = 0.4F;
-        this.chest.offsetX = 0.05F;
+        this.chest.offsetY = 0.43125F;
+        this.chest.offsetX = 0.06875F;
         this.chest.offsetZ = 0.5F;
         this.chest.rotateAngleY = (float)Math.toRadians(120);
         this.chest.rotateAngleX = (float)Math.toRadians(1);

@@ -236,8 +236,8 @@ public class ModelRedfieldius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.redfieldius.offsetY = -2.0F;
-        this.redfieldius.offsetX = -0.4F;
+        this.redfieldius.offsetY = -2.10417F;
+        this.redfieldius.offsetX = -0.38264F;
         this.redfieldius.offsetZ = 2.0F;
         this.redfieldius.rotateAngleY = (float)Math.toRadians(120);
         this.redfieldius.rotateAngleX = (float)Math.toRadians(0);
@@ -264,6 +264,7 @@ public class ModelRedfieldius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.redfieldius.offsetY = 0F;
@@ -273,7 +274,7 @@ public class ModelRedfieldius extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.tail, this.tail2};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -288,7 +289,7 @@ public class ModelRedfieldius extends ModelBasePalaeopedia {
             this.swing(ventralL, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.walk(ventralR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.swing(ventralR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.redfieldius.rotateAngleZ = (float) Math.toRadians(90);
                 this.redfieldius.offsetY = -0.1F;
                 this.bob(redfieldius, -speed, 5F, false, f2, 1);

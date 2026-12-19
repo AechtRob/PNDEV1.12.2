@@ -16,6 +16,7 @@
 			"name": "W. aitkeni",
 			"entity": "lepidodendron:prehistoric_flora_windermeria",
 			"rotate": false,
+			"scale": 1.178082,
 			"default_rotation": 0
 		},
 		{

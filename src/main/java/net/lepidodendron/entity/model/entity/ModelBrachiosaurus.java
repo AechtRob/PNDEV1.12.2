@@ -748,8 +748,8 @@ public class ModelBrachiosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.7F;
-        this.root.offsetX = 0.1F;
+        this.root.offsetY = 0.56765F;
+        this.root.offsetX = 0.475F;
         this.root.rotateAngleY = (float)Math.toRadians(210);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-4);

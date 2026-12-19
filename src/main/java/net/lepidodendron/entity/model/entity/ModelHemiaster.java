@@ -325,8 +325,8 @@ public class ModelHemiaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -2.60F;
-        this.bone.offsetX = 0.0F;
+        this.bone.offsetY = -2.47599F;
+        this.bone.offsetX = -0.12401F;
         this.bone.rotateAngleY = (float)Math.toRadians(202);
         this.bone.rotateAngleX = (float)Math.toRadians(22);
         this.bone.rotateAngleZ = (float)Math.toRadians(-12);

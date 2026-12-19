@@ -16,6 +16,8 @@
 			"name": "D. lettowvorbecki",
 			"entity": "lepidodendron:prehistoric_flora_dysalotosaurus",
 			"rotate": false,
+			"offset": -0.040625,
+			"scale": 1.146667,
 			"default_rotation": 0
 		},
 		{

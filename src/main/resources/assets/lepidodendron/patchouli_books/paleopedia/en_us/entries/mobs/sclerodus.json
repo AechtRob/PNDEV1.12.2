@@ -16,6 +16,7 @@
 			"name": "S. pustuliferus",
 			"entity": "lepidodendron:prehistoric_flora_sclerodus",
 			"rotate": false,
+			"scale": 1.065789,
 			"default_rotation": 0
 		},
 		{

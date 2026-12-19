@@ -379,8 +379,8 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.3F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.27426F;
+        this.body.offsetX = 0.05956F;
         this.body.offsetZ = 0.0F;
         this.body.rotateAngleY = (float)Math.toRadians(202);
         this.body.rotateAngleX = (float)Math.toRadians(32);
@@ -444,6 +444,7 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = -0.4F;
@@ -468,7 +469,7 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
         float paddleHdegree = 0.4F;
         float tailSwing = 0.50F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -489,7 +490,7 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
             paddleVdegree = 0.1F;
         }
 
-        if (f3 != 0.0F && e.isInWater()) { //Is moving:
+        if (f3 != 0.0F && !beached) { //Is moving:
             this.leg2L.rotateAngleY = -0.5F;
             this.leg3L.rotateAngleY = -0.7F;
             this.leg4L.rotateAngleY = -0.8F;
@@ -524,7 +525,7 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
             //this.swing(legL1, speed * 2F, 0.3F, false, 0F, 0.4F, f2, 0.8F);
             //this.swing(legR1, speed * 2F, 0.3F, true, 0F, 0.4F, f2, 0.8F);
 
-            if (e.isInWater()) {
+            if (!beached) {
                 if (!isAtBottom) { //Swimming
                     this.swing(leg2L, speed * 2F, 0.18F, false, 0F, 0.4F, f2, 1F);
                     this.swing(leg3L, speed * 2F, 0.18F, false, 1F, 0.4F, f2, 1F);
@@ -548,7 +549,7 @@ public class ModelCarcinosoma extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(body, -speed * 0.5F, 0.5F, false, f2, 0.8F);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.body.offsetY = 0.0F;
                 this.bob(body, -speed * 1.5F, 2F, false, f2, 1);

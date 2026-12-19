@@ -241,8 +241,8 @@ public class ModelLaccognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.1F;
-        this.head.offsetX = 0.35F;
+        this.head.offsetY = -0.09688F;
+        this.head.offsetX = 0.3625F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(1);
@@ -298,6 +298,7 @@ public class ModelLaccognathus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -318,7 +319,7 @@ public class ModelLaccognathus extends ModelBasePalaeopedia {
         //if (!e.isInWater()) {
         //    speed = 0.210F;
         //}
-        if (!((EntityPrehistoricFloraLaccognathus) e).isReallyInWater()) {
+        if (beached) {
             speed = 0.9f;
             this.head.bob(speed, 0.35F, false, f2, 1F);
             //this.head.offsetY = 0.1F;
@@ -329,7 +330,7 @@ public class ModelLaccognathus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.43F * still, -0.65, f2, 0.5F * still);
             this.swing(head, speed, 0.1F * still, true, 0, 0, f2, 0.7F * still);

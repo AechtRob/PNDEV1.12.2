@@ -16,6 +16,7 @@
             "name": "Damselfly sp.",
             "entity": "lepidodendron:prehistoric_flora_damselfly",
             "rotate": false,
+            "scale": 1.116883,
             "default_rotation": 0
        	},
 		{

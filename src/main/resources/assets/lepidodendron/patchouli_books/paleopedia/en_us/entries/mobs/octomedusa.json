@@ -16,6 +16,7 @@
 			"name": "O. pieckorum",
 			"entity": "lepidodendron:prehistoric_flora_octomedusa",
 			"rotate": false,
+			"scale": 1.421053,
 			"default_rotation": 0
 		},
 		{

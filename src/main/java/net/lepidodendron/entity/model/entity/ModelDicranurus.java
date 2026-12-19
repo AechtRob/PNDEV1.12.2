@@ -438,17 +438,16 @@ public class ModelDicranurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -2.6F;
-        this.Root.offsetX = 0.0F;
+        this.Root.offsetY = -2.86619F;
+        this.Root.offsetX = 0.124576F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float)Math.toRadians(120);
-        this.Root.rotateAngleX = (float)Math.toRadians(1);
-        this.Root.rotateAngleZ = (float)Math.toRadians(0);
+        this.Root.rotateAngleY = (float) Math.toRadians(180);
+        this.Root.rotateAngleX = (float) Math.toRadians(73);
+        this.Root.rotateAngleZ = (float) Math.toRadians(-18);
         this.Root.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 3.836608F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Root, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Root.render(f);
         //Reset rotations, positions and sizing:

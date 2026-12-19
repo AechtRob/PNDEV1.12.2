@@ -224,8 +224,8 @@ public class ModelMurex extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -0.68795F;
-        this.snail.offsetX = -0.55061F;
+        this.snail.offsetY = -0.75739F;
+        this.snail.offsetX = -0.71926F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);

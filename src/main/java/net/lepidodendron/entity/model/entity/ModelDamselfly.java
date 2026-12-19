@@ -130,8 +130,8 @@ public class ModelDamselfly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.6F;
-        this.body.offsetX = -0.6F;
+        this.body.offsetY = -2.05313F;
+        this.body.offsetX = -0.83437F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(220);
         this.body.rotateAngleX = (float)Math.toRadians(20);

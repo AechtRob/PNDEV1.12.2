@@ -288,8 +288,8 @@ public class ModelBelonostomus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.96033F;
-        this.Root.offsetX = 0.33835F;
+        this.Root.offsetY = -0.97675F;
+        this.Root.offsetX = 0.47735F;
         this.Root.offsetZ = 1.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(1);
@@ -346,12 +346,13 @@ public class ModelBelonostomus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Tail, this.Tail2, this.Tail3, this.Tail4};
         float speed = 0.25F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -366,7 +367,7 @@ public class ModelBelonostomus extends ModelBasePalaeopedia {
             this.flap(PelvicL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.flap(PelvicR2, (float) (speed * 0.75), -0.2F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.rotateAngleZ = (float) Math.toRadians(90);
                     this.Root.offsetY = 0;
                 this.bob(Root, -speed, 5F, false, f2, 1);

@@ -452,8 +452,8 @@ public class ModelIcarosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.30F;
-        this.root.offsetX = -0.05F;
+        this.root.offsetY = -3.19583F;
+        this.root.offsetX = 0.59583F;
         this.root.rotateAngleY = (float)Math.toRadians(210);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);

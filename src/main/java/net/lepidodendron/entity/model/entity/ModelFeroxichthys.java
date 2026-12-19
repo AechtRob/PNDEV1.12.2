@@ -253,8 +253,8 @@ public class ModelFeroxichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Feroxichthys.offsetY = -1.2F;
-        this.Feroxichthys.offsetX = 0.8F;
+        this.Feroxichthys.offsetY = -1.42838F;
+        this.Feroxichthys.offsetX = 0.91419F;
         this.Feroxichthys.offsetZ = 2.0F;
         this.Feroxichthys.rotateAngleY = (float)Math.toRadians(120);
         this.Feroxichthys.rotateAngleX = (float)Math.toRadians(1);
@@ -306,6 +306,7 @@ public class ModelFeroxichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -314,7 +315,7 @@ public class ModelFeroxichthys extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
 
         float speed = 0.32F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.77F;
         }
 
@@ -322,7 +323,7 @@ public class ModelFeroxichthys extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed, 0.02F, -0.2, f2, 0.8F);
             this.chainSwing(fishTail, speed, 0.49F, -0.85, f2, 0.5F);
             this.swing(Feroxichthys, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -340,7 +341,7 @@ public class ModelFeroxichthys extends ModelBasePalaeopedia {
         this.flap(backrightfin, (float) (speed * 0.65), -0.28F, false, 1.8F, 0, f2, 0.5F);
         this.swing(backrightfin, (float) (speed * 0.65), -0.18F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Feroxichthys.rotateAngleZ = (float) Math.toRadians(90);
             this.Feroxichthys.offsetY = -0.06F;
             this.bob(Feroxichthys, -speed * 1.9F, 2.5F, false, f2, 1);

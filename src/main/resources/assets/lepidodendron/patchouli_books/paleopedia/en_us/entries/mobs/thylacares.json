@@ -16,6 +16,7 @@
             "name": "T. brandonensis",
             "entity": "lepidodendron:prehistoric_flora_thylacares",
             "rotate": false,
+            "scale": 1.588235,
             "default_rotation": 0
        },
 {

@@ -148,7 +148,7 @@ public class ModelIchnusa extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.main.offsetY = -0.75F;
-        this.main.offsetX = -0.F;
+        this.main.offsetX = 0.01467F;
         this.main.rotateAngleY = (float)Math.toRadians(165);
         this.main.rotateAngleX = (float)Math.toRadians(22);
         this.main.rotateAngleZ = (float)Math.toRadians(-28);
@@ -182,7 +182,7 @@ public class ModelIchnusa extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
 
         float speed = 0.1F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !isBeached(e)) {
             this.main.scaleChildren = true;
             this.main.setScale(1.0F, 1.0F, 1.0F);
             this.swing(main, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);

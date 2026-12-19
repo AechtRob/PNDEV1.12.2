@@ -322,8 +322,8 @@ public class ModelPlesioblattogryllus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.6F;
-        this.root.offsetX = 0.0F;
+        this.root.offsetY = -3.60893F;
+        this.root.offsetX = 0.22321F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(210);
         this.root.rotateAngleX = (float)Math.toRadians(20);

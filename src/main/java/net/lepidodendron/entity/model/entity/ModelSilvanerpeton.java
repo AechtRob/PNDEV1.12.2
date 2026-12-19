@@ -340,8 +340,8 @@ public class ModelSilvanerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -2.0F;
-        this.hips.offsetX = -0.338F;
+        this.hips.offsetY = -1.98798F;
+        this.hips.offsetX = -0.10963F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(18);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

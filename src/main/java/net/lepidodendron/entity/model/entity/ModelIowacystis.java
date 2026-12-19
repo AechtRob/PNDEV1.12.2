@@ -144,8 +144,8 @@ public class ModelIowacystis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.4F;
-        this.Root.offsetX = 0.8F;
+        this.Root.offsetY = -1.4744F;
+        this.Root.offsetX = 0.97857F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(1);
@@ -181,6 +181,7 @@ public class ModelIowacystis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.body.offsetY = 1.1F;
@@ -192,11 +193,11 @@ public class ModelIowacystis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] appendage = {this.Arm, this.Arm2, this.Arm3, this.Arm4};
 
         float speed = 0.2F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.offsetY = 0F;
                 return;
                 //this.body.rotateAngleZ = (float) Math.toRadians(90);

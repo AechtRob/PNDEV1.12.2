@@ -38,7 +38,7 @@ public class ItemLangobardisaurusRaw extends ElementsLepidodendronMod.ModElement
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_langobardisaurus", ItemLangobardisaurusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemLangobardisaurusRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemLangobardisaurusRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemLangobardisaurusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemLangobardisaurusRaw.block);
 	}
 

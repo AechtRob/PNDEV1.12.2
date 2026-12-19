@@ -657,8 +657,8 @@ public class ModelCeratosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.0F;
-        this.Hips.offsetX = -0.2F;
+        this.Hips.offsetY = 0.05532F;
+        this.Hips.offsetX = -0.2158F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);

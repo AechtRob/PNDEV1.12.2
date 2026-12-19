@@ -393,8 +393,8 @@ public class ModelLocustopsis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.30F;
-        this.main.offsetX = -0.05F;
+        this.main.offsetY = -2.71667F;
+        this.main.offsetX = 0.075F;
         this.main.rotateAngleY = (float)Math.toRadians(240);
         this.main.rotateAngleX = (float)Math.toRadians(40);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);

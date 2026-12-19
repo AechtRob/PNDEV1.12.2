@@ -340,8 +340,8 @@ public class ModelHauffiosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = -0.2F;
+        this.main.offsetY = -0.45781F;
+        this.main.offsetX = -0.14141F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(18);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -382,7 +382,7 @@ public class ModelHauffiosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraHauffiosaurus ee = (EntityPrehistoricFloraHauffiosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

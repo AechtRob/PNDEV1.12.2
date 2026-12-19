@@ -201,7 +201,7 @@ public class ModelPanderichthys extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.body.offsetY = -0.1F;
-        this.body.offsetX = 0.25F;
+        this.body.offsetX = 0.27187F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

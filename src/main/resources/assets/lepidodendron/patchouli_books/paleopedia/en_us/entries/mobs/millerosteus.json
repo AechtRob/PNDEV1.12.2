@@ -16,6 +16,7 @@
             "name": "M. minor",
             "entity": "lepidodendron:prehistoric_flora_millerosteus",
             "rotate": false,
+            "scale": 1.653061,
             "default_rotation": 0
        	},
 		{

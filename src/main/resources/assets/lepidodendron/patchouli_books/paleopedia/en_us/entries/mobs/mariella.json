@@ -16,6 +16,7 @@
             "name": "Mariella sp.",
             "entity": "lepidodendron:prehistoric_flora_mariella",
             "rotate": false,
+            "scale": 1.840909,
             "default_rotation": 0
        	},
 		{

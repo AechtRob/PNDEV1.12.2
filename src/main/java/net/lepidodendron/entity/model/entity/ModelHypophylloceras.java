@@ -389,8 +389,8 @@ public class ModelHypophylloceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.2F;
-        this.root.offsetX = 1.2F;
+        this.root.offsetY = -1.61314F;
+        this.root.offsetX = 1.16822F;
         this.root.rotateAngleY = (float)Math.toRadians(242);
         this.root.rotateAngleX = (float)Math.toRadians(-18);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -531,7 +531,7 @@ public class ModelHypophylloceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraHypophylloceras ee = (EntityPrehistoricFloraHypophylloceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = 0.175F;
         }

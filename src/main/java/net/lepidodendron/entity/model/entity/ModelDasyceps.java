@@ -451,8 +451,8 @@ public class ModelDasyceps extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Dasyceps.offsetY = -0.8F;
-        this.Dasyceps.offsetX = 1.3F;
+        this.Dasyceps.offsetY = -1.08689F;
+        this.Dasyceps.offsetX = 1.26926F;
         this.Dasyceps.offsetZ = 2.2F;
         this.Dasyceps.rotateAngleY = (float)Math.toRadians(120);
         this.Dasyceps.rotateAngleX = (float)Math.toRadians(1);

@@ -16,7 +16,9 @@
 			"name": "B. phasmiformis",
 			"entity": "lepidodendron:prehistoric_flora_burgessomedusa",
 			"rotate": false,
-			"default_rotation": 0
+			"offset": -0.021875,
+			"scale": 1.862069,
+			"default_rotation": 2
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_burgessomedusa",

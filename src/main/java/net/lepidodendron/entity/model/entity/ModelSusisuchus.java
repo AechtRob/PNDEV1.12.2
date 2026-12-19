@@ -370,8 +370,8 @@ public class ModelSusisuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.0F;
-        this.hips.offsetX = -0.038F;
+        this.hips.offsetY = -1.42279F;
+        this.hips.offsetX = -0.00124F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(18);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

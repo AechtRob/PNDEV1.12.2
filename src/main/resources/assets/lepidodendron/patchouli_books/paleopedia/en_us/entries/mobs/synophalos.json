@@ -16,6 +16,7 @@
 			"name": "S. xynos",
 			"entity": "lepidodendron:prehistoric_flora_synophalos",
 			"rotate": false,
+			"scale": 1.829787,
 			"default_rotation": 0
 		},
 		{

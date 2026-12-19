@@ -283,8 +283,8 @@ public class ModelSoliclymenia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -3.8F;
-        this.root.offsetX = 1.2F;
+        this.root.offsetY = -4.07083F;
+        this.root.offsetX = 0.22083F;
         this.root.rotateAngleY = (float)Math.toRadians(272);
         this.root.rotateAngleX = (float)Math.toRadians(-18);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -412,7 +412,7 @@ public class ModelSoliclymenia extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraSoliclymenia ee = (EntityPrehistoricFloraSoliclymenia) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetY = 0.8f;
         }

@@ -419,7 +419,7 @@ public class ModelNorellius extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.root.offsetY = -4.1123F;
-        this.root.offsetX = -1.51494F;
+        this.root.offsetX = -1.67119F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);

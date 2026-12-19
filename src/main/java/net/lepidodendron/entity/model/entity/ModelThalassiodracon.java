@@ -352,7 +352,7 @@ public class ModelThalassiodracon extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraThalassiodracon ee = (EntityPrehistoricFloraThalassiodracon) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

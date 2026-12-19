@@ -16,6 +16,7 @@
 			"name": "A. mirabilis",
 			"entity": "lepidodendron:prehistoric_flora_aetheolepis",
 			"rotate": false,
+			"scale": 1.528302,
 			"default_rotation": 0
 		},
 		{

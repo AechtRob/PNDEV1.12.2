@@ -306,8 +306,8 @@ public class ModelCarolinites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Smalltrilo.offsetY = -0.8F;
-        this.Smalltrilo.offsetX = 0.1F;
+        this.Smalltrilo.offsetY = -0.67568F;
+        this.Smalltrilo.offsetX = 0.21302F;
         this.Smalltrilo.offsetZ = 2.0F;
         this.Smalltrilo.rotateAngleY = (float)Math.toRadians(120);
         this.Smalltrilo.rotateAngleX = (float)Math.toRadians(1);
@@ -342,7 +342,7 @@ public class ModelCarolinites extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.Thorax1, this.Thorax2, this.Thorax3};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

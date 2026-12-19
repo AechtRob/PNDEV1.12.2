@@ -120,17 +120,16 @@ public class ModelDaihuoides extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.0F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -1.154029F;
+        this.main.offsetX = 0.020291F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(120);
-        this.main.rotateAngleX = (float)Math.toRadians(1);
-        this.main.rotateAngleZ = (float)Math.toRadians(0);
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 3.327192F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.main.render(f);
         //Reset rotations, positions and sizing:
@@ -154,7 +153,7 @@ public class ModelDaihuoides extends ModelBasePalaeopedia {
 
 
         float speed = 0.1F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !isBeached(e)) {
             this.swing(main, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);
             this.walk(main, speed * 0.3F, 0.4F, true, 0, 0, f2, 0.6F);
             this.flap(main, speed * 0.2F, 0.4F, true, 0, 0, f2, 0.6F);

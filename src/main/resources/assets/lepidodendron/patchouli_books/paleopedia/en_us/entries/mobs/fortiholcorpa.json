@@ -16,6 +16,7 @@
             "name": "F. paradoxa",
             "entity": "lepidodendron:prehistoric_flora_fortiholcorpa",
             "rotate": false,
+            "scale": 1.173913,
             "default_rotation": 0
        	},
 		{

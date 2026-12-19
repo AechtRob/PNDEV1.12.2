@@ -421,8 +421,8 @@ public class ModelTraquairius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Head.offsetY = 0.0F;
-        this.Head.offsetX = 0.35F;
+        this.Head.offsetY = 0.02813F;
+        this.Head.offsetX = 0.19687F;
         this.Head.offsetZ = 2.0F;
         this.Head.rotateAngleY = (float)Math.toRadians(120);
         this.Head.rotateAngleX = (float)Math.toRadians(0);
@@ -470,6 +470,7 @@ public class ModelTraquairius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -479,7 +480,7 @@ public class ModelTraquairius extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.Tail, this.Tail2, this.Tail3, this.Tail4};
 
         float speed = 0.245F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.421F;
         }
 
@@ -487,7 +488,7 @@ public class ModelTraquairius extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * 1.5F, 0.02F, -0.2, f2, 0.8F);
             this.chainSwing(fishTail, speed * 1.5F, 0.32F, -0.75, f2, 0.6F);
 
@@ -504,7 +505,7 @@ public class ModelTraquairius extends ModelBasePalaeopedia {
         this.swing(BackRightFin, (float) (speed * 0.65), -0.2F, true, 1, 0, f2, 0.78F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Head.rotateAngleZ = (float) Math.toRadians(90);
             this.Head.offsetY = 1.2F;
             this.bob(Head, -speed * 1.95F, 2.5F, false, f2, 1);

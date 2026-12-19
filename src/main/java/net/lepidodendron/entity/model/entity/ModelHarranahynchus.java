@@ -214,7 +214,7 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.main.offsetY = -1.3684F;
-        this.main.offsetX = 0.25418F;
+        this.main.offsetX = 0.20139F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(245.0);
         this.main.rotateAngleX = (float)Math.toRadians(20);
@@ -241,6 +241,7 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Root.offsetY = 1.45F;
@@ -248,7 +249,7 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4, this.tail5};
         float speed = 0.1F;
-        if (!e.isInWater()) { // if not in water
+        if (beached) { // if not in water
             speed = 0.7F * 0.5F;
         } else if (!ee.getIsMoving()) {
             speed = 0.7F * 0.13F;
@@ -256,7 +257,7 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Root.offsetY = 1.55F;
                 //this.bob(body, speed, 5F, false, f2, 1);
                 this.chainWave(fishTail, speed*0.1F, 0.05F, -3, f2, 1);
@@ -267,7 +268,7 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
 
             this.flap(backLeftFin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(backLeftFin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if(ee.getIsMoving()|| e.isInWater()) { //if moving, slap fins
+            if(ee.getIsMoving()|| !beached) { //if moving, slap fins
                 this.flap(frontLeftFin, speed * 2.5F, 0.4F, false, -0, -0.5F, f2, 1);
                 this.flap(frontRightFin, speed* 2.5F, -0.4F, false, -0, 0.5F, f2, 1);
                 this.chainWave(fishTail, speed* 2.5F, 0.05F, -3, f2, 1);

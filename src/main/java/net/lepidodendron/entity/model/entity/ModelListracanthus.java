@@ -515,8 +515,8 @@ public class ModelListracanthus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase.offsetY = -0.2F;
-        this.bodybase.offsetX = 0.8F;
+        this.bodybase.offsetY = -0.25208F;
+        this.bodybase.offsetX = 0.80521F;
         this.bodybase.offsetZ = 2.0F;
         this.bodybase.rotateAngleY = (float)Math.toRadians(120);
         this.bodybase.rotateAngleX = (float)Math.toRadians(1);
@@ -567,6 +567,7 @@ public class ModelListracanthus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -583,7 +584,7 @@ public class ModelListracanthus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.320F;
         }
 
@@ -591,7 +592,7 @@ public class ModelListracanthus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still * 2, 0.03F * still, -0.2, f2, 0.6F * still);
             this.chainSwing(fishTail, speed * still, 0.75F * still, -2.35, f2, 0.6F * still);
             this.swing(bodybase, speed, 0.2F, true, 0, 0, f2, 0.8F);
@@ -609,7 +610,7 @@ public class ModelListracanthus extends ModelBasePalaeopedia {
         this.flap(pelvicfinR, (float) (speed * 1.65), -0.2F, false, 1.8F, 0, f2, 0.5F);
         this.swing(pelvicfinR, (float) (speed * 1.65), -0.1F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.bodybase.rotateAngleZ = (float) Math.toRadians(90);
             this.bodybase.offsetY = 0.15F;
             this.bob(bodybase, -speed * 1.8F, 2.5F, false, f2, 1);

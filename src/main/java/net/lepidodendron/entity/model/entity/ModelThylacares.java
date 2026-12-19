@@ -376,8 +376,8 @@ public class ModelThylacares extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.5F;
-        this.base.offsetX = -0.338F;
+        this.base.offsetY = -0.59375F;
+        this.base.offsetX = -0.50988F;
         this.base.rotateAngleY = (float)Math.toRadians(220);
         this.base.rotateAngleX = (float)Math.toRadians(28);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -403,12 +403,13 @@ public class ModelThylacares extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -449,7 +450,7 @@ public class ModelThylacares extends ModelBasePalaeopedia {
             this.flap(gillright7, speedLeg, degreeLeg, false, 4.5F, 0.0F, f2, 0.7F);
             this.flap(gillleft8, speedLeg, -degreeLeg, false, 5.0F, -0.0F, f2, 0.7F);
             this.flap(gillright8, speedLeg, degreeLeg, false, 5.0F, 0.0F, f2, 0.7F);
-            if (!e.isInWater()) {
+            if (beached) {
 //                this.base.offsetY = 0.4F;
                 this.base.rotateAngleZ = (float) Math.toRadians(90);
             }

@@ -562,8 +562,8 @@ public class ModelDorygnathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.6F;
-        this.root.offsetX = 0F;
+        this.root.offsetY = -1.30313F;
+        this.root.offsetX = 0.10938F;
         this.root.rotateAngleY = (float)Math.toRadians(132);
         this.root.rotateAngleX = (float)Math.toRadians(10);
         this.root.rotateAngleZ = (float)Math.toRadians(2);

@@ -225,8 +225,8 @@ public class ModelSume extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = -0.6F;
+        this.body.offsetY = -1.91477F;
+        this.body.offsetX = -0.51477F;
         this.body.rotateAngleY = (float)Math.toRadians(240);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -258,7 +258,7 @@ public class ModelSume extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3, this.body4, this.body5};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

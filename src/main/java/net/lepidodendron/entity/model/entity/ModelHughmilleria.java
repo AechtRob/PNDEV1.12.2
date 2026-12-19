@@ -277,16 +277,15 @@ public class ModelHughmilleria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.57462F;
-        this.Body.offsetX = -1.48485F;
-        this.Body.rotateAngleY = (float)Math.toRadians(200);
-        this.Body.rotateAngleX = (float)Math.toRadians(8);
-        this.Body.rotateAngleZ = (float)Math.toRadians(-8);
+        this.Body.offsetY = -1.604039F;
+        this.Body.offsetX = 1.433561F;
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(61);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
         this.Body.scaleChildren = true;
-        float scaler = 3.5F;
+        float scaler = 3.652855F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.3F, 2.0146F, 0.3F);
         this.setRotateAngle(body1, -0.2F, 0.0F, 0.0F);
         this.setRotateAngle(body2, 0.3F, 0.0F, 0.0F);
         this.setRotateAngle(body3, 0.3F, 0.0F, 0.0F);
@@ -353,7 +352,7 @@ public class ModelHughmilleria extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -368,7 +367,7 @@ public class ModelHughmilleria extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraHughmilleria ee = (EntityPrehistoricFloraHughmilleria) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

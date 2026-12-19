@@ -37,7 +37,7 @@ public class ItemBatrachognathusRaw extends ElementsLepidodendronMod.ModElement 
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_anurognathid@batrachognathus", ItemBatrachognathusRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemBatrachognathusRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemBatrachognathusRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemBatrachognathusRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemBatrachognathusRaw.block);
 	}
 

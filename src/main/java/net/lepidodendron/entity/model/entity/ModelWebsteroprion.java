@@ -624,8 +624,8 @@ public class ModelWebsteroprion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.2F;
-        this.head.offsetX = 0.1F;
+        this.head.offsetY = -0.375F;
+        this.head.offsetX = 0.14375F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(0);

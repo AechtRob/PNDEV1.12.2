@@ -272,8 +272,8 @@ public class ModelAcanthodes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = 0.8F;
+        this.base.offsetY = -0.1375F;
+        this.base.offsetX = 0.76875F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(200);
         this.base.rotateAngleX = (float)Math.toRadians(8);
@@ -770,7 +770,7 @@ public class ModelAcanthodes extends ModelBasePalaeopedia {
         EntityPrehistoricFloraAcanthodes ee = (EntityPrehistoricFloraAcanthodes) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetY = -0.2F;
             this.bob(base, 0.5f, 2.5F, false, f2, 1);

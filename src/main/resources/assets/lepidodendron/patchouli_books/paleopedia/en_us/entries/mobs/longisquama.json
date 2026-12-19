@@ -16,6 +16,7 @@
             "name": "L. insignis",
             "entity": "lepidodendron:prehistoric_flora_longisquama",
             "rotate": false,
+            "scale": 1.820225,
             "default_rotation": 0
        	},
 		{

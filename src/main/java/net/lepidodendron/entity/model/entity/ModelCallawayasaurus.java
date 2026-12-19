@@ -427,7 +427,7 @@ public class ModelCallawayasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
+        this.main.offsetY = -0.44688F;
         this.main.offsetX = -0.06F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(20);
@@ -469,7 +469,7 @@ public class ModelCallawayasaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraCallawayasaurus ee = (EntityPrehistoricFloraCallawayasaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

@@ -904,8 +904,8 @@ public class ModelSuchomimus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.8F;
-        this.hips.offsetX = 0.19F;
+        this.hips.offsetY = 1.05F;
+        this.hips.offsetX = 0.24469F;
         this.hips.offsetZ = 1.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(-150);
         this.hips.rotateAngleX = (float)Math.toRadians(6);

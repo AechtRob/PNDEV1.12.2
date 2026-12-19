@@ -252,8 +252,8 @@ public class ModelPseudotherium extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body2.offsetY = -3.6F;
-        this.body2.offsetX = 0.4F;
+        this.body2.offsetY = -3.82917F;
+        this.body2.offsetX = 0.48333F;
         this.body2.offsetZ = 2.0F;
         this.body2.rotateAngleY = (float)Math.toRadians(120);
         this.body2.rotateAngleX = (float)Math.toRadians(0);

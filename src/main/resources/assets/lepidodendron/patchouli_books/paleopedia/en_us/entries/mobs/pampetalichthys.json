@@ -16,6 +16,7 @@
             "name": "P. longhuaensis",
             "entity": "lepidodendron:prehistoric_flora_pampetalichthys",
             "rotate": false,
+            "scale": 1.255814,
             "default_rotation": 0
        	},
 		{

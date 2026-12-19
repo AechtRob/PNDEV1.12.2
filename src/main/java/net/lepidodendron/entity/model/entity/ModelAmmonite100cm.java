@@ -252,6 +252,7 @@ public class ModelAmmonite100cm extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -269,7 +270,7 @@ public class ModelAmmonite100cm extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.Tentacle10a, this.Tentacle10b};
 
         float speed = 0.12F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -297,7 +298,7 @@ public class ModelAmmonite100cm extends ModelBasePalaeopedia {
         //Right upper top:
         this.chainWave(tentacle10, speed, 0.3F, -2, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(Shell1, 0.1F, 0.9F, false, f2, 2);
             this.Shell1.offsetZ = this.moveBoxExtended(speed, 0.04F, false, 3, f2, 1);
         }

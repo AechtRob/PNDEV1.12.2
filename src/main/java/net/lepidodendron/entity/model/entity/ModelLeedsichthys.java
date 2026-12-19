@@ -401,7 +401,7 @@ public class ModelLeedsichthys extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        if (entity.isInWater()) {
+        if (!isBeached(entity)) {
             this.root.offsetY = this.root.offsetY + 0.7F;
         }
         this.root.render(f5);
@@ -410,7 +410,7 @@ public class ModelLeedsichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.82305F;
+        this.root.offsetY = -0.77154F;
         this.root.offsetX = 0.11458F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
@@ -495,7 +495,7 @@ public class ModelLeedsichthys extends ModelBasePalaeopedia {
         EntityPrehistoricFloraLeedsichthys ee = (EntityPrehistoricFloraLeedsichthys) entitylivingbaseIn;
 
         this.root.offsetZ = 2F;
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

@@ -222,8 +222,8 @@ public class ModelTapinocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = 0.3F;
-        this.Hips.offsetX = -0.1F;
+        this.Hips.offsetY = 0.22425F;
+        this.Hips.offsetX = -0.08738F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);

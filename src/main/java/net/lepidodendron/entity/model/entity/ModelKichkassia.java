@@ -252,8 +252,8 @@ public class ModelKichkassia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.4F;
-        this.root.offsetX = 0.4F;
+        this.root.offsetY = -1.275F;
+        this.root.offsetX = 0.48333F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -282,13 +282,14 @@ public class ModelKichkassia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.2F;
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.89F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -304,7 +305,7 @@ public class ModelKichkassia extends ModelBasePalaeopedia {
             this.swing(frontRightFin, speed * 0.8F, -0.3F, false, 0F, -0.2F, f2, 1F);
             this.swing(frontLeftFin, speed * 0.8F, 0.3F, false, 0F, 0.2F, f2, 1F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.root.rotateAngleZ = (float) Math.toRadians(90);
                 //this.head.offsetY = 1.20F;
                 this.bob(root, -speed, 5F, false, f2, 1);

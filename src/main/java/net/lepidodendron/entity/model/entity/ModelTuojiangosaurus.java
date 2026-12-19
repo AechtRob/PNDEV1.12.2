@@ -1538,8 +1538,8 @@ public class ModelTuojiangosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.2F;
-        this.main.offsetX = 0.15F;
+        this.main.offsetY = 0.03421F;
+        this.main.offsetX = 0.15592F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(0);

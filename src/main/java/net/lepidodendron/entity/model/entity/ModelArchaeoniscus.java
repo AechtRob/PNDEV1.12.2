@@ -322,13 +322,13 @@ public class ModelArchaeoniscus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.80F;
-        this.bone.offsetX = 0.3F;
-        this.bone.rotateAngleY = (float)Math.toRadians(202);
-        this.bone.rotateAngleX = (float)Math.toRadians(32);
-        this.bone.rotateAngleZ = (float)Math.toRadians(-12);
+        this.bone.offsetY = -1.932522F;
+        this.bone.offsetX = 0.245692F;
+        this.bone.rotateAngleY = (float) Math.toRadians(180);
+        this.bone.rotateAngleX = (float) Math.toRadians(73);
+        this.bone.rotateAngleZ = (float) Math.toRadians(-32);
         this.bone.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 4.801146F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
 

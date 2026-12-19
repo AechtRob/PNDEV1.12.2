@@ -888,7 +888,7 @@ public class BlockAncientMoss extends ElementsLepidodendronMod.ModElement {
 						return tileEntity.getTileData().getString(tag);
 					return "";
 				}
-			}.getValue(new BlockPos(pos), "egg");
+			}.getValue(new BlockPos(pos), "creature");
 
 			EntityItem entityToSpawn = null;
 			if (!eggRenderType.equals("")) {

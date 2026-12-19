@@ -304,8 +304,8 @@ public class ModelBalanerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.25F;
-        this.base.offsetX = 0.5F;
+        this.base.offsetY = -1.32212F;
+        this.base.offsetX = 0.52404F;
         this.base.offsetZ = 1.8F;
         this.base.rotateAngleY = (float)Math.toRadians(120);
         this.base.rotateAngleX = (float)Math.toRadians(1);

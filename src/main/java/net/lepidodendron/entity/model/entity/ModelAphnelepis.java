@@ -222,8 +222,8 @@ public class ModelAphnelepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.aphnelepis.offsetY = -1.5F;
-        this.aphnelepis.offsetX = -0.8F;
+        this.aphnelepis.offsetY = -1.69097F;
+        this.aphnelepis.offsetX = -0.66111F;
         this.aphnelepis.rotateAngleY = (float)Math.toRadians(120);
         this.aphnelepis.rotateAngleX = (float)Math.toRadians(1);
         this.aphnelepis.rotateAngleZ = (float)Math.toRadians(0);
@@ -268,6 +268,7 @@ public class ModelAphnelepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.aphnelepis.offsetY = 0F;
@@ -278,7 +279,7 @@ public class ModelAphnelepis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -293,7 +294,7 @@ public class ModelAphnelepis extends ModelBasePalaeopedia {
             this.swing(analFinL, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.walk(analFinR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
             this.swing(analFinR, (float) (speed * 0.75), 0.2F, true, 3, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.aphnelepis.rotateAngleZ = (float) Math.toRadians(90);
                 this.aphnelepis.offsetY = -0.1F;
                 this.bob(aphnelepis, -speed, 5F, false, f2, 1);

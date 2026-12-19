@@ -475,8 +475,8 @@ public class ModelMegalograptus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Megalograptus.offsetY = -1.0F;
-        this.Megalograptus.offsetX = -0.6F;
+        this.Megalograptus.offsetY = -0.96875F;
+        this.Megalograptus.offsetX = -0.71458F;
         this.Megalograptus.offsetZ = 2.0F;
         this.Megalograptus.rotateAngleY = (float)Math.toRadians(120);
         this.Megalograptus.rotateAngleX = (float)Math.toRadians(1);
@@ -553,6 +553,7 @@ public class ModelMegalograptus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Megalograptus.offsetY = 0F;
@@ -580,7 +581,7 @@ public class ModelMegalograptus extends ModelBasePalaeopedia {
         float paddleHdegree = 0.4F;
         float tailSwing = 1.0F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -617,7 +618,7 @@ public class ModelMegalograptus extends ModelBasePalaeopedia {
             this.chainSwing(fishfinR, speed, paddleHdegree, -3, f2, 1);
             this.chainWave(fishfinR, speed, paddleVdegree, -3, f2, 2);
 
-            if (e.isInWater()) {
+            if (!beached) {
                 if (!isAtBottom) {
                     this.swing(FLeg1, speed, 0.2F, false, 0F, 0.4F, f2, 1F);
                     this.swing(BLeg1, speed, 0.2F, false, 0F, 0.4F, f2, 1F);
@@ -642,7 +643,7 @@ public class ModelMegalograptus extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(Megalograptus, -speed * 0.5F, 2.5F, false, f2, 2);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Megalograptus.offsetY = 0F;
                 this.bob(Megalograptus, -speed * 1.5F, 2F, false, f2, 1);

@@ -248,8 +248,8 @@ public class ModelAtopodentatus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -1.0F;
-        this.hip.offsetX = 0.1F;
+        this.hip.offsetY = -1.24693F;
+        this.hip.offsetX = 0.09149F;
         this.hip.rotateAngleY = (float)Math.toRadians(120);
         this.hip.rotateAngleX = (float)Math.toRadians(1);
         this.hip.rotateAngleZ = (float)Math.toRadians(0);

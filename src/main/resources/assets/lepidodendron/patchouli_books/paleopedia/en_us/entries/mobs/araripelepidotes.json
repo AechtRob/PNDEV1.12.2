@@ -16,6 +16,7 @@
             "name": "A. temnurus",
             "entity": "lepidodendron:prehistoric_flora_araripelepidotes",
             "rotate": false,
+            "scale": 1.146667,
             "default_rotation": 0
        	},
 		{

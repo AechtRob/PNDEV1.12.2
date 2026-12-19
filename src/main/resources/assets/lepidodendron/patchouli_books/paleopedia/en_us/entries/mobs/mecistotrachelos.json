@@ -16,6 +16,7 @@
             "name": "M. apeoros",
             "entity": "lepidodendron:prehistoric_flora_mecistotrachelos",
             "rotate": false,
+            "scale": 1.755102,
             "default_rotation": 0
        	},
 		{

@@ -37,8 +37,8 @@ public class ItemThrinacodusRaw extends ElementsLepidodendronMod.ModElement {
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_thrinacodus", ItemThrinacodusRaw.block);
-		OreDictionary.registerOre("listAllmeatraw", ItemThrinacodusRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemThrinacodusRaw.block);
+		OreDictionary.registerOre("listAllfishraw", ItemThrinacodusRaw.block);
+		OreDictionary.registerOre("pnfurnaceFish", ItemThrinacodusRaw.block);
 		OreDictionary.registerOre("pndietFish", ItemThrinacodusRaw.block);
 	}
 

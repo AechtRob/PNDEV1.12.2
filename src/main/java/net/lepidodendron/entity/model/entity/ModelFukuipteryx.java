@@ -849,8 +849,8 @@ public class ModelFukuipteryx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.fukuipteryx.offsetY = -2.30F;
-        this.fukuipteryx.offsetX = -0.05F;
+        this.fukuipteryx.offsetY = -2.82083F;
+        this.fukuipteryx.offsetX = 0.325F;
         this.fukuipteryx.rotateAngleY = (float)Math.toRadians(210);
         this.fukuipteryx.rotateAngleX = (float)Math.toRadians(8);
         this.fukuipteryx.rotateAngleZ = (float)Math.toRadians(-8);

@@ -698,8 +698,8 @@ public class ModelProceratosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.6F;
-        this.root.offsetX = 0.2F;
+        this.root.offsetY = -0.62025F;
+        this.root.offsetX = 0.27424F;
         this.root.rotateAngleY = (float)Math.toRadians(-60);
         this.root.rotateAngleX = (float)Math.toRadians(1);
         this.root.rotateAngleZ = (float)Math.toRadians(-1);

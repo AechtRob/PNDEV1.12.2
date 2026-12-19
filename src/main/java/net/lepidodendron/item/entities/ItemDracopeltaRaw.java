@@ -31,7 +31,7 @@ public class ItemDracopeltaRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_dracopelta", ItemDracopeltaRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemDracopeltaRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemDracopeltaRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemDracopeltaRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemDracopeltaRaw.block);
 	}
 	@SideOnly(Side.CLIENT)

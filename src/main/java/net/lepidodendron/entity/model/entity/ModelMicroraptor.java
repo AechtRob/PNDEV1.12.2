@@ -683,9 +683,9 @@ public class ModelMicroraptor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.5F;
+        this.hips.offsetY = -1.16216F;
         this.hips.offsetZ = 5.0F;
-        this.hips.offsetX = .4F;
+        this.hips.offsetX = 0.52669F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(-2);

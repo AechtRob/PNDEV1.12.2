@@ -16,6 +16,7 @@
             "name": "L. middendorffi",
             "entity": "lepidodendron:prehistoric_flora_lycoptera",
             "rotate": false,
+            "scale": 1.669903,
             "default_rotation": 0
        	},
 		{

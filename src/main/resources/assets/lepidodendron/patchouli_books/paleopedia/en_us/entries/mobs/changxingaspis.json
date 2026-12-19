@@ -16,6 +16,7 @@
             "name": "C. nianzhongi",
             "entity": "lepidodendron:prehistoric_flora_changxingaspis",
             "rotate": false,
+            "scale": 1.6875,
             "default_rotation": 0
        	},
 		{

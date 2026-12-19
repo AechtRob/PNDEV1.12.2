@@ -388,8 +388,8 @@ public class ModelSilesaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Silesaurus.offsetY = 0.1F;
-        this.Silesaurus.offsetX = 0.2F;
+        this.Silesaurus.offsetY = 0.06528F;
+        this.Silesaurus.offsetX = 0.23472F;
         this.Silesaurus.offsetZ = 2.0F;
         this.Silesaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Silesaurus.rotateAngleX = (float)Math.toRadians(0);

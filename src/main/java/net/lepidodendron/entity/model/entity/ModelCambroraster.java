@@ -184,17 +184,16 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase.offsetY = -0.6F;
-        this.bodybase.offsetX = -0.1F;
+        this.bodybase.offsetY = -0.740419F;
+        this.bodybase.offsetX = -0.031557F;
         this.bodybase.offsetZ = 2.0F;
-        this.bodybase.rotateAngleY = (float)Math.toRadians(120);
-        this.bodybase.rotateAngleX = (float)Math.toRadians(1);
-        this.bodybase.rotateAngleZ = (float)Math.toRadians(0);
+        this.bodybase.rotateAngleY = (float) Math.toRadians(180);
+        this.bodybase.rotateAngleX = (float) Math.toRadians(73);
+        this.bodybase.rotateAngleZ = (float) Math.toRadians(-32);
         this.bodybase.scaleChildren = true;
-        float scaler = 2.25F;
+        float scaler = 2.026093F;
         this.bodybase.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bodybase, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.bodybase.render(f);
         //Reset rotations, positions and sizing:
@@ -223,6 +222,7 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bodybase.offsetY = 0.5F;
@@ -237,7 +237,7 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
         }
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -274,7 +274,7 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
             this.swing(tailfinR, 1.4F, -0.2F, false, 0, 0F, f2, 0.7F);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(bodybase, -speed * 1.5F, 3F, false, f2, 1);
             } else {
                 if (!isAtBottom) {

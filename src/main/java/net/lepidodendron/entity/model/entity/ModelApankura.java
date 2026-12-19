@@ -272,17 +272,16 @@ public class ModelApankura extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.8F;
-        this.body.offsetX = 1.6F;
+        this.body.offsetY = -1.168232F;
+        this.body.offsetX = 1.862999F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(205);
-        this.body.rotateAngleX = (float) Math.toRadians(25);
-        this.body.rotateAngleZ = (float) Math.toRadians(-4);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 6.0F;
+        float scaler = 6.05821F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
 
         //End of pose, now render the model:
         this.body.render(f);

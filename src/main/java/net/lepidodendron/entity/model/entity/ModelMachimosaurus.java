@@ -498,8 +498,8 @@ public class ModelMachimosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.3F;
-        this.root.offsetX = 0.15F;
+        this.root.offsetY = -0.495F;
+        this.root.offsetX = 0.14188F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(8);

@@ -157,8 +157,8 @@ public class ModelTetragraptus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.full.offsetY = -0.15F;
-        this.full.offsetX = 0.0F;
+        this.full.offsetY = -0.18125F;
+        this.full.offsetX = 0.03125F;
         this.full.offsetZ = 2.0F;
         this.full.rotateAngleY = (float)Math.toRadians(120);
         this.full.rotateAngleX = (float)Math.toRadians(0);
@@ -185,6 +185,7 @@ public class ModelTetragraptus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -199,7 +200,7 @@ public class ModelTetragraptus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Flapw = {this.west, this.leftw, this.bonelw};
 
         float speed = 0.13F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !beached) {
             this.swing(full, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);
             this.walk(full, speed * 0.3F, 0.4F, true, 0, 0, f2, 0.6F);
             this.flap(full, speed * 0.2F, 0.4F, true, 0, 0, f2, 0.6F);
@@ -214,7 +215,7 @@ public class ModelTetragraptus extends ModelBasePalaeopedia {
             this.chainFlap(Flapw, 0.12F, 0.08F, 1F, f2, 0.5F);
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.resetToDefaultPose();
             this.full.rotateAngleZ = (float) Math.toRadians(90);
             this.full.offsetY = 0.9F;

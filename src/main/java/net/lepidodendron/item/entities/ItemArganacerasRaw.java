@@ -36,7 +36,7 @@ public class ItemArganacerasRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_arganaceras", ItemArganacerasRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemArganacerasRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemArganacerasRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemArganacerasRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemArganacerasRaw.block);
 	}
 	public static class ItemFoodCustom extends ItemPNTaxidermyItem {

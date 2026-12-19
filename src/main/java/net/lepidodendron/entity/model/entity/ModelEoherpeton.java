@@ -431,8 +431,8 @@ public class ModelEoherpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.70455F;
+        this.main.offsetX = 0.12273F;
         this.main.offsetZ = 1.0F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(8);

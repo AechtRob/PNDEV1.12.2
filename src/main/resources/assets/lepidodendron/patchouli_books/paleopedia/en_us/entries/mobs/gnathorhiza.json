@@ -16,6 +16,8 @@
 			"name": "G. serrata",
 			"entity": "lepidodendron:prehistoric_flora_gnathorhiza",
 			"rotate": false,
+			"offset": -0.13125,
+			"scale": 1.78022,
 			"default_rotation": 0
 		},
 		{

@@ -16,6 +16,7 @@
             "name": "A. decipiens",
             "entity": "lepidodendron:prehistoric_flora_arctolepis",
             "rotate": false,
+            "scale": 1.557692,
             "default_rotation": 0
        	},
 		{

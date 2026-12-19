@@ -547,8 +547,8 @@ public class ModelMonolophosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Monolophosaurus.offsetY = 0.5F;
-        this.Monolophosaurus.offsetX = -0.3F;
+        this.Monolophosaurus.offsetY = 0.33355F;
+        this.Monolophosaurus.offsetX = -0.31783F;
         this.Monolophosaurus.rotateAngleY = (float)Math.toRadians(0);
         this.Monolophosaurus.rotateAngleX = (float)Math.toRadians(0);
         this.Monolophosaurus.rotateAngleZ = (float)Math.toRadians(0);

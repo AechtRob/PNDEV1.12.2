@@ -16,6 +16,7 @@
 			"name": "C. campii",
 			"entity": "lepidodendron:prehistoric_flora_chinlea",
 			"rotate": false,
+			"scale": 1.065789,
 			"default_rotation": 0
 		},
 		{

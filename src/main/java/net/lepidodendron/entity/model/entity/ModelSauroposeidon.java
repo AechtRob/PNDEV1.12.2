@@ -531,7 +531,7 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.hips.offsetY = 3.0F;
-        this.hips.offsetX = -0.25F;
+        this.hips.offsetX = 0F;
         this.hips.rotateAngleY = (float)Math.toRadians(230);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

@@ -172,14 +172,14 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.35F;
-        this.body.offsetX = 0.5F;
+        this.body.offsetY = -0.783111F;
+        this.body.offsetX = 0.979771F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(220);
-        this.body.rotateAngleX = (float)Math.toRadians(20);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 1.3F;
+        float scaler = 1.281736F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -200,6 +200,7 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3 , this.body4, this.body5};
@@ -210,7 +211,7 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] leftwings = {this.pectoralfinleft};
         AdvancedModelRenderer[] rightwings = {this.pectoralfinright};
         float speed = 0.1F;
-        if (!e.isInWater()) { // if not in water
+        if (beached) { // if not in water
             speed = 0.7F * 0.5F;
         } else if (!ee.getIsMoving()) {
             speed = 0.7F * 0.13F;
@@ -218,7 +219,7 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if (!e.isInWater()) {
+            if (beached) {
 
                 //this.bob(body, speed, 5F, false, f2, 1);
                 this.chainWave(fishTail, speed * 0.1F, 0.05F, -3, f2, 1);
@@ -229,7 +230,7 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
 
             this.flap(pelvicfinleft, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             //this.swing(backleftfin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (ee.getIsMoving() || e.isInWater()) { //if moving, slap fins
+            if (ee.getIsMoving() || !beached) { //if moving, slap fins
                 //this.flap(LeftPectoral, speed * 2.5F, 0.4F, true, -3, 0, f2, 1);
                 //this.flap(RightPectoral, speed* 2.5F, -0.4F, true, -3, 0, f2, 1);
                 this.chainFlap(leftwings, speed * 2.5F, 0.15F, 0, f2, 1);

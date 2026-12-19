@@ -281,8 +281,8 @@ public class ModelAdalatherium extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.80F;
-        this.hip.offsetX = .0F;
+        this.hip.offsetY = -0.97188F;
+        this.hip.offsetX = -0.3125F;
         this.hip.rotateAngleY = (float)Math.toRadians(220);
         this.hip.rotateAngleX = (float)Math.toRadians(-30);
         this.hip.rotateAngleZ = (float)Math.toRadians(0);

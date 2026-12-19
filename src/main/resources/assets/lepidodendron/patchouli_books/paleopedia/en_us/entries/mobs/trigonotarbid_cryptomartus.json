@@ -16,7 +16,9 @@
         "name": "A. hindi",
         "entity": "lepidodendron:prehistoric_flora_trigonotarbid_cryptomartus",
         "rotate": false,
-        "default_rotation": 0
+        "offset": -0.0125,
+        "scale": 1.218045,
+        "default_rotation": -14
       },
       {
       "advancement": "lepidodendron:pf_adv_book_trigonotarbid_cryptomartus",

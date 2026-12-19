@@ -388,8 +388,8 @@ public class ModelMecochirus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.2F;
-        this.body.offsetX = -1.4F;
+        this.body.offsetY = -2.55714F;
+        this.body.offsetX = -1.31071F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -432,7 +432,7 @@ public class ModelMecochirus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraMecochirus ee = (EntityPrehistoricFloraMecochirus) entitylivingbaseIn;
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if(ee.getIsMoving()) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }

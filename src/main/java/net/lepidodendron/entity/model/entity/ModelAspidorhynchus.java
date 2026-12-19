@@ -253,8 +253,8 @@ public class ModelAspidorhynchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.8F;
-        this.Root.offsetX = -1.4F;
+        this.Root.offsetY = -1.07761F;
+        this.Root.offsetX = -1.3925F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(200);
         this.Root.rotateAngleX = (float)Math.toRadians(8);
@@ -306,12 +306,13 @@ public class ModelAspidorhynchus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] fishTail = {this.Body2, this.Body3, this.Tail, this.Tail2, this.Tail3, this.Tail4};
         float speed = 0.25F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -326,7 +327,7 @@ public class ModelAspidorhynchus extends ModelBasePalaeopedia {
             this.flap(PelvicL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.flap(PelvicR, (float) (speed * 0.75), -0.2F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Root.rotateAngleZ = (float) Math.toRadians(90);
                 if (e instanceof EntityPrehistoricFloraSaurichthysMarine) {
                     this.Root.offsetY = 1.2F;

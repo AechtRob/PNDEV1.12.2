@@ -730,8 +730,8 @@ public class ModelOuranosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.7F;
-        this.hips.offsetX = -0.1F;
+        this.hips.offsetY = 0.55937F;
+        this.hips.offsetX = 0.07969F;
         this.hips.offsetZ = 1.2F;
         this.hips.rotateAngleY = (float)Math.toRadians(222);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

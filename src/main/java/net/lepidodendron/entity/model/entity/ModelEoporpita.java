@@ -166,16 +166,15 @@ public class ModelEoporpita extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.52F;
-        this.main.offsetX = -0.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(165);
-        this.main.rotateAngleX = (float)Math.toRadians(22);
-        this.main.rotateAngleZ = (float)Math.toRadians(-28);
+        this.main.offsetY = -0.578765F;
+        this.main.offsetX = -0.014376F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 1.8F;
+        float scaler = 1.944226F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
@@ -203,7 +202,7 @@ public class ModelEoporpita extends ModelBasePalaeopedia {
         main.offsetY = -0.15F;
 
         float speed = 0.1F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && e.isInWater()) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && !isBeached(e)) {
             this.main.scaleChildren = true;
             this.main.setScale(1.0F, 1.0F, 1.0F);
             this.swing(main, speed * 0.4F, 0.25F, true, 0, 0, f2, 0.6F);

@@ -483,8 +483,8 @@ public class ModelDubreuillosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = 0.3F;
-        this.Hips.offsetX = 1.0F;
+        this.Hips.offsetY = 0.18685F;
+        this.Hips.offsetX = 1.07201F;
         this.Hips.rotateAngleY = (float)Math.toRadians(-150);
         this.Hips.rotateAngleX = (float)Math.toRadians(6);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-2);

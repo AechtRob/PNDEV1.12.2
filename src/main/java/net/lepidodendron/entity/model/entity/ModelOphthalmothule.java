@@ -322,8 +322,8 @@ public class ModelOphthalmothule extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.2F;
-        this.Hips.offsetX = -0.75F;
+        this.Hips.offsetY = -1.00833F;
+        this.Hips.offsetX = -0.73333F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);
@@ -435,7 +435,7 @@ public class ModelOphthalmothule extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraOphthalmothule ee = (EntityPrehistoricFloraOphthalmothule) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

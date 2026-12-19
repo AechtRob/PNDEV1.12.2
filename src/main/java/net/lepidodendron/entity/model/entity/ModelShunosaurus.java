@@ -414,8 +414,8 @@ public class ModelShunosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.30F;
-        this.root.offsetX = 0.15F;
+        this.root.offsetY = 0.23438F;
+        this.root.offsetX = 0.19687F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(-1);
         this.root.rotateAngleZ = (float)Math.toRadians(-1);

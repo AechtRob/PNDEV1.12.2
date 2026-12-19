@@ -107,8 +107,8 @@ public class ModelSphooceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.shell.offsetY = -1.6F;
-        this.shell.offsetX = -0.8F;
+        this.shell.offsetY = -1.9096F;
+        this.shell.offsetX = -0.62585F;
         this.shell.offsetZ = 2.0F;
         this.shell.rotateAngleY = (float)Math.toRadians(120);
         this.shell.rotateAngleX = (float)Math.toRadians(0);
@@ -135,6 +135,7 @@ public class ModelSphooceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -151,7 +152,7 @@ public class ModelSphooceras extends ModelBasePalaeopedia {
 
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -175,7 +176,7 @@ public class ModelSphooceras extends ModelBasePalaeopedia {
         this.chainWave(t1, speed, -0.25F, -2, f2, 0.5F);
         this.chainSwing(t1, speed, 0.1F, -2, f2, 0.5F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bob(shell, bobSpeed, 0.8F, false, f2, 2);
             this.shell.offsetZ = this.moveBoxExtended(speed, 0.05F, false, 0.5F, f2, 1);

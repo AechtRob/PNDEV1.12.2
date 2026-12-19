@@ -789,8 +789,8 @@ public class ModelGargoyleosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.4F;
-        this.root.offsetX = -0.2F;
+        this.root.offsetY = -0.37794F;
+        this.root.offsetX = -0.23676F;
         this.root.offsetZ = 1.0F;
         this.root.rotateAngleY = (float)Math.toRadians(125);
         this.root.rotateAngleX = (float)Math.toRadians(1);

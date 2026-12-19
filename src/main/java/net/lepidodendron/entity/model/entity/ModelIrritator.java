@@ -810,8 +810,8 @@ public class ModelIrritator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.3F;
-        this.hips.offsetX = .0F;
+        this.hips.offsetY = 0.27531F;
+        this.hips.offsetX = 0.16047F;
         this.hips.offsetZ = 6.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(210);
         this.hips.rotateAngleX = (float)Math.toRadians(-6);

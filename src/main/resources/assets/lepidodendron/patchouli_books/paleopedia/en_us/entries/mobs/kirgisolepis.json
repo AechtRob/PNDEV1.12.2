@@ -9,13 +9,14 @@
 			"trigger": "lepidodendron:pf_adv_book_kirgisolepis",
 			"title": "Kirgisolepis",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>AntiarchClass$(br)>Bothriolepiformes$(br)>Dianolepididae"
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Antiarchi$(br)>Bothriolepiformes$(br)>Dianolepididae"
 		},
         	{
             "type": "entity",
             "name": "K. karabaltaensis",
             "entity": "lepidodendron:prehistoric_flora_kirgisolepis",
             "rotate": false,
+            "scale": 1.653061,
             "default_rotation": 0
        	},
 		{

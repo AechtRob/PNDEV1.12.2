@@ -1124,8 +1124,8 @@ public class ModelLoricatosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Loricatosaurus.offsetY = 0.F;
-        this.Loricatosaurus.offsetX = 0.4F;
+        this.Loricatosaurus.offsetY = -0.45703F;
+        this.Loricatosaurus.offsetX = 0.42109F;
         this.Loricatosaurus.rotateAngleY = (float)Math.toRadians(230);
         this.Loricatosaurus.rotateAngleX = (float)Math.toRadians(0);
         this.Loricatosaurus.rotateAngleZ = (float)Math.toRadians(0);

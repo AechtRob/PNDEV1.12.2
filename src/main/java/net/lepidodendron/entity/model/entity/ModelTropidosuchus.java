@@ -347,8 +347,8 @@ public class ModelTropidosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.10F;
-        this.main.offsetX = -0.1F;
+        this.main.offsetY = -1.41789F;
+        this.main.offsetX = -0.11927F;
         this.main.rotateAngleY = (float)Math.toRadians(130);
         this.main.rotateAngleX = (float)Math.toRadians(2);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

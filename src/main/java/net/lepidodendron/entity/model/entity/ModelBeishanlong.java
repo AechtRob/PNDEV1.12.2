@@ -1033,8 +1033,8 @@ public class ModelBeishanlong extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 1.F;
-        this.root.offsetX = 0.1F;
+        this.root.offsetY = 1.0875F;
+        this.root.offsetX = 0.11875F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(220);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -10988,2294 +10988,584 @@ public class ModelBeishanlong extends ModelBasePalaeopedia {
         }
         this.setRotateAngle(leftLeg3, leftLeg3.rotateAngleX + (float) Math.toRadians(xx), leftLeg3.rotateAngleY + (float) Math.toRadians(yy), leftLeg3.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-        if (tickAnim >= 0 && tickAnim < 10) {
-            xx = 0 + (((tickAnim - 0) / 10) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 10) * (-0.725-(0)));
-            zz = 0 + (((tickAnim - 0) / 10) * (1.15-(0)));
-        }
-        else if (tickAnim >= 10 && tickAnim < 20) {
-            xx = 0 + (((tickAnim - 10) / 10) * (0-(0)));
-            yy = -0.725 + (((tickAnim - 10) / 10) * (-0.975-(-0.725)));
-            zz = 1.15 + (((tickAnim - 10) / 10) * (0-(1.15)));
-        }
-        else if (tickAnim >= 20 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 20) / -20) * (-(0)));
-            yy = -0.975 + (((tickAnim - 20) / -20) * (-(-0.975)));
-            zz = 0 + (((tickAnim - 20) / -20) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -3.375 + (((tickAnim - 43) / -43) * (-(-3.375)));
-            zz = 0.65 + (((tickAnim - 43) / -43) * (-(0.65)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -3.85+Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-30))*-4 + (((tickAnim - 43) / -43) * (-(-3.85+Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-30))*-4)));
-            zz = 0.65 + (((tickAnim - 43) / -43) * (-(0.65)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 70) / -70) * (-(0)));
-            yy = -19.1+Math.sin((Math.PI/180)*(((double)tickAnim/20)*20-10))*20 + (((tickAnim - 70) / -70) * (-(-19.1+Math.sin((Math.PI/180)*(((double)tickAnim/20)*20-10))*20)));
-            zz = 1.45 + (((tickAnim - 70) / -70) * (-(1.45)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            yy = -1.9 + (((tickAnim - 84) / -84) * (-(-1.9)));
-            zz = 1.45 + (((tickAnim - 84) / -84) * (-(1.45)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = -1.9 + (((tickAnim - 168) / -168) * (-(-1.9)));
-            zz = 1.45 + (((tickAnim - 168) / -168) * (-(1.45)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            yy = -1.375 + (((tickAnim - 203) / -203) * (-(-1.375)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            yy = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            yy = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            yy = -1 + (((tickAnim - 243) / -243) * (-(-1)));
-            zz = 0 + (((tickAnim - 243) / -243) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            yy = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 286 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 286) / -286) * (-(0)));
-            yy = 2.325 + (((tickAnim - 286) / -286) * (-(2.325)));
-            zz = 0.97 + (((tickAnim - 286) / -286) * (-(0.97)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 1.4 + (((tickAnim - 304) / -304) * (-(1.4)));
-            zz = 2 + (((tickAnim - 304) / -304) * (-(2)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = 1.4 + (((tickAnim - 385) / -385) * (-(1.4)));
-            zz = 2 + (((tickAnim - 385) / -385) * (-(2)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0.425 + (((tickAnim - 425) / -425) * (-(0.425)));
-            zz = 2 + (((tickAnim - 425) / -425) * (-(2)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0.425 + (((tickAnim - 530) / -530) * (-(0.425)));
-            zz = 2 + (((tickAnim - 530) / -530) * (-(2)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0.25 + (((tickAnim - 560) / -560) * (-(0.25)));
-            zz = 2 + (((tickAnim - 560) / -560) * (-(2)));
-        }
-        else if (tickAnim >= 568 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 568) / -568) * (-(0)));
-            yy = -1.62 + (((tickAnim - 568) / -568) * (-(-1.62)));
-            zz = 1.76 + (((tickAnim - 568) / -568) * (-(1.76)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            yy = -1.9 + (((tickAnim - 577) / -577) * (-(-1.9)));
-            zz = 1.525 + (((tickAnim - 577) / -577) * (-(1.525)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 3 && tickAnim < 0) {
-            xx = 16.5 + (((tickAnim - 3) / -3) * (-(16.5)));
-            yy = 0 + (((tickAnim - 3) / -3) * (-(0)));
-            zz = 0 + (((tickAnim - 3) / -3) * (-(0)));
-        }
-        else if (tickAnim >= 10 && tickAnim < 0) {
-            xx = 49.9908 + (((tickAnim - 10) / -10) * (-(49.9908)));
-            yy = -0.42801 + (((tickAnim - 10) / -10) * (-(-0.42801)));
-            zz = 0.61597 + (((tickAnim - 10) / -10) * (-(0.61597)));
-        }
-        else if (tickAnim >= 20 && tickAnim < 0) {
-            xx = 37.71318 + (((tickAnim - 20) / -20) * (-(37.71318)));
-            yy = -1.71204 + (((tickAnim - 20) / -20) * (-(-1.71204)));
-            zz = 2.46388 + (((tickAnim - 20) / -20) * (-(2.46388)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 70.73689 + (((tickAnim - 43) / -43) * (-(70.73689)));
-            yy = -4.99097 + (((tickAnim - 43) / -43) * (-(-4.99097)));
-            zz = 2.30078 + (((tickAnim - 43) / -43) * (-(2.30078)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 67.6052 + (((tickAnim - 84) / -84) * (-(67.6052)));
-            yy = 1.00359 + (((tickAnim - 84) / -84) * (-(1.00359)));
-            zz = -2.0746 + (((tickAnim - 84) / -84) * (-(-2.0746)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 67.6052 + (((tickAnim - 168) / -168) * (-(67.6052)));
-            yy = 1.00359 + (((tickAnim - 168) / -168) * (-(1.00359)));
-            zz = -2.0746 + (((tickAnim - 168) / -168) * (-(-2.0746)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = 53.17657 + (((tickAnim - 178) / -178) * (-(53.17657)));
-            yy = 11.07042 + (((tickAnim - 178) / -178) * (-(11.07042)));
-            zz = -5.57369 + (((tickAnim - 178) / -178) * (-(-5.57369)));
-        }
-        else if (tickAnim >= 180 && tickAnim < 0) {
-            xx = 62.51759 + (((tickAnim - 180) / -180) * (-(62.51759)));
-            yy = 17.18211 + (((tickAnim - 180) / -180) * (-(17.18211)));
-            zz = -5.74593 + (((tickAnim - 180) / -180) * (-(-5.74593)));
-        }
-        else if (tickAnim >= 183 && tickAnim < 0) {
-            xx = 65.5634 + (((tickAnim - 183) / -183) * (-(65.5634)));
-            yy = -27.64266 + (((tickAnim - 183) / -183) * (-(-27.64266)));
-            zz = -1.75085 + (((tickAnim - 183) / -183) * (-(-1.75085)));
-        }
-        else if (tickAnim >= 185 && tickAnim < 0) {
-            xx = 82.5 + (((tickAnim - 185) / -185) * (-(82.5)));
-            yy = 0 + (((tickAnim - 185) / -185) * (-(0)));
-            zz = 0 + (((tickAnim - 185) / -185) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 91.84896 + (((tickAnim - 203) / -203) * (-(91.84896)));
-            yy = 11.27335 + (((tickAnim - 203) / -203) * (-(11.27335)));
-            zz = -4.07869 + (((tickAnim - 203) / -203) * (-(-4.07869)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 91.84896 + (((tickAnim - 280) / -280) * (-(91.84896)));
-            yy = 11.27335 + (((tickAnim - 280) / -280) * (-(11.27335)));
-            zz = -4.07869 + (((tickAnim - 280) / -280) * (-(-4.07869)));
-        }
-        else if (tickAnim >= 289 && tickAnim < 0) {
-            xx = 80.4752 + (((tickAnim - 289) / -289) * (-(80.4752)));
-            yy = -34.24096 + (((tickAnim - 289) / -289) * (-(-34.24096)));
-            zz = -10.94517 + (((tickAnim - 289) / -289) * (-(-10.94517)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = 74.49951 + (((tickAnim - 293) / -293) * (-(74.49951)));
-            yy = -1.49953 + (((tickAnim - 293) / -293) * (-(-1.49953)));
-            zz = 0.0377 + (((tickAnim - 293) / -293) * (-(0.0377)));
-        }
-        else if (tickAnim >= 296 && tickAnim < 0) {
-            xx = 57.49964 + (((tickAnim - 296) / -296) * (-(57.49964)));
-            yy = -1.07109 + (((tickAnim - 296) / -296) * (-(-1.07109)));
-            zz = 0.02693 + (((tickAnim - 296) / -296) * (-(0.02693)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 304) / -304) * (-(72.75)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 530) / -530) * (-(72.75)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 560) / -560) * (-(72.75)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 568 && tickAnim < 0) {
-            xx = 88.66604 + (((tickAnim - 568) / -568) * (-(88.66604)));
-            yy = 4.22601 + (((tickAnim - 568) / -568) * (-(4.22601)));
-            zz = -1.13616 + (((tickAnim - 568) / -568) * (-(-1.13616)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 39.83207 + (((tickAnim - 577) / -577) * (-(39.83207)));
-            yy = 8.45201 + (((tickAnim - 577) / -577) * (-(8.45201)));
-            zz = -2.27232 + (((tickAnim - 577) / -577) * (-(-2.27232)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 3 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 3) / -3) * (-(0)));
-            yy = -0.475 + (((tickAnim - 3) / -3) * (-(-0.475)));
-            zz = 0 + (((tickAnim - 3) / -3) * (-(0)));
-        }
-        else if (tickAnim >= 20 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 20) / -20) * (-(0)));
-            yy = -0.095 + (((tickAnim - 20) / -20) * (-(-0.095)));
-            zz = 0 + (((tickAnim - 20) / -20) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -0.6 + (((tickAnim - 43) / -43) * (-(-0.6)));
-            zz = -0.425 + (((tickAnim - 43) / -43) * (-(-0.425)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 70) / -70) * (-(0)));
-            yy = -0.2 + (((tickAnim - 70) / -70) * (-(-0.2)));
-            zz = -0.75 + (((tickAnim - 70) / -70) * (-(-0.75)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = -1.3 + (((tickAnim - 84) / -84) * (-(-1.3)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = -1.3 + (((tickAnim - 168) / -168) * (-(-1.3)));
-        }
-        else if (tickAnim >= 180 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 180) / -180) * (-(0)));
-            yy = 0 + (((tickAnim - 180) / -180) * (-(0)));
-            zz = 0 + (((tickAnim - 180) / -180) * (-(0)));
-        }
-        else if (tickAnim >= 183 && tickAnim < 0) {
-            xx = 1.125 + (((tickAnim - 183) / -183) * (-(1.125)));
-            yy = 0 + (((tickAnim - 183) / -183) * (-(0)));
-            zz = -1.87 + (((tickAnim - 183) / -183) * (-(-1.87)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            yy = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 293) / -293) * (-(0)));
-            yy = 0 + (((tickAnim - 293) / -293) * (-(0)));
-            zz = -1.35 + (((tickAnim - 293) / -293) * (-(-1.35)));
-        }
-        else if (tickAnim >= 300 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 300) / -300) * (-(0)));
-            yy = 0 + (((tickAnim - 300) / -300) * (-(0)));
-            zz = -0.23 + (((tickAnim - 300) / -300) * (-(-0.23)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = -0.7 + (((tickAnim - 304) / -304) * (-(-0.7)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = -0.7 + (((tickAnim - 530) / -530) * (-(-0.7)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = -0.7 + (((tickAnim - 560) / -560) * (-(-0.7)));
-        }
-        else if (tickAnim >= 592 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 592) / -592) * (-(0)));
-            yy = 1.9 + (((tickAnim - 592) / -592) * (-(1.9)));
-            zz = -0.21 + (((tickAnim - 592) / -592) * (-(-0.21)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 3 && tickAnim < 0) {
-            xx = -11.5 + (((tickAnim - 3) / -3) * (-(-11.5)));
-            yy = 0 + (((tickAnim - 3) / -3) * (-(0)));
-            zz = 0 + (((tickAnim - 3) / -3) * (-(0)));
-        }
-        else if (tickAnim >= 8 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 8) / -8) * (-(0)));
-            yy = 0 + (((tickAnim - 8) / -8) * (-(0)));
-            zz = 0 + (((tickAnim - 8) / -8) * (-(0)));
-        }
-        else if (tickAnim >= 10 && tickAnim < 0) {
-            xx = 21.75 + (((tickAnim - 10) / -10) * (-(21.75)));
-            yy = 0 + (((tickAnim - 10) / -10) * (-(0)));
-            zz = 0 + (((tickAnim - 10) / -10) * (-(0)));
-        }
-        else if (tickAnim >= 20 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 20) / -20) * (-(0)));
-            yy = 0 + (((tickAnim - 20) / -20) * (-(0)));
-            zz = 0 + (((tickAnim - 20) / -20) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 177 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 177) / -177) * (-(0)));
-            yy = 0 + (((tickAnim - 177) / -177) * (-(0)));
-            zz = 0 + (((tickAnim - 177) / -177) * (-(0)));
-        }
-        else if (tickAnim >= 183 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 183) / -183) * (-(0)));
-            yy = 0 + (((tickAnim - 183) / -183) * (-(0)));
-            zz = 0 + (((tickAnim - 183) / -183) * (-(0)));
-        }
-        else if (tickAnim >= 211 && tickAnim < 0) {
-            xx = 44.25 + (((tickAnim - 211) / -211) * (-(44.25)));
-            yy = 0 + (((tickAnim - 211) / -211) * (-(0)));
-            zz = 0 + (((tickAnim - 211) / -211) * (-(0)));
-        }
-        else if (tickAnim >= 238 && tickAnim < 0) {
-            xx = 44.25 + (((tickAnim - 238) / -238) * (-(44.25)));
-            yy = 0 + (((tickAnim - 238) / -238) * (-(0)));
-            zz = 0 + (((tickAnim - 238) / -238) * (-(0)));
-        }
-        else if (tickAnim >= 239 && tickAnim < 0) {
-            xx = 44.25 + (((tickAnim - 239) / -239) * (-(44.25)));
-            yy = 0 + (((tickAnim - 239) / -239) * (-(0)));
-            zz = 0 + (((tickAnim - 239) / -239) * (-(0)));
-        }
-        else if (tickAnim >= 266 && tickAnim < 0) {
-            xx = 44.25 + (((tickAnim - 266) / -266) * (-(44.25)));
-            yy = 0 + (((tickAnim - 266) / -266) * (-(0)));
-            zz = 0 + (((tickAnim - 266) / -266) * (-(0)));
-        }
-        else if (tickAnim >= 289 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 289) / -289) * (-(0)));
-            yy = 0 + (((tickAnim - 289) / -289) * (-(0)));
-            zz = 13 + (((tickAnim - 289) / -289) * (-(13)));
-        }
-        else if (tickAnim >= 296 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 296) / -296) * (-(0)));
-            yy = 0 + (((tickAnim - 296) / -296) * (-(0)));
-            zz = 0 + (((tickAnim - 296) / -296) * (-(0)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -7.75 + (((tickAnim - 84) / -84) * (-(-7.75)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -7.75 + (((tickAnim - 560) / -560) * (-(-7.75)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -9.25 + (((tickAnim - 84) / -84) * (-(-9.25)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -9.25 + (((tickAnim - 560) / -560) * (-(-9.25)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -9 + (((tickAnim - 84) / -84) * (-(-9)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -9 + (((tickAnim - 560) / -560) * (-(-9)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 91 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 91) / -91) * (-(1)));
-            yy = 1 + (((tickAnim - 91) / -91) * (-(1)));
-            zz = 1 + (((tickAnim - 91) / -91) * (-(1)));
-        }
-        else if (tickAnim >= 97 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 97) / -97) * (-(1)));
-            yy = 0.0275 + (((tickAnim - 97) / -97) * (-(0.0275)));
-            zz = 1 + (((tickAnim - 97) / -97) * (-(1)));
-        }
-        else if (tickAnim >= 98 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 98) / -98) * (-(1)));
-            yy = 0.0275 + (((tickAnim - 98) / -98) * (-(0.0275)));
-            zz = 1 + (((tickAnim - 98) / -98) * (-(1)));
-        }
-        else if (tickAnim >= 106 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 106) / -106) * (-(1)));
-            yy = 1 + (((tickAnim - 106) / -106) * (-(1)));
-            zz = 1 + (((tickAnim - 106) / -106) * (-(1)));
-        }
-        else if (tickAnim >= 130 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 130) / -130) * (-(1)));
-            yy = 1 + (((tickAnim - 130) / -130) * (-(1)));
-            zz = 1 + (((tickAnim - 130) / -130) * (-(1)));
-        }
-        else if (tickAnim >= 132 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 132) / -132) * (-(1)));
-            yy = 1 + (((tickAnim - 132) / -132) * (-(1)));
-            zz = 1 + (((tickAnim - 132) / -132) * (-(1)));
-        }
-        else if (tickAnim >= 138 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 138) / -138) * (-(1)));
-            yy = 0.265 + (((tickAnim - 138) / -138) * (-(0.265)));
-            zz = 1 + (((tickAnim - 138) / -138) * (-(1)));
-        }
-        else if (tickAnim >= 144 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 144) / -144) * (-(1)));
-            yy = 1 + (((tickAnim - 144) / -144) * (-(1)));
-            zz = 1 + (((tickAnim - 144) / -144) * (-(1)));
-        }
-        else if (tickAnim >= 315 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 315) / -315) * (-(1)));
-            yy = 1 + (((tickAnim - 315) / -315) * (-(1)));
-            zz = 1 + (((tickAnim - 315) / -315) * (-(1)));
-        }
-        else if (tickAnim >= 320 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 320) / -320) * (-(1)));
-            yy = 0 + (((tickAnim - 320) / -320) * (-(0)));
-            zz = 1 + (((tickAnim - 320) / -320) * (-(1)));
-        }
-        else if (tickAnim >= 325 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 325) / -325) * (-(1)));
-            yy = 1 + (((tickAnim - 325) / -325) * (-(1)));
-            zz = 1 + (((tickAnim - 325) / -325) * (-(1)));
-        }
-        else if (tickAnim >= 345 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 345) / -345) * (-(1)));
-            yy = 1 + (((tickAnim - 345) / -345) * (-(1)));
-            zz = 1 + (((tickAnim - 345) / -345) * (-(1)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 425) / -425) * (-(1)));
-            yy = 1 + (((tickAnim - 425) / -425) * (-(1)));
-            zz = 1 + (((tickAnim - 425) / -425) * (-(1)));
-        }
-        else if (tickAnim >= 440 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 440) / -440) * (-(1)));
-            yy = 0.215 + (((tickAnim - 440) / -440) * (-(0.215)));
-            zz = 1 + (((tickAnim - 440) / -440) * (-(1)));
-        }
-        else if (tickAnim >= 450 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 450) / -450) * (-(1)));
-            yy = 1 + (((tickAnim - 450) / -450) * (-(1)));
-            zz = 1 + (((tickAnim - 450) / -450) * (-(1)));
-        }
-        else if (tickAnim >= 473 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 473) / -473) * (-(1)));
-            yy = 0.09 + (((tickAnim - 473) / -473) * (-(0.09)));
-            zz = 1 + (((tickAnim - 473) / -473) * (-(1)));
-        }
-        else if (tickAnim >= 486 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 486) / -486) * (-(1)));
-            yy = 0.09 + (((tickAnim - 486) / -486) * (-(0.09)));
-            zz = 1 + (((tickAnim - 486) / -486) * (-(1)));
-        }
-        else if (tickAnim >= 497 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 497) / -497) * (-(1)));
-            yy = 1 + (((tickAnim - 497) / -497) * (-(1)));
-            zz = 1 + (((tickAnim - 497) / -497) * (-(1)));
-        }
-        else if (tickAnim >= 510 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 510) / -510) * (-(1)));
-            yy = 1 + (((tickAnim - 510) / -510) * (-(1)));
-            zz = 1 + (((tickAnim - 510) / -510) * (-(1)));
-        }
-        else if (tickAnim >= 515 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 515) / -515) * (-(1)));
-            yy = 0 + (((tickAnim - 515) / -515) * (-(0)));
-            zz = 1 + (((tickAnim - 515) / -515) * (-(1)));
-        }
-        else if (tickAnim >= 520 && tickAnim < 0) {
-            xx = 1 + (((tickAnim - 520) / -520) * (-(1)));
-            yy = 1 + (((tickAnim - 520) / -520) * (-(1)));
-            zz = 1 + (((tickAnim - 520) / -520) * (-(1)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 20.21274 + (((tickAnim - 70) / -70) * (-(20.21274)));
-            yy = 17.61426 + (((tickAnim - 70) / -70) * (-(17.61426)));
-            zz = -11.3386411854+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-10 + (((tickAnim - 70) / -70) * (-(-11.3386411854+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-10)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 10.77124 + (((tickAnim - 84) / -84) * (-(10.77124)));
-            yy = 29.35711 + (((tickAnim - 84) / -84) * (-(29.35711)));
-            zz = -18.89774 + (((tickAnim - 84) / -84) * (-(-18.89774)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 10.77124 + (((tickAnim - 168) / -168) * (-(10.77124)));
-            yy = 29.35711 + (((tickAnim - 168) / -168) * (-(29.35711)));
-            zz = -18.89774 + (((tickAnim - 168) / -168) * (-(-18.89774)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = 11.38732 + (((tickAnim - 178) / -178) * (-(11.38732)));
-            yy = 44.91551 + (((tickAnim - 178) / -178) * (-(44.91551)));
-            zz = -33.66763 + (((tickAnim - 178) / -178) * (-(-33.66763)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = -24.00155 + (((tickAnim - 203) / -203) * (-(-24.00155)));
-            yy = 7.56316 + (((tickAnim - 203) / -203) * (-(7.56316)));
-            zz = 19.75725 + (((tickAnim - 203) / -203) * (-(19.75725)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = -39.68544 + (((tickAnim - 216) / -216) * (-(-39.68544)));
-            yy = -3.54747 + (((tickAnim - 216) / -216) * (-(-3.54747)));
-            zz = -59.8504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50-50))*150 + (((tickAnim - 216) / -216) * (-(-59.8504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50-50))*150)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = -46.86794 + (((tickAnim - 231) / -231) * (-(-46.86794)));
-            yy = 4.39634 + (((tickAnim - 231) / -231) * (-(4.39634)));
-            zz = 31.27035 + (((tickAnim - 231) / -231) * (-(31.27035)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = -46.86794 + (((tickAnim - 232) / -232) * (-(-46.86794)));
-            yy = 4.39634 + (((tickAnim - 232) / -232) * (-(4.39634)));
-            zz = 31.27035 + (((tickAnim - 232) / -232) * (-(31.27035)));
-        }
-        else if (tickAnim >= 248 && tickAnim < 0) {
-            xx = -39.68544 + (((tickAnim - 248) / -248) * (-(-39.68544)));
-            yy = -3.54747 + (((tickAnim - 248) / -248) * (-(-3.54747)));
-            zz = 20.8246+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50-80))*-100 + (((tickAnim - 248) / -248) * (-(20.8246+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50-80))*-100)));
-        }
-        else if (tickAnim >= 261 && tickAnim < 0) {
-            xx = -35.1549 + (((tickAnim - 261) / -261) * (-(-35.1549)));
-            yy = 20.38612 + (((tickAnim - 261) / -261) * (-(20.38612)));
-            zz = 28.94206 + (((tickAnim - 261) / -261) * (-(28.94206)));
-        }
-        else if (tickAnim >= 266 && tickAnim < 0) {
-            xx = -35.86213 + (((tickAnim - 266) / -266) * (-(-35.86213)));
-            yy = 20.52662 + (((tickAnim - 266) / -266) * (-(20.52662)));
-            zz = 27.0598 + (((tickAnim - 266) / -266) * (-(27.0598)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = -21.73356 + (((tickAnim - 280) / -280) * (-(-21.73356)));
-            yy = 4.7947 + (((tickAnim - 280) / -280) * (-(4.7947)));
-            zz = -13.98748 + (((tickAnim - 280) / -280) * (-(-13.98748)));
-        }
-        else if (tickAnim >= 290 && tickAnim < 0) {
-            xx = -37.51166 + (((tickAnim - 290) / -290) * (-(-37.51166)));
-            yy = -2.3551 + (((tickAnim - 290) / -290) * (-(-2.3551)));
-            zz = -36.33979 + (((tickAnim - 290) / -290) * (-(-36.33979)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = -10.68182 + (((tickAnim - 304) / -304) * (-(-10.68182)));
-            yy = 6.37516 + (((tickAnim - 304) / -304) * (-(6.37516)));
-            zz = -11.08654 + (((tickAnim - 304) / -304) * (-(-11.08654)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = -10.68182 + (((tickAnim - 385) / -385) * (-(-10.68182)));
-            yy = 6.37516 + (((tickAnim - 385) / -385) * (-(6.37516)));
-            zz = -11.08654 + (((tickAnim - 385) / -385) * (-(-11.08654)));
-        }
-        else if (tickAnim >= 412 && tickAnim < 0) {
-            xx = -72.9781-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50 + (((tickAnim - 412) / -412) * (-(-72.9781-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50)));
-            yy = -36.7996-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50 + (((tickAnim - 412) / -412) * (-(-36.7996-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50)));
-            zz = -51.7752+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+30))*50 + (((tickAnim - 412) / -412) * (-(-51.7752+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+30))*50)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = -54.8694 + (((tickAnim - 425) / -425) * (-(-54.8694)));
-            yy = -6.84029 + (((tickAnim - 425) / -425) * (-(-6.84029)));
-            zz = -70.98257 + (((tickAnim - 425) / -425) * (-(-70.98257)));
-        }
-        else if (tickAnim >= 440 && tickAnim < 0) {
-            xx = -52.51896 + (((tickAnim - 440) / -440) * (-(-52.51896)));
-            yy = -11.91397 + (((tickAnim - 440) / -440) * (-(-11.91397)));
-            zz = -69.62471 + (((tickAnim - 440) / -440) * (-(-69.62471)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = -52.51896 + (((tickAnim - 530) / -530) * (-(-52.51896)));
-            yy = -11.91397 + (((tickAnim - 530) / -530) * (-(-11.91397)));
-            zz = -69.62471 + (((tickAnim - 530) / -530) * (-(-69.62471)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 10.81818 + (((tickAnim - 560) / -560) * (-(10.81818)));
-            yy = 6.37516 + (((tickAnim - 560) / -560) * (-(6.37516)));
-            zz = -11.08654 + (((tickAnim - 560) / -560) * (-(-11.08654)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 60 && tickAnim < 0) {
-            xx = -19.06461 + (((tickAnim - 60) / -60) * (-(-19.06461)));
-            yy = -7.27168 + (((tickAnim - 60) / -60) * (-(-7.27168)));
-            zz = -13.80877 + (((tickAnim - 60) / -60) * (-(-13.80877)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -5.5 + (((tickAnim - 84) / -84) * (-(-5.5)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = -5.5 + (((tickAnim - 168) / -168) * (-(-5.5)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = -3.85989 + (((tickAnim - 203) / -203) * (-(-3.85989)));
-            yy = 15.44685 + (((tickAnim - 203) / -203) * (-(15.44685)));
-            zz = 12.04947 + (((tickAnim - 203) / -203) * (-(12.04947)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = -0.17012 + (((tickAnim - 216) / -216) * (-(-0.17012)));
-            yy = 4.22351 + (((tickAnim - 216) / -216) * (-(4.22351)));
-            zz = -19.36118 + (((tickAnim - 216) / -216) * (-(-19.36118)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = -3.85989 + (((tickAnim - 231) / -231) * (-(-3.85989)));
-            yy = 15.44685 + (((tickAnim - 231) / -231) * (-(15.44685)));
-            zz = 12.04947 + (((tickAnim - 231) / -231) * (-(12.04947)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = -3.85989 + (((tickAnim - 232) / -232) * (-(-3.85989)));
-            yy = 15.44685 + (((tickAnim - 232) / -232) * (-(15.44685)));
-            zz = 12.04947 + (((tickAnim - 232) / -232) * (-(12.04947)));
-        }
-        else if (tickAnim >= 248 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 248) / -248) * (-(0)));
-            yy = 0 + (((tickAnim - 248) / -248) * (-(0)));
-            zz = 0 + (((tickAnim - 248) / -248) * (-(0)));
-        }
-        else if (tickAnim >= 256 && tickAnim < 0) {
-            xx = -2.76054 + (((tickAnim - 256) / -256) * (-(-2.76054)));
-            yy = 6.78049 + (((tickAnim - 256) / -256) * (-(6.78049)));
-            zz = 5.09655 + (((tickAnim - 256) / -256) * (-(5.09655)));
-        }
-        else if (tickAnim >= 261 && tickAnim < 0) {
-            xx = -4.14741 + (((tickAnim - 261) / -261) * (-(-4.14741)));
-            yy = 14.0785 + (((tickAnim - 261) / -261) * (-(14.0785)));
-            zz = 10.92127 + (((tickAnim - 261) / -261) * (-(10.92127)));
-        }
-        else if (tickAnim >= 266 && tickAnim < 0) {
-            xx = -4.22414 + (((tickAnim - 266) / -266) * (-(-4.22414)));
-            yy = 13.68657 + (((tickAnim - 266) / -266) * (-(13.68657)));
-            zz = 10.60146 + (((tickAnim - 266) / -266) * (-(10.60146)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 290 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 290) / -290) * (-(0)));
-            yy = 0 + (((tickAnim - 290) / -290) * (-(0)));
-            zz = 0 + (((tickAnim - 290) / -290) * (-(0)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = -47.25 + (((tickAnim - 304) / -304) * (-(-47.25)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = -47.25 + (((tickAnim - 385) / -385) * (-(-47.25)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 0 + (((tickAnim - 385) / -385) * (-(0)));
-        }
-        else if (tickAnim >= 401 && tickAnim < 0) {
-            xx = 4.49402 + (((tickAnim - 401) / -401) * (-(4.49402)));
-            yy = -48.332-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50 + (((tickAnim - 401) / -401) * (-(-48.332-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*50)));
-            zz = -78.0154+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-70 + (((tickAnim - 401) / -401) * (-(-78.0154+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-70)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 15.15441 + (((tickAnim - 425) / -425) * (-(15.15441)));
-            yy = -3.34694 + (((tickAnim - 425) / -425) * (-(-3.34694)));
-            zz = -5.28131 + (((tickAnim - 425) / -425) * (-(-5.28131)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 15.15441 + (((tickAnim - 530) / -530) * (-(15.15441)));
-            yy = -3.34694 + (((tickAnim - 530) / -530) * (-(-3.34694)));
-            zz = -5.28131 + (((tickAnim - 530) / -530) * (-(-5.28131)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -47.25 + (((tickAnim - 560) / -560) * (-(-47.25)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = 0 + (((tickAnim - 425) / -425) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = -0.29047 + (((tickAnim - 203) / -203) * (-(-0.29047)));
-            yy = 7.09375 + (((tickAnim - 203) / -203) * (-(7.09375)));
-            zz = -20.71872 + (((tickAnim - 203) / -203) * (-(-20.71872)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = -12.5 + (((tickAnim - 216) / -216) * (-(-12.5)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = -0.29047 + (((tickAnim - 231) / -231) * (-(-0.29047)));
-            yy = 7.09375 + (((tickAnim - 231) / -231) * (-(7.09375)));
-            zz = -20.71872 + (((tickAnim - 231) / -231) * (-(-20.71872)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = -0.29047 + (((tickAnim - 232) / -232) * (-(-0.29047)));
-            yy = 7.09375 + (((tickAnim - 232) / -232) * (-(7.09375)));
-            zz = -20.71872 + (((tickAnim - 232) / -232) * (-(-20.71872)));
-        }
-        else if (tickAnim >= 248 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 248) / -248) * (-(0)));
-            yy = 0 + (((tickAnim - 248) / -248) * (-(0)));
-            zz = -12.5 + (((tickAnim - 248) / -248) * (-(-12.5)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = -2.4301 + (((tickAnim - 258) / -258) * (-(-2.4301)));
-            yy = 6.0554 + (((tickAnim - 258) / -258) * (-(6.0554)));
-            zz = -37.6343 + (((tickAnim - 258) / -258) * (-(-37.6343)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 23.75 + (((tickAnim - 280) / -280) * (-(23.75)));
-        }
-        else if (tickAnim >= 290 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 290) / -290) * (-(0)));
-            yy = 0 + (((tickAnim - 290) / -290) * (-(0)));
-            zz = 0 + (((tickAnim - 290) / -290) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 37.54 + (((tickAnim - 298) / -298) * (-(37.54)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 14.25 + (((tickAnim - 304) / -304) * (-(14.25)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 14.25 + (((tickAnim - 385) / -385) * (-(14.25)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0.00521 + (((tickAnim - 425) / -425) * (-(0.00521)));
-            yy = -3.74662 + (((tickAnim - 425) / -425) * (-(-3.74662)));
-            zz = -22.90922 + (((tickAnim - 425) / -425) * (-(-22.90922)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0.00521 + (((tickAnim - 530) / -530) * (-(0.00521)));
-            yy = -3.74662 + (((tickAnim - 530) / -530) * (-(-3.74662)));
-            zz = -22.90922 + (((tickAnim - 530) / -530) * (-(-22.90922)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 14.25 + (((tickAnim - 560) / -560) * (-(14.25)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 60 && tickAnim < 0) {
-            xx = -0.15 + (((tickAnim - 60) / -60) * (-(-0.15)));
-            yy = 0 + (((tickAnim - 60) / -60) * (-(0)));
-            zz = 0 + (((tickAnim - 60) / -60) * (-(0)));
-        }
-        else if (tickAnim >= 261 && tickAnim < 0) {
-            xx = -0.15 + (((tickAnim - 261) / -261) * (-(-0.15)));
-            yy = 0.85 + (((tickAnim - 261) / -261) * (-(0.85)));
-            zz = 0 + (((tickAnim - 261) / -261) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 60 && tickAnim < 0) {
-            xx = 20.25 + (((tickAnim - 60) / -60) * (-(20.25)));
-            yy = 0 + (((tickAnim - 60) / -60) * (-(0)));
-            zz = 0 + (((tickAnim - 60) / -60) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 18.23884 + (((tickAnim - 84) / -84) * (-(18.23884)));
-            yy = -7.71426 + (((tickAnim - 84) / -84) * (-(-7.71426)));
-            zz = 14.91322 + (((tickAnim - 84) / -84) * (-(14.91322)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 18.23884 + (((tickAnim - 168) / -168) * (-(18.23884)));
-            yy = -7.71426 + (((tickAnim - 168) / -168) * (-(-7.71426)));
-            zz = 14.91322 + (((tickAnim - 168) / -168) * (-(14.91322)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 17.74604 + (((tickAnim - 203) / -203) * (-(17.74604)));
-            yy = -0.79811 + (((tickAnim - 203) / -203) * (-(-0.79811)));
-            zz = -20.83102 + (((tickAnim - 203) / -203) * (-(-20.83102)));
-        }
-        else if (tickAnim >= 208 && tickAnim < 0) {
-            xx = 17.49531 + (((tickAnim - 208) / -208) * (-(17.49531)));
-            yy = 3.83676 + (((tickAnim - 208) / -208) * (-(3.83676)));
-            zz = -30.25859 + (((tickAnim - 208) / -208) * (-(-30.25859)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = 0 + (((tickAnim - 216) / -216) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 17.74604 + (((tickAnim - 231) / -231) * (-(17.74604)));
-            yy = -0.79811 + (((tickAnim - 231) / -231) * (-(-0.79811)));
-            zz = -20.83102 + (((tickAnim - 231) / -231) * (-(-20.83102)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 17.74604 + (((tickAnim - 232) / -232) * (-(17.74604)));
-            yy = -0.79811 + (((tickAnim - 232) / -232) * (-(-0.79811)));
-            zz = -20.83102 + (((tickAnim - 232) / -232) * (-(-20.83102)));
-        }
-        else if (tickAnim >= 242 && tickAnim < 0) {
-            xx = 16.59662 + (((tickAnim - 242) / -242) * (-(16.59662)));
-            yy = -12.84316 + (((tickAnim - 242) / -242) * (-(-12.84316)));
-            zz = 37.62877 + (((tickAnim - 242) / -242) * (-(37.62877)));
-        }
-        else if (tickAnim >= 250 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 250) / -250) * (-(0)));
-            yy = 0 + (((tickAnim - 250) / -250) * (-(0)));
-            zz = 0 + (((tickAnim - 250) / -250) * (-(0)));
-        }
-        else if (tickAnim >= 260 && tickAnim < 0) {
-            xx = 17.74604 + (((tickAnim - 260) / -260) * (-(17.74604)));
-            yy = -0.79811 + (((tickAnim - 260) / -260) * (-(-0.79811)));
-            zz = -20.83102 + (((tickAnim - 260) / -260) * (-(-20.83102)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 289 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 289) / -289) * (-(0)));
-            yy = 0 + (((tickAnim - 289) / -289) * (-(0)));
-            zz = 56.62 + (((tickAnim - 289) / -289) * (-(56.62)));
-        }
-        else if (tickAnim >= 295 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 295) / -295) * (-(0)));
-            yy = 0 + (((tickAnim - 295) / -295) * (-(0)));
-            zz = 72.87 + (((tickAnim - 295) / -295) * (-(72.87)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 43.25 + (((tickAnim - 304) / -304) * (-(43.25)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 29.5 + (((tickAnim - 385) / -385) * (-(29.5)));
-        }
-        else if (tickAnim >= 393 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 393) / -393) * (-(0)));
-            yy = 0 + (((tickAnim - 393) / -393) * (-(0)));
-            zz = 82.48 + (((tickAnim - 393) / -393) * (-(82.48)));
-        }
-        else if (tickAnim >= 418 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 418) / -418) * (-(0)));
-            yy = 0 + (((tickAnim - 418) / -418) * (-(0)));
-            zz = -36.8+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+20))*-150 + (((tickAnim - 418) / -418) * (-(-36.8+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+20))*-150)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = -13 + (((tickAnim - 425) / -425) * (-(-13)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = -13 + (((tickAnim - 530) / -530) * (-(-13)));
-        }
-        else if (tickAnim >= 540 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 540) / -540) * (-(0)));
-            yy = 0 + (((tickAnim - 540) / -540) * (-(0)));
-            zz = -32.58 + (((tickAnim - 540) / -540) * (-(-32.58)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = -20.85+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+50))*80 + (((tickAnim - 560) / -560) * (-(-20.85+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+50))*80)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 289 && tickAnim < 0) {
-            xx = 0.675 + (((tickAnim - 289) / -289) * (-(0.675)));
-            yy = 1.05 + (((tickAnim - 289) / -289) * (-(1.05)));
-            zz = 0 + (((tickAnim - 289) / -289) * (-(0)));
-        }
-        else if (tickAnim >= 295 && tickAnim < 0) {
-            xx = 0.675 + (((tickAnim - 295) / -295) * (-(0.675)));
-            yy = 1.05 + (((tickAnim - 295) / -295) * (-(1.05)));
-            zz = 0 + (((tickAnim - 295) / -295) * (-(0)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0.675 + (((tickAnim - 385) / -385) * (-(0.675)));
-            yy = 1.05 + (((tickAnim - 385) / -385) * (-(1.05)));
-            zz = 0 + (((tickAnim - 385) / -385) * (-(0)));
-        }
-        else if (tickAnim >= 393 && tickAnim < 0) {
-            xx = 1.5 + (((tickAnim - 393) / -393) * (-(1.5)));
-            yy = 0 + (((tickAnim - 393) / -393) * (-(0)));
-            zz = 0 + (((tickAnim - 393) / -393) * (-(0)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = 0 + (((tickAnim - 425) / -425) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0.675 + (((tickAnim - 560) / -560) * (-(0.675)));
-            yy = 1.05 + (((tickAnim - 560) / -560) * (-(1.05)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 60 && tickAnim < 0) {
-            xx = 21.25 + (((tickAnim - 60) / -60) * (-(21.25)));
-            yy = 0 + (((tickAnim - 60) / -60) * (-(0)));
-            zz = 0 + (((tickAnim - 60) / -60) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 22.5 + (((tickAnim - 84) / -84) * (-(22.5)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = 0 + (((tickAnim - 84) / -84) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 22.5 + (((tickAnim - 168) / -168) * (-(22.5)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 24.35308 + (((tickAnim - 203) / -203) * (-(24.35308)));
-            yy = 6.04002 + (((tickAnim - 203) / -203) * (-(6.04002)));
-            zz = -15.73912 + (((tickAnim - 203) / -203) * (-(-15.73912)));
-        }
-        else if (tickAnim >= 208 && tickAnim < 0) {
-            xx = 24.64298 + (((tickAnim - 208) / -208) * (-(24.64298)));
-            yy = 9.33297 + (((tickAnim - 208) / -208) * (-(9.33297)));
-            zz = -23.85213 + (((tickAnim - 208) / -208) * (-(-23.85213)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = 0 + (((tickAnim - 216) / -216) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 24.35308 + (((tickAnim - 231) / -231) * (-(24.35308)));
-            yy = 6.04002 + (((tickAnim - 231) / -231) * (-(6.04002)));
-            zz = -15.73912 + (((tickAnim - 231) / -231) * (-(-15.73912)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 24.35308 + (((tickAnim - 232) / -232) * (-(24.35308)));
-            yy = 6.04002 + (((tickAnim - 232) / -232) * (-(6.04002)));
-            zz = -15.73912 + (((tickAnim - 232) / -232) * (-(-15.73912)));
-        }
-        else if (tickAnim >= 242 && tickAnim < 0) {
-            xx = 12.14298 + (((tickAnim - 242) / -242) * (-(12.14298)));
-            yy = -9.33297 + (((tickAnim - 242) / -242) * (-(-9.33297)));
-            zz = 23.85213 + (((tickAnim - 242) / -242) * (-(23.85213)));
-        }
-        else if (tickAnim >= 250 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 250) / -250) * (-(0)));
-            yy = 0 + (((tickAnim - 250) / -250) * (-(0)));
-            zz = 0 + (((tickAnim - 250) / -250) * (-(0)));
-        }
-        else if (tickAnim >= 261 && tickAnim < 0) {
-            xx = 18.1414 + (((tickAnim - 261) / -261) * (-(18.1414)));
-            yy = 6.36099 + (((tickAnim - 261) / -261) * (-(6.36099)));
-            zz = -18.61737 + (((tickAnim - 261) / -261) * (-(-18.61737)));
-        }
-        else if (tickAnim >= 265 && tickAnim < 0) {
-            xx = 24.35308 + (((tickAnim - 265) / -265) * (-(24.35308)));
-            yy = 6.04002 + (((tickAnim - 265) / -265) * (-(6.04002)));
-            zz = -15.73912 + (((tickAnim - 265) / -265) * (-(-15.73912)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 48.44 + (((tickAnim - 298) / -298) * (-(48.44)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 23.5 + (((tickAnim - 304) / -304) * (-(23.5)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 23.5 + (((tickAnim - 385) / -385) * (-(23.5)));
-        }
-        else if (tickAnim >= 393 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 393) / -393) * (-(0)));
-            yy = 0 + (((tickAnim - 393) / -393) * (-(0)));
-            zz = 69.54 + (((tickAnim - 393) / -393) * (-(69.54)));
-        }
-        else if (tickAnim >= 418 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 418) / -418) * (-(0)));
-            yy = 0 + (((tickAnim - 418) / -418) * (-(0)));
-            zz = -88.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-150 + (((tickAnim - 418) / -418) * (-(-88.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-150)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = -13.5 + (((tickAnim - 425) / -425) * (-(-13.5)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = -13.5 + (((tickAnim - 530) / -530) * (-(-13.5)));
-        }
-        else if (tickAnim >= 540 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 540) / -540) * (-(0)));
-            yy = 0 + (((tickAnim - 540) / -540) * (-(0)));
-            zz = -42.67 + (((tickAnim - 540) / -540) * (-(-42.67)));
-        }
-        else if (tickAnim >= 547 && tickAnim < 0) {
-            xx = 0.1037 + (((tickAnim - 547) / -547) * (-(0.1037)));
-            yy = 10.53908 + (((tickAnim - 547) / -547) * (-(10.53908)));
-            zz = -54.77361 + (((tickAnim - 547) / -547) * (-(-54.77361)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 23.5 + (((tickAnim - 560) / -560) * (-(23.5)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 211 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 211) / -211) * (-(0)));
-            yy = 0 + (((tickAnim - 211) / -211) * (-(0)));
-            zz = -25.25 + (((tickAnim - 211) / -211) * (-(-25.25)));
-        }
-        else if (tickAnim >= 238 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 238) / -238) * (-(0)));
-            yy = 0 + (((tickAnim - 238) / -238) * (-(0)));
-            zz = -25.25 + (((tickAnim - 238) / -238) * (-(-25.25)));
-        }
-        else if (tickAnim >= 239 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 239) / -239) * (-(0)));
-            yy = 0 + (((tickAnim - 239) / -239) * (-(0)));
-            zz = -25.25 + (((tickAnim - 239) / -239) * (-(-25.25)));
-        }
-        else if (tickAnim >= 261 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 261) / -261) * (-(0)));
-            yy = 0 + (((tickAnim - 261) / -261) * (-(0)));
-            zz = -25.25 + (((tickAnim - 261) / -261) * (-(-25.25)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 15 + (((tickAnim - 298) / -298) * (-(15)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 15 + (((tickAnim - 385) / -385) * (-(15)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = -29 + (((tickAnim - 425) / -425) * (-(-29)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = -29 + (((tickAnim - 530) / -530) * (-(-29)));
-        }
-        else if (tickAnim >= 547 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 547) / -547) * (-(0)));
-            yy = 0 + (((tickAnim - 547) / -547) * (-(0)));
-            zz = -25.56 + (((tickAnim - 547) / -547) * (-(-25.56)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 15 + (((tickAnim - 560) / -560) * (-(15)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = -6.91 + (((tickAnim - 24) / -24) * (-(-6.91)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 1.02496 + (((tickAnim - 43) / -43) * (-(1.02496)));
-            yy = -18.03723 + (((tickAnim - 43) / -43) * (-(-18.03723)));
-            zz = -11.23003 + (((tickAnim - 43) / -43) * (-(-11.23003)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = -52.22504 + (((tickAnim - 70) / -70) * (-(-52.22504)));
-            yy = -18.03723 + (((tickAnim - 70) / -70) * (-(-18.03723)));
-            zz = -11.23003 + (((tickAnim - 70) / -70) * (-(-11.23003)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -59.72504 + (((tickAnim - 84) / -84) * (-(-59.72504)));
-            yy = -18.03723 + (((tickAnim - 84) / -84) * (-(-18.03723)));
-            zz = -11.23003 + (((tickAnim - 84) / -84) * (-(-11.23003)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = -59.72504 + (((tickAnim - 168) / -168) * (-(-59.72504)));
-            yy = -18.03723 + (((tickAnim - 168) / -168) * (-(-18.03723)));
-            zz = -11.23003 + (((tickAnim - 168) / -168) * (-(-11.23003)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = -51.38304 + (((tickAnim - 178) / -178) * (-(-51.38304)));
-            yy = -9.82026 + (((tickAnim - 178) / -178) * (-(-9.82026)));
-            zz = -19.52089 + (((tickAnim - 178) / -178) * (-(-19.52089)));
-        }
-        else if (tickAnim >= 189 && tickAnim < 0) {
-            xx = -15.73255 + (((tickAnim - 189) / -189) * (-(-15.73255)));
-            yy = -0.5037 + (((tickAnim - 189) / -189) * (-(-0.5037)));
-            zz = -3.96821 + (((tickAnim - 189) / -189) * (-(-3.96821)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = -9.96525 + (((tickAnim - 203) / -203) * (-(-9.96525)));
-            yy = 0.56802 + (((tickAnim - 203) / -203) * (-(0.56802)));
-            zz = 5.20118 + (((tickAnim - 203) / -203) * (-(5.20118)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = -10.75 + (((tickAnim - 216) / -216) * (-(-10.75)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = -0.96525 + (((tickAnim - 231) / -231) * (-(-0.96525)));
-            yy = 0.56802 + (((tickAnim - 231) / -231) * (-(0.56802)));
-            zz = 5.20118 + (((tickAnim - 231) / -231) * (-(5.20118)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = -0.96525 + (((tickAnim - 232) / -232) * (-(-0.96525)));
-            yy = 0.56802 + (((tickAnim - 232) / -232) * (-(0.56802)));
-            zz = 5.20118 + (((tickAnim - 232) / -232) * (-(5.20118)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            yy = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            zz = -10.75 + (((tickAnim - 243) / -243) * (-(-10.75)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = -0.96525 + (((tickAnim - 258) / -258) * (-(-0.96525)));
-            yy = 0.56802 + (((tickAnim - 258) / -258) * (-(0.56802)));
-            zz = 5.20118 + (((tickAnim - 258) / -258) * (-(5.20118)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = -14.75 + (((tickAnim - 280) / -280) * (-(-14.75)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = -25.87918 + (((tickAnim - 293) / -293) * (-(-25.87918)));
-            yy = -5.804 + (((tickAnim - 293) / -293) * (-(-5.804)));
-            zz = -17.49218 + (((tickAnim - 293) / -293) * (-(-17.49218)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = -52.69459 + (((tickAnim - 304) / -304) * (-(-52.69459)));
-            yy = -13.23845 + (((tickAnim - 304) / -304) * (-(-13.23845)));
-            zz = -8.79843 + (((tickAnim - 304) / -304) * (-(-8.79843)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = -52.69459 + (((tickAnim - 385) / -385) * (-(-52.69459)));
-            yy = -13.23845 + (((tickAnim - 385) / -385) * (-(-13.23845)));
-            zz = -8.79843 + (((tickAnim - 385) / -385) * (-(-8.79843)));
-        }
-        else if (tickAnim >= 440 && tickAnim < 0) {
-            xx = -62.13833 + (((tickAnim - 440) / -440) * (-(-62.13833)));
-            yy = -26.55382 + (((tickAnim - 440) / -440) * (-(-26.55382)));
-            zz = -12.75575 + (((tickAnim - 440) / -440) * (-(-12.75575)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = -62.13833 + (((tickAnim - 530) / -530) * (-(-62.13833)));
-            yy = -26.55382 + (((tickAnim - 530) / -530) * (-(-26.55382)));
-            zz = -12.75575 + (((tickAnim - 530) / -530) * (-(-12.75575)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -52.69459 + (((tickAnim - 560) / -560) * (-(-52.69459)));
-            yy = -13.23845 + (((tickAnim - 560) / -560) * (-(-13.23845)));
-            zz = -8.79843 + (((tickAnim - 560) / -560) * (-(-8.79843)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = -38.17595 + (((tickAnim - 577) / -577) * (-(-38.17595)));
-            yy = -10.62286 + (((tickAnim - 577) / -577) * (-(-10.62286)));
-            zz = -13.3174 + (((tickAnim - 577) / -577) * (-(-13.3174)));
-        }
-        else if (tickAnim >= 594 && tickAnim < 0) {
-            xx = -23.17595 + (((tickAnim - 594) / -594) * (-(-23.17595)));
-            yy = -10.62286 + (((tickAnim - 594) / -594) * (-(-10.62286)));
-            zz = -13.3174 + (((tickAnim - 594) / -594) * (-(-13.3174)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-        this.rightLeg.rotationPointX = this.rightLeg.rotationPointX + (float)(0);
-        this.rightLeg.rotationPointY = this.rightLeg.rotationPointY - (float)(0);
-        this.rightLeg.rotationPointZ = this.rightLeg.rotationPointZ + (float)(0);
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 35.95585 + (((tickAnim - 24) / -24) * (-(35.95585)));
-            yy = 0.01845 + (((tickAnim - 24) / -24) * (-(0.01845)));
-            zz = 0.07669 + (((tickAnim - 24) / -24) * (-(0.07669)));
-        }
-        else if (tickAnim >= 30 && tickAnim < 0) {
-            xx = 38.85 + (((tickAnim - 30) / -30) * (-(38.85)));
-            yy = 0 + (((tickAnim - 30) / -30) * (-(0)));
-            zz = 0 + (((tickAnim - 30) / -30) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 24.5 + (((tickAnim - 43) / -43) * (-(24.5)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 58 + (((tickAnim - 70) / -70) * (-(58)));
-            yy = 0 + (((tickAnim - 70) / -70) * (-(0)));
-            zz = 0 + (((tickAnim - 70) / -70) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 58 + (((tickAnim - 168) / -168) * (-(58)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = 52.04612 + (((tickAnim - 178) / -178) * (-(52.04612)));
-            yy = -0.60887 + (((tickAnim - 178) / -178) * (-(-0.60887)));
-            zz = 0.99191 + (((tickAnim - 178) / -178) * (-(0.99191)));
-        }
-        else if (tickAnim >= 189 && tickAnim < 0) {
-            xx = -143.0556-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-150 + (((tickAnim - 189) / -189) * (-(-143.0556-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50))*-150)));
-            yy = -2.43549 + (((tickAnim - 189) / -189) * (-(-2.43549)));
-            zz = 3.96764 + (((tickAnim - 189) / -189) * (-(3.96764)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 40.83884 + (((tickAnim - 203) / -203) * (-(40.83884)));
-            yy = -4.87097 + (((tickAnim - 203) / -203) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 203) / -203) * (-(7.93528)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 27.58884 + (((tickAnim - 216) / -216) * (-(27.58884)));
-            yy = -4.87097 + (((tickAnim - 216) / -216) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 216) / -216) * (-(7.93528)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 24.83884 + (((tickAnim - 231) / -231) * (-(24.83884)));
-            yy = -4.87097 + (((tickAnim - 231) / -231) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 231) / -231) * (-(7.93528)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 24.83884 + (((tickAnim - 232) / -232) * (-(24.83884)));
-            yy = -4.87097 + (((tickAnim - 232) / -232) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 232) / -232) * (-(7.93528)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = 27.58884 + (((tickAnim - 243) / -243) * (-(27.58884)));
-            yy = -4.87097 + (((tickAnim - 243) / -243) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 243) / -243) * (-(7.93528)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 17.33884 + (((tickAnim - 258) / -258) * (-(17.33884)));
-            yy = -4.87097 + (((tickAnim - 258) / -258) * (-(-4.87097)));
-            zz = 7.93528 + (((tickAnim - 258) / -258) * (-(7.93528)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 34.25 + (((tickAnim - 280) / -280) * (-(34.25)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 290 && tickAnim < 0) {
-            xx = -5.25 + (((tickAnim - 290) / -290) * (-(-5.25)));
-            yy = 0 + (((tickAnim - 290) / -290) * (-(0)));
-            zz = 0 + (((tickAnim - 290) / -290) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 31.96 + (((tickAnim - 298) / -298) * (-(31.96)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 0 + (((tickAnim - 298) / -298) * (-(0)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 53.5 + (((tickAnim - 304) / -304) * (-(53.5)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 51 + (((tickAnim - 425) / -425) * (-(51)));
-            yy = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            zz = 0 + (((tickAnim - 425) / -425) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 51 + (((tickAnim - 530) / -530) * (-(51)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 51 + (((tickAnim - 560) / -560) * (-(51)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 26 + (((tickAnim - 577) / -577) * (-(26)));
-            yy = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            zz = 0 + (((tickAnim - 577) / -577) * (-(0)));
-        }
-        else if (tickAnim >= 594 && tickAnim < 0) {
-            xx = 51 + (((tickAnim - 594) / -594) * (-(51)));
-            yy = 0 + (((tickAnim - 594) / -594) * (-(0)));
-            zz = 0 + (((tickAnim - 594) / -594) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            yy = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            yy = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            yy = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            yy = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0.425 + (((tickAnim - 298) / -298) * (-(0.425)));
-            zz = -0.325 + (((tickAnim - 298) / -298) * (-(-0.325)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = -21.82 + (((tickAnim - 24) / -24) * (-(-21.82)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = -67.29 + (((tickAnim - 32) / -32) * (-(-67.29)));
-            yy = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            zz = 0 + (((tickAnim - 32) / -32) * (-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 0) {
-            xx = -50.09 + (((tickAnim - 37) / -37) * (-(-50.09)));
-            yy = 0 + (((tickAnim - 37) / -37) * (-(0)));
-            zz = 0 + (((tickAnim - 37) / -37) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = -67.75 + (((tickAnim - 43) / -43) * (-(-67.75)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = -76.4-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-10))*20 + (((tickAnim - 43) / -43) * (-(-76.4-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-10))*20)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = -74.44944 + (((tickAnim - 84) / -84) * (-(-74.44944)));
-            yy = 2.37186 + (((tickAnim - 84) / -84) * (-(2.37186)));
-            zz = 3.87932 + (((tickAnim - 84) / -84) * (-(3.87932)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = -74.44944 + (((tickAnim - 168) / -168) * (-(-74.44944)));
-            yy = 2.37186 + (((tickAnim - 168) / -168) * (-(2.37186)));
-            zz = 3.87932 + (((tickAnim - 168) / -168) * (-(3.87932)));
-        }
-        else if (tickAnim >= 173 && tickAnim < 0) {
-            xx = -82.63125 + (((tickAnim - 173) / -173) * (-(-82.63125)));
-            yy = 2.37186 + (((tickAnim - 173) / -173) * (-(2.37186)));
-            zz = 3.87932 + (((tickAnim - 173) / -173) * (-(3.87932)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = -84.19944 + (((tickAnim - 178) / -178) * (-(-84.19944)));
-            yy = 2.37186 + (((tickAnim - 178) / -178) * (-(2.37186)));
-            zz = 3.87932 + (((tickAnim - 178) / -178) * (-(3.87932)));
-        }
-        else if (tickAnim >= 182 && tickAnim < 0) {
-            xx = -63.27892 + (((tickAnim - 182) / -182) * (-(-63.27892)));
-            yy = 1.90556 + (((tickAnim - 182) / -182) * (-(1.90556)));
-            zz = 17.64589 + (((tickAnim - 182) / -182) * (-(17.64589)));
-        }
-        else if (tickAnim >= 189 && tickAnim < 0) {
-            xx = 4 + (((tickAnim - 189) / -189) * (-(4)));
-            yy = 0 + (((tickAnim - 189) / -189) * (-(0)));
-            zz = 0 + (((tickAnim - 189) / -189) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = -38.75 + (((tickAnim - 203) / -203) * (-(-38.75)));
-            yy = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = -37 + (((tickAnim - 216) / -216) * (-(-37)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = 0 + (((tickAnim - 216) / -216) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = -26.75 + (((tickAnim - 231) / -231) * (-(-26.75)));
-            yy = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = -26.75 + (((tickAnim - 232) / -232) * (-(-26.75)));
-            yy = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = -37 + (((tickAnim - 243) / -243) * (-(-37)));
-            yy = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            zz = 0 + (((tickAnim - 243) / -243) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            yy = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = -49.5 + (((tickAnim - 280) / -280) * (-(-49.5)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 287 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            yy = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            zz = 0 + (((tickAnim - 287) / -287) * (-(0)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = -42.14477 + (((tickAnim - 293) / -293) * (-(-42.14477)));
-            yy = 1.451 + (((tickAnim - 293) / -293) * (-(1.451)));
-            zz = 5.94366 + (((tickAnim - 293) / -293) * (-(5.94366)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = -66 + (((tickAnim - 298) / -298) * (-(-66)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 0 + (((tickAnim - 298) / -298) * (-(0)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = -71.75 + (((tickAnim - 304) / -304) * (-(-71.75)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = -71.75 + (((tickAnim - 385) / -385) * (-(-71.75)));
-            yy = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            zz = 0 + (((tickAnim - 385) / -385) * (-(0)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = -76.46064 + (((tickAnim - 425) / -425) * (-(-76.46064)));
-            yy = 3.42042 + (((tickAnim - 425) / -425) * (-(3.42042)));
-            zz = 9.66822 + (((tickAnim - 425) / -425) * (-(9.66822)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = -76.46064 + (((tickAnim - 530) / -530) * (-(-76.46064)));
-            yy = 3.42042 + (((tickAnim - 530) / -530) * (-(3.42042)));
-            zz = 9.66822 + (((tickAnim - 530) / -530) * (-(9.66822)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = -71.75 + (((tickAnim - 560) / -560) * (-(-71.75)));
-            yy = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            zz = 0 + (((tickAnim - 560) / -560) * (-(0)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = -60.25 + (((tickAnim - 577) / -577) * (-(-60.25)));
-            yy = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            zz = 0 + (((tickAnim - 577) / -577) * (-(0)));
-        }
-        else if (tickAnim >= 594 && tickAnim < 0) {
-            xx = -76.75 + (((tickAnim - 594) / -594) * (-(-76.75)));
-            yy = 0 + (((tickAnim - 594) / -594) * (-(0)));
-            zz = 0 + (((tickAnim - 594) / -594) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            yy = -1.45 + (((tickAnim - 32) / -32) * (-(-1.45)));
-            zz = 0 + (((tickAnim - 32) / -32) * (-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 37) / -37) * (-(0)));
-            yy = -1.075 + (((tickAnim - 37) / -37) * (-(-1.075)));
-            zz = 0 + (((tickAnim - 37) / -37) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -3.375 + (((tickAnim - 43) / -43) * (-(-3.375)));
-            zz = 0.65 + (((tickAnim - 43) / -43) * (-(0.65)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -3.7+Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-30))*-4 + (((tickAnim - 43) / -43) * (-(-3.7+Math.sin((Math.PI/180)*(((double)tickAnim/20)*100-30))*-4)));
-            zz = 0.65 + (((tickAnim - 43) / -43) * (-(0.65)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 70) / -70) * (-(0)));
-            yy = -19.1+Math.sin((Math.PI/180)*(((double)tickAnim/20)*20-10))*20 + (((tickAnim - 70) / -70) * (-(-19.1+Math.sin((Math.PI/180)*(((double)tickAnim/20)*20-10))*20)));
-            zz = 1.45 + (((tickAnim - 70) / -70) * (-(1.45)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            yy = -1.9 + (((tickAnim - 84) / -84) * (-(-1.9)));
-            zz = 1.45 + (((tickAnim - 84) / -84) * (-(1.45)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = -1.9 + (((tickAnim - 168) / -168) * (-(-1.9)));
-            zz = 1.45 + (((tickAnim - 168) / -168) * (-(1.45)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = -0.7 + (((tickAnim - 178) / -178) * (-(-0.7)));
-            yy = -2.04 + (((tickAnim - 178) / -178) * (-(-2.04)));
-            zz = 1.27 + (((tickAnim - 178) / -178) * (-(1.27)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            yy = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            yy = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            yy = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            yy = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = -0.85 + (((tickAnim - 280) / -280) * (-(-0.85)));
-            zz = 2 + (((tickAnim - 280) / -280) * (-(2)));
-        }
-        else if (tickAnim >= 287 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            yy = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            zz = 0 + (((tickAnim - 287) / -287) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 0 + (((tickAnim - 298) / -298) * (-(0)));
-        }
-        else if (tickAnim >= 301 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 301) / -301) * (-(0)));
-            yy = -0.54 + (((tickAnim - 301) / -301) * (-(-0.54)));
-            zz = 1 + (((tickAnim - 301) / -301) * (-(1)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = -2.775 + (((tickAnim - 304) / -304) * (-(-2.775)));
-            zz = 2 + (((tickAnim - 304) / -304) * (-(2)));
-        }
-        else if (tickAnim >= 385 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 385) / -385) * (-(0)));
-            yy = -2.775 + (((tickAnim - 385) / -385) * (-(-2.775)));
-            zz = 2 + (((tickAnim - 385) / -385) * (-(2)));
-        }
-        else if (tickAnim >= 425 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 425) / -425) * (-(0)));
-            yy = -0.575 + (((tickAnim - 425) / -425) * (-(-0.575)));
-            zz = 2 + (((tickAnim - 425) / -425) * (-(2)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = -0.575 + (((tickAnim - 530) / -530) * (-(-0.575)));
-            zz = 2 + (((tickAnim - 530) / -530) * (-(2)));
-        }
-        else if (tickAnim >= 560 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 560) / -560) * (-(0)));
-            yy = -2.775 + (((tickAnim - 560) / -560) * (-(-2.775)));
-            zz = 2 + (((tickAnim - 560) / -560) * (-(2)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            yy = -2.775 + (((tickAnim - 577) / -577) * (-(-2.775)));
-            zz = 2 + (((tickAnim - 577) / -577) * (-(2)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 10.22 + (((tickAnim - 24) / -24) * (-(10.22)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = 67.46659 + (((tickAnim - 32) / -32) * (-(67.46659)));
-            yy = 0.85602 + (((tickAnim - 32) / -32) * (-(0.85602)));
-            zz = -1.23194 + (((tickAnim - 32) / -32) * (-(-1.23194)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 0) {
-            xx = 58.28291 + (((tickAnim - 37) / -37) * (-(58.28291)));
-            yy = 1.32294 + (((tickAnim - 37) / -37) * (-(1.32294)));
-            zz = -1.90391 + (((tickAnim - 37) / -37) * (-(-1.90391)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 70.73689 + (((tickAnim - 43) / -43) * (-(70.73689)));
-            yy = 4.99097 + (((tickAnim - 43) / -43) * (-(4.99097)));
-            zz = -2.30078 + (((tickAnim - 43) / -43) * (-(-2.30078)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 67.5972 + (((tickAnim - 84) / -84) * (-(67.5972)));
-            yy = -2.99038 + (((tickAnim - 84) / -84) * (-(-2.99038)));
-            zz = 2.30421 + (((tickAnim - 84) / -84) * (-(2.30421)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 67.5972 + (((tickAnim - 168) / -168) * (-(67.5972)));
-            yy = -2.99038 + (((tickAnim - 168) / -168) * (-(-2.99038)));
-            zz = 2.30421 + (((tickAnim - 168) / -168) * (-(2.30421)));
-        }
-        else if (tickAnim >= 173 && tickAnim < 0) {
-            xx = 67.2563 + (((tickAnim - 173) / -173) * (-(67.2563)));
-            yy = -1.40895 + (((tickAnim - 173) / -173) * (-(-1.40895)));
-            zz = 1.45096 + (((tickAnim - 173) / -173) * (-(1.45096)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = 73.72926 + (((tickAnim - 178) / -178) * (-(73.72926)));
-            yy = -10.89019 + (((tickAnim - 178) / -178) * (-(-10.89019)));
-            zz = 2.83966 + (((tickAnim - 178) / -178) * (-(2.83966)));
-        }
-        else if (tickAnim >= 182 && tickAnim < 0) {
-            xx = 58.51501 + (((tickAnim - 182) / -182) * (-(58.51501)));
-            yy = -19.28386 + (((tickAnim - 182) / -182) * (-(-19.28386)));
-            zz = 11.23847 + (((tickAnim - 182) / -182) * (-(11.23847)));
-        }
-        else if (tickAnim >= 184 && tickAnim < 0) {
-            xx = 51.82894 + (((tickAnim - 184) / -184) * (-(51.82894)));
-            yy = -30.09977 + (((tickAnim - 184) / -184) * (-(-30.09977)));
-            zz = 7.98218 + (((tickAnim - 184) / -184) * (-(7.98218)));
-        }
-        else if (tickAnim >= 189 && tickAnim < 0) {
-            xx = 101.25 + (((tickAnim - 189) / -189) * (-(101.25)));
-            yy = 0 + (((tickAnim - 189) / -189) * (-(0)));
-            zz = 0 + (((tickAnim - 189) / -189) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 73 + (((tickAnim - 203) / -203) * (-(73)));
-            yy = 0 + (((tickAnim - 203) / -203) * (-(0)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 23.5 + (((tickAnim - 216) / -216) * (-(23.5)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = 0 + (((tickAnim - 216) / -216) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 73 + (((tickAnim - 231) / -231) * (-(73)));
-            yy = 0 + (((tickAnim - 231) / -231) * (-(0)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 73 + (((tickAnim - 232) / -232) * (-(73)));
-            yy = 0 + (((tickAnim - 232) / -232) * (-(0)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = 23.5 + (((tickAnim - 243) / -243) * (-(23.5)));
-            yy = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            zz = 0 + (((tickAnim - 243) / -243) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 73 + (((tickAnim - 258) / -258) * (-(73)));
-            yy = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = -7 + (((tickAnim - 280) / -280) * (-(-7)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 287 && tickAnim < 0) {
-            xx = 77.5016 + (((tickAnim - 287) / -287) * (-(77.5016)));
-            yy = -1.99948 + (((tickAnim - 287) / -287) * (-(-1.99948)));
-            zz = -0.0458 + (((tickAnim - 287) / -287) * (-(-0.0458)));
-        }
-        else if (tickAnim >= 296 && tickAnim < 0) {
-            xx = 70.17408 + (((tickAnim - 296) / -296) * (-(70.17408)));
-            yy = -16.05858 + (((tickAnim - 296) / -296) * (-(-16.05858)));
-            zz = 1.46155 + (((tickAnim - 296) / -296) * (-(1.46155)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 304) / -304) * (-(72.75)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 530) / -530) * (-(72.75)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 72.75 + (((tickAnim - 577) / -577) * (-(72.75)));
-            yy = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            zz = 0 + (((tickAnim - 577) / -577) * (-(0)));
-        }
-        else if (tickAnim >= 594 && tickAnim < 0) {
-            xx = 104.5 + (((tickAnim - 594) / -594) * (-(104.5)));
-            yy = 0 + (((tickAnim - 594) / -594) * (-(0)));
-            zz = 0 + (((tickAnim - 594) / -594) * (-(0)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            yy = -0.22 + (((tickAnim - 24) / -24) * (-(-0.22)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            yy = 0.84 + (((tickAnim - 32) / -32) * (-(0.84)));
-            zz = -0.425 + (((tickAnim - 32) / -32) * (-(-0.425)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = -0.6 + (((tickAnim - 43) / -43) * (-(-0.6)));
-            zz = -0.425 + (((tickAnim - 43) / -43) * (-(-0.425)));
-        }
-        else if (tickAnim >= 70 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 70) / -70) * (-(0)));
-            yy = -0.2 + (((tickAnim - 70) / -70) * (-(-0.2)));
-            zz = -1.375 + (((tickAnim - 70) / -70) * (-(-1.375)));
-        }
-        else if (tickAnim >= 84 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            yy = 0 + (((tickAnim - 84) / -84) * (-(0)));
-            zz = -1.3 + (((tickAnim - 84) / -84) * (-(-1.3)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = -1.3 + (((tickAnim - 168) / -168) * (-(-1.3)));
-        }
-        else if (tickAnim >= 178 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 178) / -178) * (-(0)));
-            yy = 0 + (((tickAnim - 178) / -178) * (-(0)));
-            zz = -0.775 + (((tickAnim - 178) / -178) * (-(-0.775)));
-        }
-        else if (tickAnim >= 182 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 182) / -182) * (-(0)));
-            yy = 0 + (((tickAnim - 182) / -182) * (-(0)));
-            zz = 0 + (((tickAnim - 182) / -182) * (-(0)));
-        }
-        else if (tickAnim >= 189 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 189) / -189) * (-(0)));
-            yy = 0 + (((tickAnim - 189) / -189) * (-(0)));
-            zz = 0 + (((tickAnim - 189) / -189) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            yy = 0 + (((tickAnim - 280) / -280) * (-(0)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 287 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            yy = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            zz = 0 + (((tickAnim - 287) / -287) * (-(0)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 293) / -293) * (-(0)));
-            yy = 1.52 + (((tickAnim - 293) / -293) * (-(1.52)));
-            zz = -1.125 + (((tickAnim - 293) / -293) * (-(-1.125)));
-        }
-        else if (tickAnim >= 301 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 301) / -301) * (-(0)));
-            yy = 1.1 + (((tickAnim - 301) / -301) * (-(1.1)));
-            zz = -0.695 + (((tickAnim - 301) / -301) * (-(-0.695)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = -0.825 + (((tickAnim - 304) / -304) * (-(-0.825)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = -0.825 + (((tickAnim - 530) / -530) * (-(-0.825)));
-        }
-        else if (tickAnim >= 577 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            yy = 0 + (((tickAnim - 577) / -577) * (-(0)));
-            zz = -0.825 + (((tickAnim - 577) / -577) * (-(-0.825)));
-        }
-        else if (tickAnim >= 605 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            yy = 0 + (((tickAnim - 605) / -605) * (-(0)));
-            zz = 0 + (((tickAnim - 605) / -605) * (-(0)));
-        }
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            yy = 0 + (((tickAnim - 0) / 0) * (-(0)));
-            zz = 0 + (((tickAnim - 0) / 0) * (-(0)));
-        }
-        else if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 27 && tickAnim < 0) {
-            xx = 5.75 + (((tickAnim - 27) / -27) * (-(5.75)));
-            yy = 0 + (((tickAnim - 27) / -27) * (-(0)));
-            zz = 0 + (((tickAnim - 27) / -27) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = 10.75 + (((tickAnim - 32) / -32) * (-(10.75)));
-            yy = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            zz = 0 + (((tickAnim - 32) / -32) * (-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 0) {
-            xx = -9.5 + (((tickAnim - 37) / -37) * (-(-9.5)));
-            yy = 0 + (((tickAnim - 37) / -37) * (-(0)));
-            zz = 0 + (((tickAnim - 37) / -37) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 182 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 182) / -182) * (-(0)));
-            yy = 0 + (((tickAnim - 182) / -182) * (-(0)));
-            zz = 0 + (((tickAnim - 182) / -182) * (-(0)));
-        }
-        else if (tickAnim >= 184 && tickAnim < 0) {
-            xx = -4 + (((tickAnim - 184) / -184) * (-(-4)));
-            yy = 0 + (((tickAnim - 184) / -184) * (-(0)));
-            zz = 8.75 + (((tickAnim - 184) / -184) * (-(8.75)));
-        }
-        else if (tickAnim >= 186 && tickAnim < 0) {
-            xx = -18.29915 + (((tickAnim - 186) / -186) * (-(-18.29915)));
-            yy = 4.55123 + (((tickAnim - 186) / -186) * (-(4.55123)));
-            zz = 23.58963 + (((tickAnim - 186) / -186) * (-(23.58963)));
-        }
-        else if (tickAnim >= 188 && tickAnim < 0) {
-            xx = -14.54668 + (((tickAnim - 188) / -188) * (-(-14.54668)));
-            yy = 4.84432 + (((tickAnim - 188) / -188) * (-(4.84432)));
-            zz = 21.47882 + (((tickAnim - 188) / -188) * (-(21.47882)));
-        }
-        else if (tickAnim >= 192 && tickAnim < 0) {
-            xx = 44 + (((tickAnim - 192) / -192) * (-(44)));
-            yy = 0 + (((tickAnim - 192) / -192) * (-(0)));
-            zz = 0 + (((tickAnim - 192) / -192) * (-(0)));
-        }
-        else if (tickAnim >= 203 && tickAnim < 0) {
-            xx = 38 + (((tickAnim - 203) / -203) * (-(38)));
-            yy = -8.5 + (((tickAnim - 203) / -203) * (-(-8.5)));
-            zz = 0 + (((tickAnim - 203) / -203) * (-(0)));
-        }
-        else if (tickAnim >= 216 && tickAnim < 0) {
-            xx = 42 + (((tickAnim - 216) / -216) * (-(42)));
-            yy = 0 + (((tickAnim - 216) / -216) * (-(0)));
-            zz = 0 + (((tickAnim - 216) / -216) * (-(0)));
-        }
-        else if (tickAnim >= 231 && tickAnim < 0) {
-            xx = 38 + (((tickAnim - 231) / -231) * (-(38)));
-            yy = -8.5 + (((tickAnim - 231) / -231) * (-(-8.5)));
-            zz = 0 + (((tickAnim - 231) / -231) * (-(0)));
-        }
-        else if (tickAnim >= 232 && tickAnim < 0) {
-            xx = 38 + (((tickAnim - 232) / -232) * (-(38)));
-            yy = -8.5 + (((tickAnim - 232) / -232) * (-(-8.5)));
-            zz = 0 + (((tickAnim - 232) / -232) * (-(0)));
-        }
-        else if (tickAnim >= 243 && tickAnim < 0) {
-            xx = 42 + (((tickAnim - 243) / -243) * (-(42)));
-            yy = 0 + (((tickAnim - 243) / -243) * (-(0)));
-            zz = 0 + (((tickAnim - 243) / -243) * (-(0)));
-        }
-        else if (tickAnim >= 258 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 258) / -258) * (-(0)));
-            yy = -8.5 + (((tickAnim - 258) / -258) * (-(-8.5)));
-            zz = 0 + (((tickAnim - 258) / -258) * (-(0)));
-        }
-        else if (tickAnim >= 280 && tickAnim < 0) {
-            xx = -29 + (((tickAnim - 280) / -280) * (-(-29)));
-            yy = -8.5 + (((tickAnim - 280) / -280) * (-(-8.5)));
-            zz = 0 + (((tickAnim - 280) / -280) * (-(0)));
-        }
-        else if (tickAnim >= 287 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            yy = 0 + (((tickAnim - 287) / -287) * (-(0)));
-            zz = 0 + (((tickAnim - 287) / -287) * (-(0)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = -14.62623 + (((tickAnim - 293) / -293) * (-(-14.62623)));
-            yy = 1.13479 + (((tickAnim - 293) / -293) * (-(1.13479)));
-            zz = 14.9492 + (((tickAnim - 293) / -293) * (-(14.9492)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            zz = 4 + (((tickAnim - 298) / -298) * (-(4)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-
-
-        if (tickAnim >= 24 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            yy = 0 + (((tickAnim - 24) / -24) * (-(0)));
-            zz = 0 + (((tickAnim - 24) / -24) * (-(0)));
-        }
-        else if (tickAnim >= 27 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 27) / -27) * (-(0)));
-            yy = 0 + (((tickAnim - 27) / -27) * (-(0)));
-            zz = 0 + (((tickAnim - 27) / -27) * (-(0)));
-        }
-        else if (tickAnim >= 32 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            yy = 0 + (((tickAnim - 32) / -32) * (-(0)));
-            zz = 0 + (((tickAnim - 32) / -32) * (-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 37) / -37) * (-(0)));
-            yy = 0 + (((tickAnim - 37) / -37) * (-(0)));
-            zz = 0 + (((tickAnim - 37) / -37) * (-(0)));
-        }
-        else if (tickAnim >= 43 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            yy = 0 + (((tickAnim - 43) / -43) * (-(0)));
-            zz = 0 + (((tickAnim - 43) / -43) * (-(0)));
-        }
-        else if (tickAnim >= 168 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            yy = 0 + (((tickAnim - 168) / -168) * (-(0)));
-            zz = 0 + (((tickAnim - 168) / -168) * (-(0)));
-        }
-        else if (tickAnim >= 293 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 293) / -293) * (-(0)));
-            yy = 0 + (((tickAnim - 293) / -293) * (-(0)));
-            zz = 0 + (((tickAnim - 293) / -293) * (-(0)));
-        }
-        else if (tickAnim >= 298 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 298) / -298) * (-(0)));
-            yy = 0.525 + (((tickAnim - 298) / -298) * (-(0.525)));
-            zz = 0 + (((tickAnim - 298) / -298) * (-(0)));
-        }
-        else if (tickAnim >= 304 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            yy = 0 + (((tickAnim - 304) / -304) * (-(0)));
-            zz = 0 + (((tickAnim - 304) / -304) * (-(0)));
-        }
-        else if (tickAnim >= 530 && tickAnim < 0) {
-            xx = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            yy = 0 + (((tickAnim - 530) / -530) * (-(0)));
-            zz = 0 + (((tickAnim - 530) / -530) * (-(0)));
-        }
-
-
-
+        applySandTrack(leftLeg3, SAND_LEFT_LEG3_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(leftFoot, SAND_LEFT_FOOT_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(leftFoot, SAND_LEFT_FOOT_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(leftToes, SAND_LEFT_TOES_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(hipFeathers, SAND_HIP_FEATHERS_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(hipFeathers2, SAND_HIP_FEATHERS2_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(hipFeathers3, SAND_HIP_FEATHERS3_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightEye, SAND_RIGHT_EYE_SCALE, tickAnim, SandChannel.SCALE);
+        applySandTrack(rightArm, SAND_RIGHT_ARM_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightArm2, SAND_RIGHT_ARM2_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightArm2, SAND_RIGHT_ARM2_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightHand, SAND_RIGHT_HAND_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightHand, SAND_RIGHT_HAND_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightFingers, SAND_RIGHT_FINGERS_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightFingers, SAND_RIGHT_FINGERS_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightThumb, SAND_RIGHT_THUMB_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightThumbclaw, SAND_RIGHT_THUMBCLAW_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightLeg, SAND_RIGHT_LEG_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightLeg, SAND_RIGHT_LEG_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightLeg2, SAND_RIGHT_LEG2_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightLeg2, SAND_RIGHT_LEG2_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightLeg3, SAND_RIGHT_LEG3_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightLeg3, SAND_RIGHT_LEG3_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightFoot, SAND_RIGHT_FOOT_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightFoot, SAND_RIGHT_FOOT_POSITION, tickAnim, SandChannel.POSITION);
+        applySandTrack(rightToes, SAND_RIGHT_TOES_ROTATION, tickAnim, SandChannel.ROTATION);
+        applySandTrack(rightToes, SAND_RIGHT_TOES_POSITION, tickAnim, SandChannel.POSITION);
     }
 
+    private enum SandChannel { ROTATION, POSITION, SCALE }
+
+    // Each row stores time in seconds and the three Blockbench components.
+    // Keep fractional ticks so adjacent frames never collapse to the same tick.
+    private static void applySandTrack(AdvancedModelRenderer bone, float[] track, double tick, SandChannel channel) {
+        double seconds = tick / 20.0;
+        int next = 0;
+        while (next < track.length && track[next] < seconds) {
+            next += 4;
+        }
+        int prev = Math.max(0, next - 4);
+        next = Math.min(next, track.length - 4);
+        double fraction = prev == next ? 0 : (seconds - track[prev]) / (track[next] - track[prev]);
+        float x = (float) (track[prev + 1] + fraction * (track[next + 1] - track[prev + 1]));
+        float y = (float) (track[prev + 2] + fraction * (track[next + 2] - track[prev + 2]));
+        float z = (float) (track[prev + 3] + fraction * (track[next + 3] - track[prev + 3]));
+        if (channel == SandChannel.ROTATION) {
+            bone.rotateAngleX += (float) Math.toRadians(x);
+            bone.rotateAngleY += (float) Math.toRadians(y);
+            bone.rotateAngleZ += (float) Math.toRadians(z);
+        } else if (channel == SandChannel.POSITION) {
+            bone.rotationPointX += x;
+            bone.rotationPointY -= y;
+            bone.rotationPointZ += z;
+        } else {
+            bone.setScale(x, y, z);
+        }
+    }
+
+    private static final float[] SAND_LEFT_LEG3_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        0.5F, 0.0F, -0.725F, 1.15F,
+        1.0F, 0.0F, -0.975F, 0.0F,
+        2.125F, 0.0F, -3.375F, 0.65F,
+        2.1667F, 0.0F, -6.983F, 0.65F,
+        3.5F, 0.0F, -34.4907F, 1.45F,
+        4.2083F, 0.0F, -1.9F, 1.45F,
+        8.4167F, 0.0F, -1.9F, 1.45F,
+        10.1667F, 0.0F, -1.375F, 0.0F,
+        11.5417F, 0.0F, 0.0F, 0.0F,
+        11.5833F, 0.0F, 0.0F, 0.0F,
+        12.1667F, 0.0F, -1.0F, 0.0F,
+        12.9167F, 0.0F, 0.0F, 0.0F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.2917F, 0.0F, 2.325F, 0.97F,
+        15.2083F, 0.0F, 1.4F, 2.0F,
+        19.25F, 0.0F, 1.4F, 2.0F,
+        21.25F, 0.0F, 0.425F, 2.0F,
+        26.5F, 0.0F, 0.425F, 2.0F,
+        28.0F, 0.0F, 0.25F, 2.0F,
+        28.4167F, 0.0F, -1.62F, 1.76F,
+        28.8333F, 0.0F, -1.9F, 1.525F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_LEFT_FOOT_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        0.125F, 16.5F, 0.0F, 0.0F,
+        0.5F, 49.9908F, -0.428F, 0.616F,
+        1.0F, 37.7132F, -1.712F, 2.4639F,
+        2.125F, 70.7369F, -4.991F, 2.3008F,
+        4.2083F, 67.6052F, 1.0036F, -2.0746F,
+        8.4167F, 67.6052F, 1.0036F, -2.0746F,
+        8.875F, 53.1766F, 11.0704F, -5.5737F,
+        9.0F, 62.5176F, 17.1821F, -5.7459F,
+        9.125F, 65.5634F, -27.6427F, -1.7509F,
+        9.25F, 82.5F, 0.0F, 0.0F,
+        10.1667F, 91.849F, 11.2733F, -4.0787F,
+        14.0F, 91.849F, 11.2733F, -4.0787F,
+        14.4583F, 80.4752F, -34.241F, -10.9452F,
+        14.625F, 74.4995F, -1.4995F, 0.0377F,
+        14.7917F, 57.4996F, -1.0711F, 0.0269F,
+        15.2083F, 72.75F, 0.0F, 0.0F,
+        26.5F, 72.75F, 0.0F, 0.0F,
+        28.0F, 72.75F, 0.0F, 0.0F,
+        28.4167F, 88.666F, 4.226F, -1.1362F,
+        28.8333F, 39.8321F, 8.452F, -2.2723F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_LEFT_FOOT_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        0.125F, 0.0F, -0.475F, 0.0F,
+        1.0F, 0.0F, -0.095F, 0.0F,
+        2.125F, 0.0F, -0.6F, -0.425F,
+        3.5F, 0.0F, -0.2F, -0.75F,
+        4.2083F, 0.0F, 0.0F, -1.3F,
+        8.4167F, 0.0F, 0.0F, -1.3F,
+        9.0F, 0.0F, 0.0F, 0.0F,
+        9.125F, 1.125F, 0.0F, -1.87F,
+        10.1667F, 0.0F, 0.0F, 0.0F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.625F, 0.0F, 0.0F, -1.35F,
+        15.0F, 0.0F, 0.0F, -0.23F,
+        15.2083F, 0.0F, 0.0F, -0.7F,
+        26.5F, 0.0F, 0.0F, -0.7F,
+        28.0F, 0.0F, 0.0F, -0.7F,
+        29.5833F, 0.0F, 1.9F, -0.21F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_LEFT_TOES_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        0.125F, -11.5F, 0.0F, 0.0F,
+        0.375F, 0.0F, 0.0F, 0.0F,
+        0.5F, 21.75F, 0.0F, 0.0F,
+        1.0F, 0.0F, 0.0F, 0.0F,
+        2.125F, 0.0F, 0.0F, 0.0F,
+        8.8333F, 0.0F, 0.0F, 0.0F,
+        9.125F, 0.0F, 0.0F, 0.0F,
+        10.5417F, 44.25F, 0.0F, 0.0F,
+        11.9167F, 44.25F, 0.0F, 0.0F,
+        11.9583F, 44.25F, 0.0F, 0.0F,
+        13.2917F, 44.25F, 0.0F, 0.0F,
+        14.4583F, 0.0F, 0.0F, 13.0F,
+        14.7917F, 0.0F, 0.0F, 0.0F,
+        15.2083F, 0.0F, 0.0F, 0.0F,
+        26.5F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_HIP_FEATHERS_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        4.2083F, -7.75F, 0.0F, 0.0F,
+        28.0F, -7.75F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_HIP_FEATHERS2_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        4.2083F, -9.25F, 0.0F, 0.0F,
+        28.0F, -9.25F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_HIP_FEATHERS3_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        4.2083F, -9.0F, 0.0F, 0.0F,
+        28.0F, -9.0F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_EYE_SCALE = {
+        4.5417F, 1.0F, 1.0F, 1.0F,
+        4.8333F, 1.0F, 0.0275F, 1.0F,
+        4.9167F, 1.0F, 0.0275F, 1.0F,
+        5.2917F, 1.0F, 1.0F, 1.0F,
+        6.5F, 1.0F, 1.0F, 1.0F,
+        6.5833F, 1.0F, 1.0F, 1.0F,
+        6.875F, 1.0F, 0.265F, 1.0F,
+        7.2083F, 1.0F, 1.0F, 1.0F,
+        15.75F, 1.0F, 1.0F, 1.0F,
+        16.0F, 1.0F, 0.0F, 1.0F,
+        16.25F, 1.0F, 1.0F, 1.0F,
+        17.25F, 1.0F, 1.0F, 1.0F,
+        21.25F, 1.0F, 1.0F, 1.0F,
+        22.0F, 1.0F, 0.215F, 1.0F,
+        22.5F, 1.0F, 1.0F, 1.0F,
+        23.6667F, 1.0F, 0.09F, 1.0F,
+        24.2917F, 1.0F, 0.09F, 1.0F,
+        24.8333F, 1.0F, 1.0F, 1.0F,
+        25.5F, 1.0F, 1.0F, 1.0F,
+        25.75F, 1.0F, 0.0F, 1.0F,
+        26.0F, 1.0F, 1.0F, 1.0F,
+    };
+
+    private static final float[] SAND_RIGHT_ARM_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        3.5F, 20.2127F, 17.6143F, -21.1622F,
+        4.2083F, 10.7712F, 29.3571F, -18.8977F,
+        8.4167F, 10.7712F, 29.3571F, -18.8977F,
+        8.875F, 11.3873F, 44.9155F, -33.6676F,
+        10.1667F, -24.0015F, 7.5632F, 19.7573F,
+        10.7917F, -39.6854F, -3.5475F, 13.3743F,
+        11.5417F, -46.8679F, 4.3963F, 31.2704F,
+        11.5833F, -46.8679F, 4.3963F, 31.2704F,
+        12.375F, -39.6854F, -3.5475F, 22.1859F,
+        13.0417F, -35.1549F, 20.3861F, 28.9421F,
+        13.2917F, -35.8621F, 20.5266F, 27.0598F,
+        14.0F, -21.7336F, 4.7947F, -13.9875F,
+        14.5F, -37.5117F, -2.3551F, -36.3398F,
+        15.2083F, -10.6818F, 6.3752F, -11.0865F,
+        19.25F, -10.6818F, 6.3752F, -11.0865F,
+        20.5833F, -122.0957F, -85.9172F, -4.5621F,
+        21.25F, -54.8694F, -6.8403F, -70.9826F,
+        22.0F, -52.519F, -11.914F, -69.6247F,
+        26.5F, -52.519F, -11.914F, -69.6247F,
+        28.0F, 10.8182F, 6.3752F, -11.0865F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_ARM2_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        3.0F, -19.0646F, -7.2717F, -13.8088F,
+        4.2083F, -5.5F, 0.0F, 0.0F,
+        8.4167F, -5.5F, 0.0F, 0.0F,
+        10.1667F, -3.8599F, 15.4469F, 12.0495F,
+        10.7917F, -0.1701F, 4.2235F, -19.3612F,
+        11.5417F, -3.8599F, 15.4469F, 12.0495F,
+        11.5833F, -3.8599F, 15.4469F, 12.0495F,
+        12.375F, 0.0F, 0.0F, 0.0F,
+        12.7917F, -2.7605F, 6.7805F, 5.0965F,
+        13.0417F, -4.1474F, 14.0785F, 10.9213F,
+        13.2917F, -4.2241F, 13.6866F, 10.6015F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.5F, 0.0F, 0.0F, 0.0F,
+        15.2083F, -47.25F, 0.0F, 0.0F,
+        19.25F, -47.25F, 0.0F, 0.0F,
+        20.0417F, 4.494F, -97.4496F, -146.7801F,
+        21.25F, 15.1544F, -3.3469F, -5.2813F,
+        26.5F, 15.1544F, -3.3469F, -5.2813F,
+        28.0F, -47.25F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_ARM2_POSITION = {
+        21.25F, 0.0F, 0.0F, 0.0F,
+        26.5F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_HAND_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        4.2083F, 0.0F, 0.0F, 0.0F,
+        8.4167F, 0.0F, 0.0F, 0.0F,
+        10.1667F, -0.2905F, 7.0938F, -20.7187F,
+        10.7917F, 0.0F, 0.0F, -12.5F,
+        11.5417F, -0.2905F, 7.0938F, -20.7187F,
+        11.5833F, -0.2905F, 7.0938F, -20.7187F,
+        12.375F, 0.0F, 0.0F, -12.5F,
+        12.9167F, -2.4301F, 6.0554F, -37.6343F,
+        14.0F, 0.0F, 0.0F, 23.75F,
+        14.5F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.0F, 37.54F,
+        15.2083F, 0.0F, 0.0F, 14.25F,
+        19.25F, 0.0F, 0.0F, 14.25F,
+        21.25F, 0.0052F, -3.7466F, -22.9092F,
+        26.5F, 0.0052F, -3.7466F, -22.9092F,
+        28.0F, 0.0F, 0.0F, 14.25F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_HAND_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        3.0F, -0.15F, 0.0F, 0.0F,
+        13.0417F, -0.15F, 0.85F, 0.0F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_FINGERS_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        3.0F, 20.25F, 0.0F, 0.0F,
+        4.2083F, 18.2388F, -7.7143F, 14.9132F,
+        8.4167F, 18.2388F, -7.7143F, 14.9132F,
+        10.1667F, 17.746F, -0.7981F, -20.831F,
+        10.4167F, 17.4953F, 3.8368F, -30.2586F,
+        10.7917F, 0.0F, 0.0F, 0.0F,
+        11.5417F, 17.746F, -0.7981F, -20.831F,
+        11.5833F, 17.746F, -0.7981F, -20.831F,
+        12.0833F, 16.5966F, -12.8432F, 37.6288F,
+        12.5F, 0.0F, 0.0F, 0.0F,
+        13.0F, 17.746F, -0.7981F, -20.831F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.4583F, 0.0F, 0.0F, 56.62F,
+        14.75F, 0.0F, 0.0F, 72.87F,
+        15.2083F, 0.0F, 0.0F, 43.25F,
+        19.25F, 0.0F, 0.0F, 29.5F,
+        19.6667F, 0.0F, 0.0F, 82.48F,
+        20.9167F, 0.0F, 0.0F, -184.8621F,
+        21.25F, 0.0F, 0.0F, -13.0F,
+        26.5F, 0.0F, 0.0F, -13.0F,
+        27.0F, 0.0F, 0.0F, -32.58F,
+        28.0F, 0.0F, 0.0F, 41.1279F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_FINGERS_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.4583F, 0.675F, 1.05F, 0.0F,
+        14.75F, 0.675F, 1.05F, 0.0F,
+        19.25F, 0.675F, 1.05F, 0.0F,
+        19.6667F, 1.5F, 0.0F, 0.0F,
+        21.25F, 0.0F, 0.0F, 0.0F,
+        26.5F, 0.0F, 0.0F, 0.0F,
+        28.0F, 0.675F, 1.05F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_THUMB_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        3.0F, 21.25F, 0.0F, 0.0F,
+        4.2083F, 22.5F, 0.0F, 0.0F,
+        8.4167F, 22.5F, 0.0F, 0.0F,
+        10.1667F, 24.3531F, 6.04F, -15.7391F,
+        10.4167F, 24.643F, 9.333F, -23.8521F,
+        10.7917F, 0.0F, 0.0F, 0.0F,
+        11.5417F, 24.3531F, 6.04F, -15.7391F,
+        11.5833F, 24.3531F, 6.04F, -15.7391F,
+        12.0833F, 12.143F, -9.333F, 23.8521F,
+        12.5F, 0.0F, 0.0F, 0.0F,
+        13.0417F, 18.1414F, 6.361F, -18.6174F,
+        13.25F, 24.3531F, 6.04F, -15.7391F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.0F, 48.44F,
+        15.2083F, 0.0F, 0.0F, 23.5F,
+        19.25F, 0.0F, 0.0F, 23.5F,
+        19.6667F, 0.0F, 0.0F, 69.54F,
+        20.9167F, 0.0F, 0.0F, -235.8529F,
+        21.25F, 0.0F, 0.0F, -13.5F,
+        26.5F, 0.0F, 0.0F, -13.5F,
+        27.0F, 0.0F, 0.0F, -42.67F,
+        27.3333F, 0.1037F, 10.5391F, -54.7736F,
+        28.0F, 0.0F, 0.0F, 23.5F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_THUMBCLAW_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        10.5417F, 0.0F, 0.0F, -25.25F,
+        11.9167F, 0.0F, 0.0F, -25.25F,
+        11.9583F, 0.0F, 0.0F, -25.25F,
+        13.0417F, 0.0F, 0.0F, -25.25F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.0F, 15.0F,
+        19.25F, 0.0F, 0.0F, 15.0F,
+        21.25F, 0.0F, 0.0F, -29.0F,
+        26.5F, 0.0F, 0.0F, -29.0F,
+        27.3333F, 0.0F, 0.0F, -25.56F,
+        28.0F, 0.0F, 0.0F, 15.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, -6.91F, 0.0F, 0.0F,
+        2.125F, 1.025F, -18.0372F, -11.23F,
+        3.5F, -52.225F, -18.0372F, -11.23F,
+        4.2083F, -59.725F, -18.0372F, -11.23F,
+        8.4167F, -59.725F, -18.0372F, -11.23F,
+        8.875F, -51.383F, -9.8203F, -19.5209F,
+        9.4583F, -15.7326F, -0.5037F, -3.9682F,
+        10.1667F, -9.9652F, 0.568F, 5.2012F,
+        10.7917F, 0.0F, 0.0F, -10.75F,
+        11.5417F, -0.9652F, 0.568F, 5.2012F,
+        11.5833F, -0.9652F, 0.568F, 5.2012F,
+        12.1667F, 0.0F, 0.0F, -10.75F,
+        12.9167F, -0.9652F, 0.568F, 5.2012F,
+        14.0F, 0.0F, 0.0F, -14.75F,
+        14.6667F, -25.8792F, -5.804F, -17.4922F,
+        15.2083F, -52.6946F, -13.2385F, -8.7984F,
+        19.25F, -52.6946F, -13.2385F, -8.7984F,
+        22.0F, -62.1383F, -26.5538F, -12.7558F,
+        26.5F, -62.1383F, -26.5538F, -12.7558F,
+        28.0F, -52.6946F, -13.2385F, -8.7984F,
+        28.8333F, -38.1759F, -10.6229F, -13.3174F,
+        29.7083F, -23.1759F, -10.6229F, -13.3174F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG2_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, 35.9559F, 0.0185F, 0.0767F,
+        1.5F, 38.85F, 0.0F, 0.0F,
+        2.125F, 24.5F, 0.0F, 0.0F,
+        3.5F, 58.0F, 0.0F, 0.0F,
+        8.4167F, 58.0F, 0.0F, 0.0F,
+        8.875F, 52.0461F, -0.6089F, 0.9919F,
+        9.4583F, 4.2973F, -2.4355F, 3.9676F,
+        10.1667F, 40.8388F, -4.871F, 7.9353F,
+        10.7917F, 27.5888F, -4.871F, 7.9353F,
+        11.5417F, 24.8388F, -4.871F, 7.9353F,
+        11.5833F, 24.8388F, -4.871F, 7.9353F,
+        12.1667F, 27.5888F, -4.871F, 7.9353F,
+        12.9167F, 17.3388F, -4.871F, 7.9353F,
+        14.0F, 34.25F, 0.0F, 0.0F,
+        14.5F, -5.25F, 0.0F, 0.0F,
+        14.875F, 31.96F, 0.0F, 0.0F,
+        15.2083F, 53.5F, 0.0F, 0.0F,
+        21.25F, 51.0F, 0.0F, 0.0F,
+        26.5F, 51.0F, 0.0F, 0.0F,
+        28.0F, 51.0F, 0.0F, 0.0F,
+        28.8333F, 26.0F, 0.0F, 0.0F,
+        29.7083F, 51.0F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG2_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        10.1667F, 0.0F, 0.0F, 0.0F,
+        11.5417F, 0.0F, 0.0F, 0.0F,
+        11.5833F, 0.0F, 0.0F, 0.0F,
+        12.9167F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.425F, -0.325F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG3_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, -21.82F, 0.0F, 0.0F,
+        1.5833F, -67.29F, 0.0F, 0.0F,
+        1.8333F, -50.09F, 0.0F, 0.0F,
+        2.125F, -67.75F, 0.0F, 0.0F,
+        2.1667F, -86.8678F, 0.0F, 0.0F,
+        4.2083F, -74.4494F, 2.3719F, 3.8793F,
+        8.4167F, -74.4494F, 2.3719F, 3.8793F,
+        8.6667F, -82.6313F, 2.3719F, 3.8793F,
+        8.875F, -84.1994F, 2.3719F, 3.8793F,
+        9.0833F, -63.2789F, 1.9056F, 17.6459F,
+        9.4583F, 4.0F, 0.0F, 0.0F,
+        10.1667F, -38.75F, 0.0F, 0.0F,
+        10.7917F, -37.0F, 0.0F, 0.0F,
+        11.5417F, -26.75F, 0.0F, 0.0F,
+        11.5833F, -26.75F, 0.0F, 0.0F,
+        12.1667F, -37.0F, 0.0F, 0.0F,
+        12.9167F, 0.0F, 0.0F, 0.0F,
+        14.0F, -49.5F, 0.0F, 0.0F,
+        14.3333F, 0.0F, 0.0F, 0.0F,
+        14.6667F, -42.1448F, 1.451F, 5.9437F,
+        14.875F, -66.0F, 0.0F, 0.0F,
+        15.2083F, -71.75F, 0.0F, 0.0F,
+        19.25F, -71.75F, 0.0F, 0.0F,
+        21.25F, -76.4606F, 3.4204F, 9.6682F,
+        26.5F, -76.4606F, 3.4204F, 9.6682F,
+        28.0F, -71.75F, 0.0F, 0.0F,
+        28.8333F, -60.25F, 0.0F, 0.0F,
+        29.7083F, -76.75F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_LEG3_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, 0.0F, 0.0F, 0.0F,
+        1.5833F, 0.0F, -1.45F, 0.0F,
+        1.8333F, 0.0F, -1.075F, 0.0F,
+        2.125F, 0.0F, -3.375F, 0.65F,
+        2.1667F, 0.0F, -6.833F, 0.65F,
+        3.5F, 0.0F, -34.4907F, 1.45F,
+        4.2083F, 0.0F, -1.9F, 1.45F,
+        8.4167F, 0.0F, -1.9F, 1.45F,
+        8.875F, -0.7F, -2.04F, 1.27F,
+        10.1667F, 0.0F, 0.0F, 0.0F,
+        11.5417F, 0.0F, 0.0F, 0.0F,
+        11.5833F, 0.0F, 0.0F, 0.0F,
+        12.9167F, 0.0F, 0.0F, 0.0F,
+        14.0F, 0.0F, -0.85F, 2.0F,
+        14.3333F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.0F, 0.0F,
+        15.0417F, 0.0F, -0.54F, 1.0F,
+        15.2083F, 0.0F, -2.775F, 2.0F,
+        19.25F, 0.0F, -2.775F, 2.0F,
+        21.25F, 0.0F, -0.575F, 2.0F,
+        26.5F, 0.0F, -0.575F, 2.0F,
+        28.0F, 0.0F, -2.775F, 2.0F,
+        28.8333F, 0.0F, -2.775F, 2.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_FOOT_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, 10.22F, 0.0F, 0.0F,
+        1.5833F, 67.4666F, 0.856F, -1.2319F,
+        1.8333F, 58.2829F, 1.3229F, -1.9039F,
+        2.125F, 70.7369F, 4.991F, -2.3008F,
+        4.2083F, 67.5972F, -2.9904F, 2.3042F,
+        8.4167F, 67.5972F, -2.9904F, 2.3042F,
+        8.6667F, 67.2563F, -1.409F, 1.451F,
+        8.875F, 73.7293F, -10.8902F, 2.8397F,
+        9.0833F, 58.515F, -19.2839F, 11.2385F,
+        9.2083F, 51.8289F, -30.0998F, 7.9822F,
+        9.4583F, 101.25F, 0.0F, 0.0F,
+        10.1667F, 73.0F, 0.0F, 0.0F,
+        10.7917F, 23.5F, 0.0F, 0.0F,
+        11.5417F, 73.0F, 0.0F, 0.0F,
+        11.5833F, 73.0F, 0.0F, 0.0F,
+        12.1667F, 23.5F, 0.0F, 0.0F,
+        12.9167F, 73.0F, 0.0F, 0.0F,
+        14.0F, -7.0F, 0.0F, 0.0F,
+        14.3333F, 77.5016F, -1.9995F, -0.0458F,
+        14.7917F, 70.1741F, -16.0586F, 1.4615F,
+        15.2083F, 72.75F, 0.0F, 0.0F,
+        26.5F, 72.75F, 0.0F, 0.0F,
+        28.8333F, 72.75F, 0.0F, 0.0F,
+        29.7083F, 104.5F, 0.0F, 0.0F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_FOOT_POSITION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, 0.0F, -0.22F, 0.0F,
+        1.5833F, 0.0F, 0.84F, -0.425F,
+        2.125F, 0.0F, -0.6F, -0.425F,
+        3.5F, 0.0F, -0.2F, -1.375F,
+        4.2083F, 0.0F, 0.0F, -1.3F,
+        8.4167F, 0.0F, 0.0F, -1.3F,
+        8.875F, 0.0F, 0.0F, -0.775F,
+        9.0833F, 0.0F, 0.0F, 0.0F,
+        9.4583F, 0.0F, 0.0F, 0.0F,
+        14.0F, 0.0F, 0.0F, 0.0F,
+        14.3333F, 0.0F, 0.0F, 0.0F,
+        14.6667F, 0.0F, 1.52F, -1.125F,
+        15.0417F, 0.0F, 1.1F, -0.695F,
+        15.2083F, 0.0F, 0.0F, -0.825F,
+        26.5F, 0.0F, 0.0F, -0.825F,
+        28.8333F, 0.0F, 0.0F, -0.825F,
+        30.25F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_TOES_ROTATION = {
+        0.0F, 0.0F, 0.0F, 0.0F,
+        1.2083F, 0.0F, 0.0F, 0.0F,
+        1.3333F, 5.75F, 0.0F, 0.0F,
+        1.5833F, 10.75F, 0.0F, 0.0F,
+        1.8333F, -9.5F, 0.0F, 0.0F,
+        2.125F, 0.0F, 0.0F, 0.0F,
+        8.4167F, 0.0F, 0.0F, 0.0F,
+        9.0833F, 0.0F, 0.0F, 0.0F,
+        9.2083F, -4.0F, 0.0F, 8.75F,
+        9.2917F, -18.2992F, 4.5512F, 23.5896F,
+        9.375F, -14.5467F, 4.8443F, 21.4788F,
+        9.5833F, 44.0F, 0.0F, 0.0F,
+        10.1667F, 38.0F, -8.5F, 0.0F,
+        10.7917F, 42.0F, 0.0F, 0.0F,
+        11.5417F, 38.0F, -8.5F, 0.0F,
+        11.5833F, 38.0F, -8.5F, 0.0F,
+        12.1667F, 42.0F, 0.0F, 0.0F,
+        12.9167F, 0.0F, -8.5F, 0.0F,
+        14.0F, -29.0F, -8.5F, 0.0F,
+        14.3333F, 0.0F, 0.0F, 0.0F,
+        14.6667F, -14.6262F, 1.1348F, 14.9492F,
+        14.875F, 0.0F, 0.0F, 4.0F,
+        15.2083F, 0.0F, 0.0F, 0.0F,
+        26.5F, 0.0F, 0.0F, 0.0F,
+    };
+
+    private static final float[] SAND_RIGHT_TOES_POSITION = {
+        1.2083F, 0.0F, 0.0F, 0.0F,
+        1.3333F, 0.0F, 0.0F, 0.0F,
+        1.5833F, 0.0F, 0.0F, 0.0F,
+        1.8333F, 0.0F, 0.0F, 0.0F,
+        2.125F, 0.0F, 0.0F, 0.0F,
+        8.4167F, 0.0F, 0.0F, 0.0F,
+        14.6667F, 0.0F, 0.0F, 0.0F,
+        14.875F, 0.0F, 0.525F, 0.0F,
+        15.2083F, 0.0F, 0.0F, 0.0F,
+        26.5F, 0.0F, 0.0F, 0.0F,
+    };
 
     public void animate(IAnimatedEntity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         EntityPrehistoricFloraBeishanlong e = (EntityPrehistoricFloraBeishanlong) entity;

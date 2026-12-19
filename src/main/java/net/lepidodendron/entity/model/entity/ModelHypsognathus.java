@@ -418,8 +418,8 @@ public class ModelHypsognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hypsognathus.offsetY = -0.3F;
-        this.Hypsognathus.offsetX = 0.0F;
+        this.Hypsognathus.offsetY = -0.31667F;
+        this.Hypsognathus.offsetX = 0.01667F;
         this.Hypsognathus.offsetZ = 2.0F;
         this.Hypsognathus.rotateAngleY = (float)Math.toRadians(120);
         this.Hypsognathus.rotateAngleX = (float)Math.toRadians(1);

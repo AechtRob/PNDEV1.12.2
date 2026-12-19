@@ -266,8 +266,8 @@ public class ModelAscendonanus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.AscendonanusBase.offsetY = -0.15F;
-        this.AscendonanusBase.offsetX = 0.05F;
+        this.AscendonanusBase.offsetY = -0.16667F;
+        this.AscendonanusBase.offsetX = 0.06111F;
         this.AscendonanusBase.rotateAngleY = (float)Math.toRadians(105);
         this.AscendonanusBase.rotateAngleX = (float)Math.toRadians(2);
         this.AscendonanusBase.rotateAngleZ = (float)Math.toRadians(15);

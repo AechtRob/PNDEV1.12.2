@@ -348,7 +348,7 @@ public class ModelDiplomoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.2F;
+        this.base.offsetY = -1.42656F;
         this.base.offsetX = 0.6F;
         this.base.rotateAngleY = (float)Math.toRadians(270);
         this.base.rotateAngleX = (float)Math.toRadians(-25);
@@ -379,7 +379,7 @@ public class ModelDiplomoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraDiplomoceras ee = (EntityPrehistoricFloraDiplomoceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -560,7 +560,7 @@ public class ModelDiplomoceras extends ModelBasePalaeopedia {
         EntityPrehistoricFloraDiplomoceras ee = (EntityPrehistoricFloraDiplomoceras) e;
 
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -1f;
         }

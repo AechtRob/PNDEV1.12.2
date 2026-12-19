@@ -38,7 +38,7 @@ public class ItemTupandactylus_imperatorRaw extends ElementsLepidodendronMod.Mod
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_tupandactylus_imperator", ItemTupandactylus_imperatorRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemTupandactylus_imperatorRaw.block);
-		OreDictionary.registerOre("pnfurnaceMeat", ItemTupandactylus_imperatorRaw.block);
+		OreDictionary.registerOre("pnfurnacePterosaur", ItemTupandactylus_imperatorRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemTupandactylus_imperatorRaw.block);
 	}
 

@@ -316,8 +316,8 @@ public class ModelCratopipa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.8F;
-        this.Hips.offsetX = 0.2F;
+        this.Hips.offsetY = -1.9F;
+        this.Hips.offsetX = 0.2875F;
         this.Hips.rotateAngleY = (float)Math.toRadians(200);
         this.Hips.rotateAngleX = (float)Math.toRadians(48);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-8);

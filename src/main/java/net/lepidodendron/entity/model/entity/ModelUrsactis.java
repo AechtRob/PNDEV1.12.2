@@ -1070,8 +1070,8 @@ public class ModelUrsactis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -3.0F;
-        this.head.offsetX = 0.6F;
+        this.head.offsetY = -2.9177F;
+        this.head.offsetX = 0.95665F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(120);
         this.head.rotateAngleX = (float)Math.toRadians(0);
@@ -1108,6 +1108,7 @@ public class ModelUrsactis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.17F;
@@ -1119,11 +1120,11 @@ public class ModelUrsactis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] legsL = {this.headLegLeft, this.bottomLegleft, this.bottomLegleft2, this.bottomLegleft3, this.bottomLegleft4, this.bottomLegleft5, this.bottomLegleft6, this.bottomLegleft7, this.bottomLegleft8, this.bottomLegleft9, this.bottomLegleft10};
         AdvancedModelRenderer[] legsR = {this.headLegRight, this.bottomLegright, this.bottomLegright2, this.bottomLegright3, this.bottomLegright4, this.bottomLegright5, this.bottomLegright6, this.bottomLegright7, this.bottomLegright8, this.bottomLegright9, this.bottomLegright10};
         float speed = 0.17F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.2F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if(e.isInWater()) {
+            if(!beached) {
 
                 this.chainWave(fishTail, speed, 0.01F, -3, f2, 1);
                 this.chainSwing(fishTail, speed, 0.05F, -6, f2, 5F);

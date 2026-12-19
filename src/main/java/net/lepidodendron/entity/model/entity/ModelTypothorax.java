@@ -524,8 +524,8 @@ public class ModelTypothorax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Typothorax.offsetY = 0.16F;
-        this.Typothorax.offsetX = -0.03F;
+        this.Typothorax.offsetY = -0.14208F;
+        this.Typothorax.offsetX = 0.02729F;
         this.Typothorax.rotateAngleY = (float)Math.toRadians(150);
         this.Typothorax.rotateAngleX = (float)Math.toRadians(2);
         this.Typothorax.rotateAngleZ = (float)Math.toRadians(0);

@@ -282,8 +282,8 @@ public class ModelScapanorhynchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.4F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -0.31563F;
+        this.body.offsetX = 0.21688F;
         this.body.rotateAngleY = (float)Math.toRadians(240);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
@@ -582,7 +582,7 @@ public class ModelScapanorhynchus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraScapanorhynchus ee = (EntityPrehistoricFloraScapanorhynchus) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             //this.body.rotateAngleZ = (float) Math.toRadians(90);
             //this.body.offsetY = -0.2F;
            // this.bob(body, 0.5f, 2.5F, false, f2, 1);

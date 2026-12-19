@@ -16,6 +16,7 @@
             "name": "I. tenuirostris",
             "entity": "lepidodendron:prehistoric_flora_ichthyotringa",
             "rotate": false,
+            "scale": 1.131579,
             "default_rotation": 0
        	},
 		{

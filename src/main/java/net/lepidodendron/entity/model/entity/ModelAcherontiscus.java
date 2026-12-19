@@ -189,8 +189,8 @@ public class ModelAcherontiscus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -2.0F;
-        this.Root.offsetX = -0.35F;
+        this.Root.offsetY = -2.60855F;
+        this.Root.offsetX = -0.54737F;
         this.Root.offsetZ = 1.25F;
         this.Root.rotateAngleY = (float)Math.toRadians(200);
         this.Root.rotateAngleX = (float)Math.toRadians(16);

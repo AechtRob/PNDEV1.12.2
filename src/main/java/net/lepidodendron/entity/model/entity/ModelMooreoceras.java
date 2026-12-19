@@ -224,8 +224,8 @@ public class ModelMooreoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.175F;
+        this.body.offsetX = 0.08438F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -272,6 +272,7 @@ public class ModelMooreoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -291,7 +292,7 @@ public class ModelMooreoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle10 = {this.arm10, this.armb10};
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -325,7 +326,7 @@ public class ModelMooreoceras extends ModelBasePalaeopedia {
         this.chainWave(tentacle6, speed, -0.25F, -2, f2, 1F);
         this.chainSwing(tentacle6, speed, 0.1F, -1.5, f2, 1F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bob(body, bobSpeed, 0.8F, false, f2, 2);
             this.body.offsetZ = this.moveBoxExtended(speed, 0.125F, false, 3, f2, 1);

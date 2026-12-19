@@ -1733,8 +1733,8 @@ public class ModelOdaraia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.05F;
-        this.body.offsetX = 0.15F;
+        this.body.offsetY = -0.05938F;
+        this.body.offsetX = 0.19687F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -1772,6 +1772,7 @@ public class ModelOdaraia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = 1.2F;
@@ -1779,7 +1780,7 @@ public class ModelOdaraia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.body3};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -1858,7 +1859,7 @@ public class ModelOdaraia extends ModelBasePalaeopedia {
                 this.chainWave(Tail, 0.15F, 0.11F, -1.5, f2, 0.8F);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.offsetY = 1.25F;
                 this.bob(body, -speed * 1.5F, 3F, false, f2, 1);
             } else {

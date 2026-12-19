@@ -16,6 +16,7 @@
             "name": "J. lindstroemi",
             "entity": "lepidodendron:prehistoric_flora_joinvillichthys",
             "rotate": false,
+            "scale": 1.5,
             "default_rotation": 0
        	},
 		{

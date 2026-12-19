@@ -16,6 +16,7 @@
 			"name": "C. cornutus",
 			"entity": "lepidodendron:prehistoric_flora_congopycnodus",
 			"rotate": false,
+			"scale": 1.051948,
 			"default_rotation": 0
 		},
 		{

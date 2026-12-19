@@ -386,17 +386,16 @@ public class ModelEocarcinus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.2F;
-        this.body.offsetX = -0.6F;
+        this.body.offsetY = -2.331456F;
+        this.body.offsetX = -0.460851F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(1);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-18);
         this.body.scaleChildren = true;
-        float scaler = 3.8F;
+        float scaler = 3.30562F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(clawR, -0.2F, -0.3F, 0.0F);
         this.setRotateAngle(clawR2, 0.0F, -0.3F, 0.0F);
         this.setRotateAngle(clawR3, 0.0F, -0.3F, 0.0F);
@@ -424,7 +423,7 @@ public class ModelEocarcinus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraEocarcinus ee = (EntityPrehistoricFloraEocarcinus) entitylivingbaseIn;
 
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }
@@ -833,7 +832,7 @@ public class ModelEocarcinus extends ModelBasePalaeopedia {
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         EntityPrehistoricFloraEocarcinus ee = (EntityPrehistoricFloraEocarcinus) e;
-        if (ee.isInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 //Do the BB animation
             }

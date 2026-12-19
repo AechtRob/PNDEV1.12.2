@@ -265,8 +265,8 @@ public class ModelCassinoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.shell.offsetY = -0.05F;
-        this.shell.offsetX = -0.2F;
+        this.shell.offsetY = -0.07812F;
+        this.shell.offsetX = -0.15313F;
         this.shell.offsetZ = 2.0F;
         this.shell.rotateAngleY = (float)Math.toRadians(120);
         this.shell.rotateAngleX = (float)Math.toRadians(1);
@@ -293,6 +293,7 @@ public class ModelCassinoceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -311,7 +312,7 @@ public class ModelCassinoceras extends ModelBasePalaeopedia {
         AdvancedModelRendererExtended[] tentacle11 = {this.tentacle11, this.outertentacle11};
 
         float speed = 0.15F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -337,7 +338,7 @@ public class ModelCassinoceras extends ModelBasePalaeopedia {
         //Right upper top:
         this.chainSwing(tentacle11, speed, 0.3F, -2, f2, 0.5F);
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.bob(shell, speed, 3.0F, false, f2, 2);
             this.flap(shell, speed*0.5F, 0.06F, false, 0, 0, f2, 2);
             this.walk(shell, speed*0.5F, 0.06F, false, 0, 0, f2, 2);

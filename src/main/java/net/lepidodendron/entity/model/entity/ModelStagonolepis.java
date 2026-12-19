@@ -374,8 +374,8 @@ public class ModelStagonolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Stagonolepis.offsetY = -0.2F;
-        this.Stagonolepis.offsetX = 0.15F;
+        this.Stagonolepis.offsetY = -0.21905F;
+        this.Stagonolepis.offsetX = 0.16905F;
         this.Stagonolepis.offsetZ = 2.0F;
         this.Stagonolepis.rotateAngleY = (float)Math.toRadians(120);
         this.Stagonolepis.rotateAngleX = (float)Math.toRadians(0);

@@ -328,8 +328,8 @@ public class ModelWingertshellicus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.6F;
-        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = -0.69375F;
+        this.Body.offsetX = 0.00446F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(0);
@@ -365,6 +365,7 @@ public class ModelWingertshellicus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Body.offsetY = 1.17F;
@@ -378,7 +379,7 @@ public class ModelWingertshellicus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] handL = {this.HeadlegL, this.HeadlegL2, this.HeadlegL3, this.HeadlegL4, this.HeadlegL5, this.HeadlegL6};
         AdvancedModelRenderer[] handR = {this.HeadlegR, this.HeadlegR2, this.HeadlegR3, this.HeadlegR4, this.HeadlegR5, this.HeadlegR6};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -393,7 +394,7 @@ public class ModelWingertshellicus extends ModelBasePalaeopedia {
             this.walk(AntennaL, speed, 0.5F, false, 0, -0.5F, f2, 0.3F);
             this.walk(AntennaR, speed, 0.5F, false, 0, -0.5F, f2, 0.3F);
             this.swing(Body, speed, 0.4F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Body.rotateAngleZ = (float) Math.toRadians(90);
                 this.Body.offsetY = 1.07F;
                 this.bob(Body, -speed, 5F, false, f2, 1);

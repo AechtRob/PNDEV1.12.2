@@ -16,6 +16,7 @@
             "name": "S. miripedes",
             "entity": "lepidodendron:prehistoric_flora_silvanerpeton",
             "rotate": false,
+            "scale": 1.306452,
             "default_rotation": 0
        	},
 		{

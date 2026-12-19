@@ -16,6 +16,7 @@
             "name": "I. orientalis",
             "entity": "lepidodendron:prehistoric_flora_ikechaoamia",
             "rotate": false,
+            "scale": 1.162162,
             "default_rotation": 0
        	},
 		{

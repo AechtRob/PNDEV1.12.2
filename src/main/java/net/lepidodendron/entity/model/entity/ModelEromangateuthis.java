@@ -351,8 +351,8 @@ public class ModelEromangateuthis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.7F;
-        this.base.offsetX = 0.3F;
+        this.base.offsetY = -1.20331F;
+        this.base.offsetX = 0.18732F;
         this.base.rotateAngleY = (float)Math.toRadians(140);
         this.base.rotateAngleX = (float)Math.toRadians(40);
         this.base.rotateAngleZ = (float)Math.toRadians(-10);
@@ -394,7 +394,7 @@ public class ModelEromangateuthis extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraEromangateuthis ee = (EntityPrehistoricFloraEromangateuthis) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     if (ee.getIsSneaking()) {

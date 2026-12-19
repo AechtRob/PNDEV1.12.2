@@ -208,17 +208,16 @@ public class ModelHoplitaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.0F;
-        this.Root.offsetX = 0.6F;
+        this.Root.offsetY = -1.21384F;
+        this.Root.offsetX = 0.783991F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float)Math.toRadians(120);
-        this.Root.rotateAngleX = (float)Math.toRadians(1);
-        this.Root.rotateAngleZ = (float)Math.toRadians(0);
+        this.Root.rotateAngleY = (float) Math.toRadians(180);
+        this.Root.rotateAngleX = (float) Math.toRadians(61);
+        this.Root.rotateAngleZ = (float) Math.toRadians(-52);
         this.Root.scaleChildren = true;
-        float scaler = 2.2F;
+        float scaler = 2.144597F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Root, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Head, 0.0F, 0.05F, 0.0F);
         this.setRotateAngle(Body, 0.0F, 0.05F, 0.0F);
         this.setRotateAngle(Tail, 0.0F, 0.05F, 0.0F);
@@ -268,7 +267,7 @@ public class ModelHoplitaspis extends ModelBasePalaeopedia {
             }
 
 
-            if (!e.isInWater()) {//on land
+            if (isBeached(e)) {//on land
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.Root.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -283,7 +282,7 @@ public class ModelHoplitaspis extends ModelBasePalaeopedia {
         EntityPrehistoricFloraHoplitaspis ee = (EntityPrehistoricFloraHoplitaspis) entitylivingbaseIn;
         //Swimming pose:
 
-        if ((ee.isReallyInWater())) {
+        if ((!isBeached(ee))) {
             //Walk pose:
             if(ee.isAtBottom()) {
                 if(ee.getIsMoving()) {

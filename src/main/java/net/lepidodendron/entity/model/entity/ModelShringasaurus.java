@@ -350,8 +350,8 @@ public class ModelShringasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Shringasaurus.offsetY = 0.2F;
-        this.Shringasaurus.offsetX = 0.3F;
+        this.Shringasaurus.offsetY = 0.13618F;
+        this.Shringasaurus.offsetX = 0.30532F;
         this.Shringasaurus.offsetZ = 2.0F;
         this.Shringasaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Shringasaurus.rotateAngleX = (float)Math.toRadians(0);

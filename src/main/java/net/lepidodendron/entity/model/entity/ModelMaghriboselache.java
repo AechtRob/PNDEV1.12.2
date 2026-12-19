@@ -388,8 +388,8 @@ public class ModelMaghriboselache extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.08F;
-        this.body.offsetX = 0.408F;
+        this.body.offsetY = -0.26359F;
+        this.body.offsetX = 0.30644F;
         this.body.rotateAngleY = (float)Math.toRadians(260);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -418,7 +418,7 @@ public class ModelMaghriboselache extends ModelBasePalaeopedia {
         super.setLivingAnimations(entitylivingbodyIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
         EntityPrehistoricFloraMaghriboselache ee = (EntityPrehistoricFloraMaghriboselache) entitylivingbodyIn;
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsFast()) { //Running
                 animRunning(entitylivingbodyIn, limbSwing, limbSwingAmount, partialTickTime);
             } else {
@@ -602,7 +602,7 @@ public class ModelMaghriboselache extends ModelBasePalaeopedia {
         EntityPrehistoricFloraMaghriboselache ee = (EntityPrehistoricFloraMaghriboselache) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = -.0F;
             this.bob(body, -0.3f, 0F, false, f2, 1);

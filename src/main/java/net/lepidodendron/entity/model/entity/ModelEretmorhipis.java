@@ -192,7 +192,7 @@ public class ModelEretmorhipis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Eretmorhipis.offsetY = -0.1F;
+        this.Eretmorhipis.offsetY = -0.08125F;
         this.Eretmorhipis.offsetX = 0.375F;
         this.Eretmorhipis.offsetZ = 2.0F;
         this.Eretmorhipis.rotateAngleY = (float)Math.toRadians(120);
@@ -289,7 +289,7 @@ public class ModelEretmorhipis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] BL = {this.LLeg, this.LLeg2};
         AdvancedModelRenderer[] BR = {this.RLeg, this.RLeg2};
 
-        if (!Eretmorhipis.isReallyInWater()) {//on land
+        if (isBeached(Eretmorhipis)) {//on land
 
             this.setRotateAngle(LArm, -(float) Math.toRadians(-3.4736), -(float) Math.toRadians(-8.9173), -(float) Math.toRadians(-10.0869));
             this.setRotateAngle(RArm, (float) Math.toRadians(-3.4736), (float) Math.toRadians(-8.9173), (float) Math.toRadians(-10.0869));

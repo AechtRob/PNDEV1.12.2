@@ -191,17 +191,16 @@ public class ModelGantarostrataspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Gantarostrataspis.offsetY = -2.2F;
-        this.Gantarostrataspis.offsetX = 0.4F;
+        this.Gantarostrataspis.offsetY = -2.024254F;
+        this.Gantarostrataspis.offsetX = 0.404809F;
         this.Gantarostrataspis.offsetZ = 2.0F;
-        this.Gantarostrataspis.rotateAngleY = (float)Math.toRadians(120);
-        this.Gantarostrataspis.rotateAngleX = (float)Math.toRadians(1);
-        this.Gantarostrataspis.rotateAngleZ = (float)Math.toRadians(0);
+        this.Gantarostrataspis.rotateAngleY = (float) Math.toRadians(180);
+        this.Gantarostrataspis.rotateAngleX = (float) Math.toRadians(61);
+        this.Gantarostrataspis.rotateAngleZ = (float) Math.toRadians(-52);
         this.Gantarostrataspis.scaleChildren = true;
-        float scaler = 2.2F;
+        float scaler = 2.169478F;
         this.Gantarostrataspis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Gantarostrataspis, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Tail1, -0.2F, 0.3F, 0.0F);
         this.setRotateAngle(Tail2, 0.1F, -0.2F, 0.0F);
         this.setRotateAngle(Tail3, 0.2F, -0.3F, 0.0F);
@@ -222,6 +221,7 @@ public class ModelGantarostrataspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Gantarostrataspis.offsetY = 1.15F;
@@ -229,14 +229,14 @@ public class ModelGantarostrataspis extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Tail1, this.Tail2, this.Tail3, this.Tailfin};
         float speed = 0.6F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
             this.chainWave(fishTail, speed * 0.5F, 0.08F, -3, f2, 1);
             this.chainSwing(fishTail, speed, 0.4F, -3, f2, 0.8F);
             this.swing(Gantarostrataspis, speed, 0.3F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Gantarostrataspis.offsetY = 0.05F;
                 this.bob(Gantarostrataspis, -speed, 5F, false, f2, 1);
             }

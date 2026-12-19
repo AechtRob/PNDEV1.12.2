@@ -38,7 +38,7 @@ public class ItemSharovipteryxRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_sharovipteryx", ItemSharovipteryxRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemSharovipteryxRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemSharovipteryxRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemSharovipteryxRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemSharovipteryxRaw.block);
 	}
 

@@ -16,6 +16,7 @@
             "name": "P. metternichi",
             "entity": "lepidodendron:prehistoric_flora_pinacoceras",
             "rotate": false,
+            "scale": 1.35,
             "default_rotation": 0
        	},
 		{

@@ -441,7 +441,7 @@ public class ModelPalaeopalaemon extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.Body.offsetY = -1.78817F;
-        this.Body.offsetX = 0.23943F;
+        this.Body.offsetX = 0.50193F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
@@ -510,7 +510,7 @@ public class ModelPalaeopalaemon extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
 
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -526,7 +526,7 @@ public class ModelPalaeopalaemon extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPalaeopalaemon ee = (EntityPrehistoricFloraPalaeopalaemon) entitylivingbaseIn;
         //Swimming pose:
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 //Walk pose:
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);

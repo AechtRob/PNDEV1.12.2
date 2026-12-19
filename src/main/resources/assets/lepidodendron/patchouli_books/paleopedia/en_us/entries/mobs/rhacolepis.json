@@ -16,6 +16,7 @@
             "name": "R. buccalis",
             "entity": "lepidodendron:prehistoric_flora_rhacolepis",
             "rotate": false,
+            "scale": 1.116883,
             "default_rotation": 0
        	},
 		{

@@ -403,6 +403,7 @@ public class ModelAiniktozoon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bones.offsetY = 1.0F;
@@ -412,7 +413,7 @@ public class ModelAiniktozoon extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finsR = {this.legR, this.legR2, this.legR3};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -449,7 +450,7 @@ public class ModelAiniktozoon extends ModelBasePalaeopedia {
             this.flap(finL, 0.5F, -0.6F, false, 5.0F, -0.5F, f2, 0.7F);
             this.flap(finR, 0.5F, 0.6F, false, 5.0F, 0.5F, f2, 0.7F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bob(bones, -speed * 1.5F, 3F, false, f2, 1);
             }
             else {

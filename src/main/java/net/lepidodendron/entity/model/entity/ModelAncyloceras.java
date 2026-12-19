@@ -347,8 +347,8 @@ public class ModelAncyloceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.4F;
-        this.root.offsetX = 1.2F;
+        this.root.offsetY = -1.8625F;
+        this.root.offsetX = 1.025F;
         this.root.rotateAngleY = (float)Math.toRadians(310);
         this.root.rotateAngleX = (float)Math.toRadians(-18);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
@@ -379,7 +379,7 @@ public class ModelAncyloceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraAncyloceras ee = (EntityPrehistoricFloraAncyloceras) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {
@@ -568,7 +568,7 @@ public class ModelAncyloceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAncyloceras ee = (EntityPrehistoricFloraAncyloceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.root.rotateAngleZ = (float) Math.toRadians(90);
             this.root.offsetX = -0.9f;
         }

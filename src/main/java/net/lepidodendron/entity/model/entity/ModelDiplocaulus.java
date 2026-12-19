@@ -312,8 +312,8 @@ public class ModelDiplocaulus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.0F;
-        this.body.offsetX = 0.5F;
+        this.body.offsetY = -1.22727F;
+        this.body.offsetX = 0.41883F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);

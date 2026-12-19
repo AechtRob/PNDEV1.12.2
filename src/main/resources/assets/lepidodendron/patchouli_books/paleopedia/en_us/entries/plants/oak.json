@@ -6,11 +6,18 @@
   "turnin": "lepidodendron:pf_adv_book_oak",
   "pages": [
     {
+      "trigger": "lepidodendron:pf_adv_book_oak",
+      "title": "Oak",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Late Cretaceous (?) - ] Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
       "type": "multiblock",
       "name": "Oak",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
+          ["     ", "     ", "     ", "     ", "     "],
           [
             "     ",
             "  A  ",
@@ -74,6 +81,11 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
+          ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],
+          ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],
+          ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],
+          ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],
+          ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],
           [
             "                          ",
             "                          ",
@@ -1127,12 +1139,6 @@
           "D": "minecraft:log[axis=y,variant=oak]"
         }
       }
-    },
-    {
-      "trigger": "lepidodendron:pf_adv_book_oak",
-      "title": "Oak",
-      "type": "quest",
-      "text": "$(l)Temporal Range:$() [Late Cretaceous (?) - ] Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "advancement": "lepidodendron:pf_adv_book_oak",

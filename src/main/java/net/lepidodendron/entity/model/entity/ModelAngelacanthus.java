@@ -264,8 +264,8 @@ public class ModelAngelacanthus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = -0.2F;
+        this.main.offsetY = -0.13304F;
+        this.main.offsetX = -0.32277F;
         this.main.offsetZ = 4.0F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(40);
@@ -310,6 +310,7 @@ public class ModelAngelacanthus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Gills.rotateAngleY = f3 / (180F / (float) Math.PI);
@@ -318,7 +319,7 @@ public class ModelAngelacanthus extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
 
         }
@@ -331,7 +332,7 @@ public class ModelAngelacanthus extends ModelBasePalaeopedia {
             this.swing(frontleftfin, (float) (speed * 0.75), 0.1F, true, 0, 0, f2, 1);
             this.flap(frontrightfin, (float) (speed * 0.75), 0.18F, true, -3, 0, f2, 1);
             this.swing(frontrightfin, (float) (speed * 0.75), 0.1F, true, -3, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
                 this.main.offsetY = -0.2F;
                 this.bob(main, speed, 0.1F, false, f2, 1);

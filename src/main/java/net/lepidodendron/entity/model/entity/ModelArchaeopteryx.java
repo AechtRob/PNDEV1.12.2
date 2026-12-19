@@ -613,8 +613,8 @@ public class ModelArchaeopteryx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Archaeopteryx.offsetY = -2.30F;
-        this.Archaeopteryx.offsetX = -0.05F;
+        this.Archaeopteryx.offsetY = -2.14797F;
+        this.Archaeopteryx.offsetX = -0.01622F;
         this.Archaeopteryx.rotateAngleY = (float)Math.toRadians(210);
         this.Archaeopteryx.rotateAngleX = (float)Math.toRadians(8);
         this.Archaeopteryx.rotateAngleZ = (float)Math.toRadians(-8);

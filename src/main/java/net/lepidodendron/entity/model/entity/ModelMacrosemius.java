@@ -277,8 +277,8 @@ public class ModelMacrosemius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Macrosemius.offsetY = -0.4F;
-        this.Macrosemius.offsetX = -0.2F;
+        this.Macrosemius.offsetY = -0.35833F;
+        this.Macrosemius.offsetX = -0.2625F;
         this.Macrosemius.offsetZ = 2.0F;
         this.Macrosemius.rotateAngleY = (float)Math.toRadians(120);
         this.Macrosemius.rotateAngleX = (float)Math.toRadians(1);
@@ -328,6 +328,7 @@ public class ModelMacrosemius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Macrosemius.offsetX = -0.5F;
@@ -336,7 +337,7 @@ public class ModelMacrosemius extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.Body3, this.Body4, this.Body5};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -354,7 +355,7 @@ public class ModelMacrosemius extends ModelBasePalaeopedia {
 
 
             this.swing(Macrosemius, speed*0.75F, 0.2F, true, 0, 0, f2, 1);
-             if (!e.isInWater()) {
+             if (beached) {
                 this.Macrosemius.rotateAngleZ = (float) Math.toRadians(90);
                 this.Macrosemius.offsetY = -0.3F;
                 this.bob(Macrosemius, speed*1.75F, 5F, false, f2, 1);

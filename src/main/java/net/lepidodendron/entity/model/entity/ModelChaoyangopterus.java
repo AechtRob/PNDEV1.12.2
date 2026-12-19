@@ -535,8 +535,8 @@ public class ModelChaoyangopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.8F;
-        this.main.offsetX = -0.4F;
+        this.main.offsetY = -0.96026F;
+        this.main.offsetX = -0.56827F;
         this.main.rotateAngleY = (float)Math.toRadians(125);
         this.main.rotateAngleX = (float)Math.toRadians(-20);
         this.main.rotateAngleZ = (float)Math.toRadians(0);

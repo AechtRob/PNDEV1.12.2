@@ -389,8 +389,8 @@ public class ModelAlbalophosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.5F;
-        this.body.offsetX = -0.1F;
+        this.body.offsetY = -0.60742F;
+        this.body.offsetX = 0.07578F;
         this.body.rotateAngleY = (float)Math.toRadians(225);
         this.body.rotateAngleX = (float)Math.toRadians(14);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);

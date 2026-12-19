@@ -634,8 +634,8 @@ public class ModelNeovenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.5F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetY = -0.43438F;
+        this.hips.offsetX = 0.42969F;
         this.hips.offsetZ = 1.2F;
         this.hips.rotateAngleY = (float)Math.toRadians(220);
         this.hips.rotateAngleX = (float)Math.toRadians(12);

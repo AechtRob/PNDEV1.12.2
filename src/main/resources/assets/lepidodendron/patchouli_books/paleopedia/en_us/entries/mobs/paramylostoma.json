@@ -16,6 +16,7 @@
             "name": "P. arcualis",
             "entity": "lepidodendron:prehistoric_flora_paramylostoma",
             "rotate": false,
+            "scale": 1.338843,
             "default_rotation": 0
        	},
 		{

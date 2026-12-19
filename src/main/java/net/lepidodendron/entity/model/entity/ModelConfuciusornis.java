@@ -757,8 +757,8 @@ public class ModelConfuciusornis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.confuciusornis.offsetY = -2.30F;
-        this.confuciusornis.offsetX = 1.55F;
+        this.confuciusornis.offsetY = -1.90937F;
+        this.confuciusornis.offsetX = 1.56563F;
         this.confuciusornis.offsetZ = 2.05F;
         this.confuciusornis.rotateAngleY = (float)Math.toRadians(230);
         this.confuciusornis.rotateAngleX = (float)Math.toRadians(9);

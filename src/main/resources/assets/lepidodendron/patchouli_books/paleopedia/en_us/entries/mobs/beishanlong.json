@@ -16,6 +16,8 @@
             "name": "B. grandis",
             "entity": "lepidodendron:prehistoric_flora_beishanlong",
             "rotate": false,
+            "scale": 3.0,
+            "offset": -1.0,
             "default_rotation": 0
        	},
 		{

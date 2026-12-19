@@ -394,8 +394,8 @@ public class ModelProterochampsa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Base.offsetY = -0.20F;
-        this.Base.offsetX = 0.075F;
+        this.Base.offsetY = -0.67554F;
+        this.Base.offsetX = -0.06087F;
         this.Base.offsetZ = 2.0F;
         this.Base.rotateAngleY = (float)Math.toRadians(212);
         this.Base.rotateAngleX = (float)Math.toRadians(7);

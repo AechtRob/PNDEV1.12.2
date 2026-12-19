@@ -404,8 +404,8 @@ public class ModelVancleavea extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.4F;
-        this.body.offsetX = 0.775F;
+        this.body.offsetY = -0.42232F;
+        this.body.offsetX = 0.75268F;
         this.body.offsetZ = 4.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

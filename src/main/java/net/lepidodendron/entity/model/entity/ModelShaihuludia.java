@@ -1200,8 +1200,8 @@ public class ModelShaihuludia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.2F;
-        this.root.offsetX = -0.2F;
+        this.root.offsetY = -1.5858F;
+        this.root.offsetX = -0.36975F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(0);
@@ -1236,6 +1236,7 @@ public class ModelShaihuludia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Crotalocephalus.offsetY = 1.0F;
@@ -1248,7 +1249,7 @@ public class ModelShaihuludia extends ModelBasePalaeopedia {
         float tailHdegree = 0.3F;
         float tailSwing = 0.3F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -1269,7 +1270,7 @@ public class ModelShaihuludia extends ModelBasePalaeopedia {
 
 
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
-            if(e.isInWater()) {
+            if(!beached) {
                 this.chainWave(fishTail, speed, tailVdegree * 0.3f, -3, f2, 1);
                 this.chainSwing(fishTail, speed, tailHdegree, -2.5, f2, 1);
                 this.chainSwing(upperbody, speed, tailHdegree, -2.5, f2, 1);

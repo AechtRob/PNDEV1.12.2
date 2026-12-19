@@ -264,6 +264,7 @@ public class ModelSaurichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         if (e instanceof EntityPrehistoricFloraSaurichthysMarine) {
@@ -275,7 +276,7 @@ public class ModelSaurichthys extends ModelBasePalaeopedia {
 
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5, this.body6, this.body7, this.body8};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -290,7 +291,7 @@ public class ModelSaurichthys extends ModelBasePalaeopedia {
             this.flap(pelvicfinL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.flap(pelvicfinR, (float) (speed * 0.75), -0.2F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 if (e instanceof EntityPrehistoricFloraSaurichthysMarine) {
                     this.body.offsetY = 1.2F;

@@ -273,7 +273,7 @@ public class ModelDyoplax extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.main.offsetY = -0.9F;
-        this.main.offsetX = 0.35F;
+        this.main.offsetX = 0.16527F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(1);

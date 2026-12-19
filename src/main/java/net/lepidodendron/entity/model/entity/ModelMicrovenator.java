@@ -705,8 +705,8 @@ public class ModelMicrovenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.microvenator.offsetY = 0.4F;
-        this.microvenator.offsetX = 0.26F;
+        this.microvenator.offsetY = 0.24906F;
+        this.microvenator.offsetX = 0.28625F;
         this.microvenator.offsetZ = 2.0F;
         this.microvenator.rotateAngleY = (float)Math.toRadians(130);
         this.microvenator.rotateAngleX = (float)Math.toRadians(0);

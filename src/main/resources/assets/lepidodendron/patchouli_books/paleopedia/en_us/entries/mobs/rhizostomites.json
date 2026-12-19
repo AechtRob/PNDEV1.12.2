@@ -16,6 +16,7 @@
 			"name": "R. admirandus",
 			"entity": "lepidodendron:prehistoric_flora_rhizostomites",
 			"rotate": false,
+			"scale": 1.2,
 			"default_rotation": 0
 		},
 		{

@@ -401,8 +401,8 @@ public class ModelProburnetia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.proburnetia.offsetY = -0.6F;
-        this.proburnetia.offsetX = 0.6F;
+        this.proburnetia.offsetY = -0.68814F;
+        this.proburnetia.offsetX = 0.62404F;
         this.proburnetia.offsetZ = 2.0F;
         this.proburnetia.rotateAngleY = (float)Math.toRadians(120);
         this.proburnetia.rotateAngleX = (float)Math.toRadians(0);

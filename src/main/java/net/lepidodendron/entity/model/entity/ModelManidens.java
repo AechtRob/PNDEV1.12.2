@@ -740,8 +740,8 @@ public class ModelManidens extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Manidens.offsetY = -1.0F;
-        this.Manidens.offsetX = 0.1F;
+        this.Manidens.offsetY = -2.71875F;
+        this.Manidens.offsetX = 0.33437F;
         this.Manidens.offsetZ = 2.0F;
         this.Manidens.rotateAngleY = (float)Math.toRadians(225);
         this.Manidens.rotateAngleX = (float)Math.toRadians(14);

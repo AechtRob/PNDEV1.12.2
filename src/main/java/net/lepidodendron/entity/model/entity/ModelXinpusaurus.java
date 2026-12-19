@@ -391,8 +391,8 @@ public class ModelXinpusaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Xinpusaurus.offsetY = -1.0F;
-        this.Xinpusaurus.offsetX = 1.4F;
+        this.Xinpusaurus.offsetY = -1.15476F;
+        this.Xinpusaurus.offsetX = 1.44762F;
         this.Xinpusaurus.offsetZ = 2.0F;
         this.Xinpusaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Xinpusaurus.rotateAngleX = (float)Math.toRadians(0);
@@ -469,7 +469,7 @@ public class ModelXinpusaurus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.Hip, this.Tail, this.Tail2, this.Tail3, this.Tail4};
         AdvancedModelRenderer[] Upperbody = {this.Chest, this.Neck, this.Head};
 
-        if (!Xin.isReallyInWater()) {
+        if (isBeached(Xin)) {
             this.setRotateAngle(Tail3, (float) Math.toRadians(5), -(float) Math.toRadians(0), (float) Math.toRadians(0));
             this.setRotateAngle(this.Tail, -(float) Math.toRadians(5), -(float) Math.toRadians(0), (float) Math.toRadians(0));
             this.setRotateAngle(Neck, -(float) Math.toRadians(10.5), -(float) Math.toRadians(0), (float) Math.toRadians(0));

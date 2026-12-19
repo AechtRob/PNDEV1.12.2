@@ -38,7 +38,7 @@ public class ItemXianglongRaw extends ElementsLepidodendronMod.ModElement {
 		super.init(event);
 		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_xianglong", ItemXianglongRaw.block);
 		OreDictionary.registerOre("listAllmeatraw", ItemXianglongRaw.block);
-		OreDictionary.registerOre("pnfurnaceAmphibian", ItemXianglongRaw.block);
+		OreDictionary.registerOre("pnfurnaceMeat", ItemXianglongRaw.block);
 		OreDictionary.registerOre("pndietMeat", ItemXianglongRaw.block);
 	}
 

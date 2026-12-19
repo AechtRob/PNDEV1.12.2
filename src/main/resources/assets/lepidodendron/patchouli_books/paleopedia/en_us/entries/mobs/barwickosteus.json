@@ -16,6 +16,7 @@
             "name": "Genus_species",
             "entity": "lepidodendron:prehistoric_flora_barwickosteus",
             "rotate": false,
+            "scale": 1.182482,
             "default_rotation": 0
        	},
 		{

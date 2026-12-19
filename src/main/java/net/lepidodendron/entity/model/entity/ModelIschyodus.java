@@ -303,8 +303,8 @@ public class ModelIschyodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = -0.2F;
+        this.body.offsetY = -0.63551F;
+        this.body.offsetX = -0.2071F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
@@ -342,7 +342,7 @@ public class ModelIschyodus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4};
         ((EntityPrehistoricFloraIschyodus)e).tailBuffer.applyChainSwingBuffer(fishTail);
         float speed = 0.15F;
-        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && (e.isInWater())) {
+        if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled() && (!isBeached(e))) {
 
 
 

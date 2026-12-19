@@ -109,17 +109,16 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.59861F;
-        this.Body.offsetX = -0.10232F;
+        this.Body.offsetY = -0.696221F;
+        this.Body.offsetX = -0.039632F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(120);
-        this.Body.rotateAngleX = (float)Math.toRadians(1);
-        this.Body.rotateAngleZ = (float)Math.toRadians(0);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(73);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
         this.Body.scaleChildren = true;
-        float scaler = 0.97863F;
+        float scaler = 0.93418F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Body.render(f);
         //Reset rotations, positions and sizing:
@@ -137,6 +136,7 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Body.offsetY = 1.15F;
@@ -155,7 +155,7 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
             //System.err.println("Animation at bottom");
             speed = 0.25F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         }
 
@@ -165,7 +165,7 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
         this.swing(Head_LimbL, speed * 3F, -0.3F, false, 0, -0.3F, f2, 0.5F);
         this.swing(Head_limbR, speed * 3F, 0.3F, false, 0, 0.3F, f2, 0.5F);
 
-        if (isAtBottom && e.isInWater()) {
+        if (isAtBottom && !beached) {
             if (((EntityPrehistoricFloraBushizheia)e).getIsMoving()) {
                 this.chainWave(legsL, 0.9F, 0.2F, -3, f2, 1);
                 this.chainWave(legsR, 0.9F, 0.2F, -3, f2, 1);
@@ -185,7 +185,7 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
 
             }
         }
-        else if (e.isInWater()) {
+        else if (!beached) {
             this.chainWave(legsL, 0.9F, 0.2F, -3, f2, 1);
             this.chainWave(legsR, 0.9F, 0.2F, -3, f2, 1);
             this.flap(LegL, 0.9F, -0.3F, false, 0, -0.3F, f2, 0.3F);
@@ -204,7 +204,7 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
 
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             this.Body.offsetY = 1.18F;
             this.bob(Body, -speed * 3F, 2F, false, f2, 1);

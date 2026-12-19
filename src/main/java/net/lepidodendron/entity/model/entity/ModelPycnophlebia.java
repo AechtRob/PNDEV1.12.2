@@ -335,8 +335,8 @@ public class ModelPycnophlebia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.30F;
-        this.main.offsetX = -0.05F;
+        this.main.offsetY = -2.4896F;
+        this.main.offsetX = -0.13618F;
         this.main.rotateAngleY = (float)Math.toRadians(210);
         this.main.rotateAngleX = (float)Math.toRadians(40);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);

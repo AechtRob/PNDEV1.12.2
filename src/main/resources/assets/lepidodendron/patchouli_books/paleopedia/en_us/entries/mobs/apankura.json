@@ -16,6 +16,7 @@
             "name": "A. machu",
             "entity": "lepidodendron:prehistoric_flora_apankura",
             "rotate": false,
+            "scale": 1.094595,
             "default_rotation": 0
        	},
 		{

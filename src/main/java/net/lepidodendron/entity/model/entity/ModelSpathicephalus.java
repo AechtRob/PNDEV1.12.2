@@ -314,7 +314,7 @@ public class ModelSpathicephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.4F;
+        this.Hips.offsetY = -1.67273F;
         this.Hips.offsetX = 0.5F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);

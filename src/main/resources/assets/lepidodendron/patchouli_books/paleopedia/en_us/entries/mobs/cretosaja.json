@@ -16,6 +16,7 @@
             "name": "C. jinjuensis",
             "entity": "lepidodendron:prehistoric_flora_cretosaja",
             "rotate": false,
+            "scale": 2.189189,
             "default_rotation": 0
        	},
 		{

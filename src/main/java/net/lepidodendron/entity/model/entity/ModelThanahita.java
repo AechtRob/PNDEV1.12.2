@@ -221,8 +221,8 @@ public class ModelThanahita extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -3.0F;
-        this.body.offsetX = 1.8F;
+        this.body.offsetY = -3.20833F;
+        this.body.offsetX = 1.65119F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);

@@ -16,6 +16,8 @@
 			"name": "M. monyi",
 			"entity": "lepidodendron:prehistoric_flora_meganeura",
 			"rotate": false,
+			"offset": -0.028125,
+			"scale": 1.08,
 			"default_rotation": 0
 		},
 		{

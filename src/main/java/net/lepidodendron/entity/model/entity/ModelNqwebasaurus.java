@@ -767,8 +767,8 @@ public class ModelNqwebasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.4F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = -1.025F;
+        this.hips.offsetX = 0.25625F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(2);
         this.hips.rotateAngleX = (float)Math.toRadians(0);

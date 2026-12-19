@@ -14,6 +14,8 @@
 			"name": "R. marcescefer",
 			"entity": "minecraft:wither",
 			"rotate": false,
+			"offset": 0.328125,
+			"scale": 1.191176,
 			"default_rotation": -30
 		},
 		{

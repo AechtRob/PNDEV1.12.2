@@ -336,17 +336,16 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.8F;
-        this.head.offsetX = -0.2F;
+        this.head.offsetY = -2.251204F;
+        this.head.offsetX = -0.33557F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float)Math.toRadians(120);
-        this.head.rotateAngleX = (float)Math.toRadians(1);
-        this.head.rotateAngleZ = (float)Math.toRadians(0);
+        this.head.rotateAngleY = (float) Math.toRadians(180);
+        this.head.rotateAngleX = (float) Math.toRadians(73);
+        this.head.rotateAngleZ = (float) Math.toRadians(-32);
         this.head.scaleChildren = true;
-        float scaler = 2.4F;
+        float scaler = 2.317473F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(head, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.head.render(f);
         //Reset rotations, positions and sizing:
@@ -364,6 +363,7 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.18F;
@@ -388,7 +388,7 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
             tailHdegree = 0.3F * 0.2F;
             tailSwing = 0.6F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         }
 
@@ -435,7 +435,7 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
         this.flap(finL1, 0.5F, -degreeFin, false, 7.0F, -0.4F, f2, 0.7F);
         this.flap(finR1, 0.5F, degreeFin, false, 7.0F, 0.4F, f2, 0.7F);
 
-        if (isAtBottom && e.isInWater()) {
+        if (isAtBottom && !beached) {
             if (f3 != 0.0) {
 //                this.chainWave(legsL, 0.2F, 0.2F, -3, f2, 1);
 //                this.chainWave(legsR, 0.6F, 0.2F, -3, f2, 1);
@@ -490,7 +490,7 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
             }
             this.chainSwing(bodyF, 0.1F, 0.1F, -3, f2, 1.0F);
         }
-        else if (e.isInWater()) {
+        else if (!beached) {
 //            this.chainWave(legsL, 0.2F, 0.2F, -3, f2, 1);
 //            this.chainWave(legsR, 0.25F, 0.2F, -3, f2, 1);
 //            this.flap(legL1, 0.2F, -0.5F, false, 0, -0.5F, f2, 0.3F);
@@ -544,7 +544,7 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
             //this.bob(head, 0.2F, 0.2F, false, f2, 1);
         }
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             this.head.offsetY = 1.2F - 1.18F;
             this.bob(head, -speed * 3F, 2F, false, f2, 1);

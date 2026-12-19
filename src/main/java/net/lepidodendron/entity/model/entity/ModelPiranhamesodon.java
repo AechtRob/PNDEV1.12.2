@@ -474,6 +474,7 @@ public class ModelPiranhamesodon extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -486,7 +487,7 @@ public class ModelPiranhamesodon extends ModelBasePalaeopedia {
         if (ee.getIsFast()) {
             speed = speed * 2.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.8F;
         }
 
@@ -494,7 +495,7 @@ public class ModelPiranhamesodon extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainSwing(fishTail, speed * 0.8F, 0.15F, -0.85, f2, 1);
             this.swing(Piranhamesodon, speed*0.8F, 0.2F, true, 0, 0, f2, 1);
         }
@@ -510,7 +511,7 @@ public class ModelPiranhamesodon extends ModelBasePalaeopedia {
         this.swing(PelvicR, (float) (speed * 0.65), -0.1F, true, 1, 0, f2, 0.5F);
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.Piranhamesodon.rotateAngleZ = (float) Math.toRadians(90);
             //this.Piranhamesodon.offsetY = 0.7F;
             this.bob(Piranhamesodon, -speed, 0.9F, false, f2, 1);

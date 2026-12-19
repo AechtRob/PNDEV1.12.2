@@ -373,8 +373,8 @@ public class ModelPaulchoffatia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.80F;
-        this.root.offsetX = .0F;
+        this.root.offsetY = -1.64375F;
+        this.root.offsetX = -0.10417F;
         this.root.rotateAngleY = (float)Math.toRadians(250);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

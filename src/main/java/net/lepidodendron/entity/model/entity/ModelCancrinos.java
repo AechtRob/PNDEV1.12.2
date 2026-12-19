@@ -210,8 +210,8 @@ public class ModelCancrinos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = -1.74487F;
+        this.body.offsetX = -0.05342F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(202);
         this.body.rotateAngleX = (float)Math.toRadians(32);

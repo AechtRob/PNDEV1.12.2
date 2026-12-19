@@ -392,8 +392,8 @@ public class ModelOrdosemys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.8F;
-        this.main.offsetX = 0.0F;
+        this.main.offsetY = -1.99022F;
+        this.main.offsetX = -0.01359F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(0);

@@ -338,7 +338,7 @@ public class ModelSphenacodon extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.Hips.offsetY = 0.0F;
-        this.Hips.offsetX = -0.1F;
+        this.Hips.offsetX = -0.07812F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(0);

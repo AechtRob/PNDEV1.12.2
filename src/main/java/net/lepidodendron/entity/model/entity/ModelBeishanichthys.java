@@ -254,8 +254,8 @@ public class ModelBeishanichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone2.offsetY = -0.6F;
-        this.bone2.offsetX = 0.5F;
+        this.bone2.offsetY = -0.67812F;
+        this.bone2.offsetX = 0.51562F;
         this.bone2.offsetZ = 1.0F;
         this.bone2.rotateAngleY = (float)Math.toRadians(120);
         this.bone2.rotateAngleX = (float)Math.toRadians(1);
@@ -308,6 +308,7 @@ public class ModelBeishanichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bone2.offsetY = 0.8F;
@@ -317,7 +318,7 @@ public class ModelBeishanichthys extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -329,7 +330,7 @@ public class ModelBeishanichthys extends ModelBasePalaeopedia {
             this.swing(pectoralfinL, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.walk(pectoralfinR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.swing(pectoralfinR, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bone2.rotateAngleZ = (float) Math.toRadians(90);
                 this.bone2.offsetY = 0F;
                 this.bob(bone2, -speed, 5F, false, f2, 1);

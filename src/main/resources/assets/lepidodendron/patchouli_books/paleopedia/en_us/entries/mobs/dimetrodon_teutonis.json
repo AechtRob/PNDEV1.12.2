@@ -1,5 +1,5 @@
 {
-	"name": "Dimetrodon_teutonis",
+	"name": "Dimetrodon teutonis",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/dimetrodon_teutonis_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,7 +7,7 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_dimetrodon_teutonis",
-			"title": "dimetrodon_teutonis",
+			"title": "Dimetrodon teutonis",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacodontidae$(br)>Dimetrodon"
 		},
@@ -16,6 +16,7 @@
             "name": "Dimetrodon teutonis",
             "entity": "lepidodendron:prehistoric_flora_dimetrodon_teutonis",
             "rotate": false,
+            "scale": 1.157143,
             "default_rotation": 0
        	},
 		{

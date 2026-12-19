@@ -1452,8 +1452,8 @@ public class ModelSpinosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.8F;
-        this.hips.offsetX = .01F;
+        this.hips.offsetY = 1.10469F;
+        this.hips.offsetX = 0.09594F;
         this.hips.offsetZ = 1.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(-50);
         this.hips.rotateAngleX = (float)Math.toRadians(6);

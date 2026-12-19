@@ -298,8 +298,8 @@ public class ModelUmoonasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -0.66591F;
+        this.main.offsetX = 0.05455F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(30);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -340,7 +340,7 @@ public class ModelUmoonasaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraUmoonasaurus ee = (EntityPrehistoricFloraUmoonasaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

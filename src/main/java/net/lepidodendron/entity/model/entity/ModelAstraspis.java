@@ -203,8 +203,8 @@ public class ModelAstraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Astraspis.offsetY = -2.5F;
-        this.Astraspis.offsetX = 1.0F;
+        this.Astraspis.offsetY = -2.70345F;
+        this.Astraspis.offsetX = 1.14242F;
         this.Astraspis.rotateAngleY = (float)Math.toRadians(120);
         this.Astraspis.rotateAngleX = (float)Math.toRadians(1);
         this.Astraspis.rotateAngleZ = (float)Math.toRadians(0);
@@ -235,13 +235,14 @@ public class ModelAstraspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Astraspis.offsetY = 1.2F;
 
         AdvancedModelRenderer[] fishTail = {this.Tail1, this.Tail2, this.Tail3, this.Tail4, this.Tail5};
         float speed = 0.5F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.99F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -249,7 +250,7 @@ public class ModelAstraspis extends ModelBasePalaeopedia {
             this.chainSwing(fishTail, speed*0.5F, 0.335F, -2.6, f2, 1);
             this.swing(Astraspis, speed*0.5F, 0.16F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Astraspis.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Astraspis.offsetY = 1.2F;
                 this.bob(Astraspis, -speed*0.5F, 5F, false, f2, 1);

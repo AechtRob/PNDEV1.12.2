@@ -16,6 +16,7 @@
             "name": "R. maxima",
             "entity": "lepidodendron:prehistoric_flora_rafaeliana",
             "rotate": false,
+            "scale": 1.820225,
             "default_rotation": 0
        	},
 		{

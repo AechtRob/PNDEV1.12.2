@@ -209,8 +209,8 @@ public class ModelAsteracanthus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.03094F;
-        this.body.offsetX = 0.10161F;
+        this.body.offsetY = -0.01991F;
+        this.body.offsetX = 0.05749F;
         this.body.rotateAngleY = (float)Math.toRadians(200);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
@@ -293,6 +293,7 @@ public class ModelAsteracanthus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -310,7 +311,7 @@ public class ModelAsteracanthus extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -318,7 +319,7 @@ public class ModelAsteracanthus extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.35F * still, -0.85, f2, 0.6F * still);
             this.swing(body, speed, 0.12F, true, 0, 0, f2, 0.8F);
@@ -333,7 +334,7 @@ public class ModelAsteracanthus extends ModelBasePalaeopedia {
         this.flap(pelvicR, (float) (speed * 0.65), -0.2F, false, 1.8F, 0, f2, 0.5F);
         this.swing(pelvicR, (float) (speed * 0.65), -0.1F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = 0.4F;
             this.bob(body, -speed * 1.8F, 2.5F, false, f2, 1);

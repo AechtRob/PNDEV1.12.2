@@ -585,9 +585,9 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.6F;
+        this.hips.offsetY = 0.11906F;
         this.hips.offsetZ = 0.6F;
-        this.hips.offsetX = 0.F;
+        this.hips.offsetX = 0.3375F;
         this.hips.rotateAngleY = (float)Math.toRadians(214);
         this.hips.rotateAngleX = (float)Math.toRadians(-10);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

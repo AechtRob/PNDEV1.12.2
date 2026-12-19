@@ -16,6 +16,7 @@
             "name": "O. leios",
             "entity": "lepidodendron:prehistoric_flora_ordosemys",
             "rotate": false,
+            "scale": 1.109677,
             "default_rotation": 0
        	},
 		{

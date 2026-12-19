@@ -210,8 +210,8 @@ public class ModelBoiotremus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Snail.offsetY = -2.2F;
-        this.Snail.offsetX = -0.1F;
+        this.Snail.offsetY = -2.325F;
+        this.Snail.offsetX = -0.225F;
         this.Snail.rotateAngleY = (float)Math.toRadians(-68);
         this.Snail.rotateAngleX = (float)Math.toRadians(30);
         this.Snail.rotateAngleZ = (float)Math.toRadians(0);

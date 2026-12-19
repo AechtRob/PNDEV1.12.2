@@ -573,8 +573,8 @@ public class ModelMegateuthis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.7F;
-        this.root.offsetX = 0.3F;
+        this.root.offsetY = -0.87278F;
+        this.root.offsetX = -0.04555F;
         this.root.rotateAngleY = (float)Math.toRadians(140);
         this.root.rotateAngleX = (float)Math.toRadians(40);
         this.root.rotateAngleZ = (float)Math.toRadians(-10);
@@ -616,7 +616,7 @@ public class ModelMegateuthis extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraMegateuthis ee = (EntityPrehistoricFloraMegateuthis) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     if (ee.getIsSneaking()) {

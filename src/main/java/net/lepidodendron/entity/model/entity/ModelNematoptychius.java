@@ -246,8 +246,8 @@ public class ModelNematoptychius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.2F;
-        this.head.offsetX = 0.4F;
+        this.head.offsetY = -1.18512F;
+        this.head.offsetX = 0.4744F;
         this.head.rotateAngleY = (float)Math.toRadians(220);
         this.head.rotateAngleX = (float)Math.toRadians(8);
         this.head.rotateAngleZ = (float)Math.toRadians(-8);
@@ -295,6 +295,7 @@ public class ModelNematoptychius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Acrolepis.offsetY = 1.0F;
@@ -316,7 +317,7 @@ public class ModelNematoptychius extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.8F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.26F;
         }
 
@@ -324,7 +325,7 @@ public class ModelNematoptychius extends ModelBasePalaeopedia {
         //this.head.rotateAngleX += f4 / (180F / (float) Math.PI);
 
         //if (f3 != 0.0F) {this.walk(Jaw, (float) (speed * 1.5), 0.2F, true, 0, 0, f2, 1);}
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still * 2, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.29F * still, -0.85, f2, 0.5F * still);
             this.swing(head, speed*still, 0.2F*still, true, 0, 0, f2, 0.8F);
@@ -342,7 +343,7 @@ public class ModelNematoptychius extends ModelBasePalaeopedia {
         this.flap(pelvicfinright, (float) (speed * 0.65), -0.28F, false, 1.8F, 0, f2, 0.5F);
         this.swing(pelvicfinright, (float) (speed * 0.65), -0.18F, true, 1, 0, f2, 0.5F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.head.rotateAngleZ = (float) Math.toRadians(90);
             //this.head.offsetY = 0.40F;
             this.bob(head, -speed * 1.9F, 2.5F, false, f2, 1);

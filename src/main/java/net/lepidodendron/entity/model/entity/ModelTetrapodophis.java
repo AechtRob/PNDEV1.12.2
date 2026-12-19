@@ -303,8 +303,8 @@ public class ModelTetrapodophis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = -2.5F;
-        this.chest.offsetX = 2.9F;
+        this.chest.offsetY = -2.37981F;
+        this.chest.offsetX = 3.28462F;
         this.chest.rotateAngleY = (float)Math.toRadians(240);
         this.chest.rotateAngleX = (float)Math.toRadians(28);
         this.chest.rotateAngleZ = (float)Math.toRadians(-8);

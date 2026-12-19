@@ -528,8 +528,8 @@ public class ModelLusovenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.3F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = 0.21375F;
+        this.hips.offsetX = 0.07844F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(125);
         this.hips.rotateAngleX = (float)Math.toRadians(-9);

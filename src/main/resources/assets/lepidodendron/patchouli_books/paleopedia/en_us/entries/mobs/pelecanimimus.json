@@ -16,6 +16,7 @@
             "name": "P. polyodon",
             "entity": "lepidodendron:prehistoric_flora_pelecanimimus",
             "rotate": false,
+            "scale": 1.051948,
             "default_rotation": 0
        	},
 		{

@@ -230,7 +230,7 @@ public class ModelDimitobelus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.9F;
+        this.body.offsetY = -2.03672F;
         this.body.offsetX = 0.6F;
         this.body.rotateAngleY = (float)Math.toRadians(242);
         this.body.rotateAngleX = (float)Math.toRadians(8);
@@ -359,7 +359,7 @@ public class ModelDimitobelus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraDimitobelus ee = (EntityPrehistoricFloraDimitobelus) e;
 
         this.body.rotateAngleY = (float) Math.toRadians(180);
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetY = -0.2F;
         }

@@ -16,7 +16,9 @@
 			"name": "P. jerami",
 			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_palaeotarbus",
 			"rotate": false,
-			"default_rotation": 0
+			"offset": -0.028125,
+			"scale": 1.327869,
+			"default_rotation": -6
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_palaeotarbus",

@@ -521,8 +521,8 @@ public class ModelTambatitanis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Tambatitanis.offsetY = -0.2F;
-        this.Tambatitanis.offsetX = 0.2F;
+        this.Tambatitanis.offsetY = -0.34344F;
+        this.Tambatitanis.offsetX = 0.21688F;
         this.Tambatitanis.offsetZ = 2.0F;
         this.Tambatitanis.rotateAngleY = (float)Math.toRadians(225);
         this.Tambatitanis.rotateAngleX = (float)Math.toRadians(8);

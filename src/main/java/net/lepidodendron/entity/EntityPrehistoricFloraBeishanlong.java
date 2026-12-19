@@ -53,10 +53,10 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 
 	public EntityPrehistoricFloraBeishanlong(World world) {
 		super(world);
-		setSize(0.49F, 0.52F);
-		minWidth = 0.05F;
-		maxWidth = 0.49F;
-		maxHeight = 0.52F;
+		setSize(2.25F, 3.0F);
+		minWidth = 0.229592F;
+		maxWidth = 2.25F;
+		maxHeight = 3.0F;
 		maxHealthAgeable = 80.0D;
 		STAND_ANIMATION = Animation.create(105);
 		SAND_ANIMATION = Animation.create(605);

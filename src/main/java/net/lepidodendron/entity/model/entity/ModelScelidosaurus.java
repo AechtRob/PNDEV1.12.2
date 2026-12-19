@@ -1406,8 +1406,8 @@ public class ModelScelidosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.5F;
-        this.hips.offsetX = 0.F;
+        this.hips.offsetY = 0.45158F;
+        this.hips.offsetX = 0.11884F;
         this.hips.rotateAngleY = (float)Math.toRadians(135);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);

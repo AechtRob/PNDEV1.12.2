@@ -16,6 +16,7 @@
 			"name": "H. simplex",
 			"entity": "lepidodendron:prehistoric_flora_helodus",
 			"rotate": false,
+			"scale": 1.087248,
 			"default_rotation": 0
 		},
 		{

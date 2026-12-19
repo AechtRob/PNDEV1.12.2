@@ -597,8 +597,8 @@ public class ModelShenzhousaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.35F;
-        this.main.offsetX = 0.15F;
+        this.main.offsetY = -0.48989F;
+        this.main.offsetX = 0.20727F;
         this.main.rotateAngleY = (float)Math.toRadians(220);
         this.main.rotateAngleX = (float)Math.toRadians(-2);
         this.main.rotateAngleZ = (float)Math.toRadians(2);

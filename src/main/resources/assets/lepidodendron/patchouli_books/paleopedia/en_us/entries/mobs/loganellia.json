@@ -16,6 +16,7 @@
             "name": "L. scotica",
             "entity": "lepidodendron:prehistoric_flora_loganellia",
             "rotate": false,
+            "scale": 1.433628,
             "default_rotation": 0
        	},
 		{

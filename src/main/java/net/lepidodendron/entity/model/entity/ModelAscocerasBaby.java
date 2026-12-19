@@ -103,6 +103,7 @@ public class ModelAscocerasBaby extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
 
         this.resetToDefaultPose();
@@ -114,7 +115,7 @@ public class ModelAscocerasBaby extends ModelBasePalaeopedia {
 
 
         float speed = 0.10F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.5F;
         }
 
@@ -122,7 +123,7 @@ public class ModelAscocerasBaby extends ModelBasePalaeopedia {
         this.chainWave(tentacle1, speed, -0.3F, -2, f2, 1F);
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             float bobSpeed = 0.1F;
             this.bob(shell, bobSpeed, 0.8F, false, f2, 2);
             this.shell.offsetZ = this.moveBoxExtended(speed, 0.125F, false, 3, f2, 1);

@@ -16,6 +16,7 @@
 			"name": "P. broderipi",
 			"entity": "lepidodendron:prehistoric_flora_phragmoceras",
 			"rotate": false,
+			"scale": 1.227273,
 			"default_rotation": 0
 		},
 		{

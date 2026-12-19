@@ -146,8 +146,8 @@ public class ModelParatarrasius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone3.offsetY = 0.07824F;
-        this.bone3.offsetX = 0.21365F;
+        this.bone3.offsetY = 0.0518F;
+        this.bone3.offsetX = 0.20163F;
         this.bone3.offsetZ = 2.0F;
         this.bone3.rotateAngleY = (float)Math.toRadians(120);
         this.bone3.rotateAngleX = (float)Math.toRadians(0);
@@ -180,6 +180,7 @@ public class ModelParatarrasius extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.bone3.offsetY = 1.35F;
@@ -187,7 +188,7 @@ public class ModelParatarrasius extends ModelBasePalaeopedia {
         //this.Tailfin.setScale(1.1F, 1.1F, 1.1F);
         AdvancedModelRenderer[] fishTail = {this.bone4, this.bone5, this.bone6, this.bone7};
         float speed = 0.385F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.715F;
         }
 
@@ -199,7 +200,7 @@ public class ModelParatarrasius extends ModelBasePalaeopedia {
             this.walk(bone2, speed*0.5F, (float)Math.toRadians(20), true, 0, 0, f2, 1);
             this.swing(bone3, speed, 0.18F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.bone3.rotateAngleZ = (float) Math.toRadians(90);
                 this.bone3.offsetY = 1.35F;
                 this.bob(bone3, -speed, 2F, false, f2, 1);

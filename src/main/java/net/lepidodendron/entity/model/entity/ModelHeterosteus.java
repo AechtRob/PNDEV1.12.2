@@ -328,17 +328,16 @@ public class ModelHeterosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase.offsetY = -0.3F;
-        this.bodybase.offsetX = 0.2F;
+        this.bodybase.offsetY = -1.038489F;
+        this.bodybase.offsetX = -0.261158F;
         this.bodybase.offsetZ = 3.0F;
-        this.bodybase.rotateAngleY = (float)Math.toRadians(120);
-        this.bodybase.rotateAngleX = (float)Math.toRadians(1);
-        this.bodybase.rotateAngleZ = (float)Math.toRadians(0);
+        this.bodybase.rotateAngleY = (float) Math.toRadians(180);
+        this.bodybase.rotateAngleX = (float) Math.toRadians(61);
+        this.bodybase.rotateAngleZ = (float) Math.toRadians(-52);
         this.bodybase.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.570753F;
         this.bodybase.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bodybase, -0.6F, 0.6F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.1309F, 0.0F);
         this.setRotateAngle(body4, 0.0F, -0.1745F, 0.0F);
@@ -388,6 +387,7 @@ public class ModelHeterosteus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.bodybase.offsetZ = 2.5F;
@@ -401,7 +401,7 @@ public class ModelHeterosteus extends ModelBasePalaeopedia {
         float taildegree = 0.25F;
         float inwater = 1F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
             inwater = 0.65F;
         }
@@ -440,7 +440,7 @@ public class ModelHeterosteus extends ModelBasePalaeopedia {
             this.flap(pelvicfinR, (float) (speed * 0.65 * (bottomModifier * 2.5F)), -0.15F * inwater, true, 0.1F, -0.1F, f2, 1 * inwater);
             this.swing(pelvicfinR, (float) (speed * 0.65 * (bottomModifier * 2.5F)), -0.1F * inwater, true, 0, 0, f2, 1 * inwater);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 //this.bodybase.offsetY = -0.38F;
                 this.bob(bodybase, -speed, 2F, false, f2, 1);

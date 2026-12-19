@@ -16,6 +16,7 @@
 			"name": "P. axelrodorum",
 			"entity": "lepidodendron:prehistoric_flora_protoischnurus",
 			"rotate": false,
+			"scale": 1.236641,
 			"default_rotation": 0
 		},
 		{

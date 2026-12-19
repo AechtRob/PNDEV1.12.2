@@ -495,8 +495,8 @@ public class ModelLiaoceratops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.3F;
-        this.body.offsetX = -0;
+        this.body.offsetY = -0.28214F;
+        this.body.offsetX = 0.04464F;
         this.body.rotateAngleY = (float)Math.toRadians(215);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);

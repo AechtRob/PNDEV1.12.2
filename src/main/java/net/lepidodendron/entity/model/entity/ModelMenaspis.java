@@ -226,17 +226,16 @@ public class ModelMenaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodyfront.offsetY = -1.8F;
-        this.Bodyfront.offsetX = 0.8F;
+        this.Bodyfront.offsetY = -1.856487F;
+        this.Bodyfront.offsetX = 0.641627F;
         this.Bodyfront.offsetZ = 2.0F;
-        this.Bodyfront.rotateAngleY = (float)Math.toRadians(120);
-        this.Bodyfront.rotateAngleX = (float)Math.toRadians(1);
-        this.Bodyfront.rotateAngleZ = (float)Math.toRadians(0);
+        this.Bodyfront.rotateAngleY = (float) Math.toRadians(180);
+        this.Bodyfront.rotateAngleX = (float) Math.toRadians(61);
+        this.Bodyfront.rotateAngleZ = (float) Math.toRadians(-52);
         this.Bodyfront.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 3.194478F;
         this.Bodyfront.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Bodyfront, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Bodyfront.render(f);
         //Reset rotations, positions and sizing:
@@ -254,6 +253,7 @@ public class ModelMenaspis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.Bodyfront.offsetY = 0F;
@@ -262,7 +262,7 @@ public class ModelMenaspis extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finRight = {this.Rightpectoralfin};
         AdvancedModelRenderer[] fishTail = {this.Bodymiddle, this.Bodyend, this.Tailbase, this.Tailmiddle, this.Tailend};
         float speed = 0.3F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -304,7 +304,7 @@ public class ModelMenaspis extends ModelBasePalaeopedia {
             this.swing(Righthindfacespine, (float) (speed * 1.25), -0.2F, false, 2, 0, f2, 1);
 
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Bodyfront.offsetY = 0F;
                 this.bob(Bodyfront, -speed, 5F, false, f2, 1);

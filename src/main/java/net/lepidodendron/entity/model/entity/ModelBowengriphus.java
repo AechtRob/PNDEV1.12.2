@@ -126,8 +126,8 @@ public class ModelBowengriphus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.all.offsetY = -2.2F;
-        this.all.offsetX = 0.0F;
+        this.all.offsetY = -2.36667F;
+        this.all.offsetX = 0.04167F;
         this.all.rotateAngleY = (float)Math.toRadians(200);
         this.all.rotateAngleX = (float)Math.toRadians(8);
         this.all.rotateAngleZ = (float)Math.toRadians(-8);

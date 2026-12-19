@@ -480,17 +480,16 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Crotalocephalus.offsetY = -1.0F;
-        this.Crotalocephalus.offsetX = 0.6F;
+        this.Crotalocephalus.offsetY = -1.135009F;
+        this.Crotalocephalus.offsetX = 0.616373F;
         this.Crotalocephalus.offsetZ = 2.0F;
-        this.Crotalocephalus.rotateAngleY = (float)Math.toRadians(120);
-        this.Crotalocephalus.rotateAngleX = (float)Math.toRadians(1);
-        this.Crotalocephalus.rotateAngleZ = (float)Math.toRadians(0);
+        this.Crotalocephalus.rotateAngleY = (float) Math.toRadians(180);
+        this.Crotalocephalus.rotateAngleX = (float) Math.toRadians(61);
+        this.Crotalocephalus.rotateAngleZ = (float) Math.toRadians(-52);
         this.Crotalocephalus.scaleChildren = true;
-        float scaler = 2.4F;
+        float scaler = 2.57541F;
         this.Crotalocephalus.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Crotalocephalus, 0.6F, 3.8F, -0.2F);
         //End of pose, now render the model:
         this.Crotalocephalus.render(f);
         //Reset rotations, positions and sizing:
@@ -508,6 +507,7 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Crotalocephalus.offsetY = 1.0F;
@@ -519,7 +519,7 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
         float tailHdegree = 0.0F;
         float tailSwing = 0.3F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -564,7 +564,7 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(Crotalocephalus, -speed, 0.12F, false, f2, 2);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.Crotalocephalus.offsetY = 0.0F;
                 this.bob(Crotalocephalus, -speed, 0.21F, false, f2, 1);

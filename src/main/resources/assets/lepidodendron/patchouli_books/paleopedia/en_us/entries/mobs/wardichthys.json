@@ -16,6 +16,7 @@
             "name": "W. cyclosoma",
             "entity": "lepidodendron:prehistoric_flora_wardichthys",
             "rotate": false,
+            "scale": 1.372881,
             "default_rotation": 0
        	},
 		{

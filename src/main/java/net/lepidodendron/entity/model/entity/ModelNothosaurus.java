@@ -406,7 +406,7 @@ public class ModelNothosaurus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.Hips.offsetY = -1.2F;
-        this.Hips.offsetX = -0.3F;
+        this.Hips.offsetX = -0.2375F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);
@@ -563,7 +563,7 @@ public class ModelNothosaurus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] BL = {this.Rightthigh, this.Rightshin, this.Righthindfoot};
         AdvancedModelRenderer[] BR = {this.Leftthigh, this.Leftshin, this.Lefthindfoot};
 
-        if (!Nothosaurus.isReallyInWater()) { //will never happen as it should not be on land
+        if (isBeached(Nothosaurus)) { //will never happen as it should not be on land
             //this.leftarm.rotateAngleZ = (float) Math.toRadians(15.6125);
             //this.rightarm3.rotateAngleZ = (float) Math.toRadians(-18.662);
 

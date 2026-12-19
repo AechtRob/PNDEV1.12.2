@@ -16,6 +16,7 @@
             "name": "D. woodi",
             "entity": "lepidodendron:prehistoric_flora_diplodoselache",
             "rotate": false,
+            "offset": -0.009375,
             "default_rotation": 0
        	},
 		{

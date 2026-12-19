@@ -183,8 +183,8 @@ public class ModelCowielepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Cowielepis.offsetY = -1.2F;
-        this.Cowielepis.offsetX = 0.4F;
+        this.Cowielepis.offsetY = -1.02462F;
+        this.Cowielepis.offsetX = 0.59133F;
         this.Cowielepis.offsetZ = 2.0F;
         this.Cowielepis.rotateAngleY = (float)Math.toRadians(120);
         this.Cowielepis.rotateAngleX = (float)Math.toRadians(1);
@@ -214,13 +214,14 @@ public class ModelCowielepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.Birkenia.offsetY = 1.2F;
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3};
         float speed = 0.66F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.99F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -232,7 +233,7 @@ public class ModelCowielepis extends ModelBasePalaeopedia {
             //this.swing(FinL2, (float) (speed * 0.65), -0.15F , true, 0, 0, f2, 1);
             this.swing(Cowielepis, speed, 0.16F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.Cowielepis.rotateAngleZ = (float) Math.toRadians(90);
                 //this.Birkenia.offsetY = 1.20F;
                 this.bob(Cowielepis, -speed, 5F, false, f2, 1);

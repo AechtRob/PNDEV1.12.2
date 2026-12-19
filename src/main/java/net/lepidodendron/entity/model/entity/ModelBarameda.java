@@ -257,8 +257,8 @@ public class ModelBarameda extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.2F;
-        this.Body.offsetX = 0.25F;
+        this.Body.offsetY = -0.29375F;
+        this.Body.offsetX = 0.27083F;
         this.Body.offsetZ = 1.8F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -358,6 +358,7 @@ public class ModelBarameda extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -373,13 +374,13 @@ public class ModelBarameda extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.22F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.20F;
         }
 
         //this.head.rotateAngleY += ((f3 / 2F) / (180F / (float) Math.PI));
         //this.head.rotateAngleX += ((f4 / 2F) / (180F / (float) Math.PI));
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.35F * still, -0.65, f2, 0.6F * still);
             this.swing(Body, speed, 0.1F * still, true, 0, 0, f2, 0.65F);
@@ -399,7 +400,7 @@ public class ModelBarameda extends ModelBasePalaeopedia {
         this.swing(PelvicfinR, (float) (speed * 0.65), -0.6F, true, 1, 0, f2, 0.5F);
         //this.swing(pelvicfinR2, (float) (speed * 0.65), -0.4F, true, 1.5F, 0, f2, 0.35F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Body.rotateAngleZ = (float) Math.toRadians(90);
             this.Body.offsetY = 0.3f;
             this.bob(Body, -speed * 3.8F, 0.25F, false, f2, 1);

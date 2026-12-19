@@ -16,6 +16,7 @@
             "name": "P. racheboeufi",
             "entity": "lepidodendron:prehistoric_flora_perikefalea",
             "rotate": false,
+            "scale": 1.636364,
             "default_rotation": 0
        	},
 		{

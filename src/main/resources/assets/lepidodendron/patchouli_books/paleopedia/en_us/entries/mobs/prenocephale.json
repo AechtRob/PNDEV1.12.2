@@ -16,6 +16,7 @@
             "name": "P. prenes",
             "entity": "lepidodendron:prehistoric_flora_prenocephale",
             "rotate": false,
+            "scale": 1.038462,
             "default_rotation": 0
        	},
 		{

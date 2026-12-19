@@ -16,6 +16,7 @@
 			"name": "C. petrinus",
 			"entity": "lepidodendron:prehistoric_flora_cymbospondylus",
 			"rotate": false,
+			"offset": 0.0225,
 			"default_rotation": 0
 		},
 		{

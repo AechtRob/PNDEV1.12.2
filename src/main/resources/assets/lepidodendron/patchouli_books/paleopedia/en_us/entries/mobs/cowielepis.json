@@ -16,6 +16,7 @@
 			"name": "C. ritchiei",
 			"entity": "lepidodendron:prehistoric_flora_cowielepis",
 			"rotate": false,
+			"scale": 1.072848,
 			"default_rotation": 0
 		},
 		{

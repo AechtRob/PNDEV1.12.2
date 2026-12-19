@@ -469,8 +469,8 @@ public class ModelHypuronector extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hypuronector.offsetY = -1.3F;
-        this.Hypuronector.offsetX = 1.5F;
+        this.Hypuronector.offsetY = -1.8625F;
+        this.Hypuronector.offsetX = 1.45833F;
         this.Hypuronector.rotateAngleY = (float)Math.toRadians(200);
         this.Hypuronector.rotateAngleX = (float)Math.toRadians(8);
         this.Hypuronector.rotateAngleZ = (float)Math.toRadians(-8);

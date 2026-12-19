@@ -234,13 +234,13 @@ public class ModelLiaoningogriphus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = 0.7F;
-        this.body.rotateAngleY = (float)Math.toRadians(220);
-        this.body.rotateAngleX = (float)Math.toRadians(20);
-        this.body.rotateAngleZ = (float)Math.toRadians(-8);
+        this.body.offsetY = -2.046164F;
+        this.body.offsetX = 0.18868F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 4.5F;
+        float scaler = 4.450058F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -269,7 +269,7 @@ public class ModelLiaoningogriphus extends ModelBasePalaeopedia {
         this.body.offsetZ = .20F;
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {

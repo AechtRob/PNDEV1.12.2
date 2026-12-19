@@ -828,8 +828,8 @@ public class ModelConcavenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.6F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = 0.36938F;
+        this.hips.offsetX = 0.16187F;
         this.hips.offsetZ = .0F;
         this.hips.rotateAngleY = (float)Math.toRadians(230);
         this.hips.rotateAngleX = (float)Math.toRadians(-0);

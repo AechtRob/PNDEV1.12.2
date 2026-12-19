@@ -746,8 +746,8 @@ public class ModelEocarcharia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.20F;
-        this.hips.offsetX = 0.4F;
+        this.hips.offsetY = 0.33125F;
+        this.hips.offsetX = 0.39062F;
         this.hips.offsetZ = 1.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(225);
         this.hips.rotateAngleX = (float)Math.toRadians(12);

@@ -533,8 +533,8 @@ public class ModelIyuku extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = 0.30F;
-        this.Root.offsetX = -0.32F;
+        this.Root.offsetY = 0.2485F;
+        this.Root.offsetX = -0.30856F;
         this.Root.rotateAngleY = (float)Math.toRadians(130);
         this.Root.rotateAngleX = (float)Math.toRadians(0);
         this.Root.rotateAngleZ = (float)Math.toRadians(0);

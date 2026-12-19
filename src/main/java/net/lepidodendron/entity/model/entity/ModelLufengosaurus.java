@@ -355,7 +355,7 @@ public class ModelLufengosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.25F;
+        this.root.offsetY = -0.10582F;
         this.root.offsetX = -0.3F;
         this.root.rotateAngleY = (float)Math.toRadians(160);
         this.root.rotateAngleX = (float)Math.toRadians(0);

@@ -16,7 +16,8 @@
 			"name": "P. rhyniensis",
 			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_palaeocharinus",
 			"rotate": false,
-			"default_rotation": 0
+			"scale": 1.327869,
+			"default_rotation": -6
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_palaeocharinus",

@@ -371,8 +371,8 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.40F;
-        this.base.offsetX = 0.175F;
+        this.base.offsetY = -0.71519F;
+        this.base.offsetX = 0.33644F;
         this.base.rotateAngleY = (float)Math.toRadians(230);
         this.base.rotateAngleX = (float)Math.toRadians(20);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -411,6 +411,7 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
 
@@ -427,7 +428,7 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
         if (f3 == 0.0F) {
             still = 0.6F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.15F;
         }
 
@@ -438,7 +439,7 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
             //this.walk(Jaw, (float) (speed * 0.5), 0.1F, true, -0.8F, -0.1F, f2, 1);
 
 
-        if (e.isInWater()) {
+        if (!beached) {
             this.chainWave(fishTail, speed * still, 0.02F * still, -0.2, f2, 0.8F * still);
             this.chainSwing(fishTail, speed * still, 0.50F * still, -1.25, f2, 0.5F * still);
             this.swing(base, speed*still, 0.2F, true, 0, 0, f2, 0.8F);
@@ -460,7 +461,7 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
         this.swing(pelvicfinright, (float) (speed * 0.75*still), -0.2F, true, 3, 0, f2, 1);
         this.flap(pelvicfinright, (float) (speed * 0.75*still), 0.2F, true, 3, 0, f2, 1);
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetY = 0.05F;
             this.base.offsetX = -0.3F;

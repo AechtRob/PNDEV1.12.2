@@ -13,10 +13,11 @@
 		},
         	{
             "type": "entity",
-            "name": "Mob_name",
+            "name": "Nedcolbertia",
             "entity": "lepidodendron:prehistoric_flora_nedcolbertia",
             "rotate": false,
             "offset": -0.325,
+            "scale": 1.306452,
             "default_rotation": 0
        	},
 		{

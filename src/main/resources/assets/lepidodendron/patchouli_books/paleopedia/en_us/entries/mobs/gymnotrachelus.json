@@ -16,6 +16,7 @@
 			"name": "G. hydei",
 			"entity": "lepidodendron:prehistoric_flora_gymnotrachelus",
 			"rotate": false,
+			"scale": 1.306452,
 			"default_rotation": 0
 		},
 		{

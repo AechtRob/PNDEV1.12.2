@@ -16,6 +16,7 @@
 			"name": "P. decorus",
 			"entity": "lepidodendron:prehistoric_flora_paramblypterus",
 			"rotate": false,
+			"scale": 1.182482,
 			"default_rotation": 0
 		},
 		{

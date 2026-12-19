@@ -352,7 +352,7 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.base.offsetY = -2.15531F;
-        this.base.offsetX = -0.36635F;
+        this.base.offsetX = -0.17885F;
         this.base.rotateAngleY = (float) Math.toRadians(230);
         this.base.rotateAngleX = (float) Math.toRadians(8);
         this.base.rotateAngleZ = (float) Math.toRadians(-4);
@@ -382,6 +382,7 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bone.offsetY = 1.25F;
@@ -389,7 +390,7 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body, this.body2, this.body3, this.body4, this.body5};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.4F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -406,7 +407,7 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
             float degreeLeg = 0.45F;
             float degreeFront = (float) Math.toRadians(27.5);
 
-            if(e.isInWater()) {
+            if(!beached) {
                 this.chainWave(Tail, speed * 0.65F, tailVdegree, -2, f2, 1);
                 this.walk(legleft, speedLeg, -degreeLeg, false, 0, -0.5F, f2, 0.7F);
                 this.walk(legright, speedLeg, degreeLeg, false, 0, 0.5F, f2, 0.7F);
@@ -446,7 +447,7 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
 
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.bone.offsetY = 1.25F;
                 this.base.rotateAngleZ = (float)Math.toRadians(90);
                 this.antennaleft2.rotateAngleZ = (float)Math.toRadians(90);

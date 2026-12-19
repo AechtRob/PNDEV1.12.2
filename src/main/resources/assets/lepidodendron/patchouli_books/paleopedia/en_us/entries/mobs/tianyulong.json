@@ -16,6 +16,7 @@
             "name": "T. confuciusi",
             "entity": "lepidodendron:prehistoric_flora_tianyulong",
             "rotate": false,
+            "scale": 1.038462,
             "default_rotation": 0
        	},
 		{

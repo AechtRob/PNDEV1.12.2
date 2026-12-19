@@ -279,8 +279,8 @@ public class ModelStonefly extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.stonefly.offsetY = -3.2F;
-        this.stonefly.offsetX = -0.2F;
+        this.stonefly.offsetY = -4.08901F;
+        this.stonefly.offsetX = 0.01552F;
         this.stonefly.rotateAngleY = (float)Math.toRadians(210);
         this.stonefly.rotateAngleX = (float)Math.toRadians(20);
         this.stonefly.rotateAngleZ = (float)Math.toRadians(0);

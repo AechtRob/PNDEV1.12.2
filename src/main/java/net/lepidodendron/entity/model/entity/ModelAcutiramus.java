@@ -413,8 +413,8 @@ public class ModelAcutiramus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.14882F;
-        this.body.offsetX = 0.25204F;
+        this.body.offsetY = -1.1672F;
+        this.body.offsetX = 0.18311F;
         this.body.rotateAngleY = (float) Math.toRadians(210);
         this.body.rotateAngleX = (float) Math.toRadians(8);
         this.body.rotateAngleZ = (float) Math.toRadians(-4);
@@ -475,6 +475,7 @@ public class ModelAcutiramus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         this.body.offsetY = -0.425F;
@@ -499,7 +500,7 @@ public class ModelAcutiramus extends ModelBasePalaeopedia {
         float paddleHdegree = 0.4F;
         float tailSwing = 0.50F;
 
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
 
@@ -565,7 +566,7 @@ public class ModelAcutiramus extends ModelBasePalaeopedia {
             this.swing(legL1, speed * 2F, 0.3F, false, 0F, 0.4F, f2, 0.8F);
             this.swing(legR1, speed * 2F, 0.3F, true, 0F, 0.4F, f2, 0.8F);
 
-            if (e.isInWater()) {
+            if (!beached) {
                 if (!isAtBottom) { //Swimming
                     this.swing(legL2, speed * 2F, 0.3F, false, 3F, 0.4F, f2, 1F);
                     this.swing(legL3, speed * 2F, 0.3F, false, 0F, 0.4F, f2, 1F);
@@ -598,7 +599,7 @@ public class ModelAcutiramus extends ModelBasePalaeopedia {
             if (!isAtBottom) {
                 this.bob(body, -speed * 0.5F, 0.5F, false, f2, 0.8F);
             }
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                 this.body.offsetY = -0.15F;
                 this.bob(body, -speed * 1.5F, 1F, false, f2, 1);

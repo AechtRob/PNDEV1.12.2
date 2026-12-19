@@ -238,8 +238,8 @@ public class ModelHuanghelepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.0F;
-        this.body.offsetX = 2.0F;
+        this.body.offsetY = -1.46053F;
+        this.body.offsetX = 1.91776F;
         this.body.rotateAngleY = (float)Math.toRadians(130);
         this.body.rotateAngleX = (float)Math.toRadians(-6);
         this.body.rotateAngleZ = (float)Math.toRadians(-2);
@@ -271,12 +271,13 @@ public class ModelHuanghelepis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] fishTail = {this.body3, this.body4, this.body5, this.body6};
         float speed = 0.25F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -291,7 +292,7 @@ public class ModelHuanghelepis extends ModelBasePalaeopedia {
             this.flap(pelvicfinleft, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.flap(pelvicfinright, (float) (speed * 0.75), -0.2F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.body.rotateAngleZ = (float) Math.toRadians(90);
                 if (e instanceof EntityPrehistoricFloraSaurichthysMarine) {
                     this.body.offsetY = 1.2F;

@@ -16,6 +16,8 @@
 			"name": "P. pinnamotus",
 			"entity": "lepidodendron:prehistoric_flora_piranhamesodon",
 			"rotate": false,
+			"scale": 1.951807,
+			"offset": -0.004803,
 			"default_rotation": 0
 		},
 		{

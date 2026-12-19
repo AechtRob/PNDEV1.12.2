@@ -16,6 +16,8 @@
             "name": "B. dilatatus",
             "entity": "lepidodendron:prehistoric_flora_byssacanthus",
             "rotate": false,
+            "scale": 2.025,
+            "offset": 0.00463,
             "default_rotation": 0
        	},
 		{

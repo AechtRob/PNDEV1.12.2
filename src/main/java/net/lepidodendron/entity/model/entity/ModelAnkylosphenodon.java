@@ -412,8 +412,8 @@ public class ModelAnkylosphenodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Ankylosphenodon.offsetY = -1.5F;
-        this.Ankylosphenodon.offsetX = 1.5F;
+        this.Ankylosphenodon.offsetY = -1.17532F;
+        this.Ankylosphenodon.offsetX = 1.64881F;
         this.Ankylosphenodon.offsetZ = 2.5F;
         this.Ankylosphenodon.rotateAngleY = (float)Math.toRadians(235);
         this.Ankylosphenodon.rotateAngleX = (float)Math.toRadians(18);

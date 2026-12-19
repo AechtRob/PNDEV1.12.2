@@ -110,8 +110,8 @@ public class ModelArchisymplectes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.archisymplectes.offsetY = -2.2F;
-        this.archisymplectes.offsetX = 0.6F;
+        this.archisymplectes.offsetY = -2.48274F;
+        this.archisymplectes.offsetX = 0.55536F;
         this.archisymplectes.offsetZ = 2.0F;
         this.archisymplectes.rotateAngleY = (float)Math.toRadians(120);
         this.archisymplectes.rotateAngleX = (float)Math.toRadians(0);

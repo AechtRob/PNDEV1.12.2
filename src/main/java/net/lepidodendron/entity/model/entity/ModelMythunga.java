@@ -732,8 +732,8 @@ public class ModelMythunga extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.fossil.offsetY = -0.25F;
-        this.fossil.offsetX = 0.05F;
+        this.fossil.offsetY = -0.4553F;
+        this.fossil.offsetX = 0.0691F;
         this.fossil.offsetZ = 2.0F;
         this.fossil.rotateAngleY = (float)Math.toRadians(135);
         this.fossil.rotateAngleX = (float)Math.toRadians(28);

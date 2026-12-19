@@ -305,8 +305,8 @@ public class ModelNotobatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -1.8F;
-        this.Hips.offsetX = -0.138F;
+        this.Hips.offsetY = -2.39896F;
+        this.Hips.offsetX = 0.03127F;
         this.Hips.rotateAngleY = (float)Math.toRadians(200);
         this.Hips.rotateAngleX = (float)Math.toRadians(48);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-8);

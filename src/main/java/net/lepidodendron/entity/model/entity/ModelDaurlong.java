@@ -884,8 +884,8 @@ public class ModelDaurlong extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.650F;
-        this.Hips.offsetX = 0.1F;
+        this.Hips.offsetY = -0.35366F;
+        this.Hips.offsetX = 0.24547F;
         this.Hips.rotateAngleY = (float)Math.toRadians(220);
         this.Hips.rotateAngleX = (float)Math.toRadians(-0);
         this.Hips.rotateAngleZ = (float)Math.toRadians(0);

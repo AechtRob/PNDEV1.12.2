@@ -16,6 +16,7 @@
 			"name": "P. denticulatus",
 			"entity": "lepidodendron:prehistoric_flora_panderodus",
 			"rotate": false,
+			"scale": 1.065789,
 			"default_rotation": 0
 		},
 		{

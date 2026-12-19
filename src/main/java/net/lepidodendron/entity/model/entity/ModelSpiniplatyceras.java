@@ -403,8 +403,8 @@ public class ModelSpiniplatyceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.0F;
-        this.snail.offsetX = -0.4F;
+        this.snail.offsetY = -1.25F;
+        this.snail.offsetX = -0.54063F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(0);

@@ -680,8 +680,8 @@ public class ModelDilophosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Dilophosaurus.offsetY = 0.3F;
-        this.Dilophosaurus.offsetX = -0.3F;
+        this.Dilophosaurus.offsetY = 0.19312F;
+        this.Dilophosaurus.offsetX = -0.33563F;
         this.Dilophosaurus.rotateAngleY = (float)Math.toRadians(0);
         this.Dilophosaurus.rotateAngleX = (float)Math.toRadians(0);
         this.Dilophosaurus.rotateAngleZ = (float)Math.toRadians(0);

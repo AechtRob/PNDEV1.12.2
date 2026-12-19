@@ -16,6 +16,8 @@
 			"name": "Marmolatella sp.",
 			"entity": "lepidodendron:prehistoric_flora_marmolatella",
 			"rotate": false,
+			"scale": 1.396552,
+			"offset": -0.009375,
 			"default_rotation": 0
 		},
 		{

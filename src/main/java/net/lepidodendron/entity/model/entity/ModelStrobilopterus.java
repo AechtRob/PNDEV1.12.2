@@ -199,17 +199,16 @@ public class ModelStrobilopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.0F;
-        this.Body.offsetX = 2.0F;
+        this.Body.offsetY = -1.646845F;
+        this.Body.offsetX = 2.272914F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float)Math.toRadians(200);
-        this.Body.rotateAngleX = (float)Math.toRadians(8);
-        this.Body.rotateAngleZ = (float)Math.toRadians(-8);
+        this.Body.rotateAngleY = (float) Math.toRadians(180);
+        this.Body.rotateAngleX = (float) Math.toRadians(61);
+        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
         this.Body.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 4.031809F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(Body2, 0.0F, 0.05F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.05F, 0.0F);
         this.setRotateAngle(Body4, 0.0F, 0.05F, 0.0F);
@@ -273,7 +272,7 @@ public class ModelStrobilopterus extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -288,7 +287,7 @@ public class ModelStrobilopterus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraStrobilopterus ee = (EntityPrehistoricFloraStrobilopterus) entitylivingbaseIn;
         //Swimming pose:
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
                 if ((!ee.isReallySwimming()) && (ee.getAnimation() != ee.UNSWIM_ANIMATION)) {
                     //Walk pose:

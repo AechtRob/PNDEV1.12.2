@@ -650,8 +650,8 @@ public class ModelDryosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Dryosaurus.offsetY = 0.2F;
-        this.Dryosaurus.offsetX = 0.0F;
+        this.Dryosaurus.offsetY = 0.06236F;
+        this.Dryosaurus.offsetX = 0.06021F;
         this.Dryosaurus.offsetZ = 2.0F;
         this.Dryosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Dryosaurus.rotateAngleX = (float)Math.toRadians(1);

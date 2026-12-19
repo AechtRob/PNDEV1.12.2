@@ -16,6 +16,7 @@
 			"name": "P. berlinensis",
 			"entity": "lepidodendron:prehistoric_flora_plectodiscus",
 			"rotate": false,
+			"scale": 1.486239,
 			"default_rotation": 0
 		},
 		{

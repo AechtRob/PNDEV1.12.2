@@ -16,6 +16,7 @@
 			"name": "S. popularis",
 			"entity": "lepidodendron:prehistoric_flora_shonisaurus",
 			"rotate": false,
+			"scale": 0.960784,
 			"default_rotation": 0
 		},
 		{

@@ -481,8 +481,8 @@ public class ModelPrenocephale extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.1F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = 0.16579F;
+        this.main.offsetX = 0.18224F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(225);
         this.main.rotateAngleX = (float)Math.toRadians(14);

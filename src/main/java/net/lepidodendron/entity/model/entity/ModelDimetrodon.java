@@ -516,8 +516,8 @@ public class ModelDimetrodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.2F;
-        this.hips.offsetX = -0.25F;
+        this.hips.offsetY = -0.35703F;
+        this.hips.offsetX = -0.18711F;
         this.hips.offsetZ = 2.0F;
         this.hips.rotateAngleY = (float)Math.toRadians(230);
         this.hips.rotateAngleX = (float)Math.toRadians(-20);

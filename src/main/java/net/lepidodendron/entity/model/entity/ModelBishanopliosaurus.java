@@ -409,8 +409,8 @@ public class ModelBishanopliosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = 0.25F;
-        this.root.offsetX = 0.2F;
+        this.root.offsetY = 0.28125F;
+        this.root.offsetX = 0.21172F;
         this.root.offsetZ = 1.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);
@@ -611,7 +611,7 @@ public class ModelBishanopliosaurus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraBishanopliosaurus ee = (EntityPrehistoricFloraBishanopliosaurus) entitylivingbaseIn;
 
-        if (!ee.isReallyInWater()) {
+        if (isBeached(ee)) {
             animBeached(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
         else {

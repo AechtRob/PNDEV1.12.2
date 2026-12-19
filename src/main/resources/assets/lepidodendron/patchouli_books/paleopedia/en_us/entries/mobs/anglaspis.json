@@ -16,6 +16,7 @@
             "name": "A. macculloughi",
             "entity": "lepidodendron:prehistoric_flora_anglaspis",
             "rotate": false,
+            "scale": 1.34375,
             "default_rotation": 0
        	},
 		{

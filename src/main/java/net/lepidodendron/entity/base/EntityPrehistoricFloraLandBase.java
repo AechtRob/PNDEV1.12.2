@@ -34,6 +34,7 @@ import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.SoundCategory;
 import net.minecraft.util.SoundEvent;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RayTraceResult;
@@ -44,6 +45,8 @@ import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
+import java.util.ArrayList;
+import java.util.List;
 import javax.annotation.Nullable;
 
 public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFloraAgeableBase {
@@ -96,9 +99,26 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             return false;
         }
 
-        // Detect overlap with the entity's full block-collision volume, not
-        // only blocks whose material causes suffocation (for example panes).
-        return !this.world.getCollisionBoxes(this, this.getEntityBoundingBox()).isEmpty();
+        return hasSuffocatingCollision();
+    }
+
+    protected boolean hasSuffocatingCollision() {
+        AxisAlignedBB bounds = getEntityBoundingBox();
+        for (AxisAlignedBB collision : world.getCollisionBoxes(this, bounds)) {
+            // Nests can appear under the parent's feet. Ignore only the nest's own
+            // shapes so a wall or pane overlapping the same animal still counts.
+            BlockPos pos = new BlockPos(collision.minX, collision.minY, collision.minZ);
+            IBlockState state = world.getBlockState(pos);
+            if (state.getBlock() != BlockNest.block) {
+                return true;
+            }
+            List<AxisAlignedBB> nestBoxes = new ArrayList<>(2);
+            state.addCollisionBoxToList(world, pos, bounds, nestBoxes, this, false);
+            if (!nestBoxes.contains(collision)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override

@@ -344,8 +344,8 @@ public class ModelGenibatrachus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -2.4F;
-        this.hips.offsetX = -0.138F;
+        this.hips.offsetY = -3.025F;
+        this.hips.offsetX = -0.29425F;
         this.hips.rotateAngleY = (float)Math.toRadians(200);
         this.hips.rotateAngleX = (float)Math.toRadians(48);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);

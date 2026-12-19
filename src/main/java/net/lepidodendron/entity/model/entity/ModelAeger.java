@@ -409,8 +409,8 @@ public class ModelAeger extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -2.81417F;
-        this.bone.offsetX = -0.23967F;
+        this.bone.offsetY = -2.7725F;
+        this.bone.offsetX = -0.073F;
         this.bone.rotateAngleY = (float) Math.toRadians(210);
         this.bone.rotateAngleX = (float) Math.toRadians(8);
         this.bone.rotateAngleZ = (float) Math.toRadians(-4);
@@ -440,6 +440,7 @@ public class ModelAeger extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.bone.offsetY = 1.25F;
@@ -447,7 +448,7 @@ public class ModelAeger extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body1, this.body2, this.body3, this.body4, this.body5, this.body6};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.4F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -469,7 +470,7 @@ public class ModelAeger extends ModelBasePalaeopedia {
             float degreeLeg = 0.45F;
             float degreeFront = (float) Math.toRadians(27.5);
 
-            if(e.isInWater()) {
+            if(!beached) {
                 this.chainWave(Tail, speed * 0.65F, tailVdegree, -2, f2, 1);
                 this.flap(legL1, speedLeg, -degreeLeg, false, 0, -0.5F, f2, 0.7F);
                 this.flap(legR1, speedLeg, degreeLeg, false, 0, 0.5F, f2, 0.7F);
@@ -528,7 +529,7 @@ public class ModelAeger extends ModelBasePalaeopedia {
                 this.walk(legR7, speedLeg * 0.2F, degreeLeg * 0.2F, true, 5.5F, 0.5F, f2, 0.7F);
             }
 
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.bone.offsetY = 1.25F;
                 this.bone.rotateAngleZ = (float)Math.toRadians(90);
                 this.antennaL3.rotateAngleZ = (float)Math.toRadians(90);

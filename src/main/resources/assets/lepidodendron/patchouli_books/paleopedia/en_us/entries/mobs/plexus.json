@@ -16,6 +16,7 @@
 			"name": "P. ricei",
 			"entity": "lepidodendron:prehistoric_flora_plexus",
 			"rotate": false,
+			"scale": 1.058824,
 			"default_rotation": 0
 		},
 		{

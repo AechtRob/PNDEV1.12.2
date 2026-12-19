@@ -392,6 +392,7 @@ public class ModelDunkleosteus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
@@ -403,7 +404,7 @@ public class ModelDunkleosteus extends ModelBasePalaeopedia {
         float inwater = 1f;
         if (f3 == 0.0F) {
             still = 0.3F;}
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.3F;
             inwater = 0.5F;
         }
@@ -414,7 +415,7 @@ public class ModelDunkleosteus extends ModelBasePalaeopedia {
 
         this.chainWave(fishTail, speed * still, 0.02F * still, -3, f2, 0.8F * still);
         this.chainSwing(fishTail, speed * still, 0.4F * still, -3, f2, 0.6F * still);
-        if (e.isInWater()) {
+        if (!beached) {
             this.swing(Bodyfront, speed, 0.3F, true, 0, 0, f2, 1);
         }
         else {
@@ -430,7 +431,7 @@ public class ModelDunkleosteus extends ModelBasePalaeopedia {
         this.flap(Rightpelvicfin, (float) (speed * 0.65), -0.3F * inwater, true, 0.8F, -0.1F, f2, 1 * inwater);
         this.swing(Rightpelvicfin, (float) (speed * 0.65), -0.2F * inwater, true, 0, 0, f2, 1 * inwater);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             this.Bodyfront.offsetY = 1F;
             this.bob(Bodyfront, -speed * 1.8F, 2.5F, false, f2, 1);

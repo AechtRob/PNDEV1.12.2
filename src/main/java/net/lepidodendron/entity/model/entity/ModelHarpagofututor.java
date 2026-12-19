@@ -369,8 +369,8 @@ public class ModelHarpagofututor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.3F;
-        this.head.offsetX = 1.75F;
+        this.head.offsetY = -1.62813F;
+        this.head.offsetX = 1.70312F;
         this.head.offsetZ = 2.0F;
         this.head.rotateAngleY = (float)Math.toRadians(-115);
         this.head.rotateAngleX = (float)Math.toRadians(15);
@@ -400,6 +400,7 @@ public class ModelHarpagofututor extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.root.offsetY = 1.4F;
@@ -408,7 +409,7 @@ public class ModelHarpagofututor extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.body2, this.body3, this.body4, this.body5};
         float speed = 0.4F;
         EntityPrehistoricFloraAgeableBase ee = (EntityPrehistoricFloraAgeableBase) e;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -424,7 +425,7 @@ public class ModelHarpagofututor extends ModelBasePalaeopedia {
             this.flap(leftPelvic, (float) (speed * 0.75), 0.3F, true, 1, 0, f2, 0.5F);
             this.flap(rightPelvic, (float) (speed * 0.75), 0.3F, true, 1, 0, f2, 0.5F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.head.rotateAngleZ = (float) Math.toRadians(90);
 
                 //this.root.offsetY = 1.25F;

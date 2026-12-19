@@ -325,8 +325,8 @@ public class ModelRhadinosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -2.8F;
-        this.Hips.offsetX = -0.5F;
+        this.Hips.offsetY = -3.87143F;
+        this.Hips.offsetX = -0.07589F;
         this.Hips.rotateAngleY = (float)Math.toRadians(210);
         this.Hips.rotateAngleX = (float)Math.toRadians(18);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-8);

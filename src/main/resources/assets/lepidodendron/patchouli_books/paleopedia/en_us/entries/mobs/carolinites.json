@@ -16,6 +16,7 @@
 			"name": "C. bulbosa",
 			"entity": "lepidodendron:prehistoric_flora_carolinites",
 			"rotate": false,
+			"scale": 1.038462,
 			"default_rotation": 0
 		},
 		{

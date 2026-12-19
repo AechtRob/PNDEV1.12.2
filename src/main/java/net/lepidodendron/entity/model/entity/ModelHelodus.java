@@ -313,7 +313,7 @@ public class ModelHelodus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.main.offsetY = -0.8F;
-        this.main.offsetX = 0.8F;
+        this.main.offsetX = 0.9375F;
         this.main.rotateAngleY = (float)Math.toRadians(200);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
@@ -341,6 +341,7 @@ public class ModelHelodus extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.main.offsetY = 1.4F;
@@ -349,7 +350,7 @@ public class ModelHelodus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4};
         float speed = 0.4F;
         EntityPrehistoricFloraAgeableBase ee = (EntityPrehistoricFloraAgeableBase) e;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -365,7 +366,7 @@ public class ModelHelodus extends ModelBasePalaeopedia {
             this.flap(backLeftFin, (float) (speed * 0.75), 0.3F, true, 1, 0, f2, 0.5F);
             this.flap(backRightFin, (float) (speed * 0.75), 0.3F, true, 1, 0, f2, 0.5F);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.main.rotateAngleZ = (float) Math.toRadians(90);
 
                 //this.main.offsetY = 1.25F;

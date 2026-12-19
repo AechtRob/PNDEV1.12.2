@@ -353,8 +353,8 @@ public class ModelAraripesuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.10F;
-        this.main.offsetX = -0.25F;
+        this.main.offsetY = -1.11603F;
+        this.main.offsetX = -0.17788F;
         this.main.rotateAngleY = (float)Math.toRadians(222);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);

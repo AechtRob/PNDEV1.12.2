@@ -436,8 +436,8 @@ public class ModelTetraceratops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Tetraceratops.offsetY = -0.8F;
-        this.Tetraceratops.offsetX = 0.0F;
+        this.Tetraceratops.offsetY = -1.13333F;
+        this.Tetraceratops.offsetX = -0.10417F;
         this.Tetraceratops.offsetZ = 2.0F;
         this.Tetraceratops.rotateAngleY = (float)Math.toRadians(120);
         this.Tetraceratops.rotateAngleX = (float)Math.toRadians(0);

@@ -371,8 +371,8 @@ public class ModelSasayamamylos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.20F;
-        this.root.offsetX = -0.2F;
+        this.root.offsetY = -2.45298F;
+        this.root.offsetX = 0.02321F;
         this.root.rotateAngleY = (float)Math.toRadians(250);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);

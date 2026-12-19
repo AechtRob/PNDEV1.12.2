@@ -440,8 +440,8 @@ public class ModelMobulavermis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Head.offsetY = -2.9F;
-        this.Head.offsetX = 0.4F;
+        this.Head.offsetY = -3.05203F;
+        this.Head.offsetX = 0.45068F;
         this.Head.rotateAngleY = (float)Math.toRadians(200);
         this.Head.rotateAngleX = (float)Math.toRadians(8);
         this.Head.rotateAngleZ = (float)Math.toRadians(-8);
@@ -473,6 +473,7 @@ public class ModelMobulavermis extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
         //this.head.offsetY = 1.18F;
@@ -497,7 +498,7 @@ public class ModelMobulavermis extends ModelBasePalaeopedia {
             //tailHdegree = 0.6F * 0.2F;
             tailSwing = 0.6F * 0.2F;
         }
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F * 0.2F;
         }
 
@@ -550,7 +551,7 @@ public class ModelMobulavermis extends ModelBasePalaeopedia {
         this.flap(leftFlipper13, 0.5F, -degreeFin, false, 9.0F, -0.4F, f2, 0.7F);
         this.flap(rightFlipper13, 0.5F, degreeFin, false, 9.0F, 0.4F, f2, 0.7F);
 
-        if (!e.isInWater()) {
+        if (beached) {
             //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
             //this.Head.offsetY = 1.2F - 1.18F;
             this.bob(Head, -speed * 5F, 1.5F, false, f2, 1);

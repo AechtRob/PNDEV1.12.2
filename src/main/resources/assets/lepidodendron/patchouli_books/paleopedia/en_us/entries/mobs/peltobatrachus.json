@@ -16,6 +16,7 @@
             "name": "P. pustulatus",
             "entity": "lepidodendron:prehistoric_flora_peltobatrachus",
             "rotate": false,
+            "scale": 1.457627,
             "default_rotation": 0
        	},
 		{

@@ -16,9 +16,9 @@
 			"name": "Belonostomus sp.",
 			"entity": "lepidodendron:prehistoric_flora_belonostomus_cretaceous",
 			"rotate": false,
-			"scale": 2.1212,
+			"scale": 2.606046,
 			"offset": -0.33437,
-			"default_rotation": 0
+			"default_rotation": 4
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_belonostomus_cretaceous",

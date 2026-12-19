@@ -578,8 +578,8 @@ public class ModelCumnoria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Cumnoria.offsetY = -0.2F;
-        this.Cumnoria.offsetX = 0.0F;
+        this.Cumnoria.offsetY = -0.4035F;
+        this.Cumnoria.offsetX = -0.011F;
         this.Cumnoria.rotateAngleY = (float)Math.toRadians(220);
         this.Cumnoria.rotateAngleX = (float)Math.toRadians(1);
         this.Cumnoria.rotateAngleZ = (float)Math.toRadians(1);

@@ -216,8 +216,8 @@ public class ModelCameroceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.8F;
-        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.82604F;
+        this.body.offsetX = -0.01042F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
@@ -249,7 +249,7 @@ public class ModelCameroceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraCameroceras ee = (EntityPrehistoricFloraCameroceras) entitylivingbodyIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbodyIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -374,6 +374,7 @@ public class ModelCameroceras extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         //this.resetToDefaultPose();
 
@@ -381,12 +382,12 @@ public class ModelCameroceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraCameroceras ee = (EntityPrehistoricFloraCameroceras) e;
         this.body.rotateAngleX = (float) Math.toRadians(((EntityPrehistoricFloraCameroceras) e).bodyAngle);
-        if(e.isInWater() && !((EntityPrehistoricFloraCameroceras) e).canBeVertical()) {
+        if(!beached && !((EntityPrehistoricFloraCameroceras) e).canBeVertical()) {
             this.body.rotateAngleY = (float) Math.toRadians(180);
         }
 
 
-        if (!e.isInWater()) {
+        if (beached) {
             this.body.rotateAngleZ = (float) Math.toRadians(90);
             this.body.offsetX = -1f;
         }

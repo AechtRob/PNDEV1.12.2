@@ -583,7 +583,7 @@ public class ModelNipponites extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraNipponites ee = (EntityPrehistoricFloraNipponites) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -721,7 +721,7 @@ public class ModelNipponites extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraNipponites ee = (EntityPrehistoricFloraNipponites) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

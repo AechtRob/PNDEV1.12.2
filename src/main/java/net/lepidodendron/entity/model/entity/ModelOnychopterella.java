@@ -180,8 +180,8 @@ public class ModelOnychopterella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.8F;
-        this.Body.offsetX = 0.2F;
+        this.Body.offsetY = -0.84464F;
+        this.Body.offsetX = 0.2558F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(1);
@@ -233,7 +233,7 @@ public class ModelOnychopterella extends ModelBasePalaeopedia {
                 this.chainWave(fishTail, speed, 0.05F, -0.6F, f2, 0.6F);
             }
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 this.chainSwing(fishTail, speed, 0.01F, -2, f2, 1);
             }
         }
@@ -245,7 +245,7 @@ public class ModelOnychopterella extends ModelBasePalaeopedia {
         EntityPrehistoricFloraOnychopterella ee = (EntityPrehistoricFloraOnychopterella) entitylivingbaseIn;
         //Swimming pose:
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
             if ((!ee.isReallySwimming())) {
                 //Walk pose:
                 if (ee.getIsFast()) {

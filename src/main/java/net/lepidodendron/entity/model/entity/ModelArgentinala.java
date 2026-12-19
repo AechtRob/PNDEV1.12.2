@@ -193,8 +193,8 @@ public class ModelArgentinala extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.6F;
-        this.body.offsetX = 0.15F;
+        this.body.offsetY = -3.11724F;
+        this.body.offsetX = 0.02069F;
         this.body.rotateAngleY = (float)Math.toRadians(-10);
         this.body.rotateAngleX = (float)Math.toRadians(60);
         this.body.rotateAngleZ = (float)Math.toRadians(-50);

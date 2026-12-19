@@ -16,7 +16,9 @@
 			"name": "E. prestvicii",
 			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_eophrynus",
 			"rotate": false,
-			"default_rotation": 0
+			"scale": 1.231245,
+			"offset": 0.005594,
+			"default_rotation": 15
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_eophrynus",

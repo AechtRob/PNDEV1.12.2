@@ -161,8 +161,8 @@ public class ModelInversoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.0F;
-        this.base.offsetX = -0.2F;
+        this.base.offsetY = -0.94048F;
+        this.base.offsetX = -0.21488F;
         this.base.rotateAngleY = (float)Math.toRadians(242);
         this.base.rotateAngleX = (float)Math.toRadians(-18);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
@@ -192,7 +192,7 @@ public class ModelInversoceras extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraInversoceras ee = (EntityPrehistoricFloraInversoceras) entitylivingbaseIn;
 
-        if(ee.isReallyInWater()) {
+        if(!isBeached(ee)) {
             animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         }
 
@@ -235,7 +235,7 @@ public class ModelInversoceras extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraInversoceras ee = (EntityPrehistoricFloraInversoceras) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.base.rotateAngleZ = (float) Math.toRadians(90);
             this.base.offsetX = -0.5f;
         }

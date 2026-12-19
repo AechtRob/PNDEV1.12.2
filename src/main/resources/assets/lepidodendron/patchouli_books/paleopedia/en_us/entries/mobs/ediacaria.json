@@ -16,6 +16,8 @@
 			"name": "E. flindersi",
 			"entity": "lepidodendron:prehistoric_flora_ediacaria",
 			"rotate": false,
+			"scale": 1.408696,
+			"offset": 0.009375,
 			"default_rotation": 0
 		},
 		{

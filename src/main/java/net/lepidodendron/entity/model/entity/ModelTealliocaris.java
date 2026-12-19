@@ -366,7 +366,7 @@ public class ModelTealliocaris extends ModelBasePalaeopedia {
             //this.swing(cheliceraL, 0.3F, -0.1F, false, 0, -0.1F, f2, 0.6F);
             //this.swing(cheliceraR, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.6F);
 
-            if (!e.isInWater()) {
+            if (isBeached(e)) {
                 //this.Bodyfront.rotateAngleZ = (float) Math.toRadians(90);
                // this.body.offsetY = 0.2F;
                 //this.bob(body, -speed * 1.5F, 2F, false, f2, 1);
@@ -382,7 +382,7 @@ public class ModelTealliocaris extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPygocephalomorpha ee = (EntityPrehistoricFloraPygocephalomorpha) entitylivingbaseIn;
         //Swimming pose:
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
                 //Walk pose:
                 animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);
 //            else { //in water but not moving:

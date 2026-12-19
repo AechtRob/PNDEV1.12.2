@@ -499,8 +499,8 @@ public class ModelAustralovenator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Australovenator.offsetY = 0.00F;
-        this.Australovenator.offsetX = 0.2F;
+        this.Australovenator.offsetY = -0.84219F;
+        this.Australovenator.offsetX = 0.2875F;
         this.Australovenator.rotateAngleY = (float)Math.toRadians(230);
         this.Australovenator.rotateAngleX = (float)Math.toRadians(0);
         this.Australovenator.rotateAngleZ = (float)Math.toRadians(-0);

@@ -428,8 +428,8 @@ public class ModelOphiacodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.ophiacodon.offsetY = -0.4F;
-        this.ophiacodon.offsetX = 0.0F;
+        this.ophiacodon.offsetY = -0.47305F;
+        this.ophiacodon.offsetX = 0.00812F;
         this.ophiacodon.offsetZ = 2.0F;
         this.ophiacodon.rotateAngleY = (float)Math.toRadians(120);
         this.ophiacodon.rotateAngleX = (float)Math.toRadians(1);

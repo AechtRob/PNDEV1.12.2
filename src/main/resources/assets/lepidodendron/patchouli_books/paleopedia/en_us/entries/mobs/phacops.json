@@ -16,6 +16,7 @@
             "name": "P. latifrons",
             "entity": "lepidodendron:prehistoric_flora_phacops",
             "rotate": false,
+            "scale": 1.218045,
             "default_rotation": 0
        	},
 		{

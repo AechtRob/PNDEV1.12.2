@@ -290,8 +290,8 @@ public class ModelCasineria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.casineria.offsetY = -0.4F;
-        this.casineria.offsetX = 0.2F;
+        this.casineria.offsetY = -0.44583F;
+        this.casineria.offsetX = 0.19167F;
         this.casineria.offsetZ = 2.0F;
         this.casineria.rotateAngleY = (float)Math.toRadians(120);
         this.casineria.rotateAngleX = (float)Math.toRadians(1);

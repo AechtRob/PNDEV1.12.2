@@ -16,6 +16,7 @@
 			"name": "P. kirktonensis",
 			"entity": "lepidodendron:prehistoric_flora_scorpion_pulmonoscorpius",
 			"rotate": false,
+			"offset": -0.0125,
 			"default_rotation": 0
 		},
 		{

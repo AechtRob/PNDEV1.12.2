@@ -16,6 +16,7 @@
 			"name": "P. kellyi",
 			"entity": "lepidodendron:prehistoric_flora_phillipsia",
 			"rotate": false,
+			"scale": 1.306452,
 			"default_rotation": 0
 		},
 		{

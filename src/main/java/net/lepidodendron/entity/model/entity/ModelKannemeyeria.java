@@ -385,8 +385,8 @@ public class ModelKannemeyeria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = 1.60F;
-        this.hip.offsetX = 0.65F;
+        this.hip.offsetY = 1.52428F;
+        this.hip.offsetX = 0.66514F;
         this.hip.rotateAngleY = (float)Math.toRadians(130);
         this.hip.rotateAngleX = (float)Math.toRadians(2);
         this.hip.rotateAngleZ = (float)Math.toRadians(0);

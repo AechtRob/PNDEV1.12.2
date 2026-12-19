@@ -347,8 +347,8 @@ public class ModelVinctifer extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.martillichthys.offsetY = -1.0F;
-        this.martillichthys.offsetX = 0.2F;
+        this.martillichthys.offsetY = -0.98214F;
+        this.martillichthys.offsetX = 0.1375F;
         this.martillichthys.rotateAngleY = (float)Math.toRadians(130);
         this.martillichthys.rotateAngleX = (float)Math.toRadians(-6);
         this.martillichthys.rotateAngleZ = (float)Math.toRadians(-2);
@@ -379,12 +379,13 @@ public class ModelVinctifer extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] fishTail = {this.tail2, this.tail3, this.tail4};
         float speed = 0.25F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -399,7 +400,7 @@ public class ModelVinctifer extends ModelBasePalaeopedia {
             this.flap(pelvic_fin, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
             this.flap(pelvic_fin2, (float) (speed * 0.75), -0.2F, true, 0, 0, f2, 1);
 
-            if (!e.isInWater()) {
+            if (beached) {
                 this.martillichthys.rotateAngleZ = (float) Math.toRadians(90);
                 if (e instanceof EntityPrehistoricFloraSaurichthysMarine) {
                     this.martillichthys.offsetY = 1.2F;

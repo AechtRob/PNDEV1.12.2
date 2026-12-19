@@ -326,7 +326,7 @@ public class ModelThalattosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.62281F;
+        this.Body.offsetY = -0.65452F;
         this.Body.offsetX = 0.51837F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
@@ -386,7 +386,7 @@ public class ModelThalattosuchus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] finPelvicLeft = {this.leftUpperLegL, this.leftLowerLegL, this.leftFootL};
         AdvancedModelRenderer[] finPelvicRight = {this.rightUpperLegL, this.rightLowerLegL, this.rightFootL};
 
-        if (!Dako.isReallyInWater()) { //will never happen as it should not be on land
+        if (isBeached(Dako)) { //will never happen as it should not be on land
             float speed = 0.3F;
             float outOfWater = 1.45f;
             this.Body.offsetY = 0.05F;
@@ -422,7 +422,7 @@ public class ModelThalattosuchus extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
         EntityPrehistoricFloraThalattosuchus ee = (EntityPrehistoricFloraThalattosuchus) entitylivingbaseIn;
 
-        if (ee.isReallyInWater()) {
+        if (!isBeached(ee)) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking

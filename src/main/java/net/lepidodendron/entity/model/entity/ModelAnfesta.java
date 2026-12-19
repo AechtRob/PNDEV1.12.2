@@ -53,13 +53,13 @@ public class ModelAnfesta extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.4F;
-        this.main.offsetX = -0.138F;
-        this.main.rotateAngleY = (float)Math.toRadians(200);
-        this.main.rotateAngleX = (float)Math.toRadians(25);
-        this.main.rotateAngleZ = (float)Math.toRadians(-8);
+        this.main.offsetY = -2.470396F;
+        this.main.offsetX = -0.120629F;
+        this.main.rotateAngleY = (float) Math.toRadians(180);
+        this.main.rotateAngleX = (float) Math.toRadians(73);
+        this.main.rotateAngleZ = (float) Math.toRadians(-32);
         this.main.scaleChildren = true;
-        float scaler = 4.33F;
+        float scaler = 4.600816F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

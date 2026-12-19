@@ -265,17 +265,16 @@ public class ModelRolfeia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.8F;
-        this.body.offsetX = 1.6F;
+        this.body.offsetY = -1.885133F;
+        this.body.offsetX = 1.673557F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(120);
-        this.body.rotateAngleX = (float)Math.toRadians(0);
-        this.body.rotateAngleZ = (float)Math.toRadians(0);
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(61);
+        this.body.rotateAngleZ = (float) Math.toRadians(-52);
         this.body.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 4.964106F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
         this.setRotateAngle(body2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
         //End of pose, now render the model:
@@ -309,7 +308,7 @@ public class ModelRolfeia extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Tail = {this.body2, this.tail};
         AdvancedModelRenderer[] Gills = {this.bookgill1, this.bookgill2, this.bookgill3, this.bookgill4, this.bookgill5, this.bookgill6};
 
-        if (isAtBottom || !e.isInWater()) {
+        if (isAtBottom || isBeached(e)) {
             this.chainWave(Gills, 0.5F, 0.05f, -2, f2, 0F);
             //Left
             this.swing(legleft, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);

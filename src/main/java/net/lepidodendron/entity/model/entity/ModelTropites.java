@@ -242,7 +242,7 @@ public class ModelTropites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.2F;
+        this.main.offsetY = -2.39231F;
         this.main.offsetX = 0.4F;
         this.main.rotateAngleY = (float)Math.toRadians(292);
         this.main.rotateAngleX = (float)Math.toRadians(-18);
@@ -338,7 +338,7 @@ public class ModelTropites extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraTropites ee = (EntityPrehistoricFloraTropites) e;
 
-        if (!e.isInWater()) {
+        if (isBeached(e)) {
             this.main.rotateAngleZ = (float) Math.toRadians(90);
             this.main.offsetY = 0f;
         }

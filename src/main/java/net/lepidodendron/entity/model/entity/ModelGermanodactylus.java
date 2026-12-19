@@ -454,7 +454,7 @@ public class ModelGermanodactylus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.2F;
+        this.root.offsetY = -2.38564F;
         this.root.offsetX = 0.2F;
         this.root.rotateAngleY = (float)Math.toRadians(130);
         this.root.rotateAngleX = (float)Math.toRadians(0);

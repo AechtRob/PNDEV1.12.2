@@ -426,13 +426,13 @@ public class ModelTuzoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = 0.038F;
-        this.body.rotateAngleY = (float)Math.toRadians(222);
-        this.body.rotateAngleX = (float)Math.toRadians(42);
-        this.body.rotateAngleZ = (float)Math.toRadians(-12);
+        this.body.offsetY = -1.744395F;
+        this.body.offsetX = 0.494227F;
+        this.body.rotateAngleY = (float) Math.toRadians(180);
+        this.body.rotateAngleX = (float) Math.toRadians(73);
+        this.body.rotateAngleZ = (float) Math.toRadians(-32);
         this.body.scaleChildren = true;
-        float scaler = 3.63F;
+        float scaler = 3.697163F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -453,13 +453,14 @@ public class ModelTuzoia extends ModelBasePalaeopedia {
 
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
+        final boolean beached = isBeached(e);
         super.setRotationAngles(f, f1, f2, f3, f4, f5, e);
         this.resetToDefaultPose();
 
         AdvancedModelRenderer[] Tail = {this.tail};
 
         float speed = 0.4F;
-        if (!e.isInWater()) {
+        if (beached) {
             speed = 0.7F;
         }
         if (e instanceof EntityLiving && !((EntityLiving) e).isAIDisabled()) {
@@ -500,7 +501,7 @@ public class ModelTuzoia extends ModelBasePalaeopedia {
             this.flap(legright11, speedLeg, degreeLeg, false, 5.0F, 0.5F, f2, 0.7F);
             this.flap(legleft12, speedLeg, -degreeLeg, false, 5.5F, -0.5F, f2, 0.7F);
             this.flap(legright12, speedLeg, degreeLeg, false, 5.5F, 0.5F, f2, 0.7F);
-            if (!e.isInWater()) {
+            if (beached) {
                 //this.Main_Body.offsetY = 0.4F;
 //                this.Main_Body.rotateAngleZ = (float) Math.toRadians(90);
             }

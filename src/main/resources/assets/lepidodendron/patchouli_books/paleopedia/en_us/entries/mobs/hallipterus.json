@@ -16,6 +16,7 @@
 			"name": "H. excelsior",
 			"entity": "lepidodendron:prehistoric_flora_hallipterus",
 			"rotate": false,
+			"scale": 1.125,
 			"default_rotation": 0
 		},
 		{
