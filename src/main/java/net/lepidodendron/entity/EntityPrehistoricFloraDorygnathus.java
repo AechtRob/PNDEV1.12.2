@@ -162,7 +162,7 @@ public class EntityPrehistoricFloraDorygnathus extends EntityPrehistoricFloraLan
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 9 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
@@ -273,7 +273,7 @@ public class EntityPrehistoricFloraDorygnathus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 15;
 	}
 
 	@Override

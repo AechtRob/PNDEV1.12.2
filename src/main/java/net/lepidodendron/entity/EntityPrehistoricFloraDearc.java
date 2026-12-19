@@ -164,7 +164,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 12 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
@@ -275,7 +275,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 13;
 	}
 
 	@Override

@@ -146,7 +146,7 @@ public class EntityPrehistoricFloraIstiodactylus extends EntityPrehistoricFloraL
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 7 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 		AnimationHandler.INSTANCE.updateAnimations(this);

@@ -155,7 +155,7 @@ public class EntityPrehistoricFloraHarpactognathus extends EntityPrehistoricFlor
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 12 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
@@ -266,7 +266,7 @@ public class EntityPrehistoricFloraHarpactognathus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 13;
 	}
 
 	@Override

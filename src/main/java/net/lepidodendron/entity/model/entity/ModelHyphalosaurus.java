@@ -643,7 +643,13 @@ public class ModelHyphalosaurus extends ModelBasePalaeopedia {
             }
 
         }
-        if (ee.getAnimation() == ee.EAT_ANIMATION) {
+        if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
+            // Snap shut on the same tick as launchAttack().
+            float progress = Math.min(1.0F, (ee.getAnimationTick() + partialTickTime) / 8.0F);
+            float bite = (float) Math.toRadians(22.25) * Math.min(progress * 1.5F, (1.0F - progress) * 3.0F);
+            jaw.rotateAngleX += bite;
+            jaw2.rotateAngleX += bite;
+        } else if (ee.getAnimation() == ee.EAT_ANIMATION) {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
 

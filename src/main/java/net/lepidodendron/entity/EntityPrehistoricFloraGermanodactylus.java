@@ -305,7 +305,7 @@ public class EntityPrehistoricFloraGermanodactylus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 10;
 	}
 
 	@Override

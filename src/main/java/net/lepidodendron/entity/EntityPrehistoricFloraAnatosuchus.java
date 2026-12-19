@@ -84,7 +84,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 7;
+		return 10;
 	}
 
 	@Override
@@ -396,7 +396,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 9 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
