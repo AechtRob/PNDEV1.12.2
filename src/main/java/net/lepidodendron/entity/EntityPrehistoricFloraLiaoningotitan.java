@@ -555,6 +555,9 @@ public class EntityPrehistoricFloraLiaoningotitan extends EntityPrehistoricFlora
 
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.023823;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

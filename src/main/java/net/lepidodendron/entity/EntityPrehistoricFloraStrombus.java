@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.entity.ai.DietString;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraStrombus extends EntityPrehistoricFloraSlitheringWaterBase implements ITrappableWater {
+public class EntityPrehistoricFloraStrombus extends EntityPrehistoricFloraSlitheringWaterBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_STROMBUS;
+	}
+
 
 	private static final DataParameter<Integer> MOVETICKS = EntityDataManager.createKey(EntityPrehistoricFloraStrombus.class, DataSerializers.VARINT);
 	private static final DataParameter<Integer> OFFSETTICKS = EntityDataManager.createKey(EntityPrehistoricFloraStrombus.class, DataSerializers.VARINT);

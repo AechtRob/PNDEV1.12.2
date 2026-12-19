@@ -224,15 +224,15 @@ public class EntityPrehistoricFloraMawsonia extends EntityPrehistoricFloraAgeabl
     public static double upperfrontverticallinedepth(String variant) { return 2.064063; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double upperbackverticallinedepth(String variant) { return 2.000313; }
-    public static double upperbacklineoffset(String variant) { return 0.303426; }
-    public static double upperbacklineoffsetperpendiular(String variant) { return -1.362139; }
+    public static double upperbackverticallinedepth(String variant) { return 1.993229; }
+    public static double upperbacklineoffset(String variant) { return 0.110605; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.668337; }
     public static double lowerfrontverticallinedepth(String variant) { return 1.777724; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 1.841474; }
-    public static double lowerbacklineoffset(String variant) { return 0.138139; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return -1.392721; }
+    public static double lowerbackverticallinedepth(String variant) { return 1.686654; }
+    public static double lowerbacklineoffset(String variant) { return 0.148131; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.61699; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return net.lepidodendron.entity.render.entity.RenderMawsonia.TEXTURE;

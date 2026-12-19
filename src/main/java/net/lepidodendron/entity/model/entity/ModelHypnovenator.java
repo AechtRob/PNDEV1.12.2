@@ -630,11 +630,12 @@ public class ModelHypnovenator extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.body.offsetX = -0.0F;
-        this.body.offsetY = -0.029959F;
-        this.body.offsetZ = -0.014665F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck4.offsetY = -this.neck4.rotationPointY * 0.01F;
+        this.neck4.offsetZ = 0.003F - this.neck4.rotationPointZ * 0.01F;
+        this.neck4.offsetX = -this.neck4.rotationPointX * 0.01F;
+        this.neck4.render(0.01F);
+        this.neck4.offsetX = this.neck4.offsetY = this.neck4.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

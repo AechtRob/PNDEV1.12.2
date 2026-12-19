@@ -212,7 +212,7 @@ public class EntityPrehistoricFloraGroenlandaspis extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -0.02;
+		return 0.138853;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

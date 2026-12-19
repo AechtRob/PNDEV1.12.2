@@ -260,6 +260,9 @@ public class EntityPrehistoricFloraDimetrodon_teutonis extends EntityPrehistoric
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_DIMETRODON_TEUTONIS;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.018616;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

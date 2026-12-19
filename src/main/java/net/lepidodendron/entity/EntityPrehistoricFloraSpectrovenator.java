@@ -426,6 +426,9 @@ public class EntityPrehistoricFloraSpectrovenator extends EntityPrehistoricFlora
 
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.018555;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

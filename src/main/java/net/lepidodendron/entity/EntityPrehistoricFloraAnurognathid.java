@@ -777,6 +777,7 @@ public class EntityPrehistoricFloraAnurognathid extends EntityPrehistoricFloraLa
 	}
 
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
+		if ("dendrorhynchoides".equalsIgnoreCase(variant)) return 0.98;
 		return 0.95;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {

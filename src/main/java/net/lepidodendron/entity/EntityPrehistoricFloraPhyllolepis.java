@@ -350,7 +350,7 @@ public class EntityPrehistoricFloraPhyllolepis extends EntityPrehistoricFloraSwi
     //Rendering taxidermy:
     //--------------------
     public static double offsetWall(@Nullable String variant) {
-        return -0.225;
+        return 0.015305;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
@@ -367,12 +367,12 @@ public class EntityPrehistoricFloraPhyllolepis extends EntityPrehistoricFloraSwi
         return 0.0;
     }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.4;
+        return 0.084981;
     }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
-    public static double lowerfrontlineoffset(@Nullable String variant) {return -0.;}
+    public static double lowerfrontlineoffset(@Nullable String variant) {return 0.00215;}
     public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
         return -0.0;
     }

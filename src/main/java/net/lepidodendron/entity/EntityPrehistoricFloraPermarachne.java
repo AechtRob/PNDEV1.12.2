@@ -233,6 +233,9 @@ public class EntityPrehistoricFloraPermarachne extends EntityPrehistoricFloraLan
 		return 0.26F;
 	}
 	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.05378;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -258,7 +261,7 @@ public class EntityPrehistoricFloraPermarachne extends EntityPrehistoricFloraLan
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

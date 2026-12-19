@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -38,7 +41,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraTiarajudens extends EntityPrehistoricFloraLandBase implements ITrappableLand {
+public class EntityPrehistoricFloraTiarajudens extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_TIARAJUDENS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -369,6 +378,9 @@ public class EntityPrehistoricFloraTiarajudens extends EntityPrehistoricFloraLan
 	}
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.022663;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -33,7 +36,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraProganochelys extends EntityPrehistoricFloraLandBase implements ITrappableLand {
+public class EntityPrehistoricFloraProganochelys extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_PROGANOCHELYS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -267,7 +276,7 @@ public class EntityPrehistoricFloraProganochelys extends EntityPrehistoricFloraL
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.15;
+		return 0.134659;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

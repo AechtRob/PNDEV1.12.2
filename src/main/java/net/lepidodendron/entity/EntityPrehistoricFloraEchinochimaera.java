@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -37,7 +40,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraEchinochimaera extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraEchinochimaera extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_ECHINOCHIMAERA;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -440,7 +449,7 @@ public class EntityPrehistoricFloraEchinochimaera extends EntityPrehistoricFlora
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderEchinochimaera.TEXTURE_F;
 		}
 		return RenderEchinochimaera.TEXTURE;
@@ -450,7 +459,7 @@ public class EntityPrehistoricFloraEchinochimaera extends EntityPrehistoricFlora
 		return RenderDisplays.modelEchinochimaera;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderEchinochimaera.getScaler() * 0.6F;
 		}
 		return RenderEchinochimaera.getScaler();

@@ -529,7 +529,7 @@ public class EntityPrehistoricFloraMicrobrachius extends EntityPrehistoricFloraA
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.04F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.2;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.218;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
@@ -547,7 +547,7 @@ public class EntityPrehistoricFloraMicrobrachius extends EntityPrehistoricFloraA
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderMicrobrachius.TEXTURE_F;
 		}
 		return RenderMicrobrachius.TEXTURE;

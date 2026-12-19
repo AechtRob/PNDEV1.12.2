@@ -139,6 +139,9 @@ public class EntityPrehistoricFloraTeinolophos extends EntityPrehistoricFloraHal
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.33268;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderOtwayemys;
-import net.lepidodendron.entity.render.entity.RenderSinotyrannus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
@@ -268,8 +267,11 @@ public class EntityPrehistoricFloraOtwayemys extends EntityPrehistoricFloraLandB
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.210049;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.225;
+		return -0.123398;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0;

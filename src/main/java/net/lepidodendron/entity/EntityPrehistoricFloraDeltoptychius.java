@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -30,7 +33,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraDeltoptychius extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraDeltoptychius extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_DELTOPTYCHIUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -304,8 +313,11 @@ public class EntityPrehistoricFloraDeltoptychius extends EntityPrehistoricFloraA
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallX(@Nullable String variant) {
+		return -0.121506;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.03;
+		return -0.043327;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

@@ -392,7 +392,7 @@ public class ModelBatrachotomus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.Chest.rotateAngleY = (float) Math.toRadians(0);
+        resetToDefaultPose();
         this.setRotateAngle(Chest, 0.1F, 0.0F, 0.0F);
         this.setRotateAngle(Neck, -0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Neck2, 0.0F, 0.0F, -0.2F);
@@ -403,10 +403,12 @@ public class ModelBatrachotomus extends ModelBasePalaeopedia {
         this.setRotateAngle(UpperArmL, -0.3F, 0.0F, 0.0F);
         this.setRotateAngle(LowerArmL, -0.7F, -0.1F, 0.0F);
         this.setRotateAngle(HandL, 0.4F, -0.6F, 0.3F);
-        this.Chest.offsetY = -0.05F;
-        this.Chest.offsetX = -0.0F;
-        this.Chest.offsetZ = -0.1F;
-        this.Chest.render(0.01F);
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.Neck.offsetY = -this.Neck.rotationPointY * 0.01F;
+        this.Neck.offsetZ = 0.003F - this.Neck.rotationPointZ * 0.01F;
+        this.Neck.offsetX = -this.Neck.rotationPointX * 0.01F;
+        this.Neck.render(0.01F);
+        this.Neck.offsetX = this.Neck.offsetY = this.Neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

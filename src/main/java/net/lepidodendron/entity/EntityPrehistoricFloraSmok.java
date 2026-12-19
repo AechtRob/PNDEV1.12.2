@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarnivoreBase implements ITrappableLand {
+public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarnivoreBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_SMOK;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -295,6 +304,9 @@ public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarniv
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.037283;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -317,10 +329,10 @@ public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarniv
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1;
+		return 1.037283;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 1;
+		return 1.037283;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;

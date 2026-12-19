@@ -346,7 +346,7 @@ public class EntityPrehistoricFloraPseudopetalichthys extends EntityPrehistoricF
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double offsetWall(@Nullable String variant) { return -0.04357; }
     public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.169017; }
     public static double upperbackverticallinedepth(@Nullable String variant) {
         return 0.0;

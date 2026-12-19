@@ -313,7 +313,7 @@ public class EntityPrehistoricFloraRepenomamus extends EntityPrehistoricFloraLan
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.2;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.1;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0F;}

@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -35,7 +38,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraElasmodectes extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraElasmodectes extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_ELASMODECTES;
+	}
+
 
 
 	public BlockPos currentTarget;
@@ -320,15 +329,15 @@ public class EntityPrehistoricFloraElasmodectes extends EntityPrehistoricFloraAg
 		return -0.5F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.153401;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.2;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return -0.0;
+		return 0.004129;
 	}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.2F;}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.138587;}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return -0.0;
 	}

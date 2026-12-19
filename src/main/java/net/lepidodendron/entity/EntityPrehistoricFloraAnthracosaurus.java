@@ -299,6 +299,9 @@ public class EntityPrehistoricFloraAnthracosaurus extends EntityPrehistoricFlora
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.020805;
+	}
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.7;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.8;}

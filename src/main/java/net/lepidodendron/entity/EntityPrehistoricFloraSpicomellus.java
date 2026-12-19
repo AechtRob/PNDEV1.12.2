@@ -570,6 +570,9 @@ public class EntityPrehistoricFloraSpicomellus extends EntityPrehistoricFloraLan
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.022596;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

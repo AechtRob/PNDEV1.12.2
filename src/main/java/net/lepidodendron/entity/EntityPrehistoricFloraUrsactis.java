@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -23,7 +26,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraUrsactis extends EntityPrehistoricFloraTrilobiteBottomBase implements ITrappableWater {
+public class EntityPrehistoricFloraUrsactis extends EntityPrehistoricFloraTrilobiteBottomBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_URSACTIS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -174,6 +183,9 @@ public class EntityPrehistoricFloraUrsactis extends EntityPrehistoricFloraTrilob
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
 		return 0.05;
+	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.110771;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.05;

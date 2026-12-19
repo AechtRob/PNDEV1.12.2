@@ -457,6 +457,7 @@ public class ModelLitargosuchus extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(tail4, 0.0873F, 0.0F, 0.0F);
         this.setRotateAngle(tail3, 0.0873F, 0.0F, 0.0F);
         this.setRotateAngle(tail2, -0.0436F, 0.0F, 0.0F);
@@ -499,9 +500,12 @@ public class ModelLitargosuchus extends ModelBasePalaeopedia {
         this.setRotateAngle(backLeftLeg3, -0.9599F, 0.0F, 0.0F);
         this.setRotateAngle(backLeftLeg2, 0.6234F, -0.0181F, 0.1193F);
         this.setRotateAngle(backLeftLeg, 0.2618F, 0.0F, -0.1309F);
-        this.body.offsetZ = -0.05F;
-        this.body.offsetY = -0.02F;
-        this.body.render(0.01f);
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck.offsetY = -this.neck.rotationPointY * 0.01F;
+        this.neck.offsetZ = 0.003F - this.neck.rotationPointZ * 0.01F;
+        this.neck.offsetX = -this.neck.rotationPointX * 0.01F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

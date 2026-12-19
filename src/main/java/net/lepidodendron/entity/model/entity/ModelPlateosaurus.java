@@ -503,6 +503,7 @@ public class ModelPlateosaurus extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(chest, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck1, -0.3F, -0.3F, 0.05F);
         this.setRotateAngle(neck2, -0.5F, -0.08F, 0.05F);
@@ -513,10 +514,12 @@ public class ModelPlateosaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(arms3, 0.3F, 0.3F, 0.3F);
         this.setRotateAngle(hands3, 0.0F, 0.3F, 0.0F);
         this.setRotateAngle(thumbclaw3, -0.6F, -0.3F, 0.0F);
-        this.chest.offsetY = -0.02F;
-        this.chest.offsetX = 0.0F;
-        this.chest.offsetZ = 0.09F;
-        this.chest.render(0.01F);
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck1.offsetY = -this.neck1.rotationPointY * 0.01F;
+        this.neck1.offsetZ = 0.003F - this.neck1.rotationPointZ * 0.01F;
+        this.neck1.offsetX = -this.neck1.rotationPointX * 0.01F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

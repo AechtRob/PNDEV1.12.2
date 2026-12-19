@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_XINPUSAURUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -395,16 +404,19 @@ public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAge
 		return 0.05;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.9;
+		if ("female".equalsIgnoreCase(variant)) return 0.9;
+		return 0.829866;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.8;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
-		return 0.2;
+		if ("female".equalsIgnoreCase(variant)) return 0.2;
+		return 0.14577;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.04F;
+		if ("female".equalsIgnoreCase(variant)) return -0.04;
+		return -0.021626;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.2;
@@ -413,26 +425,32 @@ public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAge
 		return -0.04F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 1.226718;
 		return 1.1;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 1.305111;
 		return 1.2;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.177026;
 		return 0.2;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return -0.026266;
 		return -0.04F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.20393;
 		return 0.2;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return -0.039074;
 		return -0.04F;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderXinpusaurus.TEXTURE_F;
 		}
 		return RenderXinpusaurus.TEXTURE;
@@ -442,7 +460,7 @@ public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAge
 		return RenderDisplays.modelXinpusaurus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderXinpusaurus.getScaler() * (0.85F/0.7F);
 		}
 		return RenderXinpusaurus.getScaler();

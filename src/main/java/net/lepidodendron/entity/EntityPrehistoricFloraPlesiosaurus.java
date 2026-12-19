@@ -264,7 +264,7 @@ public class EntityPrehistoricFloraPlesiosaurus extends EntityPrehistoricFloraAg
 		return 1.2;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 1.1;
+		return 1.173986;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -273,10 +273,10 @@ public class EntityPrehistoricFloraPlesiosaurus extends EntityPrehistoricFloraAg
 		return 0.5;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return -0.08;
+		return -0.074402;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.7;
+		return -0.513055;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderAntarctopelta;
-import net.lepidodendron.entity.render.entity.RenderYuanyanglong;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
@@ -407,6 +406,9 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 	//Rendering taxidermy:
 	//--------------------
 
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.165905;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.0;
 	}

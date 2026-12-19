@@ -372,7 +372,7 @@ public class EntityPrehistoricFloraFalcatus extends EntityPrehistoricFloraAgeabl
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.125;
+		return 0.029;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -396,7 +396,8 @@ public class EntityPrehistoricFloraFalcatus extends EntityPrehistoricFloraAgeabl
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.15;
+		if ("female".equalsIgnoreCase(variant)) return 0.217927;
+		return 0.147035;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -405,14 +406,16 @@ public class EntityPrehistoricFloraFalcatus extends EntityPrehistoricFloraAgeabl
 		return 0.0;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.0;
+		if ("female".equalsIgnoreCase(variant)) return -0.024684;
+		return -0.028133;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
+		if ("female".equalsIgnoreCase(variant)) return -0.066391;
+		return -0.082993;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderFalcatus.TEXTURE_F;
 		}
 		return RenderFalcatus.TEXTURE;
@@ -422,7 +425,7 @@ public class EntityPrehistoricFloraFalcatus extends EntityPrehistoricFloraAgeabl
 		return RenderDisplays.modelFalcatus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderFalcatus.getScaler() * 0.8F;
 		}
 		return RenderFalcatus.getScaler();

@@ -350,7 +350,7 @@ public class EntityPrehistoricFloraEntelognathus extends EntityPrehistoricFloraS
     //Rendering taxidermy:
     //--------------------
     public static double offsetWall(@Nullable String variant) {
-        return -0.225;
+        return 0.061508;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;

@@ -520,6 +520,9 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_ELRHAZOSAURUS;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.124798;
+	}
 	public static double offsetWall(@Nullable String variant) {return 0;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0;}

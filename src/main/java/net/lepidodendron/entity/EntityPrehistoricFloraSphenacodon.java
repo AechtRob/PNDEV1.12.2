@@ -261,6 +261,9 @@ public class EntityPrehistoricFloraSphenacodon extends EntityPrehistoricFloraLan
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.017927;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

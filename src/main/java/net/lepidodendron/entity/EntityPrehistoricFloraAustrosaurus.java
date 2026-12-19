@@ -10,7 +10,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandWadingBase;
-import net.lepidodendron.entity.render.entity.RenderAragosaurus;
 import net.lepidodendron.entity.render.entity.RenderAustrosaurus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -569,6 +568,9 @@ public class EntityPrehistoricFloraAustrosaurus extends EntityPrehistoricFloraLa
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.125687;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

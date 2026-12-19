@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.entity.ai.DietString;
@@ -22,7 +25,13 @@ import net.minecraft.world.World;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class EntityPrehistoricFloraDidymograptus extends EntityPrehistoricFloraJellyfishBase implements ITrappableWater {
+public class EntityPrehistoricFloraDidymograptus extends EntityPrehistoricFloraJellyfishBase implements ITrappableWater, IAdvancementGranter {
+
+    @Override
+    public CustomTrigger getModTrigger() {
+        return ModTriggers.CLICK_DIDYMOGRAPTUS;
+    }
+
 
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)

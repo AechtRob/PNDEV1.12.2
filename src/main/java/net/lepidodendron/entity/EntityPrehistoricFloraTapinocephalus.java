@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -35,7 +38,13 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 import java.util.List;
 
-public class EntityPrehistoricFloraTapinocephalus extends EntityPrehistoricFloraLandBase implements ITrappableLand {
+public class EntityPrehistoricFloraTapinocephalus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_TAPINOCEPHALUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -338,6 +347,9 @@ public class EntityPrehistoricFloraTapinocephalus extends EntityPrehistoricFlora
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.044828;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.7;
 	}
@@ -360,10 +372,10 @@ public class EntityPrehistoricFloraTapinocephalus extends EntityPrehistoricFlora
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.5;
+		return 0.544828;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.5;
+		return 0.544828;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.4;

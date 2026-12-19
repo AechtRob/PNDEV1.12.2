@@ -461,11 +461,12 @@ public class ModelEosinopteryx extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.body.offsetX = -0.0F;
-        this.body.offsetY = -0.0142182F;
-        this.body.offsetZ = 0.0133219F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck.offsetY = -this.neck.rotationPointY * 0.01F;
+        this.neck.offsetZ = 0.003F - this.neck.rotationPointZ * 0.01F;
+        this.neck.offsetX = -this.neck.rotationPointX * 0.01F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

@@ -489,6 +489,9 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 	}
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.055071;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

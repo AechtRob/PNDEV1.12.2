@@ -394,6 +394,9 @@ public class EntityPrehistoricFloraNoripterus extends EntityPrehistoricFloraLand
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.020119;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.396499; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }

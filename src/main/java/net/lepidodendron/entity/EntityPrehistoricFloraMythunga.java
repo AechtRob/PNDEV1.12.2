@@ -371,9 +371,9 @@ public class EntityPrehistoricFloraMythunga extends EntityPrehistoricFloraLandCl
     public static double upperfrontverticallinedepth(String variant) { return 0.521554; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double upperbackverticallinedepth(String variant) { return 0.292923; }
-    public static double upperbacklineoffset(String variant) { return 0.0; }
-    public static double upperbacklineoffsetperpendiular(String variant) { return 0.314221; }
+    public static double upperbackverticallinedepth(String variant) { return 0.380424; }
+    public static double upperbacklineoffset(String variant) { return 0.708116; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.073788; }
     public static double lowerfrontverticallinedepth(String variant) { return 0.0; }
     public static double lowerfrontlineoffset(String variant) { return 0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }

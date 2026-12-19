@@ -413,7 +413,7 @@ public class EntityPrehistoricFloraHeteropetalus extends EntityPrehistoricFloraA
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderHeteropetalus.TEXTURE_F;
 		}
 		return RenderHeteropetalus.TEXTURE;
@@ -423,7 +423,7 @@ public class EntityPrehistoricFloraHeteropetalus extends EntityPrehistoricFloraA
 		return RenderDisplays.modelHeteropetalus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderHeteropetalus.getScaler() * 0.8F;
 		}
 		return RenderFalcatus.getScaler();

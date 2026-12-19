@@ -7,7 +7,6 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraTrilobiteBottomBase;
-import net.lepidodendron.entity.render.entity.RenderAragochersis;
 import net.lepidodendron.entity.render.entity.RenderChronocancer;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableWater;
@@ -162,6 +161,9 @@ public class EntityPrehistoricFloraChronocancer extends EntityPrehistoricFloraTr
 	//--------------------
 	public static double offsetCase(@Nullable String variant) { return 0.34; }
 
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.22716;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

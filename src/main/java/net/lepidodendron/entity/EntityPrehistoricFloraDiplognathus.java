@@ -260,13 +260,13 @@ public class EntityPrehistoricFloraDiplognathus extends EntityPrehistoricFloraAg
 	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.786515; }
-	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.768987; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.71103; }
 	public static double lowerfrontlineoffset(@Nullable String variant) { return -0.0; }
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
 		return -0F;
 	}
-	public static double lowerbacklineoffset(@Nullable String variant) { return 0.0; }
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return -0.494221; }
+	public static double lowerbacklineoffset(@Nullable String variant) { return -0.103207; }
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return 0.305787; }
 
 
 	@Nullable

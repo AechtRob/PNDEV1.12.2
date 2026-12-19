@@ -267,14 +267,20 @@ public class EntityPrehistoricFloraLeedsichthys extends EntityPrehistoricFloraAg
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.438771;
+	}
+	public static double offsetSuspended(@Nullable String variant) {
+		return -0.365103;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 2.0;
+		return 2.365103;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 2.0;
+		return 2.365103;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return -0.3;
@@ -289,10 +295,10 @@ public class EntityPrehistoricFloraLeedsichthys extends EntityPrehistoricFloraAg
 		return 4.4F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 2.5;
+		return 2.938771;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 4.5;
+		return 4.938771;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

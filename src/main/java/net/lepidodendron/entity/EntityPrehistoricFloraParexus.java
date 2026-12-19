@@ -182,7 +182,16 @@ public class EntityPrehistoricFloraParexus extends EntityPrehistoricFloraFishBas
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {return -0.45;}
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.939635;
+	}
+	public static double offsetWallX(@Nullable String variant) {
+		return 0.777222;
+	}
+	public static double offsetWallY(@Nullable String variant) {
+		return 0.463989;
+	}
+	public static double offsetWall(@Nullable String variant) {return -4.559427;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}
@@ -190,11 +199,11 @@ public class EntityPrehistoricFloraParexus extends EntityPrehistoricFloraFishBas
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.0;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.5;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.572755;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.006127;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderParexus.TEXTURE;}
 	@SideOnly(Side.CLIENT)

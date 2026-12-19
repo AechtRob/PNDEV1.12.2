@@ -312,7 +312,7 @@ public class EntityPrehistoricFloraScapanorhynchus extends EntityPrehistoricFlor
 	}
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.052; }
     public static double upperfrontverticallinedepth(String variant) { return 1.000997; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

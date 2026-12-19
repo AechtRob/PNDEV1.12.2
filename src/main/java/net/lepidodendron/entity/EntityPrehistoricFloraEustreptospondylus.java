@@ -486,6 +486,9 @@ public class EntityPrehistoricFloraEustreptospondylus extends EntityPrehistoricF
 
 //Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.021372;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -508,10 +511,10 @@ public class EntityPrehistoricFloraEustreptospondylus extends EntityPrehistoricF
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.0;
+		return 1.021372;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 1.2;
+		return 1.221372;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.3;

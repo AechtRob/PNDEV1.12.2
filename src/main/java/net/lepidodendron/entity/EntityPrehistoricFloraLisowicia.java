@@ -314,6 +314,9 @@ public class EntityPrehistoricFloraLisowicia extends EntityPrehistoricFloraLandB
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.320253;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.55;
 	}
@@ -339,7 +342,7 @@ public class EntityPrehistoricFloraLisowicia extends EntityPrehistoricFloraLandB
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
+		return 1.120253;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

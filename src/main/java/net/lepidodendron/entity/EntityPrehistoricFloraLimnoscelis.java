@@ -259,6 +259,9 @@ public class EntityPrehistoricFloraLimnoscelis extends EntityPrehistoricFloraSwi
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.04143;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.17;
 	}

@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -36,7 +39,13 @@ import javax.annotation.Nullable;
 import java.util.Comparator;
 import java.util.List;
 
-public class EntityPrehistoricFloraWebsteroprionHole extends EntityAnimal implements IAnimatedEntity, IPrehistoricDiet {
+public class EntityPrehistoricFloraWebsteroprionHole extends EntityAnimal implements IAnimatedEntity, IPrehistoricDiet, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_WEBSTEROPRION;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)

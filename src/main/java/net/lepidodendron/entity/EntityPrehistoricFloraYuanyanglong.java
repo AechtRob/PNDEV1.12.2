@@ -533,6 +533,9 @@ public class EntityPrehistoricFloraYuanyanglong extends EntityPrehistoricFloraLa
 	protected ResourceLocation getLootTable() {return LepidodendronMod.YUANYANGLONG_LOOT;}
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.053795;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

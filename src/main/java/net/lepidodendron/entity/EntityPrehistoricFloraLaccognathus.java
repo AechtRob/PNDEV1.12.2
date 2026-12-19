@@ -298,6 +298,9 @@ public class EntityPrehistoricFloraLaccognathus extends EntityPrehistoricFloraSw
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.024202;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.10;
 	}
@@ -320,10 +323,10 @@ public class EntityPrehistoricFloraLaccognathus extends EntityPrehistoricFloraSw
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.35;
+		return 0.374202;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.224202;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

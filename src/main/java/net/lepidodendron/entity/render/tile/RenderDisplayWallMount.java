@@ -40,12 +40,41 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
 
     public static final PropertyDirection FACING = BlockDirectional.FACING;
 
+    // Cache optional lookups, including absent methods. The variant can change on every render.
+    private static final ClassValue<DisplayOffsets> DISPLAY_OFFSETS = new ClassValue<DisplayOffsets>() {
+        @Override
+        protected DisplayOffsets computeValue(Class<?> type) {
+            return new DisplayOffsets(type);
+        }
+    };
+
+    private static final class DisplayOffsets {
+        final Method floor, suspended, wallX, wallY;
+
+        DisplayOffsets(Class<?> type) {
+            floor = lookup(type, "offsetFloor");
+            suspended = lookup(type, "offsetSuspended");
+            wallX = lookup(type, "offsetWallX");
+            wallY = lookup(type, "offsetWallY");
+        }
+
+        private Method lookup(Class<?> type, String name) {
+            Method method = Functions.testAndGetMethod(type, name, new Class<?>[]{String.class});
+            // Related creatures can extend a species with a different model.
+            return method != null && method.getDeclaringClass() == type ? method : null;
+        }
+
+        double read(@Nullable Method method, @Nullable String variant) throws ReflectiveOperationException {
+            return method == null ? 0 : (double) method.invoke(null, variant);
+        }
+    }
+
     public RenderDisplayWallMount() {
     }
 
     public void setRotations(EnumFacing facing, double x, double y, double z, double voffset, double offset, double hoffset, float currentRotation) {
         if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
-            GlStateManager.translate(x + 0.5, y + 0.5, z + 0.5);
+            GlStateManager.translate(x + 0.5, y + 0.5 + voffset, z + 0.5);
             GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
         }
         else if (facing == EnumFacing.NORTH)
@@ -138,6 +167,21 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
                                     }
                                 }
 
+                                double vertical = 0;
+                                double horizontal = 0;
+                                DisplayOffsets offsets = DISPLAY_OFFSETS.get(classEntity);
+                                try {
+                                    if (facing == EnumFacing.UP) {
+                                        vertical = offsets.read(offsets.floor, PNVariant);
+                                    } else if (facing == EnumFacing.DOWN) {
+                                        vertical = offsets.read(offsets.suspended, PNVariant);
+                                    } else {
+                                        vertical = offsets.read(offsets.wallY, PNVariant);
+                                        horizontal = offsets.read(offsets.wallX, PNVariant);
+                                    }
+                                } catch (ReflectiveOperationException e) {
+                                    itemRender = true;
+                                }
                                 Method method = Functions.testAndGetMethod(classEntity, "offsetWall", params);
                                 if (method != null) {
                                     try {
@@ -324,7 +368,7 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
                                     try {
                                         itemRender = !renderTaxidermy(facing, (float) x, (float) y, (float) z, currentRotation,
                                                 textureDisplay, getScaler, modelDisplay,
-                                                offsetWall, 0, 0,
+                                                offsetWall, vertical, horizontal,
                                                 upperfrontverticallinedepth, upperbackverticallinedepth, upperfrontlineoffset, upperfrontlineoffsetperpendiular, upperbacklineoffset, upperbacklineoffsetperpendiular,
                                                 lowerfrontverticallinedepth, lowerbackverticallinedepth, lowerfrontlineoffset, lowerfrontlineoffsetperpendiular, lowerbacklineoffset, lowerbacklineoffsetperpendiular,
                                                 false, widthSupport);
@@ -335,7 +379,7 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
                                         try { //Add in any transaprency
                                             itemRender = itemRender || !renderTaxidermy(facing, (float) x, (float) y, (float) z, currentRotation,
                                                     textureDisplayTransparent, getScaler, modelDisplay,
-                                                    offsetWall, 0, 0,
+                                                    offsetWall, vertical, horizontal,
                                                     upperfrontverticallinedepth, upperbackverticallinedepth, upperfrontlineoffset, upperfrontlineoffsetperpendiular, upperbacklineoffset, upperbacklineoffsetperpendiular,
                                                     lowerfrontverticallinedepth, lowerbackverticallinedepth, lowerfrontlineoffset, lowerfrontlineoffsetperpendiular, lowerbacklineoffset, lowerbacklineoffsetperpendiular,
                                                     true, widthSupport);
@@ -517,7 +561,9 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
             widthSupport = 0.04F;
         }
 
-        //net.minecraft.util.math.Vec3d cameraPos = rendererDispatcher.entity.getPositionVector();
+        // Keep hand-tuned thin supports and cap thicker ones at the display scale.
+        widthSupport = Math.min(widthSupport, Math.max(0.003F, 0.036F * scalerModel));
+
         float renderLimit = LepidodendronConfig.taxidermyRenderRange;
         if (renderLimit < 16) {
             renderLimit = 16;

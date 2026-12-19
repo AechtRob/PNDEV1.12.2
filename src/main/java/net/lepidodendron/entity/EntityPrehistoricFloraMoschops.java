@@ -283,6 +283,9 @@ public class EntityPrehistoricFloraMoschops extends EntityPrehistoricFloraLandBa
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.060217;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.4;
 	}

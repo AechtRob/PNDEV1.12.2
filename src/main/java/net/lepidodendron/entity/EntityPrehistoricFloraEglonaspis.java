@@ -402,6 +402,9 @@ public class EntityPrehistoricFloraEglonaspis extends EntityPrehistoricFloraFish
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.034929;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -427,7 +430,7 @@ public class EntityPrehistoricFloraEglonaspis extends EntityPrehistoricFloraFish
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.234929;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

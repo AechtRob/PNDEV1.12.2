@@ -386,7 +386,7 @@ public class EntityPrehistoricFloraOrestiacanthus extends EntityPrehistoricFlora
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.0;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderOrestiacanthus.TEXTURE_F;
 		}
 		return RenderOrestiacanthus.TEXTURE;
@@ -396,7 +396,7 @@ public class EntityPrehistoricFloraOrestiacanthus extends EntityPrehistoricFlora
 		return RenderDisplays.modelOrestiacanthus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderOrestiacanthus.getScaler() * 0.8F;
 		}
 		return RenderOrestiacanthus.getScaler();

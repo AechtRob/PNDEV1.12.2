@@ -758,6 +758,9 @@ public class EntityPrehistoricFloraDicraeosaurus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.283514;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}
@@ -780,10 +783,10 @@ public class EntityPrehistoricFloraDicraeosaurus extends EntityPrehistoricFloraL
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.9;
+		return 1.183514;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.9;
+		return 1.183514;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

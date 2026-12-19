@@ -242,7 +242,7 @@ public class EntityPrehistoricFloraYiQi extends EntityPrehistoricFloraLandClimbi
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.130655;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

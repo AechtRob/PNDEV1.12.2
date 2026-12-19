@@ -353,8 +353,11 @@ public class EntityPrehistoricFloraPentecopterus extends EntityPrehistoricFloraS
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallY(@Nullable String variant) {
+		return -0.146132;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.225;
+		return 1.062943;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.0;

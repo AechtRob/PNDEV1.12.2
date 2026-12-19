@@ -175,6 +175,9 @@ public class EntityPrehistoricFloraDrepanaspis extends EntityPrehistoricFloraFis
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.018616;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -200,7 +203,7 @@ public class EntityPrehistoricFloraDrepanaspis extends EntityPrehistoricFloraFis
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.218616;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

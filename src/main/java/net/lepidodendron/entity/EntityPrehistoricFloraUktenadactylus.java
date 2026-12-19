@@ -371,9 +371,9 @@ public class EntityPrehistoricFloraUktenadactylus extends EntityPrehistoricFlora
     public static double upperfrontverticallinedepth(String variant) { return 0.998696; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double upperbackverticallinedepth(String variant) { return 0.54812; }
-    public static double upperbacklineoffset(String variant) { return 0.236639; }
-    public static double upperbacklineoffsetperpendiular(String variant) { return -0.462625; }
+    public static double upperbackverticallinedepth(String variant) { return 0.64945; }
+    public static double upperbacklineoffset(String variant) { return 0.038047; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.208986; }
     public static double lowerfrontverticallinedepth(String variant) { return 0.0; }
     public static double lowerfrontlineoffset(String variant) { return 0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }

@@ -209,10 +209,10 @@ public class EntityPrehistoricFloraCladocyclus extends EntityPrehistoricFloraAge
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
+	public static double upperfrontverticallinedepth(@Nullable String variant) {return 1.394561;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}
-	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
+	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return -0.003421;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.2;}

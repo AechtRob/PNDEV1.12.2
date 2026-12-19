@@ -299,6 +299,9 @@ public class EntityPrehistoricFloraCynognathus extends EntityPrehistoricFloraLan
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.030252;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

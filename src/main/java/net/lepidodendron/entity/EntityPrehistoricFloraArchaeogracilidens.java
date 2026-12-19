@@ -320,18 +320,18 @@ public class EntityPrehistoricFloraArchaeogracilidens extends EntityPrehistoricF
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {return 1.0;}
-	public static double upperbackverticallinedepth(@Nullable String variant) {return 1.5;}
-	public static double upperfrontlineoffset(@Nullable String variant) {return 0.3;}
-	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return -1.2;}
-	public static double upperbacklineoffset(@Nullable String variant) {return 0.2;}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.7;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.5;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.5;}
+	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.994694;}
+	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.977292;}
+	public static double upperfrontlineoffset(@Nullable String variant) {return 0.187178;}
+	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return -1.07185;}
+	public static double upperbacklineoffset(@Nullable String variant) {return -0.126297;}
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.129575;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.998459;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.040943;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.9;}
-	public static double lowerbacklineoffset(@Nullable String variant) {return 0.2;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 1.2;}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.763209;}
+	public static double lowerbacklineoffset(@Nullable String variant) {return 0.008697;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0.815152;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderArchaeogracilidens.TEXTURE;}
 	@SideOnly(Side.CLIENT)

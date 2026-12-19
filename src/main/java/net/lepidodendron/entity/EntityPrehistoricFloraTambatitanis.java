@@ -555,6 +555,9 @@ public class EntityPrehistoricFloraTambatitanis extends EntityPrehistoricFloraLa
 
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.045362;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

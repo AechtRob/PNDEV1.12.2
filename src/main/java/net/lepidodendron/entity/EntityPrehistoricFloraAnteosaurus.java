@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -34,7 +37,13 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import javax.annotation.Nullable;
 import java.util.List;
 
-public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand {
+public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_ANTEOSAURUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -355,6 +364,9 @@ public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLan
 		}
 		return LepidodendronMod.ANTEOSAURUS_LOOT;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.02529;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -377,10 +389,10 @@ public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLan
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.9;
+		return 0.92529;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.9;
+		return 0.92529;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

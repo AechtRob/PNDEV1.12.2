@@ -239,6 +239,9 @@ public class EntityPrehistoricFloraAlbanerpeton extends EntityPrehistoricFloraLa
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.105007;
+	}
 	public static double offsetWall(@Nullable String variant) {return 0.097;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}

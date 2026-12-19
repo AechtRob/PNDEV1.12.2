@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -24,7 +27,13 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraBundenbachiellus extends EntityPrehistoricFloraFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraBundenbachiellus extends EntityPrehistoricFloraFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_BUNDENBACHIELLUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -187,7 +196,7 @@ public class EntityPrehistoricFloraBundenbachiellus extends EntityPrehistoricFlo
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.95;
+		return 0.964949;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
@@ -196,10 +205,10 @@ public class EntityPrehistoricFloraBundenbachiellus extends EntityPrehistoricFlo
 		return -0.6F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return -0.06;
+		return -0.055463;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0F;
+		return 0.003677;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

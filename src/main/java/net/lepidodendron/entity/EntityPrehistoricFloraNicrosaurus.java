@@ -280,6 +280,9 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.069489;
+	}
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
@@ -287,8 +290,8 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.5;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.5;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.569489;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.569489;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.5;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}

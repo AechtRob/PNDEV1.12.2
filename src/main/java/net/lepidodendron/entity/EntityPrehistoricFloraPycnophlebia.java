@@ -438,14 +438,20 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.0;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.365123;
+		return 0.275199;
+	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0F;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0F;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return -0.000302;
+		return -0.000519;
+	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderPycnophlebia.TEXTURE_F;
 		}
 		return RenderPycnophlebia.TEXTURE;
@@ -455,14 +461,14 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 		return RenderDisplays.modelPycnophlebia;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderPycnophlebia.getScaler() * 0.6F;
 		}
 		return RenderPycnophlebia.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
 		float result = RenderPycnophlebia.getScaler() * 3.2F;
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return result * 0.6F;
 		}
 		return result;

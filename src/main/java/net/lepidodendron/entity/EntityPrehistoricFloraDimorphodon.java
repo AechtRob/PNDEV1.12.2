@@ -288,6 +288,9 @@ public class EntityPrehistoricFloraDimorphodon extends EntityPrehistoricFloraLan
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.017782;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}
@@ -313,7 +316,7 @@ public class EntityPrehistoricFloraDimorphodon extends EntityPrehistoricFloraLan
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.217782;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

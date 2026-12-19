@@ -333,6 +333,9 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.064148;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.24;
 	}

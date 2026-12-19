@@ -302,7 +302,7 @@ public class EntityPrehistoricFloraKujiberotha extends EntityPrehistoricFloraIns
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.286696;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -311,10 +311,10 @@ public class EntityPrehistoricFloraKujiberotha extends EntityPrehistoricFloraIns
 		return 0.0;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.0;
+		return 0.002257;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.0;
+		return -0.012621;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderKujiberotha.TEXTURE;}

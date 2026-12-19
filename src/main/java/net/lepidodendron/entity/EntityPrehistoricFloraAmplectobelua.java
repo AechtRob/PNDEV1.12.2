@@ -253,16 +253,16 @@ public class EntityPrehistoricFloraAmplectobelua extends EntityPrehistoricFloraA
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.15;
+		return 1.188015;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.125;
+		return 0.125598;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return -0.00267;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.4;

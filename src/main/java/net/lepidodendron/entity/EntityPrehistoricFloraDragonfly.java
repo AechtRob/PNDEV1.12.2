@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockGlassJar;
@@ -39,7 +42,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsectFlyingBase implements ITrappableAir {
+public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsectFlyingBase implements ITrappableAir, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_DRAGONFLY;
+	}
+
 
 	private int animationTick;
 	private Animation animation = NO_ANIMATION;
@@ -589,34 +598,34 @@ public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsec
 	public static double offsetWall(@Nullable String variant) {
 		switch (EntityPrehistoricFloraDragonfly.Type.getTypeFromString(variant)) {
 			case DRAGONFLY1: default:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY2:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY3:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY4:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY5:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY6:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY7:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY8:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY9:
-				return 0.30;
+				return -0.005014;
 
 			case DRAGONFLY10:
-				return 0.30;
+				return -0.005014;
 		}
 	}
 

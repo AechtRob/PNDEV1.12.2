@@ -379,6 +379,9 @@ public class EntityPrehistoricFloraMetoposaurus extends EntityPrehistoricFloraSw
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.01943;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.325;
 	}

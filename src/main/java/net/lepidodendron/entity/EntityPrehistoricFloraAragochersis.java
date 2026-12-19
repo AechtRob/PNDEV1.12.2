@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
 import net.lepidodendron.entity.render.entity.RenderAragochersis;
-import net.lepidodendron.entity.render.entity.RenderAragosaurus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
@@ -269,6 +268,9 @@ public class EntityPrehistoricFloraAragochersis extends EntityPrehistoricFloraLa
 	//Rendering taxidermy:
 	//--------------------
 
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.152107;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

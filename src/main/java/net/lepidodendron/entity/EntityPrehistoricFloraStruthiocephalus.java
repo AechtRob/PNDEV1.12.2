@@ -601,6 +601,9 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 		return ModTriggers.CLICK_STRUTHIOCEPHALUS;
 	}
 
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.042664;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

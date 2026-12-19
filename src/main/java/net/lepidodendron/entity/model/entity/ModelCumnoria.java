@@ -529,11 +529,12 @@ public class ModelCumnoria extends ModelBasePalaeopedia {
         this.setRotateAngle(Neck3, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Jaw, 0.0F, 0.0F, 0.0F);
-        this.Chest.offsetX = -0.0F;
-        this.Chest.offsetY = -0.0418415F;
-        this.Chest.offsetZ = 0.0783494F;
-        this.Chest.render(0.01F);
-        this.Chest.offsetX = this.Chest.offsetY = this.Chest.offsetZ = 0.0F;
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.Neck3.offsetY = -this.Neck3.rotationPointY * 0.01F;
+        this.Neck3.offsetZ = 0.003F - this.Neck3.rotationPointZ * 0.01F;
+        this.Neck3.offsetX = -this.Neck3.rotationPointX * 0.01F;
+        this.Neck3.render(0.01F);
+        this.Neck3.offsetX = this.Neck3.offsetY = this.Neck3.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

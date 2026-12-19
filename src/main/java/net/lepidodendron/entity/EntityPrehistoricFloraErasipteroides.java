@@ -133,7 +133,7 @@ public class EntityPrehistoricFloraErasipteroides extends EntityPrehistoricFlora
 	//-------------------
 	//Taxidermy:
 
-	public static double offsetWall(@Nullable String variant) {return 0.075;}
+	public static double offsetWall(@Nullable String variant) {return 0.045468;}
 	public static double offsetCaseMagnified(@Nullable String variant) { return 1.28; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}

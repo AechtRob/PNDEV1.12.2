@@ -462,6 +462,7 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 		return 0.0;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.729602;
 		return 0.75;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
@@ -471,15 +472,22 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 		return -0F;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.025816;
 		return 0.0;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.02263;
 		return 0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.259916;
+		if ("baeocossus".equalsIgnoreCase(variant)) return 0.241743;
+		if ("colossocossus".equalsIgnoreCase(variant)) return 0.242719;
+		if ("pachypsyche".equalsIgnoreCase(variant)) return 0.242719;
+		if ("daohugoucossus".equalsIgnoreCase(variant)) return 0.242719;
 		return 0.6;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
@@ -489,9 +497,19 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 		return 0.0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.025816;
+		if ("baeocossus".equalsIgnoreCase(variant)) return -0.008863;
+		if ("colossocossus".equalsIgnoreCase(variant)) return -0.003219;
+		if ("pachypsyche".equalsIgnoreCase(variant)) return -0.003219;
+		if ("daohugoucossus".equalsIgnoreCase(variant)) return -0.003219;
 		return -0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.02263;
+		if ("baeocossus".equalsIgnoreCase(variant)) return -0.051323;
+		if ("colossocossus".equalsIgnoreCase(variant)) return 0.029047;
+		if ("pachypsyche".equalsIgnoreCase(variant)) return 0.029047;
+		if ("daohugoucossus".equalsIgnoreCase(variant)) return 0.029047;
 		return 0F;
 	}
 

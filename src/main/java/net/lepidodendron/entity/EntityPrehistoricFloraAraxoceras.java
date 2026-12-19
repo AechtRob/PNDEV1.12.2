@@ -121,8 +121,14 @@ public class EntityPrehistoricFloraAraxoceras extends EntityPrehistoricFloraNaut
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.185707;
+	}
+	public static double offsetWallX(@Nullable String variant) {
+		return 0.207626;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.078;
+		return -0.476825;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

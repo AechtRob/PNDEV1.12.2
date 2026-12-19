@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -32,7 +35,13 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraBatrachotomus extends EntityPrehistoricFloraLandBase implements ITrappableLand {
+public class EntityPrehistoricFloraBatrachotomus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_BATRACHOTOMUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -275,7 +284,7 @@ public class EntityPrehistoricFloraBatrachotomus extends EntityPrehistoricFloraL
 		return LepidodendronMod.BATRACHOTOMUS_LOOT;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -1.36;
+		return 0.0;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 2.0;

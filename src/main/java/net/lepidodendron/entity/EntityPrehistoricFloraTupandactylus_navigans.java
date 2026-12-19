@@ -493,8 +493,14 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.018126;
+	}
+	public static double offsetWallY(@Nullable String variant) {
+		return -0.120722;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.0;
+		return -0.085147;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

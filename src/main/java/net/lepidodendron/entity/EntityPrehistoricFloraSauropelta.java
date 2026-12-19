@@ -9,8 +9,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
-import net.lepidodendron.entity.render.entity.RenderArganaceras;
-import net.lepidodendron.entity.render.entity.RenderAsilisaurus;
 import net.lepidodendron.entity.render.entity.RenderSauropelta;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -407,6 +405,9 @@ public class EntityPrehistoricFloraSauropelta extends EntityPrehistoricFloraLand
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.196676;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.25;
 	}

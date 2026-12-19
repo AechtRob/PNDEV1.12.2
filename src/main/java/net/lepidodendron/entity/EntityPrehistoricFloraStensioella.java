@@ -349,11 +349,20 @@ public class EntityPrehistoricFloraStensioella extends EntityPrehistoricFloraSwi
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.546586;
+    }
+    public static double offsetWallX(@Nullable String variant) {
+        return 0.160782;
+    }
+    public static double offsetWallY(@Nullable String variant) {
+        return 1.433955;
+    }
     public static double offsetWall(@Nullable String variant) {
-        return -0.225;
+        return -2.284286;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
-        return 0;
+        return 2.450542;
     }
     public static double upperbackverticallinedepth(@Nullable String variant) {
         return 0.0;
@@ -361,20 +370,20 @@ public class EntityPrehistoricFloraStensioella extends EntityPrehistoricFloraSwi
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return 0.04;    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return -0.015449;    }
     public static double upperbacklineoffset(@Nullable String variant) {        return 0.0;}
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
         return 0.0;
     }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.4;
+        return 0.272204;
     }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
     public static double lowerfrontlineoffset(@Nullable String variant) {return -0.;}
     public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-        return -0.0;
+        return -0.001883;
     }
     public static double lowerbacklineoffset(@Nullable String variant) {
         return -0.;

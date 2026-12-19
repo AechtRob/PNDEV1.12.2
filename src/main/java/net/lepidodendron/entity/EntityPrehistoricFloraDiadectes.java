@@ -246,6 +246,9 @@ public class EntityPrehistoricFloraDiadectes extends EntityPrehistoricFloraLandB
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.022953;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

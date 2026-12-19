@@ -332,9 +332,9 @@ public class EntityPrehistoricFloraBurrinjucosteus extends EntityPrehistoricFlor
     public static double lowerfrontverticallinedepth(String variant) { return 0.306848; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 0.316565; }
-    public static double lowerbacklineoffset(String variant) { return -0.0; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.392341; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.287437; }
+    public static double lowerbacklineoffset(String variant) { return 0.052898; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.200944; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return net.lepidodendron.entity.render.entity.RenderBurrinjucosteus.TEXTURE;

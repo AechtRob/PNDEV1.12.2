@@ -200,13 +200,13 @@ public class EntityPrehistoricFloraMixosaurus extends EntityPrehistoricFloraAgea
 	}
 
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.10F;
+		return 1.212281;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 1.10F;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.285;
+		return 0.227288;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
 		return 0.00F;

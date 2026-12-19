@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -21,7 +24,13 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_CAROLINITES;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -181,7 +190,7 @@ public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFis
 		return 0.01;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.6;
+		return 0.625222;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -190,7 +199,7 @@ public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFis
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.0F;
+		return -0.02109;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.0;
@@ -199,7 +208,7 @@ public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFis
 		return -0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.4;
+		return 0.369026;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
@@ -208,7 +217,7 @@ public class EntityPrehistoricFloraCarolinites extends EntityPrehistoricFloraFis
 		return 0;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return -0.02109;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0;

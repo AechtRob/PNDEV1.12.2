@@ -371,7 +371,7 @@ public class EntityPrehistoricFloraPterodactylus extends EntityPrehistoricFloraL
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.1;
+		return 1.055393;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -380,7 +380,7 @@ public class EntityPrehistoricFloraPterodactylus extends EntityPrehistoricFloraL
 		return 0.;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.03;
+		return 0.027967;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.0;

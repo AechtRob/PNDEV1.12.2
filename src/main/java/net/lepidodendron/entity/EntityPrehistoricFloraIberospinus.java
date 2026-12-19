@@ -500,6 +500,9 @@ public class EntityPrehistoricFloraIberospinus extends EntityPrehistoricFloraLan
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.033352;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

@@ -310,16 +310,18 @@ public class ModelFalcatus extends ModelBasePalaeopedia {
     public void renderStaticWall(float f) {
         this.main.rotateAngleY = (float) Math.toRadians(90);
         this.main.offsetX = -0.035F;
-        this.main.offsetY = 0.03F;
+        this.main.offsetY = -0.2F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         this.resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
 
         this.main.offsetZ = -0.1F;
-        this.main.offsetY = 0.3F;
+        this.main.offsetY = 0.0F;
         this.main.offsetX = -0.02F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         this.resetToDefaultPose();
     }
 

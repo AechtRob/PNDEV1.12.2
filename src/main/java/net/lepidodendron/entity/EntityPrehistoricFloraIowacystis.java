@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -29,7 +32,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraIowacystis extends EntityPrehistoricFloraFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraIowacystis extends EntityPrehistoricFloraFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_IOWACYSTIS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -174,7 +183,7 @@ public class EntityPrehistoricFloraIowacystis extends EntityPrehistoricFloraFish
 		return LepidodendronMod.IOWACYSTIS_LOOT;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.469186;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

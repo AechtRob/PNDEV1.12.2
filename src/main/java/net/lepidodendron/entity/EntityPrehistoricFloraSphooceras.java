@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.ai.*;
@@ -23,7 +26,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraSphooceras extends EntityPrehistoricFloraNautiloidBase implements ITrappableWater {
+public class EntityPrehistoricFloraSphooceras extends EntityPrehistoricFloraNautiloidBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_SPHOOCERAS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -152,7 +161,7 @@ public class EntityPrehistoricFloraSphooceras extends EntityPrehistoricFloraNaut
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.7;
+		return 0.719769;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
@@ -161,10 +170,10 @@ public class EntityPrehistoricFloraSphooceras extends EntityPrehistoricFloraNaut
 		return -0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0;
+		return -0.000221;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return 0.000095;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

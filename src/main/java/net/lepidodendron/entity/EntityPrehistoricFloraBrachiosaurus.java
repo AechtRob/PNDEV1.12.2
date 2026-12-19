@@ -635,6 +635,9 @@ public class EntityPrehistoricFloraBrachiosaurus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.027552;
+	}
 public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

@@ -203,7 +203,7 @@ public class EntityPrehistoricFloraBrembodus extends EntityPrehistoricFloraFishB
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.17487;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -212,10 +212,10 @@ public class EntityPrehistoricFloraBrembodus extends EntityPrehistoricFloraFishB
 		return 0.0;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.0;
+		return 0.016131;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
+		return -0.031766;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

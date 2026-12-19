@@ -219,16 +219,16 @@ public class EntityPrehistoricFloraPseudoangustidontus extends EntityPrehistoric
 		return -0.1F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.5;
+		return 0.556235;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.6;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return -0.1;
+		return -0.193837;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.2F;
+		return -0.004028;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.0;

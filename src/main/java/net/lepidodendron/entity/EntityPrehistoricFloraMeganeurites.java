@@ -135,7 +135,7 @@ public class EntityPrehistoricFloraMeganeurites extends EntityPrehistoricFloraMe
 
 	//-------------------
 	//Taxidermy:
-	public static double offsetWall(@Nullable String variant) {return 0.075;}
+	public static double offsetWall(@Nullable String variant) {return 0.060788;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.02;}

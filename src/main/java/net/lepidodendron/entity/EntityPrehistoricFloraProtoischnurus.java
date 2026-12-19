@@ -203,7 +203,7 @@ public class EntityPrehistoricFloraProtoischnurus extends EntityPrehistoricFlora
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

@@ -10,7 +10,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraSwimmingBottomWalkingWaterBase;
 import net.lepidodendron.entity.render.entity.RenderBeurlenia;
-import net.lepidodendron.entity.render.entity.RenderChronocancer;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableWater;
 import net.lepidodendron.util.CustomTrigger;
@@ -339,6 +338,9 @@ public static String getHabitat() {
 	//--------------------
 	public static double offsetCase(@Nullable String variant) { return 0.34; }
 
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.02;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

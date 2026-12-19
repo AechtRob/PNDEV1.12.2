@@ -216,8 +216,11 @@ public class EntityPrehistoricFloraCladoselache extends EntityPrehistoricFloraAg
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallX(@Nullable String variant) {
+		return 0.834488;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return 1.022653;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -238,22 +241,22 @@ public class EntityPrehistoricFloraCladoselache extends EntityPrehistoricFloraAg
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.8;
+		return 0.880684;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
+		return 0.875195;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.2;
+		return 0.796539;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.1;
+		return 0.745633;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.3;
+		return -0.760632;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.1;
+		return 0.766248;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

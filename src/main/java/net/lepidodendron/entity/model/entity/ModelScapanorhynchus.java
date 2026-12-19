@@ -258,11 +258,12 @@ public class ModelScapanorhynchus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.head.offsetX = -0.0F;
-        this.head.offsetY = 0.0281143F;
-        this.head.offsetZ = 0.0559908F;
-        this.head.render(0.01F);
-        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        this.body.rotateAngleY = (float) Math.toRadians(90);
+        this.body.offsetX = -0.07F;
+        this.body.offsetY = -0.17F;
+        this.body.offsetZ = -0.076F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

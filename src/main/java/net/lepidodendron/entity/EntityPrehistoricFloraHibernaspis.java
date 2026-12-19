@@ -421,6 +421,9 @@ public class EntityPrehistoricFloraHibernaspis extends EntityPrehistoricFloraAge
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.230145;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

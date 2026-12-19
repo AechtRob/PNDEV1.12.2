@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.ai.*;
@@ -24,7 +27,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraKleptothule extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater {
+public class EntityPrehistoricFloraKleptothule extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_KLEPTOTHULE;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -211,11 +220,11 @@ public class EntityPrehistoricFloraKleptothule extends EntityPrehistoricFloraEur
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.26;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.21;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.224057;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.15;}
-	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.03;}
+	public static double lowerbacklineoffset(@Nullable String variant) {return -0.004452;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.028955;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderKleptothule.TEXTURE;}
 	@SideOnly(Side.CLIENT)

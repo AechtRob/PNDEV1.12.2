@@ -512,6 +512,9 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 	}
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.180328;
+    }
     public static double offsetWall(@Nullable String variant) {
         return 0;
     }

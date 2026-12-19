@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_DRACONICHTHYS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -274,21 +283,21 @@ public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraA
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.04F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.95;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.09728;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
+		return 1.035518;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.2;
+		return 0.138273;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return 0.071646;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.4;
+		return 0.116411;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.06F;
+		return 0.071646;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

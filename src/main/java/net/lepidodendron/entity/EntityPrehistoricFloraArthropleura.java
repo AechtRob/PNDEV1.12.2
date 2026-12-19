@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronConfig;
@@ -29,7 +32,13 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLandBase implements ITrappableAir {
+public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLandBase implements ITrappableAir, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_ARTHROPLEURA;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -234,6 +243,9 @@ public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLa
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.56; }
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.019024;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;
@@ -254,10 +266,10 @@ public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLa
 		return 0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.1;
+		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.1;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.4;

@@ -236,8 +236,11 @@ public class EntityPrehistoricFloraAsteracanthus extends EntityPrehistoricFloraA
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallY(@Nullable String variant) {
+		return 0.515548;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.56;
+		return -1.337481;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

@@ -7,7 +7,6 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
-import net.lepidodendron.entity.render.entity.RenderSpicomellus;
 import net.lepidodendron.entity.render.entity.RenderSpinolestes;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -231,6 +230,9 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.014549;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

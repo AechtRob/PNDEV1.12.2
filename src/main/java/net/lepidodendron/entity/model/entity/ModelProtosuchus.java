@@ -303,7 +303,13 @@ public class ModelProtosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.main.render (0.01F);
+        resetToDefaultPose();
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.body3.offsetY = -this.body3.rotationPointY * 0.01F;
+        this.body3.offsetZ = 0.003F - this.body3.rotationPointZ * 0.01F;
+        this.body3.offsetX = -this.body3.rotationPointX * 0.01F;
+        this.body3.render(0.01F);
+        this.body3.offsetX = this.body3.offsetY = this.body3.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -189,8 +189,11 @@ public class EntityPrehistoricFloraPteraspis extends EntityPrehistoricFloraFishB
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallY(@Nullable String variant) {
+		return -0.186586;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.228433;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

@@ -553,6 +553,9 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 	
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.094059;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

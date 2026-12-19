@@ -148,7 +148,7 @@ public class EntityPrehistoricFloraStonefly extends EntityPrehistoricFloraMegane
 		return 0.0;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
+		return 0.648172;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -157,7 +157,7 @@ public class EntityPrehistoricFloraStonefly extends EntityPrehistoricFloraMegane
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
+		return -0.008094;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.0;
@@ -169,7 +169,7 @@ public class EntityPrehistoricFloraStonefly extends EntityPrehistoricFloraMegane
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.34928;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -181,7 +181,7 @@ public class EntityPrehistoricFloraStonefly extends EntityPrehistoricFloraMegane
 		return 0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.0;
+		return 0.000338;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderStonefly.TEXTURE;}

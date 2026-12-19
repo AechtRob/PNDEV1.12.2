@@ -364,7 +364,7 @@ public class ModelSillosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.bodyfront.rotateAngleY = (float) Math.toRadians(0);
+        resetToDefaultPose();
         this.setRotateAngle(ArmL, 0.6F, -0.0F, 0.0F);
         this.setRotateAngle(ArmL2, -1.8F, 0.0F, 0.0F);
         this.setRotateAngle(ArmL3, 0.0F, -0.0F, 1.2F);
@@ -377,10 +377,12 @@ public class ModelSillosuchus extends ModelBasePalaeopedia {
         this.setRotateAngle(head, 0.1F, -0.9F, 0.1F);
         this.setRotateAngle(lowerjaw, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(upperjaw, 0.0F, 0.0F, 0.0F);
-        this.bodyfront.offsetY = -0.0F;
-        this.bodyfront.offsetX = -0.0F;
-        this.bodyfront.offsetZ = 0.2F;
-        this.bodyfront.render(0.01F);
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck.offsetY = -this.neck.rotationPointY * 0.01F;
+        this.neck.offsetZ = 0.003F - this.neck.rotationPointZ * 0.01F;
+        this.neck.offsetX = -this.neck.rotationPointX * 0.01F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
      public void renderStaticFloor(float f) {

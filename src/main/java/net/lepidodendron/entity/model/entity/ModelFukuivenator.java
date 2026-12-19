@@ -472,11 +472,12 @@ public class ModelFukuivenator extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.body.offsetX = -0.0F;
-        this.body.offsetY = -0.0253358F;
-        this.body.offsetZ = 0.0046321F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck1.offsetY = -this.neck1.rotationPointY * 0.01F;
+        this.neck1.offsetZ = 0.003F - this.neck1.rotationPointZ * 0.01F;
+        this.neck1.offsetX = -this.neck1.rotationPointX * 0.01F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

@@ -226,6 +226,9 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.032797;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}
@@ -251,7 +254,7 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.15;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

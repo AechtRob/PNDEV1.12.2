@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -38,7 +41,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_MATERPISCIS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -398,11 +407,15 @@ public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAge
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.04F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.6;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.541883;
+		return 0.6;
+	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.002819;
 		return 0;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
@@ -416,7 +429,7 @@ public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAge
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderMaterpiscis.TEXTURE_F;
 		}
 		return RenderMaterpiscis.TEXTURE;
@@ -424,7 +437,7 @@ public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAge
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelMaterpiscis;}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderMaterpiscis.getScaler() * 0.75F;
 		}
 		return RenderMaterpiscis.getScaler();

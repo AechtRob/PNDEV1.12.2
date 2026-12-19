@@ -633,6 +633,9 @@ public class EntityPrehistoricFloraCamarasaurus extends EntityPrehistoricFloraLa
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.037422;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

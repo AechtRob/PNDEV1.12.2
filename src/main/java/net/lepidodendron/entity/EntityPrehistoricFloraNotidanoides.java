@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -29,7 +32,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_NOTIDANOIDES;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -222,14 +231,20 @@ public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAg
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallX(@Nullable String variant) {
+		return -0.351761;
+	}
+	public static double offsetWallY(@Nullable String variant) {
+		return -0.20492;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.6;
+		return 0.560886;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.2;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 1.3;
+		return 1.0859;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return 0.4;
@@ -238,10 +253,10 @@ public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAg
 		return -0.04F;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.4;
+		return 0.39222;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.04F;
+		return -0.038938;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

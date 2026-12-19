@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockGlassJar;
@@ -37,7 +40,35 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraKalligrammatid extends EntityPrehistoricFloraInsectFlyingBase implements ITrappableAir {
+public class EntityPrehistoricFloraKalligrammatid extends EntityPrehistoricFloraInsectFlyingBase implements ITrappableAir, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		switch (this.getPNType()) {
+			case ABRIGRAMMA:
+			default:
+				return ModTriggers.CLICK_KALLIGRAMMATID_ABRIGRAMMA;
+			case APOCHRYSOGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_APOCHRYSOGRAMMA;
+			case KALLIGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_KALLIGRAMMA;
+			case MEIONEURITES:
+				return ModTriggers.CLICK_KALLIGRAMMATID_MEIONEURITES;
+			case HUIYINGOGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_HUIYINGOGRAMMA;
+			case LIASSOPSYCHOPS:
+				return ModTriggers.CLICK_KALLIGRAMMATID_LIASSOPSYCHOPS;
+			case MAKARKINIA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_MAKARKINIA;
+			case OREGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_OREGRAMMA;
+			case ITHIGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_ITHIGRAMMA;
+			case SOPHOGRAMMA:
+				return ModTriggers.CLICK_KALLIGRAMMATID_SOPHOGRAMMA;
+		}
+	}
+
 
 	private int animationTick;
 	private Animation animation = NO_ANIMATION;

@@ -201,13 +201,13 @@ public class EntityPrehistoricFloraMagnipterygius extends EntityPrehistoricFlora
         return -0.225;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.548328; }
-    public static double upperbackverticallinedepth(@Nullable String variant) { return 0.541728; }
+    public static double upperbackverticallinedepth(@Nullable String variant) { return 0.511359; }
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
     public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
-    public static double upperbacklineoffset(@Nullable String variant) { return -0.008643; }
-    public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -0.344243; }
+    public static double upperbacklineoffset(@Nullable String variant) { return -0.040709; }
+    public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.2059; }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
         return 0.8;
     }

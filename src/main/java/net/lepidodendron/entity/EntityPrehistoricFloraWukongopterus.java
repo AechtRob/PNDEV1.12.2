@@ -632,7 +632,7 @@ public class EntityPrehistoricFloraWukongopterus extends EntityPrehistoricFloraL
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderWukongopterus.TEXTURE_F;
 		}
 		return RenderWukongopterus.TEXTURE;
@@ -642,7 +642,7 @@ public class EntityPrehistoricFloraWukongopterus extends EntityPrehistoricFloraL
 		return RenderDisplays.modelWukongopterus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderWukongopterus.getScaler() * 1.0F;
 		}
 		return RenderWukongopterus.getScaler();

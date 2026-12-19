@@ -761,7 +761,8 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		if ("eoarthropleura".equalsIgnoreCase(variant)) return 0.142349;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -773,6 +774,7 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 		return 0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("eoarthropleura".equalsIgnoreCase(variant)) return 0.00169;
 		return -0.0;
 	}
 	@SideOnly(Side.CLIENT)

@@ -129,7 +129,7 @@ public class EntityPrehistoricFloraNamurotypus extends EntityPrehistoricFloraMeg
 
 		//-------------------
 		//Taxidermy:
-		public static double offsetWall(@Nullable String variant) {return 0.075;}
+		public static double offsetWall(@Nullable String variant) {return 0.060788;}
 		public static double offsetCaseMagnified(@Nullable String variant) { return 0.93; }
 		public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 		public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}

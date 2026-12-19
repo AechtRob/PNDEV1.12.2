@@ -281,6 +281,9 @@ public class EntityPrehistoricFloraStagonolepis extends EntityPrehistoricFloraLa
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.032656;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

@@ -346,7 +346,7 @@ public class EntityPrehistoricFloraYiminaspis extends EntityPrehistoricFloraSwim
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double offsetWall(@Nullable String variant) { return -0.038199; }
     public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.178654; }
     public static double upperbackverticallinedepth(@Nullable String variant) {
         return 0.0;

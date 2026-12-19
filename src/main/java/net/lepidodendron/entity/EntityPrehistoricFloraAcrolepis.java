@@ -194,7 +194,7 @@ public class EntityPrehistoricFloraAcrolepis extends EntityPrehistoricFloraAgeab
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return 0.215372;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -215,16 +215,16 @@ public class EntityPrehistoricFloraAcrolepis extends EntityPrehistoricFloraAgeab
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.257579;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.3;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.12;
+		return -0.011751;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.3;
+		return 0.089125;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.0;

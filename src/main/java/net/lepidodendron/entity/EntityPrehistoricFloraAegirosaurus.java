@@ -195,7 +195,7 @@ public class EntityPrehistoricFloraAegirosaurus extends EntityPrehistoricFloraAg
 	//Rendering taxidermy:
 	//--------------------
     public static double offsetWall(@Nullable String variant) {
-        return -0.225;
+        return 0.128;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.377918; }
     public static double upperbackverticallinedepth(@Nullable String variant) { return 0.383554; }
@@ -206,20 +206,20 @@ public class EntityPrehistoricFloraAegirosaurus extends EntityPrehistoricFloraAg
     public static double upperbacklineoffset(@Nullable String variant) { return -0.009935; }
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -0.237758; }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.8;
+        return 0.889343;
     }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
-        return 1;
+        return 0.859118;
     }
-    public static double lowerfrontlineoffset(@Nullable String variant) {return -0.12;}
+    public static double lowerfrontlineoffset(@Nullable String variant) {return -0.043276;}
     public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-        return -0.04;
+        return 0.016183;
     }
     public static double lowerbacklineoffset(@Nullable String variant) {
-        return -0.2;
+        return -0.019516;
     }
     public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-        return 0.23;
+        return 0.1135;
     }
     @SideOnly(Side.CLIENT)
     public static ResourceLocation textureDisplay(@Nullable String variant) { return RenderAegirosaurus.TEXTURE;

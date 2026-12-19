@@ -476,7 +476,8 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		if ("female".equalsIgnoreCase(variant)) return 0.362596;
+		return 0.270995;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -488,11 +489,12 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 		return 0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.0;
+		if ("female".equalsIgnoreCase(variant)) return -0.00027;
+		return -0.000448;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderArchaboilus.TEXTURE_F;
 		}
 		return RenderArchaboilus.TEXTURE;
@@ -502,14 +504,14 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 		return RenderDisplays.modelArchaboilus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderArchaboilus.getScaler() * 0.6F;
 		}
 		return RenderArchaboilus.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
 		float result = RenderArchaboilus.getScaler() * 3.2F;
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return result * 0.6F;
 		}
 		return result;

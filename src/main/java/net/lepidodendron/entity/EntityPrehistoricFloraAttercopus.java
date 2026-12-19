@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -32,7 +35,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLandClimbingBase implements ITrappableAir {
+public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLandClimbingBase implements ITrappableAir, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_ATTERCOPUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -219,6 +228,9 @@ public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLand
 		return 0.26F;
 	}
 	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.05378;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -244,7 +256,7 @@ public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLand
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

@@ -361,12 +361,12 @@ public class ModelOrthacanthus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.jaw.rotateAngleX = (float) Math.toRadians(25);
-        this.body.offsetX = -0.0F;
-        this.body.offsetY = 0.0730933F;
-        this.body.offsetZ = -0.4943503F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        this.base.rotateAngleY = (float) Math.toRadians(90);
+        this.base.offsetX = -0.175F;
+        this.base.offsetY = -0.165F;
+        this.base.offsetZ = -0.032F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

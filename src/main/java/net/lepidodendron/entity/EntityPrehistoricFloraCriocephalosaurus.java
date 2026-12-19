@@ -344,6 +344,9 @@ public class EntityPrehistoricFloraCriocephalosaurus extends EntityPrehistoricFl
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.025091;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.58;
 	}

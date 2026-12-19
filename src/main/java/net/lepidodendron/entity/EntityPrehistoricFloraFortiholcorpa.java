@@ -393,7 +393,7 @@ public class EntityPrehistoricFloraFortiholcorpa extends EntityPrehistoricFloraI
 		return 0.0;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
+		return 0.679094;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -402,7 +402,7 @@ public class EntityPrehistoricFloraFortiholcorpa extends EntityPrehistoricFloraI
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
+		return 0.000871;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.0;
@@ -414,7 +414,7 @@ public class EntityPrehistoricFloraFortiholcorpa extends EntityPrehistoricFloraI
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.308971;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -426,7 +426,7 @@ public class EntityPrehistoricFloraFortiholcorpa extends EntityPrehistoricFloraI
 		return 0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.0;
+		return 0.000871;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderFortiholcorpa.TEXTURE;}

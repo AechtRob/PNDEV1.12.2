@@ -462,11 +462,12 @@ public class ModelMamenchisaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(neck8, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(jaw, 0.0F, 0.0F, 0.0F);
-        this.neck.offsetX = -0.0F;
-        this.neck.offsetY = 0.05275F;
-        this.neck.offsetZ = 0.0663732F;
-        this.neck.render(0.01F);
-        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.neck7.offsetY = -this.neck7.rotationPointY * 0.01F;
+        this.neck7.offsetZ = 0.003F - this.neck7.rotationPointZ * 0.01F;
+        this.neck7.offsetX = -this.neck7.rotationPointX * 0.01F;
+        this.neck7.render(0.01F);
+        this.neck7.offsetX = this.neck7.offsetY = this.neck7.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

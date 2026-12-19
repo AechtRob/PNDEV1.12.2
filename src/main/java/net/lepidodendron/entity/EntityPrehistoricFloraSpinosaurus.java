@@ -546,6 +546,9 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.017906;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

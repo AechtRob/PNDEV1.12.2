@@ -318,9 +318,9 @@ public class EntityPrehistoricFloraTropidosteus extends EntityPrehistoricFloraAg
     public static double lowerfrontverticallinedepth(String variant) { return 0.568063; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 0.451066; }
-    public static double lowerbacklineoffset(String variant) { return -0.169462; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.465875; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.516046; }
+    public static double lowerbacklineoffset(String variant) { return -0.02909; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.341389; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return net.lepidodendron.entity.render.entity.RenderTropidosteus.TEXTURE;

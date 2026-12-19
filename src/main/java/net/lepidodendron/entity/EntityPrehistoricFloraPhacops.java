@@ -159,6 +159,9 @@ public class EntityPrehistoricFloraPhacops extends EntityPrehistoricFloraTrilobi
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.07954;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}

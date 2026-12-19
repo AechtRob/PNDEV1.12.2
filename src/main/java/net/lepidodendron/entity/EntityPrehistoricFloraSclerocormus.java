@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -26,7 +29,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_SCLEROCORMUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -259,15 +268,15 @@ public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAg
     public static double upperfrontverticallinedepth(String variant) { return 0.280606; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double upperbackverticallinedepth(String variant) { return 0.291543; }
-    public static double upperbacklineoffset(String variant) { return 0.07829; }
-    public static double upperbacklineoffsetperpendiular(String variant) { return -0.448623; }
+    public static double upperbackverticallinedepth(String variant) { return 0.278822; }
+    public static double upperbacklineoffset(String variant) { return 0.014047; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.208718; }
     public static double lowerfrontverticallinedepth(String variant) { return 0.297224; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 0.286287; }
-    public static double lowerbacklineoffset(String variant) { return 0.07829; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.448623; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.280577; }
+    public static double lowerbacklineoffset(String variant) { return 0.014047; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.208718; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return net.lepidodendron.entity.render.entity.RenderSclerocormus.TEXTURE;

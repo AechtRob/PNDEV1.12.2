@@ -260,9 +260,9 @@ public class EntityPrehistoricFloraLeptostyrax extends EntityPrehistoricFloraAge
     public static double lowerfrontverticallinedepth(String variant) { return 0.878154; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 0.72396; }
-    public static double lowerbacklineoffset(String variant) { return 0.192206; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.529576; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.910123; }
+    public static double lowerbacklineoffset(String variant) { return -0.013302; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.398712; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return net.lepidodendron.entity.render.entity.RenderLeptostyrax.TEXTURE;

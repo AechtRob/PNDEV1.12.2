@@ -221,8 +221,17 @@ public class EntityPrehistoricFloraDeiroceras extends EntityPrehistoricFloraNaut
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.41025;
+	}
+	public static double offsetWallX(@Nullable String variant) {
+		return 0.693207;
+	}
+	public static double offsetWallY(@Nullable String variant) {
+		return -1.369875;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return -1.303498;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 1.2;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 1.3;}
@@ -230,10 +239,10 @@ public class EntityPrehistoricFloraDeiroceras extends EntityPrehistoricFloraNaut
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 1.5F;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return -0.8F;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 3.5;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.5;}
-	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.9F;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.693113;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.91025;}
+	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.053184;}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.235227;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return -0.0;}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.5F;}
 	@SideOnly(Side.CLIENT)

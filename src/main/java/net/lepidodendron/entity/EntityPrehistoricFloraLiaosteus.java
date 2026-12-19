@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraLiaosteus extends EntityPrehistoricFloraFishB
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -1.36;
+		return -0.881567;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -204,7 +204,7 @@ public class EntityPrehistoricFloraLiaosteus extends EntityPrehistoricFloraFishB
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.349694;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -213,10 +213,10 @@ public class EntityPrehistoricFloraLiaosteus extends EntityPrehistoricFloraFishB
 		return -0.0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return -0.0;
+		return 0.000254;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.0F;
+		return -0.003722;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

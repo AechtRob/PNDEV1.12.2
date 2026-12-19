@@ -263,7 +263,7 @@ public class EntityPrehistoricFloraArchaeopteryx extends EntityPrehistoricFloraL
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.15159;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

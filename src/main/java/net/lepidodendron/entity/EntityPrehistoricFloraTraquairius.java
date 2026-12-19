@@ -186,8 +186,11 @@ public class EntityPrehistoricFloraTraquairius extends EntityPrehistoricFloraFis
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallY(@Nullable String variant) {
+		return -0.128292;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.585306;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -211,7 +214,7 @@ public class EntityPrehistoricFloraTraquairius extends EntityPrehistoricFloraFis
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
+		return 0.195502;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -220,10 +223,10 @@ public class EntityPrehistoricFloraTraquairius extends EntityPrehistoricFloraFis
 		return 0.0;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.02;
+		return 0.02852;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.13;
+		return 0.1034;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

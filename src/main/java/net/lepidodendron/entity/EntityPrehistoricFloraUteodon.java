@@ -591,6 +591,9 @@ public class EntityPrehistoricFloraUteodon extends EntityPrehistoricFloraLandCar
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.033173;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}
@@ -613,10 +616,10 @@ public class EntityPrehistoricFloraUteodon extends EntityPrehistoricFloraLandCar
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.5;
+		return 0.533173;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.5;
+		return 0.533173;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

@@ -205,7 +205,16 @@ public class EntityPrehistoricFloraTurrisaspis extends EntityPrehistoricFloraAge
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {return -0.45;}
+	public static double offsetFloor(@Nullable String variant) {
+		return 3.07825;
+	}
+	public static double offsetWallX(@Nullable String variant) {
+		return 0.782852;
+	}
+	public static double offsetWallY(@Nullable String variant) {
+		return 1.682465;
+	}
+	public static double offsetWall(@Nullable String variant) {return -3.733804;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}
@@ -213,11 +222,11 @@ public class EntityPrehistoricFloraTurrisaspis extends EntityPrehistoricFloraAge
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.0;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.4;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.368791;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -1.0;}
-	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.0;}
+	public static double lowerbacklineoffset(@Nullable String variant) {return 0.003692;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.464422;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderTurrisaspis.TEXTURE;}
 	@SideOnly(Side.CLIENT)

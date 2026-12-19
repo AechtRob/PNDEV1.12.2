@@ -207,7 +207,7 @@ public class EntityPrehistoricFloraAegirocassis extends EntityPrehistoricFloraAg
 		return 1;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 1;
+		return 1.085625;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return 0.3;
@@ -216,10 +216,10 @@ public class EntityPrehistoricFloraAegirocassis extends EntityPrehistoricFloraAg
 		return -0F;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.3;
+		return 0.293279;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.04F;
+		return -0.042411;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 1.2;

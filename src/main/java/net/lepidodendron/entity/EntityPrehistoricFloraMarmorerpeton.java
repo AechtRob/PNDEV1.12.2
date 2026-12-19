@@ -343,6 +343,9 @@ public class EntityPrehistoricFloraMarmorerpeton extends EntityPrehistoricFloraS
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.018; }
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.193001;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

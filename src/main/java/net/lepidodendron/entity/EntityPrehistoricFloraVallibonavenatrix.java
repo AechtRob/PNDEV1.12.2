@@ -500,6 +500,9 @@ public class EntityPrehistoricFloraVallibonavenatrix extends EntityPrehistoricFl
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return 0.040596;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

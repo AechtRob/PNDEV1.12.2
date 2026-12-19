@@ -318,6 +318,9 @@ public class EntityPrehistoricFloraSmilosuchus extends EntityPrehistoricFloraSwi
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.152063;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

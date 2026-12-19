@@ -658,6 +658,9 @@ public class EntityPrehistoricFloraMiragaia extends EntityPrehistoricFloraLandCa
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.06316;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

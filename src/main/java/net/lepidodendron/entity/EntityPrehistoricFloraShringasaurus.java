@@ -488,6 +488,10 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return -0.046303;
+		return 0.03376;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -510,15 +514,18 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.493689;
 		return 1;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return 0.060386;
 		return 0;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) return -0.534971;
 		return -0.6F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
@@ -529,7 +536,7 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderShringasaurus.TEXTURE_F;
 		}
 		return RenderShringasaurus.TEXTURE;
@@ -539,7 +546,7 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 		return RenderDisplays.modelShringasaurus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderShringasaurus.getScaler() * 0.85F;
 		}
 		return RenderShringasaurus.getScaler();

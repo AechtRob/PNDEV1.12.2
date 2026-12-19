@@ -732,6 +732,9 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		return 0.0;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
+		if ("dunbaria".equalsIgnoreCase(variant)) return 0.653957;
+		if ("homoioptera".equalsIgnoreCase(variant)) return 0.71339;
+		if ("stenodictya".equalsIgnoreCase(variant)) return 0.699731;
 		return 0.67;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
@@ -741,15 +744,23 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		return -0F;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
+		if ("dunbaria".equalsIgnoreCase(variant)) return 0.001905;
+		if ("homoioptera".equalsIgnoreCase(variant)) return -0.275909;
+		if ("stenodictya".equalsIgnoreCase(variant)) return 0.002487;
 		return 0.0;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("dunbaria".equalsIgnoreCase(variant)) return 0.001672;
+		if ("homoioptera".equalsIgnoreCase(variant)) return 0.014085;
+		if ("stenodictya".equalsIgnoreCase(variant)) return 0.002164;
 		return -0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.625386;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.625386;
 		return 0.6;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
@@ -759,9 +770,13 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		return -0.6F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return -0.062385;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return -0.062385;
 		return -0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.005506;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.005506;
 		return 0F;
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.01F;}

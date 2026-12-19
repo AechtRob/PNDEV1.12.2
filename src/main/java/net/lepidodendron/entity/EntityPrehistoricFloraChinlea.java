@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -28,7 +31,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraChinlea extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraChinlea extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_CHINLEA;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -204,8 +213,11 @@ public class EntityPrehistoricFloraChinlea extends EntityPrehistoricFloraAgeable
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallX(@Nullable String variant) {
+		return -0.239487;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return -0.112824;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;
@@ -226,7 +238,7 @@ public class EntityPrehistoricFloraChinlea extends EntityPrehistoricFloraAgeable
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.4;
+		return 0.548892;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
@@ -235,7 +247,7 @@ public class EntityPrehistoricFloraChinlea extends EntityPrehistoricFloraAgeable
 		return 0;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.2F;
+		return -0.090748;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.4;

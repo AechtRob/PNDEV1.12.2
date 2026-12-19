@@ -390,11 +390,14 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 		return 0.2;
 	}
 	public static double offsetCaseMagnified(@Nullable String variant) { return 0.76; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.309921;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
+		return 0.656208;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -403,7 +406,7 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.0F;
+		return -0.000432;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.9;

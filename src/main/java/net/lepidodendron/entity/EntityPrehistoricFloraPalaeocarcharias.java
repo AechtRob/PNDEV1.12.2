@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_PALAEOCARCHARIAS;
+	}
+
 
 
 	public BlockPos currentTarget;
@@ -289,8 +298,11 @@ public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFlo
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallX(@Nullable String variant) {
+		return -0.184723;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return -0.019562;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;
@@ -314,7 +326,7 @@ public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFlo
 		return 0.3;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.336235;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
@@ -323,10 +335,10 @@ public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFlo
 		return -0.1F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0;
+		return 0.000702;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.27F;
+		return 0.23707;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

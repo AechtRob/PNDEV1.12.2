@@ -246,6 +246,9 @@ public class EntityPrehistoricFloraOphiacodon extends EntityPrehistoricFloraLand
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.048176;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.15;
 	}
@@ -268,10 +271,10 @@ public class EntityPrehistoricFloraOphiacodon extends EntityPrehistoricFloraLand
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.248176;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
+		return 0.248176;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

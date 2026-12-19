@@ -179,7 +179,7 @@ public class EntityPrehistoricFloraHydropessum extends EntityPrehistoricFloraFis
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -1.36;
+		return -0.40891;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

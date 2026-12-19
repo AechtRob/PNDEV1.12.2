@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -33,7 +36,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLandCarnivoreBase implements ITrappableLand {
+public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLandCarnivoreBase implements ITrappableLand, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_POSTOSUCHUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -317,7 +326,7 @@ public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLan
 		return 1.2;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 1.4;
+		return 0.939384;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.8;
@@ -326,10 +335,10 @@ public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLan
 		return -0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.8;
+		return 0.788404;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return 0.277502;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

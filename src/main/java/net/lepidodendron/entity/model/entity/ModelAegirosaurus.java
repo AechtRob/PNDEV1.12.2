@@ -308,6 +308,7 @@ public class ModelAegirosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(cube_r1, -0.1309F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r10, -0.1309F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r11, 0.1309F, 0.0F, 0.0F);
@@ -345,10 +346,12 @@ public class ModelAegirosaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(tail3, 0.0F, 0.2356F, 0.0F);
         this.setRotateAngle(tail4, 0.0F, 0.3316F, 0.0F);
         this.setRotateAngle(tail5, 0.0F, 0.2662F, 0.0F);
-        this.main.offsetY = -0F;
-        this.main.offsetX = -0F;
-        this.main.offsetZ = 0.1F;
-        this.main.render(-0.01F);
+        // Centre the neck pivot on the plaque without rendering the torso.
+        this.head.offsetY = 0.0F;
+        this.head.offsetZ = 0.05F;
+        this.head.offsetX = -this.head.rotationPointX * 0.01F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

@@ -224,6 +224,9 @@ public class EntityPrehistoricFloraTrigonotarbid_Kreischeria extends EntityPrehi
 		return 0.50F;
 	}
 	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.05378;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

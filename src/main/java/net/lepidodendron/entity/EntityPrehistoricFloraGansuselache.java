@@ -379,7 +379,7 @@ public class EntityPrehistoricFloraGansuselache extends EntityPrehistoricFloraAg
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderGansuselache.TEXTURE_F;
 		}
 		return RenderGansuselache.TEXTURE;
@@ -389,7 +389,7 @@ public class EntityPrehistoricFloraGansuselache extends EntityPrehistoricFloraAg
 		return RenderDisplays.modelGansuselache;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderGansuselache.getScaler() * 0.8F;
 		}
 		return RenderGansuselache.getScaler();

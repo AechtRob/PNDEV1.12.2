@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -34,7 +37,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater {
+public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_TIKTAALIK;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -268,6 +277,9 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 	//--------------------
 	public static double offsetPlinth() { return 0.58; }
 
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.032284;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -290,7 +302,7 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 		return -0.04F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.15;
+		return 0.182284;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;

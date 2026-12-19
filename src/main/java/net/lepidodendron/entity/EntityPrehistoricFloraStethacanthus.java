@@ -1,6 +1,9 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -36,7 +39,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraStethacanthus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraStethacanthus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_STETHACANTHUS;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -436,7 +445,8 @@ public class EntityPrehistoricFloraStethacanthus extends EntityPrehistoricFloraA
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.86;
+		if ("female".equalsIgnoreCase(variant)) return 0.86;
+		return 1.075187;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
@@ -445,14 +455,16 @@ public class EntityPrehistoricFloraStethacanthus extends EntityPrehistoricFloraA
 		return -0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0;
+		if ("female".equalsIgnoreCase(variant)) return 0.0;
+		return -0.001105;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		if ("female".equalsIgnoreCase(variant)) return 0.0;
+		return 0.007326;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderStethacanthus.TEXTURE_F;
 		}
 		return RenderStethacanthus.TEXTURE;
@@ -462,7 +474,7 @@ public class EntityPrehistoricFloraStethacanthus extends EntityPrehistoricFloraA
 		return RenderDisplays.modelStethacanthus;
 	}
 	public static float getScaler(@Nullable String variant) {
-		if (variant.equalsIgnoreCase("female")) {
+		if ("female".equalsIgnoreCase(variant)) {
 			return RenderStethacanthus.getScaler() * 0.6F;
 		}
 		return RenderStethacanthus.getScaler();

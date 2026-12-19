@@ -382,12 +382,12 @@ public class EntityPrehistoricFloraYutyrannus extends EntityPrehistoricFloraLand
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 2.5;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 2.0;}
-	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.1;}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -1.9;}
-	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 1.9;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.403752;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.308089;}
+	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.212597;}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.902555;}
+	public static double lowerbacklineoffset(@Nullable String variant) {return 0.144566;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0.330594;}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderYutyrannus.TEXTURE;}
 	@SideOnly(Side.CLIENT)

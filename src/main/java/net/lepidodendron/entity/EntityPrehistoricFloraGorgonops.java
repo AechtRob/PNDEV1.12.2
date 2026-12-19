@@ -256,6 +256,9 @@ public class EntityPrehistoricFloraGorgonops extends EntityPrehistoricFloraLandB
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return 0.026846;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.25;
 	}
@@ -278,10 +281,10 @@ public class EntityPrehistoricFloraGorgonops extends EntityPrehistoricFloraLandB
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.326846;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.326846;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

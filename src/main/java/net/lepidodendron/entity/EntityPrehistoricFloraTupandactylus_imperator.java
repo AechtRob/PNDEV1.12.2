@@ -10,7 +10,6 @@ import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandClimbingFlyingWalkingBase;
 import net.lepidodendron.entity.render.entity.RenderTupandactylus_imperator;
-import net.lepidodendron.entity.render.entity.RenderYuanyanglong;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.IGuano;
 import net.lepidodendron.entity.util.IScreamerFlier;
@@ -468,6 +467,9 @@ public class EntityPrehistoricFloraTupandactylus_imperator extends EntityPrehist
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.0191;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.00;
 	}
