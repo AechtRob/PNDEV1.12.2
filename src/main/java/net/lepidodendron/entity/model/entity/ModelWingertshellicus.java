@@ -401,4 +401,43 @@ public class ModelWingertshellicus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Body2, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(Body3, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(Body4, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body5, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body6, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body7, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body8, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body9, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body11, 0.0F, 0.2F, -0.0F);
+        this.Body.offsetX = -0.0009983F;
+        this.Body.offsetY = 0.1586303F;
+        this.Body.offsetZ = -0.0678638F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Body2, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(Body3, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(Body4, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body5, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body6, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body7, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(Body8, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body9, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(Body11, 0.0F, 0.2F, -0.0F);
+        this.Body.rotateAngleY = 1.5707963F;
+        this.Body.offsetX = -0.0025367F;
+        this.Body.offsetY = -0.2326904F;
+        this.Body.offsetZ = -0.0591686F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

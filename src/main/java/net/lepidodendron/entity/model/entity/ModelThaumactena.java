@@ -154,4 +154,24 @@ public class ModelThaumactena extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1832554F;
+        this.body.offsetZ = -0.0F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.3585714F;
+        this.body.offsetZ = -0.0F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

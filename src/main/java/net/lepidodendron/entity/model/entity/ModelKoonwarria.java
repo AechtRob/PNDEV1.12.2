@@ -324,4 +324,25 @@ public class ModelKoonwarria extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.0200566F;
+        this.root.offsetZ = 0.04F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.root.rotateAngleY = 1.5707963F;
+        this.root.offsetX = 0.0008103F;
+        this.root.offsetY = -0.1773692F;
+        this.root.offsetZ = -0.2939767F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

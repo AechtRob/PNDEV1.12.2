@@ -335,7 +335,13 @@ public class ModelKuwajimalla extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.2326527F;
+        this.hips.offsetZ = -0.1019902F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

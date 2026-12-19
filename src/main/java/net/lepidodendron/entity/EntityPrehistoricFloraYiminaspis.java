@@ -346,26 +346,20 @@ public class EntityPrehistoricFloraYiminaspis extends EntityPrehistoricFloraSwim
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) {
-        return -0.225;
-    }
-    public static double upperfrontverticallinedepth(@Nullable String variant) {
-        return 0;
-    }
+    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.178654; }
     public static double upperbackverticallinedepth(@Nullable String variant) {
         return 0.0;
     }
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return 0.04;    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
     public static double upperbacklineoffset(@Nullable String variant) {        return 0.0;}
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
         return 0.0;
     }
-    public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.4;
-    }
+    public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -386,6 +380,17 @@ public class EntityPrehistoricFloraYiminaspis extends EntityPrehistoricFloraSwim
 		return ModTriggers.CLICK_YIMINASPIS;
 	}
 
-
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderYiminaspis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelYiminaspis;
+    }
+    public static float getScaler(String variant) {
+        return 0.25F;
+    }
 }
 

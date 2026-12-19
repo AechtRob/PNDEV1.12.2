@@ -737,11 +737,30 @@ public class ModelTapejara extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.0427494F;
+        this.root.offsetZ = 0.0416808F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.root.rotateAngleY = 1.5707963F;
+        this.root.offsetX = 0.0416808F;
+        this.root.offsetY = -0.1166012F;
+        this.root.offsetZ = -0.0784718F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.1321196F;
+        this.root.offsetZ = 0.0075979F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -241,4 +241,14 @@ public class ModelElrathia extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.38F, 0.3F, false, 0, 0.15F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1763597F;
+        this.body.offsetZ = 0.020992F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

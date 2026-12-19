@@ -514,11 +514,30 @@ public class ModelTorukjara extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0415197F;
+        this.main.offsetZ = 0.0416375F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = 0.0962265F;
+        this.main.offsetY = -0.0985739F;
+        this.main.offsetZ = -0.1532254F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.0972949F;
+        this.main.offsetZ = -0.017728F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

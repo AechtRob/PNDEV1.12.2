@@ -221,4 +221,14 @@ public class ModelTegopelte extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.36F, 0.21F, false, 0, 0.11F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0910768F;
+        this.body.offsetZ = 0.018492F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

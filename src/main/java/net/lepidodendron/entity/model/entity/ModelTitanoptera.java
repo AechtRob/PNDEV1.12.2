@@ -277,4 +277,22 @@ public class ModelTitanoptera extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.3F, 0.25F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0001F;
+        this.body.offsetY = -0.0054556F + mountAdjustment;
+        this.body.offsetZ = 0.0009861F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    // Shared species need different offsets to keep the mount against its base.
+    private float mountAdjustment;
+
+    public ModelTitanoptera(float displayScale) {
+        this();
+        mountAdjustment = (1.0F / displayScale - 1.0F / 0.255F) / 12.0F;
+    }
 }

@@ -198,19 +198,23 @@ public class ModelRayonnoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = -0.15F;
-        this.body.offsetZ = -0.4F;
+        this.body.offsetX = 0.0352945F;
+        this.body.offsetY = 0.0612498F;
+        this.body.offsetZ = -0.0815686F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetZ = -0.1F;
-        this.body.offsetY = -0.03F;
-        this.body.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.2045361F;
+        this.body.offsetZ = 0.0025002F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

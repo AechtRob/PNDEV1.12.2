@@ -812,10 +812,20 @@ public class ModelConcavenator extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.0256503F;
+        this.neck.offsetZ = 0.0168712F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.hips.offsetY = -0.11F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0004775F;
+        this.hips.offsetY = -0.1460205F;
+        this.hips.offsetZ = -0.0958931F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -329,11 +329,12 @@ public class ModelEdentosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0931137F;
+        this.main.offsetZ = -0.0860913F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

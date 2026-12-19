@@ -277,16 +277,24 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Rhinocarcinosoma.rotateAngleY = (float) Math.toRadians(360);
         this.setRotateAngle(Rhinocarcinosoma, 1.5F, 0.0F, -0.25F);
-        this.Rhinocarcinosoma.offsetY = -0.2F;
-        this.Rhinocarcinosoma.offsetX = 0.02F;
-        this.Rhinocarcinosoma.offsetZ = -0.29F;
+        this.Rhinocarcinosoma.offsetX = 0.000418F;
+        this.Rhinocarcinosoma.offsetY = -0.1425855F;
+        this.Rhinocarcinosoma.offsetZ = -0.0006739F;
         this.Rhinocarcinosoma.render(0.01F);
+        this.Rhinocarcinosoma.offsetX = this.Rhinocarcinosoma.offsetY = this.Rhinocarcinosoma.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Rhinocarcinosoma.offsetX = -0.0F;
+        this.Rhinocarcinosoma.offsetY = 0.0975625F;
+        this.Rhinocarcinosoma.offsetZ = -0.0507224F;
+        this.Rhinocarcinosoma.render(0.01F);
+        this.Rhinocarcinosoma.offsetX = this.Rhinocarcinosoma.offsetY = this.Rhinocarcinosoma.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

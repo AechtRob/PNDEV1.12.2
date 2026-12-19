@@ -277,4 +277,14 @@ public class ModelDalmanites extends ModelBasePalaeopedia {
 
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = -0.0F;
+        this.Body.offsetY = 0.1162423F;
+        this.Body.offsetZ = -0.0431052F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

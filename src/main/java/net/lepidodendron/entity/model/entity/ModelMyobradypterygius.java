@@ -292,11 +292,35 @@ public class ModelMyobradypterygius extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.0860021F;
+        this.head.offsetZ = 0.1685098F;
+        boolean hidden = this.body.isHidden;
+        this.body.isHidden = true;
+        try {
+            this.head.render(0.01F);
+        } finally {
+            this.body.isHidden = hidden;
+        }
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.3730662F;
+        this.main.offsetZ = 0.04925F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0108597F;
+        this.main.offsetZ = 0.04925F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

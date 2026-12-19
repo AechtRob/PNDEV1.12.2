@@ -261,8 +261,21 @@ public class ModelProscinetes extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.Proscinetes.rotateAngleY = 1.5707963F;
+        this.Proscinetes.offsetX = -0.0726747F;
+        this.Proscinetes.offsetY = -0.0822032F;
+        this.Proscinetes.offsetZ = -0.0632006F;
+        this.Proscinetes.render(0.01F);
+        this.Proscinetes.offsetX = this.Proscinetes.offsetY = this.Proscinetes.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Proscinetes.offsetX = -0.0F;
+        this.Proscinetes.offsetY = 0.2401077F;
+        this.Proscinetes.offsetZ = -0.051F;
+        this.Proscinetes.render(0.01F);
+        this.Proscinetes.offsetX = this.Proscinetes.offsetY = this.Proscinetes.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

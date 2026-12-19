@@ -359,9 +359,7 @@ public class EntityPrehistoricFloraArchaeognatha_jungle extends EntityPrehistori
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
@@ -375,4 +373,16 @@ public class EntityPrehistoricFloraArchaeognatha_jungle extends EntityPrehistori
 		return -0.0;
 	}
 
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderArchaeognatha_jungle.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelArchaeognatha_jungle;
+    }
+    public static float getScaler(String variant) {
+        return 0.11F;
+    }
 }

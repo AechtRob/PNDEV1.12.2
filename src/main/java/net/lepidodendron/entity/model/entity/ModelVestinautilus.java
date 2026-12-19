@@ -564,4 +564,25 @@ public class ModelVestinautilus extends ModelBasePalaeopedia {
             this.whole.offsetY = 1.45F;
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.whole.offsetX = -0.0F;
+        this.whole.offsetY = 0.5628109F;
+        this.whole.offsetZ = -0.1580853F;
+        this.whole.render(0.01F);
+        this.whole.offsetX = this.whole.offsetY = this.whole.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.whole.rotateAngleY = 1.5707963F;
+        this.whole.offsetX = -0.0207698F;
+        this.whole.offsetY = -0.0750275F;
+        this.whole.offsetZ = -0.0285116F;
+        this.whole.render(0.01F);
+        this.whole.offsetX = this.whole.offsetY = this.whole.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -200,12 +200,8 @@ public class EntityPrehistoricFloraEbenaqua extends EntityPrehistoricFloraFishBa
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.3;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.273667; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}

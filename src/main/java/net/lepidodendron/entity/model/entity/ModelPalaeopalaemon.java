@@ -429,7 +429,12 @@ public class ModelPalaeopalaemon extends ModelBasePalaeopedia {
         this.Body.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = -0.0F;
+        this.Body.offsetY = 0.0933018F;
+        this.Body.offsetZ = -0.0081133F;
         this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {

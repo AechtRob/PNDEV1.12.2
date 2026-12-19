@@ -221,13 +221,23 @@ public class ModelArmigatus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.125F;
+        this.main.offsetX = -0.0333112F;
+        this.main.offsetY = -0.1949856F;
+        this.main.offsetZ = -0.0397679F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0669103F;
+        this.main.offsetZ = -0.008F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

@@ -152,4 +152,15 @@ public class ModelOdontogriphus extends ModelBasePalaeopedia {
         this.swing(bone, 0.09F, -moveWeight * 0.4F, false, 3, 0, f2, 0.5F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(frontbit, 0.2F, 0.0F, 0.0F);
+        this.all.offsetX = -1e-07F;
+        this.all.offsetY = 0.1567271F;
+        this.all.offsetZ = 0.0048986F;
+        this.all.render(0.01F);
+        this.all.offsetX = this.all.offsetY = this.all.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

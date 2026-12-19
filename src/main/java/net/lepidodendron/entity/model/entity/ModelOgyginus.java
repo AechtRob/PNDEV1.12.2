@@ -768,4 +768,14 @@ public class ModelOgyginus extends ModelBasePalaeopedia {
         this.swing(AntennaeR2, 0.3F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Ogyginus.offsetX = 0.0014643F;
+        this.Ogyginus.offsetY = 0.0380294F;
+        this.Ogyginus.offsetZ = 0.0139783F;
+        this.Ogyginus.render(0.01F);
+        this.Ogyginus.offsetX = this.Ogyginus.offsetY = this.Ogyginus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

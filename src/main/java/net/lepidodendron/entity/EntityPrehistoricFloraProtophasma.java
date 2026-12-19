@@ -328,9 +328,7 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
@@ -343,4 +341,17 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.0;
 	}
+
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderProtophasma.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelProtophasma;
+    }
+    public static float getScaler(String variant) {
+        return 0.17F;
+    }
 }

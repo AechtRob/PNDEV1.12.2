@@ -320,17 +320,30 @@ public class ModelAttenborosaurus extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0006234F;
+        this.neck.offsetZ = 0.0338238F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.5F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.2483333F;
+        this.main.offsetZ = 0.035F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.main.offsetY = 0.0F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.1416667F;
+        this.main.offsetZ = 0.035F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

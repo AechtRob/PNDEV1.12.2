@@ -351,6 +351,12 @@ public class ModelPlatyhystrix extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.Hip.offsetX = -0.0F;
+        this.Hip.offsetY = -0.0738719F;
+        this.Hip.offsetZ = 0.0149848F;
+        this.Hip.render(0.01F);
+        this.Hip.offsetX = this.Hip.offsetY = this.Hip.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

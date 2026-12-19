@@ -475,4 +475,24 @@ public class ModelPagea extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(13);
         animator.resetKeyframe(11);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.legL1.rotateAngleX = (float) Math.toRadians(0);
+        this.legL2.rotateAngleX = (float) Math.toRadians(0);
+        this.legL3.rotateAngleX = (float) Math.toRadians(-12.5);
+        this.legL4.rotateAngleX = (float) Math.toRadians(-15);
+        this.legL5.rotateAngleX = (float) Math.toRadians(-24);
+        this.legR1.rotateAngleX = (float) Math.toRadians(0);
+        this.legR2.rotateAngleX = (float) Math.toRadians(0);
+        this.legR3.rotateAngleX = (float) Math.toRadians(-12.5);
+        this.legR4.rotateAngleX = (float) Math.toRadians(-15);
+        this.legR5.rotateAngleX = (float) Math.toRadians(-24);
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = -0.1107556F;
+        this.carapace.offsetZ = -0.0710808F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

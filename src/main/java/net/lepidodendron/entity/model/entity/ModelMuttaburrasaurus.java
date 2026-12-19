@@ -670,9 +670,21 @@ public class ModelMuttaburrasaurus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck3.offsetX = -0.0F;
+        this.neck3.offsetY = -0.0269438F;
+        this.neck3.offsetZ = 0.0635876F;
+        this.neck3.render(0.01F);
+        this.neck3.offsetX = this.neck3.offsetY = this.neck3.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1577549F;
+        this.hips.offsetZ = -0.1082862F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

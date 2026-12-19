@@ -317,4 +317,14 @@ public class ModelUrocordylus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body1.offsetX = -0.0F;
+        this.Body1.offsetY = 0.5972613F;
+        this.Body1.offsetZ = -0.105F;
+        this.Body1.render(0.01F);
+        this.Body1.offsetX = this.Body1.offsetY = this.Body1.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

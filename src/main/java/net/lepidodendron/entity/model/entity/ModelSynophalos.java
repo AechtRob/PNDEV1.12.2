@@ -543,4 +543,39 @@ public class ModelSynophalos extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(body5, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body7, 0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body8, 0.2F, -0.1F, 0.0F);
+        this.body.offsetX = -0.5311876F;
+        this.body.offsetY = -0.17451F;
+        this.body.offsetZ = -1.1663159F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(body5, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body7, 0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body8, 0.2F, -0.1F, 0.0F);
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.69098F;
+        this.body.offsetY = -0.457206F;
+        this.body.offsetZ = 0.0017951F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

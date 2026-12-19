@@ -658,8 +658,20 @@ public class ModelFalcarius extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neckbase.offsetX = -0.0F;
+        this.neckbase.offsetY = 0.032996F;
+        this.neckbase.offsetZ = 0.037228F;
+        this.neckbase.render(0.01F);
+        this.neckbase.offsetX = this.neckbase.offsetY = this.neckbase.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1485694F;
+        this.root.offsetZ = -0.0563337F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

@@ -474,5 +474,54 @@ public class ModelSclerocormus extends ModelBasePalaeopedia {
         animator.resetKeyframe(2);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw1, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, -0.2F, 0.0F);
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.0868876F;
+        this.root.offsetZ = -0.005F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw1, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, -0.2F, 0.0F);
+        this.root.rotateAngleX = 1.5707963F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.0440054F;
+        this.root.offsetZ = -0.1077245F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw1, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, -0.2F, 0.0F);
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.3067677F;
+        this.root.offsetZ = -0.005F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

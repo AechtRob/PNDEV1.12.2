@@ -297,19 +297,23 @@ public class ModelCyclobatis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = -0.15F;
-        this.main.offsetZ = -0.4F;
+        this.main.offsetX = -0.0297753F;
+        this.main.offsetY = -0.2338931F;
+        this.main.offsetZ = -0.0903869F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.main.offsetZ = -0.1F;
-        this.main.offsetY = -0.03F;
-        this.main.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0357778F;
+        this.main.offsetZ = -0.0297753F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

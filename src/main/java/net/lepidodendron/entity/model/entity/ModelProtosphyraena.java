@@ -344,22 +344,31 @@ public class ModelProtosphyraena extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
-
-        this.body.offsetY = -0.16F;
-        this.body.offsetZ = -0.028F;
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1625927F;
+        this.body.offsetY = -0.1883484F;
+        this.body.offsetZ = -0.087556F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
-        this.body.offsetY = -0.4F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.3030498F;
+        this.body.offsetZ = -0.0975F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.body.offsetY = 0.05F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0736471F;
+        this.body.offsetZ = -0.0975F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

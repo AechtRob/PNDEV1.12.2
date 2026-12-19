@@ -299,4 +299,14 @@ public class ModelEoredlichia extends ModelBasePalaeopedia {
         this.swing(antennaL2, 0.4F, 0.22F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = -0.0030464F;
+        this.bone.offsetZ = -0.0130099F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

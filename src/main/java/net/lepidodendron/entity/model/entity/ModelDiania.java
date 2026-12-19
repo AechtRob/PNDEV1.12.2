@@ -1261,4 +1261,24 @@ public class ModelDiania extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(15);
         animator.resetKeyframe(60);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(body3, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(body4, -0.3F, 0.1F, 0.0F);
+        this.setRotateAngle(body5, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(back, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(back2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(back3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(back4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(back5, 0.0F, 0.0F, 0.0F);
+        this.bone.offsetX = -0.002517F;
+        this.bone.offsetY = 1.2262814F;
+        this.bone.offsetZ = -0.0254468F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -400,16 +400,24 @@ public class ModelErettopterus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(360);
         this.setRotateAngle(body, 1.5F, 0.0F, -0.25F);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.02F;
-        this.body.offsetZ = -0.29F;
+        this.body.offsetX = 0.0113213F;
+        this.body.offsetY = -0.162489F;
+        this.body.offsetZ = -0.0056099F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0362016F;
+        this.body.offsetZ = -0.0774544F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

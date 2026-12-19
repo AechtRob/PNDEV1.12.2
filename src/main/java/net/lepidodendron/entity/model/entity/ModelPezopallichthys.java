@@ -101,22 +101,35 @@ public class ModelPezopallichthys extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = -0.05F;
-        this.body.render(0.01F);
         resetToDefaultPose();
-    }
-    public void renderStaticFloor(float f) {
-        this.setRotateAngle(body, 0.0F, (float) Math.toRadians(90), -0.3054F);
         this.setRotateAngle(cube_r1, 0.3491F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r2, 0.6109F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r3, -0.2618F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r4, -0.1309F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r5, 0.0873F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r6, -0.1745F, 0.0F, 0.0F);
-        this.body.offsetY = -0.3F;
+        this.body.rotateAngleY = (float) Math.toRadians(90);
+        this.body.offsetX = -0.0434641F;
+        this.body.offsetY = -0.2175886F;
+        this.body.offsetZ = 0.0294936F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(cube_r1, 0.3491F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.6109F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, -0.2618F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r4, -0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r5, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r6, -0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(body, 0.0F, (float) Math.toRadians(90), -0.3054F);
+        this.body.offsetX = -0.028654F;
+        this.body.offsetY = 0.2019958F;
+        this.body.offsetZ = 0.05F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

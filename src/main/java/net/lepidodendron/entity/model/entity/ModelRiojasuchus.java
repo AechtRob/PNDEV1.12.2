@@ -287,11 +287,21 @@ public class ModelRiojasuchus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -5e-06F;
+        this.neck.offsetY = -0.0140868F;
+        this.neck.offsetZ = 0.0407973F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1139466F;
+        this.main.offsetZ = -0.0418141F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

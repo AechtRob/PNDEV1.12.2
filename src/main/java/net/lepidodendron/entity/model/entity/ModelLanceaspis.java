@@ -347,4 +347,14 @@ public class ModelLanceaspis extends ModelBasePalaeopedia {
         this.flap(RLeg6, 0.5F, 0.5F, false, 5.0F, 0.5F, f2, 0.3F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Lanceaspis.offsetX = -0.0F;
+        this.Lanceaspis.offsetY = 0.1774229F;
+        this.Lanceaspis.offsetZ = 0.0046358F;
+        this.Lanceaspis.render(0.01F);
+        this.Lanceaspis.offsetX = this.Lanceaspis.offsetY = this.Lanceaspis.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

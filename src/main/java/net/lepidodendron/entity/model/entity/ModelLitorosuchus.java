@@ -449,23 +449,33 @@ public class ModelLitorosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(neck2, 0.15F, 0.05F, 0.05F);
         this.setRotateAngle(head, 0.15F, 0.1F, 0.05F);
         this.setRotateAngle(jaw, 0.3F, 0.0F, 0.0F);
-        this.neck.offsetZ = 0.02F;
-        this.neck.offsetY = -0.01F;
-        this.neck.offsetX = -0.0F;
+        this.neck.offsetX = 0.0024576F;
+        this.neck.offsetY = -0.0207268F;
+        this.neck.offsetZ = 0.0322894F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.11F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.086765F;
+        this.main.offsetZ = -0.0555533F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.main.offsetY = -0.11F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2277801F;
+        this.main.offsetZ = 0.0623516F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

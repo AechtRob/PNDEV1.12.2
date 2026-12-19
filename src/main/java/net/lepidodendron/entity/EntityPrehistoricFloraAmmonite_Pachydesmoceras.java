@@ -131,4 +131,29 @@ public class EntityPrehistoricFloraAmmonite_Pachydesmoceras extends EntityPrehis
 		return ModTriggers.CLICK_AMMONITE_PACHYDESMOCERAS;
 	}
 
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.0; }
+    public static double upperfrontlineoffset(String variant) { return 0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.0; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.515591; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.500136; }
+    public static double lowerbacklineoffset(String variant) { return -2e-06; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.317289; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderAmmonite_Pachydesmoceras.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelPachydesmoceras;
+    }
+    public static float getScaler(String variant) {
+        return 0.8F;
+    }
 }

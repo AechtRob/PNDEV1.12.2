@@ -195,4 +195,14 @@ public class ModelSpriggina extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body1.offsetX = -0.0F;
+        this.body1.offsetY = 0.2153734F;
+        this.body1.offsetZ = 0.005F;
+        this.body1.render(0.01F);
+        this.body1.offsetX = this.body1.offsetY = this.body1.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

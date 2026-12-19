@@ -149,4 +149,14 @@ public class ModelKirkospira extends ModelBasePalaeopedia {
         this.snail.setScaleZ(scaler);
 //        this.cube_r1.setScaleX(scaler2 * 0.7F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.snail.offsetX = -0.0008689F;
+        this.snail.offsetY = 0.1765233F;
+        this.snail.offsetZ = 0.0110162F;
+        this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

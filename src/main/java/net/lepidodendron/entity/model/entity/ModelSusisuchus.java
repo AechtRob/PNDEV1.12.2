@@ -390,11 +390,12 @@ public class ModelSusisuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.0013892F;
+        this.hips.offsetZ = -0.0427681F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

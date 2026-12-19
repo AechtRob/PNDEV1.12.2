@@ -465,5 +465,26 @@ public class ModelEnchodus extends ModelBasePalaeopedia {
         animator.resetKeyframe(2);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = -0.0870935F;
+        this.head.offsetZ = 0.004F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.head.rotateAngleY = 1.5707963F;
+        this.head.offsetX = -0.1588785F;
+        this.head.offsetY = -0.1808047F;
+        this.head.offsetZ = -0.1221635F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

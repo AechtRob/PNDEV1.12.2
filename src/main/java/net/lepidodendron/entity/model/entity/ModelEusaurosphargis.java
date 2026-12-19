@@ -425,10 +425,13 @@ public class ModelEusaurosphargis extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.main.render(f5);
     }
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.1729059F;
+        this.main.offsetZ = -0.0267061F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

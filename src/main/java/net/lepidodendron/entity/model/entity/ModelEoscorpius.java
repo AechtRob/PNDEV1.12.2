@@ -417,5 +417,15 @@ public class ModelEoscorpius extends ModelBasePalaeopedia {
         animator.resetKeyframe(4);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1162448F;
+        this.body.offsetZ = 0.0175272F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

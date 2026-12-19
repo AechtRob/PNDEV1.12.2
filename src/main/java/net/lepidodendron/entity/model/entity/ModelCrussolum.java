@@ -207,7 +207,13 @@ public class ModelCrussolum extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.2501766F;
+        this.body.offsetZ = 0.0033766F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

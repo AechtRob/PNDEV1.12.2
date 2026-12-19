@@ -263,9 +263,12 @@ public class ModelApankura extends ModelBasePalaeopedia {
 
     }
     public void renderStaticFloor(float f) {
-        this.body.offsetZ = 0.02F;
-        this.body.offsetY = 0.03F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1375797F;
+        this.body.offsetZ = 0.0041598F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

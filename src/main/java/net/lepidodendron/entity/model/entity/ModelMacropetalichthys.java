@@ -301,27 +301,32 @@ public class ModelMacropetalichthys extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(180);
         this.setRotateAngle(main, 1.5F, 0.0F, 1.5F);
-        this.main.offsetY = -0.3F;
-        this.main.offsetX = -0.0F;
-        this.main.offsetZ = -0.4F;
+        this.main.offsetX = -0.066974F;
+        this.main.offsetY = -0.2385193F;
+        this.main.offsetZ = -0.0402283F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
-        this.main.offsetY = -0.2F;
-        this.main.offsetX = -0.005F;
-        this.main.render(0.01F);
         resetToDefaultPose();
-
-
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0797615F;
+        this.main.offsetZ = -0.0665759F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.main.offsetY = 0.2F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.3104239F;
+        this.main.offsetZ = 0.041519F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

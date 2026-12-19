@@ -221,4 +221,14 @@ public class ModelSylvohymen extends ModelBasePalaeopedia {
         this.swing(cerciR, 1.3F, 0.15F, false, 0, 0.08F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.0432787F;
+        this.body.offsetZ = 0.002F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

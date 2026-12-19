@@ -233,13 +233,23 @@ public class ModelTurbomesodon extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.125F;
+        this.body.offsetX = -0.0886997F;
+        this.body.offsetY = -0.15125F;
+        this.body.offsetZ = 0.0317436F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.2190385F;
+        this.body.offsetZ = 0.01575F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

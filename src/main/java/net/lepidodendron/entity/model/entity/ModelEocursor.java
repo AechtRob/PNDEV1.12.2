@@ -657,8 +657,21 @@ public class ModelEocursor extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.Eocursor.rotateAngleY = 1.5707963F;
+        this.Eocursor.offsetX = -0.0661583F;
+        this.Eocursor.offsetY = -0.1281372F;
+        this.Eocursor.offsetZ = -0.0656296F;
+        this.Eocursor.render(0.01F);
+        this.Eocursor.offsetX = this.Eocursor.offsetY = this.Eocursor.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Eocursor.offsetX = -0.005F;
+        this.Eocursor.offsetY = 0.0479521F;
+        this.Eocursor.offsetZ = -0.0861583F;
+        this.Eocursor.render(0.01F);
+        this.Eocursor.offsetX = this.Eocursor.offsetY = this.Eocursor.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

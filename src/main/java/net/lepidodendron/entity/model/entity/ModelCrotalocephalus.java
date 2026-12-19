@@ -573,4 +573,14 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Crotalocephalus.offsetX = -0.0F;
+        this.Crotalocephalus.offsetY = 0.0171643F;
+        this.Crotalocephalus.offsetZ = -0.0575595F;
+        this.Crotalocephalus.render(0.01F);
+        this.Crotalocephalus.offsetX = this.Crotalocephalus.offsetY = this.Crotalocephalus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

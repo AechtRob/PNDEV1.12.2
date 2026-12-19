@@ -221,15 +221,24 @@ public class ModelDolganosteus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleX = (float) Math.toRadians(90);
         this.main.rotateAngleZ = (float) Math.toRadians(90);
-        this.main.offsetX = -0.13F;
-        this.main.offsetY = -0.22F;
+        this.main.offsetX = -0.0387306F;
+        this.main.offsetY = -0.233F;
+        this.main.offsetZ = -0.0159431F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0577235F;
+        this.main.offsetZ = 0.005F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -216,4 +216,35 @@ public class ModelPomatrum extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.2F, 0.0F);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0207143F;
+        this.body.offsetZ = 0.03F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.2F, 0.0F);
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.0207924F;
+        this.body.offsetY = -0.21F;
+        this.body.offsetZ = -0.0357656F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -461,6 +461,12 @@ public class ModelArchaeoceratops extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0176132F;
+        this.body.offsetZ = 0.0065829F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

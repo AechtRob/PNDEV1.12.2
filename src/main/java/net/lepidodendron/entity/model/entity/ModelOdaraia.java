@@ -1871,4 +1871,25 @@ public class ModelOdaraia extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1239463F;
+        this.body.offsetZ = -0.0025F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = 0.0849897F;
+        this.body.offsetY = -0.2080275F;
+        this.body.offsetZ = -0.0033333F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

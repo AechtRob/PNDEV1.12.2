@@ -352,6 +352,7 @@ public class ModelTetrameroceras extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(tentacle9c, 0.3806F, 0.0992F, -0.2427F);
         this.setRotateAngle(tentacle9b, 0.4323F, -0.1313F, 0.3244F);
         this.setRotateAngle(tentacle9a, -0.829F, 1.0036F, 0.0F);
@@ -398,8 +399,11 @@ public class ModelTetrameroceras extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r11, -0.6981F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r10, -1.3177F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r1, -0.9599F, 0.0F, 0.0F);
-        this.root.offsetY = 0.16F;
-        this.root.render(0.01f);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.1561995F;
+        this.root.offsetZ = -0.0057203F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

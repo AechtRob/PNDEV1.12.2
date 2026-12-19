@@ -197,20 +197,14 @@ public class EntityPrehistoricFloraAegirosaurus extends EntityPrehistoricFloraAg
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }
-    public static double upperfrontverticallinedepth(@Nullable String variant) {
-        return 0;
-    }
-    public static double upperbackverticallinedepth(@Nullable String variant) {
-        return 0.0;
-    }
+    public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.377918; }
+    public static double upperbackverticallinedepth(@Nullable String variant) { return 0.383554; }
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return 0.04;    }
-    public static double upperbacklineoffset(@Nullable String variant) {        return 0.0;}
-    public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-        return 0.0;
-    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+    public static double upperbacklineoffset(@Nullable String variant) { return -0.009935; }
+    public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -0.237758; }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
         return 0.8;
     }

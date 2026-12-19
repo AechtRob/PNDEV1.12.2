@@ -312,4 +312,25 @@ public class ModelGonioceras extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = -0.1086813F;
+        this.bone.offsetZ = 0.01F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.bone.rotateAngleX = 1.5707963F;
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = -0.215632F;
+        this.bone.offsetZ = -0.0390517F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

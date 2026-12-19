@@ -233,4 +233,24 @@ public class ModelSemaeostomites extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0932678F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.3113636F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

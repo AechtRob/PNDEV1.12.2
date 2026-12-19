@@ -215,4 +215,30 @@ public class EntityPrehistoricFloraAxelrodichthys extends EntityPrehistoricFlora
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_AXELRODICHTHYS;
 	}
+
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.400325; }
+    public static double upperfrontlineoffset(String variant) { return -0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.0; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.371109; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.0; }
+    public static double lowerbacklineoffset(String variant) { return 0.0; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderAxelrodichthys.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelAxelrodichthys;
+    }
+    public static float getScaler(String variant) {
+        return 0.406504F;
+    }
 }

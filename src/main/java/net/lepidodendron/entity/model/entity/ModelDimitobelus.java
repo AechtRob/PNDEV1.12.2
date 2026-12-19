@@ -210,20 +210,24 @@ public class ModelDimitobelus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = -0.15F;
-        this.body.offsetZ = -0.4F;
+        this.body.offsetX = -0.0624623F;
+        this.body.offsetY = -0.2079019F;
+        this.body.offsetZ = -0.0757462F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
-        this.body.offsetZ = -0.1F;
-        this.body.offsetY = -0.03F;
-        this.body.offsetX = -0.02F;
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.1391962F;
+        this.body.offsetZ = -0.0775F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

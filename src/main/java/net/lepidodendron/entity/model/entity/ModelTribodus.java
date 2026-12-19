@@ -408,5 +408,36 @@ public class ModelTribodus extends ModelBasePalaeopedia {
         animator.resetKeyframe(2);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1327179F;
+        this.base.offsetZ = -0.038F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.base.rotateAngleY = 1.5707963F;
+        this.base.offsetX = -0.1287958F;
+        this.base.offsetY = -0.1588795F;
+        this.base.offsetZ = -0.1706616F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1850411F;
+        this.base.offsetZ = -0.038F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

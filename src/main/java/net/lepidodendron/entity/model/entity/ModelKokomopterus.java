@@ -467,4 +467,14 @@ public class ModelKokomopterus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(5);
         animator.resetKeyframe(20);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = -0.0088363F;
+        this.carapace.offsetZ = -0.0948092F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

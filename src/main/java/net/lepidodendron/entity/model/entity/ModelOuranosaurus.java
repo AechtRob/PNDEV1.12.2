@@ -752,14 +752,22 @@ public class ModelOuranosaurus extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.hips.offsetX = 2.11e-05F;
+        this.hips.offsetY = -0.1592708F;
+        this.hips.offsetZ = -0.2084045F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-    }
-    public void renderStaticSuspended(float f) {
+        this.neck3.offsetX = -0.0F;
+        this.neck3.offsetY = -0.0145808F;
+        this.neck3.offsetZ = 0.01123F;
+        this.neck3.render(0.01F);
+        this.neck3.offsetX = this.neck3.offsetY = this.neck3.offsetZ = 0.0F;
         resetToDefaultPose();
     }
-
     public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {
         modelRenderer.rotateAngleX = x;
         modelRenderer.rotateAngleY = y;

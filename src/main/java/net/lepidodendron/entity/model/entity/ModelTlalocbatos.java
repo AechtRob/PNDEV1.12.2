@@ -224,19 +224,25 @@ public class ModelTlalocbatos extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleX = (float) Math.toRadians(90);
         this.main.rotateAngleZ = (float) Math.toRadians(90);
-        this.main.offsetX = -0.07F;
-        this.main.offsetZ = 0.02F;
-        this.main.offsetY = -0.245F;
+        this.main.offsetX = -0.012375F;
+        this.main.offsetY = -0.24475F;
+        this.main.offsetZ = -0.0769167F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
         public void renderStaticFloor(float f) {
-            this.main.offsetY = -0.14F;
-            this.main.render(0.01F);
-            resetToDefaultPose();
-        }
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.06F;
+        this.main.offsetZ = -0.00225F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 
     @Override
     public void renderStaticBook(float f) {

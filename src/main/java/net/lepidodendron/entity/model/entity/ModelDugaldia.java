@@ -1246,5 +1246,26 @@ public class ModelDugaldia extends ModelBasePalaeopedia {
     public void animate(IAnimatedEntity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animator.update(entity);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.head.offsetX = 0.0F;
+        this.head.offsetY = 0.085632F;
+        this.head.offsetZ = -0.0125F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.head.rotateAngleY = 1.5707963F;
+        this.head.offsetX = -0.0677546F;
+        this.head.offsetY = -0.155934F;
+        this.head.offsetZ = -0.0365491F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

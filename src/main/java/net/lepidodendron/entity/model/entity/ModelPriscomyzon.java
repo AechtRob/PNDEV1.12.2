@@ -151,4 +151,18 @@ public class ModelPriscomyzon extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(body5, -0.2F, 0.2F, 0.0F);
+        this.body.offsetX = -0.0105635F;
+        this.body.offsetY = 0.3483266F;
+        this.body.offsetZ = -0.0339685F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

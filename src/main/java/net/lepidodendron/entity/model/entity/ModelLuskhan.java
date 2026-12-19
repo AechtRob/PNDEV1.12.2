@@ -452,11 +452,29 @@ public class ModelLuskhan extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.head.offsetX = -0.005F;
+        this.head.offsetY = -0.0428292F;
+        this.head.offsetZ = 0.0844017F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-            resetToDefaultPose();
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.3129685F;
+        this.main.offsetZ = -0.130013F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0497797F;
+        this.main.offsetZ = -0.130013F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

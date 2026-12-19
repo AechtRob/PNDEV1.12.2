@@ -109,4 +109,24 @@ public class ModelClimacograptus extends ModelBasePalaeopedia {
 //            this.main.setScaleZ(1.2F);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.00025F;
+        this.main.offsetY = 0.0008579F;
+        this.main.offsetZ = 0.01F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.00025F;
+        this.main.offsetY = -0.3458579F;
+        this.main.offsetZ = 0.01F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

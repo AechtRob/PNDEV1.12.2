@@ -254,13 +254,23 @@ public class ModelMaraldichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.125F;
+        this.main.offsetX = 0.0045637F;
+        this.main.offsetY = -0.1201266F;
+        this.main.offsetZ = -0.026393F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0889843F;
+        this.main.offsetZ = 0.0114347F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

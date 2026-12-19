@@ -450,4 +450,46 @@ public class ModelDiplocaulus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.upperjaw.rotateAngleX = (float) Math.toRadians(-5);
+        this.wholehead.rotateAngleY = (float) Math.toRadians(-22.5);
+        this.neck.rotateAngleY = (float) Math.toRadians(-17.5);
+        this.body2.rotateAngleY = (float) Math.toRadians(17.5);
+        this.body3.rotateAngleY = (float) Math.toRadians(15);
+        this.body4.rotateAngleY = (float) Math.toRadians(22.5);
+        this.tail.rotateAngleY = (float) Math.toRadians(27.4);
+        this.tail2.rotateAngleY = (float) Math.toRadians(25);
+        this.tail3.rotateAngleY = (float) Math.toRadians(24.9);
+        this.tail4.rotateAngleY = (float) Math.toRadians(30);
+        this.tail5.rotateAngleY = (float) Math.toRadians(32.5);
+        this.body.offsetX = -0.0819739F;
+        this.body.offsetY = -0.0374269F;
+        this.body.offsetZ = -0.0321536F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.upperjaw.rotateAngleX = (float) Math.toRadians(-5);
+        this.wholehead.rotateAngleY = (float) Math.toRadians(-22.5);
+        this.neck.rotateAngleY = (float) Math.toRadians(-17.5);
+        this.body2.rotateAngleY = (float) Math.toRadians(17.5);
+        this.body3.rotateAngleY = (float) Math.toRadians(15);
+        this.body4.rotateAngleY = (float) Math.toRadians(22.5);
+        this.tail.rotateAngleY = (float) Math.toRadians(27.4);
+        this.tail2.rotateAngleY = (float) Math.toRadians(25);
+        this.tail3.rotateAngleY = (float) Math.toRadians(24.9);
+        this.tail4.rotateAngleY = (float) Math.toRadians(30);
+        this.tail5.rotateAngleY = (float) Math.toRadians(32.5);
+        this.neck.offsetX = 0.0097173F;
+        this.neck.offsetY = 0.0198463F;
+        this.neck.offsetZ = -0.0678258F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

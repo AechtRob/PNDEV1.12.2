@@ -297,4 +297,37 @@ public class ModelCongopycnodus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Head, 0.0F, 0.12F, 0.0F);
+        this.setRotateAngle(Body1, 0.0F, 0.12F, 0.0F);
+        this.setRotateAngle(Body2, 0.0F, 0.14F, 0.0F);
+        this.setRotateAngle(Body3, 0.0F, 0.14F, 0.0F);
+        this.setRotateAngle(Body4, 0.0F, 0.16F, 0.0F);
+        this.setRotateAngle(Body5, 0.0F, 0.16F, 0.0F);
+        this.Congopycnodus.offsetX = -0.0035483F;
+        this.Congopycnodus.offsetY = -0.0309108F;
+        this.Congopycnodus.offsetZ = 0.0055727F;
+        this.Congopycnodus.render(0.01F);
+        this.Congopycnodus.offsetX = this.Congopycnodus.offsetY = this.Congopycnodus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Head, 0.0F, 0.12F, 0.0F);
+        this.setRotateAngle(Body1, 0.0F, 0.12F, 0.0F);
+        this.setRotateAngle(Body2, 0.0F, 0.14F, 0.0F);
+        this.setRotateAngle(Body3, 0.0F, 0.14F, 0.0F);
+        this.setRotateAngle(Body4, 0.0F, 0.16F, 0.0F);
+        this.setRotateAngle(Body5, 0.0F, 0.16F, 0.0F);
+        this.Congopycnodus.rotateAngleY = 1.5707963F;
+        this.Congopycnodus.offsetX = -0.0028838F;
+        this.Congopycnodus.offsetY = -0.1643805F;
+        this.Congopycnodus.offsetZ = -0.0029324F;
+        this.Congopycnodus.render(0.01F);
+        this.Congopycnodus.offsetX = this.Congopycnodus.offsetY = this.Congopycnodus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

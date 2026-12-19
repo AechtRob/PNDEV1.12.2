@@ -153,10 +153,13 @@ public class ModelPolzia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
-        this.body.offsetY = -0.08F;
-        this.body.offsetZ = -0.01F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0232208F;
+        this.body.offsetZ = 0.005F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

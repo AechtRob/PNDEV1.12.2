@@ -312,18 +312,24 @@ public class ModelMotlayoichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetX = -0.14F;
-        this.base.offsetY = -0.19F;
-        this.base.offsetZ = 0.06F;
+        this.base.offsetX = -0.0998051F;
+        this.base.offsetY = -0.1862785F;
+        this.base.offsetZ = -0.0373428F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.base.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.base.offsetX = 0.0F;
+        this.base.offsetY = -0.1040833F;
+        this.base.offsetZ = -0.0729533F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

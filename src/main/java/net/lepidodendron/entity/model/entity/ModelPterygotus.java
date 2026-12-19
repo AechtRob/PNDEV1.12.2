@@ -622,4 +622,29 @@ public class ModelPterygotus extends ModelBasePalaeopedia {
 
         animator.resetKeyframe(3);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.cheliceraL.rotateAngleY = (float) Math.toRadians(-17.5);
+        this.cheliceraR.rotateAngleY = (float) Math.toRadians(17.5);
+        this.opisthosoma.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteA.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteA2.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteA3.rotateAngleX = (float) Math.toRadians(-12.5);
+        this.tergiteA4.rotateAngleX = (float) Math.toRadians(-12.5);
+        this.tergiteB.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteC.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteD.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteD2.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.tergiteE.rotateAngleX = (float) Math.toRadians(2.5);
+        this.tergiteE2.rotateAngleX = (float) Math.toRadians(7.5);
+        this.tergiteF.rotateAngleX = (float) Math.toRadians(7.5);
+        this.telson.rotateAngleX = (float) Math.toRadians(20);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.4353789F;
+        this.body.offsetZ = -0.0776106F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

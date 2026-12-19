@@ -465,11 +465,30 @@ public class ModelScaphognathus extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0571953F;
+        this.root.offsetZ = -0.0382942F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.root.rotateAngleY = 1.5707963F;
+        this.root.offsetX = -0.0182942F;
+        this.root.offsetY = -0.1777493F;
+        this.root.offsetZ = -0.0879434F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.3278454F;
+        this.root.offsetZ = 0.0045245F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

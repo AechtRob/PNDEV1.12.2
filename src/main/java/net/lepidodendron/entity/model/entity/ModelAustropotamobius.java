@@ -406,7 +406,12 @@ public class ModelAustropotamobius extends ModelBasePalaeopedia {
         this.bone.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = 0.0928333F;
+        this.bone.offsetZ = 0.0648243F;
         this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {

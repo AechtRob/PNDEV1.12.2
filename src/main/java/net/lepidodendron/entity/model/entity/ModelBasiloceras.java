@@ -318,4 +318,24 @@ public class ModelBasiloceras extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0159665F;
+        this.body.offsetZ = -0.001858F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = 0.0022769F;
+        this.body.offsetY = 0.0696668F;
+        this.body.offsetZ = -0.0744285F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

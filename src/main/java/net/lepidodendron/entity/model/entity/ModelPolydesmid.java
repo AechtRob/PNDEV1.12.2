@@ -996,4 +996,14 @@ public class ModelPolydesmid extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.millipede.offsetX = -0.0F;
+        this.millipede.offsetY = 0.1795046F;
+        this.millipede.offsetZ = 0.0032018F;
+        this.millipede.render(0.01F);
+        this.millipede.offsetX = this.millipede.offsetY = this.millipede.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

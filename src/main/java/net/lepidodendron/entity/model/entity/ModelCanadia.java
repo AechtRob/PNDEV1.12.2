@@ -716,4 +716,26 @@ public class ModelCanadia extends ModelBasePalaeopedia {
             this.Body1.setScaleZ(scaler);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Body1, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Body3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Body4, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(Body5, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(Body6, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Body7, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(Body8, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(Body9, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Body10, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Body11, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Body12, 0.0F, 0.0F, 0.0F);
+        this.Canadia.offsetX = -0.0328197F;
+        this.Canadia.offsetY = 0.674185F;
+        this.Canadia.offsetZ = -0.0403794F;
+        this.Canadia.render(0.01F);
+        this.Canadia.offsetX = this.Canadia.offsetY = this.Canadia.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

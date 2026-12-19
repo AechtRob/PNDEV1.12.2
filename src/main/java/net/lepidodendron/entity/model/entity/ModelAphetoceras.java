@@ -371,4 +371,24 @@ public class ModelAphetoceras extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.shellbase.offsetX = 0.0009963F;
+        this.shellbase.offsetY = 0.1859841F;
+        this.shellbase.offsetZ = 0.0414096F;
+        this.shellbase.render(0.01F);
+        this.shellbase.offsetX = this.shellbase.offsetY = this.shellbase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.shellbase.rotateAngleY = 1.5707963F;
+        this.shellbase.offsetX = 0.1218224F;
+        this.shellbase.offsetY = 0.1269153F;
+        this.shellbase.offsetZ = -0.1160183F;
+        this.shellbase.render(0.01F);
+        this.shellbase.offsetX = this.shellbase.offsetY = this.shellbase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

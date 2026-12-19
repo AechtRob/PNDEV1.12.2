@@ -349,6 +349,16 @@ public class ModelCothurnocystis extends ModelBasePalaeopedia {
         }
         this.setRotateAngle(arm3, arm3.rotateAngleX + (float) Math.toRadians(xx), arm3.rotateAngleY + (float) Math.toRadians(yy), arm3.rotateAngleZ + (float) Math.toRadians(zz));
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.0155879F;
+        this.main.offsetY = 0.1563254F;
+        this.main.offsetZ = 0.0185313F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 
 

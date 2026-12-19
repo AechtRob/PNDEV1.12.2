@@ -592,4 +592,33 @@ public class ModelMosura extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(appendageright, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(appendageleft2, 0.4F, 0.0F, 0.0F);
+        this.body.offsetX = -0.0034767F;
+        this.body.offsetY = 0.0195142F;
+        this.body.offsetZ = 0.0158488F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(appendageright, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(appendageleft2, 0.4F, 0.0F, 0.0F);
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0055654F;
+        this.body.offsetY = -0.2100747F;
+        this.body.offsetZ = 0.0222264F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

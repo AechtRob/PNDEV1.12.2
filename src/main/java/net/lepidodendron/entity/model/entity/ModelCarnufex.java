@@ -473,13 +473,21 @@ public class ModelCarnufex extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.Neck1.offsetX = 0.0003924F;
+        this.Neck1.offsetY = -0.0233922F;
+        this.Neck1.offsetZ = -0.1836928F;
         this.Neck1.render(0.01F);
+        this.Neck1.offsetX = this.Neck1.offsetY = this.Neck1.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.Main.offsetX = -0.0009178F;
+        this.Main.offsetY = -0.1229524F;
+        this.Main.offsetZ = -0.0550158F;
         this.Main.render(0.01F);
+        this.Main.offsetX = this.Main.offsetY = this.Main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

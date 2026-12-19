@@ -221,18 +221,34 @@ public class ModelHuanghelepis extends ModelBasePalaeopedia {
         this.body.render(f5 );
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.2F, 0.0F);
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.06F;
-        this.body.offsetY = -0.2F;
-        this.body.offsetZ = 0.07F;
+        this.body.offsetX = -0.1237667F;
+        this.body.offsetY = -0.1982889F;
+        this.body.offsetZ = 0.0409265F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.body.offsetX = 0.01F;
-        this.body.offsetY = -0.3F;
-        this.body.offsetZ = -0.08F;
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.2F, 0.0F);
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.085864F;
+        this.body.offsetZ = -0.01425F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

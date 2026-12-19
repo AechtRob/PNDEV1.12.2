@@ -483,8 +483,52 @@ public class ModelTietasaura extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.main.render(f5);
     }
-    public void renderStaticWall(float f) {resetToDefaultPose();}
-    public void renderStaticFloor(float f) {resetToDefaultPose();}
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(neck, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(neck2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(head, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(rightarm1, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg1, -0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg2, 0.7F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg3, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg4, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.3F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.2F, 0.0F);
+        this.neck.offsetX = 0.0180856F;
+        this.neck.offsetY = -0.0128608F;
+        this.neck.offsetZ = 0.0649322F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(neck, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(neck2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(head, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(rightarm1, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg1, -0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg2, 0.7F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg3, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(leftleg4, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.3F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.2F, 0.0F);
+        this.main.offsetX = -0.0658852F;
+        this.main.offsetY = -0.1509817F;
+        this.main.offsetZ = -0.0428357F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 
     @Override
     public void renderStaticBook(float f) {

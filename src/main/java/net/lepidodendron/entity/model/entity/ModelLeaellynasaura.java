@@ -617,9 +617,13 @@ public class ModelLeaellynasaura extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.hips.rotateAngleY = (float) Math.toRadians(90);
-        this.hips.offsetY = -0.054F;
+        this.hips.offsetX = -0.321433F;
+        this.hips.offsetY = -0.04573F;
+        this.hips.offsetZ = -0.005F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

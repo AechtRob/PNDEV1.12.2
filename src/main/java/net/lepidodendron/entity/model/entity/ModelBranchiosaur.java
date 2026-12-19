@@ -313,12 +313,17 @@ public class ModelBranchiosaur extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.base.render(f5);
     }
-    public void renderStaticWall(float f) {
-
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.172721F;
+        this.base.offsetZ = -0.0022624F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

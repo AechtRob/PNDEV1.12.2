@@ -200,4 +200,30 @@ public class EntityPrehistoricFloraJellyfish_Precambrian extends EntityPrehistor
     public CustomTrigger getModTrigger() {
         return ModTriggers.CLICK_ANCIENT_JELLY;
     }
+
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.2; }
+    public static double upperfrontlineoffset(String variant) { return -0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.0; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.3459; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.0; }
+    public static double lowerbacklineoffset(String variant) { return 0.0; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderJellyfish_Precambrian.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelPalaeoJelly1;
+    }
+    public static float getScaler(String variant) {
+        return 0.5F;
+    }
 }

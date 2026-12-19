@@ -531,15 +531,21 @@ public class ModelMegapterygius extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
-        this.main.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.3636811F;
+        this.main.offsetZ = -0.165F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.main.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.0299907F;
+        this.main.offsetZ = -0.165F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

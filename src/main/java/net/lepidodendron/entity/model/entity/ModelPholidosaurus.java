@@ -416,15 +416,23 @@ public class ModelPholidosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.hips.rotateAngleX = (float) Math.toRadians(90);
-        this.hips.offsetY = -0.2F;
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.2270258F;
+        this.hips.offsetZ = -0.0576195F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.hips.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1030084F;
+        this.hips.offsetZ = -0.0294742F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

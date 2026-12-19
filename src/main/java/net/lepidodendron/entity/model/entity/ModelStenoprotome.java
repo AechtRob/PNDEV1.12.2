@@ -384,13 +384,23 @@ public class ModelStenoprotome extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.125F;
+        this.main.offsetX = 0.0215505F;
+        this.main.offsetY = -0.2157139F;
+        this.main.offsetZ = -0.0582998F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = 0.1832345F;
+        this.main.offsetZ = 0.0475F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

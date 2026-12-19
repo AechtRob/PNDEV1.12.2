@@ -783,5 +783,36 @@ public class ModelSqualicorax extends ModelBasePalaeopedia {
     public void animate(IAnimatedEntity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animator.update(entity);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.2142524F;
+        this.base.offsetZ = 0.02F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.base.rotateAngleY = 1.5707963F;
+        this.base.offsetX = -0.1423143F;
+        this.base.offsetY = -0.1633525F;
+        this.base.offsetZ = -0.0123536F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1124527F;
+        this.base.offsetZ = 0.02F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

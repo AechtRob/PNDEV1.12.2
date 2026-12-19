@@ -195,24 +195,16 @@ public class EntityPrehistoricFloraHaikouichthys extends EntityPrehistoricFloraF
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return 1.4F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 2.5;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 2.2;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.15575; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 2.0F;
-	}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.5F;
-	}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return 0.0; }
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
 		return RenderHaikouichthys.TEXTURE;

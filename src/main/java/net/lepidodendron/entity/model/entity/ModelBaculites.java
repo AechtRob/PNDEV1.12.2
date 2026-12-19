@@ -304,19 +304,23 @@ public class ModelBaculites extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = -0.15F;
-        this.base.offsetZ = -0.4F;
+        this.base.offsetX = 0.0164509F;
+        this.base.offsetY = 0.0668345F;
+        this.base.offsetZ = -0.0218545F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.03F;
-        this.base.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.base.offsetX = 1e-07F;
+        this.base.offsetY = -0.1654286F;
+        this.base.offsetZ = 0.0106132F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

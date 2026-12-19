@@ -442,11 +442,22 @@ public class ModelKuehneosuchus extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.root.rotateAngleX = 1.5707963F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1375378F;
+        this.root.offsetZ = -0.0366319F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0748464F;
+        this.root.offsetZ = -0.0977924F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

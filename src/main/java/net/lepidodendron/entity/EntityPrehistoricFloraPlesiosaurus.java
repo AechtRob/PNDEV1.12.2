@@ -250,24 +250,16 @@ public class EntityPrehistoricFloraPlesiosaurus extends EntityPrehistoricFloraAg
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 1.066515; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 1.006415; }
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperbacklineoffset(@Nullable String variant) { return -0.052358; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.594961; }
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 1.2;
 	}

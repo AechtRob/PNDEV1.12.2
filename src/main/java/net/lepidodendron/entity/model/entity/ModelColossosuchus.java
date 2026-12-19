@@ -391,15 +391,29 @@ public class ModelColossosuchus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.0112834F;
+        this.neck.offsetZ = 0.0934199F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.11F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1656617F;
+        this.main.offsetZ = -0.2339381F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.main.offsetY = -0.11F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.0366667F;
+        this.main.offsetZ = -0.03F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -317,7 +317,23 @@ public class ModelMosineia extends ModelBasePalaeopedia {
 
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(head, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(carapace1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(carapace2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(carapace3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(carapace4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(carapace5, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.2F, 0.0F);
+        this.Mosineia.offsetX = -0.0330334F;
+        this.Mosineia.offsetY = 0.1769008F;
+        this.Mosineia.offsetZ = 0.0080329F;
         this.Mosineia.render(0.01F);
+        this.Mosineia.offsetX = this.Mosineia.offsetY = this.Mosineia.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

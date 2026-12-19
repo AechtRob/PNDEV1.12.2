@@ -370,7 +370,13 @@ public class ModelPleurosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = 0.087679F;
+        this.Root.offsetZ = -0.2520299F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

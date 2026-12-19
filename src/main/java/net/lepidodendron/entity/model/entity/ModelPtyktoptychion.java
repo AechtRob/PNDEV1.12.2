@@ -356,17 +356,33 @@ public class ModelPtyktoptychion extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1524383F;
+        this.body.offsetY = -0.1458717F;
+        this.body.offsetZ = -0.0757508F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.2568896F;
+        this.body.offsetZ = -0.0F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticSuspended(float f) {
-
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.0348538F;
+        this.body.offsetZ = -0.0F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

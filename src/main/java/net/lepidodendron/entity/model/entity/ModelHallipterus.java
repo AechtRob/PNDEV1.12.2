@@ -646,16 +646,24 @@ public class ModelHallipterus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(360);
         this.setRotateAngle(body, 1.5F, 0.0F, -0.25F);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = 0.02F;
-        this.body.offsetZ = -0.29F;
+        this.body.offsetX = 0.0154112F;
+        this.body.offsetY = -0.1236753F;
+        this.body.offsetZ = 0.0485685F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0598266F;
+        this.body.offsetZ = -0.0377099F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

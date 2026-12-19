@@ -123,4 +123,22 @@ public class ModelPrecambrianJelly extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0600648F + mountAdjustment;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    // Shared species need different offsets to keep the mount against its base.
+    private float mountAdjustment;
+
+    public ModelPrecambrianJelly(float displayScale) {
+        this();
+        mountAdjustment = (1.0F / displayScale - 1.0F / 0.45F) / 12.0F;
+    }
 }

@@ -708,11 +708,29 @@ public class ModelLiopleurodon extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck2.offsetX = -0.0F;
+        this.neck2.offsetY = -0.0502746F;
+        this.neck2.offsetZ = 0.1004113F;
+        this.neck2.render(0.01F);
+        this.neck2.offsetX = this.neck2.offsetY = this.neck2.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-            resetToDefaultPose();
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.2023225F;
+        this.hips.offsetZ = -0.051F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.0093225F;
+        this.hips.offsetZ = -0.051F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

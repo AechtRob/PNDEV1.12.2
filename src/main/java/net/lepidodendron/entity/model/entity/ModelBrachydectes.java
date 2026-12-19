@@ -191,7 +191,7 @@ public class ModelBrachydectes extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(root, -0.3F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(neck, 0.0F, -0.2F, 0.05F);
         this.setRotateAngle(head, 0.0F, -0.2F, 0.05F);
         this.setRotateAngle(body, 0.0F, 0.2F, 0.05F);
@@ -201,10 +201,12 @@ public class ModelBrachydectes extends ModelBasePalaeopedia {
         this.setRotateAngle(body5, 0.0F, -0.6F, 0.05F);
         this.setRotateAngle(body6, 0.0F, -0.8F, 0.05F);
         this.setRotateAngle(tail, 0.0F, -1.0F, 0.05F);
-        this.root.offsetX = -0.006F;
-        this.root.offsetY = -0.12F;
-        this.root.offsetZ = -0.15F;
+        this.setRotateAngle(root, -0.3F, 0.0F, 0.0F);
+        this.root.offsetX = -0.1157807F;
+        this.root.offsetY = -0.0353664F;
+        this.root.offsetZ = -0.0898475F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -541,11 +541,22 @@ public class ModelIsisfordia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.018968F;
+        this.main.offsetZ = -0.0584584F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = 0.0215416F;
+        this.main.offsetY = -0.205544F;
+        this.main.offsetZ = -0.1334737F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

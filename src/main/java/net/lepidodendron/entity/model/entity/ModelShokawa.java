@@ -561,11 +561,27 @@ public class ModelShokawa extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.setRotateAngle(neck1, -0.1F, -0.1F, -0.0F);
+        this.setRotateAngle(neck2, -0.1F, -0.1F, -0.0F);
+        this.setRotateAngle(head, 0.0F, -0.1F, -0.0F);
+        this.setRotateAngle(jaw, 0.4F, 0.0F, -0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(tail3, 0.0F, -0.1F, -0.0F);
+        this.setRotateAngle(tail4, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(tail5, 0.0F, -0.1F, -0.0F);
+        this.setRotateAngle(frontleftleg1, 0.0F, -0.6F, -0.0F);
+        this.setRotateAngle(frontleftleg2, 0.0F, -0.8F, -0.0F);
+        this.setRotateAngle(frontrightleg1, 0.0F, 0.6F, -0.0F);
+        this.setRotateAngle(frontrightleg2, 0.0F, 0.8F, -0.0F);
+        this.setRotateAngle(backleftleg1, 0.0F, -0.6F, -0.0F);
+        this.setRotateAngle(backrightleg1, 0.0F, 0.6F, -0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.1234398F;
+        this.main.offsetZ = -0.054355F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

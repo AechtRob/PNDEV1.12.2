@@ -192,4 +192,30 @@ public class EntityPrehistoricFloraMonograptus extends EntityPrehistoricFloraJel
     protected void collideWithEntity(Entity entityIn) {
         super.collideWithEntity(entityIn);
     }
+
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.14585; }
+    public static double upperfrontlineoffset(String variant) { return -0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.0; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.418161; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.0; }
+    public static double lowerbacklineoffset(String variant) { return 0.0; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderMonograptus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelMonograptus;
+    }
+    public static float getScaler(String variant) {
+        return 0.195F;
+    }
 }

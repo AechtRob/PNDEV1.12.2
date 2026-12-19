@@ -746,11 +746,22 @@ public class ModelConfuciusornis extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.confuciusornis.rotateAngleY = 1.5707963F;
+        this.confuciusornis.offsetX = -0.1379721F;
+        this.confuciusornis.offsetY = -0.1389422F;
+        this.confuciusornis.offsetZ = -0.0678964F;
+        this.confuciusornis.render(0.01F);
+        this.confuciusornis.offsetX = this.confuciusornis.offsetY = this.confuciusornis.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.confuciusornis.offsetX = -0.0F;
+        this.confuciusornis.offsetY = 0.1707046F;
+        this.confuciusornis.offsetZ = -0.1552721F;
+        this.confuciusornis.render(0.01F);
+        this.confuciusornis.offsetX = this.confuciusornis.offsetY = this.confuciusornis.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

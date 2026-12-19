@@ -357,21 +357,24 @@ public class ModelPachydesmoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
-        this.root.offsetX = -0.15F;
-        this.root.offsetZ = -0.4F;
+        this.root.offsetX = 0.0658871F;
+        this.root.offsetY = -0.1118391F;
+        this.root.offsetZ = -0.0586619F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetZ = -0.1F;
-        this.root.offsetY = -0.03F;
-        this.root.offsetX = -0.02F;
-        this.root.render(0.01F);
         resetToDefaultPose();
-
+        this.root.offsetX = -2e-07F;
+        this.root.offsetY = -0.1863671F;
+        this.root.offsetZ = -0.0323135F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

@@ -346,9 +346,7 @@ public class EntityPrehistoricFloraAustrophyllolepis extends EntityPrehistoricFl
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) {
-        return -0.225;
-    }
+    public static double offsetWall(@Nullable String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -358,14 +356,12 @@ public class EntityPrehistoricFloraAustrophyllolepis extends EntityPrehistoricFl
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return 0.04;    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
     public static double upperbacklineoffset(@Nullable String variant) {        return 0.0;}
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
         return 0.0;
     }
-    public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.4;
-    }
+    public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -386,6 +382,17 @@ public class EntityPrehistoricFloraAustrophyllolepis extends EntityPrehistoricFl
 		return ModTriggers.CLICK_AUSTROPHYLLOLEPIS;
 	}
 
-
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderAustrophyllolepis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelAustrophyllolepis;
+    }
+    public static float getScaler(String variant) {
+        return 0.3F;
+    }
 }
 

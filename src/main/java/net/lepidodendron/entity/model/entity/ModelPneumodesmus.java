@@ -404,4 +404,14 @@ public class ModelPneumodesmus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -1e-07F;
+        this.body.offsetY = 0.222963F;
+        this.body.offsetZ = -0.0406032F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

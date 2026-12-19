@@ -408,18 +408,24 @@ public class ModelAustelliscus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetX = -0.14F;
-        this.main.offsetY = -0.19F;
-        this.main.offsetZ = 0.06F;
+        this.main.offsetX = -0.1100444F;
+        this.main.offsetY = -0.2053907F;
+        this.main.offsetZ = -0.0504733F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0009024F;
+        this.main.offsetZ = 0.01F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

@@ -267,14 +267,23 @@ public class ModelProtophasma extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(protophasma, 1.0F, 0.0F, 0.0F);
-        this.protophasma.offsetY = -0.25F;
+        this.protophasma.offsetX = -0.0F;
+        this.protophasma.offsetY = -0.2088231F;
+        this.protophasma.offsetZ = -0.0494514F;
         this.protophasma.render(0.01F);
+        this.protophasma.offsetX = this.protophasma.offsetY = this.protophasma.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.protophasma.offsetX = -0.0F;
+        this.protophasma.offsetY = 0.2506961F;
+        this.protophasma.offsetZ = -0.01926F;
         this.protophasma.render(0.01F);
+        this.protophasma.offsetX = this.protophasma.offsetY = this.protophasma.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

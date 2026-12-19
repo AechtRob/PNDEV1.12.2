@@ -405,4 +405,24 @@ public class ModelWhatcheeria extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.whatcheeria.offsetX = -0.0F;
+        this.whatcheeria.offsetY = -0.1061523F;
+        this.whatcheeria.offsetZ = -0.0921217F;
+        this.whatcheeria.render(0.01F);
+        this.whatcheeria.offsetX = this.whatcheeria.offsetY = this.whatcheeria.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.005F;
+        this.neck.offsetZ = 0.0717751F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -586,12 +586,15 @@ public class ModelDigonus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(Digonus, 0.15F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(body2, 0.0F, -0.1F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.2F, 0.0F);
-        this.Digonus.offsetZ = -0.03F;
-        this.Digonus.offsetY = 0.35F;
+        this.setRotateAngle(Digonus, 0.15F, 0.0F, 0.0F);
+        this.Digonus.offsetX = -0.0F;
+        this.Digonus.offsetY = 0.0083047F;
+        this.Digonus.offsetZ = -0.0030057F;
         this.Digonus.render(0.01F);
+        this.Digonus.offsetX = this.Digonus.offsetY = this.Digonus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

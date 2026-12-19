@@ -487,4 +487,46 @@ public class ModelMegalocephalus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Lowerjaw1.rotateAngleX = (float) Math.toRadians(23);
+        this.Head.rotateAngleX = (float) Math.toRadians(-20);
+        this.Head.rotateAngleY = (float) Math.toRadians(-25);
+        this.Neck.rotateAngleY = (float) Math.toRadians(-21);
+        this.Bodyfront.rotateAngleY = (float) Math.toRadians(-11);
+        this.Bodymiddle.rotateAngleY = (float) Math.toRadians(-11);
+        this.Tail1.rotateAngleY = (float) Math.toRadians(15);
+        this.Tail2.rotateAngleY = (float) Math.toRadians(20);
+        this.Tail3.rotateAngleY = (float) Math.toRadians(20);
+        this.Tail4.rotateAngleY = (float) Math.toRadians(10);
+        this.Tail5.rotateAngleY = (float) Math.toRadians(5);
+        this.Hips.offsetX = -0.0850908F;
+        this.Hips.offsetY = 0.087015F;
+        this.Hips.offsetZ = -0.0391988F;
+        this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.Lowerjaw1.rotateAngleX = (float) Math.toRadians(23);
+        this.Head.rotateAngleX = (float) Math.toRadians(-20);
+        this.Head.rotateAngleY = (float) Math.toRadians(-25);
+        this.Neck.rotateAngleY = (float) Math.toRadians(-21);
+        this.Bodyfront.rotateAngleY = (float) Math.toRadians(-11);
+        this.Bodymiddle.rotateAngleY = (float) Math.toRadians(-11);
+        this.Tail1.rotateAngleY = (float) Math.toRadians(15);
+        this.Tail2.rotateAngleY = (float) Math.toRadians(20);
+        this.Tail3.rotateAngleY = (float) Math.toRadians(20);
+        this.Tail4.rotateAngleY = (float) Math.toRadians(10);
+        this.Tail5.rotateAngleY = (float) Math.toRadians(5);
+        this.Head.offsetX = -0.011841F;
+        this.Head.offsetY = -0.0110333F;
+        this.Head.offsetZ = -0.0209652F;
+        this.Head.render(0.01F);
+        this.Head.offsetX = this.Head.offsetY = this.Head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

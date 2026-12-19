@@ -169,4 +169,41 @@ public class ModelYunnanozoon extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body7, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body8, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body9, 0.0F, 0.1F, 0.0F);
+        this.body.offsetX = -0.0050747F;
+        this.body.offsetY = 0.3655025F;
+        this.body.offsetZ = 0.0154188F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body7, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body8, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body9, 0.0F, 0.1F, 0.0F);
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.0992311F;
+        this.body.offsetY = -0.2146212F;
+        this.body.offsetZ = 0.0213946F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

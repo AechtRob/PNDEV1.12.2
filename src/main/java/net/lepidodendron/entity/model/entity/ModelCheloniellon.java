@@ -296,4 +296,14 @@ public class ModelCheloniellon extends ModelBasePalaeopedia {
             this.swing(tailR, 1.1F, 0.28F, false, 0, -0.25F, f2, 0.6F);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0013986F;
+        this.body.offsetZ = -0.0238074F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

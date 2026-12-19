@@ -108,14 +108,15 @@ public class ModelPerikefalea extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         this.main.render(f5);
     }
-        public void renderStaticWall(float f) {
-            resetToDefaultPose();
-        }
-
         public void renderStaticFloor(float f) {
-            resetToDefaultPose();
-
-        }
+        resetToDefaultPose();
+        this.main.offsetX = -7e-07F;
+        this.main.offsetY = 0.0329081F;
+        this.main.offsetZ = 0.0323275F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:

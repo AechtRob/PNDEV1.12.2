@@ -299,6 +299,12 @@ public class ModelKururubatrachus extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.2205147F;
+        this.hips.offsetZ = 0.0166676F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

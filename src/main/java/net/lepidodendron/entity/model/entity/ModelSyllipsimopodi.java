@@ -304,4 +304,24 @@ public class ModelSyllipsimopodi extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.172835F;
+        this.body.offsetZ = -0.015F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1216136F;
+        this.body.offsetY = -0.2303682F;
+        this.body.offsetZ = -0.0627851F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

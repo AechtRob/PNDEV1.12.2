@@ -244,21 +244,29 @@ public class ModelLanxangichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetZ = -0.34F;
-        this.body.offsetY = -0.18F;
-        this.body.offsetX = -0.0F;
-        this.body.render(0.01F);
         resetToDefaultPose();
-    }
-    public void renderStaticFloor(float f) {
-        this.setRotateAngle(body, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
         this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.6F, 0.0F);
-        this.body.offsetY = -0.14F;
-        this.body.offsetZ = 0.015F;
+        this.body.rotateAngleY = (float) Math.toRadians(90);
+        this.body.offsetX = -0.1062876F;
+        this.body.offsetY = -0.1483433F;
+        this.body.offsetZ = -0.1479607F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.6F, 0.0F);
+        this.setRotateAngle(body, -0.1F, 0.0F, 0.0F);
+        this.body.offsetX = 0.0136296F;
+        this.body.offsetY = -0.0353017F;
+        this.body.offsetZ = 0.017447F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

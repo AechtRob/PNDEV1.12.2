@@ -374,8 +374,20 @@ public class ModelSegisaurus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck1.offsetX = -0.0F;
+        this.neck1.offsetY = 0.0056613F;
+        this.neck1.offsetZ = 0.039132F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Segisaurus.offsetX = -0.0F;
+        this.Segisaurus.offsetY = -0.0244812F;
+        this.Segisaurus.offsetZ = -0.059312F;
+        this.Segisaurus.render(0.01F);
+        this.Segisaurus.offsetX = this.Segisaurus.offsetY = this.Segisaurus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

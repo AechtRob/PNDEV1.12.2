@@ -625,8 +625,20 @@ public class ModelValdosaurus extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.Neck1.offsetX = 0.005F;
+        this.Neck1.offsetY = 0.0273479F;
+        this.Neck1.offsetZ = 0.0671873F;
+        this.Neck1.render(0.01F);
+        this.Neck1.offsetX = this.Neck1.offsetY = this.Neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = -0.1234678F;
+        this.Root.offsetZ = -0.1426741F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

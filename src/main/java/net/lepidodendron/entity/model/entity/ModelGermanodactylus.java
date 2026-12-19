@@ -431,23 +431,33 @@ public class ModelGermanodactylus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.root.offsetY = -0.15F;
-        this.root.offsetX = 0.0F;
-        this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+        this.root.rotateAngleY = 1.5707963F;
+        this.root.offsetX = 0.0313567F;
+        this.root.offsetY = -0.1577299F;
+        this.root.offsetZ = -0.060318F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = 0.2F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0840683F;
+        this.root.offsetZ = 0.0513567F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticSuspended(float f) {
-        this.root.offsetY = -0.12F;
-        this.root.offsetZ = 0.02F;
+        resetToDefaultPose();
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.3071188F;
+        this.root.offsetZ = 0.019526F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     

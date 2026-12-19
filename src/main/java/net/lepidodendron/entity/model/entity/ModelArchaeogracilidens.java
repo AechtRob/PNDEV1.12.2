@@ -363,7 +363,13 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.main.rotateAngleX = 1.5707963F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1097298F;
+        this.main.offsetZ = -0.1587965F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

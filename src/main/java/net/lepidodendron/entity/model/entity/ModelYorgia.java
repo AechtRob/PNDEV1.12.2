@@ -76,4 +76,14 @@ public class ModelYorgia extends ModelBasePalaeopedia {
         this.bone.setScaleX(scaler2 * 0.5F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = 0.0424859F;
+        this.bone.offsetZ = -0.0F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

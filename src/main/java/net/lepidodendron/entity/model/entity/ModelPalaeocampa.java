@@ -1009,11 +1009,15 @@ public class ModelPalaeocampa extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(head, 0.1F, 0.0F, 0.0F);
-        this.setRotateAngle(body, -0.2F, 0.2F, 0.0F);
         this.setRotateAngle(tail1, 0.1F, 0.2F, 0.0F);
-        this.body.offsetY = 0.34F;
+        this.setRotateAngle(body, -0.2F, 0.2F, 0.0F);
+        this.body.offsetX = -0.0141129F;
+        this.body.offsetY = 0.3352633F;
+        this.body.offsetZ = 0.0007602F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

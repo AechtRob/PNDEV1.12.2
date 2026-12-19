@@ -624,9 +624,21 @@ public class ModelHypsilophodon extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck3.offsetX = -0.0F;
+        this.neck3.offsetY = -0.0014038F;
+        this.neck3.offsetZ = 0.0399551F;
+        this.neck3.render(0.01F);
+        this.neck3.offsetX = this.neck3.offsetY = this.neck3.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1045381F;
+        this.hips.offsetZ = -0.0758827F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

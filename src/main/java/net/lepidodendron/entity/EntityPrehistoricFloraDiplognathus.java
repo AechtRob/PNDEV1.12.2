@@ -252,45 +252,21 @@ public class EntityPrehistoricFloraDiplognathus extends EntityPrehistoricFloraAg
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {
-		return -0.02;
-	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.8;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
-	}
-	public static double upperfrontlineoffset(@Nullable String variant) {
-		return 0.2;
-	}
-	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.04F;
-	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.2;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.04F;
-	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.16;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 1.16;
-	}
-	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.2;
-	}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperfrontlineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.786515; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.768987; }
+	public static double lowerfrontlineoffset(@Nullable String variant) { return -0.0; }
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
 		return -0F;
 	}
-	public static double lowerbacklineoffset(@Nullable String variant) {
-		return 0.2;
-	}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
-	}
+	public static double lowerbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return -0.494221; }
 
 
 	@Nullable
@@ -298,5 +274,18 @@ public class EntityPrehistoricFloraDiplognathus extends EntityPrehistoricFloraAg
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_DIPLOGNATHUS;
 	}
+
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderDiplognathus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelDiplognathus;
+    }
+    public static float getScaler(String variant) {
+        return 0.8F;
+    }
 }
 

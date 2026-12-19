@@ -392,6 +392,12 @@ public class ModelPalaeocambarus extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = 0.0800128F;
+        this.bone.offsetZ = 0.0551096F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
         resetToDefaultPose();

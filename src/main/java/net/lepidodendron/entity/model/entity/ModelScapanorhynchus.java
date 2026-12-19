@@ -257,25 +257,32 @@ public class ModelScapanorhynchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.head.offsetY = 0.08F;
+        resetToDefaultPose();
         this.head.offsetX = -0.0F;
-        this.head.offsetZ = -0.0F;
+        this.head.offsetY = 0.0281143F;
+        this.head.offsetZ = 0.0559908F;
         this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetZ = -0.0F;
-        this.body.offsetY = -0.28F;
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.2456367F;
+        this.body.offsetZ = -0.0385556F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticSuspended(float f) {
-        this.body.offsetZ = -0.1F;
-        this.body.offsetY = -0.05F;
-        this.body.offsetX = -0.03F;
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.0994669F;
+        this.body.offsetZ = -0.0385556F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

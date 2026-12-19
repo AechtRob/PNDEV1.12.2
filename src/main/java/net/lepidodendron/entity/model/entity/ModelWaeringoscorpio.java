@@ -329,10 +329,13 @@ public class ModelWaeringoscorpio extends ModelBasePalaeopedia {
         this.head.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(body, -0.1F, 0.0F, 0.0F);
-        this.body.offsetZ = -0.03F;
-        this.body.offsetY = -0.04F;
-        this.body.render(0.01F);
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.566888F;
+        this.head.offsetZ = -0.0247125F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

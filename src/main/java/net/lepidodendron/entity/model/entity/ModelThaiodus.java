@@ -412,17 +412,32 @@ public class ModelThaiodus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1586912F;
+        this.body.offsetY = -0.1958688F;
+        this.body.offsetZ = -0.044388F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.3F;
+        this.body.offsetX = -0.1195F;
+        this.body.offsetY = -0.180385F;
+        this.body.offsetZ = 0.04F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = 0.04F;
+        this.body.offsetX = -0.1195F;
+        this.body.offsetY = -0.2113526F;
+        this.body.offsetZ = 0.04F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

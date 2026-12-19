@@ -482,4 +482,62 @@ public class ModelAulacephalodon extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(30);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, -0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(neck, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(head, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(lowerjaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftfrontleg, -0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(leftfrontleg2, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftfrontleg3, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(rightfrontleg4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(rightfrontleg5, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightfrontleg6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftBackLeg4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(leftBackLeg5, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftBackLeg6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightBackLeg2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(rightBackLeg3, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(rightBackLeg7, 0.4F, 0.5F, 0.0F);
+        this.setRotateAngle(tail, -0.1F, 0.4F, 0.0F);
+        this.setRotateAngle(tail, -0.2F, 0.3F, 0.0F);
+        this.setRotateAngle(tail2, -0.2F, 0.1F, 0.0F);
+        this.aulacephalodon.offsetX = 0.0091237F;
+        this.aulacephalodon.offsetY = -0.0554606F;
+        this.aulacephalodon.offsetZ = -0.0110502F;
+        this.aulacephalodon.render(0.01F);
+        this.aulacephalodon.offsetX = this.aulacephalodon.offsetY = this.aulacephalodon.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, -0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(neck, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(head, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(lowerjaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftfrontleg, -0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(leftfrontleg2, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftfrontleg3, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(rightfrontleg4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(rightfrontleg5, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightfrontleg6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftBackLeg4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(leftBackLeg5, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftBackLeg6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightBackLeg2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(rightBackLeg3, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(rightBackLeg7, 0.4F, 0.5F, 0.0F);
+        this.setRotateAngle(tail, -0.1F, 0.4F, 0.0F);
+        this.setRotateAngle(tail, -0.2F, 0.3F, 0.0F);
+        this.setRotateAngle(tail2, -0.2F, 0.1F, 0.0F);
+        this.neck.offsetX = -0.0037647F;
+        this.neck.offsetY = 0.0169115F;
+        this.neck.offsetZ = 0.022781F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

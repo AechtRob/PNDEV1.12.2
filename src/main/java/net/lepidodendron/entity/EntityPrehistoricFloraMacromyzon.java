@@ -206,4 +206,17 @@ public class EntityPrehistoricFloraMacromyzon extends EntityPrehistoricFloraTril
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
 		return 0.0;
 	}
+
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderMacromyzon.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelMacromyzon;
+    }
+    public static float getScaler(String variant) {
+        return 0.3F;
+    }
 }

@@ -380,4 +380,25 @@ public class ModelPanzhousaurus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(5);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.005F;
+        this.body.offsetY = 0.5076927F;
+        this.body.offsetZ = -0.01F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0031903F;
+        this.body.offsetY = 0.017304F;
+        this.body.offsetZ = -0.0256406F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

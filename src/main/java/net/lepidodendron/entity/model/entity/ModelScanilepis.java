@@ -502,18 +502,24 @@ public class ModelScanilepis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.14F;
-        this.body.offsetY = -0.19F;
-        this.body.offsetZ = 0.06F;
+        this.body.offsetX = -0.1698141F;
+        this.body.offsetY = -0.1681976F;
+        this.body.offsetZ = -0.0307103F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.1736142F;
+        this.body.offsetZ = -0.0963374F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

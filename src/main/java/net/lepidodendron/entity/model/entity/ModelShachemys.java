@@ -515,16 +515,23 @@ public class ModelShachemys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleX = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.2255081F;
+        this.body.offsetZ = -0.0416758F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.body.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0869908F;
+        this.body.offsetZ = 0.0155081F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

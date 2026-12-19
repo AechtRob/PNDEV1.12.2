@@ -167,4 +167,14 @@ public class ModelChippewaella extends ModelBasePalaeopedia {
         this.cube_r3.setScaleX(scaler2 * 0.7F);
         this.cube_r4.setScaleX(scaler2 * 0.7F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0020482F;
+        this.body.offsetZ = 0.0224102F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

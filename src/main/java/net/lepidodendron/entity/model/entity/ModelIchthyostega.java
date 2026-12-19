@@ -1895,4 +1895,26 @@ public class ModelIchthyostega extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(5);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(lowerjaw1, 0.2F, -0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.0588258F;
+        this.root.offsetZ = -0.0622783F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(lowerjaw1, 0.2F, -0.0F, 0.0F);
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = -0.0125701F;
+        this.head.offsetZ = 0.0206422F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

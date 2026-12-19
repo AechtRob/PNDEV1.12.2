@@ -737,4 +737,25 @@ public class ModelJianshanopodia extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(1);
         animator.resetKeyframe(15);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body7, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body8, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body9, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body10, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(body11, 0.0F, -0.1F, 0.0F);
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.1766058F;
+        this.head.offsetZ = -0.0373455F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

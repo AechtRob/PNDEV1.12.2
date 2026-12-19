@@ -1117,7 +1117,12 @@ public class ModelLoricatosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.neck1.offsetX = -0.0F;
+        this.neck1.offsetY = -0.0600446F;
+        this.neck1.offsetZ = 0.0806798F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
@@ -1143,9 +1148,12 @@ public class ModelLoricatosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.Loricatosaurus.offsetY = -0.13F;
-        this.Loricatosaurus.render(0.01f);
-        this.Loricatosaurus.setScale(1F,1F,1F);
+        resetToDefaultPose();
+        this.Loricatosaurus.offsetX = -0.0F;
+        this.Loricatosaurus.offsetY = -0.1563474F;
+        this.Loricatosaurus.offsetZ = -0.136165F;
+        this.Loricatosaurus.render(0.01F);
+        this.Loricatosaurus.offsetX = this.Loricatosaurus.offsetY = this.Loricatosaurus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

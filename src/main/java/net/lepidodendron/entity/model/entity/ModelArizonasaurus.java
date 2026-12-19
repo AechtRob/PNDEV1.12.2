@@ -418,6 +418,12 @@ public class ModelArizonasaurus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0222051F;
+        this.neck.offsetZ = 0.037137F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {

@@ -295,11 +295,30 @@ public class ModelMaiaspondylus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.maiaspondylus.rotateAngleY = 1.5707963F;
+        this.maiaspondylus.offsetX = 0.00376F;
+        this.maiaspondylus.offsetY = -0.17925F;
+        this.maiaspondylus.offsetZ = -0.1859946F;
+        this.maiaspondylus.render(0.01F);
+        this.maiaspondylus.offsetX = this.maiaspondylus.offsetY = this.maiaspondylus.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.maiaspondylus.offsetX = -0.0F;
+        this.maiaspondylus.offsetY = -0.2978808F;
+        this.maiaspondylus.offsetZ = 0.08625F;
+        this.maiaspondylus.render(0.01F);
+        this.maiaspondylus.offsetX = this.maiaspondylus.offsetY = this.maiaspondylus.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.maiaspondylus.offsetX = -0.0F;
+        this.maiaspondylus.offsetY = -0.0606192F;
+        this.maiaspondylus.offsetZ = 0.08625F;
+        this.maiaspondylus.render(0.01F);
+        this.maiaspondylus.offsetX = this.maiaspondylus.offsetY = this.maiaspondylus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

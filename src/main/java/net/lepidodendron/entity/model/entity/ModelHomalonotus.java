@@ -353,6 +353,14 @@ public class ModelHomalonotus extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(thorax, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(thorax2, 0.0F, -0.2F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0920923F;
+        this.main.offsetZ = 0.0059882F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

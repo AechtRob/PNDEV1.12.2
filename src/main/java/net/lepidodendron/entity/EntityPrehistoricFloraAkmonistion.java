@@ -211,12 +211,8 @@ public class EntityPrehistoricFloraAkmonistion extends EntityPrehistoricFloraAge
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.15F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.5;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.238009; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
 	}

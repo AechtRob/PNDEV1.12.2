@@ -305,11 +305,15 @@ public class ModelCratopipa extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(Hips, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Body, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Head, -0.5F, 0.1F, 0.0F);
-        this.Hips.offsetY = 0.066F;
-        this.Hips.render(0.01f);
+        this.setRotateAngle(Hips, 0.0F, 0.0F, 0.0F);
+        this.Hips.offsetX = -0.0F;
+        this.Hips.offsetY = 0.0892399F;
+        this.Hips.offsetZ = 0.0233915F;
+        this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -236,5 +236,31 @@ public class EntityPrehistoricFloraEgertonodus extends EntityPrehistoricFloraAge
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_EGERTONODUS;
 	}
+
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.0; }
+    public static double upperfrontlineoffset(String variant) { return 0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.0; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.354193; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.350689; }
+    public static double lowerbacklineoffset(String variant) { return 0.0; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.315023; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderEgertonodus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelEgertonodus;
+    }
+    public static float getScaler(String variant) {
+        return 0.58F;
+    }
 }
 

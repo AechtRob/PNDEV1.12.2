@@ -372,19 +372,25 @@ public class ModelSquatina extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleX = (float) Math.toRadians(90);
         this.main.rotateAngleZ = (float) Math.toRadians(90);
-        this.main.offsetX = -0.07F;
-        this.main.offsetZ = 0.02F;
-        this.main.offsetY = -0.245F;
+        this.main.offsetX = -0.0447309F;
+        this.main.offsetY = -0.235F;
+        this.main.offsetZ = -0.0284932F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
         public void renderStaticFloor(float f) {
-            this.main.offsetY = -0.14F;
-            this.main.render(0.01F);
-            resetToDefaultPose();
-        }
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.1949388F;
+        this.main.offsetZ = 0.055F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 
     @Override
     public void renderStaticBook(float f) {

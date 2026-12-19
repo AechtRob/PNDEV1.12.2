@@ -150,4 +150,31 @@ public class ModelVetulicola extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, 0.2F, 0.0F);
+        this.Vetulicola.offsetX = -0.0F;
+        this.Vetulicola.offsetY = 0.025F;
+        this.Vetulicola.offsetZ = 0.025F;
+        this.Vetulicola.render(0.01F);
+        this.Vetulicola.offsetX = this.Vetulicola.offsetY = this.Vetulicola.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, 0.2F, 0.0F);
+        this.Vetulicola.rotateAngleY = 1.5707963F;
+        this.Vetulicola.offsetX = -0.024246F;
+        this.Vetulicola.offsetY = -0.1875F;
+        this.Vetulicola.offsetZ = 0.0045667F;
+        this.Vetulicola.render(0.01F);
+        this.Vetulicola.offsetX = this.Vetulicola.offsetY = this.Vetulicola.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

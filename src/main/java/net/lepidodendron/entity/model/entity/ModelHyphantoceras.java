@@ -192,19 +192,23 @@ public class ModelHyphantoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = -0.15F;
-        this.base.offsetZ = -0.4F;
+        this.base.offsetX = -0.0145176F;
+        this.base.offsetY = 0.0952171F;
+        this.base.offsetZ = -0.0591139F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.03F;
-        this.base.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.1585137F;
+        this.base.offsetZ = -0.0366441F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -238,17 +238,22 @@ public class ModelPliodetes extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetZ = -0.34F;
-        this.base.offsetY = -0.18F;
-        this.base.offsetX = -0.0F;
+        this.base.offsetX = -0.0787724F;
+        this.base.offsetY = -0.192554F;
+        this.base.offsetZ = 0.0047631F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.base.offsetY = -0.14F;
-        this.base.offsetZ = 0.015F;
+        resetToDefaultPose();
+        this.base.offsetX = 0.0F;
+        this.base.offsetY = -0.000108F;
+        this.base.offsetZ = 0.0025F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

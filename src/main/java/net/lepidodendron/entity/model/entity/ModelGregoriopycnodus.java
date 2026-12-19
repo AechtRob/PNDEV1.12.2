@@ -300,13 +300,23 @@ public class ModelGregoriopycnodus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetY = -0.125F;
+        this.root.offsetX = -0.0118555F;
+        this.root.offsetY = -0.1205731F;
+        this.root.offsetZ = -0.0363796F;
         this.root.render(0.01F);
-        this.resetToDefaultPose();
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0338205F;
+        this.root.offsetZ = 0.024F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

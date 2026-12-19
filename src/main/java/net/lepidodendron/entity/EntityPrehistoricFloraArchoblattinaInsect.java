@@ -248,9 +248,7 @@ public class EntityPrehistoricFloraArchoblattinaInsect extends EntityPrehistoric
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.155921; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
@@ -269,9 +267,7 @@ public class EntityPrehistoricFloraArchoblattinaInsect extends EntityPrehistoric
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}

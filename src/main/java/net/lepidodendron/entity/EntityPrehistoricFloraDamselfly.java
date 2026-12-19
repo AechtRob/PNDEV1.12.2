@@ -137,9 +137,7 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.153989; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
@@ -155,12 +153,8 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.18587; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}

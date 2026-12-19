@@ -244,4 +244,35 @@ public class ModelPlexus extends ModelBasePalaeopedia {
             this.bone.setScaleZ(scaler);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(bone2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone6, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone7, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone8, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone9, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone10, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone11, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone12, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone13, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone14, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone15, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(bone16, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone17, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone18, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone19, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone20, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone21, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(bone22, 0.0F, -0.2F, 0.0F);
+        this.bone.offsetX = 0.0585286F;
+        this.bone.offsetY = 0.0933333F;
+        this.bone.offsetZ = 0.0074945F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

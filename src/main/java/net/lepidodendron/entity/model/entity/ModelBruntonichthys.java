@@ -421,19 +421,25 @@ public class ModelBruntonichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.rotateAngleY = (float) Math.toRadians(180);
         this.main.rotateAngleX = (float) Math.toRadians(270);
-        this.main.offsetY = -0.2F;
-        this.main.offsetZ = -0.1F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.363247F;
+        this.main.offsetZ = 0.00657F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetZ = -0.05F;
-        this.main.offsetY = -0.2F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1100966F;
+        this.main.offsetZ = -0.0F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

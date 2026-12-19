@@ -252,9 +252,7 @@ public class EntityPrehistoricFloraItalophlebia extends EntityPrehistoricFloraIn
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.156857; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
@@ -273,9 +271,7 @@ public class EntityPrehistoricFloraItalophlebia extends EntityPrehistoricFloraIn
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}

@@ -173,6 +173,19 @@ public class ModelBavariscyllium extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(head, -0.02F, -0.01F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail2, 0.1F, 0.14F, 0.0F);
+        this.setRotateAngle(tail3, 0.15F, -0.18F, 0.0F);
+        this.setRotateAngle(tail4, 0.2F, -0.2F, 0.0F);
+        this.setRotateAngle(tail5, 0.1F, -0.24F, 0.0F);
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = -0.0970436F;
+        this.main.offsetY = -0.1702661F;
+        this.main.offsetZ = -0.0679167F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         this.setRotateAngle(main, -0.4F, 0.0F, 0.0F);

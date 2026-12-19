@@ -523,20 +523,21 @@ public class ModelCumnoria extends ModelBasePalaeopedia {
         this.Cumnoria.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.setRotateAngle(Cumnoria, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Neck1, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Neck2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Neck3, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Jaw, 0.0F, 0.0F, 0.0F);
-        this.Chest.offsetY = -0.15F;
-        this.Chest.offsetX = 0.0F;
-        this.Chest.offsetZ = -0.4F;
+        this.Chest.offsetX = -0.0F;
+        this.Chest.offsetY = -0.0418415F;
+        this.Chest.offsetZ = 0.0783494F;
         this.Chest.render(0.01F);
+        this.Chest.offsetX = this.Chest.offsetY = this.Chest.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(Cumnoria, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Body, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Chest, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Neck1, 0.0F, 0.0F, 0.0F);
@@ -569,9 +570,12 @@ public class ModelCumnoria extends ModelBasePalaeopedia {
         this.setRotateAngle(ArmR, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(ElbowR, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(HandR, 0.0F, 0.0F, 0.0F);
-        this.Cumnoria.offsetX = 0.0F;
-        this.Cumnoria.offsetY = 0.23F;
+        this.setRotateAngle(Cumnoria, 0.0F, 0.0F, 0.0F);
+        this.Cumnoria.offsetX = -0.0F;
+        this.Cumnoria.offsetY = -0.1755357F;
+        this.Cumnoria.offsetZ = -0.0643646F;
         this.Cumnoria.render(0.01F);
+        this.Cumnoria.offsetX = this.Cumnoria.offsetY = this.Cumnoria.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

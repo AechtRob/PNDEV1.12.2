@@ -328,13 +328,23 @@ public class ModelRaptoblatta extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(thorax, 0.0F, 0.0F, 0.0F);
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = -0.228889F;
+        this.thorax.offsetZ = -0.0776885F;
         this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = 0.2476266F;
+        this.thorax.offsetZ = 0.0321755F;
         this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -512,7 +512,20 @@ public class ModelBanksiops extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(chest, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(neck, -0.4F, 0.0F, 0.05F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.05F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.hip.rotateAngleY = 1.5707963F;
+        this.hip.offsetX = 0.0345061F;
+        this.hip.offsetY = -0.2227824F;
+        this.hip.offsetZ = -0.1299988F;
+        this.hip.render(0.01F);
+        this.hip.offsetX = this.hip.offsetY = this.hip.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {

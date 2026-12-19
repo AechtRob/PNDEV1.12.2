@@ -236,4 +236,25 @@ public class ModelEurypterus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(head, 0.2F, -0.2F, 0.0F);
+        this.setRotateAngle(body2, 0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(body3, 0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(tail_end, 0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(frontlegL, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(frontlegr, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(paddleL, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(paddleL2, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(paddleR, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(paddleR2, 0.0F, 0.2F, 0.0F);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0411035F;
+        this.body.offsetZ = -0.0929256F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

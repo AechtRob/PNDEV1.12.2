@@ -1011,6 +1011,12 @@ public class ModelPambdelurion extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.Pambdelurion.offsetX = -0.0F;
+        this.Pambdelurion.offsetY = -0.1391426F;
+        this.Pambdelurion.offsetZ = -0.05F;
+        this.Pambdelurion.render(0.01F);
+        this.Pambdelurion.offsetX = this.Pambdelurion.offsetY = this.Pambdelurion.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

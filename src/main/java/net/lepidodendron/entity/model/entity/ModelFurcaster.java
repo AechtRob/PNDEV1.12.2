@@ -250,4 +250,39 @@ public class ModelFurcaster extends ModelBasePalaeopedia {
         this.chainSwing(Arm5, speed, 0.4F, -4, f2, 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(arm1a, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm1b, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm1c, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(arm1d, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm1e, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm2a, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm2b, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm2c, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(arm2d, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm2e, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm3a, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm3b, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm3c, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(arm3d, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm3e, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm4a, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm4b, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm4c, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(arm4d, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm4e, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm5a, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm5b, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(arm5c, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(arm5d, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(arm5e, 0.0F, -0.2F, -0.0F);
+        this.core.offsetX = 0.0520274F;
+        this.core.offsetY = 1.0416667F;
+        this.core.offsetZ = 0.0258141F;
+        this.core.render(0.01F);
+        this.core.offsetX = this.core.offsetY = this.core.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

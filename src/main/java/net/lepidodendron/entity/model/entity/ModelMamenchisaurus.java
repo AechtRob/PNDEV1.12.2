@@ -451,6 +451,7 @@ public class ModelMamenchisaurus extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(neck, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck3, 0.0F, 0.0F, 0.0F);
@@ -461,14 +462,15 @@ public class ModelMamenchisaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(neck8, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(jaw, 0.0F, 0.0F, 0.0F);
-        this.neck.offsetY = -0.15F;
-        this.neck.offsetX = 0.0F;
-        this.neck.offsetZ = -0.4F;
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.05275F;
+        this.neck.offsetZ = 0.0663732F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(root, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck2, 0.0F, 0.0F, 0.0F);
@@ -501,9 +503,12 @@ public class ModelMamenchisaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(rightLeg2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(rightFoot, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(rightToes, 0.0F, 0.0F, 0.0F);
-        this.root.offsetX = 0.0F;
-        this.root.offsetY = 0.23F;
+        this.setRotateAngle(root, 0.0F, 0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.2358216F;
+        this.root.offsetZ = 0.1728058F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

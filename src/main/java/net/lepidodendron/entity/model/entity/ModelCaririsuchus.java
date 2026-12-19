@@ -645,11 +645,35 @@ public class ModelCaririsuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.setRotateAngle(neck, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(head, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.0F, 0.0F);
+        this.main.offsetX = -0.015612F;
+        this.main.offsetY = -0.0447488F;
+        this.main.offsetZ = -0.0637235F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.setRotateAngle(neck, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(head, 0.0F, -0.1F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.0F, 0.0F);
+        this.neck.offsetX = -0.0093302F;
+        this.neck.offsetY = -0.0200417F;
+        this.neck.offsetZ = 0.0241749F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

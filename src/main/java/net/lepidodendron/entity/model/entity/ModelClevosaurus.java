@@ -398,4 +398,24 @@ public class ModelClevosaurus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.jaw.rotateAngleX = (float) Math.toRadians(-12.5);
+        this.head.rotateAngleY = (float) Math.toRadians(15.6);
+        this.head.rotateAngleZ = (float) Math.toRadians(-1.7);
+        this.neck.rotateAngleY = (float) Math.toRadians(11.9);
+        this.bodyfront.rotateAngleY = (float) Math.toRadians(-12.5);
+        this.tail.rotateAngleY = (float) Math.toRadians(4.7);
+        this.tail2.rotateAngleY = (float) Math.toRadians(14.6);
+        this.tail3.rotateAngleY = (float) Math.toRadians(-14.9);
+        this.forelegR.rotateAngleY = (float) Math.toRadians(22.5);
+        this.hindlegR.rotateAngleY = (float) Math.toRadians(-45);
+        this.body.offsetX = 0.0046726F;
+        this.body.offsetY = 0.1546743F;
+        this.body.offsetZ = 0.2255743F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

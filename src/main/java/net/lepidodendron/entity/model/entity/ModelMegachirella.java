@@ -241,8 +241,12 @@ public class ModelMegachirella extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.main.offsetY = 0.122F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.3085972F;
+        this.main.offsetZ = -0.1170248F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

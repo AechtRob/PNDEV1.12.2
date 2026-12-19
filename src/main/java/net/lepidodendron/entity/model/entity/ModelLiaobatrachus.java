@@ -308,6 +308,12 @@ public class ModelLiaobatrachus extends ModelBasePalaeopedia {
 
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.2199016F;
+        this.hips.offsetZ = 0.0003735F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

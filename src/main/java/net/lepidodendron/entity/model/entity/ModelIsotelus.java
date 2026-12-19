@@ -556,4 +556,14 @@ public class ModelIsotelus extends ModelBasePalaeopedia {
         this.swing(AnntenaeR, 0.3F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Isotelus.offsetX = -0.0F;
+        this.Isotelus.offsetY = -0.0510936F;
+        this.Isotelus.offsetZ = 0.0218305F;
+        this.Isotelus.render(0.01F);
+        this.Isotelus.offsetX = this.Isotelus.offsetY = this.Isotelus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

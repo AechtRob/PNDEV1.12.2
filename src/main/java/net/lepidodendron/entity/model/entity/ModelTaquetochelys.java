@@ -606,16 +606,23 @@ public class ModelTaquetochelys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleX = (float) Math.toRadians(90);
-        this.main.offsetY = -0.2F;
+        this.main.offsetX = 0.0010972F;
+        this.main.offsetY = -0.2618506F;
+        this.main.offsetZ = -0.0279773F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0010972F;
+        this.main.offsetY = 0.1003004F;
+        this.main.offsetZ = 0.0373506F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

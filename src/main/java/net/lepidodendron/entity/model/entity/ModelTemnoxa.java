@@ -76,4 +76,14 @@ public class ModelTemnoxa extends ModelBasePalaeopedia {
         this.main.setScaleX(scaler2 * 0.325F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.054359F;
+        this.main.offsetZ = -0.00487F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

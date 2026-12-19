@@ -695,10 +695,20 @@ public class ModelMicrovenator extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck1.offsetX = -0.0F;
+        this.neck1.offsetY = 0.0040933F;
+        this.neck1.offsetZ = 0.1504423F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.microvenator.offsetY = -0.01F;
+        resetToDefaultPose();
+        this.microvenator.offsetX = -0.0F;
+        this.microvenator.offsetY = -0.0729408F;
+        this.microvenator.offsetZ = -0.0837505F;
         this.microvenator.render(0.01F);
+        this.microvenator.offsetX = this.microvenator.offsetY = this.microvenator.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

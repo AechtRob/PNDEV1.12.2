@@ -334,13 +334,49 @@ public class ModelLeptocleidus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.setRotateAngle(neck, -0.2F, -0.2F, 0.0F);
+        this.setRotateAngle(neck2, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(neck3, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(frontLeftFlipper, 0.0F, 0.0F, -0.7F);
+        this.setRotateAngle(frontRightFlipper, 0.0F, 0.0F, 0.7F);
+        this.setRotateAngle(backLeftFlipper, 0.0F, 0.0F, -1.3F);
+        this.setRotateAngle(backRightFlipper, 0.0F, 0.0F, 1.3F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.0F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2890496F;
+        this.main.offsetZ = -0.0F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.main.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.setRotateAngle(neck, -0.2F, -0.2F, 0.0F);
+        this.setRotateAngle(neck2, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(neck3, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(frontLeftFlipper, 0.0F, 0.0F, -0.7F);
+        this.setRotateAngle(frontRightFlipper, 0.0F, 0.0F, 0.7F);
+        this.setRotateAngle(backLeftFlipper, 0.0F, 0.0F, -1.3F);
+        this.setRotateAngle(backRightFlipper, 0.0F, 0.0F, 1.3F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.0F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0836941F;
+        this.main.offsetZ = -0.0F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

@@ -383,11 +383,29 @@ public class ModelNannopterygius extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0193702F;
+        this.neck.offsetZ = -0.0082578F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2640958F;
+        this.main.offsetZ = 0.035F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.058875F;
+        this.main.offsetZ = 0.035F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

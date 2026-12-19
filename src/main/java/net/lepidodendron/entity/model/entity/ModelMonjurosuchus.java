@@ -416,11 +416,12 @@ public class ModelMonjurosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.chest.offsetX = -0.0F;
+        this.chest.offsetY = 0.1090716F;
+        this.chest.offsetZ = -0.0652453F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

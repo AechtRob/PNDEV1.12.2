@@ -291,22 +291,29 @@ public class ModelHelodus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetX = -0.035F;
-        this.main.offsetY = -0.23F;
-        this.main.offsetZ = -0.77F;
-        this.main.render(0.01F);
-        this.resetToDefaultPose();
-    }
-    public void renderStaticFloor(float f) {
-        this.setRotateAngle(main, 0.0F, 0.1F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(jaw, 0.1F, 0.0F, 0.0F);
-        this.main.offsetZ = -0.0F;
-        this.main.offsetY = -0.05F;
-        this.main.offsetX = 0.005F;
+        this.main.rotateAngleY = (float) Math.toRadians(90);
+        this.main.offsetX = -0.0782879F;
+        this.main.offsetY = -0.1710878F;
+        this.main.offsetZ = -0.0598427F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(jaw, 0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(main, 0.0F, 0.1F, 0.0F);
+        this.main.offsetX = -0.0013941F;
+        this.main.offsetY = 0.0229832F;
+        this.main.offsetZ = -0.0138942F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

@@ -840,10 +840,13 @@ public class ModelMei extends ModelBasePalaeopedia {
         this.hips.render(f5);
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -5e-07F;
+        this.hips.offsetY = 0.1411131F;
+        this.hips.offsetZ = -0.0815059F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

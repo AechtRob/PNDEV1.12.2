@@ -458,11 +458,21 @@ public class ModelOmeisaurus extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.4270284F;
+        this.neck.offsetZ = 0.0724227F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1569168F;
+        this.root.offsetZ = 0.0374207F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -738,8 +738,20 @@ public class ModelEocarcharia extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck1.offsetX = -0.0F;
+        this.neck1.offsetY = 0.0248901F;
+        this.neck1.offsetZ = 0.0611638F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1566021F;
+        this.hips.offsetZ = -0.1467789F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

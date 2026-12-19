@@ -406,4 +406,14 @@ public class ModelStrombus extends ModelBasePalaeopedia {
 
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.snail.offsetX = 0.0081086F;
+        this.snail.offsetY = 0.0609144F;
+        this.snail.offsetZ = 0.0199205F;
+        this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

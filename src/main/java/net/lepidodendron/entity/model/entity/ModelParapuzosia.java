@@ -368,21 +368,24 @@ public class ModelParapuzosia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
-        this.root.offsetX = -0.15F;
-        this.root.offsetZ = -0.4F;
+        this.root.offsetX = -0.1148399F;
+        this.root.offsetY = -0.0061824F;
+        this.root.offsetZ = -0.100738F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetZ = -0.1F;
-        this.root.offsetY = -0.03F;
-        this.root.offsetX = -0.02F;
-        this.root.render(0.01F);
         resetToDefaultPose();
-
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.2147425F;
+        this.root.offsetZ = 0.0130784F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

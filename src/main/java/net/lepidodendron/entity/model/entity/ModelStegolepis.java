@@ -241,19 +241,25 @@ public class ModelStegolepis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.rotateAngleY = (float) Math.toRadians(180);
         this.main.rotateAngleX = (float) Math.toRadians(270);
-        this.main.offsetY = -0.2F;
-        this.main.offsetZ = -0.1F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2561754F;
+        this.main.offsetZ = -0.0049656F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetZ = -0.05F;
-        this.main.offsetY = -0.2F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0030608F;
+        this.main.offsetZ = -0.0161754F;
         this.main.render(0.01F);
-        this.resetToDefaultPose();
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

@@ -355,7 +355,12 @@ public class ModelPalaeoechinastacus extends ModelBasePalaeopedia {
         this.bone.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = 0.0372778F;
+        this.bone.offsetZ = 0.0551337F;
         this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {

@@ -253,14 +253,23 @@ public class ModelArchaeognatha_jungle extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(root, 1.0F, 0.0F, 0.0F);
-        this.root.offsetY = -0.25F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.2309055F;
+        this.root.offsetZ = -0.0788392F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.5066048F;
+        this.root.offsetZ = 0.0065533F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

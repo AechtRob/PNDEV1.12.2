@@ -553,4 +553,14 @@ public class ModelKerygmachela extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.1537363F;
+        this.head.offsetZ = -0.0351002F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

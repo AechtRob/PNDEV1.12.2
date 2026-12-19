@@ -365,4 +365,14 @@ public class ModelHelmetia extends ModelBasePalaeopedia {
         this.flap(Antennae2, 0.3F, 0.1F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Helmetia.offsetX = -0.0F;
+        this.Helmetia.offsetY = 0.0971554F;
+        this.Helmetia.offsetZ = -0.0124923F;
+        this.Helmetia.render(0.01F);
+        this.Helmetia.offsetX = this.Helmetia.offsetY = this.Helmetia.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

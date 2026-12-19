@@ -638,11 +638,21 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.root.render(0.01F);
+        resetToDefaultPose();
+        this.neck2.offsetX = -0.0F;
+        this.neck2.offsetY = 0.0311053F;
+        this.neck2.offsetZ = 0.128555F;
+        this.neck2.render(0.01F);
+        this.neck2.offsetX = this.neck2.offsetY = this.neck2.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1559329F;
+        this.root.offsetZ = -0.3635279F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

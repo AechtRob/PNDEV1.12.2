@@ -370,4 +370,14 @@ public class ModelArchaeocidaris extends ModelBasePalaeopedia {
         animator.update(entity);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0011682F;
+        this.body.offsetY = 0.1387879F;
+        this.body.offsetZ = -0.0013195F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

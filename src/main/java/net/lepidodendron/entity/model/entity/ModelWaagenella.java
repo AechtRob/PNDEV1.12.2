@@ -146,4 +146,14 @@ public class ModelWaagenella extends ModelBasePalaeopedia {
         this.righteyestalk.rotateAngleX += f3 / (180F / (float) Math.PI) * 0.5;
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.whole.offsetX = -0.0F;
+        this.whole.offsetY = 0.1567254F;
+        this.whole.offsetZ = 0.005F;
+        this.whole.render(0.01F);
+        this.whole.offsetX = this.whole.offsetY = this.whole.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

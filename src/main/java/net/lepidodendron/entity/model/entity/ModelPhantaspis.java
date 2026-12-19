@@ -265,4 +265,14 @@ public class ModelPhantaspis extends ModelBasePalaeopedia {
         this.swing(AntennaL2, 0.4F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Group.offsetX = -0.0F;
+        this.Group.offsetY = 0.1448164F;
+        this.Group.offsetZ = 0.0494759F;
+        this.Group.render(0.01F);
+        this.Group.offsetX = this.Group.offsetY = this.Group.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

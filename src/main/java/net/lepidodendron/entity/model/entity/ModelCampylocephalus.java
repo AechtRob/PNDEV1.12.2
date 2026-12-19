@@ -1293,4 +1293,14 @@ public class ModelCampylocephalus extends ModelBasePalaeopedia {
         }
         this.setRotateAngle(body4, body4.rotateAngleX + (float) Math.toRadians(xx), body4.rotateAngleY + (float) Math.toRadians(yy), body4.rotateAngleZ + (float) Math.toRadians(zz));
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = -0.0745272F;
+        this.carapace.offsetZ = -0.042987F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

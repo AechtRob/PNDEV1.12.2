@@ -388,4 +388,14 @@ public class ModelVictalimulus extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = 0.091797F;
+        this.carapace.offsetZ = -0.0111103F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

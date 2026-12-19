@@ -308,9 +308,7 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
@@ -324,4 +322,20 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 		return -0.0;
 	}
 
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderLocustopsis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelLocustopsis;
+    }
+    public static float getScaler(String variant) {
+        return 0.15F;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplayTransparent(String variant) {
+        return net.lepidodendron.entity.render.entity.LayerLocustopsisWing.TEXTURE;
+    }
 }

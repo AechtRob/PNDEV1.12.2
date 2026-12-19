@@ -174,10 +174,18 @@ public class ModelAkmonistion extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.body.offsetY = -0.2F;
-        this.body.offsetZ = -0.1F;
-        this.body.offsetX = 0F;
+        resetToDefaultPose();
+        this.setRotateAngle(head, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(jaw, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(body1, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.3F, 0.0F);
+        this.body.offsetX = -0.0380317F;
+        this.body.offsetY = -0.0785463F;
+        this.body.offsetZ = -0.0452131F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -307,16 +307,24 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Eusarcana.rotateAngleY = (float) Math.toRadians(360);
         this.setRotateAngle(Eusarcana, 1.5F, 0.0F, -0.25F);
-        this.Eusarcana.offsetY = -0.2F;
-        this.Eusarcana.offsetX = 0.02F;
-        this.Eusarcana.offsetZ = -0.29F;
+        this.Eusarcana.offsetX = 0.0069657F;
+        this.Eusarcana.offsetY = -0.1322229F;
+        this.Eusarcana.offsetZ = -0.0027345F;
         this.Eusarcana.render(0.01F);
+        this.Eusarcana.offsetX = this.Eusarcana.offsetY = this.Eusarcana.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Eusarcana.offsetX = -0.0F;
+        this.Eusarcana.offsetY = -0.0604803F;
+        this.Eusarcana.offsetZ = -0.0670136F;
+        this.Eusarcana.render(0.01F);
+        this.Eusarcana.offsetX = this.Eusarcana.offsetY = this.Eusarcana.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

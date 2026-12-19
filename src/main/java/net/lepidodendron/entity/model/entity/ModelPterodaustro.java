@@ -566,11 +566,30 @@ public class ModelPterodaustro extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1262191F;
+        this.main.offsetZ = 0.0418059F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = 0.1030149F;
+        this.main.offsetY = -0.1398658F;
+        this.main.offsetZ = -0.1191414F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.1174786F;
+        this.main.offsetZ = -0.0197769F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

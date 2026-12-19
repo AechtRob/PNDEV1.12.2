@@ -152,4 +152,14 @@ public class ModelBathrotomaria extends ModelBasePalaeopedia {
         this.snail.setScaleZ(scaler);
 //        this.cube_r1.setScaleX(scaler2 * 0.7F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.snail.offsetX = 0.0037009F;
+        this.snail.offsetY = 0.1386445F;
+        this.snail.offsetZ = 0.0049478F;
+        this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -299,7 +299,13 @@ public class ModelToxolophosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.pelvis.offsetX = -0.0F;
+        this.pelvis.offsetY = 0.0590093F;
+        this.pelvis.offsetZ = -0.0905F;
+        this.pelvis.render(0.01F);
+        this.pelvis.offsetX = this.pelvis.offsetY = this.pelvis.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

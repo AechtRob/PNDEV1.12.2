@@ -294,9 +294,7 @@ public class EntityPrehistoricFloraPlesioblattogryllus extends EntityPrehistoric
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.25;
-	}
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
@@ -310,4 +308,20 @@ public class EntityPrehistoricFloraPlesioblattogryllus extends EntityPrehistoric
 		return -0.0;
 	}
 
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderPlesioblattogryllus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelPlesioblattogryllus;
+    }
+    public static float getScaler(String variant) {
+        return 0.14F;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplayTransparent(String variant) {
+        return net.lepidodendron.entity.render.entity.LayerPlesioblattogryllusWing.TEXTURE;
+    }
 }

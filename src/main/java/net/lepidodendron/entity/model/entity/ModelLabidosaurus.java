@@ -461,4 +461,16 @@ public class ModelLabidosaurus extends ModelBasePalaeopedia {
         animator.resetKeyframe(15);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.lowerjaw.rotateAngleX = (float) Math.toRadians(23);
+        this.upperjaw.rotateAngleX = (float) Math.toRadians(-23);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0243512F;
+        this.body.offsetZ = -0.0394187F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -229,4 +229,35 @@ public class ModelArchoblattina extends ModelBasePalaeopedia {
         this.swing(cerciR, 0.12F, 0.4F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = 0.1629929F;
+        this.thorax.offsetZ = 0.0095444F;
+        this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.thorax.rotateAngleX = 1.5707963F;
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = -0.2795444F;
+        this.thorax.offsetZ = -0.0375122F;
+        this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.thorax.offsetX = 0.0F;
+        this.thorax.offsetY = -0.5009091F;
+        this.thorax.offsetZ = -0.0421759F;
+        this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -69,8 +69,12 @@ public class ModelAnchura extends ModelBasePalaeopedia {
         foot.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.foot.offsetY = -0.5F;
+        resetToDefaultPose();
+        this.foot.offsetX = 0.0252591F;
+        this.foot.offsetY = 0.1765235F;
+        this.foot.offsetZ = -0.00175F;
         this.foot.render(0.01F);
+        this.foot.offsetX = this.foot.offsetY = this.foot.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

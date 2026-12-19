@@ -471,14 +471,21 @@ public class ModelFukuivenator extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.body.offsetY = -0.01F;
-        this.body.offsetZ = -0.03F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0253358F;
+        this.body.offsetZ = 0.0046321F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.hip.offsetY = 0.295F;
+        resetToDefaultPose();
+        this.hip.offsetX = -0.0F;
+        this.hip.offsetY = -0.0992854F;
+        this.hip.offsetZ = -0.0880956F;
         this.hip.render(0.01F);
+        this.hip.offsetX = this.hip.offsetY = this.hip.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

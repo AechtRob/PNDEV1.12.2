@@ -448,11 +448,21 @@ public class ModelIkechosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.chest.offsetX = -7.99e-05F;
+        this.chest.offsetY = -0.068209F;
+        this.chest.offsetZ = -0.0818968F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = 0.0017668F;
+        this.neck.offsetZ = 0.0278641F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

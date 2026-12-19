@@ -474,11 +474,12 @@ public class ModelPietraroiasuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0133744F;
+        this.root.offsetZ = -0.0098046F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

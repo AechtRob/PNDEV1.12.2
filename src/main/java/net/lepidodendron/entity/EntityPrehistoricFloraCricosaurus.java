@@ -279,24 +279,16 @@ public class EntityPrehistoricFloraCricosaurus extends EntityPrehistoricFloraSwi
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.559993; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.566533; }
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
 		return 0.0;
 	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.0;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
-	}
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.020154; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -0.324069; }
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}

@@ -265,4 +265,14 @@ public class ModelVillebrunaster extends ModelBasePalaeopedia {
 
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = 3.36e-05F;
+        this.root.offsetY = 0.3547381F;
+        this.root.offsetZ = 0.0045522F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

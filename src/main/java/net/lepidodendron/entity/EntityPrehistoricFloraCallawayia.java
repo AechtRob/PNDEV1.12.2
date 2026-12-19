@@ -200,24 +200,14 @@ public class EntityPrehistoricFloraCallawayia extends EntityPrehistoricFloraAgea
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }
-    public static double upperfrontverticallinedepth(@Nullable String variant) {
-        return 0;
-    }
-    public static double upperbackverticallinedepth(@Nullable String variant) {
-        return 0.0;
-    }
+    public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.805557; }
+    public static double upperbackverticallinedepth(@Nullable String variant) { return 0.823557; }
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-        return 0.04;
-    }
-    public static double upperbacklineoffset(@Nullable String variant) {
-        return 0.0;
-    }
-    public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-        return 0.0;
-    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+    public static double upperbacklineoffset(@Nullable String variant) { return -0.023622; }
+    public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -0.611464; }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
         return 1.0;
     }

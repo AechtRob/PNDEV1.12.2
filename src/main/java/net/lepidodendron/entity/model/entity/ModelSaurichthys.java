@@ -320,5 +320,44 @@ public class ModelSaurichthys extends ModelBasePalaeopedia {
         animator.resetKeyframe(2);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.1828906F + mountAdjustment;
+        this.body.offsetZ = -0.045F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1275F;
+        this.body.offsetY = -0.207F;
+        this.body.offsetZ = 0.0022907F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.2311094F - mountAdjustment;
+        this.body.offsetZ = -0.045F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    // Shared species need different offsets to keep the mount against its base.
+    private float mountAdjustment;
+
+    public ModelSaurichthys(float displayScale) {
+        this();
+        mountAdjustment = (1.0F / displayScale - 1.0F / 0.46F) / 12.0F;
+    }
 }
 

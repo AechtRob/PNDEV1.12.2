@@ -1741,9 +1741,21 @@ public class ModelKunbarrasaurus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0291502F;
+        this.neck.offsetZ = 0.0607645F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1024631F;
+        this.base.offsetZ = -0.1065164F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

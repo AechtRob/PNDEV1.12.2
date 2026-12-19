@@ -1123,4 +1123,14 @@ public class ModelXenusion extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(15);
         animator.resetKeyframe(60);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bodyl5.offsetX = -0.0F;
+        this.bodyl5.offsetY = 0.4260296F;
+        this.bodyl5.offsetZ = -0.0976527F;
+        this.bodyl5.render(0.01F);
+        this.bodyl5.offsetX = this.bodyl5.offsetY = this.bodyl5.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

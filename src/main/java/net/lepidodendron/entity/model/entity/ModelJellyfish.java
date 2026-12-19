@@ -284,4 +284,32 @@ public class ModelJellyfish extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Mainbody.offsetX = -0.0F;
+        this.Mainbody.offsetY = -0.129939F + mountAdjustment;
+        this.Mainbody.offsetZ = -0.0F;
+        this.Mainbody.render(0.01F);
+        this.Mainbody.offsetX = this.Mainbody.offsetY = this.Mainbody.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.Mainbody.offsetX = -0.0F;
+        this.Mainbody.offsetY = -0.095F - mountAdjustment;
+        this.Mainbody.offsetZ = -0.0F;
+        this.Mainbody.render(0.01F);
+        this.Mainbody.offsetX = this.Mainbody.offsetY = this.Mainbody.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    // Shared species need different offsets to keep the mount against its base.
+    private float mountAdjustment;
+
+    public ModelJellyfish(float displayScale) {
+        this();
+        mountAdjustment = (1.0F / displayScale - 1.0F / 1.0F) / 12.0F;
+    }
 }

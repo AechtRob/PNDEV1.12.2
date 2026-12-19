@@ -224,4 +224,24 @@ public class ModelTetragraptus extends ModelBasePalaeopedia {
             this.full.setScaleZ(1.2F);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.full.offsetX = -0.0F;
+        this.full.offsetY = -0.1014151F;
+        this.full.offsetZ = -0.005F;
+        this.full.render(0.01F);
+        this.full.offsetX = this.full.offsetY = this.full.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.full.offsetX = -0.0F;
+        this.full.offsetY = -0.2478947F;
+        this.full.offsetZ = -0.005F;
+        this.full.render(0.01F);
+        this.full.offsetX = this.full.offsetY = this.full.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

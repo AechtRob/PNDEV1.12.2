@@ -391,16 +391,22 @@ public class ModelAxelrodichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticSuspended(float f) {
-
-        this.base.offsetY = 0.05F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.2008667F;
+        this.base.offsetZ = -0.0475F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.base.offsetY = -0.3F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1071547F;
+        this.base.offsetZ = -0.0475F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

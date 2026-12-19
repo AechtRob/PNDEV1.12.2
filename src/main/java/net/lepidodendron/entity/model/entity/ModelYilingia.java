@@ -265,4 +265,26 @@ public class ModelYilingia extends ModelBasePalaeopedia {
             this.body14.setScaleZ(scaler);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body2.rotateAngleY = 0.1F;
+        this.body3.rotateAngleY = 0.1F;
+        this.body4.rotateAngleY = 0.1F;
+        this.body5.rotateAngleY = 0.1F;
+        this.body6.rotateAngleY = 0.1F;
+        this.body7.rotateAngleY = 0.1F;
+        this.body8.rotateAngleY = 0.1F;
+        this.body9.rotateAngleY = 0.1F;
+        this.body10.rotateAngleY = 0.1F;
+        this.body11.rotateAngleY = 0.1F;
+        this.body12.rotateAngleY = 0.1F;
+        this.body13.rotateAngleY = 0.1F;
+        this.body14.offsetX = 0.021653F;
+        this.body14.offsetY = -0.0734533F;
+        this.body14.offsetZ = -0.0093789F;
+        this.body14.render(0.01F);
+        this.body14.offsetX = this.body14.offsetY = this.body14.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

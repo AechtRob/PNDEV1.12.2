@@ -355,26 +355,34 @@ public class ModelMawsonia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticSuspended(float f) {
-        this.setRotateAngle(Body, 0.0F, 0.1F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(Body4, 0.0F, -0.3F, 0.0F);
         this.setRotateAngle(Body5, 0.0F, -0.3F, 0.0F);
         this.setRotateAngle(Jaw, -0.25F, 0.0F, 0.0F);
-        this.Body.offsetY = 0.05F;
+        this.setRotateAngle(Body, 0.0F, 0.1F, 0.0F);
+        this.Body.offsetX = 0.0094842F;
+        this.Body.offsetY = 0.0778431F;
+        this.Body.offsetZ = 0.0345254F;
         this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(Body, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body4, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(Body5, 0.0F, 0.3F, 0.0F);
         this.setRotateAngle(Jaw, 0.1F, 0.0F, 0.0F);
-        this.Body.offsetY = -0.3F;
+        this.setRotateAngle(Body, 0.0F, 0.0F, 0.0F);
+        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = -0.3679273F;
+        this.Body.offsetZ = 0.035F;
         this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

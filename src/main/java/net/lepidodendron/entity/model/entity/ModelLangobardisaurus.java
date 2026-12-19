@@ -288,13 +288,13 @@ public class ModelLangobardisaurus extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
-
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.2187137F;
+        this.root.offsetZ = -0.0216845F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

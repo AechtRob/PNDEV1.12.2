@@ -468,4 +468,14 @@ public class ModelDevonobius extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body1.offsetX = -0.0F;
+        this.body1.offsetY = 0.0716349F;
+        this.body1.offsetZ = 0.0029027F;
+        this.body1.render(0.01F);
+        this.body1.offsetX = this.body1.offsetY = this.body1.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

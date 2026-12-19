@@ -521,9 +521,21 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck8.offsetX = -0.0F;
+        this.neck8.offsetY = -0.0954694F;
+        this.neck8.offsetZ = 0.2394457F;
+        this.neck8.render(0.01F);
+        this.neck8.offsetX = this.neck8.offsetY = this.neck8.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1558146F;
+        this.hips.offsetZ = -0.3404308F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

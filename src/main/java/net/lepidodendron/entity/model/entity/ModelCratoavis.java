@@ -554,12 +554,38 @@ public class ModelCratoavis extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.tertialsLeftToHide.setScale((float)1,(float)0,(float)0);
+        this.tertialsRightToHide.setScale((float)1,(float)0,(float)0);
+        this.secondariesLeftToHide.setScale((float)1,(float)0,(float)0);
+        this.secondariesRightToHide.setScale((float)1,(float)0,(float)0);
+        this.base.rotateAngleY = 1.5707963F;
+        this.base.offsetX = -0.0471576F;
+        this.base.offsetY = -0.1739268F;
+        this.base.offsetZ = -0.0603388F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        this.tertialsLeftToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.tertialsRightToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.secondariesLeftToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.secondariesRightToHide.setScale(1.0F, 1.0F, 1.0F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.base.offsetY = -0.1F;
+        resetToDefaultPose();
+        this.tertialsLeftToHide.setScale((float)1,(float)0,(float)0);
+        this.tertialsRightToHide.setScale((float)1,(float)0,(float)0);
+        this.secondariesLeftToHide.setScale((float)1,(float)0,(float)0);
+        this.secondariesRightToHide.setScale((float)1,(float)0,(float)0);
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.31099F;
+        this.base.offsetZ = -0.0631576F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        this.tertialsLeftToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.tertialsRightToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.secondariesLeftToHide.setScale(1.0F, 1.0F, 1.0F);
+        this.secondariesRightToHide.setScale(1.0F, 1.0F, 1.0F);
         resetToDefaultPose();
     }
 

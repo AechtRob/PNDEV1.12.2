@@ -518,8 +518,12 @@ public class ModelPlumulites extends ModelBasePalaeopedia {
         this.base.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.base.offsetY = 0.04F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.0676596F;
+        this.base.offsetZ = 0.0070782F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

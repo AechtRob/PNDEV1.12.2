@@ -224,31 +224,17 @@ public class EntityPrehistoricFloraAellopobatis extends EntityPrehistoricFloraAg
 	//--------------------
 	public static double offsetCase(@Nullable String variant) { return 0.46; }
 
-	public static double offsetWall(@Nullable String variant) {
-		return 0.08;
-	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 1.4;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.8;}
-	public static double upperfrontlineoffset(@Nullable String variant) {
-		return 0.4;
-	}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperfrontlineoffset(@Nullable String variant) { return 0.0; }
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
 		return -0F;
 	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.4;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.15F;
-	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.2;
-	}
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.167185; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
 	}
@@ -278,5 +264,18 @@ public class EntityPrehistoricFloraAellopobatis extends EntityPrehistoricFloraAg
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_AELLOPOBATIS;
 	}
+
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderAellopobatis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelAellopobatis;
+    }
+    public static float getScaler(String variant) {
+        return 0.3F;
+    }
 }
 

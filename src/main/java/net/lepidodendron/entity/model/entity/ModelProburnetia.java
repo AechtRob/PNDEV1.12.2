@@ -583,4 +583,46 @@ public class ModelProburnetia extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(30);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Neck2.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.Neck2.rotateAngleY = (float) Math.toRadians(-27.5);
+        this.Tail.rotateAngleY = (float) Math.toRadians(14.63);
+        this.Tail2.rotateAngleY = (float) Math.toRadians(12.3);
+        this.Tail3.rotateAngleY = (float) Math.toRadians(14.7);
+        this.Tail4.rotateAngleY = (float) Math.toRadians(24);
+        this.Tail5.rotateAngleY = (float) Math.toRadians(22.3);
+        this.chest.rotateAngleY = (float) Math.toRadians(-10);
+        this.Head.rotateAngleX = (float) Math.toRadians(-11.25);
+        this.Head.rotateAngleY = (float) Math.toRadians(-27);
+        this.Jaw.rotateAngleX = (float) Math.toRadians(35);
+        this.proburnetia.offsetX = -0.0594657F;
+        this.proburnetia.offsetY = -0.0253248F;
+        this.proburnetia.offsetZ = -0.0878448F;
+        this.proburnetia.render(0.01F);
+        this.proburnetia.offsetX = this.proburnetia.offsetY = this.proburnetia.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.Neck2.rotateAngleX = (float) Math.toRadians(-7.5);
+        this.Neck2.rotateAngleY = (float) Math.toRadians(-27.5);
+        this.Tail.rotateAngleY = (float) Math.toRadians(14.63);
+        this.Tail2.rotateAngleY = (float) Math.toRadians(12.3);
+        this.Tail3.rotateAngleY = (float) Math.toRadians(14.7);
+        this.Tail4.rotateAngleY = (float) Math.toRadians(24);
+        this.Tail5.rotateAngleY = (float) Math.toRadians(22.3);
+        this.chest.rotateAngleY = (float) Math.toRadians(-10);
+        this.Head.rotateAngleX = (float) Math.toRadians(-11.25);
+        this.Head.rotateAngleY = (float) Math.toRadians(-27);
+        this.Jaw.rotateAngleX = (float) Math.toRadians(35);
+        this.Neck1.offsetX = -0.0349427F;
+        this.Neck1.offsetY = 0.0194803F;
+        this.Neck1.offsetZ = 0.067148F;
+        this.Neck1.render(0.01F);
+        this.Neck1.offsetX = this.Neck1.offsetY = this.Neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

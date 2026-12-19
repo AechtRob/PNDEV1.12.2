@@ -187,4 +187,35 @@ public class ModelDamselfly extends ModelBasePalaeopedia {
             this.setRotateAngle(hindwingright, 0.0F, 1.309F, 1.4835F);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.0586119F;
+        this.body.offsetZ = -0.0083117F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.2327191F;
+        this.body.offsetZ = -0.0072049F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.4915055F;
+        this.body.offsetZ = -0.0083117F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

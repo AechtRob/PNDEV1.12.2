@@ -611,4 +611,14 @@ public class ModelLochmanolenellus extends ModelBasePalaeopedia {
         this.swing(LAntennae2, 0.3F, -0.2F, false, 0, 0.2F, f2, 0.8F);
         this.swing(RAntennae2, 0.3F, 0.2F, false, 0, -0.2F, f2, 0.8F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Lochmanolenellus.offsetX = -0.0F;
+        this.Lochmanolenellus.offsetY = 0.2239688F;
+        this.Lochmanolenellus.offsetZ = -0.0102621F;
+        this.Lochmanolenellus.render(0.01F);
+        this.Lochmanolenellus.offsetX = this.Lochmanolenellus.offsetY = this.Lochmanolenellus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

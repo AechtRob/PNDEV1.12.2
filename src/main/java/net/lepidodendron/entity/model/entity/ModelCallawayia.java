@@ -484,7 +484,56 @@ public class ModelCallawayia extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
+        resetToDefaultPose();
+        this.setRotateAngle(upperbody, 0.0F, -0.0436F, 0.0F);
+        this.setRotateAngle(tail6, 0.0F, 0.1876F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.0829F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.1309F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1702F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1222F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.1134F, 0.0F);
+        this.setRotateAngle(neck, 0.0F, -0.2356F, 0.0F);
+        this.setRotateAngle(jaw, 0.1833F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.0F, -0.1091F, 0.0F);
+        this.setRotateAngle(frontrightflipper, 0.2094F, 0.2182F, -0.5236F);
+        this.setRotateAngle(frontleftflipper, 0.0F, -0.2182F, 0.5236F);
+        this.setRotateAngle(cube_r9, -0.0524F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r8, 0.0524F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r7, -0.0175F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r6, 0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r5, -0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r4, 0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, -0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r29, -0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r28, -0.2705F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r27, 0.2182F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r26, 0.6894F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r25, 0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r24, -0.1833F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r23, -0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r22, 0.3142F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r21, -0.1222F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r20, -0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.2793F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r19, -0.3752F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r18, 0.4712F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r17, -0.192F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r16, 0.1571F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r15, -0.5061F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r14, -1.0123F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r13, -0.7156F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r12, -0.0524F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r11, -0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r10, 0.0698F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r1, -0.1047F, 0.0F, 0.0F);
+        this.setRotateAngle(chest, 0.0F, -0.0044F, 0.0F);
+        this.setRotateAngle(backrightflipper, 0.0345F, 0.4351F, -0.7472F);
+        this.setRotateAngle(backleftflipper, 0.0606F, -0.345F, 0.6858F);
+        this.main.offsetX = -0.0065617F;
+        this.main.offsetY = -0.085123F;
+        this.main.offsetZ = 0.0048511F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

@@ -136,4 +136,14 @@ public class ModelNerinea extends ModelBasePalaeopedia {
         this.righteyestalk.rotateAngleZ += f3 / (180F / (float) Math.PI) * 0.5;
         this.righteyestalk.rotateAngleX += f3 / (180F / (float) Math.PI) * 0.5;
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.snail.offsetX = 0.0022884F;
+        this.snail.offsetY = 0.1851701F;
+        this.snail.offsetZ = -0.0248407F;
+        this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

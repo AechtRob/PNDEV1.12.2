@@ -267,22 +267,16 @@ public class EntityPrehistoricFloraKronosaurus extends EntityPrehistoricFloraAge
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }
-    public static double upperfrontverticallinedepth(@Nullable String variant) {
-        return 0;
-    }
-    public static double upperbackverticallinedepth(@Nullable String variant) {
-        return 0.0;
-    }
+    public static double upperfrontverticallinedepth(@Nullable String variant) { return 1.336787; }
+    public static double upperbackverticallinedepth(@Nullable String variant) { return 1.326442; }
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
     public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
         return -0;
     }
-    public static double upperbacklineoffset(@Nullable String variant) {
-        return -0;
-    }
-    public static double upperbacklineoffsetperpendiular(@Nullable String variant) {        return 0.0;    }
+    public static double upperbacklineoffset(@Nullable String variant) { return -0.030825; }
+    public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 1.316595; }
     public static double lowerfrontverticallinedepth(@Nullable String variant) {
         return 3.3;
     }

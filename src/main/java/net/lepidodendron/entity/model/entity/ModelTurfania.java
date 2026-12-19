@@ -180,12 +180,22 @@ public class ModelTurfania extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
+        this.main.offsetX = 0.0034637F;
+        this.main.offsetY = -0.1840883F;
+        this.main.offsetZ = -0.0228921F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = 0.039943F;
+        this.main.offsetZ = 0.0675F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

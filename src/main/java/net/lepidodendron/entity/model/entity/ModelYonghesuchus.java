@@ -406,13 +406,13 @@ public class ModelYonghesuchus extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
-
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0118302F;
+        this.main.offsetZ = -0.0457734F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

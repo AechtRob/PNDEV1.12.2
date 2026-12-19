@@ -666,4 +666,14 @@ public class ModelDecacuminaster extends ModelBasePalaeopedia {
         this.chainSwing(Arm18, speed * modifier, 0.4F * modifier, -4, f2, 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.4208757F;
+        this.root.offsetZ = -0.0F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

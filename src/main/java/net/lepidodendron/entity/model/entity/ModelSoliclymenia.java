@@ -264,19 +264,23 @@ public class ModelSoliclymenia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
-        this.root.offsetX = -0.15F;
-        this.root.offsetZ = -0.4F;
+        this.root.offsetX = -0.0598789F;
+        this.root.offsetY = -0.1498841F;
+        this.root.offsetZ = -0.0009311F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetZ = -0.1F;
-        this.root.offsetY = -0.03F;
-        this.root.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.1677564F;
+        this.root.offsetZ = 0.0664507F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

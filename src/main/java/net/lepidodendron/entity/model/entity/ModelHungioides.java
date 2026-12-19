@@ -692,4 +692,14 @@ public class ModelHungioides extends ModelBasePalaeopedia {
         this.swing(AntennaeR, 0.3F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Hungioides.offsetX = -0.0F;
+        this.Hungioides.offsetY = -0.0917285F;
+        this.Hungioides.offsetZ = 0.0077933F;
+        this.Hungioides.render(0.01F);
+        this.Hungioides.offsetX = this.Hungioides.offsetY = this.Hungioides.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

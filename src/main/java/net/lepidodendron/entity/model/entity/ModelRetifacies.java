@@ -451,4 +451,14 @@ public class ModelRetifacies extends ModelBasePalaeopedia {
         this.flap(RLeg9, 0.5F, 0.5F, false, 8.0F, 0.5F, f2, 0.3F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Retifacies.offsetX = -0.0F;
+        this.Retifacies.offsetY = -0.0306411F;
+        this.Retifacies.offsetZ = -0.0050396F;
+        this.Retifacies.render(0.01F);
+        this.Retifacies.offsetX = this.Retifacies.offsetY = this.Retifacies.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

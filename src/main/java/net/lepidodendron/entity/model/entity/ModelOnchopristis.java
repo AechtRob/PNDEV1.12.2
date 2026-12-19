@@ -258,19 +258,23 @@ public class ModelOnchopristis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.head.rotateAngleY = (float) Math.toRadians(90);
-        this.head.offsetY = -0.2F;
-        this.head.offsetX = -0.15F;
-        this.head.offsetZ = -0.4F;
+        this.head.offsetX = -0.06F;
+        this.head.offsetY = -0.217F;
+        this.head.offsetZ = -0.1113333F;
         this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.head.offsetZ = -0.1F;
-        this.head.offsetY = -0.03F;
-        this.head.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = -0.2398167F;
+        this.head.offsetZ = -0.05F;
         this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

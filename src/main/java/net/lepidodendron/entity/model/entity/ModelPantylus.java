@@ -410,4 +410,16 @@ public class ModelPantylus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Cephalon, -0.4F, 0.2F, 0.0F);
+        this.setRotateAngle(Jaw, 0.3F, 0.0F, 0.0F);
+        this.Pantylus.offsetX = -0.005F;
+        this.Pantylus.offsetY = 0.0374825F;
+        this.Pantylus.offsetZ = -0.016309F;
+        this.Pantylus.render(0.01F);
+        this.Pantylus.offsetX = this.Pantylus.offsetY = this.Pantylus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

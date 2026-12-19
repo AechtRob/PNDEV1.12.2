@@ -522,15 +522,39 @@ public class ModelPlatysuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Neck, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Head, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(Lowerjawback, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(Rightupperarm, 0.3F, 0.8F, 0.0F);
+        this.setRotateAngle(Rightlowerarm, 0.2F, -1.2F, -0.2F);
+        this.setRotateAngle(Tailbase, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tailmiddle, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tailend, 0.0F, 0.2F, 0.0F);
         this.root.rotateAngleX = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
+        this.root.offsetX = -0.0180608F;
+        this.root.offsetY = 0.0636334F;
+        this.root.offsetZ = -0.2419708F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.setRotateAngle(Neck, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Head, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(Lowerjawback, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(Rightupperarm, 0.3F, 0.8F, 0.0F);
+        this.setRotateAngle(Rightlowerarm, 0.2F, -1.2F, -0.2F);
+        this.setRotateAngle(Tailbase, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tailmiddle, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tailend, 0.0F, 0.2F, 0.0F);
+        this.root.offsetX = -0.0180608F;
+        this.root.offsetY = -0.0776374F;
+        this.root.offsetZ = -0.0686334F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

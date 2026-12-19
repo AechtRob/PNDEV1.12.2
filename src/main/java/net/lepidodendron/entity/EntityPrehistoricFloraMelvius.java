@@ -224,19 +224,19 @@ public class EntityPrehistoricFloraMelvius extends EntityPrehistoricFloraAgeable
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {return -0.45;}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.0;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.48;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.525356; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.522476; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.0;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return -0.288; }
 
 	@Nullable
 	@Override
@@ -244,6 +244,17 @@ public class EntityPrehistoricFloraMelvius extends EntityPrehistoricFloraAgeable
 		return ModTriggers.CLICK_MELVIUS;
 	}
 
-
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderMelvius.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelMelvius;
+    }
+    public static float getScaler(String variant) {
+        return 0.64F;
+    }
 }
 

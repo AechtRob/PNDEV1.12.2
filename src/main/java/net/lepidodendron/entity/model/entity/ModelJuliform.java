@@ -1344,4 +1344,14 @@ public class ModelJuliform extends ModelBasePalaeopedia {
         this.setRotateAngle(body11, body11.rotateAngleX + (float) Math.toRadians(xx), body11.rotateAngleY + (float) Math.toRadians(yy), body11.rotateAngleZ + (float) Math.toRadians(zz));
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.millipede.offsetX = -0.0F;
+        this.millipede.offsetY = 0.1808754F;
+        this.millipede.offsetZ = 0.0095303F;
+        this.millipede.render(0.01F);
+        this.millipede.offsetX = this.millipede.offsetY = this.millipede.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

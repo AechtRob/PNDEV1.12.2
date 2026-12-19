@@ -375,27 +375,13 @@ public class EntityPrehistoricFloraColossosuchus extends EntityPrehistoricFloraS
 	}
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
-	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 1.2;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
-	}
-	public static double upperfrontlineoffset(@Nullable String variant) {
-		return -0.055;
-	}
-	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.8;
-	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.678;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return 3.5;
-	}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.91; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.966064; }
+	public static double upperfrontlineoffset(@Nullable String variant) { return -0.0; }
+	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return -1.477209; }
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
@@ -413,4 +399,16 @@ public class EntityPrehistoricFloraColossosuchus extends EntityPrehistoricFloraS
 		return 0.0;
 	}
 
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderColossosuchus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelColossosuchus;
+    }
+    public static float getScaler(String variant) {
+        return 1.0F;
+    }
 }

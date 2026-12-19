@@ -535,7 +535,13 @@ public class ModelFulmenocursor extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.3155556F;
+        this.body.offsetZ = 0.0025543F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

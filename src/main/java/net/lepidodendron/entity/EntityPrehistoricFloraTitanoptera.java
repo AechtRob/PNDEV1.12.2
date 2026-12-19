@@ -478,18 +478,12 @@ public class EntityPrehistoricFloraTitanoptera extends EntityPrehistoricFloraArc
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.0F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.6;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.190753; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
 	}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.6F;
-	}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return -0.0;
 	}

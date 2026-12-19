@@ -267,7 +267,13 @@ public class ModelSchoenesmahl extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.3544014F;
+        this.base.offsetZ = -0.2503614F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

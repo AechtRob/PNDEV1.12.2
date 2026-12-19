@@ -388,11 +388,24 @@ public class ModelSiamamia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = -0.1333474F;
+        this.body.offsetY = -0.2009217F;
+        this.body.offsetZ = -0.0258903F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0861943F;
+        this.body.offsetZ = -0.068F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

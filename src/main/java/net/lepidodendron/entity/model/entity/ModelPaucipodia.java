@@ -379,4 +379,14 @@ public class ModelPaucipodia extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(15);
         animator.resetKeyframe(60);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body4.offsetX = -0.0F;
+        this.body4.offsetY = 0.2680913F;
+        this.body4.offsetZ = -0.0253975F;
+        this.body4.render(0.01F);
+        this.body4.offsetX = this.body4.offsetY = this.body4.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

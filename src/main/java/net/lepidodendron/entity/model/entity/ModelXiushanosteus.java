@@ -228,18 +228,27 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetZ = -0.34F;
-        this.root.offsetY = -0.18F;
-        this.root.offsetX = -0.0F;
+        this.root.offsetX = -0.0037536F;
+        this.root.offsetY = -0.2275535F;
+        this.root.offsetZ = -0.0595064F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(root, -0.1F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(body, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
+        this.setRotateAngle(root, -0.1F, 0.0F, 0.0F);
+        this.root.offsetX = 0.0059601F;
+        this.root.offsetY = 0.0348157F;
+        this.root.offsetZ = 0.0287559F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

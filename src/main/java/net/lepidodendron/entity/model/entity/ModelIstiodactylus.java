@@ -563,11 +563,30 @@ public class ModelIstiodactylus extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.112224F;
+        this.main.offsetZ = 0.0209402F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = 0.0821492F;
+        this.main.offsetY = -0.1165206F;
+        this.main.offsetZ = -0.160005F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0819283F;
+        this.main.offsetZ = -0.0068984F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -697,4 +697,14 @@ public class ModelKimberella extends ModelBasePalaeopedia {
         this.proboscis3.rotationPointY = this.proboscis3.rotationPointY - (float)(yy);
         this.proboscis3.rotationPointZ = this.proboscis3.rotationPointZ + (float)(zz);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0155919F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

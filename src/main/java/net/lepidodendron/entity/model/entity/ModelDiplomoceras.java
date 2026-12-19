@@ -329,19 +329,23 @@ public class ModelDiplomoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = -0.15F;
-        this.base.offsetZ = -0.4F;
+        this.base.offsetX = -0.1483412F;
+        this.base.offsetY = -0.1959347F;
+        this.base.offsetZ = 0.1049151F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.03F;
-        this.base.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1575818F;
+        this.base.offsetZ = 0.099995F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

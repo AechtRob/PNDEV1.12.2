@@ -127,4 +127,32 @@ public class ModelEoandromeda extends ModelBasePalaeopedia {
             this.main.offsetY = 0.0F;
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(bone, 0.5F, 0.0F, 0.0F);
+        this.setRotateAngle(bone2, 0.0F, 0.0F, -0.5F);
+        this.setRotateAngle(bone3, -0.5F, 0.0F, 0.0F);
+        this.setRotateAngle(bone4, 0.0F, 0.0F, 0.5F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0939627F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(bone, 0.5F, 0.0F, 0.0F);
+        this.setRotateAngle(bone2, 0.0F, 0.0F, -0.5F);
+        this.setRotateAngle(bone3, -0.5F, 0.0F, 0.0F);
+        this.setRotateAngle(bone4, 0.0F, 0.0F, 0.5F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.3939627F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

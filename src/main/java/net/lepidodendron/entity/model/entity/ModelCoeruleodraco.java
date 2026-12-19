@@ -350,11 +350,12 @@ public class ModelCoeruleodraco extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
         resetToDefaultPose();
-    }
-    public void renderStaticWall(float f) {
-
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = 0.1962723F;
+        this.Root.offsetZ = -0.1208543F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

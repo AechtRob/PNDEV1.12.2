@@ -313,12 +313,16 @@ public class ModelRhadinosteus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(Hips, 0.0F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(Body, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(Head, -0.3F, 0.3F, 0.0F);
         this.setRotateAngle(Lowerjaw, 0.0F, 0.0F, 0.0F);
-        this.Hips.offsetY = 0.352F;
-        this.Hips.render(0.01f);
+        this.setRotateAngle(Hips, 0.0F, 0.0F, 0.0F);
+        this.Hips.offsetX = -0.0032184F;
+        this.Hips.offsetY = 0.3504386F;
+        this.Hips.offsetZ = 0.0090252F;
+        this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -261,4 +261,24 @@ public class ModelAscoceras extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.shell.offsetX = 0.0F;
+        this.shell.offsetY = 0.0797674F;
+        this.shell.offsetZ = 0.0215582F;
+        this.shell.render(0.01F);
+        this.shell.offsetX = this.shell.offsetY = this.shell.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.shell.rotateAngleY = 1.5707963F;
+        this.shell.offsetX = 0.0014002F;
+        this.shell.offsetY = -0.2146802F;
+        this.shell.offsetZ = -0.0375697F;
+        this.shell.render(0.01F);
+        this.shell.offsetX = this.shell.offsetY = this.shell.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

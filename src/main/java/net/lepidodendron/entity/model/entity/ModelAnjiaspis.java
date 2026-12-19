@@ -197,8 +197,21 @@ public class ModelAnjiaspis extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.head.rotateAngleX = 1.5707963F;
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = -0.2007517F;
+        this.head.offsetZ = -0.0116791F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.0149876F;
+        this.head.offsetZ = 0.005F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

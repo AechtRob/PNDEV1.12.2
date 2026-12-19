@@ -175,7 +175,7 @@ public class EntityPrehistoricFloraScorpion_Opsieobuthus extends EntityPrehistor
 	}
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {
-		return RenderDisplays.modelScorpion;
+		return RenderDisplays.modelScorpion_Opsieobuthus;
 	}
 
 

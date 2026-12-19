@@ -98,4 +98,24 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bb_main.offsetX = 0.0F;
+        this.bb_main.offsetY = -0.055F;
+        this.bb_main.offsetZ = 0.0F;
+        this.bb_main.render(0.01F);
+        this.bb_main.offsetX = this.bb_main.offsetY = this.bb_main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.bb_main.offsetX = 0.0F;
+        this.bb_main.offsetY = -0.265F;
+        this.bb_main.offsetZ = 0.0F;
+        this.bb_main.render(0.01F);
+        this.bb_main.offsetX = this.bb_main.offsetY = this.bb_main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -360,29 +360,46 @@ public class ModelOrthacanthus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = -0.1F;
-        this.base.offsetZ = 0.075F;
+        resetToDefaultPose();
         this.jaw.rotateAngleX = (float) Math.toRadians(25);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0730933F;
+        this.body.offsetZ = -0.4943503F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = 0.05F;
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.4F, 6.F, -0.2F);
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.base.offsetX = 0.0076673F;
+        this.base.offsetY = -0.212652F;
+        this.base.offsetZ = 0.0875863F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = 0.05F;
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.4F, 6.F, -0.2F);
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, -0.5F, 0.0F);
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.base.offsetX = 0.0076673F;
+        this.base.offsetY = -0.0627647F;
+        this.base.offsetZ = 0.0875863F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

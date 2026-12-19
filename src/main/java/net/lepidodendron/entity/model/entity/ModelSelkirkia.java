@@ -225,4 +225,14 @@ public class ModelSelkirkia extends ModelBasePalaeopedia {
         this.bob(tail, -speed, bobber, false, f2, 0.2F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.tail.offsetX = 0.02674F;
+        this.tail.offsetY = 0.0063972F;
+        this.tail.offsetZ = 3e-05F;
+        this.tail.render(0.01F);
+        this.tail.offsetX = this.tail.offsetY = this.tail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

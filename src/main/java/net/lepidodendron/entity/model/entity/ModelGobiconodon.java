@@ -390,8 +390,18 @@ public class ModelGobiconodon extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = 0.2825F;
+        resetToDefaultPose();
+        this.setRotateAngle(neck, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(head, -0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftarm1, 1.2F, 0.0F, 0.0F);
+        this.setRotateAngle(leftarm2, -1.2F, 0.0F, 0.0F);
+        this.setRotateAngle(lefthand, 0.2F, 0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.2749188F;
+        this.root.offsetZ = -0.0077844F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

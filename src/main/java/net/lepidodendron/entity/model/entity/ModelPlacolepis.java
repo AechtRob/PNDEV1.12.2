@@ -345,23 +345,25 @@ public class ModelPlacolepis extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleX = (float) Math.toRadians(90);
         this.main.rotateAngleZ = (float) Math.toRadians(90);
-        this.main.offsetX = -0.1F;
-        this.main.offsetY = -0.23F;
-        this.main.offsetZ = 0.0F;
+        this.main.offsetX = -0.0676325F;
+        this.main.offsetY = -0.24F;
+        this.main.offsetZ = -0.0013095F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
-        this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetX = -0.05F;
-        this.main.offsetY = -0.08F;
-        this.main.offsetZ = 0.0F;
-        this.main.render(0.01F);
         resetToDefaultPose();
-
+        this.main.rotateAngleY = (float) Math.toRadians(90);
+        this.main.offsetX = -0.0676325F;
+        this.main.offsetY = -0.0094048F;
+        this.main.offsetZ = 0.01F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

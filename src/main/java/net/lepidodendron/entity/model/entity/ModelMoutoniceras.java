@@ -474,19 +474,23 @@ public class ModelMoutoniceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Root.rotateAngleY = (float) Math.toRadians(90);
-        this.Root.offsetY = -0.2F;
-        this.Root.offsetX = -0.15F;
-        this.Root.offsetZ = -0.4F;
+        this.Root.offsetX = -0.0931569F;
+        this.Root.offsetY = -0.0279026F;
+        this.Root.offsetZ = -0.0444713F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.Root.offsetZ = -0.1F;
-        this.Root.offsetY = -0.03F;
-        this.Root.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = -0.1082711F;
+        this.Root.offsetZ = -0.0872365F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

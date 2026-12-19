@@ -708,8 +708,20 @@ public class ModelDeinonychus extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck1.offsetX = 0.0F;
+        this.neck1.offsetY = 0.0270765F;
+        this.neck1.offsetZ = 0.0228645F;
+        this.neck1.render(0.01F);
+        this.neck1.offsetX = this.neck1.offsetY = this.neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Deinonychus.offsetX = -0.0F;
+        this.Deinonychus.offsetY = -0.0959572F;
+        this.Deinonychus.offsetZ = -0.144241F;
+        this.Deinonychus.render(0.01F);
+        this.Deinonychus.offsetX = this.Deinonychus.offsetY = this.Deinonychus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

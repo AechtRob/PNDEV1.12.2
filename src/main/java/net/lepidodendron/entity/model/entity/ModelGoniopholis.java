@@ -564,15 +564,23 @@ public class ModelGoniopholis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleX = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.1157665F;
+        this.root.offsetZ = -0.2494963F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1138125F;
+        this.root.offsetZ = -0.1157665F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

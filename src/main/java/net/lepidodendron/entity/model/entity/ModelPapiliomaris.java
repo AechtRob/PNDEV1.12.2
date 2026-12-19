@@ -242,4 +242,25 @@ public class ModelPapiliomaris extends ModelBasePalaeopedia {
         this.swing(antennaright, 0.36F, 0.21F, false, 0, 0.11F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = 0.1129874F;
+        this.body.offsetZ = -0.0390907F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.2404591F;
+        this.body.offsetZ = -0.030346F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

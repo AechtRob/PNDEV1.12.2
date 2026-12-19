@@ -210,4 +210,24 @@ public class ModelMonograptus extends ModelBasePalaeopedia {
             this.Floatingpiece.setScaleZ(1.2F);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Floatingpiece.offsetX = -0.0F;
+        this.Floatingpiece.offsetY = 0.0749482F;
+        this.Floatingpiece.offsetZ = -0.0F;
+        this.Floatingpiece.render(0.01F);
+        this.Floatingpiece.offsetX = this.Floatingpiece.offsetY = this.Floatingpiece.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.Floatingpiece.offsetX = -0.0F;
+        this.Floatingpiece.offsetY = -0.2976923F;
+        this.Floatingpiece.offsetZ = -0.0F;
+        this.Floatingpiece.render(0.01F);
+        this.Floatingpiece.offsetX = this.Floatingpiece.offsetY = this.Floatingpiece.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

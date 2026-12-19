@@ -211,4 +211,14 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = 0.0001186F;
+        this.Body.offsetY = 0.1410373F;
+        this.Body.offsetZ = 0.019354F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

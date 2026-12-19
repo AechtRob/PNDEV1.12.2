@@ -247,4 +247,14 @@ public class ModelOpolanka extends ModelBasePalaeopedia {
         this.swing(antennaR3, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = 0.0573889F;
+        this.carapace.offsetZ = 0.0091717F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

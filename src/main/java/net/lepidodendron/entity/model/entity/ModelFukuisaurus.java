@@ -709,10 +709,6 @@ public class ModelFukuisaurus extends ModelBasePalaeopedia {
         this.chest.render(0.01F);
         resetToDefaultPose();
     }
-    public void renderStaticSuspended(float f) {
-        resetToDefaultPose();
-    }
-
     public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {
         modelRenderer.rotateAngleX = x;
         modelRenderer.rotateAngleY = y;

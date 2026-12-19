@@ -475,18 +475,23 @@ public class ModelRechnisaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(neck, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);
-        this.neck.offsetZ = -0.05F;
-        this.neck.offsetY = -0.04F;
         this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0281647F;
+        this.neck.offsetZ = 0.0679226F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.neck.offsetZ = 0.02F;
-        this.hips.offsetY = 0.13F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.0869268F;
+        this.hips.offsetZ = 0.0126648F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

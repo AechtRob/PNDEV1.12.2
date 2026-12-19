@@ -215,6 +215,18 @@ public class ModelParacestracion extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(body, 0.05F, -0.1F, 0.0F);
+        this.setRotateAngle(body2, 0.05F, -0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.1F, -0.3F, 0.0F);
+        this.setRotateAngle(body4, 0.1F, 0.4F, 0.0F);
+        this.setRotateAngle(body5, 0.1F, 0.5F, 0.0F);
+        this.main.rotateAngleX = 1.5707963F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0894356F;
+        this.main.offsetZ = 0.0359948F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         this.setRotateAngle(main, 0.2F, 0.3F, -0.1F);

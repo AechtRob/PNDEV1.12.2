@@ -318,17 +318,22 @@ public class ModelBrannerion extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetZ = -0.34F;
-        this.root.offsetY = -0.18F;
-        this.root.offsetX = -0.0F;
+        this.root.offsetX = -0.0124068F;
+        this.root.offsetY = -0.1424799F;
+        this.root.offsetZ = -0.0374435F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.14F;
-        this.root.offsetZ = 0.015F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0001F;
+        this.root.offsetY = 0.002467F;
+        this.root.offsetZ = 0.028F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

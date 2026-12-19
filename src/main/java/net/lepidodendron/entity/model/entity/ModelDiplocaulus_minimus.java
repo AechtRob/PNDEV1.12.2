@@ -275,10 +275,13 @@ public class ModelDiplocaulus_minimus extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.001994F;
+        this.main.offsetY = 0.1337203F;
+        this.main.offsetZ = -0.1083554F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

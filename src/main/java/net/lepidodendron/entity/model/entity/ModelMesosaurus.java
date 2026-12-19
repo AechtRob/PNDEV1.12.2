@@ -456,4 +456,63 @@ public class ModelMesosaurus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(5);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.mandible.rotateAngleX = (float) Math.toRadians(10);
+        this.neck.rotateAngleY = (float) Math.toRadians(18);
+        this.neckbase.rotateAngleY = (float) Math.toRadians(15);
+        this.head.rotateAngleY = (float) Math.toRadians(10);
+        this.tail1.rotateAngleY = (float) Math.toRadians(10);
+        this.tail2.rotateAngleY = (float) Math.toRadians(20);
+        this.tail3.rotateAngleY = (float) Math.toRadians(15);
+        this.setRotateAngle(leftarm1, 1.2F, -0.6F, 0.0F);
+        this.setRotateAngle(leftarm2, 0.0F, 0.0F, 0.6F);
+        this.setRotateAngle(leftfrontfin, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(rightarm1, 1.2F, 0.6F, 0.0F);
+        this.setRotateAngle(rightarm2, 0.0F, 0.0F, -0.6F);
+        this.setRotateAngle(rightfrontfin, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(leftleg1, 1.2F, -0.6F, 0.0F);
+        this.setRotateAngle(leftleg2, 0.0F, 0.0F, 0.6F);
+        this.setRotateAngle(leftrearfin, 0.0F, 0.0F, 0.4F);
+        this.setRotateAngle(rightleg1, 1.2F, 0.6F, 0.0F);
+        this.setRotateAngle(rightleg2, 0.0F, 0.0F, -0.6F);
+        this.setRotateAngle(rightrearfin, 0.0F, 0.0F, -0.4F);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.4031915F;
+        this.body.offsetZ = -0.0F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.mandible.rotateAngleX = (float) Math.toRadians(10);
+        this.neck.rotateAngleY = (float) Math.toRadians(18);
+        this.neckbase.rotateAngleY = (float) Math.toRadians(15);
+        this.head.rotateAngleY = (float) Math.toRadians(10);
+        this.tail1.rotateAngleY = (float) Math.toRadians(10);
+        this.tail2.rotateAngleY = (float) Math.toRadians(20);
+        this.tail3.rotateAngleY = (float) Math.toRadians(15);
+        this.setRotateAngle(leftarm1, 1.2F, -0.6F, 0.0F);
+        this.setRotateAngle(leftarm2, 0.0F, 0.0F, 0.6F);
+        this.setRotateAngle(leftfrontfin, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(rightarm1, 1.2F, 0.6F, 0.0F);
+        this.setRotateAngle(rightarm2, 0.0F, 0.0F, -0.6F);
+        this.setRotateAngle(rightfrontfin, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(leftleg1, 1.2F, -0.6F, 0.0F);
+        this.setRotateAngle(leftleg2, 0.0F, 0.0F, 0.6F);
+        this.setRotateAngle(leftrearfin, 0.0F, 0.0F, 0.4F);
+        this.setRotateAngle(rightleg1, 1.2F, 0.6F, 0.0F);
+        this.setRotateAngle(rightleg2, 0.0F, 0.0F, -0.6F);
+        this.setRotateAngle(rightrearfin, 0.0F, 0.0F, -0.4F);
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0890966F;
+        this.body.offsetY = 0.1944926F;
+        this.body.offsetZ = -0.1110454F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

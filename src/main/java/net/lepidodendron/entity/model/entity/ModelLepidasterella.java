@@ -1319,4 +1319,78 @@ public class ModelLepidasterella extends ModelBasePalaeopedia {
         this.chainSwing(Arm32, speed * modifier, 0.4F * modifier, -4, f2, 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(arma, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma7, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma8, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma9, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma10, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma11, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma12, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma13, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma14, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma15, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma16, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma17, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma18, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma19, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma20, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma21, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma22, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma23, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma24, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma25, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma26, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma27, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma28, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma29, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma30, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma31, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma32, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb7, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb8, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb9, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb10, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb11, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb12, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb13, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb14, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb15, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb16, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb17, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb18, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb19, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb20, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb21, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb22, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb23, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb24, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb25, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb26, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb27, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb28, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb29, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb30, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb31, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb32, 0.0F, 0.2F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.3552381F;
+        this.root.offsetZ = 0.0F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

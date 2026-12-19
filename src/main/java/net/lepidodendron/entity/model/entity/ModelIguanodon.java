@@ -854,9 +854,21 @@ public class ModelIguanodon extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck2.offsetX = 0.0F;
+        this.neck2.offsetY = 0.0431064F;
+        this.neck2.offsetZ = 0.034169F;
+        this.neck2.render(0.01F);
+        this.neck2.offsetX = this.neck2.offsetY = this.neck2.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1559509F;
+        this.hips.offsetZ = -0.1246615F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

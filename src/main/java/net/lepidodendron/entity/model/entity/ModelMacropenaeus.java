@@ -336,15 +336,18 @@ public class ModelMacropenaeus extends ModelBasePalaeopedia {
         this.base.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(base, 0.1F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(body, -0.05F, 0.0F, 0.0F);
         this.setRotateAngle(body2, -0.05F, 0.0F, 0.0F);
         this.setRotateAngle(body3, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body4, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body5, -0.1F, 0.0F, 0.0F);
-        this.base.offsetZ = -0.0F;
-        this.base.offsetY = -0.0F;
+        this.setRotateAngle(base, 0.1F, 0.0F, 0.0F);
+        this.base.offsetX = 0.0F;
+        this.base.offsetY = 0.0009624F;
+        this.base.offsetZ = -0.0146169F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

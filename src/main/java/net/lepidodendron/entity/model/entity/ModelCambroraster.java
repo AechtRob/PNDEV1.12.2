@@ -283,4 +283,25 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bodybase.offsetX = -0.0001F;
+        this.bodybase.offsetY = -0.1678746F;
+        this.bodybase.offsetZ = 0.025F;
+        this.bodybase.render(0.01F);
+        this.bodybase.offsetX = this.bodybase.offsetY = this.bodybase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.bodybase.rotateAngleY = 1.5707963F;
+        this.bodybase.offsetX = -0.0028606F;
+        this.bodybase.offsetY = -0.2274544F;
+        this.bodybase.offsetZ = -0.0521842F;
+        this.bodybase.render(0.01F);
+        this.bodybase.offsetX = this.bodybase.offsetY = this.bodybase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

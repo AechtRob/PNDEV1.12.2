@@ -838,11 +838,22 @@ public class ModelFukuipteryx extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.fukuipteryx.rotateAngleY = 1.5707963F;
+        this.fukuipteryx.offsetX = -0.0149853F;
+        this.fukuipteryx.offsetY = -0.1168264F;
+        this.fukuipteryx.offsetZ = -0.0728906F;
+        this.fukuipteryx.render(0.01F);
+        this.fukuipteryx.offsetX = this.fukuipteryx.offsetY = this.fukuipteryx.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.fukuipteryx.offsetX = -0.0F;
+        this.fukuipteryx.offsetY = 0.3122377F;
+        this.fukuipteryx.offsetZ = -0.0322853F;
+        this.fukuipteryx.render(0.01F);
+        this.fukuipteryx.offsetX = this.fukuipteryx.offsetY = this.fukuipteryx.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

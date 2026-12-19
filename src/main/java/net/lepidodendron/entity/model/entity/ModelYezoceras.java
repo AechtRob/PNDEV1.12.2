@@ -1067,19 +1067,23 @@ public class ModelYezoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Shell.rotateAngleY = (float) Math.toRadians(90);
-        this.Shell.offsetY = -0.2F;
-        this.Shell.offsetX = -0.15F;
-        this.Shell.offsetZ = -0.4F;
+        this.Shell.offsetX = -0.0273528F;
+        this.Shell.offsetY = -0.1418352F;
+        this.Shell.offsetZ = -0.0316667F;
         this.Shell.render(0.01F);
+        this.Shell.offsetX = this.Shell.offsetY = this.Shell.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.Shell.offsetZ = -0.1F;
-        this.Shell.offsetY = -0.03F;
-        this.Shell.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.Shell.offsetX = -0.03F;
+        this.Shell.offsetY = 0.0246707F;
+        this.Shell.offsetZ = 0.0215599F;
         this.Shell.render(0.01F);
+        this.Shell.offsetX = this.Shell.offsetY = this.Shell.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

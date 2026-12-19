@@ -509,21 +509,33 @@ public class ModelHarpactognathus extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.root.rotateAngleY = 1.5707963F;
+        this.root.offsetX = -0.021008F;
+        this.root.offsetY = -0.1182457F;
+        this.root.offsetZ = -0.1493281F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.root.offsetY = 0.03F;
+        resetToDefaultPose();
+        this.root.offsetX = 0.0004721F;
+        this.root.offsetY = 0.0015447F;
+        this.root.offsetZ = -0.026008F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticSuspended(float f) {
-        this.root.offsetY = -0.0F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1619161F;
+        this.root.offsetZ = 0.0295519F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

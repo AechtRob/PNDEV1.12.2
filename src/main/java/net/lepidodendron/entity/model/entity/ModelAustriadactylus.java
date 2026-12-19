@@ -617,4 +617,104 @@ public class ModelAustriadactylus extends ModelBasePalaeopedia {
         animator.resetKeyframe(10);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(footL, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(wing2R, 0.0F, 0.0F, 1.6845917940249266F);
+        this.setRotateAngle(handR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.22759093446006054F, 0.0F, 0.0F);
+        this.setRotateAngle(underhead1, -0.045553093477052F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1L, 0.0F, 0.0F, -0.091106186954104F);
+        this.setRotateAngle(gums1, -0.4553564018453205F, 0.0F, 0.0F);
+        this.setRotateAngle(underneck1, 0.091106186954104F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3R, -1.4570008595648662F, 0.0F, -0.18203784098300857F);
+        this.setRotateAngle(wing2L, 0.0F, 0.0F, -1.6845917940249266F);
+        this.setRotateAngle(upperlegL, 0.8651597102135892F, 0.0F, -1.6390387005478748F);
+        this.setRotateAngle(wing4R, 0.091106186954104F, 0.136659280431156F, 0.0F);
+        this.setRotateAngle(wing4L, 0.091106186954104F, -0.136659280431156F, 0.0F);
+        this.setRotateAngle(neck1, 0.18203784098300857F, 0.0F, -0.0F);
+        this.setRotateAngle(lowerlegR, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(neck2, -0.31869712141416456F, 0.0F, 0.0F);
+        this.setRotateAngle(upperlegR, 0.8651597102135892F, 0.0F, 1.6390387005478748F);
+        this.setRotateAngle(handL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1R, 0.0F, 0.0F, 0.091106186954104F);
+        this.setRotateAngle(footR, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(lowerlegL, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3L, -1.4570008595648662F, 0.0F, 0.18203784098300857F);
+        this.chest.offsetX = -0.0002035F;
+        this.chest.offsetY = 0.266092F;
+        this.chest.offsetZ = -0.0917168F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(footL, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(wing2R, 0.0F, 0.0F, 1.6845917940249266F);
+        this.setRotateAngle(handR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.22759093446006054F, 0.0F, 0.0F);
+        this.setRotateAngle(underhead1, -0.045553093477052F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1L, 0.0F, 0.0F, -0.091106186954104F);
+        this.setRotateAngle(gums1, -0.4553564018453205F, 0.0F, 0.0F);
+        this.setRotateAngle(underneck1, 0.091106186954104F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3R, -1.4570008595648662F, 0.0F, -0.18203784098300857F);
+        this.setRotateAngle(wing2L, 0.0F, 0.0F, -1.6845917940249266F);
+        this.setRotateAngle(upperlegL, 0.8651597102135892F, 0.0F, -1.6390387005478748F);
+        this.setRotateAngle(wing4R, 0.091106186954104F, 0.136659280431156F, 0.0F);
+        this.setRotateAngle(wing4L, 0.091106186954104F, -0.136659280431156F, 0.0F);
+        this.setRotateAngle(neck1, 0.18203784098300857F, 0.0F, -0.0F);
+        this.setRotateAngle(lowerlegR, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(neck2, -0.31869712141416456F, 0.0F, 0.0F);
+        this.setRotateAngle(upperlegR, 0.8651597102135892F, 0.0F, 1.6390387005478748F);
+        this.setRotateAngle(handL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1R, 0.0F, 0.0F, 0.091106186954104F);
+        this.setRotateAngle(footR, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(lowerlegL, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3L, -1.4570008595648662F, 0.0F, 0.18203784098300857F);
+        this.chest.rotateAngleY = 1.5707963F;
+        this.chest.offsetX = -0.1377168F;
+        this.chest.offsetY = -0.0880112F;
+        this.chest.offsetZ = -0.4549011F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(footL, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(wing2R, 0.0F, 0.0F, 1.6845917940249266F);
+        this.setRotateAngle(handR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.22759093446006054F, 0.0F, 0.0F);
+        this.setRotateAngle(underhead1, -0.045553093477052F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1L, 0.0F, 0.0F, -0.091106186954104F);
+        this.setRotateAngle(gums1, -0.4553564018453205F, 0.0F, 0.0F);
+        this.setRotateAngle(underneck1, 0.091106186954104F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3R, -1.4570008595648662F, 0.0F, -0.18203784098300857F);
+        this.setRotateAngle(wing2L, 0.0F, 0.0F, -1.6845917940249266F);
+        this.setRotateAngle(upperlegL, 0.8651597102135892F, 0.0F, -1.6390387005478748F);
+        this.setRotateAngle(wing4R, 0.091106186954104F, 0.136659280431156F, 0.0F);
+        this.setRotateAngle(wing4L, 0.091106186954104F, -0.136659280431156F, 0.0F);
+        this.setRotateAngle(neck1, 0.18203784098300857F, 0.0F, -0.0F);
+        this.setRotateAngle(lowerlegR, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(neck2, -0.31869712141416456F, 0.0F, 0.0F);
+        this.setRotateAngle(upperlegR, 0.8651597102135892F, 0.0F, 1.6390387005478748F);
+        this.setRotateAngle(handL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(wing1R, 0.0F, 0.0F, 0.091106186954104F);
+        this.setRotateAngle(footR, 1.0016444577195458F, 0.0F, 0.0F);
+        this.setRotateAngle(lowerlegL, 0.7285004297824331F, 0.0F, 0.0F);
+        this.setRotateAngle(wing3L, -1.4570008595648662F, 0.0F, 0.18203784098300857F);
+        this.chest.offsetX = 0.0F;
+        this.chest.offsetY = -0.3224563F;
+        this.chest.offsetZ = 0.0411609F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

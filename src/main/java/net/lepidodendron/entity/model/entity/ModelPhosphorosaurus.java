@@ -391,15 +391,21 @@ public class ModelPhosphorosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
-        this.main.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.2509335F;
+        this.main.offsetZ = -0.0523466F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.main.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.139076F;
+        this.main.offsetZ = -0.0523466F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

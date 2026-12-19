@@ -377,17 +377,22 @@ public class ModelRhachiosteus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetX = -0.12F;
-        this.main.offsetY = -0.19F;
+        this.main.offsetX = -0.0468958F;
+        this.main.offsetY = -0.2074248F;
+        this.main.offsetZ = -0.0561067F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetX = -0.06F;
-        this.main.offsetZ = 0.03F;
-        this.main.offsetY = -0.5F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0523147F;
+        this.main.offsetZ = 0.01575F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

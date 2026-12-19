@@ -252,20 +252,31 @@ public class EntityPrehistoricFloraAttenborosaurus extends EntityPrehistoricFlor
 	}
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
-	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {return 1.55;}
-	public static double upperbackverticallinedepth(@Nullable String variant) {return 1.5;}
-	public static double upperfrontlineoffset(@Nullable String variant) {return -0.4;}
-	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return -1.2;}
-	public static double upperbacklineoffset(@Nullable String variant) {return 0.25;}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.5;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 2.3;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.3;}
-	public static double lowerfrontlineoffset(@Nullable String variant) {return -0.08;}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.7;}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.82; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.731618; }
+	public static double upperfrontlineoffset(@Nullable String variant) { return -0.0; }
+	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.843012; }
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.82; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.908382; }
+	public static double lowerfrontlineoffset(@Nullable String variant) { return -0.0; }
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.7;}
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return 0.843012; }
+
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderAttenborosaurus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelAttenborosaurus;
+    }
+    public static float getScaler(String variant) {
+        return 1.0F;
+    }
 }
 

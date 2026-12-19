@@ -350,11 +350,22 @@ public class ModelMecistotrachelos extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.Mecistotrachelos.rotateAngleX = 1.5707963F;
+        this.Mecistotrachelos.offsetX = -0.0F;
+        this.Mecistotrachelos.offsetY = -0.2173942F;
+        this.Mecistotrachelos.offsetZ = -0.0227641F;
         this.Mecistotrachelos.render(0.01F);
+        this.Mecistotrachelos.offsetX = this.Mecistotrachelos.offsetY = this.Mecistotrachelos.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Mecistotrachelos.offsetX = -0.0F;
+        this.Mecistotrachelos.offsetY = 0.3136803F;
+        this.Mecistotrachelos.offsetZ = -0.0106058F;
         this.Mecistotrachelos.render(0.01F);
+        this.Mecistotrachelos.offsetX = this.Mecistotrachelos.offsetY = this.Mecistotrachelos.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

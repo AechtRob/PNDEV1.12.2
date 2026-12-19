@@ -722,16 +722,23 @@ public class ModelCratochelone extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleX = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
+        this.body.offsetX = -1e-07F;
+        this.body.offsetY = -0.3499304F;
+        this.body.offsetZ = -0.1813911F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.body.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.body.offsetX = -1e-07F;
+        this.body.offsetY = -0.1656226F;
+        this.body.offsetZ = 0.0290113F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

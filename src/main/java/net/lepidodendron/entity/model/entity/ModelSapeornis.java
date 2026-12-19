@@ -923,11 +923,30 @@ public class ModelSapeornis extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.0832378F;
+        this.hips.offsetZ = -0.0270514F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.hips.rotateAngleY = 1.5707963F;
+        this.hips.offsetX = -0.0175394F;
+        this.hips.offsetY = -0.1310494F;
+        this.hips.offsetZ = -0.0653548F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = 0.0F;
+        this.hips.offsetY = -0.2438873F;
+        this.hips.offsetZ = 0.0015234F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

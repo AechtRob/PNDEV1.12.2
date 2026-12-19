@@ -468,14 +468,23 @@ public class ModelSchizodactylus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(main, 1.0F, 0.0F, 0.0F);
-        this.main.offsetY = -0.25F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1658536F;
+        this.main.offsetZ = -0.0588533F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.3527587F;
+        this.main.offsetZ = -0.0100777F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

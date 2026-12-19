@@ -326,4 +326,24 @@ public class ModelCyrtoceras extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -1e-07F;
+        this.body.offsetY = 0.049005F;
+        this.body.offsetZ = 0.145F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = 0.0512413F;
+        this.body.offsetY = -0.1396672F;
+        this.body.offsetZ = 0.0427039F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

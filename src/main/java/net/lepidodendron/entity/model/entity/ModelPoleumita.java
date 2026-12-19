@@ -149,4 +149,14 @@ public class ModelPoleumita extends ModelBasePalaeopedia {
         this.bone.setScaleX(scaler2 * 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0108185F;
+        this.bone.offsetY = 0.1166954F;
+        this.bone.offsetZ = 0.0139149F;
+        this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -775,11 +775,30 @@ public class ModelEoconfuciusornis extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.tertialsleft.rotateAngleZ = (float)Math.toRadians(-90);
+        this.tertialsleft.rotateAngleX = (float)Math.toRadians(-30);
+        this.tertialsright.rotateAngleZ = (float)Math.toRadians(90);
+        this.tertialsright.rotateAngleX = (float)Math.toRadians(30);
+        this.confuciusornis.rotateAngleY = 1.5707963F;
+        this.confuciusornis.offsetX = -0.1307906F;
+        this.confuciusornis.offsetY = -0.1504863F;
+        this.confuciusornis.offsetZ = -0.0817364F;
+        this.confuciusornis.render(0.01F);
+        this.confuciusornis.offsetX = this.confuciusornis.offsetY = this.confuciusornis.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.tertialsleft.rotateAngleZ = (float)Math.toRadians(-90);
+        this.tertialsleft.rotateAngleX = (float)Math.toRadians(-30);
+        this.tertialsright.rotateAngleZ = (float)Math.toRadians(90);
+        this.tertialsright.rotateAngleX = (float)Math.toRadians(30);
+        this.confuciusornis.offsetX = -0.0084456F;
+        this.confuciusornis.offsetY = 0.4484823F;
+        this.confuciusornis.offsetZ = -0.1480906F;
+        this.confuciusornis.render(0.01F);
+        this.confuciusornis.offsetX = this.confuciusornis.offsetY = this.confuciusornis.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

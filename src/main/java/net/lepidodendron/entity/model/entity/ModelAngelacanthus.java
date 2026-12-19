@@ -287,19 +287,27 @@ public class ModelAngelacanthus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.21F;
-        this.main.offsetX = -0.03F;
-        this.main.render(0.01F);
         resetToDefaultPose();
-    }
-    public void renderStaticFloor(float f) {
         this.tail2.rotateAngleY = (float) Math.toRadians(-32.5);
         this.tail.rotateAngleY = (float) Math.toRadians(12.5);
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetY = -0.4F;
-        this.main.offsetZ = 0.03F;
+        this.main.offsetX = -0.0029815F;
+        this.main.offsetY = -0.1261749F;
+        this.main.offsetZ = -0.0601792F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.tail2.rotateAngleY = (float) Math.toRadians(-32.5);
+        this.tail.rotateAngleY = (float) Math.toRadians(12.5);
+        this.main.rotateAngleY = (float) Math.toRadians(90);
+        this.main.offsetX = 0.0322035F;
+        this.main.offsetY = -0.0232456F;
+        this.main.offsetZ = 0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

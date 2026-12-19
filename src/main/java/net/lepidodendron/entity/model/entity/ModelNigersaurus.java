@@ -437,9 +437,49 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(neckbase, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(neckmiddlebase, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(neckfront, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(head, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(lowerjawbase, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail5, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail6, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail7, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(tail8, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(tail9, -0.3F, 0.1F, 0.0F);
+        this.neckbase.offsetX = 0.0540975F;
+        this.neckbase.offsetY = 0.034113F;
+        this.neckbase.offsetZ = 0.0864592F;
+        this.neckbase.render(0.01F);
+        this.neckbase.offsetX = this.neckbase.offsetY = this.neckbase.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(neckbase, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(neckmiddlebase, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(neckfront, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(head, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(lowerjawbase, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, -0.1F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail5, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail6, -0.1F, 0.1F, 0.0F);
+        this.setRotateAngle(tail7, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(tail8, -0.2F, 0.1F, 0.0F);
+        this.setRotateAngle(tail9, -0.3F, 0.1F, 0.0F);
+        this.root.offsetX = -0.2137206F;
+        this.root.offsetY = -0.1566923F;
+        this.root.offsetZ = -0.1642388F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -303,13 +303,23 @@ public class ModelPlesioblattogryllus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(root, 0.0F, 0.0F, 0.0F);
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.2200692F;
+        this.root.offsetZ = -0.1283994F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = 0.0F;
+        this.root.offsetY = 0.3548445F;
+        this.root.offsetZ = -0.0156307F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

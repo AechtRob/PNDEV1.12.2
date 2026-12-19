@@ -156,19 +156,25 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleX = (float) Math.toRadians(90);
         this.body.rotateAngleZ = (float) Math.toRadians(90);
-        this.body.offsetX = -0.07F;
-        this.body.offsetZ = 0.02F;
-        this.body.offsetY = -0.245F;
+        this.body.offsetX = -0.2042716F;
+        this.body.offsetY = -0.24F;
+        this.body.offsetZ = 0.1303395F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
         public void renderStaticFloor(float f) {
-            this.body.offsetY = -0.14F;
-            this.body.render(0.01F);
-            resetToDefaultPose();
-        }
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0713659F;
+        this.body.offsetZ = 0.037F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:

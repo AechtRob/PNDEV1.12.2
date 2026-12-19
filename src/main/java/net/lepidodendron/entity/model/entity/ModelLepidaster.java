@@ -464,4 +464,40 @@ public class ModelLepidaster extends ModelBasePalaeopedia {
         this.chainSwing(Arm13, speed * modifier, 0.4F * modifier, -4, f2, 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(armb, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb7, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb8, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb9, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb10, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb11, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb12, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(armb13, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma4, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma7, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma8, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma9, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma10, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma11, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma12, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(arma13, 0.0F, 0.2F, 0.0F);
+        this.root.offsetX = 0.0015736F;
+        this.root.offsetY = 0.4213757F;
+        this.root.offsetZ = 0.0001689F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

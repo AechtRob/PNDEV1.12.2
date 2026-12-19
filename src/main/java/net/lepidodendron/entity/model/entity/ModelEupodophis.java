@@ -225,10 +225,27 @@ public class ModelEupodophis extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = 0.32F;
-        this.main.render(0.01F);
         resetToDefaultPose();
-
+        this.setRotateAngle(front, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(back2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(back3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back5, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back6, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(back7, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(back8, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(back9, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(back10, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(back11, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back12, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(back13, 0.0F, -0.2F, 0.0F);
+        this.main.offsetX = 0.0090531F;
+        this.main.offsetY = 0.2808033F;
+        this.main.offsetZ = -0.3003698F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

@@ -288,18 +288,24 @@ public class ModelStichopterus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.14F;
-        this.body.offsetY = -0.19F;
-        this.body.offsetZ = 0.06F;
+        this.body.offsetX = -0.1120189F;
+        this.body.offsetY = 0.0695567F;
+        this.body.offsetZ = -0.0414543F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetY = -0.18F;
-        this.body.render(0.01F);
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.0002681F;
+        this.base.offsetZ = -0.0092839F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

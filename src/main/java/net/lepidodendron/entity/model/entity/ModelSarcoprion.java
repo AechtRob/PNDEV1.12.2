@@ -336,11 +336,11 @@ public class ModelSarcoprion extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(tail4, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail3, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.1309F, 0.0F);
-        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
         this.setRotateAngle(rightpectoral, 0.0F, 0.0F, -0.2618F);
         this.setRotateAngle(leftpectoral, 0.0F, 0.0F, 0.2618F);
         this.setRotateAngle(jaw, 0.1745F, 0.0F, 0.0F);
@@ -371,17 +371,21 @@ public class ModelSarcoprion extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r10, -0.0567F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r1, 0.0F, -0.2618F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);
-        this.root.offsetY = -0.147F;
+        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1925006F;
+        this.root.offsetZ = -0.5836376F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(tail4, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail3, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.1309F, 0.0F);
-        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
         this.setRotateAngle(rightpectoral, 0.0F, 0.0F, -0.2618F);
         this.setRotateAngle(leftpectoral, 0.0F, 0.0F, 0.2618F);
         this.setRotateAngle(jaw, 0.1745F, 0.0F, 0.0F);
@@ -412,16 +416,20 @@ public class ModelSarcoprion extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r10, -0.0567F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r1, 0.0F, -0.2618F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);
-        this.root.offsetY = -0.147F;
+        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.4122747F;
+        this.root.offsetZ = -0.0293873F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(tail4, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail3, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, 0.1745F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.1309F, 0.0F);
-        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
         this.setRotateAngle(rightpectoral, 0.0F, 0.0F, -0.2618F);
         this.setRotateAngle(leftpectoral, 0.0F, 0.0F, 0.2618F);
         this.setRotateAngle(jaw, 0.1745F, 0.0F, 0.0F);
@@ -452,8 +460,12 @@ public class ModelSarcoprion extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r10, -0.0567F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r1, 0.0F, -0.2618F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);
-        this.root.offsetY = -0.147F;
+        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0272735F;
+        this.root.offsetZ = -0.0293873F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

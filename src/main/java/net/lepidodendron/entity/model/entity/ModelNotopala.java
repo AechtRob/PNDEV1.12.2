@@ -83,8 +83,12 @@ public class ModelNotopala extends ModelBasePalaeopedia {
         snail.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.snail.offsetY = -0.5F;
+        resetToDefaultPose();
+        this.snail.offsetX = 0.0046657F;
+        this.snail.offsetY = 0.1760901F;
+        this.snail.offsetZ = -0.005F;
         this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

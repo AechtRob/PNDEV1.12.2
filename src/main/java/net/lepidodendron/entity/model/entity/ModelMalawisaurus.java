@@ -671,11 +671,21 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
         this.Malawisaurus.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.Malawisaurus.render(0.01F);
+        resetToDefaultPose();
+        this.neck3.offsetX = -0.0F;
+        this.neck3.offsetY = 0.0357714F;
+        this.neck3.offsetZ = 0.1178079F;
+        this.neck3.render(0.01F);
+        this.neck3.offsetX = this.neck3.offsetY = this.neck3.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Malawisaurus.offsetX = -0.0F;
+        this.Malawisaurus.offsetY = -0.1588814F;
+        this.Malawisaurus.offsetZ = -0.135789F;
         this.Malawisaurus.render(0.01F);
+        this.Malawisaurus.offsetX = this.Malawisaurus.offsetY = this.Malawisaurus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

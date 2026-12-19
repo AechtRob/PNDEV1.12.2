@@ -217,25 +217,30 @@ public class ModelTriodus extends ModelBasePalaeopedia {
         this.base.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(base, -0.05F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(body, 0.01F, 0.2F, 0.0F);
         this.setRotateAngle(body2, 0.01F, -0.2F, 0.0F);
         this.setRotateAngle(body3, 0.02F, -0.2F, 0.0F);
         this.setRotateAngle(body4, 0.03F, -0.2F, 0.0F);
         this.setRotateAngle(jaw, 0.0F, 0.0F, 0.0F);
-        this.base.offsetX = -0.01F;
-        this.base.offsetY = -0.2F;
+        this.setRotateAngle(base, -0.05F, 0.0F, 0.0F);
+        this.base.offsetX = -0.0049734F;
+        this.base.offsetY = -0.040454F;
+        this.base.offsetZ = 0.0150463F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
-        this.base.rotateAngleY = (float) Math.toRadians(90);
+        resetToDefaultPose();
         this.setRotateAngle(jaw, 0.3F, 0.0F, 0.0F);
-        this.base.offsetX = -0.075F;
-        this.base.offsetZ = -0.12F;
-        this.base.offsetY = -0.2F;
+        this.base.rotateAngleY = (float) Math.toRadians(90);
+        this.base.offsetX = -0.1009218F;
+        this.base.offsetY = -0.1990928F;
+        this.base.offsetZ = 0.0029425F;
         this.base.render(0.01F);
-        this.resetToDefaultPose();
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

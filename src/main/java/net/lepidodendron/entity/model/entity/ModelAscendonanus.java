@@ -377,4 +377,14 @@ public class ModelAscendonanus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.AscendonanusBase.offsetX = -0.0F;
+        this.AscendonanusBase.offsetY = 0.6144673F;
+        this.AscendonanusBase.offsetZ = -0.1376144F;
+        this.AscendonanusBase.render(0.01F);
+        this.AscendonanusBase.offsetX = this.AscendonanusBase.offsetY = this.AscendonanusBase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

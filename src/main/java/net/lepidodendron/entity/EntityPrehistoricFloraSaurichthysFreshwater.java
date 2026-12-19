@@ -200,5 +200,30 @@ public class EntityPrehistoricFloraSaurichthysFreshwater extends EntityPrehistor
 		return LepidodendronMod.SAURICHTHYS_FRESHWATER_LOOT;
 	}
 
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.18798; }
+    public static double upperfrontlineoffset(String variant) { return -0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.18798; }
+    public static double upperbacklineoffset(String variant) { return 0.0; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.192; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.18894; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.18894; }
+    public static double lowerbacklineoffset(String variant) { return 0.0; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.192; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderSaurichthysFreshwater.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelSaurichthysFreshwater;
+    }
+    public static float getScaler(String variant) {
+        return 0.2F;
+    }
 }
 

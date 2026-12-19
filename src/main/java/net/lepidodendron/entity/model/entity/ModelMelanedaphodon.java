@@ -253,13 +253,13 @@ public class ModelMelanedaphodon extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
-
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0127094F;
+        this.main.offsetZ = -0.0357114F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

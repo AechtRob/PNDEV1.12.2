@@ -562,4 +562,14 @@ public class ModelDrotops extends ModelBasePalaeopedia {
         this.flap(RLeg8, 0.5F, 0.5F, false, 7.0F, 0.5F, f2, 0.3F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Drotops.offsetX = -0.0F;
+        this.Drotops.offsetY = 0.0944175F;
+        this.Drotops.offsetZ = 0.0015F;
+        this.Drotops.render(0.01F);
+        this.Drotops.offsetX = this.Drotops.offsetY = this.Drotops.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

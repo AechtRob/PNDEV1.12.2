@@ -347,13 +347,22 @@ public class ModelGoniatites extends ModelBasePalaeopedia {
         this.Root.render(f5);
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = 0.1723619F;
+        this.Root.offsetZ = 0.0875552F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.Root.render(0.01F);
         resetToDefaultPose();
-
+        this.Root.offsetX = 0.0F;
+        this.Root.offsetY = -0.3462414F;
+        this.Root.offsetZ = 0.0500757F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

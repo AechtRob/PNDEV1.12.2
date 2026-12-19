@@ -243,4 +243,26 @@ public class ModelRoachoid extends ModelBasePalaeopedia {
         this.swing(cerciR, 0.12F, 0.4F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(legR3, 0.0F, 0.0F, -0.7854F);
+        this.setRotateAngle(legR2, 0.0F, 0.0F, -0.7854F);
+        this.setRotateAngle(legL3, 0.0F, 0.0F, 0.7854F);
+        this.setRotateAngle(legL2, 0.0F, 0.0F, 0.7854F);
+        this.setRotateAngle(legR1, 0.0F, 0.0F, -0.7854F);
+        this.setRotateAngle(legL1, 0.0F, 0.0F, 0.7854F);
+        this.setRotateAngle(hindwingR, 0.0F, 0.3491F, 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, -0.3491F, 0.0F);
+        this.setRotateAngle(forewingL, 0.0F, 0.3491F, 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, -0.3491F, 0.0F);
+        this.setRotateAngle(antennaL, -0.2618F, -0.2618F, 0.0F);
+        this.setRotateAngle(antennaR, -0.2618F, 0.2618F, 0.0F);
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = 0.2353918F;
+        this.thorax.offsetZ = 0.0347515F;
+        this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

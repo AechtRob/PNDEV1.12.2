@@ -435,17 +435,22 @@ public class ModelErromenosteus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetX = -0.12F;
-        this.main.offsetY = -0.19F;
+        this.main.offsetX = -0.1221805F;
+        this.main.offsetY = -0.1896293F;
+        this.main.offsetZ = -0.0409967F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetX = -0.06F;
-        this.main.offsetZ = 0.03F;
-        this.main.offsetY = -0.5F;
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.106529F;
+        this.main.offsetZ = 0.02F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

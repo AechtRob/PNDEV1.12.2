@@ -375,4 +375,65 @@ public class ModelEretmorhipis extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(5);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(LArm, 0.1195F, -0.1796F, 0.0727F);
+        this.setRotateAngle(LArm2, 0.0F, 0.2618F, 0.0F);
+        this.setRotateAngle(RArm, 0.1071F, 0.2454F, -0.1313F);
+        this.setRotateAngle(RArm2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(Neck, 0.0457F, -0.3051F, -0.0138F);
+        this.setRotateAngle(cube_r1, -0.48F, 0.0F, 0.0F);
+        this.setRotateAngle(Head, -0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, 0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(Jaw, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(Body, -0.0175F, 0.0873F, -0.0015F);
+        this.setRotateAngle(Body2, -0.0177F, 0.1745F, -0.0031F);
+        this.setRotateAngle(LLeg, -0.1353F, -0.4091F, 0.1079F);
+        this.setRotateAngle(LLeg2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(RLeg, -0.0262F, 0.3172F, -0.028F);
+        this.setRotateAngle(RLeg2, 0.0F, 0.2618F, 0.0F);
+        this.setRotateAngle(Tail, 0.0183F, 0.3054F, 0.0055F);
+        this.setRotateAngle(Tail2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, -0.5672F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.6545F, 0.0F);
+        this.Eretmorhipis.offsetX = -0.003924F;
+        this.Eretmorhipis.offsetY = 0.0377731F;
+        this.Eretmorhipis.offsetZ = -0.0148236F;
+        this.Eretmorhipis.render(0.01F);
+        this.Eretmorhipis.offsetX = this.Eretmorhipis.offsetY = this.Eretmorhipis.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(LArm, 0.1195F, -0.1796F, 0.0727F);
+        this.setRotateAngle(LArm2, 0.0F, 0.2618F, 0.0F);
+        this.setRotateAngle(RArm, 0.1071F, 0.2454F, -0.1313F);
+        this.setRotateAngle(RArm2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(Neck, 0.0457F, -0.3051F, -0.0138F);
+        this.setRotateAngle(cube_r1, -0.48F, 0.0F, 0.0F);
+        this.setRotateAngle(Head, -0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, 0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(Jaw, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(Body, -0.0175F, 0.0873F, -0.0015F);
+        this.setRotateAngle(Body2, -0.0177F, 0.1745F, -0.0031F);
+        this.setRotateAngle(LLeg, -0.1353F, -0.4091F, 0.1079F);
+        this.setRotateAngle(LLeg2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(RLeg, -0.0262F, 0.3172F, -0.028F);
+        this.setRotateAngle(RLeg2, 0.0F, 0.2618F, 0.0F);
+        this.setRotateAngle(Tail, 0.0183F, 0.3054F, 0.0055F);
+        this.setRotateAngle(Tail2, 0.0F, -0.2618F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, -0.5672F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.6545F, 0.0F);
+        this.Eretmorhipis.rotateAngleY = 1.5707963F;
+        this.Eretmorhipis.offsetX = -0.1945153F;
+        this.Eretmorhipis.offsetY = -0.2128388F;
+        this.Eretmorhipis.offsetZ = -0.0501619F;
+        this.Eretmorhipis.render(0.01F);
+        this.Eretmorhipis.offsetX = this.Eretmorhipis.offsetY = this.Eretmorhipis.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

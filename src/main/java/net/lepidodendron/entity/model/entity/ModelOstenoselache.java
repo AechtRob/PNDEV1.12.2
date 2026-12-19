@@ -172,8 +172,21 @@ public class ModelOstenoselache extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.main.rotateAngleX = 1.5707963F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2782375F;
+        this.main.offsetZ = -0.0301161F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = 0.1232172F;
+        this.main.offsetZ = 0.005F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

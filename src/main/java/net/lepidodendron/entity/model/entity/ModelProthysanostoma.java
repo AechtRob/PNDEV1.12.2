@@ -291,4 +291,72 @@ public class ModelProthysanostoma extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(tentacle, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle2, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle3, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle4, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle5, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle6, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle7, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle8, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle9, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle10, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle11, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle12, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle13, 0.2F, -0.6F, 0.0F);
+        this.setRotateAngle(tentacle14, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle15, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle16, 0.2F, 0.6F, 0.0F);
+        this.setRotateAngle(tentacle17, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle18, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle19, -0.2F, 0.6F, 0.0F);
+        this.setRotateAngle(tentacle20, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle21, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle22, -0.2F, -0.6F, 0.0F);
+        this.setRotateAngle(tentacle23, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle24, -0.2F, 0.0F, 0.0F);
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.0319932F;
+        this.main.offsetZ = 0.005F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(tentacle, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle2, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle3, -0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle4, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle5, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle6, 0.3F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle7, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle8, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle9, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle10, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle11, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle12, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle13, 0.2F, -0.6F, 0.0F);
+        this.setRotateAngle(tentacle14, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle15, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle16, 0.2F, 0.6F, 0.0F);
+        this.setRotateAngle(tentacle17, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle18, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle19, -0.2F, 0.6F, 0.0F);
+        this.setRotateAngle(tentacle20, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle21, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle22, -0.2F, -0.6F, 0.0F);
+        this.setRotateAngle(tentacle23, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tentacle24, -0.2F, 0.0F, 0.0F);
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.31F;
+        this.main.offsetZ = 0.005F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

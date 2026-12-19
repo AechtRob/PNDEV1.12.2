@@ -386,7 +386,12 @@ public class ModelProterochampsa extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.Base.offsetX = -0.0F;
+        this.Base.offsetY = -0.0622949F;
+        this.Base.offsetZ = -0.0293839F;
+        this.Base.render(0.01F);
+        this.Base.offsetX = this.Base.offsetY = this.Base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

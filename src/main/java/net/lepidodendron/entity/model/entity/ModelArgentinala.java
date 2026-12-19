@@ -168,8 +168,20 @@ public class ModelArgentinala extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1737931F;
+        this.body.offsetZ = -0.052F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.6140405F;
+        this.body.offsetZ = -0.052F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {

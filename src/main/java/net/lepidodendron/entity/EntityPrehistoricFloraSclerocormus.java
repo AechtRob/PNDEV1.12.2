@@ -254,5 +254,30 @@ public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAg
 		return LepidodendronMod.SCLEROCORMUS_LOOT;
 	}
 
+    // Taxidermy display
+    public static double offsetWall(String variant) { return 0.0; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.280606; }
+    public static double upperfrontlineoffset(String variant) { return -0.0; }
+    public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double upperbackverticallinedepth(String variant) { return 0.291543; }
+    public static double upperbacklineoffset(String variant) { return 0.07829; }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.448623; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.297224; }
+    public static double lowerfrontlineoffset(String variant) { return -0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerbackverticallinedepth(String variant) { return 0.286287; }
+    public static double lowerbacklineoffset(String variant) { return 0.07829; }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.448623; }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderSclerocormus.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelSclerocormus;
+    }
+    public static float getScaler(String variant) {
+        return 0.32F;
+    }
 }
 

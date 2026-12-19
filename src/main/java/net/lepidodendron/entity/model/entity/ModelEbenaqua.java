@@ -239,4 +239,29 @@ public class ModelEbenaqua extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.0214646F;
+        this.base.offsetZ = 0.0025F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.base.rotateAngleY = 1.5707963F;
+        this.base.offsetX = -0.0271706F;
+        this.base.offsetY = -0.1511554F;
+        this.base.offsetZ = -0.0589394F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

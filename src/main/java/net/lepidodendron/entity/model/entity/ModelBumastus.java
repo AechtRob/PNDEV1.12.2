@@ -420,4 +420,14 @@ public class ModelBumastus extends ModelBasePalaeopedia {
         this.swing(rightAntennae, 0.4F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -5e-07F;
+        this.main.offsetY = 1.6088679F;
+        this.main.offsetZ = 0.0180836F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

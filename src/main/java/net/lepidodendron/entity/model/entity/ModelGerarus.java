@@ -409,4 +409,14 @@ public class ModelGerarus extends ModelBasePalaeopedia {
         this.swing(rightAntenna, 0.3F, 0.25F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.gerarus.offsetX = -0.0F;
+        this.gerarus.offsetY = 0.1077222F;
+        this.gerarus.offsetZ = 0.0271438F;
+        this.gerarus.render(0.01F);
+        this.gerarus.offsetX = this.gerarus.offsetY = this.gerarus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

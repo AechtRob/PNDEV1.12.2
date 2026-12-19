@@ -197,9 +197,7 @@ public class EntityPrehistoricFloraCometicercus extends EntityPrehistoricFloraFi
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		return -0.04F;
 	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.6;
-	}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.1883; }
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}

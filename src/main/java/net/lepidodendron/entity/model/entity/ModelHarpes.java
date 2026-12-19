@@ -302,4 +302,14 @@ public class ModelHarpes extends ModelBasePalaeopedia {
         this.swing(antennaright, 0.4F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0841869F;
+        this.main.offsetZ = 0.0001647F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

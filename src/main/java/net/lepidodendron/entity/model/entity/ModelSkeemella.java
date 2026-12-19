@@ -136,4 +136,39 @@ public class ModelSkeemella extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail7, 0.0F, -0.2F, 0.0F);
+        this.Root.offsetX = -0.0F;
+        this.Root.offsetY = 0.1601F;
+        this.Root.offsetZ = 0.06F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Tail, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail6, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail7, 0.0F, -0.2F, 0.0F);
+        this.Root.rotateAngleY = 1.5707963F;
+        this.Root.offsetX = -0.1302974F;
+        this.Root.offsetY = -0.22245F;
+        this.Root.offsetZ = 0.0411111F;
+        this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

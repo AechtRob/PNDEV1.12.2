@@ -486,13 +486,21 @@ public class ModelAbyssosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.Hips.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.Hips.offsetX = 0.0F;
+        this.Hips.offsetY = -0.2426049F;
+        this.Hips.offsetZ = -0.0031408F;
         this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.Hips.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.Hips.offsetX = 0.0F;
+        this.Hips.offsetY = -0.0923529F;
+        this.Hips.offsetZ = -0.0031408F;
         this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

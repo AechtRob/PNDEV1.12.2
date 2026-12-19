@@ -121,4 +121,14 @@ public class ModelEuspira extends ModelBasePalaeopedia {
         this.foot.setScaleX(scaler2 * 0.7F);
         this.foot.scaleChildren = false;
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.snail.offsetX = -0.0F;
+        this.snail.offsetY = 0.0613864F;
+        this.snail.offsetZ = 0.01F;
+        this.snail.render(0.01F);
+        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

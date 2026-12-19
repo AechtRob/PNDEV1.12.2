@@ -285,4 +285,25 @@ public class ModelWenzichthys extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.head.offsetX = -0.0F;
+        this.head.offsetY = 0.0598572F;
+        this.head.offsetZ = 0.019F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.head.rotateAngleY = 1.5707963F;
+        this.head.offsetX = -0.0381101F;
+        this.head.offsetY = -0.2025653F;
+        this.head.offsetZ = -0.3367917F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

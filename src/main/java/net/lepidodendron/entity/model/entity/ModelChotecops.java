@@ -316,4 +316,14 @@ public class ModelChotecops extends ModelBasePalaeopedia {
         this.flap(LegR7, 0.5F, 0.5F, true, 6.0F, 0.5F, f2, 0.3F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = -0.0F;
+        this.Body.offsetY = 0.1300634F;
+        this.Body.offsetZ = 0.01255F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

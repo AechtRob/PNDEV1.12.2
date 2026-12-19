@@ -360,10 +360,31 @@ public class ModelHarpagofututor extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.2F, 0.0F);
+        this.head.rotateAngleX = 1.5707963F;
+        this.head.offsetX = -0.0060286F;
+        this.head.offsetY = -0.0820878F;
+        this.head.offsetZ = 0.0234995F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.2F, 0.0F);
+        this.head.offsetX = -0.0079468F;
+        this.head.offsetY = 0.0501662F;
+        this.head.offsetZ = -0.0392027F;
+        this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     @Override

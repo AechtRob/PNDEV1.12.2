@@ -757,7 +757,13 @@ public class ModelVelocipede extends ModelBasePalaeopedia {
         this.Velocipede.render(f5);
     }
     public void renderStaticFloor(float f) {
-        this.resetToDefaultPose();
+        resetToDefaultPose();
+        this.Velocipede.offsetX = -0.0F;
+        this.Velocipede.offsetY = 0.2583703F;
+        this.Velocipede.offsetZ = -0.004353F;
+        this.Velocipede.render(0.01F);
+        this.Velocipede.offsetX = this.Velocipede.offsetY = this.Velocipede.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

@@ -532,19 +532,23 @@ public class ModelNipponites extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleY = (float) Math.toRadians(90);
-        this.base.offsetY = -0.2F;
-        this.base.offsetX = -0.15F;
-        this.base.offsetZ = -0.4F;
+        this.base.offsetX = -0.0483569F;
+        this.base.offsetY = -0.1698484F;
+        this.base.offsetZ = -0.0945515F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.base.offsetZ = -0.1F;
-        this.base.offsetY = -0.03F;
-        this.base.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.base.offsetX = 0.0036196F;
+        this.base.offsetY = 0.0653351F;
+        this.base.offsetZ = 0.0552621F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

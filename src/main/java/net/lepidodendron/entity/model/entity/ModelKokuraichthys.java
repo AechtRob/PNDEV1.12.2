@@ -231,18 +231,24 @@ public class ModelKokuraichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.14F;
-        this.body.offsetY = -0.19F;
-        this.body.offsetZ = 0.06F;
+        this.body.offsetX = -0.0933175F;
+        this.body.offsetY = -0.170549F;
+        this.body.offsetZ = 0.0415181F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0840943F;
+        this.body.offsetZ = 0.0165F;
         this.body.render(0.01F);
-        this.resetToDefaultPose();
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

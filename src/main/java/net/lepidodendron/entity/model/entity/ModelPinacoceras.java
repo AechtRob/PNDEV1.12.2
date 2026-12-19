@@ -293,19 +293,23 @@ public class ModelPinacoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Root.rotateAngleY = (float) Math.toRadians(90);
-        this.Root.offsetY = -0.2F;
-        this.Root.offsetX = -0.15F;
-        this.Root.offsetZ = -0.4F;
+        this.Root.offsetX = 0.0609385F;
+        this.Root.offsetY = -0.1175012F;
+        this.Root.offsetZ = -0.0018058F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.Root.offsetZ = -0.1F;
-        this.Root.offsetY = -0.03F;
-        this.Root.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.Root.offsetX = -2e-07F;
+        this.Root.offsetY = -0.0559486F;
+        this.Root.offsetZ = -0.002271F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

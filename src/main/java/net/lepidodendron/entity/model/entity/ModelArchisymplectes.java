@@ -208,4 +208,26 @@ public class ModelArchisymplectes extends ModelBasePalaeopedia {
 
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(segment, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(segment2, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(segment3, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(segment4, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(segment5, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(segment6, 0.0F, -0.1F, -0.0F);
+        this.setRotateAngle(segment7, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(segment8, 0.0F, -0.2F, -0.0F);
+        this.setRotateAngle(segment9, 0.0F, -0.1F, -0.0F);
+        this.setRotateAngle(segment10, 0.0F, 0.0F, -0.0F);
+        this.setRotateAngle(segment11, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(segment12, 0.0F, 0.1F, -0.0F);
+        this.archisymplectes.offsetX = -0.0217694F;
+        this.archisymplectes.offsetY = 0.1568254F;
+        this.archisymplectes.offsetZ = 0.0271864F;
+        this.archisymplectes.render(0.01F);
+        this.archisymplectes.offsetX = this.archisymplectes.offsetY = this.archisymplectes.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

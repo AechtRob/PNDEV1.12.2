@@ -545,4 +545,24 @@ public class ModelMicrodictyon extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(15);
         animator.resetKeyframe(60);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(head, -0.3F, -0.2F, 0.0F);
+        this.setRotateAngle(segment1, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(segment2, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(segment3, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(segment4, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(segment5, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(segment6, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(segment7, 0.0F, -0.0F, 0.0F);
+        this.setRotateAngle(segment8, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(segment9, 0.0F, 0.0F, 0.0F);
+        this.body.offsetX = -3.05e-05F;
+        this.body.offsetY = 0.4270765F;
+        this.body.offsetZ = -0.1434212F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

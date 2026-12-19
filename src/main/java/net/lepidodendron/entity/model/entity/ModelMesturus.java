@@ -227,6 +227,19 @@ public class ModelMesturus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(Head, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Body1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Body3, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Body4, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Body5, 0.0F, -0.2F, 0.0F);
+        this.Mesturus.rotateAngleY = 1.5707963F;
+        this.Mesturus.offsetX = -0.0281189F;
+        this.Mesturus.offsetY = -0.1719349F;
+        this.Mesturus.offsetZ = 0.0120141F;
+        this.Mesturus.render(0.01F);
+        this.Mesturus.offsetX = this.Mesturus.offsetY = this.Mesturus.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         this.setRotateAngle(Mesturus, -0.15F, 0.0F, -0.1F);

@@ -739,11 +739,22 @@ public class ModelOzimek extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.root.rotateAngleX = 1.5707963F;
+        this.root.offsetX = -5e-07F;
+        this.root.offsetY = -0.1964992F;
+        this.root.offsetZ = -0.1069697F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -5e-07F;
+        this.root.offsetY = 0.0791094F;
+        this.root.offsetZ = -0.0661316F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

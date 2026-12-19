@@ -369,13 +369,21 @@ public class ModelCryptoclidus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.hips.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.2139028F;
+        this.hips.offsetZ = -0.021445F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-        this.hips.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1010872F;
+        this.hips.offsetZ = -0.021445F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

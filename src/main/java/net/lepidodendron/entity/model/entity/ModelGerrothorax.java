@@ -550,4 +550,27 @@ public class ModelGerrothorax extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(upperjaw, -0.4F, 0.0F, 0.0F);
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.1376137F;
+        this.body.offsetZ = -0.0325F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(upperjaw, -0.4F, 0.0F, 0.0F);
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.11875F;
+        this.body.offsetZ = 0.0337357F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

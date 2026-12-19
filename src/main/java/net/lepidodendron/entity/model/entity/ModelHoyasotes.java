@@ -236,17 +236,22 @@ public class ModelHoyasotes extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetZ = -0.34F;
-        this.body.offsetY = -0.18F;
-        this.body.offsetX = -0.0F;
+        this.body.offsetX = -0.0897941F;
+        this.body.offsetY = -0.1796786F;
+        this.body.offsetZ = 0.0236564F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.body.offsetY = -0.14F;
-        this.body.offsetZ = 0.015F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0671149F;
+        this.body.offsetZ = -0.006F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

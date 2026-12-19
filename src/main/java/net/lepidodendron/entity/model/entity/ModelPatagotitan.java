@@ -913,9 +913,21 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck8.offsetX = -0.0F;
+        this.neck8.offsetY = -0.0518092F;
+        this.neck8.offsetZ = 0.1787966F;
+        this.neck8.render(0.01F);
+        this.neck8.offsetX = this.neck8.offsetY = this.neck8.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Patagotitan.offsetX = -0.0F;
+        this.Patagotitan.offsetY = -0.1549222F;
+        this.Patagotitan.offsetZ = -0.508449F;
+        this.Patagotitan.render(0.01F);
+        this.Patagotitan.offsetX = this.Patagotitan.offsetY = this.Patagotitan.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

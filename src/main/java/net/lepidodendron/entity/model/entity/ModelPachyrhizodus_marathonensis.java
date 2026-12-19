@@ -405,18 +405,24 @@ public class ModelPachyrhizodus_marathonensis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetX = -0.14F;
-        this.root.offsetY = -0.19F;
-        this.root.offsetZ = 0.06F;
+        this.root.offsetX = -0.0187753F;
+        this.root.offsetY = -0.1718501F;
+        this.root.offsetZ = -0.0346145F;
         this.root.render(0.01F);
-        this.resetToDefaultPose();
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1090837F;
+        this.root.offsetZ = -0.0043071F;
         this.root.render(0.01F);
-        this.resetToDefaultPose();
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

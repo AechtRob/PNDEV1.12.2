@@ -428,8 +428,34 @@ public class ModelTrilophosaurus extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(neck, -0.4F, 0.2F, 0.0F);
+        this.setRotateAngle(neck2, -0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(lowerjaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail2, 0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.3F, 0.0F);
+        this.neck.offsetX = 0.0047087F;
+        this.neck.offsetY = -0.0076187F;
+        this.neck.offsetZ = 0.0076517F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(neck, -0.4F, 0.2F, 0.0F);
+        this.setRotateAngle(neck2, -0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(lowerjaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, -0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(tail2, 0.2F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.3F, 0.0F);
+        this.body.offsetX = -0.0283083F;
+        this.body.offsetY = -0.0926435F;
+        this.body.offsetZ = -0.1173741F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

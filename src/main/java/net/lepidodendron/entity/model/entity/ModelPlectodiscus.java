@@ -343,4 +343,24 @@ public class ModelPlectodiscus extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = 0.04F;
+        this.Body.offsetZ = -0.0F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = -0.48F;
+        this.Body.offsetZ = -0.0F;
+        this.Body.render(0.01F);
+        this.Body.offsetX = this.Body.offsetY = this.Body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

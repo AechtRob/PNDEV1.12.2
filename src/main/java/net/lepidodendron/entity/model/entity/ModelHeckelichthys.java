@@ -194,14 +194,22 @@ public class ModelHeckelichthys extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.05F;
-        this.body.offsetY = -0.23F;
+        this.body.offsetX = -0.0396121F;
+        this.body.offsetY = -0.2176855F;
+        this.body.offsetZ = -0.037944F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0685F;
+        this.body.offsetZ = -0.0075F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

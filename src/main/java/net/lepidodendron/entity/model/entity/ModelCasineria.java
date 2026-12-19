@@ -407,4 +407,19 @@ public class ModelCasineria extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(head, -0.2F, 0.2F, -0.0F);
+        this.setRotateAngle(jaw, 0.2F, 0.0F, -0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.2F, -0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1F, -0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1F, -0.0F);
+        this.casineria.offsetX = 0.0008912F;
+        this.casineria.offsetY = 0.3163298F;
+        this.casineria.offsetZ = -0.0510296F;
+        this.casineria.render(0.01F);
+        this.casineria.offsetX = this.casineria.offsetY = this.casineria.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

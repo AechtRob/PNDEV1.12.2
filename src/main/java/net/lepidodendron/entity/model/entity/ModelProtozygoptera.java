@@ -187,4 +187,47 @@ public class ModelProtozygoptera extends ModelBasePalaeopedia {
 
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(hindwingR, 0.0F, (float)Math.toRadians(15), 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(forewingL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, -(float)Math.toRadians(15), 0.0F);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1752196F;
+        this.body.offsetZ = 0.015F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(hindwingR, 0.0F, (float)Math.toRadians(15), 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(forewingL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, -(float)Math.toRadians(15), 0.0F);
+        this.body.rotateAngleY = 1.5707963F;
+        this.body.offsetX = 0.015F;
+        this.body.offsetY = -0.2166762F;
+        this.body.offsetZ = -0.1166667F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(hindwingR, 0.0F, (float)Math.toRadians(15), 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(forewingL, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, -(float)Math.toRadians(15), 0.0F);
+        this.body.offsetX = 0.0F;
+        this.body.offsetY = -0.4919052F;
+        this.body.offsetZ = 0.0587008F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

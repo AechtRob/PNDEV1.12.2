@@ -641,12 +641,30 @@ public class ModelYanornis extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.tertialsleft.setScale((float)1,(float)0,(float)0);
+        this.tertialsright.setScale((float)1,(float)0,(float)0);
+        this.base.rotateAngleY = 1.5707963F;
+        this.base.offsetX = 0.0134708F;
+        this.base.offsetY = -0.1144293F;
+        this.base.offsetZ = -0.0483231F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        this.tertialsleft.setScale(1.0F, 1.0F, 1.0F);
+        this.tertialsright.setScale(1.0F, 1.0F, 1.0F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.base.offsetY = -0.1F;
+        resetToDefaultPose();
+        this.tertialsleft.setScale((float)1,(float)0,(float)0);
+        this.tertialsright.setScale((float)1,(float)0,(float)0);
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.0014961F;
+        this.base.offsetZ = 0.0134708F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        this.tertialsleft.setScale(1.0F, 1.0F, 1.0F);
+        this.tertialsright.setScale(1.0F, 1.0F, 1.0F);
         resetToDefaultPose();
     }
 

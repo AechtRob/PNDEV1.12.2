@@ -116,4 +116,14 @@ public class ModelCyclonema extends ModelBasePalaeopedia {
         this.tail2.setScaleX(scaler2 * 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = 0.0051534F;
+        this.body.offsetY = -0.0317667F;
+        this.body.offsetZ = -0.0036723F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

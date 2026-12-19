@@ -176,4 +176,14 @@ public class ModelHarvestman extends ModelBasePalaeopedia {
         this.legR4.swing(0.65F, 0.55F, true, 2F, 0F, f2, 1F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.3738536F;
+        this.body.offsetZ = -0.0210641F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

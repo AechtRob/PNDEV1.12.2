@@ -497,12 +497,14 @@ public class ModelAcanthostega extends ModelBasePalaeopedia {
         this.root.render(f5);
     }
 
-    public void renderStaticWall(float f) {
-
-
-    }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0478236F;
+        this.root.offsetZ = -0.0471393F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

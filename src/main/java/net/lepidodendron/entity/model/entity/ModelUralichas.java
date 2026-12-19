@@ -726,4 +726,14 @@ public class ModelUralichas extends ModelBasePalaeopedia {
         this.swing(AntennaeR2, 0.3F, 0.2F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Uralichas.offsetX = -0.0F;
+        this.Uralichas.offsetY = 0.0374727F;
+        this.Uralichas.offsetZ = -0.0436307F;
+        this.Uralichas.render(0.01F);
+        this.Uralichas.offsetX = this.Uralichas.offsetY = this.Uralichas.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -176,4 +176,18 @@ public class ModelPriapulites extends ModelBasePalaeopedia {
         this.bob(tail, -speed, bobber, false, f2, 0.2F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body3, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body1, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(head, -0.1F, 0.0F, 0.0F);
+        this.tail.offsetX = -0.0F;
+        this.tail.offsetY = -0.0577778F;
+        this.tail.offsetZ = -0.0107412F;
+        this.tail.render(0.01F);
+        this.tail.offsetX = this.tail.offsetY = this.tail.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

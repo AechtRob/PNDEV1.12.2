@@ -298,14 +298,21 @@ public class ModelRevueltosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.neck.offsetZ = -0.07F;
-        this.neck.offsetY = -0.0F;
+        resetToDefaultPose();
         this.neck.offsetX = -0.0F;
+        this.neck.offsetY = -0.0261252F;
+        this.neck.offsetZ = 0.0335891F;
         this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0559622F;
+        this.main.offsetZ = -0.0645273F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

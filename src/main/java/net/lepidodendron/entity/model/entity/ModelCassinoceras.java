@@ -354,4 +354,24 @@ public class ModelCassinoceras extends ModelBasePalaeopedia {
 
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.shell.offsetX = -0.0F;
+        this.shell.offsetY = 0.1149537F;
+        this.shell.offsetZ = 0.012372F;
+        this.shell.render(0.01F);
+        this.shell.offsetX = this.shell.offsetY = this.shell.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.shell.rotateAngleY = 1.5707963F;
+        this.shell.offsetX = 0.073259F;
+        this.shell.offsetY = -0.1580618F;
+        this.shell.offsetZ = -0.1115961F;
+        this.shell.render(0.01F);
+        this.shell.offsetX = this.shell.offsetY = this.shell.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

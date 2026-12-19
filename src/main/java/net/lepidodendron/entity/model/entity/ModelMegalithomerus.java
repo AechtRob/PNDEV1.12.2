@@ -186,14 +186,23 @@ public class ModelMegalithomerus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(base, 1.0F, 0.0F, 0.0F);
-        this.base.offsetY = -0.25F;
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.2142346F;
+        this.base.offsetZ = -0.0290712F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = 0.2219605F;
+        this.base.offsetZ = 0.01339F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

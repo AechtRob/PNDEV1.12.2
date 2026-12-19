@@ -264,19 +264,23 @@ public class ModelEndoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.2F;
-        this.body.offsetX = -0.15F;
-        this.body.offsetZ = -0.4F;
+        this.body.offsetX = 0.0518096F;
+        this.body.offsetY = 0.3207421F;
+        this.body.offsetZ = -0.0963889F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.body.offsetZ = -0.1F;
-        this.body.offsetY = -0.03F;
-        this.body.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.2336809F;
+        this.body.offsetZ = 5e-07F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

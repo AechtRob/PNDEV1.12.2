@@ -326,45 +326,34 @@ public class EntityPrehistoricFloraGoodradigbeeon extends EntityPrehistoricFlora
 	}
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
-	}
-	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 1.4;
-	}
-	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
-	}
-	public static double upperfrontlineoffset(@Nullable String variant) {
-		return 0.4;
-	}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.0; }
+	public static double upperfrontlineoffset(@Nullable String variant) { return 0.0; }
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
 		return -0F;
 	}
-	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.4;
-	}
-	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return -0.15F;
-	}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.6;
-	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.4;
-	}
+	public static double upperbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double upperbacklineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.311046; }
+	public static double lowerbackverticallinedepth(@Nullable String variant) { return 0.412824; }
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
 	}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.8F;
-	}
-	public static double lowerbacklineoffset(@Nullable String variant) {
-		return -0.23;
-	}
-	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return -3F;
-	}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
+	public static double lowerbacklineoffset(@Nullable String variant) { return 0.0; }
+	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) { return -0.358596; }
 
-
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderGoodradigbeeon.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelGoodradigbeeon;
+    }
+    public static float getScaler(String variant) {
+        return 0.7125F;
+    }
 }

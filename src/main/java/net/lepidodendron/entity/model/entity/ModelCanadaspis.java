@@ -357,4 +357,14 @@ public class ModelCanadaspis extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.75F, 0.4F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.1077059F;
+        this.body.offsetZ = -0.0122979F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

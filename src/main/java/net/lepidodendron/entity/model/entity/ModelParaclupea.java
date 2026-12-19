@@ -214,17 +214,22 @@ public class ModelParaclupea extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetZ = -0.34F;
-        this.main.offsetY = -0.18F;
-        this.main.offsetX = -0.0F;
+        this.main.offsetX = -0.0230184F;
+        this.main.offsetY = -0.1931797F;
+        this.main.offsetZ = -0.0374673F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.14F;
-        this.main.offsetZ = 0.015F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.0372813F;
+        this.main.offsetZ = -0.005F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

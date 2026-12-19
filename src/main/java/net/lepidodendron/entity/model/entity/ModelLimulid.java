@@ -390,4 +390,14 @@ public class ModelLimulid extends ModelBasePalaeopedia {
         }
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = -0.0967157F;
+        this.carapace.offsetZ = -0.0505022F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

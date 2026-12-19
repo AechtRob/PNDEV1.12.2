@@ -611,9 +611,13 @@ public class ModelChangchunsaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.Root.rotateAngleY = (float) Math.toRadians(90);
-        this.Root.offsetY = -0.054F;
+        this.Root.offsetX = -0.05886F;
+        this.Root.offsetY = 0.0370042F;
+        this.Root.offsetZ = -0.035F;
         this.Root.render(0.01F);
+        this.Root.offsetX = this.Root.offsetY = this.Root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

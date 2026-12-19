@@ -463,9 +463,21 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.Neck4.offsetX = -0.0F;
+        this.Neck4.offsetY = 0.0151642F;
+        this.Neck4.offsetZ = 0.0405371F;
+        this.Neck4.render(0.01F);
+        this.Neck4.offsetX = this.Neck4.offsetY = this.Neck4.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Brachytrachelopan.offsetX = -0.0F;
+        this.Brachytrachelopan.offsetY = -0.1502207F;
+        this.Brachytrachelopan.offsetZ = -0.4141449F;
+        this.Brachytrachelopan.render(0.01F);
+        this.Brachytrachelopan.offsetX = this.Brachytrachelopan.offsetY = this.Brachytrachelopan.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

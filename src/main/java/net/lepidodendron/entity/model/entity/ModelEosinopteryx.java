@@ -460,14 +460,21 @@ public class ModelEosinopteryx extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.body.offsetY = -0.01F;
-        this.body.offsetZ = -0.03F;
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0142182F;
+        this.body.offsetZ = 0.0133219F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.hips.offsetY = 0.295F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.0928542F;
+        this.hips.offsetZ = -0.0602207F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

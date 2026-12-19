@@ -208,16 +208,23 @@ public class ModelXiyuichthys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.main.rotateAngleY = (float) Math.toRadians(90);
-        this.main.offsetZ = -0.34F;
-        this.main.offsetY = -0.18F;
-        this.main.offsetX = -0.0F;
+        this.main.offsetX = -0.0400653F;
+        this.main.offsetY = -0.2226728F;
+        this.main.offsetZ = -0.0612271F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(main, -0.1F, 0.0F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0018939F;
+        this.main.offsetZ = 0.0209425F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

@@ -566,7 +566,13 @@ public class ModelMegateuthis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.root.rotateAngleX = 1.5707963F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1525F;
+        this.root.offsetZ = -0.0072723F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
@@ -592,7 +598,12 @@ public class ModelMegateuthis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.2110385F;
+        this.root.offsetZ = -0.045F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -406,12 +406,13 @@ public class ModelMirasaura extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.root.render(f5);
     }
-    public void renderStaticWall(float f) {
-
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.3142952F;
+        this.root.offsetZ = -0.0437332F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

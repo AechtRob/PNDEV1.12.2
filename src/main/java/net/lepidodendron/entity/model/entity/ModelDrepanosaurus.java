@@ -306,12 +306,13 @@ public class ModelDrepanosaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.Drepanosaurus.render(f5);
     }
-    public void renderStaticWall(float f) {
-
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.Drepanosaurus.offsetX = -0.000403F;
+        this.Drepanosaurus.offsetY = 0.3157099F;
+        this.Drepanosaurus.offsetZ = -0.0964894F;
+        this.Drepanosaurus.render(0.01F);
+        this.Drepanosaurus.offsetX = this.Drepanosaurus.offsetY = this.Drepanosaurus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

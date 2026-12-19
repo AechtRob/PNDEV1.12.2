@@ -208,4 +208,14 @@ public class ModelLonchodomas extends ModelBasePalaeopedia {
         this.swing(AntennaeLeft, 0.5F, -0.2F, false, 0, -0.1F, f2, 0.8F);
         this.swing(AntennaeRight, 0.5F, 0.2F, false, 0, 0.1F, f2, 0.8F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.LonchodomasMain.offsetX = -0.0F;
+        this.LonchodomasMain.offsetY = 0.0702701F;
+        this.LonchodomasMain.offsetZ = -0.0171041F;
+        this.LonchodomasMain.render(0.01F);
+        this.LonchodomasMain.offsetX = this.LonchodomasMain.offsetY = this.LonchodomasMain.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

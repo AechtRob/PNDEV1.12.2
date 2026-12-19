@@ -785,12 +785,13 @@ public class ModelIncisivosaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.hips.render(f5);
     }
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
     public void renderStaticFloor(float f) {
-        this.hips.offsetY = -0.01F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.1293674F;
+        this.hips.offsetZ = -0.032322F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

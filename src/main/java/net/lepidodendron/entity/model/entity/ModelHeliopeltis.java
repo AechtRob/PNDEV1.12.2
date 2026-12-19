@@ -544,4 +544,14 @@ public class ModelHeliopeltis extends ModelBasePalaeopedia {
         this.swing(LAntennae, 0.5F, -0.3F, false, 0, -0.1F, f2, 0.8F);
         this.swing(RAntennae, 0.5F, 0.3F, false, 0, 0.1F, f2, 0.8F);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Heliopeltis.offsetX = -0.0F;
+        this.Heliopeltis.offsetY = 0.4021098F;
+        this.Heliopeltis.offsetZ = -0.0675F;
+        this.Heliopeltis.render(0.01F);
+        this.Heliopeltis.offsetX = this.Heliopeltis.offsetY = this.Heliopeltis.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

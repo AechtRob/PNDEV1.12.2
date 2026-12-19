@@ -1160,4 +1160,27 @@ public class ModelCtenorhabdotus extends ModelBasePalaeopedia {
 
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jellypart, 0.0F, 0.0F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0381818F;
+        this.main.offsetZ = -0.0F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jellypart, 0.0F, 0.0F, 0.0F);
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1695F;
+        this.main.offsetZ = -0.0342904F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

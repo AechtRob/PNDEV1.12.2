@@ -473,14 +473,23 @@ public class ModelKoleken extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        this.jaw.rotateAngleX = (float) Math.toRadians(23.9);
-        this.neck.offsetY = -0.01F;
-        this.neck.render(0.01F);
         resetToDefaultPose();
-
+        this.jaw.rotateAngleX = (float) Math.toRadians(23.9);
+        this.neck.offsetX = 5e-05F;
+        this.neck.offsetY = 0.0087544F;
+        this.neck.offsetZ = 0.0303921F;
+        this.neck.render(0.01F);
+        this.neck.offsetX = this.neck.offsetY = this.neck.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1574653F;
+        this.hips.offsetZ = -0.1261851F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

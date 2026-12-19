@@ -281,18 +281,24 @@ public class ModelTharrhias extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetX = -0.14F;
-        this.root.offsetY = -0.19F;
-        this.root.offsetZ = 0.06F;
+        this.root.offsetX = 0.0011503F;
+        this.root.offsetY = -0.1867215F;
+        this.root.offsetZ = -0.0304923F;
         this.root.render(0.01F);
-        this.resetToDefaultPose();
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetY = -0.18F;
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.038288F;
+        this.root.offsetZ = 0.0122662F;
         this.root.render(0.01F);
-        this.resetToDefaultPose();
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void setRotateAngle(ModelRenderer AdvancedModelRenderer, float x, float y, float z) {

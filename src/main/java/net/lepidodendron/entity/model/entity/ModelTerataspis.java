@@ -493,4 +493,14 @@ public class ModelTerataspis extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.4F, 0.3F, false, 0, 0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.0089479F;
+        this.base.offsetZ = -0.0308643F;
+        this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

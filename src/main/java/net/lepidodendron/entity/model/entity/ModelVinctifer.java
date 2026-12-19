@@ -330,18 +330,32 @@ public class ModelVinctifer extends ModelBasePalaeopedia {
         this.martillichthys.render(f5 );
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(lower_jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.2F, 0.0F);
         this.martillichthys.rotateAngleY = (float) Math.toRadians(90);
-        this.martillichthys.offsetX = -0.06F;
-        this.martillichthys.offsetY = -0.2F;
-        this.martillichthys.offsetZ = 0.07F;
+        this.martillichthys.offsetX = 0.0068862F;
+        this.martillichthys.offsetY = -0.2002215F;
+        this.martillichthys.offsetZ = -0.038408F;
         this.martillichthys.render(0.01F);
+        this.martillichthys.offsetX = this.martillichthys.offsetY = this.martillichthys.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.martillichthys.offsetX = 0.01F;
-        this.martillichthys.offsetY = -0.3F;
-        this.martillichthys.offsetZ = -0.08F;
+        resetToDefaultPose();
+        this.setRotateAngle(lower_jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.2F, 0.0F);
+        this.martillichthys.offsetX = -0.0F;
+        this.martillichthys.offsetY = -0.0640143F;
+        this.martillichthys.offsetZ = 0.02F;
         this.martillichthys.render(0.01F);
+        this.martillichthys.offsetX = this.martillichthys.offsetY = this.martillichthys.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

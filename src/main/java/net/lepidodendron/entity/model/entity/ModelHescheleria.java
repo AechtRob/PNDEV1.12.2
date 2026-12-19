@@ -295,11 +295,22 @@ public class ModelHescheleria extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.1135801F;
+        this.main.offsetZ = 0.0449119F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
-
+        resetToDefaultPose();
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = -0.0391619F;
+        this.main.offsetY = -0.1958644F;
+        this.main.offsetZ = -0.0299947F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

@@ -532,14 +532,22 @@ public class ModelTenontosaurus extends ModelBasePalaeopedia {
     }
     public void renderStaticFloor(float f) {
         resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1562014F;
+        this.hips.offsetZ = -0.2842124F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-    }
-    public void renderStaticSuspended(float f) {
+        this.neck3.offsetX = -0.0F;
+        this.neck3.offsetY = -0.0003438F;
+        this.neck3.offsetZ = 0.0254459F;
+        this.neck3.render(0.01F);
+        this.neck3.offsetX = this.neck3.offsetY = this.neck3.offsetZ = 0.0F;
         resetToDefaultPose();
     }
-
     public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {
         modelRenderer.rotateAngleX = x;
         modelRenderer.rotateAngleY = y;

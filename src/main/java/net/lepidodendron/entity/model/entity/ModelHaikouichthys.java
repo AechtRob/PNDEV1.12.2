@@ -196,4 +196,27 @@ public class ModelHaikouichthys extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.1625F;
+        this.main.offsetZ = 0.018F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(tail, 0.0F, 0.2F, 0.0F);
+        this.main.rotateAngleY = 1.5707963F;
+        this.main.offsetX = -0.0142109F;
+        this.main.offsetY = -0.2175F;
+        this.main.offsetZ = -1.5335141F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

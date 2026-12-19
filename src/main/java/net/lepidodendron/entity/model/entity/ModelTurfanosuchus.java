@@ -404,13 +404,13 @@ public class ModelTurfanosuchus extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
-
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0259162F;
+        this.main.offsetZ = -0.0526312F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

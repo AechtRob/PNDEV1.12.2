@@ -76,14 +76,15 @@ public class ModelMacromyzon extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         this.sucker.render(f5);
     }
-        public void renderStaticWall(float f) {
-            resetToDefaultPose();
-        }
-
         public void renderStaticFloor(float f) {
-            resetToDefaultPose();
-
-        }
+        resetToDefaultPose();
+        this.sucker.offsetX = -0.0F;
+        this.sucker.offsetY = 0.0361204F;
+        this.sucker.offsetZ = -0.0144585F;
+        this.sucker.render(0.01F);
+        this.sucker.offsetX = this.sucker.offsetY = this.sucker.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:

@@ -342,9 +342,7 @@ public class EntityPrehistoricFloraSinolepis extends EntityPrehistoricFloraSwimm
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) {
-        return -0.225;
-    }
+    public static double offsetWall(@Nullable String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -354,14 +352,12 @@ public class EntityPrehistoricFloraSinolepis extends EntityPrehistoricFloraSwimm
     public static double upperfrontlineoffset(@Nullable String variant) {
         return 0.0;
     }
-    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {        return 0.04;    }
+    public static double upperfrontlineoffsetperpendiular(@Nullable String variant) { return 0.0; }
     public static double upperbacklineoffset(@Nullable String variant) {        return 0.0;}
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
         return 0.0;
     }
-    public static double lowerfrontverticallinedepth(@Nullable String variant) {
-        return 0.4;
-    }
+    public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -383,6 +379,17 @@ public class EntityPrehistoricFloraSinolepis extends EntityPrehistoricFloraSwimm
 		return ModTriggers.CLICK_SINOLEPIS;
 	}
 
-
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderSinolepis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelSinolepis;
+    }
+    public static float getScaler(String variant) {
+        return 0.27F;
+    }
 }
 

@@ -574,11 +574,21 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
         this.hips.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.hips.render(0.01F);
+        resetToDefaultPose();
+        this.neck2.offsetX = -0.0F;
+        this.neck2.offsetY = 0.0218702F;
+        this.neck2.offsetZ = 0.0751123F;
+        this.neck2.render(0.01F);
+        this.neck2.offsetX = this.neck2.offsetY = this.neck2.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1561831F;
+        this.hips.offsetZ = -0.2900452F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

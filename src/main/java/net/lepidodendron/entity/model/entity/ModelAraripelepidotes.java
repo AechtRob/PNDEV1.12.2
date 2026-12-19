@@ -281,22 +281,30 @@ public class ModelAraripelepidotes extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.6F, 0.0F);
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetZ = -0.34F;
-        this.body.offsetY = -0.18F;
-        this.body.offsetX = -0.0F;
+        this.body.offsetX = -0.0258006F;
+        this.body.offsetY = -0.1846811F;
+        this.body.offsetZ = -0.171234F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(body, -0.1F, 0.0F, 0.0F);
+        resetToDefaultPose();
         this.setRotateAngle(jaw, 0.4F, 0.0F, 0.0F);
-        this.setRotateAngle(body, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body2, 0.0F, -0.4F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.6F, 0.0F);
-        this.body.offsetY = -0.14F;
-        this.body.offsetZ = 0.015F;
+        this.setRotateAngle(body, -0.1F, 0.0F, 0.0F);
+        this.setRotateAngle(body, 0.0F, 0.2F, 0.0F);
+        this.body.offsetX = 0.0089401F;
+        this.body.offsetY = -0.0610834F;
+        this.body.offsetZ = -0.0320017F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedModelRenderer, float x, float y, float z) {

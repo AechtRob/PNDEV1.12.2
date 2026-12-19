@@ -109,4 +109,19 @@ public class ModelUncus extends ModelBasePalaeopedia {
             this.main.setScaleZ(scaler);
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bone.rotateAngleY = 0.3F;
+        this.bone2.rotateAngleY = 0.3F;
+        this.bone3.rotateAngleY = -0.3F;
+        this.bone4.rotateAngleY = -0.3F;
+        this.bone5.rotateAngleY = 0.5F;
+        this.main.offsetX = -0.016035F;
+        this.main.offsetY = 0.1568054F;
+        this.main.offsetZ = 0.0026755F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

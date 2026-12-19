@@ -538,4 +538,22 @@ public class ModelHypsognathus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(10);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.jaw.rotateAngleX = (float) Math.toRadians(20);
+        this.head.rotateAngleX = (float) Math.toRadians(-5);
+        this.neck.rotateAngleX = (float) Math.toRadians(-5);
+        this.upperbody.rotateAngleY = (float) Math.toRadians(7.5);
+        this.tail.rotateAngleY = (float) Math.toRadians(-7.5);
+        this.tail2.rotateAngleY = (float) Math.toRadians(-12);
+        this.tail3.rotateAngleY = (float) Math.toRadians(14.9);
+        this.tail4.rotateAngleY = (float) Math.toRadians(16.8);
+        this.Hypsognathus.offsetX = -0.0035134F;
+        this.Hypsognathus.offsetY = 0.1288263F;
+        this.Hypsognathus.offsetZ = -0.0112611F;
+        this.Hypsognathus.render(0.01F);
+        this.Hypsognathus.offsetX = this.Hypsognathus.offsetY = this.Hypsognathus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

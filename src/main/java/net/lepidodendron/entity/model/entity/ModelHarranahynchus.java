@@ -204,10 +204,21 @@ public class ModelHarranahynchus extends ModelBasePalaeopedia {
     }
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.main.rotateAngleX = 1.5707963F;
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.2086472F;
+        this.main.offsetZ = -0.0149467F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.28F;
-        this.main.render(0.018f);
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = -0.0477395F;
+        this.main.offsetZ = 0.031F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

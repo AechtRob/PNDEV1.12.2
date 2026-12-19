@@ -369,9 +369,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {
-		return -0.225;
-	}
+	public static double offsetWall(@Nullable String variant) { return 0.0; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
@@ -409,4 +407,16 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 		return 0.0;
 	}
 
+    // Taxidermy display
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        return net.lepidodendron.entity.render.entity.RenderEusaurosphargis.TEXTURE;
+    }
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
+        return net.lepidodendron.entity.render.tile.RenderDisplays.modelEusaurosphargis;
+    }
+    public static float getScaler(String variant) {
+        return 0.2F;
+    }
 }

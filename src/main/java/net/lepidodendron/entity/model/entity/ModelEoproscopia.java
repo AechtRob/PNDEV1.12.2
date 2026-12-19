@@ -228,14 +228,23 @@ public class ModelEoproscopia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(body, 1.0F, 0.0F, 0.0F);
-        this.body.offsetY = -0.25F;
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.1780537F;
+        this.body.offsetZ = -0.1042019F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.2415077F;
+        this.body.offsetZ = -0.0037901F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

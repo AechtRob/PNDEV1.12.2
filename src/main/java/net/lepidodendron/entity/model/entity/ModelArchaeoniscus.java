@@ -308,14 +308,23 @@ public class ModelArchaeoniscus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-        this.bone.offsetY = 0.04F;
+        resetToDefaultPose();
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = 0.1696287F;
+        this.bone.offsetZ = 0.0129596F;
         this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticWall(float f) {
-        this.bone.offsetY = 0.04F;
+        resetToDefaultPose();
+        this.bone.rotateAngleX = 1.5707963F;
+        this.bone.offsetX = -0.0F;
+        this.bone.offsetY = -0.2029596F;
+        this.bone.offsetZ = 0.0062954F;
         this.bone.render(0.01F);
+        this.bone.offsetX = this.bone.offsetY = this.bone.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

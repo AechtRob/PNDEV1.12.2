@@ -259,14 +259,23 @@ public class ModelPetropterix extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(thorax, 1.0F, 0.0F, 0.0F);
-        this.thorax.offsetY = -0.25F;
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = -0.2241234F;
+        this.thorax.offsetZ = -0.0607112F;
         this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.thorax.offsetX = -0.0F;
+        this.thorax.offsetY = 0.2482664F;
+        this.thorax.offsetZ = 0.0088566F;
         this.thorax.render(0.01F);
+        this.thorax.offsetX = this.thorax.offsetY = this.thorax.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

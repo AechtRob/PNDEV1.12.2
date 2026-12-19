@@ -292,13 +292,13 @@ public class ModelDyoplax extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-    }
-
     public void renderStaticFloor(float f) {
-        this.main.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.main.offsetX = -0.0F;
+        this.main.offsetY = 0.1707767F;
+        this.main.offsetZ = -0.0650357F;
         this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

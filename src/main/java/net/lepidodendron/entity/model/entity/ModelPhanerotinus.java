@@ -201,4 +201,14 @@ public class ModelPhanerotinus extends ModelBasePalaeopedia {
         this.cube_r1.setScaleX(scaler2 * 0.7F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.055728F;
+        this.body.offsetY = 0.1474576F;
+        this.body.offsetZ = -0.0582695F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

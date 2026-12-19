@@ -388,11 +388,22 @@ public class ModelKuehneosaurus extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleZ = z;
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.root.rotateAngleX = 1.5707963F;
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = -0.1259922F;
+        this.root.offsetZ = -0.0626641F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.0745974F;
+        this.root.offsetZ = -0.1031322F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

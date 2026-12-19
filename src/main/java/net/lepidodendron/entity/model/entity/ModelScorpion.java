@@ -409,5 +409,23 @@ public class ModelScorpion extends ModelBasePalaeopedia {
         animator.resetKeyframe(4);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = 0.0385448F + mountAdjustment;
+        this.body.offsetZ = -0.0009274F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    // Shared species need different offsets to keep the mount against its base.
+    private float mountAdjustment;
+
+    public ModelScorpion(float displayScale) {
+        this();
+        mountAdjustment = (1.0F / displayScale - 1.0F / 0.3F) / 12.0F;
+    }
 }
 

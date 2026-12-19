@@ -399,15 +399,21 @@ public class ModelFutabasaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
-
-        this.Hips.offsetY = -0.35F;
+        resetToDefaultPose();
+        this.Hips.offsetX = 0.0F;
+        this.Hips.offsetY = -0.2487914F;
+        this.Hips.offsetZ = -0.1125F;
         this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
-        this.Hips.offsetY = -0.08F;
+        resetToDefaultPose();
+        this.Hips.offsetX = 0.0F;
+        this.Hips.offsetY = -0.1016667F;
+        this.Hips.offsetZ = -0.1125F;
         this.Hips.render(0.01F);
+        this.Hips.offsetX = this.Hips.offsetY = this.Hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

@@ -307,19 +307,23 @@ public class ModelParawocklumeria extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.Shell.rotateAngleY = (float) Math.toRadians(90);
-        this.Shell.offsetY = -0.2F;
-        this.Shell.offsetX = -0.15F;
-        this.Shell.offsetZ = -0.4F;
+        this.Shell.offsetX = 0.0018963F;
+        this.Shell.offsetY = -0.1584104F;
+        this.Shell.offsetZ = -0.0606926F;
         this.Shell.render(0.01F);
+        this.Shell.offsetX = this.Shell.offsetY = this.Shell.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.Shell.offsetZ = -0.1F;
-        this.Shell.offsetY = -0.03F;
-        this.Shell.offsetX = -0.02F;
+        resetToDefaultPose();
+        this.Shell.offsetX = 0.0F;
+        this.Shell.offsetY = -0.0030671F;
+        this.Shell.offsetZ = 0.0228847F;
         this.Shell.render(0.01F);
+        this.Shell.offsetX = this.Shell.offsetY = this.Shell.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

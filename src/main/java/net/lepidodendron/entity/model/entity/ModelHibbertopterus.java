@@ -344,4 +344,13 @@ public class ModelHibbertopterus extends ModelBasePalaeopedia {
         this.chainSwing(Tail, 0.15F, -0.2F, -1, f2, 0.5F);
     }
 
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.carapace.offsetX = -0.0F;
+        this.carapace.offsetY = -0.1569189F;
+        this.carapace.offsetZ = -0.0720792F;
+        this.carapace.render(0.01F);
+        this.carapace.offsetX = this.carapace.offsetY = this.carapace.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

@@ -497,9 +497,13 @@ public class ModelPsittacosaurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.054F;
+        this.body.offsetX = 0.0017726F;
+        this.body.offsetY = -0.1043691F;
+        this.body.offsetZ = -0.016424F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

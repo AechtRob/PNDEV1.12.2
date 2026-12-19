@@ -571,4 +571,25 @@ public class ModelYawunik extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.bodybase.offsetX = 0.0F;
+        this.bodybase.offsetY = 0.0048527F;
+        this.bodybase.offsetZ = 0.035F;
+        this.bodybase.render(0.01F);
+        this.bodybase.offsetX = this.bodybase.offsetY = this.bodybase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.bodybase.rotateAngleY = 1.5707963F;
+        this.bodybase.offsetX = 0.0040082F;
+        this.bodybase.offsetY = -0.1974343F;
+        this.bodybase.offsetZ = -0.0451561F;
+        this.bodybase.render(0.01F);
+        this.bodybase.offsetX = this.bodybase.offsetY = this.bodybase.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

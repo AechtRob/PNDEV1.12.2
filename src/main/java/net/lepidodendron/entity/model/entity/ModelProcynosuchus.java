@@ -393,4 +393,14 @@ public class ModelProcynosuchus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(30);
         animator.resetKeyframe(10);
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.chest.offsetX = 9.62e-05F;
+        this.chest.offsetY = -0.0046389F;
+        this.chest.offsetZ = -0.0163437F;
+        this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

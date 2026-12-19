@@ -358,8 +358,21 @@ public class ModelProcompsognathus extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.Procompsognathus.rotateAngleY = 1.5707963F;
+        this.Procompsognathus.offsetX = -0.060017F;
+        this.Procompsognathus.offsetY = -0.1674604F;
+        this.Procompsognathus.offsetZ = -0.0464801F;
+        this.Procompsognathus.render(0.01F);
+        this.Procompsognathus.offsetX = this.Procompsognathus.offsetY = this.Procompsognathus.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Procompsognathus.offsetX = -0.0F;
+        this.Procompsognathus.offsetY = 0.0095746F;
+        this.Procompsognathus.offsetZ = -0.075017F;
+        this.Procompsognathus.render(0.01F);
+        this.Procompsognathus.offsetX = this.Procompsognathus.offsetY = this.Procompsognathus.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

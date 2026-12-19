@@ -369,7 +369,23 @@ public class ModelAegirosaurus extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticSuspended(float f) {
-
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, 0.3272F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftArm, 0.5062F, 0.2551F, -0.8259F);
+        this.setRotateAngle(leftLeg, 0.514F, 0.165F, -0.5028F);
+        this.setRotateAngle(rightArm, 0.1421F, -0.1491F, 0.4783F);
+        this.setRotateAngle(rightLeg, 0.514F, -0.165F, 0.5028F);
+        this.setRotateAngle(tail, -0.0611F, -0.1091F, 0.0F);
+        this.setRotateAngle(tail2, 0.0076F, -0.1395F, -0.0396F);
+        this.setRotateAngle(tail3, 0.0F, 0.2356F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.3316F, 0.0F);
+        this.setRotateAngle(tail5, 0.0F, 0.2662F, 0.0F);
+        this.main.offsetX = 0.0F;
+        this.main.offsetY = -0.2314247F;
+        this.main.offsetZ = 0.017F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void setRotateAngle(AdvancedModelRenderer AdvancedAdvancedModelRenderer, float x, float y, float z) {

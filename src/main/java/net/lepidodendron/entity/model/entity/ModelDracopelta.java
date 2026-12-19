@@ -712,9 +712,39 @@ public class ModelDracopelta extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.setRotateAngle(Neck1, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Neck2, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(Head, -0.2F, -0.1F, 0.0F);
+        this.setRotateAngle(Jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(Tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, 0.1F, 0.0F);
+        this.Neck1.offsetX = -0.0072884F;
+        this.Neck1.offsetY = -0.0247703F;
+        this.Neck1.offsetZ = 0.0269409F;
+        this.Neck1.render(0.01F);
+        this.Neck1.offsetX = this.Neck1.offsetY = this.Neck1.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(Neck1, 0.0F, -0.2F, 0.0F);
+        this.setRotateAngle(Neck2, -0.1F, -0.1F, 0.0F);
+        this.setRotateAngle(Head, -0.2F, -0.1F, 0.0F);
+        this.setRotateAngle(Jaw, 0.2F, 0.0F, 0.0F);
+        this.setRotateAngle(Tail1, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(Tail2, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail3, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail4, 0.0F, 0.1F, 0.0F);
+        this.setRotateAngle(Tail5, 0.0F, 0.1F, 0.0F);
+        this.main.offsetX = -0.0149997F;
+        this.main.offsetY = -0.1206061F;
+        this.main.offsetZ = -0.0983986F;
+        this.main.render(0.01F);
+        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

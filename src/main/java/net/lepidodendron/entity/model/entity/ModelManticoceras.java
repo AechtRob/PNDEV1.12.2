@@ -424,21 +424,24 @@ public class ModelManticoceras extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.root.rotateAngleY = (float) Math.toRadians(90);
-        this.root.offsetY = -0.2F;
-        this.root.offsetX = -0.15F;
-        this.root.offsetZ = -0.4F;
+        this.root.offsetX = -0.0723097F;
+        this.root.offsetY = -0.1123967F;
+        this.root.offsetZ = -0.0471667F;
         this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-        this.root.offsetZ = -0.1F;
-        this.root.offsetY = -0.03F;
-        this.root.offsetX = -0.02F;
-        this.root.render(0.01F);
         resetToDefaultPose();
-
+        this.root.offsetX = -0.0F;
+        this.root.offsetY = 0.059439F;
+        this.root.offsetZ = -0.0F;
+        this.root.render(0.01F);
+        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
     @Override
     public void renderStaticBook(float f) {

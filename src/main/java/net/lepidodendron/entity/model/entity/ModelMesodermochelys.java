@@ -570,16 +570,23 @@ public class ModelMesodermochelys extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
         this.base.rotateAngleX = (float) Math.toRadians(90);
-        this.base.offsetY = -0.2F;
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1423075F;
+        this.base.offsetZ = -0.1080244F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
-
-        this.base.offsetY = -0.105F;
+        resetToDefaultPose();
+        this.base.offsetX = -0.0F;
+        this.base.offsetY = -0.1401452F;
+        this.base.offsetZ = -0.020516F;
         this.base.render(0.01F);
+        this.base.offsetX = this.base.offsetY = this.base.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

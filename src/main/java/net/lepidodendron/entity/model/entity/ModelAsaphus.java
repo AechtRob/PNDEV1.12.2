@@ -269,4 +269,14 @@ public class ModelAsaphus extends ModelBasePalaeopedia {
         this.swing(antennaR, 0.35F, 0.2F, false, 0, -0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0261072F;
+        this.body.offsetZ = 0.0328349F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

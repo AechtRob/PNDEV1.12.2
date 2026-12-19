@@ -830,9 +830,21 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
+        this.neck2.offsetX = 0.0001F;
+        this.neck2.offsetY = 0.1022077F;
+        this.neck2.offsetZ = -0.0239181F;
+        this.neck2.render(0.01F);
+        this.neck2.offsetX = this.neck2.offsetY = this.neck2.offsetZ = 0.0F;
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1572681F;
+        this.hips.offsetZ = -0.1258017F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
 

@@ -643,18 +643,21 @@ public class ModelGaiasia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-
-        this.chest.offsetZ = -0.12F;
-        this.chest.offsetY = -0.01F;
+        resetToDefaultPose();
         this.chest.offsetX = -0.0F;
+        this.chest.offsetY = -0.0246297F;
+        this.chest.offsetZ = 0.0928282F;
         this.chest.render(0.01F);
+        this.chest.offsetX = this.chest.offsetY = this.chest.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-
-        this.hips.offsetY = -0.11F;
-        this.hips.offsetX = 0.025F;
+        resetToDefaultPose();
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.1644607F;
+        this.hips.offsetZ = -0.0846471F;
         this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

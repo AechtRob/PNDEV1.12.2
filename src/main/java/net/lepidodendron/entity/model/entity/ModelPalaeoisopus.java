@@ -383,4 +383,14 @@ public class ModelPalaeoisopus extends ModelBasePalaeopedia {
         this.walk(chelicerateR1, 0.4F, -0.2F, false, 0.5F, -0.1F, f2, 0.8F);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.08957F;
+        this.body.offsetZ = -0.0211576F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

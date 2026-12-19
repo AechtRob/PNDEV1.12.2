@@ -165,19 +165,25 @@ public class ModelParaleptolepis extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(jaw, -0.3491F, 0.0F, 0.0F);
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetX = -0.05F;
-        this.body.offsetY = -0.23F;
+        this.body.offsetX = -0.0429567F;
+        this.body.offsetY = -0.1856842F;
+        this.body.offsetZ = 0.0167365F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
         this.setRotateAngle(jaw, -0.3491F, 0.0F, 0.0F);
         this.body.rotateAngleY = (float) Math.toRadians(90);
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = -0.04F;
-        this.body.offsetZ = 0.0F;
+        this.body.offsetX = -0.026F;
+        this.body.offsetY = 0.0866158F;
+        this.body.offsetZ = 0.04F;
         this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override

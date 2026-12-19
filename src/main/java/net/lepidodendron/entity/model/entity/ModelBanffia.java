@@ -148,4 +148,37 @@ public class ModelBanffia extends ModelBasePalaeopedia {
             }
         }
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.0F, 0.3F);
+        this.setRotateAngle(body4, 0.0F, 0.0F, 0.3F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.3F);
+        this.setRotateAngle(body6, 0.0F, 0.0F, 0.2F);
+        this.setRotateAngle(body7, 0.0F, 0.0F, 0.2F);
+        this.body.offsetX = -0.0F;
+        this.body.offsetY = -0.0270041F;
+        this.body.offsetZ = 0.035F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, 0.0F, 0.3F);
+        this.setRotateAngle(body4, 0.0F, 0.0F, 0.3F);
+        this.setRotateAngle(body5, 0.0F, 0.2F, 0.3F);
+        this.setRotateAngle(body6, 0.0F, 0.0F, 0.2F);
+        this.setRotateAngle(body7, 0.0F, 0.0F, 0.2F);
+        this.body.rotateAngleX = 1.5707963F;
+        this.body.offsetX = -0.0043111F;
+        this.body.offsetY = -0.2310188F;
+        this.body.offsetZ = -0.0060517F;
+        this.body.render(0.01F);
+        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

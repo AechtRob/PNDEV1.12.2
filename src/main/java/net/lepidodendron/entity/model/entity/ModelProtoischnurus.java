@@ -470,5 +470,15 @@ public class ModelProtoischnurus extends ModelBasePalaeopedia {
         animator.resetKeyframe(4);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.Protoischnurus.offsetX = -0.0F;
+        this.Protoischnurus.offsetY = 0.1880662F;
+        this.Protoischnurus.offsetZ = 0.0062728F;
+        this.Protoischnurus.render(0.01F);
+        this.Protoischnurus.offsetX = this.Protoischnurus.offsetY = this.Protoischnurus.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }
 

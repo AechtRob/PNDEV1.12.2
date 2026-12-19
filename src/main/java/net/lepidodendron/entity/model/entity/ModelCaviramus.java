@@ -612,4 +612,38 @@ public class ModelCaviramus extends ModelBasePalaeopedia {
         animator.resetKeyframe(10);
 
     }
+
+    public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.jaw.rotateAngleX = (float) Math.toRadians(25);
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = 0.0753248F;
+        this.hips.offsetZ = -0.1396819F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticWall(float f) {
+        resetToDefaultPose();
+        this.jaw.rotateAngleX = (float) Math.toRadians(25);
+        this.hips.rotateAngleY = 1.5707963F;
+        this.hips.offsetX = -0.0896819F;
+        this.hips.offsetY = -0.083244F;
+        this.hips.offsetZ = -0.2297938F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
+
+    public void renderStaticSuspended(float f) {
+        resetToDefaultPose();
+        this.jaw.rotateAngleX = (float) Math.toRadians(25);
+        this.hips.offsetX = -0.0F;
+        this.hips.offsetY = -0.142311F;
+        this.hips.offsetZ = 0.0474245F;
+        this.hips.render(0.01F);
+        this.hips.offsetX = this.hips.offsetY = this.hips.offsetZ = 0.0F;
+        resetToDefaultPose();
+    }
 }

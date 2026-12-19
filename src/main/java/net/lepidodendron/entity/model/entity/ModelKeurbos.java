@@ -539,11 +539,19 @@ public class ModelKeurbos extends ModelBasePalaeopedia {
         this.head.render(f5 );
     }
     public void renderStaticFloor(float f) {
+        resetToDefaultPose();
+        this.setRotateAngle(body, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(body2, 0.0F, 0.3F, 0.0F);
+        this.setRotateAngle(body3, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(body4, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(body5, 0.0F, -0.3F, 0.0F);
+        this.setRotateAngle(body6, 0.0F, 0.3F, 0.0F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.1F);
-        this.head.offsetX = -0.014F;
-        this.head.offsetY = -0.1F;
-        this.head.offsetZ = -0.02F;
+        this.head.offsetX = -0.0095701F;
+        this.head.offsetY = 0.0371172F;
+        this.head.offsetZ = 0.0185899F;
         this.head.render(0.01F);
+        this.head.offsetX = this.head.offsetY = this.head.offsetZ = 0.0F;
         resetToDefaultPose();
     }
     @Override
