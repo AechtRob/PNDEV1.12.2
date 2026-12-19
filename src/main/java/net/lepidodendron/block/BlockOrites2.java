@@ -47,7 +47,7 @@ public class BlockOrites2 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:orites2")
 	public static final Block block = null;
 	public BlockOrites2(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.orites);
+		super(instance, LepidodendronSorter.orites2);
 	}
 
 	@Override

@@ -19,7 +19,7 @@ public class ItemFossilCarboniferous extends ElementsLepidodendronMod.ModElement
 	public static final Item block = null;
 
 	public ItemFossilCarboniferous(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_carboniferous);
+		super(instance, LepidodendronSorter.fossil_drop_carboniferous);
 	}
 
 	@Override

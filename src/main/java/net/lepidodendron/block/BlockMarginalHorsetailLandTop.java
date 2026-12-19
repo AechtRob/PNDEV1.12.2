@@ -45,7 +45,7 @@ public class BlockMarginalHorsetailLandTop extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:marginal_horsetail_land_top")
 	public static final Block block = null;
 	public BlockMarginalHorsetailLandTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.marginal_horsetail_land);
+		super(instance, LepidodendronSorter.marginal_horsetail_block);
 	}
 
 	@Override

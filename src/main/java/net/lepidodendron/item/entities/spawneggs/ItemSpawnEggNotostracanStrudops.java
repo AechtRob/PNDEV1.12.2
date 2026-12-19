@@ -29,7 +29,7 @@ public class ItemSpawnEggNotostracanStrudops extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_notostracan_strudops")
 	public static final Item block = null;
 	public ItemSpawnEggNotostracanStrudops(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.strudops_raw);
+		super(instance, LepidodendronSorter.spawn_egg_notostracan_strudops);
 	}
 
 	@Override

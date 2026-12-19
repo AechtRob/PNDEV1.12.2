@@ -43,7 +43,7 @@ public class BlockLabBenchHopper extends ElementsLepidodendronMod.ModElement {
 	public static final Block block = null;
 
 	public BlockLabBenchHopper(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lab_bench);
+		super(instance, LepidodendronSorter.lab_bench_hopper);
 	}
 
 	@Override

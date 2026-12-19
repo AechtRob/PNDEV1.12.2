@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraDunbaria extends ElementsLepidodendron
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_dunbaria")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraDunbaria(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_dunbaria_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_dunbaria);
 	}
 
 	@Override

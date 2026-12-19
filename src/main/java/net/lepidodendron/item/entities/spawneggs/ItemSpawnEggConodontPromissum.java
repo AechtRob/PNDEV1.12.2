@@ -29,7 +29,7 @@ public class ItemSpawnEggConodontPromissum extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_conodont_promissum")
 	public static final Item block = null;
 	public ItemSpawnEggConodontPromissum(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.promissum_raw);
+		super(instance, LepidodendronSorter.spawn_egg_conodont_promissum);
 	}
 
 	@Override

@@ -36,7 +36,7 @@ public class BlockSymplocopterisTop extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:symplocopteris_top")
 	public static final Block block = null;
 	public BlockSymplocopterisTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.symplocopteris);
+		super(instance, LepidodendronSorter.symplocopteris_block);
 	}
 
 	@Override

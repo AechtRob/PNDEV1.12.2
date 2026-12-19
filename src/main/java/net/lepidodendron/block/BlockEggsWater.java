@@ -55,7 +55,7 @@ public class BlockEggsWater extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:eggs_water")
 	public static final Block block = null;
 	public BlockEggsWater(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.eggs);
+		super(instance, LepidodendronSorter.eggs_water);
 	}
 
 	@Override

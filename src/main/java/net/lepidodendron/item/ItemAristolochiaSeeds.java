@@ -20,7 +20,7 @@ public class ItemAristolochiaSeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:aristolochia_seeds")
 	public static final Item block = null;
 	public ItemAristolochiaSeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.aristolochia);
+		super(instance, LepidodendronSorter.aristolochia_seeds);
 	}
 
 	@Override

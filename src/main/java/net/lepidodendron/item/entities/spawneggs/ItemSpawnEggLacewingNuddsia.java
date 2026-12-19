@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingNuddsia extends ElementsLepidodendronMod.ModEle
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_nuddsia")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingNuddsia(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.nuddsia_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_nuddsia);
 	}
 
 	@Override

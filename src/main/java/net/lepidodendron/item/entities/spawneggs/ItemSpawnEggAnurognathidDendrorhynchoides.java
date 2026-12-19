@@ -29,7 +29,7 @@ public class ItemSpawnEggAnurognathidDendrorhynchoides extends ElementsLepidoden
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_anurognathid_dendrorhynchoides")
 	public static final Item block = null;
 	public ItemSpawnEggAnurognathidDendrorhynchoides(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.anurognathid_dendrorhynchoides_raw);
+		super(instance, LepidodendronSorter.spawn_egg_anurognathid_dendrorhynchoides);
 	}
 
 	@Override

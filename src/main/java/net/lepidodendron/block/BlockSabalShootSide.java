@@ -35,7 +35,7 @@ public class BlockSabalShootSide extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:sabal_shoot_side")
 	public static final Block block = null;
 	public BlockSabalShootSide(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sabal_shoot_side_02);
+		super(instance, LepidodendronSorter.sabal_shoot_side);
 	}
 
 	@Override

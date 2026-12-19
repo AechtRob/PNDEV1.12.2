@@ -60,7 +60,7 @@ public class BlockCrinoidMonstrocrinus2 extends ElementsLepidodendronMod.ModElem
 	@GameRegistry.ObjectHolder("lepidodendron:crinoid_monstrocrinus_2")
 	public static final Block block = null;
 	public BlockCrinoidMonstrocrinus2(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.crinoid_monstrocrinus);
+		super(instance, LepidodendronSorter.crinoid_monstrocrinus_2);
 	}
 
 	@Override

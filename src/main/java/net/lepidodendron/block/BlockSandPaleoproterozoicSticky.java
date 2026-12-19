@@ -29,7 +29,7 @@ public class BlockSandPaleoproterozoicSticky extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:sand_paleoproterozoic_sticky")
 	public static final Block block = null;
 	public BlockSandPaleoproterozoicSticky(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sand_paleoproterozoic);
+		super(instance, LepidodendronSorter.sand_paleoproterozoic_sticky);
 	}
 
 	@Override

@@ -20,7 +20,7 @@ public class ItemButtercupSeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:buttercup_seeds")
 	public static final Item block = null;
 	public ItemButtercupSeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.buttercup);
+		super(instance, LepidodendronSorter.buttercup_seeds);
 	}
 
 	@Override

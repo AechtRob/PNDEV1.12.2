@@ -40,7 +40,7 @@ public class BlockBellendenaSeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:bellendena_seeds")
 	public static final Block block = null;
 	public BlockBellendenaSeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.bellendena);
+		super(instance, LepidodendronSorter.bellendena_seeds);
 	}
 
 	@Override

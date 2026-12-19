@@ -38,7 +38,7 @@ public class BlockSphenopterisSeedTop extends ElementsLepidodendronMod.ModElemen
 	@GameRegistry.ObjectHolder("lepidodendron:sphenopteris_seed_top")
 	public static final Block block = null;
 	public BlockSphenopterisSeedTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sphenopteris_seed);
+		super(instance, LepidodendronSorter.sphenopteris_seed_block);
 	}
 
 	@Override

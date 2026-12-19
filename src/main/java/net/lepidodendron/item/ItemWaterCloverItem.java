@@ -40,7 +40,7 @@ public class ItemWaterCloverItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:water_clover_item")
 	public static final Item block = null;
 	public ItemWaterCloverItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.water_clover);
+		super(instance, LepidodendronSorter.water_clover_item);
 	}
 
 	@Override

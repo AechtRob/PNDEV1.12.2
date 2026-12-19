@@ -48,7 +48,7 @@ public class BlockLesleyaCone extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:lesleya_shoot_cone")
 	public static final Block block = null;
 	public BlockLesleyaCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lesleya_cone);
+		super(instance, LepidodendronSorter.lesleya_shoot_cone);
 	}
 
 	@Override

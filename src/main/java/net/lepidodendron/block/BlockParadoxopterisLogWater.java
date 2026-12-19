@@ -47,7 +47,7 @@ public class BlockParadoxopterisLogWater extends ElementsLepidodendronMod.ModEle
 	@GameRegistry.ObjectHolder("lepidodendron:paradoxopteris_log_water")
 	public static final Block block = null;
 	public BlockParadoxopterisLogWater(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.paradoxopteris_log);
+		super(instance, LepidodendronSorter.paradoxopteris_log_water);
 	}
 
 	@Override

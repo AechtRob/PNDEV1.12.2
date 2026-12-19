@@ -21,7 +21,7 @@ public class ItemAetosauroidesRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:aetosauroides_raw_f")
 	public static final Item block = null;
 	public ItemAetosauroidesRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.aetosauroides_raw);
+		super(instance, LepidodendronSorter.aetosauroides_raw_f);
 	}
 
 	@Override

@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodLatzelia extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_latzelia")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodLatzelia(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.latzelia_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_latzelia);
 	}
 
 	@Override

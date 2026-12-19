@@ -28,7 +28,7 @@ public class ItemSpawnEggPalaeontinidPachypsyche extends ElementsLepidodendronMo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeontinid_pachypsyche")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeontinidPachypsyche(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.pachypsyche_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeontinid_pachypsyche);
 	}
 
 	@Override

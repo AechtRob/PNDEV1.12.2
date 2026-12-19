@@ -32,7 +32,7 @@ public class ItemZirconGlassDoorItem extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:zircon_glass_door_item")
 	public static final Item block = null;
 	public ItemZirconGlassDoorItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.zircon_glass_door);
+		super(instance, LepidodendronSorter.zircon_glass_door_item);
 	}
 
 	@Override

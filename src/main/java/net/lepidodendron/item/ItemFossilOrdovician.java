@@ -19,7 +19,7 @@ public class ItemFossilOrdovician extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilOrdovician(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_ordovician);
+		super(instance, LepidodendronSorter.fossil_drop_ordovician);
 	}
 
 	@Override

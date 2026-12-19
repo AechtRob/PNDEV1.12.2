@@ -47,7 +47,7 @@ public class BlockTelopea4 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:telopea4")
 	public static final Block block = null;
 	public BlockTelopea4(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.telopea);
+		super(instance, LepidodendronSorter.telopea4);
 	}
 
 	@Override

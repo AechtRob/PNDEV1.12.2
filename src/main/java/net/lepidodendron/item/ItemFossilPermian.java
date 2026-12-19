@@ -19,7 +19,7 @@ public class ItemFossilPermian extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilPermian(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_permian);
+		super(instance, LepidodendronSorter.fossil_drop_permian);
 	}
 
 	@Override

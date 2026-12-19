@@ -33,7 +33,7 @@ public class BlockLiriodendritesLeaves extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:liriodendrites_leaves")
 	public static final Block block = null;
 	public BlockLiriodendritesLeaves(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.liriodendron_leaves);
+		super(instance, LepidodendronSorter.liriodendrites_leaves);
 	}
 
 	@Override

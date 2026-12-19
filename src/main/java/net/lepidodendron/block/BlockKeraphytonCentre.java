@@ -44,7 +44,7 @@ public class BlockKeraphytonCentre extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:keraphyton_centre")
 	public static final Block block = null;
 	public BlockKeraphytonCentre(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.keraphyton);
+		super(instance, LepidodendronSorter.keraphyton_centre);
 	}
 
 	@Override

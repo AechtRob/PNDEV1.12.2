@@ -35,7 +35,7 @@ public class BlockCoalTarProcessorCentre extends ElementsLepidodendronMod.ModEle
 	@GameRegistry.ObjectHolder("lepidodendron:coal_tar_processor_centre")
 	public static final Block block = null;
 	public BlockCoalTarProcessorCentre(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.coal_tar_processor);
+		super(instance, LepidodendronSorter.coal_tar_processor_block);
 	}
 
 	@Override

@@ -43,7 +43,7 @@ public class BlockTrapAirTop extends ElementsLepidodendronMod.ModElement {
 	public static final Block block = null;
 
 	public BlockTrapAirTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.trap_air);
+		super(instance, LepidodendronSorter.trap_air_block);
 	}
 
 	@Override

@@ -22,7 +22,7 @@ public class ItemChestnutRoasted extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:chestnut_roasted")
 	public static final Item block = null;
 	public ItemChestnutRoasted(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.chestnut);
+		super(instance, LepidodendronSorter.chestnut_roasted);
 	}
 
 	@Override

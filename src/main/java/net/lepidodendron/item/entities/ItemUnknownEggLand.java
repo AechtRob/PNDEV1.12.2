@@ -35,7 +35,7 @@ public class ItemUnknownEggLand extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:eggs_generic_land")
 	public static final Item block = null;
 	public ItemUnknownEggLand(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.eggs_generic);
+		super(instance, LepidodendronSorter.eggs_generic_land);
 	}
 
 	@Override

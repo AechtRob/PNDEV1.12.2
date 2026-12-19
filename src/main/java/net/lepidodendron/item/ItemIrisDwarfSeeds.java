@@ -20,7 +20,7 @@ public class ItemIrisDwarfSeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:iris_dwarf_seeds")
 	public static final Item block = null;
 	public ItemIrisDwarfSeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.iris_dwarf);
+		super(instance, LepidodendronSorter.iris_dwarf_seeds);
 	}
 
 	@Override

@@ -42,7 +42,7 @@ public class BlockCornusmas2Flower extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:cornusmas2_flower")
 	public static final Block block = null;
 	public BlockCornusmas2Flower(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.cornusmas);
+		super(instance, LepidodendronSorter.cornusmas_flower);
 	}
 
 	@Override

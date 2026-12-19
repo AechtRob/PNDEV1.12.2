@@ -28,7 +28,7 @@ public class ItemSpawnEggKalligrammatidLiassopsychops extends ElementsLepidodend
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_kalligrammatid_liassopsychops")
 	public static final Item block = null;
 	public ItemSpawnEggKalligrammatidLiassopsychops(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.kalligrammatid_liassopsychops_raw);
+		super(instance, LepidodendronSorter.spawn_egg_kalligrammatid_liassopsychops);
 	}
 
 	@Override

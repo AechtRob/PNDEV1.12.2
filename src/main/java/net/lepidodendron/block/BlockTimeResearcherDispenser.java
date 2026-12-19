@@ -52,7 +52,7 @@ public class BlockTimeResearcherDispenser extends ElementsLepidodendronMod.ModEl
 	public static final Block block = null;
 
 	public BlockTimeResearcherDispenser(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_dispenser);
 	}
 
 	@Override

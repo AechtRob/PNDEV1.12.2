@@ -19,7 +19,7 @@ public class ItemFossilDevonian extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilDevonian(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_devonian);
+		super(instance, LepidodendronSorter.fossil_drop_devonian);
 	}
 
 	@Override

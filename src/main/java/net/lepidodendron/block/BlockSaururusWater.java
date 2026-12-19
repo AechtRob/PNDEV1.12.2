@@ -46,7 +46,7 @@ public class BlockSaururusWater extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:saururus_water")
 	public static final Block block = null;
 	public BlockSaururusWater(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.saururus);
+		super(instance, LepidodendronSorter.saururus_water);
 	}
 
 	@Override

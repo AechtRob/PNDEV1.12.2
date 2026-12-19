@@ -21,7 +21,7 @@ public class ItemMaghriboselacheRawF extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:maghriboselache_raw_f")
 	public static final Item block = null;
 	public ItemMaghriboselacheRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.maghriboselache_raw);
+		super(instance, LepidodendronSorter.maghriboselache_raw_f);
 	}
 
 	@Override

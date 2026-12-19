@@ -21,7 +21,7 @@ public class ItemMicrovenatorRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:microvenator_raw_f")
 	public static final Item block = null;
 	public ItemMicrovenatorRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.microvenator_raw);
+		super(instance, LepidodendronSorter.microvenator_raw_f);
 	}
 
 	@Override

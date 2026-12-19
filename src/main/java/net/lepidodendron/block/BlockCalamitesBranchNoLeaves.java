@@ -42,7 +42,7 @@ public class BlockCalamitesBranchNoLeaves extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:calamites_branch_noleaves")
 	public static final Block block = null;
 	public BlockCalamitesBranchNoLeaves(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.calamites_branch);
+		super(instance, LepidodendronSorter.calamites_branch_noleaves);
 	}
 
 	@Override

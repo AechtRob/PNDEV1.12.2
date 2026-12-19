@@ -19,7 +19,7 @@ public class ItemHydrangeaFlowerWhite extends ElementsLepidodendronMod.ModElemen
 	@GameRegistry.ObjectHolder("lepidodendron:hydrangea_flower_white")
 	public static final Item block = null;
 	public ItemHydrangeaFlowerWhite(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hydrangea_flower);
+		super(instance, LepidodendronSorter.hydrangea_flower_white);
 	}
 
 	@Override

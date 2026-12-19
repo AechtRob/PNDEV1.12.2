@@ -34,7 +34,7 @@ public class BlockWireMeshFenceGate extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:wire_mesh_fence_gate")
 	public static final Block block = null;
 	public BlockWireMeshFenceGate(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.wire_mesh_fence);
+		super(instance, LepidodendronSorter.wire_mesh_fence_gate);
 	}
 
 	@Override

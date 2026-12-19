@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraHomaloneura extends ElementsLepidodend
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_homaloneura")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraHomaloneura(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_homaloneura_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_homaloneura);
 	}
 
 	@Override

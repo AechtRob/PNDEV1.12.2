@@ -27,7 +27,7 @@ public class ItemHederaFruit extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:hedera_fruit")
 	public static final Item block = null;
 	public ItemHederaFruit(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hedera_fruit);
+		super(instance, LepidodendronSorter.hedera_fruit_item);
 	}
 
 	@Override

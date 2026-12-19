@@ -28,7 +28,7 @@ public class ItemSpawnEggPalaeontinidEocicada extends ElementsLepidodendronMod.M
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeontinid_eocicada")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeontinidEocicada(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.eocicada_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeontinid_eocicada);
 	}
 
 	@Override

@@ -17,7 +17,7 @@ public class ItemTimeResearcherFinderTop extends ElementsLepidodendronMod.ModEle
 	@GameRegistry.ObjectHolder("lepidodendron:time_researcher_finder_top_item")
 	public static final Item block = null;
 	public ItemTimeResearcherFinderTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_finder_top_item);
 	}
 
 	@Override

@@ -21,7 +21,7 @@ public class ItemCtenurellaRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:ctenurella_raw_f")
 	public static final Item block = null;
 	public ItemCtenurellaRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.ctenurella_raw);
+		super(instance, LepidodendronSorter.ctenurella_raw_f);
 	}
 
 	@Override

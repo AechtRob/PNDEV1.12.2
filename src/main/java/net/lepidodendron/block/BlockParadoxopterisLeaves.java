@@ -39,7 +39,7 @@ public class BlockParadoxopterisLeaves extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:paradoxopteris_leaves_worldgen")
 	public static final Block block = null;
 	public BlockParadoxopterisLeaves(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.paradoxopteris_leaves);
+		super(instance, LepidodendronSorter.paradoxopteris_leaves_worldgen);
 	}
 
 	@Override

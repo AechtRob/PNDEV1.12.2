@@ -53,7 +53,7 @@ public class BlockLiriodendritesSapling extends ElementsLepidodendronMod.ModElem
 	@GameRegistry.ObjectHolder("lepidodendron:liriodendrites_sapling")
 	public static final Block block = null;
 	public BlockLiriodendritesSapling(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.liriodendron_sapling);
+		super(instance, LepidodendronSorter.liriodendrites_sapling);
 	}
 
 	@Override

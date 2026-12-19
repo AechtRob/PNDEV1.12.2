@@ -37,7 +37,7 @@ public class BlockBacterialLayerArchean extends ElementsLepidodendronMod.ModElem
 	@GameRegistry.ObjectHolder("lepidodendron:bacterial_layer_archean")
 	public static final Block block = null;
 	public BlockBacterialLayerArchean(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.bacterial_layer);
+		super(instance, LepidodendronSorter.bacterial_layer_archean);
 	}
 
 	@Override

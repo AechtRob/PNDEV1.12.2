@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingCretapsychops extends ElementsLepidodendronMod.
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_cretapsychops")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingCretapsychops(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lacewing_cretapsychops_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_cretapsychops);
 	}
 
 	@Override

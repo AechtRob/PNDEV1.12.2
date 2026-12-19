@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraLycocercus extends ElementsLepidodendr
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_lycocercus")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraLycocercus(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_lycocercus_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_lycocercus);
 	}
 
 	@Override

@@ -35,7 +35,7 @@ public class ItemAcidBath extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:acid_bath_item")
 	public static final Item block = null;
 	public ItemAcidBath(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.acid_bath);
+		super(instance, LepidodendronSorter.acid_bath_item);
 	}
 
 	@Override

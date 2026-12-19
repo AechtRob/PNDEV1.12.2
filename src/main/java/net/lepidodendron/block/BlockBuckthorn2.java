@@ -44,7 +44,7 @@ public class BlockBuckthorn2 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:buckthorn2")
 	public static final Block block = null;
 	public BlockBuckthorn2(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.buckthorn);
+		super(instance, LepidodendronSorter.buckthorn2);
 	}
 
 	@Override

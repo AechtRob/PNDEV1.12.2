@@ -20,7 +20,7 @@ public class ItemChloranthusSeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:chloranthus_seeds")
 	public static final Item block = null;
 	public ItemChloranthusSeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.chloranthus);
+		super(instance, LepidodendronSorter.chloranthus_seeds);
 	}
 
 	@Override

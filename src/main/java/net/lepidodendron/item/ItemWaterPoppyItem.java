@@ -40,7 +40,7 @@ public class ItemWaterPoppyItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:water_poppy_item")
 	public static final Item block = null;
 	public ItemWaterPoppyItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.water_poppy);
+		super(instance, LepidodendronSorter.water_poppy_item);
 	}
 
 	@Override

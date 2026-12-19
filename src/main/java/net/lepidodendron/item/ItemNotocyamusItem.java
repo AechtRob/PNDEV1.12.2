@@ -40,7 +40,7 @@ public class ItemNotocyamusItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:notocyamus_item")
 	public static final Item block = null;
 	public ItemNotocyamusItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.notocyamus);
+		super(instance, LepidodendronSorter.notocyamus_item);
 	}
 
 	@Override

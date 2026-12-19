@@ -47,7 +47,7 @@ public class BlockAlgalReefSticky extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:algal_reef_sticky")
 	public static final Block block = null;
 	public BlockAlgalReefSticky(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.algal_reef);
+		super(instance, LepidodendronSorter.algal_reef_sticky);
 	}
 
 	@Override

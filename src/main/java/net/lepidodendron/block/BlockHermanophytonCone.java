@@ -48,7 +48,7 @@ public class BlockHermanophytonCone extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:hermanophyton_shoot_cone")
 	public static final Block block = null;
 	public BlockHermanophytonCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hermanophyton_cone);
+		super(instance, LepidodendronSorter.hermanophyton_shoot_cone);
 	}
 
 	@Override

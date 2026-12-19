@@ -28,7 +28,7 @@ public class ItemSpawnEggDragonfly extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_dragonfly")
 	public static final Item block = null;
 	public ItemSpawnEggDragonfly(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.dragonfly_dragonfly1_raw);
+		super(instance, LepidodendronSorter.spawn_egg_dragonfly);
 	}
 
 	@Override

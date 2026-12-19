@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodJuliform extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_juliform")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodJuliform(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.juliform_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_juliform);
 	}
 
 	@Override

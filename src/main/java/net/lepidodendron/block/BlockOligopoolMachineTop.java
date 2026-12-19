@@ -38,7 +38,7 @@ public class BlockOligopoolMachineTop extends ElementsLepidodendronMod.ModElemen
 	@GameRegistry.ObjectHolder("lepidodendron:oligopool_machine_top")
 	public static final Block block = null;
 	public BlockOligopoolMachineTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.oligopool_machine);
+		super(instance, LepidodendronSorter.oligopool_machine_top);
 	}
 
 	@Override

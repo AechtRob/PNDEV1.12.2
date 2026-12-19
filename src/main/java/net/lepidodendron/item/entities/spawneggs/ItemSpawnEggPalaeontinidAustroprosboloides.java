@@ -28,7 +28,7 @@ public class ItemSpawnEggPalaeontinidAustroprosboloides extends ElementsLepidode
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeontinid_austroprosboloides")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeontinidAustroprosboloides(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.austroprosboloides_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeontinid_austroprosboloides);
 	}
 
 	@Override

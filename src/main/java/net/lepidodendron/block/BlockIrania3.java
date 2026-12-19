@@ -47,7 +47,7 @@ public class BlockIrania3 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:irania3")
 	public static final Block block = null;
 	public BlockIrania3(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.irania);
+		super(instance, LepidodendronSorter.irania3);
 	}
 
 	@Override

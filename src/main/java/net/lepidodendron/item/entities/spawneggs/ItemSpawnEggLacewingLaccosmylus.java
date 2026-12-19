@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingLaccosmylus extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_laccosmylus")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingLaccosmylus(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lacewing_laccosmylus_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_laccosmylus);
 	}
 
 	@Override

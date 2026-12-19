@@ -28,7 +28,7 @@ public class BlockGravelSticky extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:gravel_sticky")
 	public static final Block block = null;
 	public BlockGravelSticky(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sand_sticky);
+		super(instance, LepidodendronSorter.gravel_sticky);
 	}
 
 	@Override

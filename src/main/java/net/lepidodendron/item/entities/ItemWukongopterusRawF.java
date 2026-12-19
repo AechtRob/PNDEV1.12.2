@@ -21,7 +21,7 @@ public class ItemWukongopterusRawF extends ElementsLepidodendronMod.ModElement {
     @GameRegistry.ObjectHolder("lepidodendron:wukongopterus_raw_f")
     public static final Item block = null;
     public ItemWukongopterusRawF(ElementsLepidodendronMod instance) {
-        super(instance, LepidodendronSorter.wukongopterus_raw);
+        super(instance, LepidodendronSorter.wukongopterus_raw_f);
     }
 
     @Override

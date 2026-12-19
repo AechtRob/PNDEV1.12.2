@@ -19,7 +19,7 @@ public class ItemBombacoxylonFlower extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:bombacoxylon_flower")
 	public static final Item block = null;
 	public ItemBombacoxylonFlower(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sycamore_seeds);
+		super(instance, LepidodendronSorter.bombacoxylon_flower);
 	}
 
 	@Override

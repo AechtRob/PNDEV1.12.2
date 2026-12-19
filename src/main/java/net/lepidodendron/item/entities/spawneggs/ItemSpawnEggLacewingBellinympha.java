@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingBellinympha extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_bellinympha")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingBellinympha(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lacewing_bellinympha_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_bellinympha);
 	}
 
 	@Override

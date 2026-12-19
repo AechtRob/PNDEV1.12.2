@@ -33,7 +33,7 @@ public class ItemBatHeadItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:bat_head_item")
 	public static final Item block = null;
 	public ItemBatHeadItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.bat_head);
+		super(instance, LepidodendronSorter.bat_head_item);
 	}
 
 	@Override

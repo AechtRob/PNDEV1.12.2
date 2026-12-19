@@ -35,7 +35,7 @@ public class BlockZirconGlassTile extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:zircon_glass_tile")
 	public static final Block block = null;
 	public BlockZirconGlassTile(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.zircon_glass);
+		super(instance, LepidodendronSorter.zircon_glass_tile);
 	}
 
 	@Override

@@ -45,7 +45,7 @@ public class BlockOliveLeavesBerries extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:olive_leaves_berries")
 	public static final Block block = null;
 	public BlockOliveLeavesBerries(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.olive_leaves);
+		super(instance, LepidodendronSorter.olive_leaves_berries);
 	}
 
 	@Override

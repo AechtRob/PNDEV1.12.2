@@ -21,7 +21,7 @@ public class ItemPtyktoptychionRawF extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:ptyktoptychion_raw_f")
 	public static final Item block = null;
 	public ItemPtyktoptychionRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.ptyktoptychion_raw);
+		super(instance, LepidodendronSorter.ptyktoptychion_raw_f);
 	}
 
 	@Override

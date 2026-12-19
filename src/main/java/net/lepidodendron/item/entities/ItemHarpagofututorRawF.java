@@ -21,7 +21,7 @@ public class ItemHarpagofututorRawF extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:harpagofututor_raw_f")
 	public static final Item block = null;
 	public ItemHarpagofututorRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.harpagofututor_raw);
+		super(instance, LepidodendronSorter.harpagofututor_raw_f);
 	}
 
 	@Override

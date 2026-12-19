@@ -29,7 +29,7 @@ public class ItemGuanoBall extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemGuanoBall(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.guano);
+		super(instance, LepidodendronSorter.guano_ball);
 	}
 
 	@Override

@@ -29,7 +29,7 @@ public class ItemSpawnEggAnurognathidSinomacrops extends ElementsLepidodendronMo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_anurognathid_sinomacrops")
 	public static final Item block = null;
 	public ItemSpawnEggAnurognathidSinomacrops(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.anurognathid_sinomacrops_raw);
+		super(instance, LepidodendronSorter.spawn_egg_anurognathid_sinomacrops);
 	}
 
 	@Override

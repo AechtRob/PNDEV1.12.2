@@ -40,7 +40,7 @@ public class ItemSalviniaItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:salvinia_item")
 	public static final Item block = null;
 	public ItemSalviniaItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.salvinia);
+		super(instance, LepidodendronSorter.salvinia_item);
 	}
 
 	@Override

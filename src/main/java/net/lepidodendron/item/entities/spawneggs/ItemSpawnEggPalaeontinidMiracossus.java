@@ -28,7 +28,7 @@ public class ItemSpawnEggPalaeontinidMiracossus extends ElementsLepidodendronMod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeontinid_miracossus")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeontinidMiracossus(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.miracossus_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeontinid_miracossus);
 	}
 
 	@Override

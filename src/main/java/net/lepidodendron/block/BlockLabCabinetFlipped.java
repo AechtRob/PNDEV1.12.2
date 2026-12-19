@@ -22,7 +22,7 @@ public class BlockLabCabinetFlipped extends ElementsLepidodendronMod.ModElement 
 	public static final Block block = null;
 
 	public BlockLabCabinetFlipped(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lab_cabinet);
+		super(instance, LepidodendronSorter.lab_cabinet_flipped);
 	}
 
 	@Override

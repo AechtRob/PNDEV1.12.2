@@ -29,7 +29,7 @@ public class ItemSpawnEggConodontHindeodus extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_conodont_hindeodus")
 	public static final Item block = null;
 	public ItemSpawnEggConodontHindeodus(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hindeodus_raw);
+		super(instance, LepidodendronSorter.spawn_egg_conodont_hindeodus);
 	}
 
 	@Override

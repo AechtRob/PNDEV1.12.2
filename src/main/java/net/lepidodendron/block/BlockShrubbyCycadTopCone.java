@@ -46,7 +46,7 @@ public class BlockShrubbyCycadTopCone extends ElementsLepidodendronMod.ModElemen
 	@GameRegistry.ObjectHolder("lepidodendron:shrubby_cycad_top_cone")
 	public static final Block block = null;
 	public BlockShrubbyCycadTopCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.shrubby_cycad);
+		super(instance, LepidodendronSorter.shrubby_cycad_top_cone);
 	}
 
 	@Override

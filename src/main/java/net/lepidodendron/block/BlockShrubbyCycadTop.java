@@ -43,7 +43,7 @@ public class BlockShrubbyCycadTop extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:shrubby_cycad_top")
 	public static final Block block = null;
 	public BlockShrubbyCycadTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.shrubby_cycad);
+		super(instance, LepidodendronSorter.shrubby_cycad_top);
 	}
 
 	@Override

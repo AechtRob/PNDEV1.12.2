@@ -36,7 +36,7 @@ public class BlockLiquidambarLeavesAutumn extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:liquidambar_leaves_autumn")
 	public static final Block block = null;
 	public BlockLiquidambarLeavesAutumn(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.liquidambar_leaves);
+		super(instance, LepidodendronSorter.liquidambar_leaves_autumn);
 	}
 
 	@Override

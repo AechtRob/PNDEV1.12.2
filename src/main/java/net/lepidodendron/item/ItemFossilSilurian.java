@@ -19,7 +19,7 @@ public class ItemFossilSilurian extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilSilurian(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_silurian);
+		super(instance, LepidodendronSorter.fossil_drop_silurian);
 	}
 
 	@Override

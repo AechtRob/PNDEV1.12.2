@@ -42,7 +42,7 @@ public class BlockLophosoriaCentreEast extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:lophosoria_centre_east")
 	public static final Block block = null;
 	public BlockLophosoriaCentreEast(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lophosoria);
+		super(instance, LepidodendronSorter.lophosoria_centre_east);
 	}
 
 	@Override

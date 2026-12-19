@@ -48,7 +48,7 @@ public class BlockAntarcticycasCone extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:antarcticycas_shoot_cone")
 	public static final Block block = null;
 	public BlockAntarcticycasCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.antarcticycas_cone);
+		super(instance, LepidodendronSorter.antarcticycas_shoot_cone);
 	}
 
 	@Override

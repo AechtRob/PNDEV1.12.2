@@ -28,7 +28,7 @@ public class ItemSpawnEggMegasecopteraSylvohymen extends ElementsLepidodendronMo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_megasecoptera_sylvohymen")
 	public static final Item block = null;
 	public ItemSpawnEggMegasecopteraSylvohymen(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.megasecoptera_sylvohymen_raw);
+		super(instance, LepidodendronSorter.spawn_egg_megasecoptera_sylvohymen);
 	}
 
 	@Override

@@ -19,7 +19,7 @@ public class ItemFossilCretaceous extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilCretaceous(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_cretaceous);
+		super(instance, LepidodendronSorter.fossil_drop_cretaceous);
 	}
 
 	@Override

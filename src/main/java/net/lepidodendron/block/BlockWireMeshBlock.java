@@ -28,7 +28,7 @@ public class BlockWireMeshBlock extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:wire_mesh_block")
 	public static final Block block = null;
 	public BlockWireMeshBlock(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.wire_mesh_fence);
+		super(instance, LepidodendronSorter.wire_mesh_block);
 	}
 
 	@Override

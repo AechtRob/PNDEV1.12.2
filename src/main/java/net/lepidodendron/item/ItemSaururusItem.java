@@ -42,7 +42,7 @@ public class ItemSaururusItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:saururus_item")
 	public static final Item block = null;
 	public ItemSaururusItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.saururus);
+		super(instance, LepidodendronSorter.saururus_item);
 	}
 
 	@Override

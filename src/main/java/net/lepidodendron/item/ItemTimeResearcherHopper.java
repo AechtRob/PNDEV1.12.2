@@ -17,7 +17,7 @@ public class ItemTimeResearcherHopper extends ElementsLepidodendronMod.ModElemen
 	@GameRegistry.ObjectHolder("lepidodendron:time_researcher_hopper_item")
 	public static final Item block = null;
 	public ItemTimeResearcherHopper(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_hopper_item);
 	}
 
 	@Override

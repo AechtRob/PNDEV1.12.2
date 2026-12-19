@@ -30,7 +30,7 @@ public class BlockSandPaleoproterozoicWavy extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:sand_paleoproterozoic_wavy")
 	public static final Block block = null;
 	public BlockSandPaleoproterozoicWavy(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sand_paleoproterozoic);
+		super(instance, LepidodendronSorter.sand_paleoproterozoic_wavy);
 	}
 
 	@Override

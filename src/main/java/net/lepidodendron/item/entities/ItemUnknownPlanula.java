@@ -35,7 +35,7 @@ public class ItemUnknownPlanula extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:eggs_generic_planula")
 	public static final Item block = null;
 	public ItemUnknownPlanula(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.eggs_generic);
+		super(instance, LepidodendronSorter.eggs_generic_planula);
 	}
 
 	@Override

@@ -36,7 +36,7 @@ public class BlockGoldenLarchLeavesAutumn extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:golden_larch_leaves_autumn")
 	public static final Block block = null;
 	public BlockGoldenLarchLeavesAutumn(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.golden_larch_leaves);
+		super(instance, LepidodendronSorter.golden_larch_leaves_autumn);
 	}
 
 	@Override

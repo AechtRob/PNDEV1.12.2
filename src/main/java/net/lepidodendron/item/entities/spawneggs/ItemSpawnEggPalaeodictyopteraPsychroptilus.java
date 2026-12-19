@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraPsychroptilus extends ElementsLepidode
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_psychroptilus")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraPsychroptilus(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_psychroptilus_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_psychroptilus);
 	}
 
 	@Override

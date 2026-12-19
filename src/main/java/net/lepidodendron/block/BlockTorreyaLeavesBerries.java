@@ -45,7 +45,7 @@ public class BlockTorreyaLeavesBerries extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:torreya_leaves_berries")
 	public static final Block block = null;
 	public BlockTorreyaLeavesBerries(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.torreya_leaves);
+		super(instance, LepidodendronSorter.torreya_leaves_berries);
 	}
 
 	@Override

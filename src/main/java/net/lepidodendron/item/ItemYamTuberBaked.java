@@ -22,7 +22,7 @@ public class ItemYamTuberBaked extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:yam_tuber_cooked")
 	public static final Item block = null;
 	public ItemYamTuberBaked(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.yam_tuber);
+		super(instance, LepidodendronSorter.yam_tuber_cooked);
 	}
 
 	@Override

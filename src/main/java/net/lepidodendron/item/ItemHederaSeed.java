@@ -20,7 +20,7 @@ public class ItemHederaSeed extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:hedera_seeds")
 	public static final Item block = null;
 	public ItemHederaSeed(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hedera);
+		super(instance, LepidodendronSorter.hedera_seeds);
 	}
 
 	@Override

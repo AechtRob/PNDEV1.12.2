@@ -17,7 +17,7 @@ public class ItemNesting extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:nesting")
 	public static final Item block = null;
 	public ItemNesting(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.nest);
+		super(instance, LepidodendronSorter.nesting);
 	}
 
 	@Override

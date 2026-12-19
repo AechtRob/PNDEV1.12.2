@@ -21,7 +21,7 @@ public class ItemPeonySeeds extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:peony_seeds")
 	public static final Item block = null;
 	public ItemPeonySeeds(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.rose_ancient_seeds);
+		super(instance, LepidodendronSorter.peony_seeds);
 	}
 
 	@Override

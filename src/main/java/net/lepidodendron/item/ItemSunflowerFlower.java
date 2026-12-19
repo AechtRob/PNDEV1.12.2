@@ -19,7 +19,7 @@ public class ItemSunflowerFlower extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:sunflower_flower")
 	public static final Item block = null;
 	public ItemSunflowerFlower(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.rose_flower);
+		super(instance, LepidodendronSorter.sunflower_flower);
 	}
 
 	@Override

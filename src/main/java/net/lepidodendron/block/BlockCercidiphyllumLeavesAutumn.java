@@ -33,7 +33,7 @@ public class BlockCercidiphyllumLeavesAutumn extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:cercidiphyllum_leaves_autumn")
 	public static final Block block = null;
 	public BlockCercidiphyllumLeavesAutumn(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.cercidiphyllum_leaves);
+		super(instance, LepidodendronSorter.cercidiphyllum_leaves_autumn);
 	}
 
 	@Override

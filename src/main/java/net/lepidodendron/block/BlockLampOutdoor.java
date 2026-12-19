@@ -39,7 +39,7 @@ public class BlockLampOutdoor extends ElementsLepidodendronMod.ModElement {
 	public static final Block block = null;
 
 	public BlockLampOutdoor(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lamp);
+		super(instance, LepidodendronSorter.lamp_outdoor);
 	}
 
 	@Override

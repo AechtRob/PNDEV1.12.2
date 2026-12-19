@@ -48,7 +48,7 @@ public class BlockAmentotaxusBerries extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:amentotaxus_berries")
 	public static final Block block = null;
 	public BlockAmentotaxusBerries(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.amentotaxus);
+		super(instance, LepidodendronSorter.amentotaxus_berries_block);
 	}
 
 	@Override

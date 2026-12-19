@@ -29,7 +29,7 @@ public class ItemSpawnEggAnurognathidCascocauda extends ElementsLepidodendronMod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_anurognathid_cascocauda")
 	public static final Item block = null;
 	public ItemSpawnEggAnurognathidCascocauda(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.anurognathid_cascocauda_raw);
+		super(instance, LepidodendronSorter.spawn_egg_anurognathid_cascocauda);
 	}
 
 	@Override

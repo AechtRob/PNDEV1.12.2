@@ -53,7 +53,7 @@ public class BlockDawnRedwoodSaplingAutumn extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:dawn_redwood_sapling_autumn")
 	public static final Block block = null;
 	public BlockDawnRedwoodSaplingAutumn(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.dawn_redwood_sapling);
+		super(instance, LepidodendronSorter.dawn_redwood_sapling_autumn);
 	}
 
 	@Override

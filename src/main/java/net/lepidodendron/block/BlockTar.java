@@ -44,7 +44,7 @@ public class BlockTar extends ElementsLepidodendronMod.ModElement {
 	public static final Item item = null;
 	private Fluid fluid;
 	public BlockTar(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.resin);
+		super(instance, LepidodendronSorter.tar);
 		fluid = new Fluid("pn_tar", new ResourceLocation("lepidodendron:blocks/tarstill"), new ResourceLocation("lepidodendron:blocks/tarflow"))
 				.setLuminosity(0).setDensity(1000).setViscosity(20000).setGaseous(false);
 	}

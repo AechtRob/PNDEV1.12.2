@@ -21,7 +21,7 @@ public class ItemPseudoctenisCone extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:pseudoctenis_cone")
 	public static final Item block = null;
 	public ItemPseudoctenisCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.pseudoctenis_cone);
+		super(instance, LepidodendronSorter.pseudoctenis_cone_item);
 	}
 
 	@Override

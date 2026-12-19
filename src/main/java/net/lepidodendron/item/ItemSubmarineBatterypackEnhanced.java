@@ -36,7 +36,7 @@ public class ItemSubmarineBatterypackEnhanced extends ElementsLepidodendronMod.M
 	@GameRegistry.ObjectHolder("lepidodendron:battery_submarine_enhanced_item")
 	public static final Item block = null;
 	public ItemSubmarineBatterypackEnhanced(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.battery_submarine);
+		super(instance, LepidodendronSorter.battery_submarine_enhanced_item);
 	}
 
 	@Override

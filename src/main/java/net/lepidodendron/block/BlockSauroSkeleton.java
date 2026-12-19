@@ -41,7 +41,7 @@ public class BlockSauroSkeleton extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:sauropod_skeleton")
 	public static final Block block = null;
 	public BlockSauroSkeleton(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.ribcage);
+		super(instance, LepidodendronSorter.sauropod_skeleton);
 	}
 
 	@Override

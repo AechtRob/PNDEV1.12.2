@@ -28,7 +28,7 @@ public class ItemSpawnEggKalligrammatidOregramma extends ElementsLepidodendronMo
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_kalligrammatid_oregramma")
 	public static final Item block = null;
 	public ItemSpawnEggKalligrammatidOregramma(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.kalligrammatid_oregramma_raw);
+		super(instance, LepidodendronSorter.spawn_egg_kalligrammatid_oregramma);
 	}
 
 	@Override

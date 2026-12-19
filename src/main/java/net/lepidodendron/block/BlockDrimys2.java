@@ -48,7 +48,7 @@ public class BlockDrimys2 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:drimys2")
 	public static final Block block = null;
 	public BlockDrimys2(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.drimys);
+		super(instance, LepidodendronSorter.drimys2);
 	}
 
 	@Override

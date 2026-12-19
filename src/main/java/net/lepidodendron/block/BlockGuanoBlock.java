@@ -38,7 +38,7 @@ public class BlockGuanoBlock extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:guano_block")
 	public static final Block block = null;
 	public BlockGuanoBlock(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.guano);
+		super(instance, LepidodendronSorter.guano_block);
 	}
 
 	@Override

@@ -27,7 +27,7 @@ public class BlockChainLinkTile extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:chain_link_tile")
 	public static final Block block = null;
 	public BlockChainLinkTile(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.chain_link_fence);
+		super(instance, LepidodendronSorter.chain_link_tile);
 	}
 
 	@Override

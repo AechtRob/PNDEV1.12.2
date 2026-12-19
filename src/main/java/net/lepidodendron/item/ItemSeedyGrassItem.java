@@ -42,7 +42,7 @@ public class ItemSeedyGrassItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:seedy_grass_item")
 	public static final Item block = null;
 	public ItemSeedyGrassItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.seedy_grass);
+		super(instance, LepidodendronSorter.seedy_grass_item);
 	}
 
 	@Override

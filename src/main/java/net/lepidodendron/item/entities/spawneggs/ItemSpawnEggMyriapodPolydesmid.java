@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodPolydesmid extends ElementsLepidodendronMod.Mod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_polydesmid")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodPolydesmid(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.polydesmid_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_polydesmid);
 	}
 
 	@Override

@@ -21,7 +21,7 @@ public class ItemSqualorajaRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:squaloraja_raw_f")
 	public static final Item block = null;
 	public ItemSqualorajaRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.squaloraja_raw);
+		super(instance, LepidodendronSorter.squaloraja_raw_f);
 	}
 
 	@Override

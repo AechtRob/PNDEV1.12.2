@@ -32,7 +32,7 @@ public class ItemWireMeshDoorItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:wire_mesh_door_item")
 	public static final Item block = null;
 	public ItemWireMeshDoorItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.wire_mesh_door);
+		super(instance, LepidodendronSorter.wire_mesh_door_item);
 	}
 
 	@Override

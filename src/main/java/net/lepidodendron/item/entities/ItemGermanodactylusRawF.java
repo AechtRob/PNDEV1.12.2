@@ -21,7 +21,7 @@ public class ItemGermanodactylusRawF extends ElementsLepidodendronMod.ModElement
     @GameRegistry.ObjectHolder("lepidodendron:germanodactylus_raw_f")
     public static final Item block = null;
     public ItemGermanodactylusRawF(ElementsLepidodendronMod instance) {
-        super(instance, LepidodendronSorter.germanodactylus_raw);
+        super(instance, LepidodendronSorter.germanodactylus_raw_f);
     }
 
     @Override

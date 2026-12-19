@@ -28,7 +28,7 @@ public class ItemSpawnEggKalligrammatidMeioneurites extends ElementsLepidodendro
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_kalligrammatid_meioneurites")
 	public static final Item block = null;
 	public ItemSpawnEggKalligrammatidMeioneurites(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.kalligrammatid_meioneurites_raw);
+		super(instance, LepidodendronSorter.spawn_egg_kalligrammatid_meioneurites);
 	}
 
 	@Override

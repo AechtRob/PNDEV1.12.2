@@ -21,7 +21,7 @@ public class ItemMaterpiscisRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:materpiscis_raw_f")
 	public static final Item block = null;
 	public ItemMaterpiscisRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.materpiscis_raw);
+		super(instance, LepidodendronSorter.materpiscis_raw_f);
 	}
 
 	@Override

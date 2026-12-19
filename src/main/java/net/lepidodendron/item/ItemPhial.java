@@ -33,7 +33,7 @@ public class ItemPhial extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:phial_empty")
 	public static final Item block = null;
 	public ItemPhial(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.phial);
+		super(instance, LepidodendronSorter.phial_empty);
 	}
 
 	@Override

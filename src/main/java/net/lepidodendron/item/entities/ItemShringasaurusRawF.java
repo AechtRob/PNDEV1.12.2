@@ -21,7 +21,7 @@ public class ItemShringasaurusRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:shringasaurus_raw_f")
 	public static final Item block = null;
 	public ItemShringasaurusRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.shringasaurus_raw);
+		super(instance, LepidodendronSorter.shringasaurus_raw_f);
 	}
 
 	@Override

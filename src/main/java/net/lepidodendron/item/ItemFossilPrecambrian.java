@@ -19,7 +19,7 @@ public class ItemFossilPrecambrian extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilPrecambrian(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_precambrian);
+		super(instance, LepidodendronSorter.fossil_drop_precambrian);
 	}
 
 	@Override

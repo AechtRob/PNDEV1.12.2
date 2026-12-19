@@ -44,7 +44,7 @@ public class BlockSanfordiacaulisShoot extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:sanfordiacaulis_shoot_worldgen")
 	public static final Block block = null;
 	public BlockSanfordiacaulisShoot(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sanfordiacaulis_shoot);
+		super(instance, LepidodendronSorter.sanfordiacaulis_shoot_worldgen);
 	}
 
 	@Override

@@ -19,7 +19,7 @@ public class ItemAristolochiaFlower extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:aristolochia_flower")
 	public static final Item block = null;
 	public ItemAristolochiaFlower(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.aristolochia_flower);
+		super(instance, LepidodendronSorter.aristolochia_flower_item);
 	}
 
 	@Override

@@ -30,7 +30,7 @@ public class BlockSulphurRaw extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:sulphur_block_raw")
 	public static final Block block = null;
 	public BlockSulphurRaw(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sulphur_block);
+		super(instance, LepidodendronSorter.sulphur_block_raw);
 	}
 
 	@Override

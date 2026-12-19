@@ -34,7 +34,7 @@ public class BlockChainLinkFenceGate extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:chain_link_fence_gate")
 	public static final Block block = null;
 	public BlockChainLinkFenceGate(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.chain_link_fence);
+		super(instance, LepidodendronSorter.chain_link_fence_gate);
 	}
 
 	@Override

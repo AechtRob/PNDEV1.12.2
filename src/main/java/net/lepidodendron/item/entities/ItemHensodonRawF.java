@@ -21,7 +21,7 @@ public class ItemHensodonRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:hensodon_raw_f")
 	public static final Item block = null;
 	public ItemHensodonRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.hensodon_raw);
+		super(instance, LepidodendronSorter.hensodon_raw_f);
 	}
 
 	@Override

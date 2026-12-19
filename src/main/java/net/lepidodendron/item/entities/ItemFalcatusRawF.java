@@ -21,7 +21,7 @@ public class ItemFalcatusRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:falcatus_raw_f")
 	public static final Item block = null;
 	public ItemFalcatusRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.falcatus_raw);
+		super(instance, LepidodendronSorter.falcatus_raw_f);
 	}
 
 	@Override

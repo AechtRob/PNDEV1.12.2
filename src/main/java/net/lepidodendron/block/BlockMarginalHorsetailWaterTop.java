@@ -45,7 +45,7 @@ public class BlockMarginalHorsetailWaterTop extends ElementsLepidodendronMod.Mod
 	@GameRegistry.ObjectHolder("lepidodendron:marginal_horsetail_water_top")
 	public static final Block block = null;
 	public BlockMarginalHorsetailWaterTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.marginal_horsetail_water);
+		super(instance, LepidodendronSorter.marginal_horsetail_water_block_marginal_horsetail_water_top);
 	}
 
 	@Override

@@ -25,7 +25,7 @@ public class ItemBottleOfTar extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:bottle_of_tar")
 	public static final Item block = null;
 	public ItemBottleOfTar(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.bottle_of_resin);
+		super(instance, LepidodendronSorter.bottle_of_tar);
 	}
 
 	@Override

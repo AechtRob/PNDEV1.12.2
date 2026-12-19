@@ -35,7 +35,7 @@ public class BlockAcrocomiaShootSide extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:acrocomia_shoot_side")
 	public static final Block block = null;
 	public BlockAcrocomiaShootSide(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.acrocomia_shoot_side_02);
+		super(instance, LepidodendronSorter.acrocomia_shoot_side);
 	}
 
 	@Override

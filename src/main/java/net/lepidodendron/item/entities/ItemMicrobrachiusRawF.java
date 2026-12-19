@@ -21,7 +21,7 @@ public class ItemMicrobrachiusRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:microbrachius_raw_f")
 	public static final Item block = null;
 	public ItemMicrobrachiusRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.microbrachius_raw);
+		super(instance, LepidodendronSorter.microbrachius_raw_f);
 	}
 
 	@Override

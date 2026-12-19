@@ -28,7 +28,7 @@ public class ItemSpawnEggKalligrammatidMakarkinia extends ElementsLepidodendronM
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_kalligrammatid_makarkinia")
 	public static final Item block = null;
 	public ItemSpawnEggKalligrammatidMakarkinia(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.kalligrammatid_makarkinia_raw);
+		super(instance, LepidodendronSorter.spawn_egg_kalligrammatid_makarkinia);
 	}
 
 	@Override

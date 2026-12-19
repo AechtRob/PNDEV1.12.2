@@ -35,14 +35,14 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nullable;
 
-import static net.lepidodendron.LepidodendronSorter.battery_submarine;
+import static net.lepidodendron.LepidodendronSorter.battery_submarine_enhanced;
 
 @ElementsLepidodendronMod.ModElement.Tag
 public class BlockSubmarineBatterypackEnhanced extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:battery_submarine_enhanced")
 	public static final Block block = null;
 	public BlockSubmarineBatterypackEnhanced(ElementsLepidodendronMod instance) {
-		super(instance, battery_submarine);
+		super(instance, battery_submarine_enhanced);
 	}
 
 	@Override

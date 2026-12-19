@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodVelocipede extends ElementsLepidodendronMod.Mod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_velocipede")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodVelocipede(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.velocipede_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_velocipede);
 	}
 
 	@Override

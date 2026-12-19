@@ -36,7 +36,7 @@ public class BlockNypaShoot03Side extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:nypa_shoot_03_side")
 	public static final Block block = null;
 	public BlockNypaShoot03Side(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.nypa_shoot);
+		super(instance, LepidodendronSorter.nypa_shoot_03_side);
 	}
 
 	@Override

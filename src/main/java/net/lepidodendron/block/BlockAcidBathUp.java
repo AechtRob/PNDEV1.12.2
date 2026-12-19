@@ -55,7 +55,7 @@ public class BlockAcidBathUp extends ElementsLepidodendronMod.ModElement {
 	public static final Block block = null;
 
 	public BlockAcidBathUp(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.acid_bath);
+		super(instance, LepidodendronSorter.acid_bath_up);
 	}
 
 	@Override

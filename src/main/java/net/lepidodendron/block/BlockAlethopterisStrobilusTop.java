@@ -41,7 +41,7 @@ public class BlockAlethopterisStrobilusTop extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:alethopteris_strobilus_top")
 	public static final Block block = null;
 	public BlockAlethopterisStrobilusTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.alethopteris_strobilus);
+		super(instance, LepidodendronSorter.alethopteris_strobilus_top);
 	}
 
 	@Override

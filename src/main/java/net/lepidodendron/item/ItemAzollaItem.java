@@ -40,7 +40,7 @@ public class ItemAzollaItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:azolla_item")
 	public static final Item block = null;
 	public ItemAzollaItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.azolla);
+		super(instance, LepidodendronSorter.azolla_item);
 	}
 
 	@Override

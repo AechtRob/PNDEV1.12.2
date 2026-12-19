@@ -32,7 +32,7 @@ public class ItemChainLinkDoorItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:chain_link_door_item")
 	public static final Item block = null;
 	public ItemChainLinkDoorItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.chain_link_door);
+		super(instance, LepidodendronSorter.chain_link_door_item);
 	}
 
 	@Override

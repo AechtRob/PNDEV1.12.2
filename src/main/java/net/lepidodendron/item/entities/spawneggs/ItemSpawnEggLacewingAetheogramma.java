@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingAetheogramma extends ElementsLepidodendronMod.M
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_aetheogramma")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingAetheogramma(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lacewing_aetheogramma_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_aetheogramma);
 	}
 
 	@Override

@@ -28,7 +28,7 @@ public class ItemSpawnEggTitanopteraClatrotitan extends ElementsLepidodendronMod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_titanoptera_clatrotitan")
 	public static final Item block = null;
 	public ItemSpawnEggTitanopteraClatrotitan(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.titanoptera_clatrotitan_raw);
+		super(instance, LepidodendronSorter.spawn_egg_titanoptera_clatrotitan);
 	}
 
 	@Override

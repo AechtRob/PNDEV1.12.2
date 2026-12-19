@@ -34,7 +34,7 @@ public class BlockDawnRedwoodLeavesAutumn extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:dawn_redwood_leaves_autumn")
 	public static final Block block = null;
 	public BlockDawnRedwoodLeavesAutumn(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.dawn_redwood_leaves);
+		super(instance, LepidodendronSorter.dawn_redwood_leaves_autumn);
 	}
 
 	@Override

@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraLithomantis extends ElementsLepidodend
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_lithomantis")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraLithomantis(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_lithomantis_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_lithomantis);
 	}
 
 	@Override

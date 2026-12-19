@@ -19,7 +19,7 @@ public class ItemFossilNeogene extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilNeogene(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_neogene);
+		super(instance, LepidodendronSorter.fossil_drop_neogene);
 	}
 
 	@Override

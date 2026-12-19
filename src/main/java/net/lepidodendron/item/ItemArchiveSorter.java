@@ -36,7 +36,7 @@ public class ItemArchiveSorter extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:archive_sorter")
 	public static final Item block = null;
 	public ItemArchiveSorter(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.archive_sorter_top);
+		super(instance, LepidodendronSorter.archive_sorter);
 	}
 
 	@Override

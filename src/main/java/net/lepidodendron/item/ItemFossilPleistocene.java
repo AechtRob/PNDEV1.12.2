@@ -19,7 +19,7 @@ public class ItemFossilPleistocene extends ElementsLepidodendronMod.ModElement {
 	public static final Item block = null;
 
 	public ItemFossilPleistocene(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fossil_pleistocene);
+		super(instance, LepidodendronSorter.fossil_drop_pleistocene);
 	}
 
 	@Override

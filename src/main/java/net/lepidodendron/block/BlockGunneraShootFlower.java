@@ -35,7 +35,7 @@ public class BlockGunneraShootFlower extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:gunnera_shoot_flower")
 	public static final Block block = null;
 	public BlockGunneraShootFlower(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.gunnera_shoot);
+		super(instance, LepidodendronSorter.gunnera_shoot_flower);
 	}
 
 	@Override

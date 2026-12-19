@@ -29,7 +29,7 @@ public class ItemSpawnEggConodontOzarkodina extends ElementsLepidodendronMod.Mod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_conodont_ozarkodina")
 	public static final Item block = null;
 	public ItemSpawnEggConodontOzarkodina(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.ozarkodina_raw);
+		super(instance, LepidodendronSorter.spawn_egg_conodont_ozarkodina);
 	}
 
 	@Override

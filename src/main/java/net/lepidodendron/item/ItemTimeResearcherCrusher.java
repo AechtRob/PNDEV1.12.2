@@ -17,7 +17,7 @@ public class ItemTimeResearcherCrusher extends ElementsLepidodendronMod.ModEleme
 	@GameRegistry.ObjectHolder("lepidodendron:time_researcher_crusher_item")
 	public static final Item block = null;
 	public ItemTimeResearcherCrusher(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_crusher_item);
 	}
 
 	@Override

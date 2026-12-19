@@ -46,7 +46,7 @@ public class BlockDroseraSmall extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:drosera_small")
 	public static final Block block = null;
 	public BlockDroseraSmall(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.drosera);
+		super(instance, LepidodendronSorter.drosera_small);
 	}
 
 	@Override

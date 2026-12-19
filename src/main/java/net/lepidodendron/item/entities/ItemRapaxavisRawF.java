@@ -21,7 +21,7 @@ public class ItemRapaxavisRawF extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:rapaxavis_raw_f")
 	public static final Item block = null;
 	public ItemRapaxavisRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.rapaxavis_raw);
+		super(instance, LepidodendronSorter.rapaxavis_raw_f);
 	}
 
 	@Override

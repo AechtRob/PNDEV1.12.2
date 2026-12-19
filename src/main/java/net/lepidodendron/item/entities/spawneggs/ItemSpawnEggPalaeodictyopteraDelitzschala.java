@@ -29,7 +29,7 @@ public class ItemSpawnEggPalaeodictyopteraDelitzschala extends ElementsLepidoden
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeodictyoptera_delitzschala")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeodictyopteraDelitzschala(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.palaeodictyoptera_delitzschala_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeodictyoptera_delitzschala);
 	}
 
 	@Override

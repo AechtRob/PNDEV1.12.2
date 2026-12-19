@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodDevonobius extends ElementsLepidodendronMod.Mod
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_devonobius")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodDevonobius(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.devonobius_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_devonobius);
 	}
 
 	@Override

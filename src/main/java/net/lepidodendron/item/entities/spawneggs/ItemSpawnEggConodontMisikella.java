@@ -29,7 +29,7 @@ public class ItemSpawnEggConodontMisikella extends ElementsLepidodendronMod.ModE
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_conodont_misikella")
 	public static final Item block = null;
 	public ItemSpawnEggConodontMisikella(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.misikella_raw);
+		super(instance, LepidodendronSorter.spawn_egg_conodont_misikella);
 	}
 
 	@Override

@@ -33,7 +33,7 @@ public class BlockZirconGlassGreenhouse extends ElementsLepidodendronMod.ModElem
 	@GameRegistry.ObjectHolder("lepidodendron:zircon_glass_greenhouse")
 	public static final Block block = null;
 	public BlockZirconGlassGreenhouse(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.zircon_glass);
+		super(instance, LepidodendronSorter.zircon_glass_greenhouse);
 	}
 
 	@Override

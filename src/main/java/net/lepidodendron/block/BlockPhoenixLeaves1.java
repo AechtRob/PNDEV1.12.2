@@ -33,7 +33,7 @@ public class BlockPhoenixLeaves1 extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:phoenix_leaves_1")
 	public static final Block block = null;
 	public BlockPhoenixLeaves1(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.phoenix_leaves);
+		super(instance, LepidodendronSorter.phoenix_leaves_1);
 	}
 
 	@Override

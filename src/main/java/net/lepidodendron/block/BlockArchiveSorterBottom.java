@@ -56,7 +56,7 @@ public class BlockArchiveSorterBottom extends ElementsLepidodendronMod.ModElemen
 	public static final Block block = null;
 
 	public BlockArchiveSorterBottom(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.archive_sorter_top);
+		super(instance, LepidodendronSorter.archive_sorter_bottom);
 	}
 
 	@Override

@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingLichenipolystoechotes extends ElementsLepidoden
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_lichenipolystoechotes")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingLichenipolystoechotes(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.lacewing_lichenipolystoechotes_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_lichenipolystoechotes);
 	}
 
 	@Override

@@ -48,7 +48,7 @@ public class BlockMesodescoleaCone extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:mesodescolea_shoot_cone")
 	public static final Block block = null;
 	public BlockMesodescoleaCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.mesodescolea_cone);
+		super(instance, LepidodendronSorter.mesodescolea_shoot_cone);
 	}
 
 	@Override

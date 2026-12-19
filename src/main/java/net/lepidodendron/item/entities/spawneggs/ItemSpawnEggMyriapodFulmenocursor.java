@@ -29,7 +29,7 @@ public class ItemSpawnEggMyriapodFulmenocursor extends ElementsLepidodendronMod.
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_myriapod_fulmenocursor")
 	public static final Item block = null;
 	public ItemSpawnEggMyriapodFulmenocursor(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fulmenocursor_raw);
+		super(instance, LepidodendronSorter.spawn_egg_myriapod_fulmenocursor);
 	}
 
 	@Override

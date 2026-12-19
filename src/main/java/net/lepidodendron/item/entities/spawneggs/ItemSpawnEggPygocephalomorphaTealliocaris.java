@@ -29,7 +29,7 @@ public class ItemSpawnEggPygocephalomorphaTealliocaris extends ElementsLepidoden
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_pygocephalomorpha_tealliocaris")
 	public static final Item block = null;
 	public ItemSpawnEggPygocephalomorphaTealliocaris(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.tealliocaris_raw);
+		super(instance, LepidodendronSorter.spawn_egg_pygocephalomorpha_tealliocaris);
 	}
 
 	@Override

@@ -37,7 +37,7 @@ public class BlockSulphurOreLavaRock extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:sulphur_ore_lava")
 	public static final Block block = null;
 	public BlockSulphurOreLavaRock(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.sulphur_ore);
+		super(instance, LepidodendronSorter.sulphur_ore_lava);
 	}
 
 	@Override

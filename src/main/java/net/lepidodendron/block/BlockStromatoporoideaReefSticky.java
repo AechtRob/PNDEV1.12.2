@@ -45,7 +45,7 @@ public class BlockStromatoporoideaReefSticky extends ElementsLepidodendronMod.Mo
 	@GameRegistry.ObjectHolder("lepidodendron:stromatoporoidea_reef_sticky")
 	public static final Block block = null;
 	public BlockStromatoporoideaReefSticky(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.stromatoporoidea_reef);
+		super(instance, LepidodendronSorter.stromatoporoidea_reef_sticky);
 	}
 
 	@Override

@@ -17,7 +17,7 @@ public class ItemTimeResearcherDispenser extends ElementsLepidodendronMod.ModEle
 	@GameRegistry.ObjectHolder("lepidodendron:time_researcher_dispenser_item")
 	public static final Item block = null;
 	public ItemTimeResearcherDispenser(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_dispenser_item);
 	}
 
 	@Override

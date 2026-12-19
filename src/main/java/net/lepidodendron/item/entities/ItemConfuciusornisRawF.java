@@ -21,7 +21,7 @@ public class ItemConfuciusornisRawF extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:confuciusornis_raw_f")
 	public static final Item block = null;
 	public ItemConfuciusornisRawF(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.confuciusornis_raw);
+		super(instance, LepidodendronSorter.confuciusornis_raw_f);
 	}
 
 	@Override

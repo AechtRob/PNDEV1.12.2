@@ -42,7 +42,7 @@ public class ItemReedsItem extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:reeds_item")
 	public static final Item block = null;
 	public ItemReedsItem(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.reeds);
+		super(instance, LepidodendronSorter.reeds_item);
 	}
 
 	@Override

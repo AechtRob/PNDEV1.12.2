@@ -46,7 +46,7 @@ public class BlockTicoaShootCone extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:ticoa_shoot_cone")
 	public static final Block block = null;
 	public BlockTicoaShootCone(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.ticoa_shoot);
+		super(instance, LepidodendronSorter.ticoa_shoot_cone);
 	}
 
 	@Override

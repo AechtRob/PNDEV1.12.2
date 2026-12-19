@@ -17,7 +17,7 @@ public class ItemTimeResearcherLaser extends ElementsLepidodendronMod.ModElement
 	@GameRegistry.ObjectHolder("lepidodendron:time_researcher_laser_item")
 	public static final Item block = null;
 	public ItemTimeResearcherLaser(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_laser_item);
 	}
 
 	@Override

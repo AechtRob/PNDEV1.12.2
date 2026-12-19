@@ -36,7 +36,7 @@ public class BlockObsidianZirconOre extends ElementsLepidodendronMod.ModElement 
 	@GameRegistry.ObjectHolder("lepidodendron:zircon_ore_obsidian")
 	public static final Block block = null;
 	public BlockObsidianZirconOre(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.zircon_ore);
+		super(instance, LepidodendronSorter.zircon_ore_obsidian);
 	}
 
 	@Override

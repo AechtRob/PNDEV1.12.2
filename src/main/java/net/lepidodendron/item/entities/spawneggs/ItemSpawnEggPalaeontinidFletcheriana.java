@@ -28,7 +28,7 @@ public class ItemSpawnEggPalaeontinidFletcheriana extends ElementsLepidodendronM
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_palaeontinid_fletcheriana")
 	public static final Item block = null;
 	public ItemSpawnEggPalaeontinidFletcheriana(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.fletcheriana_raw);
+		super(instance, LepidodendronSorter.spawn_egg_palaeontinid_fletcheriana);
 	}
 
 	@Override

@@ -48,7 +48,7 @@ public class BlockTimeResearcherFinderTop extends ElementsLepidodendronMod.ModEl
 	public static final Block block = null;
 
 	public BlockTimeResearcherFinderTop(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.time_researcher);
+		super(instance, LepidodendronSorter.time_researcher_finder_top);
 	}
 
 	@Override

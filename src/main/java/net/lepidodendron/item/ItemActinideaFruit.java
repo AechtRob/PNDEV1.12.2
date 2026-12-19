@@ -27,7 +27,7 @@ public class ItemActinideaFruit extends ElementsLepidodendronMod.ModElement {
 	@GameRegistry.ObjectHolder("lepidodendron:actinidea_fruit")
 	public static final Item block = null;
 	public ItemActinideaFruit(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.actinidea_fruit);
+		super(instance, LepidodendronSorter.actinidea_fruit_item);
 	}
 
 	@Override

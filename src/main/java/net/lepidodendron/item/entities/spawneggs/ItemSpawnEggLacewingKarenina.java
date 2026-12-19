@@ -28,7 +28,7 @@ public class ItemSpawnEggLacewingKarenina extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_lacewing_karenina")
 	public static final Item block = null;
 	public ItemSpawnEggLacewingKarenina(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.karenina_raw);
+		super(instance, LepidodendronSorter.spawn_egg_lacewing_karenina);
 	}
 
 	@Override

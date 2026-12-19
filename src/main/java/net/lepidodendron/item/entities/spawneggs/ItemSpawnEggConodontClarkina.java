@@ -29,7 +29,7 @@ public class ItemSpawnEggConodontClarkina extends ElementsLepidodendronMod.ModEl
 	@GameRegistry.ObjectHolder("lepidodendron:spawn_egg_conodont_clarkina")
 	public static final Item block = null;
 	public ItemSpawnEggConodontClarkina(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.clarkina_raw);
+		super(instance, LepidodendronSorter.spawn_egg_conodont_clarkina);
 	}
 
 	@Override
