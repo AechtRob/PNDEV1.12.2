@@ -487,16 +487,16 @@ public class ModelBanksiops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hip.offsetY = -0.8F;
-        this.hip.offsetX = -0.20F;
+        this.hip.offsetY = -0.8314F;
+        this.hip.offsetX = -0.19798F;
         this.hip.rotateAngleY = (float)Math.toRadians(-167);
         this.hip.rotateAngleX = (float)Math.toRadians(16);
         this.hip.rotateAngleZ = (float)Math.toRadians(-8);
         this.hip.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.22789F;
         this.hip.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(hip, 0.2F, 3.4F, 0.0F);
+        this.setRotateAngle(hip, 0.2F, 4.1854F, 0.0F);
         this.setRotateAngle(body, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(chest, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(neck, -0.4F, 0.0F, 0.05F);

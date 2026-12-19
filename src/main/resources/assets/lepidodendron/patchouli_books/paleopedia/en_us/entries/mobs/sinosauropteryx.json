@@ -16,6 +16,7 @@
             "name": "S. prima",
             "entity": "lepidodendron:prehistoric_flora_sinosauropteryx",
             "rotate": false,
+            "offset": -0.31562,
             "default_rotation": 0
        	},
 		{

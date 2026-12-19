@@ -207,17 +207,17 @@ public class ModelMacromesodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Macromesodon.offsetY = -0.3F;
-        this.Macromesodon.offsetX = 0.4F;
+        this.Macromesodon.offsetY = -0.16148F;
+        this.Macromesodon.offsetX = 0.92388F;
         this.Macromesodon.offsetZ = 2.0F;
         this.Macromesodon.rotateAngleY = (float)Math.toRadians(120);
         this.Macromesodon.rotateAngleX = (float)Math.toRadians(1);
         this.Macromesodon.rotateAngleZ = (float)Math.toRadians(0);
         this.Macromesodon.scaleChildren = true;
-        float scaler = 1.8F;
+        float scaler = 1.77132F;
         this.Macromesodon.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Macromesodon, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Macromesodon, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(cube_r1, -0.6458F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r2, -0.4712F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r3, -0.733F, 0.0F, 0.0F);

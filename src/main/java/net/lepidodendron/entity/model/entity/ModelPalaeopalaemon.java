@@ -440,17 +440,17 @@ public class ModelPalaeopalaemon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.6F;
-        this.Body.offsetX = .2F;
+        this.Body.offsetY = -1.78817F;
+        this.Body.offsetX = 0.23943F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
         this.Body.rotateAngleZ = (float)Math.toRadians(-8);
         this.Body.scaleChildren = true;
-        float scaler = 3.9F;
+        float scaler = 3.00782F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Body, 0.6F, 4.3236F, -0.2F);
         //End of pose, now render the model:
         this.Body.render(f);
         //Reset rotations, positions and sizing:

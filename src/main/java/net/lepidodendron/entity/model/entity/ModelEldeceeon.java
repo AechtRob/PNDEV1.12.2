@@ -365,14 +365,14 @@ public class ModelEldeceeon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -2.0F;
-        this.hips.offsetX = -0.338F;
+        this.hips.offsetY = -1.95995F;
+        this.hips.offsetX = 0.16271F;
         this.hips.offsetZ = 2.5F;
-        this.hips.rotateAngleY = (float)Math.toRadians(200);
+        this.hips.rotateAngleY = (float)Math.toRadians(245.0);
         this.hips.rotateAngleX = (float)Math.toRadians(18);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
         this.hips.scaleChildren = true;
-        float scaler = 3.63F;
+        float scaler = 2.28941F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
 

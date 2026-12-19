@@ -305,13 +305,13 @@ public class ModelJuracimbrophlebia extends ModelBasePalaeopedia {
 
     @Override
     public void renderStaticBook(float f) {
-        this.Juracimbrophlebia.offsetY = -2.5F;
-        this.Juracimbrophlebia.offsetX = -0.038F;
-        this.Juracimbrophlebia.rotateAngleY = (float)Math.toRadians(200);
+        this.Juracimbrophlebia.offsetY = -2.48306F;
+        this.Juracimbrophlebia.offsetX = 0.34777F;
+        this.Juracimbrophlebia.rotateAngleY = (float)Math.toRadians(245.0);
         this.Juracimbrophlebia.rotateAngleX = (float)Math.toRadians(38);
         this.Juracimbrophlebia.rotateAngleZ = (float)Math.toRadians(-8);
         this.Juracimbrophlebia.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 3.85476F;
         this.Juracimbrophlebia.setScale(scaler, scaler, scaler);
         //Start of pose:
         setRotateAngle(abdomen1, 0.0436F, 0.0F, 0.0F);

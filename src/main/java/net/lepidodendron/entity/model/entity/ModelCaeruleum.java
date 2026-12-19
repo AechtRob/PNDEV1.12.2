@@ -96,13 +96,13 @@ public class ModelCaeruleum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.9F;
-        this.body.offsetX = 2.5F;
+        this.body.offsetY = -1.99103F;
+        this.body.offsetX = 1.37346F;
         this.body.rotateAngleY = (float)Math.toRadians(250);
         this.body.rotateAngleX = (float)Math.toRadians(28);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 2.27951F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

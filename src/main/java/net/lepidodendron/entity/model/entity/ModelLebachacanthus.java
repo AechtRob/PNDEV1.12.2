@@ -278,17 +278,17 @@ public class ModelLebachacanthus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.05F;
-        this.body.offsetX = 0.3F;
+        this.body.offsetY = -0.19817F;
+        this.body.offsetX = 0.3192F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.75F;
+        float scaler = 0.56472F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(body, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(head, 0.0F, -0.3F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body3, 0.0F, -0.3F, 0.0F);

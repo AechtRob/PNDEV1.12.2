@@ -444,16 +444,16 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -3.4F;
-        this.root.offsetX = 1.6F;
+        this.root.offsetY = -3.18835F;
+        this.root.offsetX = 0.7674F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 6.0F;
+        float scaler = 4.4409F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, 0.6F, 3.5F, 0.2F);
+        this.setRotateAngle(root, 0.6F, 4.2854F, 0.2F);
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(body2, -0.1F, 0.2F, 0.0F);
         this.setRotateAngle(body3, -0.2F, 0.4F, 0.0F);

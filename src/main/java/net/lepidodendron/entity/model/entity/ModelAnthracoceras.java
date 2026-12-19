@@ -396,13 +396,13 @@ public class ModelAnthracoceras extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.7F;
-        this.Root.offsetX = -0.538F;
-        this.Root.rotateAngleY = (float)Math.toRadians(200);
+        this.Root.offsetY = -1.37934F;
+        this.Root.offsetX = -1.71014F;
+        this.Root.rotateAngleY = (float)Math.toRadians(245.0);
         this.Root.rotateAngleX = (float)Math.toRadians(48);
         this.Root.rotateAngleZ = (float)Math.toRadians(-8);
         this.Root.scaleChildren = true;
-        float scaler = 2.63F;
+        float scaler = 2.96244F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
 

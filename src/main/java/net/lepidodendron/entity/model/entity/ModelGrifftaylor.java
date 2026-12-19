@@ -381,14 +381,14 @@ public class ModelGrifftaylor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.3F;
+        this.main.offsetY = -1.07415F;
+        this.main.offsetX = 1.24282F;
         this.main.offsetZ = 3.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(210);
+        this.main.rotateAngleY = (float)Math.toRadians(240.0);
         this.main.rotateAngleX = (float)Math.toRadians(30);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 3.58881F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

@@ -435,14 +435,14 @@ public class ModelEusaurosphargis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -2.37475F;
+        this.main.offsetX = -0.34568F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(130);
+        this.main.rotateAngleY = (float)Math.toRadians(115.0);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 2.51403F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

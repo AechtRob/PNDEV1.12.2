@@ -395,14 +395,14 @@ public class ModelMonjurosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.chest.offsetY = -0.8F;
-        this.chest.offsetX = 0.3F;
+        this.chest.offsetY = -1.97585F;
+        this.chest.offsetX = 0.99664F;
         this.chest.offsetZ = 2.0F;
-        this.chest.rotateAngleY = (float)Math.toRadians(210);
+        this.chest.rotateAngleY = (float)Math.toRadians(240.0);
         this.chest.rotateAngleX = (float)Math.toRadians(14);
         this.chest.rotateAngleZ = (float)Math.toRadians(-8);
         this.chest.scaleChildren = true;
-        float scaler = 1.2F;
+        float scaler = 1.78359F;
         this.chest.setScale(scaler, scaler, scaler);
         //Start of pose:
 

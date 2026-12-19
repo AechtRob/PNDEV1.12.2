@@ -346,16 +346,16 @@ public class ModelWaeringoscorpio extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.4F;
-        this.body.offsetX = -0.1F;
+        this.body.offsetY = -2.28962F;
+        this.body.offsetX = 3.87392F;
         this.body.rotateAngleY = (float)Math.toRadians(200);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 10.86423F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.2F, 3.8F, 0.0F);
+        this.setRotateAngle(body, 0.2F, 4.3236F, 0.0F);
         //End of pose, now render the model:
         this.body.render(f);
         //Reset rotations, positions and sizing:

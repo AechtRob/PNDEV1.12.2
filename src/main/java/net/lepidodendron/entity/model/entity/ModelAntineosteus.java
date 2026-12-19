@@ -266,13 +266,13 @@ public class ModelAntineosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Antineosteus.offsetY = 0.0F;
-        this.Antineosteus.offsetX = 0.5F;
+        this.Antineosteus.offsetY = -0.11849F;
+        this.Antineosteus.offsetX = 0.54378F;
         this.Antineosteus.rotateAngleY = (float)Math.toRadians(120);
         this.Antineosteus.rotateAngleX = (float)Math.toRadians(25);
         this.Antineosteus.rotateAngleZ = (float)Math.toRadians(-10);
         this.Antineosteus.scaleChildren = true;
-        float scaler = 0.43F;
+        float scaler = 0.3931F;
         this.Antineosteus.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.Antineosteus.rotateAngleY = (float) Math.toRadians(-115);

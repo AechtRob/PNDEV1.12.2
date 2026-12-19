@@ -298,13 +298,13 @@ public class ModelAlbanerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -2.5F;
-        this.Hips.offsetX = -0.3F;
-        this.Hips.rotateAngleY = (float)Math.toRadians(200);
+        this.Hips.offsetY = -2.89896F;
+        this.Hips.offsetX = -0.30764F;
+        this.Hips.rotateAngleY = (float)Math.toRadians(245.0);
         this.Hips.rotateAngleX = (float)Math.toRadians(20);
         this.Hips.rotateAngleZ = (float)Math.toRadians(-8);
         this.Hips.scaleChildren = true;
-        float scaler = 6.2F;
+        float scaler = 3.94101F;
         this.Hips.setScale(scaler, scaler, scaler);
         //Start of pose:
 

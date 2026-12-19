@@ -676,13 +676,13 @@ public class ModelAegirocassis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.5F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -0.48655F;
+        this.body.offsetX = 0.03753F;
         this.body.rotateAngleY = (float) Math.toRadians(210);
         this.body.rotateAngleX = (float) Math.toRadians(8);
         this.body.rotateAngleZ = (float) Math.toRadians(-4);
         this.body.scaleChildren = true;
-        float scaler = 0.7F;
+        float scaler = 0.68748F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, -0.2F, 3.9F, 0.1F);

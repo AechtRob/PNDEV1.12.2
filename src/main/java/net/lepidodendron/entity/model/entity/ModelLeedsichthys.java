@@ -410,17 +410,17 @@ public class ModelLeedsichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.8F;
-        this.root.offsetX = 0.0F;
+        this.root.offsetY = -0.82305F;
+        this.root.offsetX = 0.11458F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);
         this.root.rotateAngleZ = (float)Math.toRadians(0);
         this.root.scaleChildren = true;
-        float scaler = 0.4F;
+        float scaler = 0.29561F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(root, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(head, 0.0F, -0.05F, 0.0F);
         this.setRotateAngle(jaw, 0.6F, 0.0F, 0.0F);
         this.setRotateAngle(maxilla, -0.4F, 0.0F, 0.0F);

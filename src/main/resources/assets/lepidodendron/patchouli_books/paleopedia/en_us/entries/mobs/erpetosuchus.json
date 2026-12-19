@@ -16,6 +16,7 @@
             "name": "E. granti",
             "entity": "lepidodendron:prehistoric_flora_erpetosuchus",
             "rotate": false,
+            "offset": -0.39687,
             "default_rotation": 0
        	},
 		{

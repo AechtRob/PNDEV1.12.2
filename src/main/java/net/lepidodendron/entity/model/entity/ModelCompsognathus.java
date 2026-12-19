@@ -540,13 +540,13 @@ public class ModelCompsognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Compsognathus.offsetY = -0.2F;
-        this.Compsognathus.offsetX = 0.2F;
-        this.Compsognathus.rotateAngleY = (float)Math.toRadians(200);
+        this.Compsognathus.offsetY = -0.03571F;
+        this.Compsognathus.offsetX = 0.49975F;
+        this.Compsognathus.rotateAngleY = (float)Math.toRadians(245.0);
         this.Compsognathus.rotateAngleX = (float)Math.toRadians(8);
         this.Compsognathus.rotateAngleZ = (float)Math.toRadians(-8);
         this.Compsognathus.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 1.13257F;
         this.Compsognathus.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(basin_r1, -0.0698F, 0.0F, 0.0F);

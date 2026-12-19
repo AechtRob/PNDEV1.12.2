@@ -503,14 +503,14 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -0.2F;
-        this.hips.offsetX = 0.2F;
+        this.hips.offsetY = 0.93083F;
+        this.hips.offsetX = 0.02825F;
         this.hips.offsetZ = 2.0F;
-        this.hips.rotateAngleY = (float)Math.toRadians(225);
+        this.hips.rotateAngleY = (float)Math.toRadians(240.0);
         this.hips.rotateAngleX = (float)Math.toRadians(8);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
         this.hips.scaleChildren = true;
-        float scaler = 0.3F;
+        float scaler = 0.42599F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
 

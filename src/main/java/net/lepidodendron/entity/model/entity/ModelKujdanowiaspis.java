@@ -415,8 +415,8 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.6F;
+        this.main.offsetY = -0.61712F;
+        this.main.offsetX = 0.99682F;
         this.main.offsetZ = 3.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
@@ -425,7 +425,7 @@ public class ModelKujdanowiaspis extends ModelBasePalaeopedia {
         float scaler = 2.8F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(main, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(jaw, 0.5672F, 0.0F, 0.0F);
         this.setRotateAngle(spike2, 0.0F, -0.2618F, 0.0F);
         this.setRotateAngle(spike3, 0.0F, 0.2618F, 0.0F);

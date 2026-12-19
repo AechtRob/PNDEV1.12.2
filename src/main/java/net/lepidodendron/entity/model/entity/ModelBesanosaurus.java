@@ -348,17 +348,17 @@ public class ModelBesanosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Besanosaurus.offsetY = -1.0F;
-        this.Besanosaurus.offsetX = 1.2F;
+        this.Besanosaurus.offsetY = -1.51252F;
+        this.Besanosaurus.offsetX = 1.1577F;
         this.Besanosaurus.offsetZ = 5.0F;
         this.Besanosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Besanosaurus.rotateAngleX = (float)Math.toRadians(1);
         this.Besanosaurus.rotateAngleZ = (float)Math.toRadians(0);
         this.Besanosaurus.scaleChildren = true;
-        float scaler = 0.525F;
+        float scaler = 0.33033F;
         this.Besanosaurus.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Besanosaurus, 0.2F, 3.6F, -0.0F);
+        this.setRotateAngle(Besanosaurus, 0.2F, 4.3854F, -0.0F);
         this.setRotateAngle(cube_r1, -0.4887F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r2, 0.1047F, 0.0F, 0.0F);
         this.setRotateAngle(Body1, 0.0F, 0.1309F, 0.0F);

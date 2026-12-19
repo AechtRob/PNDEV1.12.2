@@ -166,17 +166,17 @@ public class ModelAdelophthalmus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.3F;
-        this.carapace.offsetX = 0.1F;
+        this.carapace.offsetY = -0.41538F;
+        this.carapace.offsetX = 0.26965F;
         this.carapace.offsetZ = 1.0F;
         this.carapace.rotateAngleY = (float) Math.toRadians(210);
         this.carapace.rotateAngleX = (float) Math.toRadians(8);
         this.carapace.rotateAngleZ = (float) Math.toRadians(-4);
         this.carapace.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 0.64228F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(carapace, 0.7F, 3.6F, -0.2F);
+        this.setRotateAngle(carapace, 0.7F, 4.3854F, -0.2F);
         this.setRotateAngle(segment, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(segment2, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(segment3, -0.1F, 0.0F, 0.0F);

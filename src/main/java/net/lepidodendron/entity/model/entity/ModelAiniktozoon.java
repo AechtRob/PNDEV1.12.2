@@ -372,16 +372,16 @@ public class ModelAiniktozoon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bones.offsetY = -0.9F;
-        this.bones.offsetX = 0.1F;
+        this.bones.offsetY = -1.05039F;
+        this.bones.offsetX = -0.08766F;
         this.bones.rotateAngleY = (float) Math.toRadians(210);
         this.bones.rotateAngleX = (float) Math.toRadians(8);
         this.bones.rotateAngleZ = (float) Math.toRadians(-4);
         this.bones.scaleChildren = true;
-        float scaler = 4.5F;
+        float scaler = 3.14848F;
         this.bones.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bones, 0.2F, 3.5F, 0.1F);
+        this.setRotateAngle(bones, 0.2F, 4.2854F, 0.1F);
         this.setRotateAngle(body1, 0.0F, 0.01F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.01F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.02F, 0.0F);

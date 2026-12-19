@@ -237,16 +237,16 @@ public class ModelEurynotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.4F;
-        this.head.offsetX = 0.6F;
+        this.head.offsetY = -0.51099F;
+        this.head.offsetX = 0.62231F;
         this.head.rotateAngleY = (float)Math.toRadians(235);
         this.head.rotateAngleX = (float)Math.toRadians(8);
         this.head.rotateAngleZ = (float)Math.toRadians(-8);
         this.head.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 3.47627F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(head, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(head, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(body, 0.0F, 0.05F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(body3, 0.0F, 0.2F, 0.0F);

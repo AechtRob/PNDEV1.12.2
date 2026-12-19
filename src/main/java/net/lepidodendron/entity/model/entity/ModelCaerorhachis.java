@@ -450,17 +450,17 @@ public class ModelCaerorhachis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.8F;
-        this.hips.offsetX = 0.4F;
+        this.hips.offsetY = -1.71366F;
+        this.hips.offsetX = 0.46369F;
         this.hips.offsetZ = 2.8F;
         this.hips.rotateAngleY = (float)Math.toRadians(200);
         this.hips.rotateAngleX = (float)Math.toRadians(18);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
         this.hips.scaleChildren = true;
-        float scaler = 2.4F;
+        float scaler = 2.06556F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(hips, 0.6F, 3.5F, -0.2F);
+        this.setRotateAngle(hips, 0.6F, 4.2854F, -0.2F);
         this.setRotateAngle(body, 0.0F, 0.2F, 0.05F);
         this.setRotateAngle(chest, 0.0F, 0.2F, 0.05F);
         this.setRotateAngle(neck, 0.0F, 0.2F, 0.05F);

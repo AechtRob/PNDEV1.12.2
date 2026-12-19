@@ -16,6 +16,8 @@
             "name": "Y. sangbiensis",
             "entity": "lepidodendron:prehistoric_flora_yonghesuchus",
             "rotate": false,
+            "scale": 1.7091,
+			"offset": -0.44688,
             "default_rotation": 0
        	},
 		{

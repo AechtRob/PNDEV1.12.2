@@ -146,12 +146,12 @@ public class ModelGondwanarachne extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.0F;
-        this.body.offsetX = -0.0F;
+        this.body.offsetY = -2.77469F;
+        this.body.offsetX = -0.00857F;
         this.body.rotateAngleY = (float)Math.toRadians(-120);
         this.body.rotateAngleX = (float)Math.toRadians(15);
         this.body.rotateAngleZ = (float)Math.toRadians(-10);
-        float scaler = 4.90F;
+        float scaler = 4.24077F;
         this.body.scaleChildren = true;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:

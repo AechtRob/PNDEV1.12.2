@@ -15,7 +15,8 @@
 			"type": "entity",
 			"name": "M. longicollum",
 			"entity": "lepidodendron:prehistoric_flora_miragaia",
-			"rotate": false
+			"rotate": false,
+			"default_rotation": 0
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_miragaia",

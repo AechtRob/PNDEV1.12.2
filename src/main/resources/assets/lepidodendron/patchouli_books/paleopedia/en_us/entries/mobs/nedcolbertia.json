@@ -16,6 +16,7 @@
             "name": "Mob_name",
             "entity": "lepidodendron:prehistoric_flora_nedcolbertia",
             "rotate": false,
+            "offset": -0.325,
             "default_rotation": 0
        	},
 		{

@@ -16,6 +16,7 @@
             "name": "S. graffneyi",
             "entity": "lepidodendron:prehistoric_flora_santanachelys",
             "rotate": false,
+            "offset": -0.29375,
             "default_rotation": 0
        	},
 		{

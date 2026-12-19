@@ -16,6 +16,7 @@
             "name": "E. schroederi",
             "entity": "lepidodendron:prehistoric_flora_eichstaettisaurus",
             "rotate": false,
+            "offset": -0.3375,
             "default_rotation": 0
        	},
 		{

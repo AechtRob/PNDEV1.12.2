@@ -16,6 +16,7 @@
             "name": "T. dabanensis",
             "entity": "lepidodendron:prehistoric_flora_turfanosuchus",
             "rotate": false,
+            "offset": -0.4125,
             "default_rotation": 0
        	},
 		{

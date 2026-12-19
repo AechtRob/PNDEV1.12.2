@@ -15,7 +15,8 @@
 			"type": "entity",
 			"name": "C. longipes",
 			"entity": "lepidodendron:prehistoric_flora_compsognathus",
-			"rotate": false
+			"rotate": false,
+			"default_rotation": 0
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_compsognathus",

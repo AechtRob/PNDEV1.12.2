@@ -16,6 +16,7 @@
             "name": "K. atrox",
             "entity": "lepidodendron:prehistoric_flora_kostensuchus",
             "rotate": false,
+            "offset": -0.49156,
             "default_rotation": 0
        	},
 		{

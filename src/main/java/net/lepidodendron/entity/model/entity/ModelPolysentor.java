@@ -235,16 +235,16 @@ public class ModelPolysentor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.8F;
-        this.root.offsetX = 0.9F;
+        this.root.offsetY = -1.14184F;
+        this.root.offsetX = 0.47925F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 3.79384F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, -0.3F, 3.5F, 0.1F);
+        this.setRotateAngle(root, -0.3F, 4.2854F, 0.1F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(tail, 0.0F, 0.3F, 0.0F);
         this.setRotateAngle(tail2, 0.0F, 0.6F, 0.0F);

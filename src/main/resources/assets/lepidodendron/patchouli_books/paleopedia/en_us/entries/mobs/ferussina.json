@@ -16,6 +16,7 @@
             "name": "F. petofiana",
             "entity": "lepidodendron:prehistoric_flora_ferussina",
             "rotate": false,
+            "offset": -0.34375,
             "default_rotation": 0
        	},
 		{

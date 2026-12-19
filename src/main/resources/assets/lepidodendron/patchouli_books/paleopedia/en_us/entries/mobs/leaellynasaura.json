@@ -16,6 +16,7 @@
             "name": "L. amicagraphica",
             "entity": "lepidodendron:prehistoric_flora_leaellynasaura",
             "rotate": false,
+            "offset": -0.33125,
             "default_rotation": 0
        	},
 		{

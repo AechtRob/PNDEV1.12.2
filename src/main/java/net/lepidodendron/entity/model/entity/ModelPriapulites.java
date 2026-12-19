@@ -67,14 +67,14 @@ public class ModelPriapulites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.tail.offsetY = -2F;
-        this.tail.offsetX = 0F;
+        this.tail.offsetY = -1.52206F;
+        this.tail.offsetX = -1.03455F;
         this.tail.offsetZ = 2.0F;
         this.tail.rotateAngleY = (float)Math.toRadians(220);
         this.tail.rotateAngleX = (float)Math.toRadians(1);
         this.tail.rotateAngleZ = (float)Math.toRadians(0);
         this.tail.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 4.93475F;
         this.tail.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(tail, 3.2F, 7.2F, -0.2F);

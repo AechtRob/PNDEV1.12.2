@@ -298,13 +298,13 @@ public class ModelRhynchonkos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.9F;
-        this.root.offsetX = -1.138F;
-        this.root.rotateAngleY = (float)Math.toRadians(200);
+        this.root.offsetY = -2.87278F;
+        this.root.offsetX = -1.26545F;
+        this.root.rotateAngleY = (float)Math.toRadians(245.0);
         this.root.rotateAngleX = (float)Math.toRadians(18);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 5.63F;
+        float scaler = 3.7205F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
 

@@ -371,16 +371,16 @@ public class ModelEryma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = 0.2F;
-        this.bone.offsetX = 0.2F;
+        this.bone.offsetY = -0.72148F;
+        this.bone.offsetX = 1.07663F;
         this.bone.rotateAngleY = (float)Math.toRadians(200);
         this.bone.rotateAngleX = (float)Math.toRadians(8);
         this.bone.rotateAngleZ = (float)Math.toRadians(-8);
         this.bone.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 2.42333F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bone, -0.2F, 3.0F, -0.05F);
+        this.setRotateAngle(bone, -0.2F, 1.9528F, -0.05F);
         this.setRotateAngle(body1, 0.0F, 0.0F, 0.05F);
         this.setRotateAngle(body2, 0.0F, 0.0F, 0.05F);
         this.setRotateAngle(body3, -0.2F, 0.0F, 0.0F);

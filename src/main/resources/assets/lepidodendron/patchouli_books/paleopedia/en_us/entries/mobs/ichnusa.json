@@ -16,6 +16,8 @@
 			"name": "I. cocozzi",
 			"entity": "lepidodendron:prehistoric_flora_ichnusa",
 			"rotate": false,
+			"scale": 1.9718,
+			"offset": -0.05937,
 			"default_rotation": 0
 		},
 		{

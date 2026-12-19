@@ -146,17 +146,17 @@ public class ModelParatarrasius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone3.offsetY = 0.15F;
-        this.bone3.offsetX = 0.15F;
+        this.bone3.offsetY = 0.07824F;
+        this.bone3.offsetX = 0.21365F;
         this.bone3.offsetZ = 2.0F;
         this.bone3.rotateAngleY = (float)Math.toRadians(120);
         this.bone3.rotateAngleX = (float)Math.toRadians(0);
         this.bone3.rotateAngleZ = (float)Math.toRadians(0);
         this.bone3.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.54572F;
         this.bone3.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(bone3, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(bone3, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(bone, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(bone2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(bone4, 0.0F, 0.1F, 0.0F);

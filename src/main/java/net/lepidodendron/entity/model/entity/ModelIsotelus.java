@@ -449,14 +449,14 @@ public class ModelIsotelus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Isotelus.offsetY = -0.4F;
-        this.Isotelus.offsetX = 0.0F;
+        this.Isotelus.offsetY = -0.45488F;
+        this.Isotelus.offsetX = 0.09013F;
         this.Isotelus.offsetZ = 2.0F;
         this.Isotelus.rotateAngleY = (float)Math.toRadians(120);
         this.Isotelus.rotateAngleX = (float)Math.toRadians(1);
         this.Isotelus.rotateAngleZ = (float)Math.toRadians(0);
         this.Isotelus.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.71179F;
         this.Isotelus.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Isotelus, 0.6F, 3.8F, -0.2F);

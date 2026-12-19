@@ -16,6 +16,7 @@
             "name": "R. tenuisceps",
             "entity": "lepidodendron:prehistoric_flora_riojasuchus",
             "rotate": false,
+            "offset": -0.39375,
             "default_rotation": 0
        	},
 		{

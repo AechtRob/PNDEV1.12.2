@@ -77,7 +77,7 @@ public class EntityPrehistoricFloraSelkirkia extends EntityPrehistoricFloraTrilo
 
 	@Override
 	public boolean isSmall() {
-		return false;
+		return true;
 	}
 
 	public static String getPeriod() {return "Cambrian - Ordovician - Silurian - Devonian";}

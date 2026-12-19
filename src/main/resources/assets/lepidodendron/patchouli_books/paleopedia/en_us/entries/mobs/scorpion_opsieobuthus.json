@@ -16,6 +16,7 @@
 			"name": "O. pottsvillensis",
 			"entity": "lepidodendron:prehistoric_flora_scorpion_opsieobuthus",
 			"rotate": false,
+			"offset": -0.3,
 			"default_rotation": 0
 		},
 		{

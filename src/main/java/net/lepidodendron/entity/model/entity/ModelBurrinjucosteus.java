@@ -451,17 +451,17 @@ public class ModelBurrinjucosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.4F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = -0.4125F;
+        this.main.offsetX = 0.67409F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 0.80197F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.6F, -0.2F);
+        this.setRotateAngle(main, 0.6F, 4.3854F, -0.2F);
         //End of pose, now render the model:
         this.main.render(f);
         //Reset rotations, positions and sizing:

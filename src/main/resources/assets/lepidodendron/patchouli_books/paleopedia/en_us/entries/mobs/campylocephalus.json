@@ -16,6 +16,7 @@
 			"name": "C. oculatus",
 			"entity": "lepidodendron:prehistoric_flora_campylocephalus",
 			"rotate": false,
+			"offset": -0.28437,
 			"default_rotation": 0
 		},
 		{

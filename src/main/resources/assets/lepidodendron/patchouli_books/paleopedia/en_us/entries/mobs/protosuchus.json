@@ -16,6 +16,7 @@
             "name": "P. richardsoni",
             "entity": "lepidodendron:prehistoric_flora_protosuchus",
             "rotate": false,
+            "offset": -0.45,
             "default_rotation": 0
        	},
 		{

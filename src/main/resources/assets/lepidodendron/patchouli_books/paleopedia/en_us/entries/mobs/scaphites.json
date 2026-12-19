@@ -16,6 +16,8 @@
             "name": "Scaphites sp.",
             "entity": "lepidodendron:prehistoric_flora_scaphites",
             "rotate": false,
+            "scale": 1.88,
+			"offset": 0.03125,
             "default_rotation": 0
        	},
 		{

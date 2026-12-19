@@ -352,16 +352,16 @@ public class ModelFlagellopantopus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.5F;
-        this.Body.offsetX = -0.55F;
+        this.Body.offsetY = -2.30934F;
+        this.Body.offsetX = -1.58343F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
         this.Body.rotateAngleZ = (float)Math.toRadians(-8);
         this.Body.scaleChildren = true;
-        float scaler = 3.45F;
+        float scaler = 2.43331F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, -0.2F, 2.5F, 0.3F);
+        this.setRotateAngle(Body, -0.2F, 1.9764F, 0.3F);
         this.setRotateAngle(tail, 0.2F, 0.0F, 0.0F);
         this.setRotateAngle(legR1, 0.0F, 0.0F, 0.3F);
         this.setRotateAngle(legRs1, 0.0F, 0.0F, 0.9F);

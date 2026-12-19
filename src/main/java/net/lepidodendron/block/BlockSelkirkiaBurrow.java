@@ -27,12 +27,9 @@ import net.minecraft.block.state.BlockFaceShape;
 import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.statemap.StateMap;
-import net.minecraft.entity.Entity;
-import net.minecraft.entity.EntityList;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemMonsterPlacer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.*;
@@ -352,16 +349,18 @@ public class BlockSelkirkiaBurrow extends ElementsLepidodendronMod.ModElement {
 		}
 
 		@Override
-		public void harvestBlock(World worldIn, EntityPlayer player, BlockPos pos, IBlockState state, @Nullable TileEntity te, ItemStack stack) {
-			if (state.getValue(OCCUPIED) && !worldIn.isRemote) {
-				Entity MobSpawn = ItemMonsterPlacer.spawnCreature(worldIn, EntityList.getKey(EntityPrehistoricFloraSelkirkia.class), (double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D);
-				if (MobSpawn != null) {
-					EntityPrehistoricFloraSelkirkia selkirkia = (EntityPrehistoricFloraSelkirkia) MobSpawn;
-					((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL, player.getPosition().getX(), player.getPosition().getY(), player.getPosition().getZ(), 0.0D, 0.0D, 0.0D);
-				}
+		public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
+			super.breakBlock(worldIn, pos, state);
+			if (worldIn.isRemote || !state.getValue(OCCUPIED) || worldIn.getBlockState(pos).getBlock() == this) {
+				return;
 			}
 
-			super.harvestBlock(worldIn, player, pos, state, te, stack);
+			EntityPrehistoricFloraSelkirkia adult = new EntityPrehistoricFloraSelkirkia(worldIn);
+			adult.setLocationAndAngles(pos.getX() + 0.5D, pos.getY(), pos.getZ() + 0.5D, worldIn.rand.nextFloat() * 360F, 0F);
+			adult.onInitialSpawn(worldIn.getDifficultyForLocation(pos), null);
+			if (worldIn.spawnEntity(adult) && worldIn instanceof WorldServer) {
+				((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL, pos.getX() + 0.5D, pos.getY(), pos.getZ() + 0.5D, 0.0D, 0.0D, 0.0D);
+			}
 		}
 
 		public AxisAlignedBB getCollisionBoundingBox(IBlockState blockState, IBlockAccess worldIn, BlockPos pos)
@@ -372,7 +371,7 @@ public class BlockSelkirkiaBurrow extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public IBlockState getStateFromMeta(int meta)
 		{
-			return this.getDefaultState().withProperty(OCCUPIED, (meta & 1) != 0);
+			return this.getDefaultState().withProperty(OCCUPIED, (meta & 1) == 0);
 		}
 
 		@Override
@@ -444,13 +443,7 @@ public class BlockSelkirkiaBurrow extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public void updateTick(World worldIn, BlockPos pos, IBlockState state, Random rand) {
 			if (!canPlaceBlockAt(worldIn, pos)) {
-				if (state.getValue(OCCUPIED)) {
-					Entity MobSpawn = ItemMonsterPlacer.spawnCreature(worldIn, EntityList.getKey(EntityPrehistoricFloraSelkirkia.class), (double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D);
-					if (MobSpawn != null) {
-						EntityPrehistoricFloraSelkirkia selkirkia = (EntityPrehistoricFloraSelkirkia) MobSpawn;
-						((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL,pos.getX(), pos.getY(), pos.getZ(), 0.0D, 0.0D, 0.0D);
-					}
-				}
+				// breakBlock releases the occupant once.
 				worldIn.setBlockToAir(pos);
 			}
 		}

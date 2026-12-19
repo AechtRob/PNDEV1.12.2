@@ -16,6 +16,7 @@
 			"name": "S. axelrodi",
 			"entity": "lepidodendron:prehistoric_flora_santanmantis",
 			"rotate": false,
+			"offset": -0.4375,
 			"default_rotation": 0
 		},
 		{

@@ -242,13 +242,13 @@ public class ModelRobertia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.0F;
-        this.hips.offsetX = 0.0F;
-        this.hips.rotateAngleY = (float)Math.toRadians(160);
+        this.hips.offsetY = -1.20557F;
+        this.hips.offsetX = -0.11806F;
+        this.hips.rotateAngleY = (float)Math.toRadians(115.0);
         this.hips.rotateAngleX = (float)Math.toRadians(0);
         this.hips.rotateAngleZ = (float)Math.toRadians(0);
         this.hips.scaleChildren = true;
-        float scaler = 5.0F;
+        float scaler = 4.19459F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);

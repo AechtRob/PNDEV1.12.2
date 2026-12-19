@@ -1155,13 +1155,13 @@ public class ModelUtahraptor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.08F;
-        this.hips.offsetX = 0.1F;
-        this.hips.rotateAngleY = (float)Math.toRadians(220);
+        this.hips.offsetY = 0.2033F;
+        this.hips.offsetX = 0.34877F;
+        this.hips.rotateAngleY = (float)Math.toRadians(250.0);
         this.hips.rotateAngleX = (float)Math.toRadians(12);
         this.hips.rotateAngleZ = (float)Math.toRadians(-2);
         this.hips.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.42867F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
        

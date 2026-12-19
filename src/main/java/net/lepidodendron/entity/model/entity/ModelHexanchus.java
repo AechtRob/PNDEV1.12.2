@@ -457,13 +457,13 @@ public class ModelHexanchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = 0.35F;
-        this.main.rotateAngleY = (float)Math.toRadians(200);
+        this.main.offsetY = -0.55795F;
+        this.main.offsetX = 0.32087F;
+        this.main.rotateAngleY = (float)Math.toRadians(245.0);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.36902F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(head, -0.05F, 0.2F, 0.0F);

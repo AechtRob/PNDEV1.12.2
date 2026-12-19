@@ -195,13 +195,13 @@ public class ModelKujiberotha extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.30F;
-        this.body.offsetX = -0.05F;
-        this.body.rotateAngleY = (float)Math.toRadians(210);
+        this.body.offsetY = -2.94084F;
+        this.body.offsetX = 0.26314F;
+        this.body.rotateAngleY = (float)Math.toRadians(240.0);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 2.9F;
+        float scaler = 4.71247F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

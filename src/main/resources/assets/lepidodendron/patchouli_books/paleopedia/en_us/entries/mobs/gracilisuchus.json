@@ -16,6 +16,7 @@
             "name": "G. stipanicicorum",
             "entity": "lepidodendron:prehistoric_flora_gracilisuchus",
             "rotate": false,
+            "offset": -0.375,
             "default_rotation": 0
        	},
 		{

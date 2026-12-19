@@ -227,17 +227,17 @@ public class ModelLimnoscelis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.8F;
-        this.Hips.offsetX = 0.2F;
+        this.Hips.offsetY = -0.95783F;
+        this.Hips.offsetX = 0.15112F;
         this.Hips.offsetZ = 2.0F;
         this.Hips.rotateAngleY = (float)Math.toRadians(120);
         this.Hips.rotateAngleX = (float)Math.toRadians(1);
         this.Hips.rotateAngleZ = (float)Math.toRadians(0);
         this.Hips.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.65833F;
         this.Hips.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Hips, 0.2F, 3.4F, -0.0F);
+        this.setRotateAngle(Hips, 0.2F, 4.1854F, -0.0F);
         this.setRotateAngle(Belly, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Bodyfront, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(Neck, 0.0F, 0.3F, 0.0F);

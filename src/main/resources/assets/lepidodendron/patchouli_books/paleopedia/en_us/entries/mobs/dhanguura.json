@@ -16,6 +16,8 @@
             "name": "Genus_species",
             "entity": "lepidodendron:prehistoric_flora_dhanguura",
             "rotate": false,
+            "scale": 1.9718,
+			"offset": -0.22187,
             "default_rotation": 0
        	},
 		{

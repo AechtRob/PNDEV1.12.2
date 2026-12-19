@@ -16,6 +16,7 @@
             "name": "S. laosiana",
             "entity": "lepidodendron:prehistoric_flora_shachemys",
             "rotate": false,
+            "offset": -0.28437,
             "default_rotation": 0
        	},
 		{

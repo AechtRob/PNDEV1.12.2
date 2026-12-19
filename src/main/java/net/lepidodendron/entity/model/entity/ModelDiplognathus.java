@@ -552,14 +552,14 @@ public class ModelDiplognathus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.3F;
-        this.main.offsetX = 0.5F;
+        this.main.offsetY = -0.15456F;
+        this.main.offsetX = 0.5606F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(220);
+        this.main.rotateAngleY = (float)Math.toRadians(250.0);
         this.main.rotateAngleX = (float)Math.toRadians(1);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = .8F;
+        float scaler = 0.50955F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

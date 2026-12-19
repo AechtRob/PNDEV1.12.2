@@ -293,8 +293,8 @@ public class ModelMegamastax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -0.3F;
-        this.Root.offsetX = 0.0F;
+        this.Root.offsetY = -0.29547F;
+        this.Root.offsetX = 0.06878F;
         this.Root.offsetZ = 2.0F;
         this.Root.rotateAngleY = (float)Math.toRadians(120);
         this.Root.rotateAngleX = (float)Math.toRadians(1);
@@ -303,7 +303,7 @@ public class ModelMegamastax extends ModelBasePalaeopedia {
         float scaler = 1.2F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Root, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Root, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Body, 0.0873F, -0.1309F, 0.0F);
         this.setRotateAngle(Body2, 0.0436F, -0.0436F, 0.0F);
         this.setRotateAngle(Body3, 0.0873F, -0.0873F, 0.0F);

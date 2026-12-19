@@ -504,16 +504,16 @@ public class ModelAnomalocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.2F;
-        this.body.offsetX = 0.4F;
+        this.body.offsetY = -1.18715F;
+        this.body.offsetX = 0.32169F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.87432F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.5F, 3.5F, 0.5F);
+        this.setRotateAngle(body, 0.5F, 4.2854F, 0.5F);
         this.setRotateAngle(head, -0.4999F, 0.4789F, 0.5888F);
         this.setRotateAngle(cube_r1, 0.0F, -0.0436F, 0.0F);
         this.setRotateAngle(cube_r2, 0.0F, 0.0436F, 0.0F);

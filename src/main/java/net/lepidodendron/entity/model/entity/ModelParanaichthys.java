@@ -272,17 +272,17 @@ public class ModelParanaichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Paranaichthys.offsetY = 0.0F;
-        this.Paranaichthys.offsetX = 0.4F;
+        this.Paranaichthys.offsetY = -0.09732F;
+        this.Paranaichthys.offsetX = 0.43162F;
         this.Paranaichthys.offsetZ = 2.0F;
         this.Paranaichthys.rotateAngleY = (float)Math.toRadians(120);
         this.Paranaichthys.rotateAngleX = (float)Math.toRadians(0);
         this.Paranaichthys.rotateAngleZ = (float)Math.toRadians(0);
         this.Paranaichthys.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.66812F;
         this.Paranaichthys.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Paranaichthys, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Paranaichthys, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Body1, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.1F, 0.0F);

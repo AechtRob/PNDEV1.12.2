@@ -546,17 +546,17 @@ public class ModelBobosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.4F;
-        this.root.offsetX = 0.1F;
+        this.root.offsetY = -0.36816F;
+        this.root.offsetX = 0.16663F;
         this.root.offsetZ = 1.0F;
         this.root.rotateAngleY = (float)Math.toRadians(120);
         this.root.rotateAngleX = (float)Math.toRadians(1);
         this.root.rotateAngleZ = (float)Math.toRadians(0);
         this.root.scaleChildren = true;
-        float scaler = 0.5F;
+        float scaler = 0.36751F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(root, 0.2F, 3.6F, -0.0F);
+        this.setRotateAngle(root, 0.2F, 4.3854F, -0.0F);
         this.setRotateAngle(hips, 0.09F, 0.0F, 0.0F);
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(chest, 0.09F, 0.0F, 0.0F);

@@ -238,17 +238,17 @@ public class ModelScleromochlus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.basin1.offsetY = -0.6F;
-        this.basin1.offsetX = 0.4F;
+        this.basin1.offsetY = -0.1001F;
+        this.basin1.offsetX = 0.11436F;
         this.basin1.offsetZ = 2.0F;
         this.basin1.rotateAngleY = (float)Math.toRadians(120);
         this.basin1.rotateAngleX = (float)Math.toRadians(0);
         this.basin1.rotateAngleZ = (float)Math.toRadians(0);
         this.basin1.scaleChildren = true;
-        float scaler = 1.0F;
+        float scaler = 0.31091F;
         this.basin1.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(basin1, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(basin1, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(body1, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(neck1, -0.2F, 0.0F, 0.0F);

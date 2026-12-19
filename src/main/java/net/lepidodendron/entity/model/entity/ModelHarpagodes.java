@@ -104,14 +104,14 @@ public class ModelHarpagodes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.snail.offsetY = -1.6F;
-        this.snail.offsetX = -1.2F;
+        this.snail.offsetY = -1.90248F;
+        this.snail.offsetX = -0.82801F;
         this.snail.offsetZ = 2.0F;
         this.snail.rotateAngleY = (float)Math.toRadians(120);
         this.snail.rotateAngleX = (float)Math.toRadians(1);
         this.snail.rotateAngleZ = (float)Math.toRadians(0);
         this.snail.scaleChildren = true;
-        float scaler = 3.8F;
+        float scaler = 2.8986F;
         this.snail.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(snail, 0.6F, 3.8F, -0.2F);

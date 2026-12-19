@@ -16,6 +16,7 @@
 			"name": "E. chaoi",
 			"entity": "lepidodendron:prehistoric_flora_eosaurichthys",
 			"rotate": false,
+			"offset": -0.28437,
 			"default_rotation": 0
 		},
 		{

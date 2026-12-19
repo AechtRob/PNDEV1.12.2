@@ -25,16 +25,13 @@ import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.statemap.StateMap;
 import net.minecraft.entity.Entity;
-import net.minecraft.entity.EntityList;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.item.EntityItem;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemMonsterPlacer;
 import net.minecraft.item.ItemStack;
-import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.BlockRenderLayer;
 import net.minecraft.util.EnumBlockRenderType;
 import net.minecraft.util.EnumFacing;
@@ -316,7 +313,7 @@ public class BlockWebsteroprionBurrow extends ElementsLepidodendronMod.ModElemen
 					}
 					EntityLiving entitySpawn = new EntityPrehistoricFloraWebsteroprionHole(world);
 					entitySpawn.setLocationAndAngles((double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D, MathHelper.wrapDegrees(world.rand.nextFloat() * 360.0F), 0.0F);
-					world.spawnEntity(entitySpawn);
+					if (!world.spawnEntity(entitySpawn)) { return; }
 					entitySpawn.playLivingSound();
 					EntityPrehistoricFloraWebsteroprionHole websteroprionHole = (EntityPrehistoricFloraWebsteroprionHole) entitySpawn;
 					websteroprionHole.setBurrow(pos);
@@ -335,7 +332,7 @@ public class BlockWebsteroprionBurrow extends ElementsLepidodendronMod.ModElemen
 					) {
 						EntityLiving entitySpawn = new EntityPrehistoricFloraWebsteroprionHole(world);
 						entitySpawn.setLocationAndAngles((double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D, MathHelper.wrapDegrees(world.rand.nextFloat() * 360.0F), 0.0F);
-						world.spawnEntity(entitySpawn);
+						if (!world.spawnEntity(entitySpawn)) { return; }
 						entitySpawn.playLivingSound();
 						EntityPrehistoricFloraWebsteroprionHole websteroprionHole = (EntityPrehistoricFloraWebsteroprionHole) entitySpawn;
 						websteroprionHole.setBurrow(pos);
@@ -351,38 +348,49 @@ public class BlockWebsteroprionBurrow extends ElementsLepidodendronMod.ModElemen
 		@Override
 		public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
 			super.breakBlock(worldIn, pos, state);
-			if (!worldIn.isRemote) {
-				EntityItem entityToSpawn = new EntityItem(worldIn, pos.getX(), pos.getY(), pos.getZ(), new ItemStack(ItemEggsWebsteroprion.block, (int) (1)));
-				entityToSpawn.setPickupDelay(10);
-				if (Math.random() > 0.25) {
-					worldIn.spawnEntity(entityToSpawn);
-				}
-				if (Math.random() > 0.25) {
-					worldIn.spawnEntity(entityToSpawn);
-				}
-				if (Math.random() > 0.25) {
-					worldIn.spawnEntity(entityToSpawn);
+			if (worldIn.isRemote || worldIn.getBlockState(pos).getBlock() == this) {
+				return;
+			}
+
+			// During a strike the hole entity holds the occupant instead of the block.
+			boolean active = false;
+			for (EntityPrehistoricFloraWebsteroprionHole hole : worldIn.getEntitiesWithinAABB(
+					EntityPrehistoricFloraWebsteroprionHole.class, new AxisAlignedBB(pos))) {
+				if (hole.isEntityAlive() && hole.getBurrowX() == pos.getX()
+						&& hole.getBurrowY() == pos.getY() && hole.getBurrowZ() == pos.getZ()) {
+					active = true;
+					hole.setDead();
 				}
 			}
-		}
-
-		@Override
-		public void harvestBlock(World worldIn, EntityPlayer player, BlockPos pos, IBlockState state, @Nullable TileEntity te, ItemStack stack) {
-			if (state.getValue(OCCUPIED) && !worldIn.isRemote) {
-				Entity MobSpawn = ItemMonsterPlacer.spawnCreature(worldIn, EntityList.getKey(EntityPrehistoricFloraWebsteroprion.class), (double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D);
-				if (MobSpawn != null) {
-					EntityPrehistoricFloraWebsteroprion websteroprion = (EntityPrehistoricFloraWebsteroprion) MobSpawn;
-					websteroprion.setAgeTicks(1);
-					if (worldIn.getDifficulty() != EnumDifficulty.PEACEFUL
-						&& (!player.capabilities.disableDamage)
-						&& (!player.capabilities.isCreativeMode)) {
-						websteroprion.setAttackTarget(player);
+			if (active || state.getValue(OCCUPIED)) {
+				EntityPrehistoricFloraWebsteroprion adult = new EntityPrehistoricFloraWebsteroprion(worldIn);
+				adult.setLocationAndAngles(pos.getX() + 0.5D, pos.getY(), pos.getZ() + 0.5D, worldIn.rand.nextFloat() * 360F, 0F);
+				adult.onInitialSpawn(worldIn.getDifficultyForLocation(pos), null);
+				adult.setAgeTicks(adult.getAdultAge());
+				if (worldIn.spawnEntity(adult)) {
+					if (worldIn.getDifficulty() != EnumDifficulty.PEACEFUL) {
+						EntityPlayer target = worldIn.getClosestPlayer(adult.posX, adult.posY, adult.posZ, active ? 16D : 6D, true);
+						if (target != null) {
+							adult.setAttackTarget(target);
+						}
 					}
-					((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL, player.getPosition().getX(), player.getPosition().getY(), player.getPosition().getZ(), 0.0D, 0.0D, 0.0D);
+					if (worldIn instanceof WorldServer) {
+						((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL, adult.posX, adult.posY, adult.posZ, 0.0D, 0.0D, 0.0D);
+					}
 				}
 			}
 
-			super.harvestBlock(worldIn, player, pos, state, te, stack);
+			EntityItem entityToSpawn = new EntityItem(worldIn, pos.getX(), pos.getY(), pos.getZ(), new ItemStack(ItemEggsWebsteroprion.block, (int) (1)));
+			entityToSpawn.setPickupDelay(10);
+			if (Math.random() > 0.25) {
+				worldIn.spawnEntity(entityToSpawn);
+			}
+			if (Math.random() > 0.25) {
+				worldIn.spawnEntity(entityToSpawn);
+			}
+			if (Math.random() > 0.25) {
+				worldIn.spawnEntity(entityToSpawn);
+			}
 		}
 
 		@Override
@@ -439,7 +447,7 @@ public class BlockWebsteroprionBurrow extends ElementsLepidodendronMod.ModElemen
 		@Override
 		public IBlockState getStateFromMeta(int meta)
 		{
-			return this.getDefaultState().withProperty(OCCUPIED, (meta & 1) != 0);
+			return this.getDefaultState().withProperty(OCCUPIED, (meta & 1) == 0);
 		}
 
 		@Override
@@ -511,14 +519,7 @@ public class BlockWebsteroprionBurrow extends ElementsLepidodendronMod.ModElemen
 		@Override
 		public void updateTick(World worldIn, BlockPos pos, IBlockState state, Random rand) {
 			if (!canPlaceBlockAt(worldIn, pos)) {
-				if (state.getValue(OCCUPIED)) {
-					Entity MobSpawn = ItemMonsterPlacer.spawnCreature(worldIn, EntityList.getKey(EntityPrehistoricFloraWebsteroprion.class), (double) pos.getX() + 0.5D, (double) pos.getY(), (double) pos.getZ() + 0.5D);
-					if (MobSpawn != null) {
-						EntityPrehistoricFloraWebsteroprion websteroprion = (EntityPrehistoricFloraWebsteroprion) MobSpawn;
-						websteroprion.setAgeTicks(1);
-						((WorldServer) worldIn).spawnParticle(EnumParticleTypes.SMOKE_NORMAL,pos.getX(), pos.getY(), pos.getZ(), 0.0D, 0.0D, 0.0D);
-					}
-				}
+				// breakBlock releases the occupant once.
 				worldIn.setBlockToAir(pos);
 			}
 		}

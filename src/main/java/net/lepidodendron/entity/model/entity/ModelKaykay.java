@@ -307,17 +307,17 @@ public class ModelKaykay extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Kaykay.offsetY = 0.1F;
-        this.Kaykay.offsetX = 0.9F;
+        this.Kaykay.offsetY = -0.18149F;
+        this.Kaykay.offsetX = 1.0608F;
         this.Kaykay.offsetZ = 2.0F;
         this.Kaykay.rotateAngleY = (float)Math.toRadians(120);
         this.Kaykay.rotateAngleX = (float)Math.toRadians(1);
         this.Kaykay.rotateAngleZ = (float)Math.toRadians(0);
         this.Kaykay.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.60714F;
         this.Kaykay.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Kaykay, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Kaykay, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Jaw, 0.5F, 0.0F, 0.0F);
         this.setRotateAngle(Body1, 0.09F, 0.1F, 0.0F);
         this.setRotateAngle(Body2, 0.05F, 0.13F, 0.0F);

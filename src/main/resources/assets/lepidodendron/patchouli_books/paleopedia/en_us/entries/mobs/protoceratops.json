@@ -16,6 +16,7 @@
             "name": "P. andrewsi",
             "entity": "lepidodendron:prehistoric_flora_protoceratops",
             "rotate": false,
+            "offset": -0.65328,
             "default_rotation": 0
        	},
 		{

@@ -419,17 +419,17 @@ public class ModelMelosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Melosaurus.offsetY = -0.2F;
-        this.Melosaurus.offsetX = 0.2F;
+        this.Melosaurus.offsetY = -0.13876F;
+        this.Melosaurus.offsetX = 0.28675F;
         this.Melosaurus.offsetZ = 2.0F;
         this.Melosaurus.rotateAngleY = (float)Math.toRadians(120);
         this.Melosaurus.rotateAngleX = (float)Math.toRadians(1);
         this.Melosaurus.rotateAngleZ = (float)Math.toRadians(0);
         this.Melosaurus.scaleChildren = true;
-        float scaler = 0.7F;
+        float scaler = 0.65204F;
         this.Melosaurus.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Melosaurus, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Melosaurus, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Body, 0.05F, 0.2F, 0.0F);
         this.setRotateAngle(RArm, 1.5F, 0.8F, 0.3F);
         this.setRotateAngle(RArm2, 0.0F, 0.0F, 0.2F);

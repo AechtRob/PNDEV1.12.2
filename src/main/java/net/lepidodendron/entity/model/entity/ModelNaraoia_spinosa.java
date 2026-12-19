@@ -208,13 +208,13 @@ public class ModelNaraoia_spinosa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.naraoia.offsetY = -1.60F;
-        this.naraoia.offsetX = 0.0F;
-        this.naraoia.rotateAngleY = (float)Math.toRadians(202);
+        this.naraoia.offsetY = -1.59526F;
+        this.naraoia.offsetX = -0.0652F;
+        this.naraoia.rotateAngleY = (float)Math.toRadians(247.0);
         this.naraoia.rotateAngleX = (float)Math.toRadians(32);
         this.naraoia.rotateAngleZ = (float)Math.toRadians(-12);
         this.naraoia.scaleChildren = true;
-        float scaler = 3.80F;
+        float scaler = 3.34274F;
         this.naraoia.setScale(scaler, scaler, scaler);
         //Start of pose:
 

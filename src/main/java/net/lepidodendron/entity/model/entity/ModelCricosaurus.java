@@ -314,16 +314,16 @@ public class ModelCricosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.4F;
-        this.Body.offsetX = 0.31F;
+        this.Body.offsetY = -0.37348F;
+        this.Body.offsetX = 0.05821F;
         this.Body.rotateAngleY = (float)Math.toRadians(200);
         this.Body.rotateAngleX = (float)Math.toRadians(8);
         this.Body.rotateAngleZ = (float)Math.toRadians(-8);
         this.Body.scaleChildren = true;
-        float scaler = 1.1F;
+        float scaler = 0.95002F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.4F, -3.0F, 0.1F);
+        this.setRotateAngle(Body, 0.4F, -1.9528F, 0.1F);
         this.setRotateAngle(Neck, -0.3F, -0.2F, -0.0F);
         this.setRotateAngle(Head, -0.3F, -0.4F, -0.0F);
         this.setRotateAngle(Jaw, 0.3F, 0.0F, 0.0F);

@@ -3035,13 +3035,13 @@ public class ModelMiragaia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.F;
-        this.main.offsetX = 1.3F;
-        this.main.rotateAngleY = (float)Math.toRadians(180);
+        this.main.offsetY = -0.20514F;
+        this.main.offsetX = 0.72537F;
+        this.main.rotateAngleY = (float)Math.toRadians(240.0);
         this.main.rotateAngleX = (float)Math.toRadians(10);
         this.main.rotateAngleZ = (float)Math.toRadians(-10);
         this.main.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.57341F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, -0.1309F, 0.0F, 0.0F);

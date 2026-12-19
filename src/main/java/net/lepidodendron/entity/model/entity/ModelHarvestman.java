@@ -105,14 +105,14 @@ public class ModelHarvestman extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.4F;
-        this.body.offsetX = -0.3F;
+        this.body.offsetY = -2.52684F;
+        this.body.offsetX = -0.52531F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(1);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 2.6F;
+        float scaler = 2.36837F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.6F, 3.7F, -0.2F);

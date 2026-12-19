@@ -387,16 +387,16 @@ public class ModelAustelliscus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.5F;
-        this.main.offsetX = 0.1F;
+        this.main.offsetY = -1.49249F;
+        this.main.offsetX = 0.95492F;
         this.main.rotateAngleY = (float)Math.toRadians(250);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 1.F;
+        float scaler = 1.6204F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(main, 0.6F, 4.3236F, -0.2F);
 
         //End of pose, now render the model:
         this.main.render(f);

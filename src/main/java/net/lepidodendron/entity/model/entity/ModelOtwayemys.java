@@ -499,17 +499,17 @@ public class ModelOtwayemys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.6F;
-        this.base.offsetX = 0.0F;
+        this.base.offsetY = -1.84126F;
+        this.base.offsetX = 0.20898F;
         this.base.offsetZ = 2.0F;
         this.base.rotateAngleY = (float)Math.toRadians(120);
         this.base.rotateAngleX = (float)Math.toRadians(0);
         this.base.rotateAngleZ = (float)Math.toRadians(0);
         this.base.scaleChildren = true;
-        float scaler = 1.2F;
+        float scaler = 1.89806F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(base, 0.4F, 3.8F, -0.2F);
+        this.setRotateAngle(base, 0.4F, 4.3236F, -0.2F);
         //End of pose, now render the model:
         this.base.render(f);
         //Reset rotations, positions and sizing:

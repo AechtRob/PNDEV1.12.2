@@ -265,16 +265,16 @@ public class ModelIsoxys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.0F;
-        this.base.offsetX = 0.55F;
+        this.base.offsetY = -0.68546F;
+        this.base.offsetX = 0.31522F;
         this.base.rotateAngleY = (float)Math.toRadians(200);
         this.base.rotateAngleX = (float)Math.toRadians(8);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
         this.base.scaleChildren = true;
-        float scaler = 6.5F;
+        float scaler = 4.98787F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(base, 0.2F, 3.6F, -0.3F);
+        this.setRotateAngle(base, 0.2F, 4.3854F, -0.3F);
         this.setRotateAngle(tail1, 0.2F, 0.0F, 0.0F);
         //End of pose, now render the model:
         this.base.render(f);

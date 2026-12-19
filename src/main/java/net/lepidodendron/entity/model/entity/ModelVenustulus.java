@@ -314,16 +314,16 @@ public class ModelVenustulus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.9F;
-        this.body.offsetX = 0.2F;
+        this.body.offsetY = -1.01366F;
+        this.body.offsetX = 0.40921F;
         this.body.rotateAngleY = (float)Math.toRadians(200);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 6.0F;
+        float scaler = 5.52729F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.5F, 3.5F, 0.0F);
+        this.setRotateAngle(body, 0.5F, 4.2854F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body3, 0.4F, 0.2F, 0.0F);
         //End of pose, now render the model:

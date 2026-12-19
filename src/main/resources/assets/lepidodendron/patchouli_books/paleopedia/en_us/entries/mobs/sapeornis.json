@@ -16,6 +16,7 @@
             "name": "S. chaoyangensis",
             "entity": "lepidodendron:prehistoric_flora_sapeornis",
             "rotate": false,
+            "offset": -0.29375,
             "default_rotation": 0
        	},
 		{

@@ -273,13 +273,13 @@ public class ModelSchoenesmahl extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -2.5F;
-        this.base.offsetX = -0.3F;
-        this.base.rotateAngleY = (float)Math.toRadians(200);
+        this.base.offsetY = -2.95859F;
+        this.base.offsetX = 2.02758F;
+        this.base.rotateAngleY = (float)Math.toRadians(245.0);
         this.base.rotateAngleX = (float)Math.toRadians(20);
         this.base.rotateAngleZ = (float)Math.toRadians(-8);
         this.base.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 2.23616F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
 

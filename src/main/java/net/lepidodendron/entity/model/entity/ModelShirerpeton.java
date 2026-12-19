@@ -393,13 +393,13 @@ public class ModelShirerpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.5F;
-        this.root.offsetX = -0.3F;
-        this.root.rotateAngleY = (float)Math.toRadians(200);
+        this.root.offsetY = -3.35479F;
+        this.root.offsetX = 0.30521F;
+        this.root.rotateAngleY = (float)Math.toRadians(245.0);
         this.root.rotateAngleX = (float)Math.toRadians(20);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 6.2F;
+        float scaler = 5.86267F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
 

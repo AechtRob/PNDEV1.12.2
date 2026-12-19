@@ -598,8 +598,8 @@ public class ModelPampaphoneus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = 0.0F;
-        this.hips.offsetX = 0.1F;
+        this.hips.offsetY = -0.25885F;
+        this.hips.offsetX = -0.20981F;
         this.hips.rotateAngleY = (float)Math.toRadians(200);
         this.hips.rotateAngleX = (float)Math.toRadians(8);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
@@ -607,7 +607,7 @@ public class ModelPampaphoneus extends ModelBasePalaeopedia {
         float scaler = 0.6F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(hips, 0.0F, 3.6F, 0.0F);
+        this.setRotateAngle(hips, 0.0F, 4.3854F, 0.0F);
         this.setRotateAngle(body, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(chest, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(neck, 0.1F, -0.1F, 0.0F);

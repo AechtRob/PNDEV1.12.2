@@ -277,17 +277,17 @@ public class ModelHupehsuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hupehsuchus.offsetY = -4.2F;
-        this.Hupehsuchus.offsetX = 2.4F;
+        this.Hupehsuchus.offsetY = -1.90084F;
+        this.Hupehsuchus.offsetX = 1.62628F;
         this.Hupehsuchus.offsetZ = 2.0F;
         this.Hupehsuchus.rotateAngleY = (float)Math.toRadians(120);
         this.Hupehsuchus.rotateAngleX = (float)Math.toRadians(1);
         this.Hupehsuchus.rotateAngleZ = (float)Math.toRadians(0);
         this.Hupehsuchus.scaleChildren = true;
-        float scaler = 2.8F;
+        float scaler = 1.32427F;
         this.Hupehsuchus.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Hupehsuchus, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Hupehsuchus, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Neck, 0.4F, 0.3F, 0.0F);
         this.setRotateAngle(Head, -0.3F, 0.3F, 0.0F);
         this.setRotateAngle(Jaw, 0.0F, 0.0F, 0.0F);

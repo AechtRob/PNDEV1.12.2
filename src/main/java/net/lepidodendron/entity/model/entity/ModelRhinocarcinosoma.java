@@ -377,9 +377,9 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
                     animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);
                 } else {
                     if ((ee.getAnimation() != ee.SWIM_ANIMATION)) {
-                        if (ee.getIsFast()) {
+                        //if (ee.getIsFast()) {
                             animSwim(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);
-                        }
+                        //}
                     }
                 }
             }

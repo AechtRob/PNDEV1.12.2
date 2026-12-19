@@ -16,6 +16,7 @@
             "name": "L. ascheriae",
             "entity": "lepidodendron:prehistoric_flora_lajasvenator",
             "rotate": false,
+            "offset": -0.42,
             "default_rotation": 0
        	},
 		{

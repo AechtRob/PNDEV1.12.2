@@ -479,14 +479,14 @@ public class ModelVenetoraptor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.hips.offsetY = -1.3F;
-        this.hips.offsetX = 1.2F;
+        this.hips.offsetY = -1.0164F;
+        this.hips.offsetX = 0.60855F;
         this.hips.offsetZ = 2.0F;
-        this.hips.rotateAngleY = (float)Math.toRadians(200);
+        this.hips.rotateAngleY = (float)Math.toRadians(245.0);
         this.hips.rotateAngleX = (float)Math.toRadians(8);
         this.hips.rotateAngleZ = (float)Math.toRadians(-8);
         this.hips.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 1.22026F;
         this.hips.setScale(scaler, scaler, scaler);
         //Start of pose:
 

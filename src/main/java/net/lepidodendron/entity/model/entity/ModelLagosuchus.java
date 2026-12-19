@@ -287,16 +287,16 @@ public class ModelLagosuchus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.30F;
-        this.main.offsetX = 1.2F;
+        this.main.offsetY = -0.54813F;
+        this.main.offsetX = 0.87846F;
         this.main.rotateAngleY = (float)Math.toRadians(130);
         this.main.rotateAngleX = (float)Math.toRadians(0);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.0F;
+        float scaler = 1.53356F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, -0.3F, 3.5F, 0.0F);
+        this.setRotateAngle(main, -0.3F, 4.2854F, 0.0F);
         this.setRotateAngle(body, -0.1F, 0.0F, -0.05F);
         this.setRotateAngle(body2, 0.1F, -0.05F, -0.05F);
         this.setRotateAngle(neck, -0.8F, 0.05F, -0.0F);

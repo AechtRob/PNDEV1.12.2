@@ -257,13 +257,13 @@ public class ModelJinjuichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.5F;
-        this.body.offsetX = 0.258F;
+        this.body.offsetY = -1.38418F;
+        this.body.offsetX = 1.15704F;
         this.body.rotateAngleY = (float)Math.toRadians(235);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 0.95F;
+        float scaler = 2.81386F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

@@ -432,13 +432,13 @@ public class ModelLuskhan extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = 0.08F;
-        this.main.offsetX = -0.10F;
-        this.main.rotateAngleY = (float)Math.toRadians(205);
+        this.main.offsetY = 0.16716F;
+        this.main.offsetX = -0.2942F;
+        this.main.rotateAngleY = (float)Math.toRadians(250.0);
         this.main.rotateAngleX = (float)Math.toRadians(18);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 0.255F;
+        float scaler = 0.20519F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

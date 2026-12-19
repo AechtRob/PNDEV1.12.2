@@ -712,13 +712,13 @@ public class ModelSharovipteryx extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.30F;
-        this.root.offsetX = -0.05F;
+        this.root.offsetY = -2.88358F;
+        this.root.offsetX = 0.95077F;
         this.root.rotateAngleY = (float)Math.toRadians(210);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 2.9F;
+        float scaler = 3.12797F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, -0.2138F, 0.0F, 0.0F);
@@ -790,7 +790,7 @@ public class ModelSharovipteryx extends ModelBasePalaeopedia {
         this.setRotateAngle(rightLegUpperMembrane1, -0.0044F, 0.0087F, 0.0F);
         this.setRotateAngle(rightMembrane1, -0.0062F, 0.2411F, 0.1708F);
         this.setRotateAngle(rightMembrane2, -0.0658F, -0.3184F, 0.0124F);
-        this.setRotateAngle(root, -0.4938F, 3.6F, 0.0F);
+        this.setRotateAngle(root, -0.4938F, 4.3854F, 0.0F);
         this.setRotateAngle(tail1, 0.0524F, 0.0F, 0.0F);
         this.setRotateAngle(tail2, 0.2748F, -0.001F, -0.0011F);
         this.setRotateAngle(tail3, 0.4931F, 0.0F, 0.0F);

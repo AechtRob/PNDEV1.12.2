@@ -16,6 +16,7 @@
       "name": "Y. shenme",
       "entity": "lepidodendron:prehistoric_flora_yiminaspis",
       "rotate": false,
+      "offset": -0.36875,
       "default_rotation": 0
     },
     {

@@ -16,6 +16,7 @@
 			"name": "Saurichthys sp.",
 			"entity": "lepidodendron:prehistoric_flora_saurichthys_freshwater",
 			"rotate": false,
+			"offset": -0.2875,
 			"default_rotation": 0
 		},
 		{

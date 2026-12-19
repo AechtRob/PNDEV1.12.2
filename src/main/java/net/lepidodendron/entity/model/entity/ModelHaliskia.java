@@ -724,13 +724,13 @@ public class ModelHaliskia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.fossil.offsetY = -0.40F;
-        this.fossil.offsetX = -0.2F;
+        this.fossil.offsetY = -0.41573F;
+        this.fossil.offsetX = -0.14639F;
         this.fossil.rotateAngleY = (float)Math.toRadians(130);
         this.fossil.rotateAngleX = (float)Math.toRadians(37);
         this.fossil.rotateAngleZ = (float)Math.toRadians(0);
         this.fossil.scaleChildren = true;
-        float scaler = 0.4F;
+        float scaler = 0.3846F;
         this.fossil.setScale(scaler, scaler, scaler);
         //Start of pose:
 

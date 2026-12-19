@@ -16,6 +16,7 @@
             "name": "K. hakusanensis",
             "entity": "lepidodendron:prehistoric_flora_kaganaias",
             "rotate": false,
+            "offset": -0.29688,
             "default_rotation": 0
        	},
 		{

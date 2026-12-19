@@ -16,6 +16,7 @@
             "name": "V. sakonnakhonensis",
             "entity": "lepidodendron:prehistoric_flora_varanosuchus",
             "rotate": false,
+            "offset": -0.42188,
             "default_rotation": 0
        	},
 		{

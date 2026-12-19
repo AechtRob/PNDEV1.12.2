@@ -16,6 +16,7 @@
 			"name": "R. robustus",
 			"entity": "lepidodendron:prehistoric_flora_remigiomontanus",
 			"rotate": false,
+			"offset": -0.39687,
 			"default_rotation": 0
 		},
 		{

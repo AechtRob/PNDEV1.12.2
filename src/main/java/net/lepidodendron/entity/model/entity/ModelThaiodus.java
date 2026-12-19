@@ -391,13 +391,13 @@ public class ModelThaiodus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 0.608F;
+        this.body.offsetY = -0.66106F;
+        this.body.offsetX = 0.67643F;
         this.body.rotateAngleY = (float)Math.toRadians(255);
         this.body.rotateAngleX = (float)Math.toRadians(8);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;
-        float scaler = 0.73F;
+        float scaler = 0.71064F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

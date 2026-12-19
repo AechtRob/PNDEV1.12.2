@@ -16,6 +16,7 @@
             "name": "T. araripis",
             "entity": "lepidodendron:prehistoric_flora_tharrhias",
             "rotate": false,
+            "offset": -0.31875,
             "default_rotation": 0
        	},
 		{

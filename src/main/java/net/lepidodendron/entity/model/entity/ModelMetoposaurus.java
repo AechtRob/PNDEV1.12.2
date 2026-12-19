@@ -379,17 +379,17 @@ public class ModelMetoposaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body4.offsetY = -0.4F;
-        this.body4.offsetX = -0.2F;
+        this.body4.offsetY = -0.59372F;
+        this.body4.offsetX = 0.17527F;
         this.body4.offsetZ = 2.0F;
         this.body4.rotateAngleY = (float)Math.toRadians(120);
         this.body4.rotateAngleX = (float)Math.toRadians(1);
         this.body4.rotateAngleZ = (float)Math.toRadians(0);
         this.body4.scaleChildren = true;
-        float scaler = 0.8F;
+        float scaler = 0.64986F;
         this.body4.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body4, 0.2F, 3.4F, -0.0F);
+        this.setRotateAngle(body4, 0.2F, 4.1854F, -0.0F);
         this.setRotateAngle(body3, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(body, 0.0F, 0.3F, 0.0F);

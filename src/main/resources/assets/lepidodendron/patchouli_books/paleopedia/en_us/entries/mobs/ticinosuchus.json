@@ -16,6 +16,7 @@
             "name": "T. ferox",
             "entity": "lepidodendron:prehistoric_flora_ticinosuchus",
             "rotate": false,
+            "offset": -0.2875,
             "default_rotation": 0
        	},
 		{

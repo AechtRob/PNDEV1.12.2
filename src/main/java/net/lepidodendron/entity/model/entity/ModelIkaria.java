@@ -32,13 +32,13 @@ public class ModelIkaria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.4F;
-        this.main.offsetX = -0.138F;
-        this.main.rotateAngleY = (float)Math.toRadians(220);
+        this.main.offsetY = -1.67587F;
+        this.main.offsetX = -0.13516F;
+        this.main.rotateAngleY = (float)Math.toRadians(250.0);
         this.main.rotateAngleX = (float)Math.toRadians(25);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 3.33F;
+        float scaler = 6.14697F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

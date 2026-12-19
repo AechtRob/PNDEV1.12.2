@@ -192,16 +192,16 @@ public class ModelMooreodontus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.0F;
-        this.base.offsetX = 0.2F;
+        this.base.offsetY = -0.30382F;
+        this.base.offsetX = 0.2432F;
         this.base.rotateAngleY = (float)Math.toRadians(130);
         this.base.rotateAngleX = (float)Math.toRadians(9);
         this.base.rotateAngleZ = (float)Math.toRadians(-2);
         this.base.scaleChildren = true;
-        float scaler = 1.5F;
+        float scaler = 0.70216F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(base, 0.1F, 3.5F, -0.2F);
+        this.setRotateAngle(base, 0.1F, 4.2854F, -0.2F);
         this.setRotateAngle(body, 0.1F, 0.2F, 0.0F);
         this.setRotateAngle(body2, 0.1F, -0.2F, 0.0F);
         this.setRotateAngle(body3, 0.1F, -0.3F, 0.0F);

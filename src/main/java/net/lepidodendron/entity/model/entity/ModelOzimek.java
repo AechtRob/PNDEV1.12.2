@@ -750,13 +750,13 @@ public class ModelOzimek extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.30F;
-        this.root.offsetX = -0.05F;
-        this.root.rotateAngleY = (float)Math.toRadians(220);
+        this.root.offsetY = -1.87279F;
+        this.root.offsetX = 0.02816F;
+        this.root.rotateAngleY = (float)Math.toRadians(250.0);
         this.root.rotateAngleX = (float)Math.toRadians(15);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 2.9F;
+        float scaler = 1.45785F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
 

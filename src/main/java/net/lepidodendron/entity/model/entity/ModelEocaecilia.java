@@ -327,9 +327,9 @@ public class ModelEocaecilia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -5.0F;
-        this.body.offsetX = 1.0F;
-        this.body.rotateAngleY = (float)Math.toRadians(210);
+        this.body.offsetY = -2.62634F;
+        this.body.offsetX = 1.70467F;
+        this.body.rotateAngleY = (float)Math.toRadians(240.0);
         this.body.rotateAngleX = (float)Math.toRadians(28);
         this.body.rotateAngleZ = (float)Math.toRadians(-8);
         this.body.scaleChildren = true;

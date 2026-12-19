@@ -418,14 +418,14 @@ public class ModelNorellius extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -1.3F;
-        this.root.offsetX = 1.2F;
+        this.root.offsetY = -4.1123F;
+        this.root.offsetX = -1.51494F;
         this.root.offsetZ = 2.0F;
         this.root.rotateAngleY = (float)Math.toRadians(200);
         this.root.rotateAngleX = (float)Math.toRadians(8);
         this.root.rotateAngleZ = (float)Math.toRadians(-8);
         this.root.scaleChildren = true;
-        float scaler = 4.0F;
+        float scaler = 5.14839F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0877F, -0.1043F, -0.0092F);
@@ -462,7 +462,7 @@ public class ModelNorellius extends ModelBasePalaeopedia {
         this.setRotateAngle(rightHand, -0.5716F, 0.0F, 0.9861F);
         this.setRotateAngle(rightLeg, 0.0377F, 0.2499F, -0.0486F);
         this.setRotateAngle(rightLeg2, -0.0442F, 1.0349F, -0.1232F);
-        this.setRotateAngle(root, -0.1808F, 0.2043F, -0.0181F);
+        this.setRotateAngle(root, -0.1808F, 0.9897F, -0.0181F);
         this.setRotateAngle(tail, 0.0698F, 0.0F, 0.0F);
         this.setRotateAngle(tail2, 0.0533F, 0.1917F, 0.0102F);
         this.setRotateAngle(tail3, 0.0311F, -0.1875F, -0.0058F);

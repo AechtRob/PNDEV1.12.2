@@ -396,17 +396,17 @@ public class ModelTanystropheus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body2.offsetY = -0.7F;
-        this.body2.offsetX = 0.0F;
+        this.body2.offsetY = -0.58067F;
+        this.body2.offsetX = -0.10966F;
         this.body2.offsetZ = 2.0F;
         this.body2.rotateAngleY = (float)Math.toRadians(120);
         this.body2.rotateAngleX = (float)Math.toRadians(0);
         this.body2.rotateAngleZ = (float)Math.toRadians(0);
         this.body2.scaleChildren = true;
-        float scaler = 0.45F;
+        float scaler = 0.25614F;
         this.body2.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body2, 0.6F, 3.5F, -0.2F);
+        this.setRotateAngle(body2, 0.6F, 4.2854F, -0.2F);
         this.setRotateAngle(cube_r1, 0.1047F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r10, 0.0F, -0.0611F, 0.0F);
         this.setRotateAngle(cube_r11, 0.0F, 0.0611F, 0.0F);

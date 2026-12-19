@@ -16,6 +16,7 @@
             "name": "D. arenaceus",
             "entity": "lepidodendron:prehistoric_flora_dyoplax",
             "rotate": false,
+            "offset": -0.33125,
             "default_rotation": 0
        	},
 		{

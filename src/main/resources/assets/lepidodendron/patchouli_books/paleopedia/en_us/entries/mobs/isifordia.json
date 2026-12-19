@@ -16,6 +16,7 @@
             "name": "I. duncani",
             "entity": "lepidodendron:prehistoric_flora_isisfordia",
             "rotate": false,
+            "offset": -0.30625,
             "default_rotation": 0
        	},
 		{

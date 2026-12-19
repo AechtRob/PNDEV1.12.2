@@ -114,18 +114,6 @@ public class RenderPalaeoctenophora extends RenderLivingBaseWithBook<EntityPrehi
                 GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
                 GlStateManager.enableCull();
                 GlStateManager.popMatrix();
-                //End of renders
-                if (flag)
-                {
-                    this.unsetBrightness();
-                }
-                GlStateManager.depthMask(true);
-                GlStateManager.disableRescaleNormal();
-                GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-                GlStateManager.enableTexture2D();
-                GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-                GlStateManager.enableCull();
-                GlStateManager.popMatrix();
             }
             else {
                 super.doRender(entity, x, y, z, entityYaw, partialTicks);

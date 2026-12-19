@@ -593,13 +593,13 @@ public class ModelYangchuanosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.20F;
-        this.root.offsetX = 0.0F;
-        this.root.rotateAngleY = (float)Math.toRadians(220);
+        this.root.offsetY = -0.11963F;
+        this.root.offsetX = 0.24671F;
+        this.root.rotateAngleY = (float)Math.toRadians(250.0);
         this.root.rotateAngleX = (float)Math.toRadians(12);
         this.root.rotateAngleZ = (float)Math.toRadians(-2);
         this.root.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.41211F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Hips, -0.35F, 0.0F, 0.0F);

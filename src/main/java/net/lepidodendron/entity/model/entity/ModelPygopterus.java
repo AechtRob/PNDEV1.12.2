@@ -160,14 +160,14 @@ public class ModelPygopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.4F;
-        this.body.offsetX = 1.0F;
+        this.body.offsetY = -0.53286F;
+        this.body.offsetX = 1.05359F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 1.6F;
+        float scaler = 1.42828F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);

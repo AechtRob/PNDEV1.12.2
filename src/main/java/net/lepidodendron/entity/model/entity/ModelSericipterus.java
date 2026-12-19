@@ -588,13 +588,13 @@ public class ModelSericipterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -0.7F;
-        this.root.offsetX = -0.25F;
-        this.root.rotateAngleY = (float)Math.toRadians(135);
+        this.root.offsetY = -0.4576F;
+        this.root.offsetX = -0.38456F;
+        this.root.rotateAngleY = (float)Math.toRadians(120.0);
         this.root.rotateAngleX = (float)Math.toRadians(0);
         this.root.rotateAngleZ = (float)Math.toRadians(0);
         this.root.scaleChildren = true;
-        float scaler = 1.2F;
+        float scaler = 0.88999F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.wingmembranemiddle2.setScale((float)1,(float)1,(float)1);

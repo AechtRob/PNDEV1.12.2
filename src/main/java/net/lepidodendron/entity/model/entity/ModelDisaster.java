@@ -379,13 +379,13 @@ public class ModelDisaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -2.60F;
-        this.bone.offsetX = 0.0F;
-        this.bone.rotateAngleY = (float)Math.toRadians(202);
+        this.bone.offsetY = -1.56119F;
+        this.bone.offsetX = -0.01107F;
+        this.bone.rotateAngleY = (float)Math.toRadians(247.0);
         this.bone.rotateAngleX = (float)Math.toRadians(22);
         this.bone.rotateAngleZ = (float)Math.toRadians(-12);
         this.bone.scaleChildren = true;
-        float scaler = 7.00F;
+        float scaler = 9.56771F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
 

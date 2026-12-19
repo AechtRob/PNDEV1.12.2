@@ -665,13 +665,13 @@ public class ModelEocursor extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Eocursor.offsetY = -1.20F;
-        this.Eocursor.offsetX = -0.30F;
-        this.Eocursor.rotateAngleY = (float)Math.toRadians(135);
+        this.Eocursor.offsetY = -1.1059F;
+        this.Eocursor.offsetX = -0.42574F;
+        this.Eocursor.rotateAngleY = (float)Math.toRadians(120.0);
         this.Eocursor.rotateAngleX = (float)Math.toRadians(2);
         this.Eocursor.rotateAngleZ = (float)Math.toRadians(3);
         this.Eocursor.scaleChildren = true;
-        float scaler = 1.60F;
+        float scaler = 1.19356F;
         this.Eocursor.setScale(scaler, scaler, scaler);
         //Start of pose:
 

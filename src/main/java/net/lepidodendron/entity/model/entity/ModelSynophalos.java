@@ -445,17 +445,17 @@ public class ModelSynophalos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = 0.05F;
-        this.body.offsetX = 0.55F;
+        this.body.offsetY = -0.13279F;
+        this.body.offsetX = 0.57682F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.375F;
+        float scaler = 0.12709F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 1.0F, 3.4F, -0.2F);
+        this.setRotateAngle(body, 1.0F, 4.1854F, -0.2F);
         this.setRotateAngle(body2, -0.1F, 0.0F, 0.0F);
         this.setRotateAngle(body3, -0.2F, 0.1F, 0.0F);
         this.setRotateAngle(body4, -0.2F, 0.2F, 0.0F);

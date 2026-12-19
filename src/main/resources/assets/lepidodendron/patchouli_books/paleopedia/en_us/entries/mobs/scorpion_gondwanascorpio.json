@@ -16,6 +16,8 @@
 			"name": "G. emzantsiensis",
 			"entity": "lepidodendron:prehistoric_flora_scorpion_gondwanascorpio",
 			"rotate": false,
+			"scale": 2.1875,
+			"offset": -0.3375,
 			"default_rotation": 0
 		},
 		{

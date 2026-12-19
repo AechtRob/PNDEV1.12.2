@@ -306,14 +306,14 @@ public class ModelConcavotectum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.6F;
-        this.main.offsetX = 0.2F;
+        this.main.offsetY = -0.33058F;
+        this.main.offsetX = 0.06669F;
         this.main.offsetZ = 2.0F;
         this.main.rotateAngleY = (float)Math.toRadians(242);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 3.2F;
+        float scaler = 0.6496F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

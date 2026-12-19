@@ -577,16 +577,16 @@ public class ModelUteodon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Uteodon.offsetY = -0.0F;
-        this.Uteodon.offsetX = 0.0F;
+        this.Uteodon.offsetY = -0.5368F;
+        this.Uteodon.offsetX = 0.1091F;
         this.Uteodon.rotateAngleY = (float)Math.toRadians(235);
         this.Uteodon.rotateAngleX = (float)Math.toRadians(-1);
         this.Uteodon.rotateAngleZ = (float)Math.toRadians(-1);
         this.Uteodon.scaleChildren = true;
-        float scaler = 1.35F;
+        float scaler = 0.59424F;
         this.Uteodon.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Uteodon, 0.12F, 3.4F, 0.0F);
+        this.setRotateAngle(Uteodon, 0.12F, 4.1854F, 0.0F);
         this.setRotateAngle(Body, 0.15F, -0.02F, -0.05F);
         this.setRotateAngle(Chest, 0.15F, -0.1F, -0.05F);
         this.setRotateAngle(Neck1, -0.1F, -0.3F, 0.05F);

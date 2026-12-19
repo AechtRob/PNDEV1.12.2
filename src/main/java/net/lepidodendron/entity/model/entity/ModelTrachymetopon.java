@@ -291,17 +291,17 @@ public class ModelTrachymetopon extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.3F;
-        this.Body.offsetX = 0.0F;
+        this.Body.offsetY = -0.36306F;
+        this.Body.offsetX = 0.14652F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(0);
         this.Body.rotateAngleZ = (float)Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.45106F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Body, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Body2, 0.0F, 0.1F, 0.0F);
         this.setRotateAngle(Body3, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(Body4, 0.0F, -0.3F, 0.0F);

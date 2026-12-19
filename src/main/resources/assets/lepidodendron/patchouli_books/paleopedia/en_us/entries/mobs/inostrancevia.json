@@ -15,7 +15,8 @@
 			"type": "entity",
 			"name": "I. alexandri",
 			"entity": "lepidodendron:prehistoric_flora_inostrancevia",
-			"rotate": false
+			"rotate": false,
+			"default_rotation": 0
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_inostrancevia",

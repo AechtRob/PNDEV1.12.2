@@ -213,17 +213,17 @@ public class ModelOsteolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Osteolepis.offsetY = -0.4F;
-        this.Osteolepis.offsetX = 1.0F;
+        this.Osteolepis.offsetY = -0.84979F;
+        this.Osteolepis.offsetX = 1.37301F;
         this.Osteolepis.offsetZ = 2.0F;
         this.Osteolepis.rotateAngleY = (float)Math.toRadians(120);
         this.Osteolepis.rotateAngleX = (float)Math.toRadians(1);
         this.Osteolepis.rotateAngleZ = (float)Math.toRadians(0);
         this.Osteolepis.scaleChildren = true;
-        float scaler = 4.2F;
+        float scaler = 3.17788F;
         this.Osteolepis.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Osteolepis, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Osteolepis, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(Body1, 0.1F, 0.0F, 0.0F);
         this.setRotateAngle(Body2, 0.1F, 0.0F, 0.0F);
         this.setRotateAngle(Body3, 0.1F, 0.1F, 0.0F);

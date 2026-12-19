@@ -16,6 +16,7 @@
             "name": "T. trusleri",
             "entity": "lepidodendron:prehistoric_flora_teinolophos",
             "rotate": false,
+            "offset": -0.43125,
             "default_rotation": 0
        	},
 		{

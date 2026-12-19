@@ -16,6 +16,7 @@
             "name": "V. mcqueeni",
             "entity": "lepidodendron:prehistoric_flora_victalimulus",
             "rotate": false,
+            "offset": -0.2875,
             "default_rotation": 0
        	},
 		{

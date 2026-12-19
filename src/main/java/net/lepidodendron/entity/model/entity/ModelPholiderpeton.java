@@ -607,13 +607,13 @@ public class ModelPholiderpeton extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hips.offsetY = -0.4F;
-        this.Hips.offsetX = 0.285F;
+        this.Hips.offsetY = -0.48275F;
+        this.Hips.offsetX = -0.11518F;
         this.Hips.rotateAngleY = (float) Math.toRadians(210);
         this.Hips.rotateAngleX = (float) Math.toRadians(8);
         this.Hips.rotateAngleZ = (float) Math.toRadians(-4);
         this.Hips.scaleChildren = true;
-        float scaler = 0.5F;
+        float scaler = 0.36127F;
         this.Hips.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Upperjawfront, -0.0213F, 0.0F, 0.0F);
@@ -670,7 +670,7 @@ public class ModelPholiderpeton extends ModelBasePalaeopedia {
         this.setRotateAngle(Jawparting, -0.6369F, 0.0F, 0.0F);
         this.setRotateAngle(Hipslope2, 0.092F, 0.0F, 0.0F);
         this.setRotateAngle(Hipslope, -0.1262F, 0.0F, 0.0F);
-        this.setRotateAngle(Hips, 0.2472F, 3.5F, -0.0043F);
+        this.setRotateAngle(Hips, 0.2472F, 4.2854F, -0.0043F);
         this.setRotateAngle(Head, 0.0F, -0.0436F, -0.0019F);
         this.setRotateAngle(Bodymiddle, 0.0213F, -0.0436F, -0.0009F);
         this.setRotateAngle(Bodyfront, -0.0659F, -0.0872F, -0.0019F);

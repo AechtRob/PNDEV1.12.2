@@ -16,6 +16,7 @@
             "name": "L. pandolfii",
             "entity": "lepidodendron:prehistoric_flora_langobardisaurus",
             "rotate": false,
+            "offset": -0.39375,
             "default_rotation": 0
        	},
 		{

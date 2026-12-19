@@ -16,6 +16,7 @@
             "name": "P. aurelioi",
             "entity": "lepidodendron:prehistoric_flora_parvosuchus",
             "rotate": false,
+            "offset": -0.34063,
             "default_rotation": 0
        	},
 		{

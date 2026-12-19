@@ -479,17 +479,17 @@ public class ModelTitanicthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.4F;
-        this.Body.offsetX = 0.25F;
+        this.Body.offsetY = -0.67393F;
+        this.Body.offsetX = 0.31379F;
         this.Body.offsetZ = 2.0F;
         this.Body.rotateAngleY = (float)Math.toRadians(120);
         this.Body.rotateAngleX = (float)Math.toRadians(0);
         this.Body.rotateAngleZ = (float)Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.45799F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(Body, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(Body, 0.6F, 4.3236F, -0.2F);
         this.setRotateAngle(cube_r1, -0.096F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r2, 0.0524F, 0.0F, 0.0F);
         this.setRotateAngle(cube_r3, -0.3054F, 0.0F, 0.0F);

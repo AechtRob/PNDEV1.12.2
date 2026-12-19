@@ -16,6 +16,7 @@
             "name": "D. tetragonus",
             "entity": "lepidodendron:prehistoric_flora_diademodon",
             "rotate": false,
+            "offset": -0.33125,
             "default_rotation": 0
        	},
 		{

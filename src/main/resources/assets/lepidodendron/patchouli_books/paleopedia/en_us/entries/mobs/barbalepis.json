@@ -16,6 +16,7 @@
             "name": "B. macroptera",
             "entity": "lepidodendron:prehistoric_flora_barbalepis",
             "rotate": false,
+            "offset": -0.30312,
             "default_rotation": 0
        	},
 		{

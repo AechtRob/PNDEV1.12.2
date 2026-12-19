@@ -395,17 +395,17 @@ public class ModelPterygotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.6F;
-        this.body.offsetX = 0.1F;
+        this.body.offsetY = -0.61905F;
+        this.body.offsetX = 0.22643F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.4F;
+        float scaler = 0.29629F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);
+        this.setRotateAngle(body, 0.6F, 4.3236F, -0.2F);
         this.cheliceraL.rotateAngleY = (float) Math.toRadians(-17.5);
         this.cheliceraR.rotateAngleY = (float) Math.toRadians(17.5);
         this.opisthosoma.rotateAngleX = (float) Math.toRadians(-7.5);
