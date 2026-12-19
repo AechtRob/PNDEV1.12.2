@@ -87,7 +87,7 @@ public class BlockBivalveCaprinula extends ElementsLepidodendronMod.ModElement {
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
 
 		boolean dimensionCriteria = false;
-		if (shouldGenerateInDimension(dimID, LepidodendronConfigPlants.dimBivalve))
+		if (shouldGenerateInDimension(dimID, LepidodendronConfigPlants.dimBivalvePrehistoric))
 			dimensionCriteria = true;
 		if (dimID == LepidodendronConfig.dimOrdovician || dimID == LepidodendronConfig.dimSilurian
 				|| dimID == LepidodendronConfig.dimDevonian
@@ -132,7 +132,7 @@ public class BlockBivalveCaprinula extends ElementsLepidodendronMod.ModElement {
 		if (!dimensionCriteria)
 			return;
 
-		int weight = LepidodendronConfigPlants.weightBivalve;
+		int weight = LepidodendronConfigPlants.weightBivalvePrehistoric;
 		if (weight > 100) {weight = 100;}
 		if (weight < 0) {weight = 0;}
 		if (dimID == LepidodendronConfig.dimCarboniferous
@@ -154,7 +154,7 @@ public class BlockBivalveCaprinula extends ElementsLepidodendronMod.ModElement {
 
 		boolean biomeCriteria = false;
 		Biome biome = world.getBiome(new BlockPos(chunkX + 15, 0, chunkZ + 15));
-		if (!matchBiome(biome, LepidodendronConfigPlants.genBivalveBlacklistBiomes)) {
+		if (!matchBiome(biome, LepidodendronConfigPlants.genBivalvePrehistoricBlacklistBiomes)) {
 			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.OCEAN))
 				biomeCriteria = true;
 			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.BEACH))
@@ -164,7 +164,7 @@ public class BlockBivalveCaprinula extends ElementsLepidodendronMod.ModElement {
 			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.VOID))
 				biomeCriteria = false;
 		}
-		if (matchBiome(biome, LepidodendronConfigPlants.genBivalveOverrideBiomes))
+		if (matchBiome(biome, LepidodendronConfigPlants.genBivalvePrehistoricOverrideBiomes))
 			biomeCriteria = true;
 
 		if (biome instanceof BiomeOrdovician) {
