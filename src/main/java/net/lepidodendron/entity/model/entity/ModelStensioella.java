@@ -2,7 +2,6 @@ package net.lepidodendron.entity.model.entity;
 
 import net.ilexiconn.llibrary.client.model.tools.AdvancedModelRenderer;
 import net.lepidodendron.entity.EntityPrehistoricFloraStensioella;
-import net.lepidodendron.entity.EntityPrehistoricFloraStensioella;
 import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.minecraft.client.model.ModelBox;
 import net.minecraft.client.model.ModelRenderer;
@@ -284,18 +283,21 @@ public class ModelStensioella extends ModelBasePalaeopedia {
         this.main.render(0.01F);
         resetToDefaultPose();
     }
+
     public void renderStaticFloor(float f) {
 
         this.main.offsetY = -0.1F;
         this.main.render(0.01F);
         resetToDefaultPose();
     }
+
     public void renderStaticSuspended(float f) {
 
         this.main.offsetY = 0.1F;
         this.main.render(0.01F);
         resetToDefaultPose();
     }
+
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
@@ -324,6 +326,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
         modelRenderer.rotateAngleY = y;
         modelRenderer.rotateAngleZ = z;
     }
+
     @Override
     public void setLivingAnimations(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
@@ -341,6 +344,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
 
 
     }
+
     public void animWalking(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         EntityPrehistoricFloraStensioella entity = (EntityPrehistoricFloraStensioella) entitylivingbaseIn;
         int animCycle = 10;
@@ -372,6 +376,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
         this.setRotateAngle(frontRightFin, frontRightFin.rotateAngleX + (float) Math.toRadians(-8.16361), frontRightFin.rotateAngleY + (float) Math.toRadians(-10.1746-Math.sin((Math.PI/180)*((((double)tickAnim/20D))*720-50))*-12), frontRightFin.rotateAngleZ + (float) Math.toRadians(-9.4828+Math.sin((Math.PI/180)*((((double)tickAnim/20D))*720-150))*-4));
 
     }
+
     public void animRunning(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         EntityPrehistoricFloraStensioella entity = (EntityPrehistoricFloraStensioella) entitylivingbaseIn;
         int animCycle = 10;
@@ -402,6 +407,7 @@ public class ModelStensioella extends ModelBasePalaeopedia {
 
         this.setRotateAngle(frontRightFin, frontRightFin.rotateAngleX + (float) Math.toRadians(-8.16361), frontRightFin.rotateAngleY + (float) Math.toRadians(-10.1746-Math.sin((Math.PI/180)*((((double)tickAnim/20D))*720-50))*-12), frontRightFin.rotateAngleZ + (float) Math.toRadians(-9.4828+Math.sin((Math.PI/180)*((((double)tickAnim/20D))*720-150))*-4));
     }
+
     @Override
     public void setRotationAngles(float f, float f1, float f2, float f3, float f4, float f5, Entity e) {
         final boolean beached = isBeached(e);

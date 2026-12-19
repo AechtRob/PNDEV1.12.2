@@ -139,7 +139,8 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
     public final ContainerSubmarineChest submarineChest = new ContainerSubmarineChest("SubmarineChest", 54);;
     private net.minecraftforge.items.IItemHandler itemHandler = new net.minecraftforge.items.wrapper.InvWrapper(this.submarineChest);
 
-    public static Animation CLAW_ANIMATION;
+    public static final Animation CLAW_ANIMATION = Animation.create(80);
+    public static final int CLAW_CLOSE_TICK = 43;
     private Animation currentAnimation;
     private int animationTick;
     private Entity targetedEntity;
@@ -150,7 +151,6 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
         this.paddlePositions = new float[2];
         this.preventEntitySpawning = true;
         this.setSize(3.0F, 3.0F);
-        CLAW_ANIMATION = Animation.create(80);
     }
 
     public PrehistoricFloraSubmarine(World worldIn, double x, double y, double z)
@@ -163,7 +163,6 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
         this.prevPosX = x;
         this.prevPosY = y;
         this.prevPosZ = z;
-        CLAW_ANIMATION = Animation.create(80);
     }
     
     public void saveNightVisionPassenger(boolean hasNightVision, int duration, int amplifier, boolean ambient, boolean particles, UUID player) {
@@ -794,27 +793,23 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
             }
             if (this.getClaw() > 0) {
                 this.setClaw(this.getClaw() - 1);
-                if (this.getClaw() == 80 - 44) {
-                    //Try to harvest a block:
-                    double xOffset = (double)(MathHelper.sin((float)Math.toRadians(-this.rotationYaw)) * 3.10F);
-                    double zOffset = (double)(MathHelper.cos((float)Math.toRadians(this.rotationYaw)) * 3.10F);
-                    xOffset = xOffset - (double)(MathHelper.cos((float)Math.toRadians(this.rotationYaw)) * 1.10F);
-                    zOffset = zOffset + (double)(MathHelper.sin((float)Math.toRadians(-this.rotationYaw)) * 1.10F);
-                    double xPos = (Functions.getEntityCentre(this).x + xOffset);
-                    double zPos = (Functions.getEntityCentre(this).z + zOffset);
-                    double yPos = this.posY - 1.26D;
-                    if (isDirectPathBetweenPoints(this.getPositionVector(), new Vec3d(xPos, yPos, zPos))) {
-                        IBlockState stateTarget = world.getBlockState(new BlockPos(xPos, yPos, zPos));
+                if (this.getAnimation() == CLAW_ANIMATION && this.getAnimationTick() == CLAW_CLOSE_TICK) {
+                    Vec3d origin = this.getPositionVector();
+                    Vec3d tip = closedClawPosition(origin, this.rotationYaw);
+                    BlockPos target = new BlockPos(tip);
+                    RayTraceResult hit = world.rayTraceBlocks(origin, tip, false, true, false);
+                    if (clawPathClear(hit, target)) {
+                        IBlockState stateTarget = world.getBlockState(target);
                         if (stateTarget.getBlock() instanceof IShearable) {
-                            if (((IShearable) stateTarget.getBlock()).isShearable(new ItemStack(Items.SHEARS, 1), world, new BlockPos(xPos, yPos, zPos))) {
-                                List<ItemStack> drops = ((IShearable) stateTarget.getBlock()).onSheared(new ItemStack(Items.SHEARS, 1), world, new BlockPos(xPos, yPos, zPos), 0);
+                            if (((IShearable) stateTarget.getBlock()).isShearable(new ItemStack(Items.SHEARS, 1), world, target)) {
+                                List<ItemStack> drops = ((IShearable) stateTarget.getBlock()).onSheared(new ItemStack(Items.SHEARS, 1), world, target, 0);
                                 String dropslist = "";
                                 boolean noroom = false;
                                 for (ItemStack stack : drops) {
                                     dropslist = dropslist + " + " + stack.getDisplayName();
                                     stack = this.addToInventoryAndGetRemainder(stack);
                                     if (!stack.isEmpty()) {
-                                        EntityItem entityToSpawn = new EntityItem(world, xPos, yPos, zPos, stack);
+                                        EntityItem entityToSpawn = new EntityItem(world, tip.x, tip.y, tip.z, stack);
                                         entityToSpawn.setPickupDelay(10);
                                         world.spawnEntity(entityToSpawn);
                                         noroom = true;
@@ -833,7 +828,7 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
                                 if (e instanceof EntityPlayer) {
                                     ((EntityPlayer) e).sendMessage(new TextComponentString("Collected: " + dropslist));
                                 }
-                                world.destroyBlock(new BlockPos(xPos, yPos, zPos), false);
+                                world.destroyBlock(target, false);
                             }
                         }
                     }
@@ -921,6 +916,23 @@ public class PrehistoricFloraSubmarine extends EntityBoat implements IAnimatedEn
             }
         }
         AnimationHandler.INSTANCE.updateAnimations(this);
+    }
+
+    // Midpoint of the two fingertip faces at tick 43, in blocks relative to
+    // the hull origin. Includes ModelSubmarine root offsets and render translation.
+    static Vec3d closedClawPosition(Vec3d origin, float yaw) {
+        double forward = 2.95973D;
+        double side = -16.5D / 16.0D;
+        double angle = Math.toRadians(yaw);
+        double sin = Math.sin(angle);
+        double cos = Math.cos(angle);
+        return origin.add(side * cos - forward * sin, -1.19480D, side * sin + forward * cos);
+    }
+
+    static boolean clawPathClear(RayTraceResult hit, BlockPos target) {
+        // A collision with the selected cube itself is allowed, as is a miss
+        // when the fingertips are in the empty portion of a partial block.
+        return hit == null || hit.typeOfHit != RayTraceResult.Type.BLOCK || target.equals(hit.getBlockPos());
     }
 
     public boolean isDirectPathBetweenPoints(Vec3d vec1, Vec3d vec2) {

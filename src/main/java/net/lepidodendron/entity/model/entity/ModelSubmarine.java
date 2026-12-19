@@ -450,45 +450,12 @@ public class ModelSubmarine extends ModelBasePalaeopedia {
         }
         this.setRotateAngle(Arm4, Arm4.rotateAngleX + (float) Math.toRadians(xx), Arm4.rotateAngleY + (float) Math.toRadians(yy), Arm4.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 37) {
-            xx = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 43) {
-            xx = 0 + (((tickAnim - 37) / 6) * (-30-(0)));
-            yy = 0 + (((tickAnim - 37) / 6) * (0-(0)));
-            zz = 0 + (((tickAnim - 37) / 6) * (0-(0)));
-        }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
-        }
-        this.setRotateAngle(Handanimated, Handanimated.rotateAngleX + (float) Math.toRadians(xx), Handanimated.rotateAngleY + (float) Math.toRadians(yy), Handanimated.rotateAngleZ + (float) Math.toRadians(zz));
-
-
-
-
-        if (tickAnim >= 0 && tickAnim < 37) {
-            xx = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 37) * (0-(0)));
-        }
-        else if (tickAnim >= 37 && tickAnim < 43) {
-            xx = 0 + (((tickAnim - 37) / 6) * (30-(0)));
-            yy = 0 + (((tickAnim - 37) / 6) * (0-(0)));
-            zz = 0 + (((tickAnim - 37) / 6) * (0-(0)));
-        }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
-        }
-        this.setRotateAngle(Handanimated2, Handanimated2.rotateAngleX + (float) Math.toRadians(xx), Handanimated2.rotateAngleY + (float) Math.toRadians(yy), Handanimated2.rotateAngleZ + (float) Math.toRadians(zz));
+        // Close over six ticks, hold through collection, then release as the arm retracts.
+        double elapsed = tickAnim - PrehistoricFloraSubmarine.CLAW_CLOSE_TICK;
+        double grip = Math.max(0.0D, Math.min(1.0D, Math.min(1.0D + elapsed / 6.0D, (8.0D - elapsed) / 6.0D)));
+        float curl = (float) Math.toRadians(30.0D * grip);
+        Handanimated.rotateAngleX -= curl;
+        Handanimated2.rotateAngleX += curl;
 
     }
     @Override
