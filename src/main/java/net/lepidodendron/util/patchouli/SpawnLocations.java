@@ -10,10 +10,12 @@ import net.minecraftforge.fml.common.registry.ForgeRegistries;
 public class SpawnLocations {
 
     public static boolean spawnsHere(String mobID, String biomeID) {
-        if (biomeID.startsWith("lepidodendron:")) { //We exclude creeks as seperate spawn biomes for the purposes of the book lists
-            if (biomeID.contains("_creek_")) {
-                return false;
-            }
+        // Riparian Wetlands and both Flooded Rift biomes are not ordinary creeks.
+        if (biomeID.startsWith("lepidodendron:") && biomeID.contains("_creek_")
+                && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide")
+                && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_centre")
+                && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift")) {
+            return false;
         }
         Biome biome = ForgeRegistries.BIOMES.getValue(new ResourceLocation(biomeID));
         String[] possibleMobs = EntityLists.mobString(biome);

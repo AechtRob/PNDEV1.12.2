@@ -1906,7 +1906,11 @@ public class LepidodendronEventSubscribers {
 			Class ee = EntityList.getClassFromName(resourceLocation.toString());
 			List<String> tt = event.getToolTip();
 			try {
-				tt.add(I18n.translateToLocal("helper.pf_period.name") + ": " + ee.getMethod("getPeriod", (Class[]) null).invoke(null).toString());
+				NBTTagCompound entityTag = event.getItemStack().getSubCompound("EntityTag");
+				boolean dendrorhynchoides = "lepidodendron:prehistoric_flora_anurognathid".equals(resourceLocation.toString())
+						&& entityTag != null && "dendrorhynchoides".equalsIgnoreCase(entityTag.getString("PNType"));
+				String period = dendrorhynchoides ? "Early Cretaceous" : ee.getMethod("getPeriod", (Class[]) null).invoke(null).toString();
+				tt.add(I18n.translateToLocal("helper.pf_period.name") + ": " + period);
 			} catch (Throwable throwable) {
 				//Do nothing - it's all good
 			}

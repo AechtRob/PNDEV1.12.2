@@ -65,7 +65,7 @@ public class ItemSpawnEggAnurognathidDendrorhynchoides extends ElementsLepidoden
 
 		@Override
 		public String getPeriod() {
-			return "Jurassic";
+			return "Early Cretaceous";
 		}
 
 		@Override
