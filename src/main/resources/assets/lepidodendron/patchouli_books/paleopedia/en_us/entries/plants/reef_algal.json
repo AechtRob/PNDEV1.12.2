@@ -55,7 +55,7 @@
       "text": "Algal reefs are a dense collection of photosynthetic eukaryotic organisms, not necessarily closely related to each other, nor sharing a common ancestor. It mostly consists of Brown and Red algae, stuck to loose rocks. Brown algae fossilises less readily, due to a more soft tissue: there are proposed fossils from several periods from the Ordovician onwards, although none have been reliably shown to be brown algae."
     },
     {
-      "advancement": "lepidodendron:pf_adv_book_algae_green",
+      "advancement": "lepidodendron:pf_adv_book_reef_algal",
       "type": "text",
       "text": "The earliest fossils with certain-knowledge date only from the Miocene, although there is a more general consensus that macroscopic brown algae existed by the Jurassic period. Meanwhile Red algae has records dating as far back as 1.6 billion years ago, although these early forms most likely didn't form great reefs."
     }

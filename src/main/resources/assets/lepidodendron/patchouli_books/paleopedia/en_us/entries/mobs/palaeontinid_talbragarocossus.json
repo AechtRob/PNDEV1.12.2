@@ -25,11 +25,6 @@
 			"text": ""
 		},
 		{
-			"advancement": "lepidodendron:pf_adv_book_palaeontinid_talbragarocossus",
-			"type": "text",
-			"text": ""
-		},
-		{
 			"type": "lepidodendron:diet",
 			"mob": "lepidodendron:prehistoric_flora_palaeontinid@talbragarocossus"
 		},

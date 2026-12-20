@@ -52,7 +52,7 @@
 			"text": "Sea pens are very cosmopolitan, existing from tropical waters to deep seas, which also means the order is extremely genetically diverse as well. The oldest accepted sea pen is the genus $(l:statics/thaumaptilon)Thaumaptilon$(/l) found in the Burgess Shale from the Cambrian period."
 		},
 		{
-			"advancement": "lepidodendron:pf_adv_book_dictyonema",
+			"advancement": "lepidodendron:pf_adv_book_sea_pen",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
 		}
