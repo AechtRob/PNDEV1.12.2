@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_campylocephalus",
 			"title": "Campylocephalus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian [although see below]$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
 		},
 		{
 			"type": "entity",
@@ -28,7 +28,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_campylocephalus",
 			"type": "text",
-			"text": "The generic name derives from the Greek words 'kampýlos', to mean 'curved'; and 'kephalē', to mean 'head'."
+			"text": "The generic name derives from the Greek words 'kampýlos', to mean 'curved'; and 'kephalē', to mean 'head'. Our particular species (C. oculatus) we decided to model upon is only known from the Permian, so only spawns there in the mod."
 		},
 		{
 			"type": "lepidodendron:diet",
