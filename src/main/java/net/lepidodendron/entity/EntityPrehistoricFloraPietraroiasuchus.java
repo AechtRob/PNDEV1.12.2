@@ -95,7 +95,7 @@ public class EntityPrehistoricFloraPietraroiasuchus extends EntityPrehistoricFlo
 
 	@Override
 	public boolean hasNest() {
-		return false;
+		return true;
 	}
 
 	@Override
@@ -110,23 +110,23 @@ public class EntityPrehistoricFloraPietraroiasuchus extends EntityPrehistoricFlo
 
 	@Override
 	public boolean laysEggs() {
-		return false;
+		return true;
 	}
 
 	@Override
 	public boolean placesNest() {
-		return false;
+		return true;
 	}
 
 	@Override
 	public boolean isNestMound() {
-		return false;
+		return true;
 	}
 
-	@Override
-	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
-		return new EntityPrehistoricFloraPietraroiasuchus(this.world);
-	}
+//	@Override
+//	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
+//		return new EntityPrehistoricFloraPietraroiasuchus(this.world);
+//	}
 
 	protected float getAISpeedSwimmingAmphibian() {
 		float calcSpeed = 0.14F;

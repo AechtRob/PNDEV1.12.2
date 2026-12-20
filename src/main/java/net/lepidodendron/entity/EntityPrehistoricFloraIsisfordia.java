@@ -97,7 +97,7 @@ public class EntityPrehistoricFloraIsisfordia extends EntityPrehistoricFloraSwim
 
 	@Override
 	public boolean hasNest() {
-		return false;
+		return true;
 	}
 
 	@Override
@@ -112,23 +112,23 @@ public class EntityPrehistoricFloraIsisfordia extends EntityPrehistoricFloraSwim
 
 	@Override
 	public boolean laysEggs() {
-		return false;
+		return true;
 	}
 
 	@Override
 	public boolean placesNest() {
-		return false;
+		return true;
 	}
 
 	@Override
 	public boolean isNestMound() {
-		return false;
+		return true;
 	}
 
-	@Override
-	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
-		return new EntityPrehistoricFloraIsisfordia(this.world);
-	}
+//	@Override
+//	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
+//		return new EntityPrehistoricFloraIsisfordia(this.world);
+//	}
 
 	protected float getAISpeedSwimmingAmphibian() {
 		float calcSpeed = 0.18F;
