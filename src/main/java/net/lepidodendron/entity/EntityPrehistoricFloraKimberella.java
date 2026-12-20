@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraKimberella extends EntityPrehistoricFloraSlit
 	private int animationTick;
 	private Animation currentAnimation;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 200 + getRNG().nextInt(201);
 
 	public EntityPrehistoricFloraKimberella(World world) {
 		super(world, 40);

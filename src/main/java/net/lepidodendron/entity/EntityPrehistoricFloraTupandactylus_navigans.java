@@ -41,7 +41,7 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 
 	private boolean screaming;
 	public int screamAlarmCooldown;
-	public int standCooldown;
+	public int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation STAND_ANIMATION;
 	public Animation ALERT_ANIMATION;
 

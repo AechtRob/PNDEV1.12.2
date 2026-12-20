@@ -40,7 +40,7 @@ public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraL
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean screaming;
 	public int screamAlarmCooldown;
 	public int freezeTicks;
@@ -300,7 +300,6 @@ public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraL
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -315,7 +314,9 @@ public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraL
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 		this.screamAlarmCooldown = compound.getInteger("screamAlarmCooldown");
 		this.screaming = compound.getBoolean("screaming");
 		this.freezeTicks = compound.getInteger("freezeTicks");
@@ -366,6 +367,9 @@ public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraL
 	@Override
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
+		if (this.standCooldown > 0) {
+			this.standCooldown = Math.max(0, this.standCooldown - (rand.nextInt(3) + 1));
+		}
 		//this.renderYawOffset = this.rotationYaw;
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {

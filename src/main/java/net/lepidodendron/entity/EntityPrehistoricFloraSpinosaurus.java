@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 2000 + getRNG().nextInt(2001);
 
 	public EntityPrehistoricFloraSpinosaurus(World world) {
 		super(world);
@@ -95,7 +95,9 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

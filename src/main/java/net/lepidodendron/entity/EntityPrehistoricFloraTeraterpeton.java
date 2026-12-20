@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraTeraterpeton extends EntityPrehistoricFloraLa
 	public ChainBuffer tailBuffer;
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraTeraterpeton(World world) {
 		super(world);
@@ -232,7 +232,6 @@ public class EntityPrehistoricFloraTeraterpeton extends EntityPrehistoricFloraLa
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -244,7 +243,9 @@ public class EntityPrehistoricFloraTeraterpeton extends EntityPrehistoricFloraLa
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 	@Override
 	public void onLivingUpdate() {

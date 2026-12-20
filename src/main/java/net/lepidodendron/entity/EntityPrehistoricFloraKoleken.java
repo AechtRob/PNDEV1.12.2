@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraKoleken extends EntityPrehistoricFloraLandCar
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation GRAPPLE_ANIMATION;
 
 	public EntityPrehistoricFloraKoleken(World world) {

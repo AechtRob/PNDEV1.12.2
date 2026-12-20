@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraMuttaburrasaurus extends EntityPrehistoricFlo
 	public ChainBuffer tailBuffer;
 	public Animation IDLE1;
 	public Animation IDLE2;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraMuttaburrasaurus(World world) {
 		super(world);

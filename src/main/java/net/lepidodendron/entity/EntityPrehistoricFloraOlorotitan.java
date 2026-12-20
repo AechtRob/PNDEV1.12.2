@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public Animation STAND_ANIMATION;
 	public Animation GRAPPLE_ANIMATION;
 
@@ -241,7 +241,9 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

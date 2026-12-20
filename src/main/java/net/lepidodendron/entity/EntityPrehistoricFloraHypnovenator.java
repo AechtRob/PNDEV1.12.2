@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraHypnovenator extends EntityPrehistoricFloraLa
 	public ChainBuffer tailBuffer;
 	public int ambientSoundTime;
 	public Animation SCRATCH_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation GRAPPLE_ANIMATION;
 	private boolean screaming;
 	private int alarmCooldown;

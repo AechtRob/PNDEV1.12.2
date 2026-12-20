@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraPelecanimimus extends EntityPrehistoricFloraL
 	public ChainBuffer tailBuffer;
 	//private int inPFLove;
 	public Animation SCRATCH_LEFT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public int ambientSoundTime;
 	private boolean screaming;
 	private int alarmCooldown;
@@ -83,7 +83,6 @@ public class EntityPrehistoricFloraPelecanimimus extends EntityPrehistoricFloraL
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -275,7 +274,9 @@ public class EntityPrehistoricFloraPelecanimimus extends EntityPrehistoricFloraL
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	protected void initEntityAI() {

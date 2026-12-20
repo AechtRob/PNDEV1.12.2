@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraYuanyanglong extends EntityPrehistoricFloraLa
 	public Animation STAND_ANIMATION;
 	public Animation SAND_ANIMATION;
 	public Animation GRAPPLE_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	private boolean screaming;
 	private int alarmCooldown;
 

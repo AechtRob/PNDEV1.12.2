@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraLurdusaurus extends EntityPrehistoricFloraLan
 	public int ambientSoundTime;
 	private boolean screaming;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
     public Animation ALERT_ANIMATION;
 
 

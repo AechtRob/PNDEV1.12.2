@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraTorvosaurus extends EntityPrehistoricFloraLan
 	public ChainBuffer tailBuffer;
 	public Animation IDLE2_ANIMATION;
 	public Animation IDLE1_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	private Random rand = new Random();
 

@@ -37,7 +37,7 @@ public class EntityPrehistoricFloraRhadinosteus extends EntityPrehistoricFloraSw
 	public BlockPos currentTarget;
 	public Animation STAND_ANIMATION;//blink animation
 	public Animation THREAT_ANIMATION;//threat animation
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public int ambientSoundTime;
 
 	public EntityPrehistoricFloraRhadinosteus(World world) {
@@ -60,7 +60,6 @@ public class EntityPrehistoricFloraRhadinosteus extends EntityPrehistoricFloraSw
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -139,7 +138,9 @@ public class EntityPrehistoricFloraRhadinosteus extends EntityPrehistoricFloraSw
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	public AxisAlignedBB getAttackBoundingBox() {

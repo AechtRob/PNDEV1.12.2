@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraMonolophosaurus extends EntityPrehistoricFlor
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation SCRATCH_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraMonolophosaurus(World world) {
 		super(world);

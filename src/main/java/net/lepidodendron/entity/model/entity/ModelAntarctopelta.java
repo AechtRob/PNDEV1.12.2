@@ -1155,7 +1155,7 @@ public class ModelAntarctopelta extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraAntarctopelta ee = (EntityPrehistoricFloraAntarctopelta) entitylivinghipIn;
 
-        if (ee.getAnimation() != ee.HIDE_ANIMATION) {
+        if (ee.getAnimation() != ee.HIDE_ANIMATION && ee.getAnimation() != ee.ALERT_ANIMATION) {
             if (!ee.isReallyInWater()) {
                 if (ee.getIsMoving()) {
                     if (ee.getIsFast()) { //Running

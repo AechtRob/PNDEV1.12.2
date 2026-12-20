@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraEldeceeon extends EntityPrehistoricFloraLandB
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraEldeceeon(World world) {
 		super(world);

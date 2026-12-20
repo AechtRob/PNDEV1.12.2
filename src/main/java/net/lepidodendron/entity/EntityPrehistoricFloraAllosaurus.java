@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraAllosaurus extends EntityPrehistoricFloraLand
 	public Animation LOOKDOWNRIGHT_ANIMATION;
 	public Animation SNIFF_ANIMATION;
 	public Animation LOOKDOWNLEFT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraAllosaurus(World world) {
 		super(world);

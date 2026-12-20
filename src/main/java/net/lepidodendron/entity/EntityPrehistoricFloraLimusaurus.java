@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraLimusaurus extends EntityPrehistoricFloraLand
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
 	public Animation CHATTER_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean screaming;
 	private int alarmCooldown;
 

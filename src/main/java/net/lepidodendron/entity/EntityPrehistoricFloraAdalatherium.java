@@ -41,7 +41,7 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraAdalatherium(World world) {
 		super(world);

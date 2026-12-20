@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 	public Animation YAWN_ANIMATION;
 	public Animation RELAX_ANIMATION;
 	public Animation PREEN_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean grappleResponder;
 
 	public EntityPrehistoricFloraVelociraptor(World world) {

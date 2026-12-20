@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraSinraptor extends EntityPrehistoricFloraLandC
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
 	public Animation SCRATCH_RIGHT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraSinraptor(World world) {
 		super(world);

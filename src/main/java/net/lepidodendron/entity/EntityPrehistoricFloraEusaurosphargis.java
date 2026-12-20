@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 	public ChainBuffer tailBuffer;
 	public Animation IDLE1;
 	public Animation IDLE2;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	private boolean wasPanicking = false;
 
 	public EntityPrehistoricFloraEusaurosphargis(World world) {

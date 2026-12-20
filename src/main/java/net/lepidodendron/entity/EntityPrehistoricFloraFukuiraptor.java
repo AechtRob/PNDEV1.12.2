@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraFukuiraptor extends EntityPrehistoricFloraLan
 	public ChainBuffer tailBuffer;
 	public int ambientSoundTime;
 	public Animation SCRATCH_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraFukuiraptor(World world) {
 		super(world);

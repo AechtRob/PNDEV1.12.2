@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraMiragaia extends EntityPrehistoricFloraLandCa
 	public Animation IDLE_1;
 	public Animation IDLE_2;
 	public Animation IDLE_3;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	//data to support sideways walking:
 	private boolean isRotated;

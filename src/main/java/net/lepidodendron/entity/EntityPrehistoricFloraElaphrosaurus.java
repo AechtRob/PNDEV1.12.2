@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraElaphrosaurus extends EntityPrehistoricFloraL
 	private boolean screaming;
 	private int alarmCooldown;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraElaphrosaurus(World world) {
 		super(world);

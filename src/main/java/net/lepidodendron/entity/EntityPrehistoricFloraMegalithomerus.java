@@ -42,7 +42,7 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFloraLandClimbingGlidingBase implements IAdvancementGranter, ITrappableLand, IScreamer, INervous {
 
 	public BlockPos currentTarget;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	private boolean screaming;
 	private int alarmCooldown;
 	private int nervousnessTimer;
@@ -161,7 +161,6 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(3000);
 		return livingdata;
 	}
 
@@ -173,7 +172,9 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

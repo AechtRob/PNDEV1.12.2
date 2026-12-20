@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraArchaeothyris extends EntityPrehistoricFloraL
 	public Animation REST_ANIMATION;
 	public Animation CALL_ANIMATION;
 
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraArchaeothyris(World world) {
 		super(world);

@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraSasayamagnomus extends EntityPrehistoricFlora
 	private boolean screaming;
 	private int alarmCooldown;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraSasayamagnomus(World world) {
 		super(world);

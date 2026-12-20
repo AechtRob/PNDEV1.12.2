@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation TAIL_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public int ambientSoundTime;
 	public Animation NOISE_ANIMATION;
 
@@ -596,7 +596,6 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 	public void writeEntityToNBT(NBTTagCompound compound)
@@ -607,7 +606,9 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

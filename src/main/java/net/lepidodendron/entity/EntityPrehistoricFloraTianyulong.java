@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTianyulong extends EntityPrehistoricFloraLand
 	public Animation STAND_ANIMATION;
 	public Animation DISPLAY_ANIMATION;
 	public Animation CHATTER_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean screaming;
 	private int alarmCooldown;
 	private int walkStopCooldown;

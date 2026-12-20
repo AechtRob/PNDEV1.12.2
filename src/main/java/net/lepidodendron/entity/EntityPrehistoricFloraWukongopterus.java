@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraWukongopterus extends EntityPrehistoricFloraL
 	public int screamAlarmCooldown;
 	public Animation ALERT_ANIMATION;
 	public Animation PREEN_ANIMATION;
-	public int standCooldown;
+	public int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	private static final DataParameter<Integer> WUKONGOPTERUS_TYPE = EntityDataManager.<Integer>createKey(EntityPrehistoricFloraWukongopterus.class, DataSerializers.VARINT);
 	

@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraSpicomellus extends EntityPrehistoricFloraLan
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
 	public ChainBuffer tailBuffer;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation IDLE_1;
 	public Animation IDLE_2;
 

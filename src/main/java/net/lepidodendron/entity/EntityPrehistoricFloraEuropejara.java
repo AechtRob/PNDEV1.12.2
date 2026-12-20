@@ -35,7 +35,7 @@ public class EntityPrehistoricFloraEuropejara extends EntityPrehistoricFloraLand
 	private boolean screaming;
 	public int screamAlarmCooldown;
 	public Animation ALERT_ANIMATION;
-	public int standCooldown;
+	public int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraEuropejara(World world) {
 		super(world);

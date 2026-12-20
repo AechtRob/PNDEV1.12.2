@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	public int ambientSoundTime;
 	public Animation GRAPPLE_ANIMATION;
 	public Animation YAWN_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraStruthiocephalus(World world) {
 		super(world);
@@ -495,7 +495,6 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -507,7 +506,9 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

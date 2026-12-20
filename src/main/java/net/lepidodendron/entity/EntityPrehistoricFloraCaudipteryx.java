@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraCaudipteryx extends EntityPrehistoricFloraLan
 	public ChainBuffer tailBuffer;
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	private boolean screaming;
 	private int alarmCooldown;
 

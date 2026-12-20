@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
 	public Animation SAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 
 

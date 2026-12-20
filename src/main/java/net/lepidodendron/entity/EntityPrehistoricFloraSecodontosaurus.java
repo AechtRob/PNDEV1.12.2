@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 	public int ambientSoundTime;
 	public Animation NOISE_ANIMATION;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraSecodontosaurus(World world) {
 		super(world);
@@ -162,7 +162,9 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

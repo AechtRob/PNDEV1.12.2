@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraChilesaurus extends EntityPrehistoricFloraLan
 
 	public Animation STAND_ANIMATION;
 	public Animation LOOK_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraChilesaurus(World world) {
 		super(world);
@@ -370,6 +370,9 @@ public class EntityPrehistoricFloraChilesaurus extends EntityPrehistoricFloraLan
 	public void onLivingUpdate() {
 
 		super.onLivingUpdate();
+		if (this.standCooldown > 0) {
+			this.standCooldown = Math.max(0, this.standCooldown - (rand.nextInt(3) + 1));
+		}
 		//this.renderYawOffset = this.rotationYaw;
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 12 && this.getAttackTarget() != null) {

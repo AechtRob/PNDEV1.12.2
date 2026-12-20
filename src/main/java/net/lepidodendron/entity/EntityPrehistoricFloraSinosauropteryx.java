@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraSinosauropteryx extends EntityPrehistoricFlor
 	public Animation IDLE4;
 	public Animation IDLE_CURIOUS1;
 	public Animation IDLE_CURIOUS2;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraSinosauropteryx(World world) {
 		super(world);

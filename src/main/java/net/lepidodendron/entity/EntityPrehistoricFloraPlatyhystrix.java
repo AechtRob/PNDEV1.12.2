@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraPlatyhystrix extends EntityPrehistoricFloraSw
 	public Animation LICK_RIGHT_ANIMATION;
 	public Animation LICK_LEFT_ANIMATION;
 	public Animation LOOK_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 500 + getRNG().nextInt(501);
 
 	public EntityPrehistoricFloraPlatyhystrix(World world) {
 		super(world);

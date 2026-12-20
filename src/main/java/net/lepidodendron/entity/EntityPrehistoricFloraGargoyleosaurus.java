@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraGargoyleosaurus extends EntityPrehistoricFlor
 	//private int inPFLove;
 	public Animation ALERT_ANIMATION;
 	public Animation TAIL_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 2000 + getRNG().nextInt(2001);
 
 	public final EntityDamageSource SPIKY = new EntityDamageSource("spiky", this);
 

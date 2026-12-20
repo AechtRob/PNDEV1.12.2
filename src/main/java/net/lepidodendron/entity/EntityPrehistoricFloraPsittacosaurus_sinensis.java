@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraPsittacosaurus_sinensis extends EntityPrehist
 	private int alarmCooldown;
 	public Animation STAND_ANIMATION;
 	public Animation SCRATCH_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraPsittacosaurus_sinensis(World world) {
 		super(world);

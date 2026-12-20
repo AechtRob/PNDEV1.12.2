@@ -41,7 +41,7 @@ public class EntityPrehistoricFloraDorygnathus extends EntityPrehistoricFloraLan
 	public int screamAlarmCooldown;
 	public Animation ALERT_ANIMATION;
 	public Animation PREEN_ANIMATION;
-	public int standCooldown;
+	public int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraDorygnathus(World world) {
 		super(world);

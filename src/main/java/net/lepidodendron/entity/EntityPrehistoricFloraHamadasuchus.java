@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraHamadasuchus extends EntityPrehistoricFloraLa
 	public Animation NOISE_ANIMATION;
 	public Animation STAND_ANIMATION;
 	public Animation YAWN_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraHamadasuchus(World world) {
 		super(world);
@@ -172,7 +172,9 @@ public class EntityPrehistoricFloraHamadasuchus extends EntityPrehistoricFloraLa
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

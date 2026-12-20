@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation TAIL_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public int ambientSoundTime;
 	public Animation NOISE_ANIMATION;
 
@@ -450,6 +450,9 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 	@Override
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
+		if (this.standCooldown > 0) {
+			this.standCooldown = Math.max(0, this.standCooldown - (rand.nextInt(3) + 1));
+		}
 
 		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
 			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {

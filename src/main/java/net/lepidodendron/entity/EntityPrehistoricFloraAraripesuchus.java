@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 	//relax animation
 	public Animation STAND_ANIMATION;
 	public Animation ALERT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraAraripesuchus(World world) {
 		super(world);
@@ -233,7 +233,6 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -245,7 +244,9 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

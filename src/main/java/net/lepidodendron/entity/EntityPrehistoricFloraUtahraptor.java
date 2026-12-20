@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 	//alert
 	public Animation STAND_ANIMATION;
 	public Animation PREEN_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public Animation NOISE_ANIMATION;
 	public int ambientSoundTime;
 	public EntityPrehistoricFloraUtahraptor(World world) {

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 
 	//private int inPFLove;
 	public Animation ALERT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 2000 + getRNG().nextInt(2001);
 
 	public final EntityDamageSource SPIKY = new EntityDamageSource("spiky", this);
 
@@ -218,7 +218,8 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 			return 0.0F; //Is laying eggs
 		}
 		if (this.getAnimation() == DRINK_ANIMATION || this.getAnimation() == MAKE_NEST_ANIMATION
-			|| this.getAnimation() == HIDE_ANIMATION || this.getAnimation() == GRAZE_ANIMATION) {
+			|| this.getAnimation() == ALERT_ANIMATION || this.getAnimation() == HIDE_ANIMATION
+			|| this.getAnimation() == GRAZE_ANIMATION) {
 			return 0.0F;
 		}
 		if (this.getIsFast()) {
@@ -344,13 +345,14 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 			//random idle animations
 			if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 					&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
+				this.getNavigator().clearPath();
 				this.setAnimation(ALERT_ANIMATION);
 
 				this.standCooldown = 4000;
 			}
 			if ((!this.world.isRemote) && this.getAnimation() == ALERT_ANIMATION && this.getAnimationTick() == ALERT_ANIMATION.getDuration() - 1) {
 				this.standCooldown = 4000;
-				this.setAnimation(NO_ANIMATION);
+				// AnimationHandler completes the final tick before releasing movement.
 			}
 		}
 

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraCarnufex extends EntityPrehistoricFloraLandBa
 	public Animation STAND_ANIMATION;
 	public Animation YAWN_ANIMATION;
 	public Animation HURT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraCarnufex(World world) {
 		super(world);

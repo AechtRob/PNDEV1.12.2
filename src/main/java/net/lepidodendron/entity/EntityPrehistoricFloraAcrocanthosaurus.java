@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraAcrocanthosaurus extends EntityPrehistoricFlo
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
 	public Animation RELAX_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraAcrocanthosaurus(World world) {
 		super(world);

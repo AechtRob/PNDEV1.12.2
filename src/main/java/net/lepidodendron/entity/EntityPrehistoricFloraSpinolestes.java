@@ -30,7 +30,7 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMorganucodon implements ITrappableLand, IAdvancementGranter {
 	public Animation STAND_ANIMATION;
 	public Animation ALERT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 
 	public EntityPrehistoricFloraSpinolestes(World world) {
 		super(world);
@@ -200,7 +200,6 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -212,7 +211,9 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

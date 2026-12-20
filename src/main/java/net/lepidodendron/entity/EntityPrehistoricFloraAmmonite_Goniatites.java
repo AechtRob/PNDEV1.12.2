@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraAmmonite_Goniatites extends EntityPrehistoric
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 750 + getRNG().nextInt(751);
 
 
 	private static final DataParameter<Boolean> SWIMMINGPN = EntityDataManager.createKey(EntityPrehistoricFloraAmmonite_Goniatites.class, DataSerializers.BOOLEAN);

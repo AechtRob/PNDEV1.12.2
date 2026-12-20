@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraRutiodon extends EntityPrehistoricFloraSwimmi
 	public ChainBuffer tailBuffer;
 	public Animation EAT_ANIMATION;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraRutiodon(World world) {
 		super(world);
@@ -263,7 +263,6 @@ public class EntityPrehistoricFloraRutiodon extends EntityPrehistoricFloraSwimmi
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(3000);
 		return livingdata;
 	}
 
@@ -275,7 +274,9 @@ public class EntityPrehistoricFloraRutiodon extends EntityPrehistoricFloraSwimmi
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

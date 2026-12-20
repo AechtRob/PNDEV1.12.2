@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraL
 	public Animation SCRATCH_ANIMATION;
 
 	public Animation NOISE2_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public int ambientSoundTime;
 	public Animation NOISE_ANIMATION;
 	private Random rand = new Random();
@@ -94,7 +94,6 @@ public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraL
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -240,7 +239,9 @@ public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraL
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	protected void initEntityAI() {

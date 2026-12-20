@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraCamptosaurus extends EntityPrehistoricFloraLa
 	public Animation IDLE2;
 	public Animation IDLE3;
 	public Animation IDLE4;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraCamptosaurus(World world) {
 		super(world);

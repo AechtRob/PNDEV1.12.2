@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraAquilops extends EntityPrehistoricFloraLandBa
 	private boolean screaming;
 	private int alarmCooldown;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation GRAPPLE_ANIMATION;
 
 	public EntityPrehistoricFloraAquilops(World world) {

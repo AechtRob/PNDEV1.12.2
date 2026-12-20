@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraSauropelta extends EntityPrehistoricFloraLand
 
 	//private int inPFLove;
 	public Animation ALERT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 2000 + getRNG().nextInt(2001);
 
 	public final EntityDamageSource SPIKY = new EntityDamageSource("spiky", this);
 

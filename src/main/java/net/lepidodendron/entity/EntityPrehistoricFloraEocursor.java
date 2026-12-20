@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 
 	public Animation STAND_ANIMATION;
 	public Animation ALERT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean screaming;
 	public int screamAlarmCooldown;
 
@@ -262,7 +262,6 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		return livingdata;
 	}
 
@@ -274,7 +273,9 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	@Override

@@ -38,7 +38,7 @@ public class EntityPrehistoricFloraTristychius extends EntityPrehistoricFloraTri
 	private int animationTick;
 	private Animation animation = NO_ANIMATION;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 750 + getRNG().nextInt(751);
 
 	public EntityPrehistoricFloraTristychius(World world) {
 		super(world);
@@ -57,7 +57,6 @@ public class EntityPrehistoricFloraTristychius extends EntityPrehistoricFloraTri
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(1500);
 		return livingdata;
 	}
 	@Override
@@ -106,7 +105,9 @@ public class EntityPrehistoricFloraTristychius extends EntityPrehistoricFloraTri
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	protected void initEntityAI() {

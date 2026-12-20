@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraSericipterus extends EntityPrehistoricFloraLa
 	public Animation ALERT_ANIMATION;
 	public Animation PREEN_ANIMATION;
 	public Animation RELAX_ANIMATION;
-	public int standCooldown;
+	public int standCooldown = 1500 + getRNG().nextInt(1501);
 
 	public EntityPrehistoricFloraSericipterus(World world) {
 		super(world);

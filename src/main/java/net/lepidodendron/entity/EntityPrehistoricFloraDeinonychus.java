@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 	public Animation STAND_ANIMATION;
 	public Animation PREEN_ANIMATION;
 	public Animation RELAX_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 750 + getRNG().nextInt(751);
 	public Animation NOISE_ANIMATION;
 	public int ambientSoundTime;
 	public EntityPrehistoricFloraDeinonychus(World world) {

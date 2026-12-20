@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraStenokranio extends EntityPrehistoricFloraSwi
 	public Animation RELAX_ANIMATION;
 	public Animation SCRATCH_ANIMATION;
 
-	private int standCooldown;
+	private int standCooldown = 500 + getRNG().nextInt(501);
 
 	public EntityPrehistoricFloraStenokranio(World world) {
 		super(world);

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraOrdosemys extends EntityPrehistoricFloraSwimm
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation EAT_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public Animation STAND_ANIMATION;
 	public Animation HIDE_ANIMATION;
 
@@ -79,7 +79,6 @@ public class EntityPrehistoricFloraOrdosemys extends EntityPrehistoricFloraSwimm
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(3000);
 		return livingdata;
 	}
 
@@ -91,7 +90,9 @@ public class EntityPrehistoricFloraOrdosemys extends EntityPrehistoricFloraSwimm
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 

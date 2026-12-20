@@ -35,7 +35,7 @@ public class EntityPrehistoricFloraExocoetoides extends EntityPrehistoricFloraAg
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 750 + getRNG().nextInt(751);
 	private int flightProgress;
 
 	public EntityPrehistoricFloraExocoetoides(World world) {
@@ -61,7 +61,6 @@ public class EntityPrehistoricFloraExocoetoides extends EntityPrehistoricFloraAg
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(1500);
 		return livingdata;
 	}
 
@@ -79,7 +78,9 @@ public class EntityPrehistoricFloraExocoetoides extends EntityPrehistoricFloraAg
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 		this.flightProgress = compound.getInteger("flightProgress");
 	}
 

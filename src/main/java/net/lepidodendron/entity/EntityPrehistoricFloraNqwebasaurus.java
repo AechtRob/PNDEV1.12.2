@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraNqwebasaurus extends EntityPrehistoricFloraLa
 	public int ambientSoundTime;
 	public Animation STAND_ANIMATION;
 	public Animation GRAPPLE_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 
 
 	public EntityPrehistoricFloraNqwebasaurus(World world) {

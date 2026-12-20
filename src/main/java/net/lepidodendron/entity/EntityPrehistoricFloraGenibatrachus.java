@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraGenibatrachus extends EntityPrehistoricFloraS
 	private Animation animation = NO_ANIMATION;
 	public int jumpCooldown;
 	public int walkCooldown;
-	private int standCooldown;
+	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	public int ambientSoundTime;
 	public boolean isWalking = false;
 
@@ -70,7 +70,6 @@ public class EntityPrehistoricFloraGenibatrachus extends EntityPrehistoricFloraS
 	@Override
 	public IEntityLivingData onInitialSpawn(DifficultyInstance difficulty, @Nullable IEntityLivingData livingdata) {
 		livingdata = super.onInitialSpawn(difficulty, livingdata);
-		this.standCooldown = rand.nextInt(2000);
 		this.jumpCooldown = 0;
 		this.walkCooldown = (rand.nextInt(800));
 		return livingdata;
@@ -257,7 +256,9 @@ public class EntityPrehistoricFloraGenibatrachus extends EntityPrehistoricFloraS
 
 	public void readEntityFromNBT(NBTTagCompound compound) {
 		super.readEntityFromNBT(compound);
-		this.standCooldown = compound.getInteger("standCooldown");
+		if (compound.hasKey("standCooldown")) {
+			this.standCooldown = compound.getInteger("standCooldown");
+		}
 	}
 
 	public AxisAlignedBB getAttackBoundingBox() {

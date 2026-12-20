@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraMarshosaurus extends EntityPrehistoricFloraLa
 	public int ambientSoundTime;
 	public Animation RELAX_ANIMATION;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1750 + getRNG().nextInt(1751);
 
 	public EntityPrehistoricFloraMarshosaurus(World world) {
 		super(world);

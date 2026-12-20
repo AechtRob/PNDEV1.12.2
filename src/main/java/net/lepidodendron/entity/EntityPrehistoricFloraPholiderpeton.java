@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraPholiderpeton extends EntityPrehistoricFloraS
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation LOOK_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 500 + getRNG().nextInt(501);
 
 	public EntityPrehistoricFloraPholiderpeton(World world) {
 		super(world);

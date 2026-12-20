@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraAustralovenator extends EntityPrehistoricFlor
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
 	public Animation STAND_ANIMATION;
-	private int standCooldown;
+	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public int ambientSoundTime;
 	public Animation NOISE_ANIMATION;
 
