@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraArchoblattinaNymph extends EntityPrehistoricF
 		minWidth = 0.1F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 0.8D;
+		maxHealthAgeable = 1.0D;
 	}
 
 	@Nullable

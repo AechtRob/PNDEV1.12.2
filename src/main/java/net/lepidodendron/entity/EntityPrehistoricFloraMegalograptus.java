@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraMegalograptus extends EntityPrehistoricFloraE
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 7.5D;
+		maxHealthAgeable = 8.0D;
 	}
 
 	@Override
