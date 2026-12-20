@@ -1,5 +1,5 @@
 {
-	"name": "Archaeognatha",
+	"name": "Archaeognatha, Rocky",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/archaeognatha_rocky_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,13 +7,13 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_archaeognatha_rocky",
-			"title": "Archaeognatha",
+			"title": "Archaeognatha, Rocky",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian -  Present$(br2)>Arthropoda$(br)>Insecta$(br)>Monocondylia"
 		},
         	{
             "type": "entity",
-            "name": "Archaeognatha",
+            "name": "Archaeognatha, Rocky",
             "entity": "lepidodendron:prehistoric_flora_archaeognatha_rocky",
             "rotate": false,
             "scale": 1.446429,
