@@ -508,21 +508,20 @@ public abstract class EntityPrehistoricFloraInsectFlyingBase extends EntityTamea
             this.setTicks(ii);
         }
 
-        //Drop an egg perhaps:
+        // A completed mating produces one egg. Keep it pending if spawning is cancelled.
         if (!world.isRemote && this.getCanBreed() && this.dropsEggs() && this.getLaying()) {
-            if (Math.random() > 0.5) {
-                ItemStack itemstack = getDroppedEggItemStack();
-                if (!itemstack.hasTagCompound()) {
-                    itemstack.setTagCompound(new NBTTagCompound());
-                }
-                itemstack.getTagCompound().setString("creature", getEntityId(this));
-                EntityItem entityToSpawn = new EntityItem(world, this.getPosition().getX(), this.getPosition().getY(), this.getPosition().getZ(), itemstack);
-                entityToSpawn.setPickupDelay(10);
-                this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
-                world.spawnEntity(entityToSpawn);
-                this.setLaying(false);
+            ItemStack itemstack = getDroppedEggItemStack();
+            if (!itemstack.hasTagCompound()) {
+                itemstack.setTagCompound(new NBTTagCompound());
             }
-            this.setTicks(0);
+            itemstack.getTagCompound().setString("creature", getEntityId(this));
+            EntityItem entityToSpawn = new EntityItem(world, this.getPosition().getX(), this.getPosition().getY(), this.getPosition().getZ(), itemstack);
+            entityToSpawn.setPickupDelay(10);
+            if (world.spawnEntity(entityToSpawn)) {
+                this.setLaying(false);
+                this.setTicks(0);
+                this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
+            }
         }
 
         //Lay eggs perhaps:
