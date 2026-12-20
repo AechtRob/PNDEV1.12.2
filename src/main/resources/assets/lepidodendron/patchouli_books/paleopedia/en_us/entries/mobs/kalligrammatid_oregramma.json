@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/oregramma.png"],
+			"images": [
+				"paleopedia:textures/oregramma.png"
+			],
 			"title": "O. illecebrosa",
 			"text": ""
 		},
@@ -24,23 +26,23 @@
 		},
 		{
 			"type": "lepidodendron:diet",
-			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oreogramma"
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
 		},
 		{
 			"type": "lepidodendron:biomelocations1",
-			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oreogramma"
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
 		},
 		{
 			"type": "lepidodendron:biomelocations2",
-			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oreogramma"
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
 		},
 		{
 			"type": "lepidodendron:biomelocations3",
-			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oreogramma"
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
 		},
 		{
 			"type": "lepidodendron:biomelocations4",
-			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oreogramma"
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
 		}
 	]
 }

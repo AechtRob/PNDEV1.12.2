@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraLeptocleidus extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 0.95F;
 		maxHeight = 0.925F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

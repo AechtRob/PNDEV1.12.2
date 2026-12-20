@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraHaliskia extends EntityPrehistoricFloraLandCl
 		minWidth = 0.10F;
 		maxWidth = 0.85F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 24.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

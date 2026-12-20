@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraSaurostomus extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 	@Override

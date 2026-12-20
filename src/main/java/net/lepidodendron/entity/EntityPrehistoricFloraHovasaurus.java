@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraHovasaurus extends EntityPrehistoricFloraSwim
 		minWidth = 0.1F;
 		maxWidth = 0.4F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 8.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

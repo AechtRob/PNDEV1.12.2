@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 		minWidth = 0.20F;
 		maxWidth = 0.95F;
 		maxHeight = 1.975F;
-		maxHealthAgeable = 120;
+		maxHealthAgeable = 75;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

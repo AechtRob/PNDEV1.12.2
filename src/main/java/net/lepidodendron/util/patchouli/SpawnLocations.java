@@ -41,19 +41,10 @@ public class SpawnLocations {
                 }
             }
         }
-        if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_websteroprion")) {
-            if (biomeID.equalsIgnoreCase("lepidodendron:devonian_creek_coastal")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_forest")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean_dead_reef")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean_deep")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean_deep_rocky")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_reef")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_reef_transition")
-                || biomeID.equalsIgnoreCase("lepidodendron:devonian_beach"))
-            {
-                spawns = true;
-            }
+        // Burrows generate as blocks, so mirror the Devonian Ocean entry in BiomeSpawns.
+        if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_websteroprion")
+                && biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean")) {
+            spawns = true;
         }
 
         if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_selkirkia")) {

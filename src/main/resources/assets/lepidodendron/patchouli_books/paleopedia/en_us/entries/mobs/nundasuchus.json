@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Pseudosuchia$(br)>$(o)Incertae sedis"
 		},
-        	{
-            "type": "entity",
-            "name": "N. songeaensis",
-            "entity": "lepidodendron:prehistoric_flora_nundasuchus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "N. songeaensis",
+			"entity": "lepidodendron:prehistoric_flora_nundasuchus",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_nundasuchus",
 			"type": "text",
@@ -37,7 +37,7 @@
 		},
 		{
 			"type": "lepidodendron:biomelocations3",
-			"mob": "lepidodendron:prehistoric_flora_mobname"
+			"mob": "lepidodendron:prehistoric_flora_nundasuchus"
 		},
 		{
 			"type": "lepidodendron:biomelocations4",

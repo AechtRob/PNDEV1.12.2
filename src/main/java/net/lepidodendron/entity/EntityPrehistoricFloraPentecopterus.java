@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraPentecopterus extends EntityPrehistoricFloraS
 		minWidth = 0.1F;
 		maxWidth = 0.9F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 18.0D;
 		SWIM_ANIMATION = Animation.create(this.swimTransitionLength());
 		UNSWIM_ANIMATION = Animation.create(this.unswimTransitionLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {

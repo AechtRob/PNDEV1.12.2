@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraAellopobatis extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 0.7F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 11.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

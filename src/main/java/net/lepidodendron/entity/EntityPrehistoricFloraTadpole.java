@@ -2,6 +2,9 @@
 package net.lepidodendron.entity;
 
 import net.lepidodendron.LepidodendronMod;
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.entity.ai.AgeableFishWander;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.ai.EatItemsEntityPrehistoricFloraAgeableBaseAI;
@@ -24,7 +27,34 @@ import net.minecraft.world.WorldServer;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraTadpole extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater {
+public class EntityPrehistoricFloraTadpole extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		switch (this.getPNType()) {
+			case CRATOPIPA:
+				return ModTriggers.CLICK_CRATOPIPA;
+			case NOTOBATRACHUS:
+				return ModTriggers.CLICK_NOTOBATRACHUS;
+			case PROSALIRUS:
+				return ModTriggers.CLICK_PROSALIRUS;
+			case RHADINOSTEUS:
+				return ModTriggers.CLICK_RHADINOSTEUS;
+			case HYOGOBATRACHUS:
+				return ModTriggers.CLICK_HYOGOBATRACHUS;
+			case GENIBATRACHUS:
+				return ModTriggers.CLICK_GENIBATRACHUS;
+			case KURURUBATRACHUS:
+				return ModTriggers.CLICK_KURURUBATRACHUS;
+			case IBEROBATRACHUS:
+				return ModTriggers.CLICK_IBEROBATRACHUS;
+			case LIAOBATRACHUS:
+				return ModTriggers.CLICK_LIAOBATRACHUS;
+			default:
+				return null;
+		}
+	}
+
 
 	private static final float[] CRATOPIPA_SIZE = new float[]{0.2F, 0.2F};
 	private static final float[] PROSALIRUS_SIZE = new float[]{0.2F, 0.2F};

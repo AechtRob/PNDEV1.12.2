@@ -3,12 +3,10 @@
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/palaeontinid_icon.png",
 	"category": "lepidodendron:mobs",
-	"turnin": "lepidodendron:pf_adv_book_palaeontinid",
 	"pages": [
 		{
-			"trigger": "lepidodendron:pf_adv_book_palaeontinid",
 			"title": "Palaeontinoid",
-			"type": "quest",
+			"type": "text",
 			"text": "$(l)Temporal Range:$() Permian - Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Auchenorrhyncha$(br)>Cicadomorpha$(br)>$(o)Palaeontinidea"
 		},
 		{
@@ -21,7 +19,6 @@
 			"offset": -0.48125
 		},
 		{
-			"advancement": "lepidodendron:pf_adv_book_palaeontinid",
 			"type": "text",
 			"text": "Palaeontinoids are an ancient insect group that lasted from the Permian to the Cretaceous periods. They were essentially ancient cicadas that inhabited all kinds of forests millions of years ago. These cicadas have no living descendants and are not true cicadas."
 		},

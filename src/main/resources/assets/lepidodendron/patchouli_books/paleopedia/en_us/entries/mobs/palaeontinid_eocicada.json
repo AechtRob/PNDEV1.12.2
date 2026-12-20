@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/eocicada.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_eocicada_icon.png"
+			],
 			"title": "E. microcephala",
 			"text": ""
 		},

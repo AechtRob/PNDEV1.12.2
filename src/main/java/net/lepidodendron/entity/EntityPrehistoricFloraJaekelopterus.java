@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraJaekelopterus extends EntityPrehistoricFloraE
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 18D;
+		maxHealthAgeable = 22D;
 	}
 
 	@Override

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraEunotosaurus extends EntityPrehistoricFloraDi
 		minWidth = 0.18F;
 		maxWidth = 0.5F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 12.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

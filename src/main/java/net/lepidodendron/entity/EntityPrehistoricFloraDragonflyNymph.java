@@ -2,6 +2,9 @@
 package net.lepidodendron.entity;
 
 import net.lepidodendron.LepidodendronMod;
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.ai.EatItemsEntityPrehistoricFloraAgeableBaseAI;
 import net.lepidodendron.entity.ai.EurypteridWander;
@@ -29,7 +32,13 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraDragonflyNymph extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater {
+public class EntityPrehistoricFloraDragonflyNymph extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		return ModTriggers.CLICK_DRAGONFLY;
+	}
+
 
 	private static final float[] DRAGONFLY1_SIZE = new float[]{0.2F, 0.2F};
 	private static final float[] DRAGONFLY2_SIZE = new float[]{0.2F, 0.2F};
@@ -51,7 +60,7 @@ public class EntityPrehistoricFloraDragonflyNymph extends EntityPrehistoricFlora
 		minWidth = 0.05F;
 		maxWidth = getHitBoxSize()[0];
 		maxHeight = getHitBoxSize()[1];
-		maxHealthAgeable = 5.0D;
+		maxHealthAgeable = 4.0D;
 	}
 
 	@Override

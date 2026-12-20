@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraBarbclabornia extends EntityPrehistoricFloraA
 		minWidth = 0.2F;
 		maxWidth = 1.5F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 46.0D;
+		maxHealthAgeable = 40.0D;
 	}
 
 	@Override

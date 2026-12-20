@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraCretalamna extends EntityPrehistoricFloraAgea
 		minWidth = 0.1F;
 		maxWidth = 1F;
 		maxHeight = 1F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

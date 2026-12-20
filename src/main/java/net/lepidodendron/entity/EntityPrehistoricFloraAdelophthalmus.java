@@ -39,7 +39,7 @@ public class EntityPrehistoricFloraAdelophthalmus extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 5.0D;
+		maxHealthAgeable = 4.0D;
 	}
 
 	@Override

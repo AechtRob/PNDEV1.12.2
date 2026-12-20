@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraHerrerasaurus extends EntityPrehistoricFloraL
 		minWidth = 0.12F;
 		maxWidth = 0.85F;
 		maxHeight = 1.82F;
-		maxHealthAgeable = 56.0D;
+		maxHealthAgeable = 50.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

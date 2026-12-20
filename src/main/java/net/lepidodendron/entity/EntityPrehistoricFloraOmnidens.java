@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraOmnidens extends EntityPrehistoricFloraAgeabl
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 22.0D;
 		LOOK_ANIMATION = Animation.create(120);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new MillipedeBuffer();

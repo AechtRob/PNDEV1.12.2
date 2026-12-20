@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/daohugoucossus.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_daohugoucossus_icon.png"
+			],
 			"title": "D. lii",
 			"text": ""
 		},

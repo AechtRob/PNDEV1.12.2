@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraNundasuchus extends EntityPrehistoricFloraLan
 		minWidth = 0.15F;
 		maxWidth = 0.6F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 28.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

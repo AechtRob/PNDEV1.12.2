@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 		minWidth = 0.088766F;
 		maxWidth = 0.277393F;
 		maxHeight = 0.369857F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 16.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

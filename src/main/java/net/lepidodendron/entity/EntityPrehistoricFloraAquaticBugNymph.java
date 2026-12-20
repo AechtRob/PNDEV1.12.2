@@ -2,6 +2,9 @@
 package net.lepidodendron.entity;
 
 import net.lepidodendron.LepidodendronMod;
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.ai.EatItemsEntityPrehistoricFloraAgeableBaseAI;
 import net.lepidodendron.entity.ai.EurypteridWanderBottomDweller;
@@ -25,7 +28,26 @@ import net.minecraft.world.WorldServer;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraAquaticBugNymph extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater {
+public class EntityPrehistoricFloraAquaticBugNymph extends EntityPrehistoricFloraEurypteridBase implements ITrappableWater, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		switch (this.getPNType()) {
+			case MAYFLY:
+				return ModTriggers.CLICK_MAYFLY;
+			case STONEFLY:
+				return ModTriggers.CLICK_STONEFLY;
+			case DAMSELFLY:
+				return ModTriggers.CLICK_DAMSELFLY;
+			case VELISOPTERA:
+				return ModTriggers.CLICK_VELISOPTERA;
+			case ARGENTINALA:
+				return ModTriggers.CLICK_ARGENTINALA;
+			default:
+				return null;
+		}
+	}
+
 
 	private static final float[] MAYFLY_SIZE = new float[]{0.2F, 0.2F};
 	private static final float[] STONEFLY_SIZE = new float[]{0.2F, 0.2F};

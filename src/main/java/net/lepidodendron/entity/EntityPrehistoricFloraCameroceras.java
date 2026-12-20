@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraCameroceras extends EntityPrehistoricFloraNau
 		minWidth = 0.1F;
 		maxWidth = 0.9F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 14;
+		maxHealthAgeable = 12;
 	}
 
 	@Override

@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira"
 		},
-        	{
-            "type": "entity",
-            "name": "Genus_species",
-            "entity": "lepidodendron:prehistoric_flora_barwickosteus",
-            "rotate": false,
-            "scale": 1.182482,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "Barwickosteus sp.",
+			"entity": "lepidodendron:prehistoric_flora_barwickosteus",
+			"rotate": false,
+			"scale": 1.182482,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_barwickosteus",
 			"type": "text",

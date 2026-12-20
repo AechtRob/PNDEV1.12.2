@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraMicrocleidus extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 1.5F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 22.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

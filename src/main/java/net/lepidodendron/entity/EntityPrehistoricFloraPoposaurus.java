@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraPoposaurus extends EntityPrehistoricFloraLand
 		minWidth = 0.05F;
 		maxWidth = 0.400F;
 		maxHeight = 0.775F;
-		maxHealthAgeable = 38.0D;
+		maxHealthAgeable = 34.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

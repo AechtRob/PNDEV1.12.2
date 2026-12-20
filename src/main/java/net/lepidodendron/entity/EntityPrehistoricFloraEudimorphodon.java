@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraEudimorphodon extends EntityPrehistoricFloraL
 		minWidth = 0.12F;
 		maxWidth = 0.52F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 9.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

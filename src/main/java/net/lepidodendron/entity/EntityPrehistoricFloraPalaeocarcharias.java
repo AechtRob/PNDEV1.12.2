@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFlo
 		minWidth = 0.2F;
 		maxWidth = 0.5F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 13.0D;
+		maxHealthAgeable = 11.0D;
 	}
 
 

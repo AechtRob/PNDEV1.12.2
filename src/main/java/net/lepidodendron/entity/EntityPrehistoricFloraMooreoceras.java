@@ -40,7 +40,7 @@ public class EntityPrehistoricFloraMooreoceras extends EntityPrehistoricFloraNau
 		minWidth = 0.07F;
 		maxWidth = 0.3F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 7.0D;
 	}
 
 	@Override

@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLa
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 20.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			arthropleuraBuffer = new MillipedeBuffer();
 		}

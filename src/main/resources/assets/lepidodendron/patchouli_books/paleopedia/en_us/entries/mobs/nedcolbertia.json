@@ -11,15 +11,15 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Theropoda$(br)>Ornithomimosauria"
 		},
-        	{
-            "type": "entity",
-            "name": "Nedcolbertia",
-            "entity": "lepidodendron:prehistoric_flora_nedcolbertia",
-            "rotate": false,
-            "offset": -0.325,
-            "scale": 1.306452,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "N. justinhofmanni",
+			"entity": "lepidodendron:prehistoric_flora_nedcolbertia",
+			"rotate": false,
+			"offset": -0.325,
+			"scale": 1.306452,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_nedcolbertia",
 			"type": "text",

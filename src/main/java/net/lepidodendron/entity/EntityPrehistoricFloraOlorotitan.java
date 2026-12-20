@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 		minWidth = 0.20F;
 		maxWidth = 1.5F;
 		maxHeight = 3.0F;
-		maxHealthAgeable = 120.0D;
+		maxHealthAgeable = 105.0D;
 		STAND_ANIMATION = Animation.create(190);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

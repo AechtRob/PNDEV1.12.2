@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "entity",
-			"name": "P. whittingtoni ",
+			"name": "P. whittingtoni",
 			"entity": "lepidodendron:prehistoric_flora_pseudarthron",
 			"rotate": false,
 			"default_rotation": 0

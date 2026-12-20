@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraOxyosteus extends EntityPrehistoricFloraAgeab
 		minWidth = 0.2F;
 		maxWidth = 0.4F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 13.0D;
+		maxHealthAgeable = 9.0D;
 	}
 
 	@Override

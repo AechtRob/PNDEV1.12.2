@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous - Present$(br2)>Chordata$(br)>Chondrichthyes$(br)>Squatiniformes$(br)>Squatinidae"
 		},
-        	{
-            "type": "entity",
-            "name": "S. squantina",
-            "entity": "lepidodendron:prehistoric_flora_squatina",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "S. squantina",
+			"entity": "lepidodendron:prehistoric_flora_squatina",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_squatina",
 			"type": "text",
@@ -38,7 +38,7 @@
 		},
 		{
 			"type": "lepidodendron:biomelocations2",
-			"mob": "lepidodendron:prehistoric_flora_squantina"
+			"mob": "lepidodendron:prehistoric_flora_squatina"
 		},
 		{
 			"type": "lepidodendron:biomelocations3",

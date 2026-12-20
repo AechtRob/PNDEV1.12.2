@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.12F;
 		maxWidth = 0.85F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 25.0D;
+		maxHealthAgeable = 30.0D;
 		NOISE_ANIMATION = Animation.create(8);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

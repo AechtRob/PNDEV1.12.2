@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Xenacanthiformes$(br)>Orthacanthidae"
 		},
-        	{
-            "type": "entity",
-            "name": "O. cylindricus ",
-            "entity": "lepidodendron:prehistoric_flora_orthacanthus",
-            "rotate": false,
-            "scale": 1.372881,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "O. cylindricus",
+			"entity": "lepidodendron:prehistoric_flora_orthacanthus",
+			"rotate": false,
+			"scale": 1.372881,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_orthacanthus",
 			"type": "text",

@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraTetraceratops extends EntityPrehistoricFloraL
 		minWidth = 0.12F;
 		maxWidth = 0.30F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 11.0D;
 	}
 
 	public static String getPeriod() {return "Permian";}

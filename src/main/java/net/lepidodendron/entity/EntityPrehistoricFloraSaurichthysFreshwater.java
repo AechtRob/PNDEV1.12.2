@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraSaurichthysFreshwater extends EntityPrehistor
 		minWidth = 0.1F;
 		maxWidth = 0.425F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 	}
 
 	@Override

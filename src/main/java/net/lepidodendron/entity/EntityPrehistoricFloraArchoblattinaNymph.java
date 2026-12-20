@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraArchoblattinaNymph extends EntityPrehistoricF
 	@Nullable
 	@Override
 	public CustomTrigger getModTrigger() {
-		return ModTriggers.CLICK_ARCHOBLATTINA_NYMPH;
+		return ModTriggers.CLICK_ARCHOBLATTINA;
 	}
 
 	@Override

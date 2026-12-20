@@ -305,6 +305,9 @@ public class DimensionSpawns {
         if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_ellimmichthys")) {
             return "ellimichthys";
         }
+        if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_bulongosteus")) {
+            return "bulongsteus";
+        }
         if (mobStr.equalsIgnoreCase("lepidodendron:prehistoric_flora_isisfordia")) {
             return "isifordia";
         }
@@ -324,6 +327,9 @@ public class DimensionSpawns {
         }
         if (mobStr.equals("ellimichthys")) {
             mobStr = "ellimmichthys";
+        }
+        if (mobStr.equals("bulongsteus")) {
+            mobStr = "bulongosteus";
         }
         if (mobStr.equals("isifordia")) {
             mobStr = "isisfordia";

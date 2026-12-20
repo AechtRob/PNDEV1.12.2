@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraGuanlong extends EntityPrehistoricFloraLandBa
 		minWidth = 0.20F;
 		maxWidth = 0.8F;
 		maxHeight = 1.25F;
-		maxHealthAgeable = 35;
+		maxHealthAgeable = 30;
 		SCRATCH_ANIMATION = Animation.create(80);
 		STAND_ANIMATION = Animation.create(80);
 		HURT_ANIMATION = Animation.create(15);

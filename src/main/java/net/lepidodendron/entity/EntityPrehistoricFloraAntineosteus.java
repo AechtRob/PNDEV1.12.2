@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraAntineosteus extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 1.25F;
 		maxHeight = 0.85F;
-		maxHealthAgeable = 26.0D;
+		maxHealthAgeable = 32.0D;
 	}
 
 	@Override

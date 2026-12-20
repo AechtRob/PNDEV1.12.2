@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraMooreodontus extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 0.68F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 18.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

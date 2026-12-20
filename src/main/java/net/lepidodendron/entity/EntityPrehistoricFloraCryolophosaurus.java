@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraCryolophosaurus extends EntityPrehistoricFlor
 		minWidth = 0.20F;
 		maxWidth = 1.5F;
 		maxHeight = 1.5F;
-		maxHealthAgeable = 65.0D;
+		maxHealthAgeable = 55.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

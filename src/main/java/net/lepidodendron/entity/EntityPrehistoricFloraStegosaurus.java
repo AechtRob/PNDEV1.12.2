@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraStegosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.3F;
 		maxWidth = 2F;
 		maxHeight = 2.5F;
-		maxHealthAgeable = 110.0D;
+		maxHealthAgeable = 130.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

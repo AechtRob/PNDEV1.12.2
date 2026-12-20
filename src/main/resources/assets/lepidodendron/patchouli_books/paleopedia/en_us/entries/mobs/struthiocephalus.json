@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Dinocephalia$(br)>Tapinocephalidae"
 		},
-        	{
-            "type": "entity",
-            "name": "S. Waits",
-            "entity": "lepidodendron:prehistoric_flora_struthiocephalus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "S. waits",
+			"entity": "lepidodendron:prehistoric_flora_struthiocephalus",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_struthiocephalus",
 			"type": "text",

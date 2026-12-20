@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/miracossus.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_miracossus_icon.png"
+			],
 			"title": "M. ingentius",
 			"text": ""
 		},

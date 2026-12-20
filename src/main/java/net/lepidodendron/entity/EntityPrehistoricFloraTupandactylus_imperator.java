@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraTupandactylus_imperator extends EntityPrehist
 		minWidth = 0.10F;
 		maxWidth = 0.9F;
 		maxHeight = 1.2F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 18.0D;
 		setNoAI(!true);
 		enablePersistence();
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());

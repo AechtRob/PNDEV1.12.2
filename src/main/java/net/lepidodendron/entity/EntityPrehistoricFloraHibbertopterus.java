@@ -35,7 +35,7 @@ public class EntityPrehistoricFloraHibbertopterus extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 1.0F;
 		maxHeight = 0.99F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraPiatnitzkysaurus extends EntityPrehistoricFlo
 		minWidth = 0.20F;
 		maxWidth = 1.2F;
 		maxHeight = 1.3F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 45.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

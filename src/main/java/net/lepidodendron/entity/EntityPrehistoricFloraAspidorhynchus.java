@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraAspidorhynchus extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.45F;
 		maxHeight = 0.45F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 11.0D;
 	}
 
 	@Override

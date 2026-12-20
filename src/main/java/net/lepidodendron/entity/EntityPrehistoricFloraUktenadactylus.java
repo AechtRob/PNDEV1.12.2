@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraUktenadactylus extends EntityPrehistoricFlora
 		minWidth = 0.10F;
 		maxWidth = 0.65F;
 		maxHeight = 0.85F;
-		maxHealthAgeable = 28.0;
+		maxHealthAgeable = 24.0;
 		setNoAI(!true);
 		enablePersistence();
 	}

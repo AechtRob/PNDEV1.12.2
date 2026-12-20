@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraProterochampsa extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.85F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 18.0D;
 		EAT_ANIMATION = Animation.create(20);
 		STAND_ANIMATION = Animation.create(60);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

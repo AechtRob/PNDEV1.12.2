@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraKronosaurus extends EntityPrehistoricFloraAge
 		minWidth = 0.2F;
 		maxWidth = 2.7F;
 		maxHeight = 1.2F;
-		maxHealthAgeable = 70.0D;
+		maxHealthAgeable = 105.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

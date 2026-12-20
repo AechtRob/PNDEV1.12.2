@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Acipenseriformes$(br)>Peipiaosteidae"
 		},
-        	{
-            "type": "entity",
-            "name": "Early Cretaceous",
-            "entity": "lepidodendron:prehistoric_flora_stichopterus",
-            "rotate": false,
-            "scale": 1.170068,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "Stichopterus sp.",
+			"entity": "lepidodendron:prehistoric_flora_stichopterus",
+			"rotate": false,
+			"scale": 1.170068,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_stichopterus",
 			"type": "text",

@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraLuskhan extends EntityPrehistoricFloraAgeable
 		minWidth = 0.2F;
 		maxWidth = 2F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 46.0D;
+		maxHealthAgeable = 55.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

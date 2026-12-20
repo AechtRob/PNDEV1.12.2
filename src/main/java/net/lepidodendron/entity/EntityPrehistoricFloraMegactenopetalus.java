@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraMegactenopetalus extends EntityPrehistoricFlo
 		minWidth = 0.1F;
 		maxWidth = 0.55F;
 		maxHeight = 0.79F;
-		maxHealthAgeable = 32.0D;
+		maxHealthAgeable = 26.0D;
 	}
 
 	@Override

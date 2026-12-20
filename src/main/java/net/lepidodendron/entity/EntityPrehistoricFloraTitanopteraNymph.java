@@ -4,6 +4,9 @@ package net.lepidodendron.entity;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
+import net.lepidodendron.block.base.IAdvancementGranter;
+import net.lepidodendron.util.CustomTrigger;
+import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.block.BlockGlassJar;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.ai.EntityLookIdleAI;
@@ -38,7 +41,22 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 
 
-public class EntityPrehistoricFloraTitanopteraNymph extends EntityPrehistoricFloraLandBase implements ITrappableAir {
+public class EntityPrehistoricFloraTitanopteraNymph extends EntityPrehistoricFloraLandBase implements ITrappableAir, IAdvancementGranter {
+
+	@Override
+	public CustomTrigger getModTrigger() {
+		switch (this.getPNType()) {
+			case CLATROTITAN:
+				return ModTriggers.CLICK_TITANOPTERA_CLATROTITAN;
+			case GIGATITAN:
+				return ModTriggers.CLICK_TITANOPTERA_GIGATITAN;
+			case MESOTITAN:
+				return ModTriggers.CLICK_TITANOPTERA_MESOTITAN;
+			default:
+				return null;
+		}
+	}
+
 
 	private static final float[] CLATROTITAN_SIZE = new float[]{0.3F, 0.3F};
 	private static final float[] GIGATITAN_SIZE = new float[]{0.3F, 0.3F};
@@ -58,7 +76,7 @@ public class EntityPrehistoricFloraTitanopteraNymph extends EntityPrehistoricFlo
 		minWidth = 0.1F;
 		maxWidth = getHitBoxSize()[0];
 		maxHeight = getHitBoxSize()[1];
-		maxHealthAgeable = 2.0D;
+		maxHealthAgeable = 3.0D;
 	}
 
 	@Override

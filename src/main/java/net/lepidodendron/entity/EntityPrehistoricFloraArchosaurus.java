@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraArchosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.18F;
 		maxWidth = 0.76F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 32.0D;
+		maxHealthAgeable = 26.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

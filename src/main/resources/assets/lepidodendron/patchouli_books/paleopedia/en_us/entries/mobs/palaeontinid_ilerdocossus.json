@@ -13,11 +13,13 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/ilerdocossus.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_ilerdocossus_icon.png"
+			],
 			"title": "I. ningchengensis",
 			"text": ""
 		},
-	{
+		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_ilerdocossus",
 			"type": "text",
 			"text": "Ilerdocossus is a very widespread genus of very large cicadas found throughout Eurasia in Early Cretaceous deposits. Initially described after wing fragments found in the Caliza con Caraceas Formation of Spain, it is known today after twelve species, predominantly originating from the Yixian Formation of China, with some coming from the slightly younger Jiufotang Formation and from the Weald Clay, in England."

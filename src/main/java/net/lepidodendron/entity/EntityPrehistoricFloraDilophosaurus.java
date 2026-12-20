@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraDilophosaurus extends EntityPrehistoricFloraL
 		minWidth = 0.12F;
 		maxWidth = 0.98F;
 		maxHeight = 1.9F;
-		maxHealthAgeable = 70.0D;
+		maxHealthAgeable = 60.0D;
 		STAND_ANIMATION = Animation.create(120);
 		CLEAN_ANIMATION = Animation.create(65);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

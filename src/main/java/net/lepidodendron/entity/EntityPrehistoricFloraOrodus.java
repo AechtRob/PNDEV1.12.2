@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraOrodus extends EntityPrehistoricFloraAgeableF
 		minWidth = 0.1F;
 		maxWidth = 0.86F;
 		maxHeight = 0.79F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

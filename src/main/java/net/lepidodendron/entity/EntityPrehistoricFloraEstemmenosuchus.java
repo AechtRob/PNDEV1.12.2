@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraEstemmenosuchus extends EntityPrehistoricFlor
 		minWidth = 0.2F;
 		maxWidth = 1.2F;
 		maxHeight = 1.3F;
-		maxHealthAgeable = 38.0D;
+		maxHealthAgeable = 52.0D;
 	}
 
 	@Override

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraStahleckeria extends EntityPrehistoricFloraLa
 		minWidth = 0.3F;
 		maxWidth = 1.05F;
 		maxHeight = 1.20F;
-		maxHealthAgeable = 26.0D;
+		maxHealthAgeable = 36.0D;
 		NOISE_ANIMATION = Animation.create(25);
 	}
 

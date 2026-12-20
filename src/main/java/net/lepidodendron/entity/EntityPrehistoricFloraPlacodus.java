@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraPlacodus extends EntityPrehistoricFloraSwimmi
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 17.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

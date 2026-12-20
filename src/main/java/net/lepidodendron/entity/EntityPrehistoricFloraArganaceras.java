@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraArganaceras extends EntityPrehistoricFloraLan
 		minWidth = 0.18F;
 		maxWidth = 0.82F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 24.0D;
 	}
 
 	@Override

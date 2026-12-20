@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraFukuisaurus extends EntityPrehistoricFloraBiQ
 		minWidth = 0.20F;
 		maxWidth = 0.99F;
 		maxHeight = 1.3F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 34.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

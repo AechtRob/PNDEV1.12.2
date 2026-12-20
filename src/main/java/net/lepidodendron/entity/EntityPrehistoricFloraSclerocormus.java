@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAg
 		minWidth = 0.15F;
 		maxWidth = 0.59F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 21.0D;
+		maxHealthAgeable = 16.0D;
 	}
 
 	@Override

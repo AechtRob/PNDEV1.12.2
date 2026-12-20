@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraOrthocormus extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	@Override

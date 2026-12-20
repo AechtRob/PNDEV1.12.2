@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraHarranahynchus extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 0.4F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 	}
 
 

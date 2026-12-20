@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraUranocentrodon extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 28.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

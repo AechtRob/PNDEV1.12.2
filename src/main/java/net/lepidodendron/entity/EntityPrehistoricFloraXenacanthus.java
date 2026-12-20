@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraXenacanthus extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 0.68F;
 		maxHeight = 0.88F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 16.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

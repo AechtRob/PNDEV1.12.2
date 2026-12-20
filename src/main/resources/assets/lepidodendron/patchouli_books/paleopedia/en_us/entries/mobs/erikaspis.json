@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira"
 		},
-        	{
-            "type": "entity",
-            "name": "E.zychi",
-            "entity": "lepidodendron:prehistoric_flora_erikaspis",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "E. zychi",
+			"entity": "lepidodendron:prehistoric_flora_erikaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_erikaspis",
 			"type": "text",

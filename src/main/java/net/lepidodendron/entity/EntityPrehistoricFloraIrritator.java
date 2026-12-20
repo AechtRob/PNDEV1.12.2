@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraIrritator extends EntityPrehistoricFloraLandW
 		minWidth = 0.20F;
 		maxWidth = 0.95F;
 		maxHeight = 1.975F;
-		maxHealthAgeable = 70;
+		maxHealthAgeable = 60;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

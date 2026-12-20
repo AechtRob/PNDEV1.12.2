@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraMoschops extends EntityPrehistoricFloraLandBa
 		minWidth = 0.18F;
 		maxWidth = 0.82F;
 		maxHeight = 1.01F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 26.0D;
 	}
 
 	@Override

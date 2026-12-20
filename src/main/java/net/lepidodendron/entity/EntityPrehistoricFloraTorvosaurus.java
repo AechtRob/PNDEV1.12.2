@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraTorvosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.20F;
 		maxWidth = 1.8F;
 		maxHeight = 3.2F;
-		maxHealthAgeable = 120.0D;
+		maxHealthAgeable = 105.0D;
 		IDLE1_ANIMATION = Animation.create(103);
 		IDLE2_ANIMATION = Animation.create(80);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

@@ -39,7 +39,7 @@ public class EntityPrehistoricFloraScanilepis extends EntityPrehistoricFloraAgea
 		minWidth = 0.1F;
 		maxWidth = 0.9F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 14.0D;
 	}
 
 	@Override

@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/colossocossus.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_colossocossus_icon.png"
+			],
 			"title": "C. loveridgei",
 			"text": ""
 		},

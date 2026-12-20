@@ -75,7 +75,7 @@ public class EntityPrehistoricFloraWebsteroprion extends EntityPrehistoricFloraE
 		minWidth = 0.6F;
 		maxWidth = 0.6F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 12D;
+		maxHealthAgeable = 14D;
 	}
 
 	@Override

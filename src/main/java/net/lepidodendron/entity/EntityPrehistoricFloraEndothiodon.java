@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraEndothiodon extends EntityPrehistoricFloraLan
 		minWidth = 0.12F;
 		maxWidth = 0.68F;
 		maxHeight = 0.925F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 22.0D;
 	}
 
 	@Override

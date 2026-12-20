@@ -9,17 +9,17 @@
 			"trigger": "lepidodendron:pf_adv_book_shachemys",
 			"title": "Shachemys",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early - Late Creataceous$(br2)>Chordata$(br)>Reptilia$(br)>Testudines$(br)>Cryptodira$(br)>Adocidae"
+			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Testudines$(br)>Cryptodira$(br)>Adocidae"
 		},
-        	{
-            "type": "entity",
-            "name": "S. laosiana",
-            "entity": "lepidodendron:prehistoric_flora_shachemys",
-            "rotate": false,
-            "offset": -0.28437,
-            "scale": 1.653061,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "S. laosiana",
+			"entity": "lepidodendron:prehistoric_flora_shachemys",
+			"rotate": false,
+			"offset": -0.28437,
+			"scale": 1.653061,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_shachemys",
 			"type": "text",

@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Aspinothoracidi"
 		},
-        	{
-            "type": "entity",
-            "name": "G. Clarki",
-            "entity": "lepidodendron:prehistoric_flora_gorgonichthys",
-            "rotate": false,
-            "scale": 1.065789,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "G. clarki",
+			"entity": "lepidodendron:prehistoric_flora_gorgonichthys",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_gorgonichthys",
 			"type": "text",

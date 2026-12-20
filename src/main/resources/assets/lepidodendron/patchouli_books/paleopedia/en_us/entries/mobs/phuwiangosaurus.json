@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Saurischia$(br)>Sauropoda$(br)>Macronaria$(br)>Euhelopodidae"
 		},
-        	{
-            "type": "entity",
-            "name": "P. sirindhornae",
-            "entity": "lepidodendron:prehistoric_flora_Phuwiangosaurus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "P. sirindhornae",
+			"entity": "lepidodendron:prehistoric_flora_phuwiangosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_phuwiangosaurus",
 			"type": "text",

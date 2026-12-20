@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.18F;
 		maxWidth = 1.2F;
 		maxHeight = 1.4F;
-		maxHealthAgeable = 50.0D;
+		maxHealthAgeable = 55.0D;
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

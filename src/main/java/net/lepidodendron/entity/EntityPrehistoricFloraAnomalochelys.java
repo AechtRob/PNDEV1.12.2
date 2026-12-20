@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraAnomalochelys extends EntityPrehistoricFloraL
 		minWidth = 0.2F;
 		maxWidth = 0.5F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 11.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 	}
 

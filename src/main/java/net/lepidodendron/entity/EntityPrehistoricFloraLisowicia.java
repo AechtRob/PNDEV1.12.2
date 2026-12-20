@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraLisowicia extends EntityPrehistoricFloraLandB
 		minWidth = 0.18F;
 		maxWidth = 1.85F;
 		maxHeight = 2.70F;
-		maxHealthAgeable = 64.0D;
+		maxHealthAgeable = 85.0D;
 		NOISE_ANIMATION = Animation.create(20);
 	}
 

@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraKeichousaurus extends EntityPrehistoricFloraS
 		minWidth = 0.1F;
 		maxWidth = 0.4F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 9.0D;
 	}
 
 	@Override

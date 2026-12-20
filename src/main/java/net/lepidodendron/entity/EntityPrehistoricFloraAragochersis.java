@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraAragochersis extends EntityPrehistoricFloraLa
 		minWidth = 0.14F;
 		maxWidth = 0.42F;
 		maxHeight = 0.315F;
-		maxHealthAgeable = 7.0D;
+		maxHealthAgeable = 9.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 	}
 

@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraGasosaurus extends EntityPrehistoricFloraLand
 		minWidth = 0.20F;
 		maxWidth = 1.2F;
 		maxHeight = 1.2F;
-		maxHealthAgeable = 50.0D;
+		maxHealthAgeable = 40.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

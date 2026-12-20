@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraPlatyhystrix extends EntityPrehistoricFloraSw
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.465F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 14.0D;
 		LOOK_ANIMATION = Animation.create(55);
 		LICK_RIGHT_ANIMATION = Animation.create(50);
 		LICK_LEFT_ANIMATION = Animation.create(50);

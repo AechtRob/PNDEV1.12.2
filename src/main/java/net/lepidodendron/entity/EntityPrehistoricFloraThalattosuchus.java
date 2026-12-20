@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraThalattosuchus extends EntityPrehistoricFlora
 		minWidth = 0.1F;
 		maxWidth = 1.5F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 20.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

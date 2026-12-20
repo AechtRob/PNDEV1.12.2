@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraHescheleria extends EntityPrehistoricFloraAge
 		minWidth = 0.15F;
 		maxWidth = 0.4F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 11.0D;
 		STAND_ANIMATION = Animation.create(10);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

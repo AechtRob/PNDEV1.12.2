@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTurfanosuchus extends EntityPrehistoricFloraL
 		minWidth = 0.15F;
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
-		maxHealthAgeable = 11.0D;
+		maxHealthAgeable = 9.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

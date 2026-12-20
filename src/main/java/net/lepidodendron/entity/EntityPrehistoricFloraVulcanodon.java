@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 		minWidth = 0.3F;
 		maxWidth = 1.5F;
 		maxHeight = 1.7F;
-		maxHealthAgeable = 45;
+		maxHealthAgeable = 55;
 
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

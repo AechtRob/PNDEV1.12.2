@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraKnoetschkesuchus extends EntityPrehistoricFlo
 		minWidth = 0.18F;
 		maxWidth = 0.6F;
 		maxHeight = 0.32F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 8.0D;
 		STAND_ANIMATION = Animation.create(80);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

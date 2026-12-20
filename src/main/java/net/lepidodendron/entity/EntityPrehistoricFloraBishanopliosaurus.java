@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraBishanopliosaurus extends EntityPrehistoricFl
 		minWidth = 0.1F;
 		maxWidth = 0.95F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

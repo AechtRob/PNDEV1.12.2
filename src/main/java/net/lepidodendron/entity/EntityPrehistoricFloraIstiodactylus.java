@@ -41,7 +41,7 @@ public class EntityPrehistoricFloraIstiodactylus extends EntityPrehistoricFloraL
 		minWidth = 0.15F;
 		maxWidth = 1.275F;
 		maxHeight = 0.75F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 12.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

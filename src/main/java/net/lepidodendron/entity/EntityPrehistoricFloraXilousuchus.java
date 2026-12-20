@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraXilousuchus extends EntityPrehistoricFloraLan
 		minWidth = 0.15F;
 		maxWidth = 0.6F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 23.0D;
+		maxHealthAgeable = 20.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

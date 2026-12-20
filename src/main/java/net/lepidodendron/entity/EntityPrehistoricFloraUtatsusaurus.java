@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraUtatsusaurus extends EntityPrehistoricFloraAg
 		minWidth = 0.15F;
 		maxWidth = 0.53F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 21.0D;
+		maxHealthAgeable = 18.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

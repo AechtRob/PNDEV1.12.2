@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraDicynodon extends EntityPrehistoricFloraLandB
 		minWidth = 0.18F;
 		maxWidth = 0.85F;
 		maxHeight = 0.5F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 14.0D;
 		STAND_ANIMATION = Animation.create(90);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

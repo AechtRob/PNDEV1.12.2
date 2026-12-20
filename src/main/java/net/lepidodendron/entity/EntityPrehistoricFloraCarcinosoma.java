@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraCarcinosoma extends EntityPrehistoricFloraEur
 		minWidth = 0.1F;
 		maxWidth = 0.95F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 15D;
+		maxHealthAgeable = 18D;
 	}
 
 	@Override

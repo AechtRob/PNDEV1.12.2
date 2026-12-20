@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Homalonotidae$(br)>Homalonotinae"
 		},
-        	{
-            "type": "entity",
-            "name": "D. sp.",
-            "entity": "lepidodendron:prehistoric_flora_digonus",
-            "rotate": false,
-            "scale": 2.025,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "Digonus sp.",
+			"entity": "lepidodendron:prehistoric_flora_digonus",
+			"rotate": false,
+			"scale": 2.025,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_digonus",
 			"type": "text",

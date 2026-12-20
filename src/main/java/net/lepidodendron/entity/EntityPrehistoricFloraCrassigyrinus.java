@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraCrassigyrinus extends EntityPrehistoricFloraS
 		minWidth = 0.1F;
 		maxWidth = 0.65F;
 		maxHeight = 0.40F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 	@Override

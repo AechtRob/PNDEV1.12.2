@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraThecodontosaurus extends EntityPrehistoricFlo
 		minWidth = 0.05F;
 		maxWidth = 0.425F;
 		maxHeight = 0.675F;
-		maxHealthAgeable = 28.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

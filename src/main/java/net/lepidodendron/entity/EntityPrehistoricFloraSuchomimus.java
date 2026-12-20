@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraSuchomimus extends EntityPrehistoricFloraLand
 		minWidth = 0.20F;
 		maxWidth = 0.95F;
 		maxHeight = 2.5F;
-		maxHealthAgeable = 130;
+		maxHealthAgeable = 90;
 		STAND_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

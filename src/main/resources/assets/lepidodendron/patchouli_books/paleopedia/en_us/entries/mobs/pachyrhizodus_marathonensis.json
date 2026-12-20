@@ -1,5 +1,5 @@
 {
-	"name": "Pachyrhizodus_marathonensis",
+	"name": "Pachyrhizodus marathonensis",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/pachyrhizodus_marathonensis_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,18 +7,18 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_pachyrhizodus_marathonensis",
-			"title": "Pachyrhizodus_marathonensis",
+			"title": "Pachyrhizodus marathonensis",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Crossognathiformes$(br)>Pachyrhizodontidae"
 		},
-        	{
-            "type": "entity",
-            "name": "P. marathonensis",
-            "entity": "lepidodendron:prehistoric_flora_pachyrhizodus_marathonensis",
-            "rotate": false,
-            "scale": 1.102041,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "P. marathonensis",
+			"entity": "lepidodendron:prehistoric_flora_pachyrhizodus_marathonensis",
+			"rotate": false,
+			"scale": 1.102041,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_pachyrhizodus_marathonensis",
 			"type": "text",

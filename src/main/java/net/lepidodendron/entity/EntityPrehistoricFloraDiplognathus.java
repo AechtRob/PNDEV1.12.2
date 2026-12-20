@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraDiplognathus extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 0.8F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 28.0D;
+		maxHealthAgeable = 24.0D;
 	}
 
 	@Override

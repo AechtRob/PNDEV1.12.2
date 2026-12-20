@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraElaphrosaurus extends EntityPrehistoricFloraL
 		minWidth = 0.2F;
 		maxWidth = 0.85F;
 		maxHeight = 1.85F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 45.0D;
 		STAND_ANIMATION = Animation.create(60);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

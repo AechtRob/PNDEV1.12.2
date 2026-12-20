@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraCaelestiventus extends EntityPrehistoricFlora
 		minWidth = 0.12F;
 		maxWidth = 0.62F;
 		maxHeight = 0.72F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 14.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

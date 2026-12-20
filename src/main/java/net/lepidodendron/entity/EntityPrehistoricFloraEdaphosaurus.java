@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraEdaphosaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.18F;
 		maxWidth = 0.76F;
 		maxHeight = 1.2F;
-		maxHealthAgeable = 32.0D;
+		maxHealthAgeable = 28.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

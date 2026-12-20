@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/papiliontina.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_papiliontina_icon.png"
+			],
 			"title": "P. draconima",
 			"text": ""
 		},

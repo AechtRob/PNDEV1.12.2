@@ -37,7 +37,7 @@ public class EntityPrehistoricFloraCaviramus extends EntityPrehistoricFloraLandC
 		minWidth = 0.12F;
 		maxWidth = 0.62F;
 		maxHeight = 0.72F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 12.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

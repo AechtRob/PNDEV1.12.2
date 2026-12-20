@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTerrestrisuchus extends EntityPrehistoricFlor
 		minWidth = 0.18F;
 		maxWidth = 0.3F;
 		maxHeight = 0.25F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 8.0D;
 		STAND_ANIMATION = Animation.create(135);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

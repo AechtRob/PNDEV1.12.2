@@ -9,16 +9,16 @@
 			"trigger": "lepidodendron:pf_adv_book_kradimus",
 			"title": "Kradimus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Late Cretacous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Crossognathiformes"
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Crossognathiformes"
 		},
-        	{
-            "type": "entity",
-            "name": "K. asflaensis",
-            "entity": "lepidodendron:prehistoric_flora_kradimus",
-            "rotate": false,
-            "scale": 1.165468,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "K. asflaensis",
+			"entity": "lepidodendron:prehistoric_flora_kradimus",
+			"rotate": false,
+			"scale": 1.165468,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kradimus",
 			"type": "text",

@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 		minWidth = 0.3F;
 		maxWidth = 1.00F;
 		maxHeight = 1.00F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 28.0D;
 		GRAPPLE_ANIMATION = Animation.create(getGrappleLength());
 		YAWN_ANIMATION = Animation.create(49);
 	}

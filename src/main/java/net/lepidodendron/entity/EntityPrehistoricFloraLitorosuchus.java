@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraLitorosuchus extends EntityPrehistoricFloraSw
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 14.0D;
 		EAT_ANIMATION = Animation.create(20);
 		STAND_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

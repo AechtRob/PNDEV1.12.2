@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraHyneria extends EntityPrehistoricFloraAgeable
 		minWidth = 0.085F;
 		maxWidth = 0.8075F;
 		maxHeight = 0.765F;
-		maxHealthAgeable = 28.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

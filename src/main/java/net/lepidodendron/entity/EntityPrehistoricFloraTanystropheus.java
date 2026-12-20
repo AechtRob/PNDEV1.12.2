@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraTanystropheus extends EntityPrehistoricFloraS
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 32.0D;
+		maxHealthAgeable = 26.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

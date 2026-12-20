@@ -13,11 +13,13 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/pachypsyche.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_pachypsyche_icon.png"
+			],
 			"title": "P. vidali",
 			"text": ""
 		},
-	{
+		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_pachypsyche",
 			"type": "text",
 			"text": "Pachypsyche vidali was a small member of the palaeontinid family, a group of large cicadas whose long and developed forewings had great similarities with modern moths. Its fossilized remains, beautifully preserved, are only found in La Pedrera de RÃºbies, in Spanish Catalonia, in rocks dated from the Barremian Stage of the Early Cretaceous."

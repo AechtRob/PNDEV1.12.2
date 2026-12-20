@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraUrocordylus extends EntityPrehistoricFloraSwi
 		minWidth = 0.1F;
 		maxWidth = 0.2F;
 		maxHeight = 0.1F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

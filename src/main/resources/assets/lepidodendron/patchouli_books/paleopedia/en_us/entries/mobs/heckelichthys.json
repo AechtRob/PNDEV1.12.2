@@ -1,5 +1,5 @@
 {
-	"name": "Hecklichthys",
+	"name": "Heckelichthys",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/heckelichthys_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,18 +7,18 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_heckelichthys",
-			"title": "Hecklichthys",
+			"title": "Heckelichthys",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Cretaceous$(br2)>Actinopterygii$(br)>Teleostei(br)>Ichthyodectiformes$(br)>(o)incertae sedis"
 		},
-        	{
-            "type": "entity",
-            "name": "H. preopercularis",
-            "entity": "lepidodendron:prehistoric_flora_heckelichthys",
-            "rotate": false,
-            "scale": 1.246154,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "H. preopercularis",
+			"entity": "lepidodendron:prehistoric_flora_heckelichthys",
+			"rotate": false,
+			"scale": 1.246154,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_heckelichthys",
 			"type": "text",

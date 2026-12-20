@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraAcanthostega extends EntityPrehistoricFloraSw
 		minWidth = 0.12F;
 		maxWidth = 0.5F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 13.0D;
+		maxHealthAgeable = 10.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

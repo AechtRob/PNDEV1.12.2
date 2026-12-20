@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraSaurichthysMarine extends EntityPrehistoricFl
 		minWidth = 0.1F;
 		maxWidth = 0.45F;
 		maxHeight = 0.45F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	@Override

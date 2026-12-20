@@ -37,7 +37,7 @@ public class EntityPrehistoricFloraAustriadactylus extends EntityPrehistoricFlor
 		minWidth = 0.12F;
 		maxWidth = 0.57F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 12.0D;
 		setNoAI(!true);
 		enablePersistence();
 	}

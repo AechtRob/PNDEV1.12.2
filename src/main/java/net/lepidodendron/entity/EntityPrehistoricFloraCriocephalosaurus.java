@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraCriocephalosaurus extends EntityPrehistoricFl
 		minWidth = 0.18F;
 		maxWidth = 0.85F;
 		maxHeight = 1.01F;
-		maxHealthAgeable = 21.0D;
+		maxHealthAgeable = 28.0D;
 	}
 
 	@Override

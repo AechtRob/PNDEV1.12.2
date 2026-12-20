@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraLystrosaurus extends EntityPrehistoricFloraDi
 		minWidth = 0.18F;
 		maxWidth = 0.82F;
 		maxHeight = 0.89F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 24.0D;
 	}
 
 	@Override

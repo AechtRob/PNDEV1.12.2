@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraDimorphodon extends EntityPrehistoricFloraLan
 		minWidth = 0.20F;
 		maxWidth = 0.8F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 8;
+		maxHealthAgeable = 11;
 	}
 
 	@Override

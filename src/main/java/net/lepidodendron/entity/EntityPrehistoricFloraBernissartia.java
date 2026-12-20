@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 		minWidth = 0.067039F;
 		maxWidth = 0.201117F;
 		maxHeight = 0.201117F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 		EAT_ANIMATION = Animation.create(30);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(80);

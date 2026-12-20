@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraAnhanguera extends EntityPrehistoricFloraLand
 		minWidth = 0.10F;
 		maxWidth = 0.65F;
 		maxHeight = 0.85F;
-		maxHealthAgeable = 28.0;
+		maxHealthAgeable = 22.0;
 		setNoAI(!true);
 		enablePersistence();
 	}

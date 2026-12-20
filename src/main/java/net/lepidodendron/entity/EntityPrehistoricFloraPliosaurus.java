@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraPliosaurus extends EntityPrehistoricFloraAgea
 		minWidth = 0.2F;
 		maxWidth = 2.7F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 68.0D;
+		maxHealthAgeable = 100.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

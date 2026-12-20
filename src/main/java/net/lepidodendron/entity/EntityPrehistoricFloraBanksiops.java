@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraBanksiops extends EntityPrehistoricFloraSwimm
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 12.0D;
 		GAPE_ANIMATION = Animation.create(70);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

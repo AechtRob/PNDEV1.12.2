@@ -42,7 +42,7 @@ public class EntityPrehistoricFloraBirgeria extends EntityPrehistoricFloraAgeabl
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 11.0D;
+		maxHealthAgeable = 13.0D;
 	}
 
 	@Override

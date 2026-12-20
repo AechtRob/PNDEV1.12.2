@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraListracanthus extends EntityPrehistoricFloraA
 		minWidth = 0.1F;
 		maxWidth = 0.9F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 30;
+		maxHealthAgeable = 24;
 	}
 
 	@Override

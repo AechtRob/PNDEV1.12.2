@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraLonchidion extends EntityPrehistoricFloraAgea
 		minWidth = 0.1F;
 		maxWidth = 0.3F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 11.0D;
+		maxHealthAgeable = 9.0D;
 	}
 
 	@Override

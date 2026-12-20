@@ -34,7 +34,7 @@ public class EntityPrehistoricFloraAmmonite_Pachydesmoceras extends EntityPrehis
 		minWidth = 0.1F;
 		maxWidth = 1.0F;
 		maxHeight = 0.99F;
-		maxHealthAgeable = 10;
+		maxHealthAgeable = 13;
 	}
 
 	@Override

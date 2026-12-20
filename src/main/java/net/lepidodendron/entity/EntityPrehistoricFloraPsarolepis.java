@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraPsarolepis extends EntityPrehistoricFloraAgea
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 7.0D;
+		maxHealthAgeable = 5.0D;
 	}
 
 	@Override

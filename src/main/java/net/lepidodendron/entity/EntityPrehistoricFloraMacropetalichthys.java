@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraMacropetalichthys extends EntityPrehistoricFl
 		minWidth = 0.065529F;
 		maxWidth = 0.393174F;
 		maxHeight = 0.131058F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 8.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

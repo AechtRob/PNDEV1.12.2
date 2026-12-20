@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraLabidosaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.1F;
 		maxWidth = 0.438F;
 		maxHeight = 0.22F;
-		maxHealthAgeable = 6.0D;
+		maxHealthAgeable = 8.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

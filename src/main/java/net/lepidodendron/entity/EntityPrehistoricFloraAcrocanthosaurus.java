@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraAcrocanthosaurus extends EntityPrehistoricFlo
 		minWidth = 0.20F;
 		maxWidth = 2.5F;
 		maxHeight = 3.5F;
-		maxHealthAgeable = 90.0D;
+		maxHealthAgeable = 110.0D;
 		STAND_ANIMATION = Animation.create(210);
 		RELAX_ANIMATION = Animation.create(60);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

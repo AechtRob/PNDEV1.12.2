@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraHadrosteus extends EntityPrehistoricFloraAgea
 		minWidth = 0.2F;
 		maxWidth = 0.7F;
 		maxHeight = 0.45F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 	@Override

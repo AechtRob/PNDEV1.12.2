@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraPristerognathus extends EntityPrehistoricFlor
 		minWidth = 0.18F;
 		maxWidth = 0.72F;
 		maxHeight = 0.65F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 26.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

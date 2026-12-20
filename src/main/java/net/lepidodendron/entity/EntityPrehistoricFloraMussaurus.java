@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 		minWidth = 0.18F;
 		maxWidth = 1.62F;
 		maxHeight = 2.31F;
-		maxHealthAgeable = 74.0D;
+		maxHealthAgeable = 60.0D;
 		STAND_ANIMATION = Animation.create(this.getStandLength());
 		NOISE_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

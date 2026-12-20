@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraAulacephalodon extends EntityPrehistoricFlora
 		minWidth = 0.12F;
 		maxWidth = 0.57F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 	@Override

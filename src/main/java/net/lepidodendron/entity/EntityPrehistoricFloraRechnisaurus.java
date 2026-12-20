@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraRechnisaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.3F;
 		maxWidth = 1.05F;
 		maxHeight = 1.20F;
-		maxHealthAgeable = 26.0D;
+		maxHealthAgeable = 34.0D;
 		GRAPPLE_ANIMATION = Animation.create(getGrappleLength());
 	}
 

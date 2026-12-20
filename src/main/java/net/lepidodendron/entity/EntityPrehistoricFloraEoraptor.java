@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraEoraptor extends EntityPrehistoricFloraLandBa
 		minWidth = 0.12F;
 		maxWidth = 0.55F;
 		maxHeight = 0.62F;
-		maxHealthAgeable = 20.0D;
+		maxHealthAgeable = 16.0D;
 		NOISE_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

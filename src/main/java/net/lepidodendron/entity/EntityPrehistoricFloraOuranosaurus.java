@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 		minWidth = 0.20F;
 		maxWidth = 1.5F;
 		maxHeight = 2.5F;
-		maxHealthAgeable = 100.0D;
+		maxHealthAgeable = 85.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

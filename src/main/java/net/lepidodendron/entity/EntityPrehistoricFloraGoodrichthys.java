@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraGoodrichthys extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 0.5F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 10.0D;
+		maxHealthAgeable = 14.0D;
 	}
 
 	@Override

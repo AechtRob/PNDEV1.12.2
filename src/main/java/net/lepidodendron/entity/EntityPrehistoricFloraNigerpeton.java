@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraNigerpeton extends EntityPrehistoricFloraSwim
 		minWidth = 0.2F;
 		maxWidth = 0.9F;
 		maxHeight = 0.40F;
-		maxHealthAgeable = 15.5D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

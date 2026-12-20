@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraAegirocassis extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 0.7F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 25.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

@@ -1,5 +1,5 @@
 {
-	"name": "Tupandactylus_imperator",
+	"name": "Tupandactylus imperator",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/tupandactylus_imperator_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,17 +7,17 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_tupandactylus_imperator",
-			"title": "tupandactylus_imperator",
+			"title": "Tupandactylus imperator",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyloidea$(br)>Azhdarchoidea$(br)>Tapejaridae"
 		},
-        	{
-            "type": "entity",
-            "name": "T. imperator",
-            "entity": "lepidodendron:prehistoric_flora_tupandactylus_imperator",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "T. imperator",
+			"entity": "lepidodendron:prehistoric_flora_tupandactylus_imperator",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_tupandactylus_imperator",
 			"type": "text",

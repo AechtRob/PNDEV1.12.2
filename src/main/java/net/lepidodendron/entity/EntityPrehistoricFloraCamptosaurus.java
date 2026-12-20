@@ -65,7 +65,7 @@ public class EntityPrehistoricFloraCamptosaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.20F;
 		maxWidth = 0.90F;
 		maxHeight = 1.50F;
-		maxHealthAgeable = 60.0D;
+		maxHealthAgeable = 50.0D;
 		IDLE1 = Animation.create(40);
 		IDLE2 = Animation.create(70);
 		IDLE3 = Animation.create(40);

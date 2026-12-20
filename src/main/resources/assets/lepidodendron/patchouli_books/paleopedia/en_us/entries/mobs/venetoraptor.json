@@ -9,11 +9,11 @@
 			"type": "quest",
 			"trigger": "lepidodendron:pf_adv_book_venetoraptor",
 			"title": "Venetoraptor",
-			"text": "$(l)Temporal Range:$() Late Triassic"
+			"text": "$(l)Temporal Range:$() Late Triassic$(br2)>Chordata$(br)>Archosauriformes$(br)>Ornithodira$(br)>Pterosauromorpha$(br)>Lagerpetidae"
 		},
 		{
 			"type": "entity",
-			"name": "Venetoraptor",
+			"name": "Venetoraptor sp.",
 			"entity": "lepidodendron:prehistoric_flora_venetoraptor",
 			"rotate": false,
 			"default_rotation": 0
@@ -22,6 +22,26 @@
 			"type": "text",
 			"advancement": "lepidodendron:pf_adv_book_venetoraptor",
 			"text": ""
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_venetoraptor"
+		},
+		{
+			"type": "lepidodendron:biomelocations1",
+			"mob": "lepidodendron:prehistoric_flora_venetoraptor"
+		},
+		{
+			"type": "lepidodendron:biomelocations2",
+			"mob": "lepidodendron:prehistoric_flora_venetoraptor"
+		},
+		{
+			"type": "lepidodendron:biomelocations3",
+			"mob": "lepidodendron:prehistoric_flora_venetoraptor"
+		},
+		{
+			"type": "lepidodendron:biomelocations4",
+			"mob": "lepidodendron:prehistoric_flora_venetoraptor"
 		}
 	]
 }

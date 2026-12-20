@@ -31,7 +31,7 @@ public class EntityPrehistoricFloraEoandromeda extends EntityPrehistoricFloraJel
 
     @Override
     public CustomTrigger getModTrigger() {
-        return ModTriggers.CLICK_EOANDROMEDA;
+        return ModTriggers.CLICK_CYCLIOMEDUSA;
     }
 
 

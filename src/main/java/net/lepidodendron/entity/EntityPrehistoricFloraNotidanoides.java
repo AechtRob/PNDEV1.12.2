@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAg
 		minWidth = 0.1F;
 		maxWidth = 0.8F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 24.0D;
 	}
 
 	@Override

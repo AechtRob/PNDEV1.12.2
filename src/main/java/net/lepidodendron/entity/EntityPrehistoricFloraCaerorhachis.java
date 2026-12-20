@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraCaerorhachis extends EntityPrehistoricFloraSw
 		minWidth = 0.12F;
 		maxWidth = 0.4F;
 		maxHeight = 0.15F;
-		maxHealthAgeable = 8.0D;
+		maxHealthAgeable = 6.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraRebellatrix extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 0.92F;
 		maxHeight = 0.625F;
-		maxHealthAgeable = 14.0D;
+		maxHealthAgeable = 12.0D;
 	}
 
 	@Override

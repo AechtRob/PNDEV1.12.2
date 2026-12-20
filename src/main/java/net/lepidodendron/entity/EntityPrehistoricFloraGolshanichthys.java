@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraGolshanichthys extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 0.6F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 15.0D;
+		maxHealthAgeable = 18.0D;
 	}
 
 

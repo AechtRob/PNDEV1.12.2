@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraVivaxosaurus extends EntityPrehistoricFloraLa
 		minWidth = 0.12F;
 		maxWidth = 0.6F;
 		maxHeight = 0.6F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 16.0D;
 	}
 
 	@Override

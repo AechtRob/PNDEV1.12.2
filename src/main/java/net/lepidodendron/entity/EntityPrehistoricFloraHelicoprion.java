@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraHelicoprion extends EntityPrehistoricFloraAge
 		minWidth = 0.1F;
 		maxWidth = 1.4F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 42.0D;
+		maxHealthAgeable = 55.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

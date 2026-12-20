@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraArchaeogracilidens extends EntityPrehistoricF
 		minWidth = 0.2F;
 		maxWidth = 1F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 24.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

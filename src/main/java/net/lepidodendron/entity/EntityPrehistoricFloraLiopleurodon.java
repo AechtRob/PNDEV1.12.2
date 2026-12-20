@@ -44,7 +44,7 @@ public class EntityPrehistoricFloraLiopleurodon extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 2.7F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 55.0D;
+		maxHealthAgeable = 60.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

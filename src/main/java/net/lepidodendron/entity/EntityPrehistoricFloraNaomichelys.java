@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraNaomichelys extends EntityPrehistoricFloraLan
 		minWidth = 0.2F;
 		maxWidth = 0.6F;
 		maxHeight = 0.45F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 16.0D;
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 	}
 

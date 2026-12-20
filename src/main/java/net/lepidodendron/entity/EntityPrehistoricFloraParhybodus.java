@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraParhybodus extends EntityPrehistoricFloraAgea
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 25.0D;
+		maxHealthAgeable = 22.0D;
 	}
 
 	@Override

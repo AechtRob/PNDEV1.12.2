@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraSilesaurus extends EntityPrehistoricFloraLand
 		minWidth = 0.12F;
 		maxWidth = 0.68F;
 		maxHeight = 0.8F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 18.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

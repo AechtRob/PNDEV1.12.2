@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/baeocossus.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_baeocossus_icon.png"
+			],
 			"title": "B. muratai",
 			"text": ""
 		},

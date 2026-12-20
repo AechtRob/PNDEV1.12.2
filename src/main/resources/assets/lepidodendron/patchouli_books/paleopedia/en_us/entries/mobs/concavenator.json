@@ -1,7 +1,7 @@
 {
 	"name": "Concavenator",
 	"read_by_default": true,
-	"icon": "paleopedia:textures/items/concavenator_item.png",
+	"icon": "paleopedia:textures/items/concavenator_icon.png",
 	"category": "lepidodendron:mobs",
 	"turnin": "lepidodendron:pf_adv_book_concavenator",
 	"pages": [
@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Theropoda$(br)>Carcharodontosauridae"
 		},
-        	{
-            "type": "entity",
-            "name": "C. corcovatus",
-            "entity": "lepidodendron:prehistoric_flora_concavenator",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "C. corcovatus",
+			"entity": "lepidodendron:prehistoric_flora_concavenator",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_concavenator",
 			"type": "text",

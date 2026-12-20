@@ -13,7 +13,9 @@
 		},
 		{
 			"type": "image",
-			"images": ["paleopedia:textures/austroprosboloides.png"],
+			"images": [
+				"paleopedia:textures/items/palaeontinid_austroprosboloides_icon.png"
+			],
 			"title": "A. vandijki",
 			"text": ""
 		},

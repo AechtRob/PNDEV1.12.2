@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraDeuterosaurus extends EntityPrehistoricFloraL
 		minWidth = 0.18F;
 		maxWidth = 0.9F;
 		maxHeight = 0.9F;
-		maxHealthAgeable = 33.0D;
+		maxHealthAgeable = 38.0D;
 		GRAPPLE_ANIMATION = Animation.create(this.getGrappleLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

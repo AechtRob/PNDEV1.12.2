@@ -1,5 +1,5 @@
 {
-	"name": "Diplocaulus_minimus",
+	"name": "Diplocaulus minimus",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/diplocaulus_minimus_icon.png",
 	"category": "lepidodendron:mobs",
@@ -7,17 +7,17 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_diplocaulus_minimus",
-			"title": "Diplocaulus_minimus",
+			"title": "Diplocaulus minimus",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Stegocephali$(br)>Nectridea$(br)>Diplocaulidae"
 		},
-        	{
-            "type": "entity",
-            "name": "D. minimus",
-            "entity": "lepidodendron:prehistoric_flora_diplocaulus_minimus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "D. minimus",
+			"entity": "lepidodendron:prehistoric_flora_diplocaulus_minimus",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_diplocaulus_minimus",
 			"type": "text",

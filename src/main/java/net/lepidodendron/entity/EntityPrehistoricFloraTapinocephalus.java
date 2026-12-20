@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraTapinocephalus extends EntityPrehistoricFlora
 		minWidth = 0.18F;
 		maxWidth = 0.85F;
 		maxHeight = 1.01F;
-		maxHealthAgeable = 21.0D;
+		maxHealthAgeable = 30.0D;
 	}
 
 	@Override

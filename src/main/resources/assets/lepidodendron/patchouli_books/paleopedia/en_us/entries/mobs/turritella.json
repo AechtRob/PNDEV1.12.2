@@ -11,14 +11,14 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Mollusca$(br)>Gastropoda$(br)>Cerithioidea$(br)>Turritellidae"
 		},
-        	{
-            "type": "entity",
-            "name": "T. sp",
-            "entity": "lepidodendron:prehistoric_flora_turritella",
-            "rotate": false,
-            "scale": 1.327869,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "Turritella sp.",
+			"entity": "lepidodendron:prehistoric_flora_turritella",
+			"rotate": false,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_turritella",
 			"type": "text",

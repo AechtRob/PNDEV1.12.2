@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraLimnoscelis extends EntityPrehistoricFloraSwi
 		minWidth = 0.1F;
 		maxWidth = 0.52F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 24.0D;
+		maxHealthAgeable = 20.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

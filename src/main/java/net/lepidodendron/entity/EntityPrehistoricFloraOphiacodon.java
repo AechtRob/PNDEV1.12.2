@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraOphiacodon extends EntityPrehistoricFloraLand
 		minWidth = 0.1F;
 		maxWidth = 0.62F;
 		maxHeight = 0.63F;
-		maxHealthAgeable = 16.0D;
+		maxHealthAgeable = 20.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

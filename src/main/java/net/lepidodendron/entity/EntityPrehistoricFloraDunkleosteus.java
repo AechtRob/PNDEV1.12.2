@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraDunkleosteus extends EntityPrehistoricFloraAg
 		minWidth = 0.2F;
 		maxWidth = 1.5F;
 		maxHeight = 0.95F;
-		maxHealthAgeable = 46.0D;
+		maxHealthAgeable = 65.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

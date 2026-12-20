@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraPlacerias extends EntityPrehistoricFloraLandB
 		minWidth = 0.12F;
 		maxWidth = 1.05F;
 		maxHeight = 1.0F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 40.0D;
 	}
 
 	@Override

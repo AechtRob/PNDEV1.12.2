@@ -33,9 +33,10 @@
 			"type": "text",
 			"text": "support for a soft tissue snout, giving this animal less of a forked head look and more of a flattened shark face. Further evidence of this animal's benthic lifestyle is the preservation of the specimens themselves, who were found preserved in dorsal view, in a similar fashion to Batoids and other inhabitants of the benthos known in the fossil record. The animal possessed rather small pelvic fins onto which attached disproportionally long Pterygodia,"
 		},
-		{   "advancement": "lepidodendron:pf_adv_book_cervifurca",
+		{
+			"advancement": "lepidodendron:pf_adv_book_cervifurca",
 			"type": "text",
-			"test": "which wouldn't have been of much use to swim."
+			"text": "which wouldn't have been of much use to swim."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_cervifurca",

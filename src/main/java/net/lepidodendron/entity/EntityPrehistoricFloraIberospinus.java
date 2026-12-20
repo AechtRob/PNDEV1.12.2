@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraIberospinus extends EntityPrehistoricFloraLan
 		minWidth = 0.20F;
 		maxWidth = 0.95F;
 		maxHeight = 2.4F;
-		maxHealthAgeable = 60.0D;
+		maxHealthAgeable = 75.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

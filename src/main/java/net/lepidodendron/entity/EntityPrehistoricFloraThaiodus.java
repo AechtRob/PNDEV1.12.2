@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraThaiodus extends EntityPrehistoricFloraAgeabl
 		minWidth = 0.1F;
 		maxWidth = 0.7F;
 		maxHeight = 0.35F;
-		maxHealthAgeable = 19.0D;
+		maxHealthAgeable = 16.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

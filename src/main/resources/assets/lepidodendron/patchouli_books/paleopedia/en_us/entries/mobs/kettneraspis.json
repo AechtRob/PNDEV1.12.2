@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Odontopleurida$(br)>Odontopleuridae$(br)>Odontopleurinae"
 		},
-        	{
-            "type": "entity",
-            "name": "K. sp",
-            "entity": "lepidodendron:prehistoric_flora_kettneraspis",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "Kettneraspis sp.",
+			"entity": "lepidodendron:prehistoric_flora_kettneraspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kettneraspis",
 			"type": "text",

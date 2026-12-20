@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraPagea extends EntityPrehistoricFloraEurypteri
 		minWidth = 0.1F;
 		maxWidth = 0.85F;
 		maxHeight = 0.7F;
-		maxHealthAgeable = 18D;
+		maxHealthAgeable = 16D;
 	}
 
 	@Override

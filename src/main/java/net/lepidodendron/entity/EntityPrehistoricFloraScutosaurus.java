@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraScutosaurus extends EntityPrehistoricFloraLan
 		minWidth = 0.18F;
 		maxWidth = 0.92F;
 		maxHeight = 1.1F;
-		maxHealthAgeable = 30.0D;
+		maxHealthAgeable = 40.0D;
 	}
 
 	@Override

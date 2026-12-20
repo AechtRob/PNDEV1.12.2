@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraSphenacodon extends EntityPrehistoricFloraLan
 		minWidth = 0.10F;
 		maxWidth = 0.56F;
 		maxHeight = 0.80F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 26.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

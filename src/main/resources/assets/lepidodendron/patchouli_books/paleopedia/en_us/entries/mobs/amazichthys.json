@@ -11,13 +11,13 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Selenosteidae"
 		},
-        	{
-            "type": "entity",
-            "name": "A. Trinajsticae",
-            "entity": "lepidodendron:prehistoric_flora_amazichthys",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "A. trinajsticae",
+			"entity": "lepidodendron:prehistoric_flora_amazichthys",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_amazichthys",
 			"type": "text",

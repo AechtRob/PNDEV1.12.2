@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraPholidosaurus extends EntityPrehistoricFloraS
 		minWidth = 0.08F;
 		maxWidth = 0.64F;
 		maxHeight = 0.48F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 16.0D;
 		EAT_ANIMATION = Animation.create(35);
 		STAND_ANIMATION = Animation.create(600);
 		if (FMLCommonHandler.instance().getSide().isClient()) {

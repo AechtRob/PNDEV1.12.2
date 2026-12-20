@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraBothriolepis extends EntityPrehistoricFloraSw
 		minWidth = 0.1F;
 		maxWidth = 0.6F;
 		maxHeight = 0.2F;
-		maxHealthAgeable = 12.0D;
+		maxHealthAgeable = 15.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

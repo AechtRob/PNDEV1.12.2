@@ -47,7 +47,7 @@ public class EntityPrehistoricFloraGyrodus extends EntityPrehistoricFloraAgeable
 		minWidth = 0.1F;
 		maxWidth = 0.9F;
 		maxHeight = 0.99F;
-		maxHealthAgeable = 18.0D;
+		maxHealthAgeable = 20.0D;
 	}
 
 	@Override

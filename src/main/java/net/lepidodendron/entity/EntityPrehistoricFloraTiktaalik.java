@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 		minWidth = 0.1F;
 		maxWidth = 0.65F;
 		maxHeight = 0.4F;
-		maxHealthAgeable = 22.0D;
+		maxHealthAgeable = 16.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

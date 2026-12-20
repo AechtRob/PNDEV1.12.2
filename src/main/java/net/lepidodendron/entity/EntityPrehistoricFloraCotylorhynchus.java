@@ -45,7 +45,7 @@ public class EntityPrehistoricFloraCotylorhynchus extends EntityPrehistoricFlora
 		minWidth = 0.2F;
 		maxWidth = 1.4F;
 		maxHeight = 1.4F;
-		maxHealthAgeable = 38.0D;
+		maxHealthAgeable = 52.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

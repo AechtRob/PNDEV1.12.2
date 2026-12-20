@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarniv
 		minWidth = 0.12F;
 		maxWidth = 0.85F;
 		maxHeight = 1.82F;
-		maxHealthAgeable = 60.0D;
+		maxHealthAgeable = 50.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

@@ -65,7 +65,7 @@ public class EntityPrehistoricFloraTambatitanis extends EntityPrehistoricFloraLa
 		minWidth = 0.1F;
 		maxWidth = 1.8F;
 		maxHeight = 2.7F;
-		maxHealthAgeable = 75.0D;
+		maxHealthAgeable = 90.0D;
 		setgetMaxTurnDistancePerTick(15.5F);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
