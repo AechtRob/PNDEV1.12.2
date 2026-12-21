@@ -14,8 +14,7 @@ import net.minecraft.client.renderer.RenderHelper;
 import net.minecraft.client.renderer.entity.RenderManager;
 import vazkii.patchouli.common.util.EntityUtil;
 
-/** A tilted preview using the same registry ID and @variant as the diet and spawn pages. */
-public class VariantPreview implements ICustomComponent {
+public class VariantPage implements ICustomComponent {
     @VariableHolder public String mob;
     @VariableHolder public String heading;
     @VariableHolder public String scale;
@@ -73,9 +72,7 @@ public class VariantPreview implements ICustomComponent {
         }
     }
 
-    // Keep renderer transforms and layer passes while the model supplies the static pose.
     void drawSpecimen(Entity specimen) {
-        // Match PageEntity sizing, but tilt around its centre to reveal wings and dorsal markings.
         float size = Math.max(1F, Math.max(specimen.width, specimen.height));
         RenderManager manager = Minecraft.getMinecraft().getRenderManager();
         float oldView = manager.playerViewY;

@@ -2,7 +2,7 @@
   "components": [
     {
       "type": "custom",
-      "class": "net.lepidodendron.util.patchouli.VariantPreview",
+      "class": "net.lepidodendron.util.patchouli.VariantPage",
       "x": 0,
       "y": 0,
       "mob": "#mob",

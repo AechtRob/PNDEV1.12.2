@@ -2,7 +2,7 @@
   "components": [
     {
       "type": "custom",
-      "class": "net.lepidodendron.util.patchouli.SexedEntityPreview",
+      "class": "net.lepidodendron.util.patchouli.GenderedEntityPage",
       "x": 0,
       "y": 0,
       "entity": "#entity",
