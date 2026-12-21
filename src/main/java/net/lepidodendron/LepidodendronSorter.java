@@ -5487,7 +5487,6 @@ public class LepidodendronSorter {
     public static final int reeds = 5446; // Reeds
     public static final int reeds_item = 5447; // Reeds
     public static final int reeds_water = 5448; // Reeds
-    public static final int reeds_seeds = 5449; // Reeds Seeds
     public static final int rehezamites = 5450; // Rehezamites
     public static final int rehezamites_centre = 5451; // Rehezamites
     public static final int rehezamites_top = 5452; // Rehezamites
@@ -5884,7 +5883,6 @@ public class LepidodendronSorter {
     public static final int seedy_grass = 5841; // Seedy Grass
     public static final int seedy_grass_item = 5842; // Seedy Grass
     public static final int seedy_grass_water = 5843; // Seedy Grass
-    public static final int seedy_grass_seeds = 5844; // Seedy Grass Seeds
     public static final int segisaurus_raw = 5845; // Raw Segisaurus
     public static final int eggs_segisaurus = 5846; // Segisaurus Eggs
     public static final int crinoid_seirocrinus = 5847; // Seirocrinus
