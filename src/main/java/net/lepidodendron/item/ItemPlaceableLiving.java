@@ -212,6 +212,12 @@ public class ItemPlaceableLiving extends ElementsLepidodendronMod.ModElement {
 					else if (stringDNA.equalsIgnoreCase("minecraft:spruce_sapling")) {
 						blockOut = Blocks.SAPLING.getStateFromMeta(1);
 					}
+					else if (stringDNA.equalsIgnoreCase("minecraft:small_grass")) {
+						blockOut = Blocks.TALLGRASS.getStateFromMeta(1);
+					}
+					else if (stringDNA.equalsIgnoreCase("minecraft:large_grass")) {
+						blockOut = Blocks.DOUBLE_PLANT.getStateFromMeta(2);
+					}
 					else if (stringDNA.equalsIgnoreCase("minecraft:small_fern")) {
 						blockOut = Blocks.TALLGRASS.getStateFromMeta(2);
 					}

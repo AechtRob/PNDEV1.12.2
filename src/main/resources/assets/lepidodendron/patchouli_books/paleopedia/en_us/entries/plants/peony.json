@@ -1,0 +1,43 @@
+{
+  "name": "Peony",
+  "read_by_default": true,
+  "icon": "minecraft:double_plant:5",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_peony",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_peony",
+      "title": "Peony",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Paleogene (late Oligocene) - present$(br2)$(l)Propagation:$() Apply bone meal to obtain another plant."
+    },
+    {
+      "type": "multiblock",
+      "name": "Paeonia sp.",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:double_plant[facing=north,half=lower,variant=paeonia]",
+          "A": "minecraft:double_plant[facing=north,half=upper,variant=paeonia]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_peony",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

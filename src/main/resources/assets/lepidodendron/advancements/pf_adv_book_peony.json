@@ -1,0 +1,23 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_peony"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:double_plant",
+      "data": 5
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_peony.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_peony.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

@@ -21,8 +21,9 @@ import net.minecraft.entity.monster.EntityIronGolem;
 import net.minecraft.entity.monster.EntitySnowman;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
+import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
-import net.minecraft.util.EnumHand;
+import net.minecraft.util.EnumActionResult;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundCategory;
 import net.minecraft.util.math.BlockPos;
@@ -459,96 +460,64 @@ public class LepidodendronBookSubscribers {
 			if (event.getEntityPlayer().isSneaking()) {
 				return;
 			}
-			IBlockState state = event.getWorld().getBlockState(event.getPos());
-			Block target = state.getBlock();
-
-			boolean interactionResult = processBlockInteraction(event.getWorld(), event.getPos(), state, target, event.getEntityPlayer(), event.getHand());
-			if (interactionResult) {
-				event.setCanceled(true);
-				return;
-			}
-
+			processBlockInteraction(event, event.getPos());
 		}
-
 	}
-	
-	public boolean processBlockInteraction(World world, BlockPos pos, IBlockState state, Block target, EntityPlayer player, EnumHand hand) {
-		//Nest info:
-		if (target == BlockNest.block) {
-			player.swingArm(hand);
-			deliverStatsNest(world, pos, player);
-			return true;
+
+	private void processBlockInteraction(PlayerInteractEvent event, BlockPos pos) {
+		World world = event.getWorld();
+		EntityPlayer player = event.getEntityPlayer();
+		IBlockState state = world.getBlockState(pos);
+		Block target = state.getBlock();
+
+		boolean grantsAdvancement = target instanceof IAdvancementGranter;
+		CustomTrigger override = null;
+		if (!grantsAdvancement && target != BlockNest.block) {
+			override = getVanillaPlantTrigger(target.getPickBlock(state, new RayTraceResult(player), world, pos, player));
 		}
-		//Blocks:
-		else if (target instanceof IAdvancementGranter) {
-			if (player instanceof EntityPlayerMP) {
+
+		// Minecraft swings automatically for successful block clicks, but not entity clicks.
+		boolean canSwipe = target == BlockNest.block || grantsAdvancement || override != null;
+		if (canSwipe && event instanceof PlayerInteractEvent.EntityInteract) {
+			// The submarine ray trace reached a block through an entity interaction.
+			player.swingArm(event.getHand());
+		}
+		event.setCancellationResult(canSwipe ? EnumActionResult.SUCCESS : EnumActionResult.FAIL);
+		event.setCanceled(true);
+
+		if (player instanceof EntityPlayerMP) {
+			if (grantsAdvancement) {
 				triggerAdvancement((IAdvancementGranter) target, (EntityPlayerMP) player);
+			} else if (override != null) {
+				override.trigger((EntityPlayerMP) player);
 			}
-			player.swingArm(hand);
-			return true;
 		}
-		//Vanilla plants get specific treatment as they have not got IAdvancementGranter:
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:acacia_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_ACACIA.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
+		if (target == BlockNest.block) {
+			deliverStatsNest(world, pos, player);
 		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:dark_oak_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_DARK_OAK.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:oak_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_OAK.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:spruce_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_SPRUCE.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:birch_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_BIRCH.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:jungle_sapling"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_JUNGLE.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		else if (OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:small_fern"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))
-				|| OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:large_fern"),
-				target.getPickBlock(state, new RayTraceResult(player), world, pos, player))) {
-			if ((player instanceof EntityPlayerMP)) {
-				ModTriggers.CLICK_FERN.trigger((EntityPlayerMP) player);
-			}
-			player.swingArm(hand);
-			return true;
-		}
-		return false;
 	}
-	
+
+	private static CustomTrigger getVanillaPlantTrigger(ItemStack picked) {
+		if (picked.isEmpty()) return null;
+		if (matchesPlant(picked, "acacia_sapling")) return ModTriggers.CLICK_ACACIA;
+		if (matchesPlant(picked, "dark_oak_sapling")) return ModTriggers.CLICK_DARK_OAK;
+		if (matchesPlant(picked, "oak_sapling")) return ModTriggers.CLICK_OAK;
+		if (matchesPlant(picked, "spruce_sapling")) return ModTriggers.CLICK_SPRUCE;
+		if (matchesPlant(picked, "birch_sapling")) return ModTriggers.CLICK_BIRCH;
+		if (matchesPlant(picked, "jungle_sapling")) return ModTriggers.CLICK_JUNGLE;
+		if (matchesPlant(picked, "rose")) return ModTriggers.CLICK_ROSE;
+		if (matchesPlant(picked, "peony")) return ModTriggers.CLICK_PEONY;
+		if (matchesPlant(picked, "lilac")) return ModTriggers.CLICK_LILAC;
+		if (matchesPlant(picked, "sunflower")) return ModTriggers.CLICK_SUNFLOWER;
+		if (matchesPlant(picked, "small_grass") || matchesPlant(picked, "large_grass")) return ModTriggers.CLICK_GRASS;
+		if (matchesPlant(picked, "small_fern") || matchesPlant(picked, "large_fern")) return ModTriggers.CLICK_FERN;
+		return null;
+	}
+
+	private static boolean matchesPlant(ItemStack picked, String name) {
+		return OreDictionary.containsMatch(false, OreDictionary.getOres("plantdnaPNminecraft:" + name), picked);
+	}
+
 	public void deliverStatsEntity(PlayerInteractEvent.EntityInteract event) {
 		deliverStatsEntity(event, event.getTarget());
 	}
@@ -832,13 +801,8 @@ public class LepidodendronBookSubscribers {
 								entityClicked = raytraceresult.entityHit;
 							}
 							else if (raytraceresult.typeOfHit == RayTraceResult.Type.BLOCK) {
-								IBlockState state = event.getWorld().getBlockState(raytraceresult.getBlockPos());
-								Block target = state.getBlock();
-								boolean interactionResult = processBlockInteraction(event.getWorld(), raytraceresult.getBlockPos(), state, target, event.getEntityPlayer(), event.getHand());
-								if (interactionResult) {
-									event.setCanceled(true);
-									return;
-								}
+								processBlockInteraction(event, raytraceresult.getBlockPos());
+								return;
 							}
 						}
 
@@ -866,6 +830,7 @@ public class LepidodendronBookSubscribers {
 			}
 			player.swingArm(event.getHand());
 			deliverStatsEntity(event, entityClicked);
+			event.setCancellationResult(EnumActionResult.SUCCESS);
 			event.setCanceled(true);
 		}
 	}

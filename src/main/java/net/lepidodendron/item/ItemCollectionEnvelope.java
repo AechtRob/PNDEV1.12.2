@@ -9,6 +9,8 @@ import net.lepidodendron.block.BlockLycopiaTop;
 import net.lepidodendron.block.base.*;
 import net.lepidodendron.creativetab.TabLepidodendronMisc;
 import net.minecraft.block.Block;
+import net.minecraft.block.BlockDoublePlant;
+import net.minecraft.block.BlockTallGrass;
 import net.minecraft.block.BlockVine;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelBakery;
@@ -330,33 +332,32 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 							}
 
 						}
-						//Vanilla ferns:
-						else if (facing == EnumFacing.UP && worldIn.isAirBlock(pos.up(offsetY))
-								&& Blocks.DOUBLE_PLANT.getStateFromMeta(3).getBlock().canPlaceBlockAt(worldIn, pos.up(offsetY))
-								&& itemstack.getTagCompound().getString("plant").equalsIgnoreCase("large_fern")) {
-							//We can plant this here!
-							SoundEvent soundevent = SoundEvents.BLOCK_GRASS_PLACE;
-							player.getEntityWorld().playSound(player, player.getPosition(), soundevent, SoundCategory.BLOCKS, 1.0F, 1.0F);
-							worldIn.setBlockState(pos.up(offsetY), Blocks.DOUBLE_PLANT.getStateFromMeta(3));
-							Blocks.DOUBLE_PLANT.getStateFromMeta(3).getBlock().onBlockPlacedBy(worldIn, pos.up(offsetY), Blocks.DOUBLE_PLANT.getStateFromMeta(3), player, itemstack);
-							ItemStack envelope = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
-							if (!player.isCreative() && willEmpty) {
-								itemstack.shrink(1);
-								ItemHandlerHelper.giveItemToPlayer(player, envelope);
+						// Vanilla ferns and grasses use an envelope ID for each height.
+						else if (facing == EnumFacing.UP) {
+							String plant = itemstack.getTagCompound().getString("plant");
+							BlockPos plantingPos = pos.up(offsetY);
+							if (!worldIn.isAirBlock(plantingPos)) return EnumActionResult.PASS;
+							if ("large_fern".equals(plant) || "large_grass".equals(plant)) {
+								if (!worldIn.isAirBlock(plantingPos.up()) || !Blocks.DOUBLE_PLANT.canPlaceBlockAt(worldIn, plantingPos)
+										|| !player.canPlayerEdit(plantingPos.up(), facing, itemstack)) {
+									return EnumActionResult.PASS;
+								}
+								BlockDoublePlant.EnumPlantType type = "large_grass".equals(plant)
+										? BlockDoublePlant.EnumPlantType.GRASS : BlockDoublePlant.EnumPlantType.FERN;
+								Blocks.DOUBLE_PLANT.placeAt(worldIn, plantingPos, type, 3);
+							} else if ("small_fern".equals(plant) || "small_grass".equals(plant)) {
+								if (!Blocks.TALLGRASS.canPlaceBlockAt(worldIn, plantingPos)) return EnumActionResult.PASS;
+								BlockTallGrass.EnumType type = "small_grass".equals(plant)
+										? BlockTallGrass.EnumType.GRASS : BlockTallGrass.EnumType.FERN;
+								worldIn.setBlockState(plantingPos, Blocks.TALLGRASS.getDefaultState().withProperty(BlockTallGrass.TYPE, type));
+							} else {
+								return EnumActionResult.PASS;
 							}
-							return EnumActionResult.SUCCESS;
-						}
-						else if (facing == EnumFacing.UP && worldIn.isAirBlock(pos.up(offsetY))
-								&& Blocks.TALLGRASS.getStateFromMeta(2).getBlock().canPlaceBlockAt(worldIn, pos.up(offsetY))
-								&& itemstack.getTagCompound().getString("plant").equalsIgnoreCase("small_fern")) {
-							//We can plant this here!
-							SoundEvent soundevent = SoundEvents.BLOCK_WATERLILY_PLACE;
-							player.getEntityWorld().playSound(player, player.getPosition(), soundevent, SoundCategory.BLOCKS, 1.0F, 1.0F);
-							worldIn.setBlockState(pos.up(offsetY), Blocks.TALLGRASS.getStateFromMeta(2));
-							ItemStack envelope = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
+							SoundEvent sound = "small_fern".equals(plant) ? SoundEvents.BLOCK_WATERLILY_PLACE : SoundEvents.BLOCK_GRASS_PLACE;
+							worldIn.playSound(player, player.getPosition(), sound, SoundCategory.BLOCKS, 1.0F, 1.0F);
 							if (!player.isCreative() && willEmpty) {
 								itemstack.shrink(1);
-								ItemHandlerHelper.giveItemToPlayer(player, envelope);
+								ItemHandlerHelper.giveItemToPlayer(player, new ItemStack(ItemCollectionEnvelope.block));
 							}
 							return EnumActionResult.SUCCESS;
 						}
@@ -444,16 +445,22 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 					collected = true;
 				}
 
-				//Vanilla ferns:
-				else if (blockTarget == Blocks.DOUBLE_PLANT.getStateFromMeta(3).getBlock() && LepidodendronConfig.doPropagationVanilla) {
-					nbtBlock = "large_fern";
-					nbtOffsetY = 1;
-					collected = true;
+				// Resolve the lower half's variant even when the upper half was clicked.
+				else if (blockTarget == Blocks.DOUBLE_PLANT && LepidodendronConfig.doPropagationVanilla) {
+					BlockDoublePlant.EnumPlantType type = iblockstate.getActualState(worldIn, target).getValue(BlockDoublePlant.VARIANT);
+					if (type == BlockDoublePlant.EnumPlantType.GRASS || type == BlockDoublePlant.EnumPlantType.FERN) {
+						nbtBlock = type == BlockDoublePlant.EnumPlantType.GRASS ? "large_grass" : "large_fern";
+						nbtOffsetY = 1;
+						collected = true;
+					}
 				}
-				else if (blockTarget == Blocks.TALLGRASS.getStateFromMeta(2).getBlock() && LepidodendronConfig.doPropagationVanilla) {
-					nbtBlock = "small_fern";
-					nbtOffsetY = 1;
-					collected = true;
+				else if (blockTarget == Blocks.TALLGRASS && LepidodendronConfig.doPropagationVanilla) {
+					BlockTallGrass.EnumType type = iblockstate.getValue(BlockTallGrass.TYPE);
+					if (type == BlockTallGrass.EnumType.GRASS || type == BlockTallGrass.EnumType.FERN) {
+						nbtBlock = type == BlockTallGrass.EnumType.GRASS ? "small_grass" : "small_fern";
+						nbtOffsetY = 1;
+						collected = true;
+					}
 				}
 				//Vanilla vines:
 				else if (blockTarget == Blocks.VINE && LepidodendronConfig.doPropagationVanilla) {

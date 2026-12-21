@@ -101,22 +101,8 @@ public class PlantSpawns {
                 break;
         }
 
-        ObjectArrayList<PPEntry> plantListInterim = new ObjectArrayList<PPEntry>();
-        if (plantList.length >= 1) {
-            for (String entry : plantList) {
-                String plantName = getPlantName(entry);
-                if (plantName != null) {
-                    String nameSimple = plantName;
-                    if (plantName.indexOf(")") >= 0) {
-                        nameSimple = plantName.substring(plantName.indexOf(")"));
-                    }
-                    if (!alreadyInList(plantListInterim, new PPEntry(nameSimple, plantName, getIconPath(entry)))) {
-                        plantListInterim.add(new PPEntry(nameSimple, plantName, getIconPath(entry)));
-                    }
-
-                }
-            }
-
+        ObjectArrayList<PPEntry> plantListInterim = getPlantEntries(plantList);
+        if (!plantListInterim.isEmpty()) {
             Collections.sort(plantListInterim, new Comparator<PPEntry>() {
                 @Override
                 public int compare(PPEntry s1, PPEntry s2) {
@@ -154,6 +140,23 @@ public class PlantSpawns {
             return plantsEmpty;
         }
         return "";
+    }
+
+    // The dimension index and its completion totals must use the same entries.
+    // nameOverrides maps both heights of each vanilla fern or grass to one book link.
+    public static ObjectArrayList<PPEntry> getPlantEntries(String[] fossils) {
+        ObjectArrayList<PPEntry> entries = new ObjectArrayList<>();
+        for (String fossil : fossils) {
+            String link = getPlantName(fossil);
+            if (link == null) continue;
+            int end = link.indexOf(')');
+            String sortKey = end < 0 ? link : link.substring(end);
+            PPEntry entry = new PPEntry(sortKey, link, getIconPath(fossil));
+            if (!alreadyInList(entries, entry)) {
+                entries.add(entry);
+            }
+        }
+        return entries;
     }
 
     public static class PPEntry {
@@ -198,6 +201,9 @@ public class PlantSpawns {
         }
         if (plantStr.contains("isopogon")) {
             return "isopogon";
+        }
+        if (plantStr.equalsIgnoreCase("small_grass") || plantStr.equalsIgnoreCase("large_grass")) {
+            return "grass";
         }
         if (plantStr.equalsIgnoreCase("large_fern")
                 || plantStr.equalsIgnoreCase("small_fern")) {
@@ -304,6 +310,9 @@ public class PlantSpawns {
    }
 
     public static String getHyperlink(String plantStr) {
+        if (plantStr.equalsIgnoreCase("grass") || plantStr.equalsIgnoreCase("fern")) {
+            return "small_" + plantStr;
+        }
         if (plantStr.equalsIgnoreCase("seaweed")) {
             return "algae_green";
         }

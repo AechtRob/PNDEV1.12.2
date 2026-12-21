@@ -34,6 +34,29 @@
       }
     },
     {
+      "type": "multiblock",
+      "name": "Large Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:double_plant[facing=north,half=lower,variant=double_fern]",
+          "A": "minecraft:double_plant[facing=north,half=upper,variant=sunflower]"
+        }
+      }
+    },
+    {
       "advancement": "lepidodendron:pf_adv_book_fern",
       "type": "text",
       "text": ""

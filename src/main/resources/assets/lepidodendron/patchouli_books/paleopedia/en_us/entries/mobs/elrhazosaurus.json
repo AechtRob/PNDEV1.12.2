@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_elrhazosaurus",
 			"title": "Elrhazosaurus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early Cretaceous.$(br2)>Chordata$(br)>Reptilia$(br)>Ornithischia$(br)>Ornithopoda$(br)>Dryosauridae"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Ornithischia$(br)>Ornithopoda$(br)>Dryosauridae"
 		},
         	{
             "type": "entity",

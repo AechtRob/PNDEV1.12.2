@@ -205,21 +205,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = new ObjectArrayList<PlantSpawns.PPEntry>();
-        if (lifeList.length >= 1) {
-            for (String entry : lifeList) {
-                String plantName = PlantSpawns.getPlantName(entry);
-                if (plantName != null) {
-                    String nameSimple = plantName;
-                    if (plantName.indexOf(")") >= 0) {
-                        nameSimple = plantName.substring(plantName.indexOf(")"));
-                    }
-                    if (!PlantSpawns.alreadyInList(plantListInterim, new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)))) {
-                        plantListInterim.add(new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)));
-                    }
-                }
-            }
-        }
+        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
 
         plantCounter = plantCounter + plantListInterim.size();
         for (PlantSpawns.PPEntry entry : plantListInterim) {
@@ -524,21 +510,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = new ObjectArrayList<PlantSpawns.PPEntry>();
-        if (lifeList.length >= 1) {
-            for (String entry : lifeList) {
-                String plantName = PlantSpawns.getPlantName(entry);
-                if (plantName != null) {
-                    String nameSimple = plantName;
-                    if (plantName.indexOf(")") >= 0) {
-                        nameSimple = plantName.substring(plantName.indexOf(")"));
-                    }
-                    if (!PlantSpawns.alreadyInList(plantListInterim, new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)))) {
-                        plantListInterim.add(new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)));
-                    }
-                }
-            }
-        }
+        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
 
         for (PlantSpawns.PPEntry entry : plantListInterim) {
             String advStr = entry.getIconPath();
@@ -808,21 +780,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = new ObjectArrayList<PlantSpawns.PPEntry>();
-        if (lifeList.length >= 1) {
-            for (String entry : lifeList) {
-                String plantName = PlantSpawns.getPlantName(entry);
-                if (plantName != null) {
-                    String nameSimple = plantName;
-                    if (plantName.indexOf(")") >= 0) {
-                        nameSimple = plantName.substring(plantName.indexOf(")"));
-                    }
-                    if (!PlantSpawns.alreadyInList(plantListInterim, new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)))) {
-                        plantListInterim.add(new PlantSpawns.PPEntry(nameSimple, plantName, PlantSpawns.getIconPath(entry)));
-                    }
-                }
-            }
-        }
+        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
 
         plantCounter = plantCounter + plantListInterim.size();
 

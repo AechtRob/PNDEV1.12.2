@@ -1,0 +1,65 @@
+{
+  "name": "Grass",
+  "read_by_default": true,
+  "icon": "minecraft:tallgrass:1",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_grass",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_grass",
+      "title": "Grass",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene (Miocene) - present$(br2)$(l)Propagation:$() Collect with a Spore and Seed Collection Envelope when vanilla propagation is enabled."
+    },
+    {
+      "type": "multiblock",
+      "name": "Grass",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:tallgrass[type=tall_grass]"
+        }
+      }
+    },
+    {
+      "type": "multiblock",
+      "name": "Tall Grass",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:double_plant[facing=north,half=lower,variant=double_grass]",
+          "A": "minecraft:double_plant[facing=north,half=upper,variant=double_grass]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_grass",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

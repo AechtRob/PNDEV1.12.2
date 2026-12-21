@@ -437,6 +437,11 @@ public class ModTriggers
     public static final CustomTrigger CLICK_PAGIOPHYLLUM = new CustomTrigger("pf_book_pagiophyllum");
     public static final CustomTrigger CLICK_HIRMERIELLA = new CustomTrigger("pf_book_hirmeriella");
     public static final CustomTrigger CLICK_JUNGLE = new CustomTrigger("pf_book_jungle");
+    public static final CustomTrigger CLICK_ROSE = new CustomTrigger("pf_book_rose");
+    public static final CustomTrigger CLICK_PEONY = new CustomTrigger("pf_book_peony");
+    public static final CustomTrigger CLICK_LILAC = new CustomTrigger("pf_book_lilac");
+    public static final CustomTrigger CLICK_SUNFLOWER = new CustomTrigger("pf_book_sunflower");
+    public static final CustomTrigger CLICK_GRASS = new CustomTrigger("pf_book_grass");
     public static final CustomTrigger CLICK_FERN = new CustomTrigger("pf_book_fern");
     public static final CustomTrigger CLICK_KOMLOPTERIS = new CustomTrigger("pf_book_komlopteris");
     public static final CustomTrigger CLICK_THINNFELDIA = new CustomTrigger("pf_book_thinnfeldia");
@@ -2933,6 +2938,11 @@ public class ModTriggers
             CLICK_POTAMOGETON,
             CLICK_IRANIA,
             CLICK_JUNGLE,
+            CLICK_ROSE,
+            CLICK_PEONY,
+            CLICK_LILAC,
+            CLICK_SUNFLOWER,
+            CLICK_GRASS,
             CLICK_FERN,
             CLICK_KOMLOPTERIS,
             CLICK_THINNFELDIA,

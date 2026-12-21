@@ -1380,6 +1380,8 @@ public class AcidBathOutputPlants {
                 "minecraft:jungle_sapling",
                 "minecraft:birch_sapling",
                 "minecraft:spruce_sapling",
+                "minecraft:rose",
+                "minecraft:peony",
                 "minecraft:small_fern",
                 "minecraft:large_fern"
         };
@@ -1571,6 +1573,12 @@ public class AcidBathOutputPlants {
                 "minecraft:jungle_sapling",
                 "minecraft:birch_sapling",
                 "minecraft:spruce_sapling",
+                "minecraft:rose",
+                "minecraft:peony",
+                "minecraft:lilac",
+                "minecraft:sunflower",
+                "minecraft:small_grass",
+                "minecraft:large_grass",
                 "minecraft:small_fern",
                 "minecraft:large_fern"
         };
@@ -1765,6 +1773,12 @@ public class AcidBathOutputPlants {
                 "minecraft:jungle_sapling",
                 "minecraft:birch_sapling",
                 "minecraft:spruce_sapling",
+                "minecraft:rose",
+                "minecraft:peony",
+                "minecraft:lilac",
+                "minecraft:sunflower",
+                "minecraft:small_grass",
+                "minecraft:large_grass",
                 "minecraft:small_fern",
                 "minecraft:large_fern"
         };

@@ -304,6 +304,8 @@ public class OreDictRegistries extends ElementsLepidodendronMod.ModElement {
 
 		//Vanilla ferns - for the fern organic ground block recipe:
 		OreDictionary.registerOre("plantFern", new ItemStack(Blocks.TALLGRASS, 1, 2));
+		OreDictionary.registerOre("plantdnaPNminecraft:small_grass", new ItemStack(Blocks.TALLGRASS, 1, 1));
+		OreDictionary.registerOre("plantdnaPNminecraft:large_grass", new ItemStack(Blocks.DOUBLE_PLANT, 1, 2));
 		OreDictionary.registerOre("plantdnaPNminecraft:small_fern", new ItemStack(Blocks.TALLGRASS, 1, 2));
 		OreDictionary.registerOre("plantFern", new ItemStack(Blocks.DOUBLE_PLANT, 1, 3));
 		OreDictionary.registerOre("plantdnaPNminecraft:large_fern", new ItemStack(Blocks.DOUBLE_PLANT, 1, 3));
