@@ -2,7 +2,7 @@
   "name": "Cave Spider",
   "read_by_default": true,
   "icon": "minecraft:fermented_spider_eye",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_cave_spider",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Cave Spider",
       "entity": "minecraft:cave_spider",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 0.7,
+      "offset": -0.21
     }
   ]
 }

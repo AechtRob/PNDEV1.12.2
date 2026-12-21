@@ -2,7 +2,7 @@
   "name": "Bat",
   "read_by_default": true,
   "icon": "minecraft:leather",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_wild",
   "turnin": "lepidodendron:pf_adv_book_bat",
   "pages": [
     {
@@ -12,9 +12,11 @@
     {
       "type": "entity",
       "name": "Bat",
-      "entity": "minecraft:bat",
+      "entity": "minecraft:bat{BatFlags:0b}",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": 0,
+      "scale": 1.27,
+      "offset": 0.05
     }
   ]
 }

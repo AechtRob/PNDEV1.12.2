@@ -2,7 +2,7 @@
   "name": "Chicken",
   "read_by_default": true,
   "icon": "minecraft:feather",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_domestic",
   "turnin": "lepidodendron:pf_adv_book_chicken",
   "pages": [
     {

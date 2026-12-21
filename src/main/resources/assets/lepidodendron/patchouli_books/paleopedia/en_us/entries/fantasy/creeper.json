@@ -1,8 +1,8 @@
 {
   "name": "Creeper",
   "read_by_default": true,
-  "icon": "minecraft:gunpowder",
-  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:skull:4",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_creeper",
   "pages": [
     {

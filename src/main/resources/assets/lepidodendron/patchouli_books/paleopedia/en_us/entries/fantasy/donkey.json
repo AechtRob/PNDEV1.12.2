@@ -2,7 +2,7 @@
   "name": "Donkey",
   "read_by_default": true,
   "icon": "minecraft:chest",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_domestic",
   "turnin": "lepidodendron:pf_adv_book_donkey",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Donkey",
       "entity": "minecraft:donkey",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 0.81,
+      "offset": 0.19
     }
   ]
 }

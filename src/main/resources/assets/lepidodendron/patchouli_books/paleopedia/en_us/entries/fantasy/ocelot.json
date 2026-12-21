@@ -2,7 +2,7 @@
   "name": "Ocelot",
   "read_by_default": true,
   "icon": "minecraft:fish",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_wild",
   "turnin": "lepidodendron:pf_adv_book_ocelot",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Ocelot",
       "entity": "minecraft:ocelot",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -26,
+      "scale": 0.83,
+      "offset": -0.12
     }
   ]
 }

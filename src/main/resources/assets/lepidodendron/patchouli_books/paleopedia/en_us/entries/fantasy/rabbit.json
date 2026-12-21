@@ -2,7 +2,7 @@
   "name": "Rabbit",
   "read_by_default": true,
   "icon": "minecraft:rabbit_foot",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_wild",
   "turnin": "lepidodendron:pf_adv_book_rabbit",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Rabbit",
       "entity": "minecraft:rabbit",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 1.38,
+      "offset": -0.18
     }
   ]
 }

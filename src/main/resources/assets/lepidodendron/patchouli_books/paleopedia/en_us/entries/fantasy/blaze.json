@@ -2,7 +2,7 @@
   "name": "Blaze",
   "read_by_default": true,
   "icon": "minecraft:blaze_rod",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_blaze",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Blaze",
       "entity": "minecraft:blaze",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 1.12,
+      "offset": 0.11
     }
   ]
 }

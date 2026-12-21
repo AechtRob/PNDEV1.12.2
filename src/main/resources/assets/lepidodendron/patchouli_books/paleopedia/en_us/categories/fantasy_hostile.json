@@ -1,0 +1,7 @@
+{
+  "name": "Hostile Mobs",
+  "description": "Monsters and other creatures that attack on sight or when provoked.",
+  "icon": "minecraft:skull:4",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 5
+}

@@ -2,7 +2,7 @@
   "name": "Evoker",
   "read_by_default": true,
   "icon": "minecraft:totem_of_undying",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_evocation_illager",
   "pages": [
     {

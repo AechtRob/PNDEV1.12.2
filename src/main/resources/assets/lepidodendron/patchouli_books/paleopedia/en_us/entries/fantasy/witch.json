@@ -2,7 +2,7 @@
   "name": "Witch",
   "read_by_default": true,
   "icon": "minecraft:brewing_stand",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_witch",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Witch",
       "entity": "minecraft:witch",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 0.76,
+      "offset": 0.32
     }
   ]
 }

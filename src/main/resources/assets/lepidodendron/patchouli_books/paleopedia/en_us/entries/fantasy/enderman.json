@@ -2,7 +2,7 @@
   "name": "Enderman",
   "read_by_default": true,
   "icon": "minecraft:ender_pearl",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_enderman",
   "pages": [
     {

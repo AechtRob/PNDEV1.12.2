@@ -1,0 +1,7 @@
+{
+  "name": "Domestic Animals",
+  "description": "Animals kept on farms or raised as mounts.",
+  "icon": "minecraft:wheat",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 2
+}

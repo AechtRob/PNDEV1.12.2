@@ -1,8 +1,8 @@
 {
   "name": "Wither Skeleton",
   "read_by_default": true,
-  "icon": "minecraft:coal",
-  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:skull:1",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_wither_skeleton",
   "pages": [
     {

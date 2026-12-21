@@ -2,7 +2,7 @@
   "name": "Spider",
   "read_by_default": true,
   "icon": "minecraft:spider_eye",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_spider",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Spider",
       "entity": "minecraft:spider",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 0.68,
+      "offset": -0.28
     }
   ]
 }

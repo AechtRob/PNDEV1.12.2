@@ -2,7 +2,7 @@
   "name": "Vindicator",
   "read_by_default": true,
   "icon": "minecraft:iron_axe",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_vindication_illager",
   "pages": [
     {

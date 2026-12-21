@@ -1,8 +1,8 @@
 {
   "name": "Zombie",
   "read_by_default": true,
-  "icon": "minecraft:rotten_flesh",
-  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:skull:2",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_zombie",
   "pages": [
     {

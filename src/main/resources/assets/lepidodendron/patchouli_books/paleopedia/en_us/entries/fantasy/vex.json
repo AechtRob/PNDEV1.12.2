@@ -2,7 +2,7 @@
   "name": "Vex",
   "read_by_default": true,
   "icon": "minecraft:iron_sword",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_vex",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Vex",
       "entity": "minecraft:vex",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -12,
+      "scale": 1.05,
+      "offset": -0.05
     }
   ]
 }

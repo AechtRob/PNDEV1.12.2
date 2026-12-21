@@ -2,7 +2,7 @@
   "name": "Parrot",
   "read_by_default": true,
   "icon": "minecraft:wheat_seeds",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_wild",
   "turnin": "lepidodendron:pf_adv_book_parrot",
   "pages": [
     {
@@ -14,7 +14,9 @@
       "name": "Parrot",
       "entity": "minecraft:parrot",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 1.12,
+      "offset": -0.04
     }
   ]
 }

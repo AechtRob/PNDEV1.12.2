@@ -2,7 +2,7 @@
   "name": "Shulker",
   "read_by_default": true,
   "icon": "minecraft:shulker_shell",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy_hostile",
   "turnin": "lepidodendron:pf_adv_book_shulker",
   "pages": [
     {
@@ -14,7 +14,8 @@
       "name": "Shulker",
       "entity": "minecraft:shulker",
       "rotate": false,
-      "default_rotation": -30
+      "default_rotation": -30,
+      "scale": 0.76
     }
   ]
 }
