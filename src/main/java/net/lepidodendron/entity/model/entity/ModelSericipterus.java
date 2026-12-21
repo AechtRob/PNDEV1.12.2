@@ -547,8 +547,7 @@ public class ModelSericipterus extends ModelBasePalaeopedia {
         this.setRotateAngle(righthand, 0.0F,0.0F, -1.5F);
         this.root.offsetY = -0.2F;
         this.root.offsetZ = 0.03F;
-        this.root.render(0.01F);
-        resetToDefaultPose();
+        renderTaxidermyFlight(0.01F);
     }
 
     public void renderStaticSuspended(float f) {
@@ -581,8 +580,7 @@ public class ModelSericipterus extends ModelBasePalaeopedia {
         this.setRotateAngle(righthand, 0.0F,0.0F, -1.5F);
         this.root.offsetY = -0.0F;
         this.root.offsetZ = 0.03F;
-        this.root.render(0.01F);
-        resetToDefaultPose();
+        renderTaxidermyFlight(0.01F);
     }
 
     @Override
@@ -3222,5 +3220,25 @@ public class ModelSericipterus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(0);
         animator.resetKeyframe(0);
 
+    }
+
+    private void renderTaxidermyFlight(float scale) {
+        this.wingmembranemiddle2.setScale(1.0F, 1.0F, 1.0F);
+        this.wingmembraneend2.setScale(1.0F, 1.0F, 1.0F);
+        this.wingmembraneend4.setScale(1.0F, 1.0F, 1.0F);
+        this.wingmembraneend3.setScale(1.0F, 1.0F, 1.0F);
+        this.wingmembranemiddle3.setScale(1.0F, 1.0F, 1.0F);
+        this.wingmembraneend5.setScale(1.0F, 1.0F, 1.0F);
+        try {
+            this.root.render(scale);
+        } finally {
+            this.wingmembranemiddle2.setScale(1.0F, 0.0F, 1.0F);
+            this.wingmembraneend2.setScale(1.0F, 0.0F, 1.0F);
+            this.wingmembraneend4.setScale(0.0F, 1.0F, 0.0F);
+            this.wingmembraneend3.setScale(0.0F, 1.0F, 0.0F);
+            this.wingmembranemiddle3.setScale(1.0F, 0.0F, 1.0F);
+            this.wingmembraneend5.setScale(1.0F, 0.0F, 1.0F);
+            resetToDefaultPose();
+        }
     }
 }

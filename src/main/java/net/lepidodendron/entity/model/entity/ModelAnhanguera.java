@@ -824,8 +824,7 @@ public class ModelAnhanguera extends ModelBasePalaeopedia {
         throat.setRotationPoint(0.0F, 0.95F, -1.4F);
         this.main.offsetY = -0.45F;
         this.main.offsetZ = 0.015F;
-        this.main.render(0.01F);
-        resetToDefaultPose();
+        renderTaxidermyFlight(0.01F);
     }
 
     public void renderStaticWall(float f) {
@@ -999,8 +998,7 @@ public class ModelAnhanguera extends ModelBasePalaeopedia {
         throat.setRotationPoint(0.0F, 0.95F, -1.4F);
         this.main.offsetY = 0.175F;
         this.main.offsetZ = 0.015F;
-        this.main.render(0.015F);
-        resetToDefaultPose();
+        renderTaxidermyFlight(0.015F);
     }
 
     public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {
@@ -3037,5 +3035,21 @@ public class ModelAnhanguera extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(0);
         animator.resetKeyframe(0);
 
+    }
+
+    private void renderTaxidermyFlight(float scale) {
+        this.leftwing5membrane.setScale(1.0F, 1.0F, 1.0F);
+        this.leftwing6membrane.setScale(1.0F, 1.0F, 1.0F);
+        this.rightwing5membrane.setScale(1.0F, 1.0F, 1.0F);
+        this.rightwing6membrane.setScale(1.0F, 1.0F, 1.0F);
+        try {
+            this.main.render(scale);
+        } finally {
+            this.leftwing5membrane.setScale(1.0F, 1.0F, 0.0F);
+            this.leftwing6membrane.setScale(1.0F, 1.0F, 0.0F);
+            this.rightwing5membrane.setScale(1.0F, 1.0F, 0.0F);
+            this.rightwing6membrane.setScale(1.0F, 1.0F, 0.0F);
+            resetToDefaultPose();
+        }
     }
 }
