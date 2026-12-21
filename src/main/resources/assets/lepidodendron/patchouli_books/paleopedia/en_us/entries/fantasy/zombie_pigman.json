@@ -1,0 +1,20 @@
+{
+  "name": "Zombie Pigman",
+  "read_by_default": true,
+  "icon": "minecraft:golden_sword",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_zombie_pigman",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Zombie Pigman",
+      "entity": "minecraft:zombie_pigman",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Stray",
+  "read_by_default": true,
+  "icon": "minecraft:arrow",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_stray",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Stray",
+      "entity": "minecraft:stray",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

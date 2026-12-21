@@ -1,0 +1,20 @@
+{
+  "name": "Ocelot",
+  "read_by_default": true,
+  "icon": "minecraft:fish",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_ocelot",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Ocelot",
+      "entity": "minecraft:ocelot",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

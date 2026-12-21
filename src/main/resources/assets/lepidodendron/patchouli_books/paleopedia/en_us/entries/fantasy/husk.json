@@ -1,0 +1,20 @@
+{
+  "name": "Husk",
+  "read_by_default": true,
+  "icon": "minecraft:sand",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_husk",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Husk",
+      "entity": "minecraft:husk",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

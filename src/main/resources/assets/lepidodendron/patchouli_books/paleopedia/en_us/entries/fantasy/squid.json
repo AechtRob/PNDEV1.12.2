@@ -1,0 +1,20 @@
+{
+  "name": "Squid",
+  "read_by_default": true,
+  "icon": "minecraft:dye",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_squid",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Squid",
+      "entity": "minecraft:squid",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

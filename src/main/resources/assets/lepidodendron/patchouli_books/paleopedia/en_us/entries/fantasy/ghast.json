@@ -1,0 +1,20 @@
+{
+  "name": "Ghast",
+  "read_by_default": true,
+  "icon": "minecraft:ghast_tear",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_ghast",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Ghast",
+      "entity": "minecraft:ghast",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

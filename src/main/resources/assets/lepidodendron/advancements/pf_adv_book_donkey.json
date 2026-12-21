@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_donkey"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:chest"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_donkey.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_donkey.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

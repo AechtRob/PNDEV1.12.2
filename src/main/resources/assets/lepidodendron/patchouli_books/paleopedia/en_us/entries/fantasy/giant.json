@@ -1,0 +1,20 @@
+{
+  "name": "Giant",
+  "read_by_default": true,
+  "icon": "minecraft:iron_shovel",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_giant",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Giant",
+      "entity": "minecraft:giant",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

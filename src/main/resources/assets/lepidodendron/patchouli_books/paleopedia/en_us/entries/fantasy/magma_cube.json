@@ -1,0 +1,20 @@
+{
+  "name": "Magma Cube",
+  "read_by_default": true,
+  "icon": "minecraft:magma_cream",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_magma_cube",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Magma Cube",
+      "entity": "minecraft:magma_cube",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

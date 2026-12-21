@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_guardian"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_guardian.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_guardian.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

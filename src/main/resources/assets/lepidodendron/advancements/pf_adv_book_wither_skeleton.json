@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_wither_skeleton"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:coal"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_wither_skeleton.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_wither_skeleton.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

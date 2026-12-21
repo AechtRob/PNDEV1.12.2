@@ -1,0 +1,20 @@
+{
+  "name": "Guardian",
+  "read_by_default": true,
+  "icon": "minecraft:prismarine_shard",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_guardian",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Guardian",
+      "entity": "minecraft:guardian",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Zombie",
+  "read_by_default": true,
+  "icon": "minecraft:rotten_flesh",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_zombie",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Zombie",
+      "entity": "minecraft:zombie",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Horse",
+  "read_by_default": true,
+  "icon": "minecraft:saddle",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_horse",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Horse",
+      "entity": "minecraft:horse",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Zombie Horse",
+  "read_by_default": true,
+  "icon": "minecraft:iron_horse_armor",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_zombie_horse",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Zombie Horse",
+      "entity": "minecraft:zombie_horse",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

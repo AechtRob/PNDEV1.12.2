@@ -1,0 +1,20 @@
+{
+  "name": "Creeper",
+  "read_by_default": true,
+  "icon": "minecraft:gunpowder",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_creeper",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Creeper",
+      "entity": "minecraft:creeper",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

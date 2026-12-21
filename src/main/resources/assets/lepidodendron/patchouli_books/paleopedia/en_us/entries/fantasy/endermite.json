@@ -1,0 +1,20 @@
+{
+  "name": "Endermite",
+  "read_by_default": true,
+  "icon": "minecraft:ender_eye",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_endermite",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Endermite",
+      "entity": "minecraft:endermite",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

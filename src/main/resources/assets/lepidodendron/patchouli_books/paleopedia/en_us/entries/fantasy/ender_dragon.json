@@ -1,0 +1,20 @@
+{
+  "name": "Ender Dragon",
+  "read_by_default": true,
+  "icon": "minecraft:dragon_egg",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_ender_dragon",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Ender Dragon",
+      "entity": "minecraft:ender_dragon",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

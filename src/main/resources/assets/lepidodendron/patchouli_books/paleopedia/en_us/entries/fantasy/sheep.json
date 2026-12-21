@@ -1,0 +1,20 @@
+{
+  "name": "Sheep",
+  "read_by_default": true,
+  "icon": "minecraft:wool",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_sheep",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Sheep",
+      "entity": "minecraft:sheep",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

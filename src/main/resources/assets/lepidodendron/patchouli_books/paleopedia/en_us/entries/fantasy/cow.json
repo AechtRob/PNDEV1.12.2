@@ -1,0 +1,20 @@
+{
+  "name": "Cow",
+  "read_by_default": true,
+  "icon": "minecraft:milk_bucket",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_cow",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Cow",
+      "entity": "minecraft:cow",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

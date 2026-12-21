@@ -1,0 +1,20 @@
+{
+  "name": "Mule",
+  "read_by_default": true,
+  "icon": "minecraft:lead",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_mule",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Mule",
+      "entity": "minecraft:mule",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

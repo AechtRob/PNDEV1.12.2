@@ -1,0 +1,20 @@
+{
+  "name": "Slime",
+  "read_by_default": true,
+  "icon": "minecraft:slime_ball",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_slime",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Slime",
+      "entity": "minecraft:slime",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

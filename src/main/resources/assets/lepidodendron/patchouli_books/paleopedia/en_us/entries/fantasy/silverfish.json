@@ -1,0 +1,20 @@
+{
+  "name": "Silverfish",
+  "read_by_default": true,
+  "icon": "minecraft:stonebrick",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_silverfish",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Silverfish",
+      "entity": "minecraft:silverfish",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

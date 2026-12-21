@@ -1,0 +1,20 @@
+{
+  "name": "Elder Guardian",
+  "read_by_default": true,
+  "icon": "minecraft:sponge",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_elder_guardian",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Elder Guardian",
+      "entity": "minecraft:elder_guardian",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

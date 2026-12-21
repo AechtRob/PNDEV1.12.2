@@ -1,0 +1,20 @@
+{
+  "name": "Enderman",
+  "read_by_default": true,
+  "icon": "minecraft:ender_pearl",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_enderman",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Enderman",
+      "entity": "minecraft:enderman",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

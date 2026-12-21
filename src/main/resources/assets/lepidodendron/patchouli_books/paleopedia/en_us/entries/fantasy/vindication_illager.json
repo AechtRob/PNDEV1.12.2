@@ -1,0 +1,20 @@
+{
+  "name": "Vindicator",
+  "read_by_default": true,
+  "icon": "minecraft:iron_axe",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_vindication_illager",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Vindicator",
+      "entity": "minecraft:vindication_illager",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

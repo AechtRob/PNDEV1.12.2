@@ -1,0 +1,20 @@
+{
+  "name": "Evoker",
+  "read_by_default": true,
+  "icon": "minecraft:totem_of_undying",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_evocation_illager",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Evoker",
+      "entity": "minecraft:evocation_illager",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

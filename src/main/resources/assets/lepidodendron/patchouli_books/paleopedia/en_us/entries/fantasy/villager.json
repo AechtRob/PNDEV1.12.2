@@ -1,0 +1,20 @@
+{
+  "name": "Villager",
+  "read_by_default": true,
+  "icon": "minecraft:emerald",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_villager",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Villager",
+      "entity": "minecraft:villager",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

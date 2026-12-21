@@ -1,0 +1,20 @@
+{
+  "name": "Wolf",
+  "read_by_default": true,
+  "icon": "minecraft:bone",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_wolf",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Wolf",
+      "entity": "minecraft:wolf",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}

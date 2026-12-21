@@ -1,0 +1,20 @@
+{
+  "name": "Mooshroom",
+  "read_by_default": true,
+  "icon": "minecraft:mushroom_stew",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_mooshroom",
+  "pages": [
+    {
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Mooshroom",
+      "entity": "minecraft:mooshroom",
+      "rotate": false,
+      "default_rotation": -30
+    }
+  ]
+}
