@@ -15,9 +15,7 @@ import net.lepidodendron.entity.ai.SlitheringWanderBottom;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraSlitheringWaterBase;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.ITrappableWater;
-import net.lepidodendron.item.entities.ItemUnknownEgg;
 import net.minecraft.entity.SharedMonsterAttributes;
-import net.minecraft.item.ItemStack;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
@@ -64,11 +62,6 @@ public class EntityPrehistoricFloraKimberella extends EntityPrehistoricFloraSlit
 	public static String getPeriod() {return "Neoproterozoic (Ediacaran)";}
 
 	//public static String getHabitat() {return "Aquatic";}
-
-	@Override
-	public ItemStack getPropagule() {
-		return new ItemStack(ItemUnknownEgg.block, (int) (1));
-	}
 
 	@Override
 	public boolean dropsEggs() {

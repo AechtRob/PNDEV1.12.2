@@ -2,6 +2,6 @@
   "parent": "item/generated",
   "textures": {
     "layer0": "lepidodendron:items/fossil_clean_background",
-    "layer1": "minecraft:blocks/double_plant_grass_top"
+    "layer1": "lepidodendron:items/petrified_large_grass"
   }
 }

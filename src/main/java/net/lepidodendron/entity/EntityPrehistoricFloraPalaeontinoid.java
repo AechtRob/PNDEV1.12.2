@@ -8,7 +8,6 @@ import net.lepidodendron.block.BlockGlassJar;
 import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraInsectFlyingBase;
 import net.lepidodendron.entity.util.ITrappableWater;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.entity.SharedMonsterAttributes;
@@ -78,7 +77,7 @@ public class EntityPrehistoricFloraPalaeontinoid extends EntityPrehistoricFloraI
 
 	@Override
 	public ItemStack getDroppedEggItemStack() {
-		ItemStack stack = new ItemStack(ItemUnknownEggLand.block, (int) (1));
+		ItemStack stack = super.getDroppedEggItemStack();
 		NBTTagCompound variantNBT = new NBTTagCompound();
 		variantNBT.setString("creature", "lepidodendron:prehistoric_flora_palaeontinid");
 		stack.setTagCompound(variantNBT);

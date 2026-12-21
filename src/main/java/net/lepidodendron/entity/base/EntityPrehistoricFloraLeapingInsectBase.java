@@ -6,10 +6,8 @@ import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.entity.util.PathNavigateGliding;
 import net.lepidodendron.entity.util.PathNavigateGroundNoWater;
 import net.lepidodendron.entity.util.PathNavigateSwimmerTopLayer;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.IEntityLivingData;
-import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
@@ -56,11 +54,6 @@ public abstract class EntityPrehistoricFloraLeapingInsectBase extends EntityPreh
 			this.jump();
 		}
 		return super.attackEntityFrom(ds, i);
-	}
-
-	@Override
-	public ItemStack getPropagule() {
-		return new ItemStack(ItemUnknownEggLand.block);
 	}
 
 	public boolean getIsJumping() {

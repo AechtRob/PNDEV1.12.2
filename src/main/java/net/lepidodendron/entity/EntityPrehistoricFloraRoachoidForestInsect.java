@@ -9,7 +9,6 @@ import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.render.entity.RenderRoachoidForest;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableAir;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.client.model.ModelBase;
@@ -54,7 +53,7 @@ public class EntityPrehistoricFloraRoachoidForestInsect extends EntityPrehistori
 
 	@Override
 	public ItemStack getDroppedEggItemStack() {
-		ItemStack stack = new ItemStack(ItemUnknownEggLand.block, (int) (1));
+		ItemStack stack = super.getDroppedEggItemStack();
 		NBTTagCompound variantNBT = new NBTTagCompound();
 		variantNBT.setString("creature", "lepidodendron:prehistoric_flora_roachoid_forest");
 		stack.setTagCompound(variantNBT);

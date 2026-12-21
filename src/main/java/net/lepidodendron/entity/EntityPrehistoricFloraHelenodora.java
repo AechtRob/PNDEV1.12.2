@@ -16,7 +16,6 @@ import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.ILayableMoss;
 import net.lepidodendron.entity.util.ITrappableAir;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
@@ -173,11 +172,6 @@ public class EntityPrehistoricFloraHelenodora extends EntityPrehistoricFloraLand
 	@Override
 	public SoundEvent getDeathSound() {
 		return (SoundEvent) SoundEvent.REGISTRY.getObject(new ResourceLocation("entity.generic.death"));
-	}
-
-	@Override
-	public ItemStack getPropagule() {
-		return new ItemStack(ItemUnknownEggLand.block, (int) (1));
 	}
 
 	@Override

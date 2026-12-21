@@ -10,7 +10,6 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraInsectFlyingBase;
 import net.lepidodendron.entity.render.entity.RenderLacewing;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableAir;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.item.entities.spawneggs.*;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -657,7 +656,7 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 
 	@Override
 	public ItemStack getDroppedEggItemStack() {
-		ItemStack stack = new ItemStack(ItemUnknownEggLand.block, (int) (1));
+		ItemStack stack = super.getDroppedEggItemStack();
 		NBTTagCompound variantNBT = new NBTTagCompound();
 		variantNBT.setString("PNType", this.getPNType().getName());
 		variantNBT.setString("creature", "lepidodendron:prehistoric_fora_lacewing");

@@ -12,7 +12,6 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraCrawlingFlyingInsectB
 import net.lepidodendron.entity.render.entity.RenderArchoblattina;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableAir;
-import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.EggLayingConditions;
 import net.lepidodendron.util.ModTriggers;
@@ -85,7 +84,7 @@ public class EntityPrehistoricFloraArchoblattinaInsect extends EntityPrehistoric
 
 	@Override
 	public ItemStack getDroppedEggItemStack() {
-		ItemStack stack = new ItemStack(ItemUnknownEggLand.block, (int) (1));
+		ItemStack stack = super.getDroppedEggItemStack();
 		NBTTagCompound variantNBT = new NBTTagCompound();
 		variantNBT.setString("creature", "lepidodendron:prehistoric_flora_archoblattina_nymph");
 		stack.setTagCompound(variantNBT);

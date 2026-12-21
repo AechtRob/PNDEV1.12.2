@@ -7,6 +7,7 @@ import net.lepidodendron.block.BlockNest;
 import net.lepidodendron.entity.EntityPrehistoricFloraDiictodon;
 import net.lepidodendron.entity.util.PathNavigateGroundNoWater;
 import net.lepidodendron.entity.util.PathNavigateSwimmerTopLayer;
+import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.util.Functions;
 import net.lepidodendron.util.MaterialLatex;
 import net.lepidodendron.util.MaterialResin;
@@ -1153,6 +1154,11 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                 this.EntityBase.setMoveForward(0.0F);
             }
         }
+    }
+
+    @Override
+    public ItemStack getPropagule() {
+        return new ItemStack(ItemUnknownEggLand.block);
     }
 
     @Override
