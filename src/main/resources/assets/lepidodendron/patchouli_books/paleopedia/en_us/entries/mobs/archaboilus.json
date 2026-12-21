@@ -12,12 +12,20 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Orthoptera$(br)>Tettigoniidae"
 		},
 		{
-			"type": "entity",
+			"type": "lepidodendron:sexed_entity",
 			"name": "A. musicus",
-			"entity": "lepidodendron:prehistoric_flora_archaboilus",
-			"rotate": false,
-			"scale": 1.421053,
-			"default_rotation": 0
+			"entity": "lepidodendron:prehistoric_flora_archaboilus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.421053",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "A. musicus",
+			"entity": "lepidodendron:prehistoric_flora_archaboilus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.421053",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_archaboilus",

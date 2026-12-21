@@ -31,7 +31,7 @@ public class RenderCanadia extends RenderLivingBaseWithBook<EntityPrehistoricFlo
                 float scale = this.prepareScale(entity, partialTicks);
                 //Main model
                 this.bindTexture(TEXTURE);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 //Layer1:
                 this.bindTexture(LayerCanadiaFrills.TEXTURE);
                 GlStateManager.pushMatrix();
@@ -39,7 +39,7 @@ public class RenderCanadia extends RenderLivingBaseWithBook<EntityPrehistoricFlo
                 GlStateManager.enableNormalize();
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 GlStateManager.disableNormalize();
                 GlStateManager.popMatrix();

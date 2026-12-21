@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeodictyoptera$(br)>Lithomantidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/lithomantis.png"],
-			"title": "L. varius",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. varius",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@lithomantis",
+			"scale": "1.5809",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-18.48",
+			"shiftY": "15.83"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@lithomantis",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_lithomantis",

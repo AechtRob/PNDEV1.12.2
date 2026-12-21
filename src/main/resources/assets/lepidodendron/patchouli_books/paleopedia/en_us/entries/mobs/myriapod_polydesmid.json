@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Present$(br2)>Arthropoda$(br)>Myriapoda$(br)>Diplopoda$(br)>Chilognatha$(br)>Helminthomorpha$(br)>Merocheta$(br)>$(o)Polydesmida"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/polydesmid.png"],
-			"title": "Polydesmida",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "Polydesmida",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@polydesmid",
+			"scale": "3.9581",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.98",
+			"shiftY": "0.99"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_polydesmid",

@@ -50,7 +50,18 @@ public class ModelTadpole extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelTadpole::new)) {
+            return;
+        }
         this.body.render(f5);
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        this.body.offsetY = -0.1F;
+        // Set variant-specific book rotations here, before drawing the model.
+        this.body.render(f);
     }
 
     @Override

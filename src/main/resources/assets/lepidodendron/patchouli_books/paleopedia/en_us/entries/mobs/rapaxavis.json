@@ -11,14 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Theropoda$(br)>Avialae$(br)>Enantionithes$(br)>Longipterygidae"
 		},
-        	{
-            "type": "entity",
-            "name": "R. pani",
-            "entity": "lepidodendron:prehistoric_flora_rapaxavis",
-            "rotate": false,
-            "scale": 1.557692,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "R. pani",
+			"entity": "lepidodendron:prehistoric_flora_rapaxavis{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.557692",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "R. pani",
+			"entity": "lepidodendron:prehistoric_flora_rapaxavis{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.557692",
+			"offset": "0"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_rapaxavis",
 			"type": "text",

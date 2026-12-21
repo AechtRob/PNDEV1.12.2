@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Permian - Triassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Gondolellidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/clarkina.png"],
-			"title": "Clarkina sp.",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "Clarkina sp.",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clarkina",
+			"scale": "2.4694",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.4",
+			"shiftY": "23.75"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_clarkina",

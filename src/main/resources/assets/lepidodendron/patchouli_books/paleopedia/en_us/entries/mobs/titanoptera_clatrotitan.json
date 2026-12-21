@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Titanoptera$(br)>Mesotitanidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/clatrotitan.png"],
-			"title": "C. andersoni",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. andersoni",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan",
+			"scale": "3.1029",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "4.98",
+			"shiftY": "11.21"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera_nymph@clatrotitan",
+			"scale": "1.4683",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "10.45",
+			"shiftY": "12.45"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_titanoptera_clatrotitan",

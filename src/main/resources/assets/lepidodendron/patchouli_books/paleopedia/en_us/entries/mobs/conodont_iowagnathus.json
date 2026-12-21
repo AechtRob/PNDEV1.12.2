@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Iowagnathidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/iowagnathus.png"],
-			"title": "I. grandis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "I. grandis",
+			"mob": "lepidodendron:prehistoric_flora_conodont@iowagnathus",
+			"scale": "0.9499",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-32.72",
+			"shiftY": "25.09"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_iowagnathus",

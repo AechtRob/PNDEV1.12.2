@@ -109,6 +109,9 @@ public class ModelClydagnathus extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelClydagnathus::new)) {
+            return;
+        }
         this.head.render(f5);
     }
 
@@ -136,6 +139,13 @@ public class ModelClydagnathus extends ModelBasePalaeopedia {
         this.head.offsetX = 0.03F;
         this.head.render(0.01F);
         this.resetToDefaultPose();
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        // Set variant-specific book rotations here, before drawing the model.
+        this.head.render(f);
     }
 
     @Override

@@ -19,6 +19,16 @@
 			"default_rotation": 0
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_italophlebia_nymph",
+			"scale": "4.8106",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-3.94",
+			"shiftY": "40.98"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_italophlebia",
 			"type": "text",
 			"text": "Italophlebia was a dragonfly that lived during the Upper Triassic. Its fossils have been found in Italy (hence its name), as well as Germany, in lake and lagoon deposits."

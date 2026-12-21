@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Myriapoda$(br)>Chilopoda$(br)>Scutigeromorpha$(br)>Latzeliidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/latzelia.png"],
-			"title": "L. primordialis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. primordialis",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@latzelia",
+			"scale": "3.5173",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-0.09",
+			"shiftY": "6.73"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_latzelia",

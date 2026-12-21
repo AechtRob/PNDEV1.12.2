@@ -19,6 +19,16 @@
 			"default_rotation": 0
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_protozygoptera_nymph",
+			"scale": "4.8106",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-3.94",
+			"shiftY": "40.98"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_protozygoptera",
 			"type": "text",
 			"text": "Protozygoptera is a suborder of the Odonatoptera order. They are medium sized prehistoric winged insects which looked like dragonflies and were related to them. They were predatory insects but would have had to compete with the larger griffinflies of their time."

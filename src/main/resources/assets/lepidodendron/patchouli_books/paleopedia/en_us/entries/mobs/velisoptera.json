@@ -11,13 +11,23 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Diaphanopterodea$(br)>Velisopteridae"
 		},
-        	{
+		{
             "type": "entity",
             "name": "V. taschi",
             "entity": "lepidodendron:prehistoric_flora_velisoptera",
             "rotate": false,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@velisoptera",
+			"scale": "8.2612",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.22",
+			"shiftY": "-69.47"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_velisoptera",
 			"type": "text",

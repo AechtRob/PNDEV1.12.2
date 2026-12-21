@@ -11,13 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian $(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Cladoselachiformes$(br)>Cladoselachidae"
 		},
-        	{
-            "type": "entity",
-            "name": "M. mohamezanei",
-            "entity": "lepidodendron:prehistoric_flora_maghriboselache",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. mohamezanei",
+			"entity": "lepidodendron:prehistoric_flora_maghriboselache{PNType:\"male\",AgeTicks:96000}",
+			"label": "Male",
+			"scale": "1",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. mohamezanei",
+			"entity": "lepidodendron:prehistoric_flora_maghriboselache{PNType:\"female\",AgeTicks:96000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "0"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_maghriboselache",
 			"type": "text",

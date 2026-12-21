@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_austroprosboloides_icon.png"
-			],
-			"title": "A. vandijki",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. vandijki",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@austroprosboloides",
+			"scale": "8.1491",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "11.94",
+			"shiftY": "5.12"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_austroprosboloides",

@@ -12,11 +12,20 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Symmoriiformes$(br)>Stethacanthidae"
 		},
 		{
-			"type": "entity",
+			"type": "lepidodendron:sexed_entity",
 			"name": "S. altonensis",
-			"entity": "lepidodendron:prehistoric_flora_stethacanthus",
-			"rotate": false,
-			"default_rotation": 0
+			"entity": "lepidodendron:prehistoric_flora_stethacanthus{PNType:\"male\",AgeTicks:96000}",
+			"label": "Male",
+			"scale": "1",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. altonensis",
+			"entity": "lepidodendron:prehistoric_flora_stethacanthus{PNType:\"female\",AgeTicks:96000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.2"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_stethacanthus",

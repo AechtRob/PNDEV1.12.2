@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeodictyoptera$(br)>Spilapteridae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/sinodunbaria.png"],
-			"title": "S. jarmilae",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "S. jarmilae",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@sinodunbaria",
+			"scale": "3.6918",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-5.77",
+			"shiftY": "14.77"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@sinodunbaria",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_sinodunbaria",

@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Pterygota$(br)>Plethodidae"
 		},
-        	{
+		{
             "type": "entity",
             "name": "Stonefly sp.",
             "entity": "lepidodendron:prehistoric_flora_stonefly",
@@ -19,6 +19,16 @@
             "scale": 1.23741,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@stonefly",
+			"scale": "2.1",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-4.88",
+			"shiftY": "10.97"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_stonefly",
 			"type": "text",

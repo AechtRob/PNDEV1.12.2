@@ -21,6 +21,16 @@
 			"default_rotation": 0
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_meganeurites_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_meganeurites",
 			"type": "text",
 			"text": "Meganeurites is a griffinfly from the Carboniferous of France. The head of Meganeura has not been found, and previous reconstructions had to speculate based off the poorly preserved head of Erasipteroides. There was a fossil of Meganeulura that supposedly preserved the head but it was likely forged. However, this would change when a paper published in 2018 about Meganeurites gave the first look into the head morphology of griffinflies."

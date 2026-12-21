@@ -11,13 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauria$(br)>Pseudosuchia$(br)>Aetosauria"
 		},
-        	{
-            "type": "entity",
-            "name": "A. scagliai",
-            "entity": "lepidodendron:prehistoric_flora_aetosauroides",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "A. scagliai",
+			"entity": "lepidodendron:prehistoric_flora_aetosauroides{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "0.97778",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "A. scagliai",
+			"entity": "lepidodendron:prehistoric_flora_aetosauroides{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.23684"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_aetosauroides",
 			"type": "text",

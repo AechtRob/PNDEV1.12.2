@@ -11,13 +11,26 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Avialae$(br)>Confuciusornithidae"
 		},
-        	{
-            "type": "entity",
-            "name": "C. sanctus",
-            "entity": "lepidodendron:prehistoric_flora_confuciusornis",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. sanctus",
+			"mob": "lepidodendron:prehistoric_flora_confuciusornis@male",
+			"scale": "1.6595",
+			"yaw": "-65",
+			"pitch": "-12",
+			"shiftX": "-24.26",
+			"shiftY": "14.11"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. sanctus",
+			"mob": "lepidodendron:prehistoric_flora_confuciusornis@female",
+			"scale": "2.2805",
+			"yaw": "-65",
+			"pitch": "-12",
+			"shiftX": "-5.02",
+			"shiftY": "16.41"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_confuciusornis",
 			"type": "text",

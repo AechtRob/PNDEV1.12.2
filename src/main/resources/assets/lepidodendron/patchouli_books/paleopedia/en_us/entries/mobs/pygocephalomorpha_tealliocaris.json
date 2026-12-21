@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Arthropoda$(br)>Malacostraca$(br)>Pygocephalomorpha$(br)>Tealliocarididae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/tealliocaris.png"],
-			"title": "T. woodwardi",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "T. woodwardi",
+			"mob": "lepidodendron:prehistoric_flora_pygocephalomorpha@tealliocaris",
+			"scale": "6.6778",
+			"yaw": "-72",
+			"pitch": "-16",
+			"shiftX": "-1.84",
+			"shiftY": "8.87"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_pygocephalomorpha_tealliocaris",

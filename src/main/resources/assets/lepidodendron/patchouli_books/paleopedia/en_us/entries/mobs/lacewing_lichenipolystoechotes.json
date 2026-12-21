@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Ithonidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/lichenipolystoechotes.png"],
-			"title": "L. ramimaculatus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. ramimaculatus",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@lichenipolystoechotes",
+			"scale": "3.1489",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.21",
+			"shiftY": "11.48"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_lichenipolystoechotes",

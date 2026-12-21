@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/meioneurites.png"],
-			"title": "M. schlosseri",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. schlosseri",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@meioneurites",
+			"scale": "2.2231",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.04",
+			"shiftY": "11.12"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_meioneurites",

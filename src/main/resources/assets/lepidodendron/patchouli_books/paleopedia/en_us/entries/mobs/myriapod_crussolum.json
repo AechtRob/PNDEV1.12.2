@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Myriapoda$(br)>Chilopoda$(br)>Scutigeromorpha"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/crussolum.png"],
-			"title": "C. crusserratum",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. crusserratum",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@crussolum",
+			"scale": "5.2903",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "1.32",
+			"shiftY": "4.65"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_crussolum",

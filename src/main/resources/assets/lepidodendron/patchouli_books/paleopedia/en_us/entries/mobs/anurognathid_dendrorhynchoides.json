@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Anurognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/dendrorhynchoides.png"],
-			"title": "D. curvidentatus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "D. curvidentatus",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@dendrorhynchoides",
+			"scale": "3.2865",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "4.27",
+			"shiftY": "1.05"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_dendrorhynchoides",

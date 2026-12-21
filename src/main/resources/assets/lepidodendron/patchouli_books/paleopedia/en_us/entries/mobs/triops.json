@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Present$(br2)>Crustacea$(br)>Branchiopoda$(br)>Calmanostraca$(br)>Notostraca"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/triops.png"],
-			"title": "Tadpole Shrimp",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "Tadpole Shrimp",
+			"mob": "lepidodendron:prehistoric_flora_notostracan@triops1",
+			"scale": "2.421",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-14.09",
+			"shiftY": "13.6"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_triops",

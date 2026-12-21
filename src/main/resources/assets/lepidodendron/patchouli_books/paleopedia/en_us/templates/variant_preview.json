@@ -1,0 +1,17 @@
+{
+  "components": [
+    {
+      "type": "custom",
+      "class": "net.lepidodendron.util.patchouli.VariantPreview",
+      "x": 0,
+      "y": 0,
+      "mob": "#mob",
+      "heading": "#heading",
+      "scale": "#scale",
+      "yaw": "#yaw",
+      "pitch": "#pitch",
+      "shiftX": "#shiftX",
+      "shiftY": "#shiftY"
+    }
+  ]
+}

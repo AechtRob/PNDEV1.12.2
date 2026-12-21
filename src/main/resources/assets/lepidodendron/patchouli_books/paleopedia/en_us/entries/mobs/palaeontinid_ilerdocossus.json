@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_ilerdocossus_icon.png"
-			],
-			"title": "I. ningchengensis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "I. ningchengensis",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@ilerdocossus",
+			"scale": "3.3498",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "6.84",
+			"shiftY": "6.93"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_ilerdocossus",

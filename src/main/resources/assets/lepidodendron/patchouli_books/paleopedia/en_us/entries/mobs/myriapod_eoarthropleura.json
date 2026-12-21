@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Diplopoda$(br)>Eoarthropleurida$(br)>Eoarthropleuridae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/eoarthropleura.png"],
-			"title": "E. devonica",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "E. devonica",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@eoarthropleura",
+			"scale": "3.4584",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-6.91",
+			"shiftY": "9.15"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_eoarthropleura",

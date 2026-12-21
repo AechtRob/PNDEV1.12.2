@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Myriapoda$(br)>Archipolypoda$(br)$(o)>incertae sedis"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/pneumodesmus.png"],
-			"title": "P. newmani",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. newmani",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@pneumodesmus",
+			"scale": "4.514",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-10.41",
+			"shiftY": "11.79"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_pneumodesmus",

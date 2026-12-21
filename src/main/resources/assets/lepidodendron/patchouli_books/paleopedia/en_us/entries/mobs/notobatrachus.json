@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Amphibia$(br)>Salientia"
 		},
-        	{
+		{
             "type": "entity",
             "name": "N. degiustoi",
             "entity": "lepidodendron:prehistoric_flora_notobatrachus",
@@ -19,6 +19,16 @@
             "scale": 1.327869,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Tadpole",
+			"mob": "lepidodendron:prehistoric_flora_tadpole@notobatrachus",
+			"scale": "3.4369",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.6",
+			"shiftY": "20.56"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_notobatrachus",
 			"type": "text",

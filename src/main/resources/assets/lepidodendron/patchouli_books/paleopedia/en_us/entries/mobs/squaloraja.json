@@ -12,11 +12,20 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Chimaeriformes$(br)>Squalorajidae"
 		},
 		{
-			"type": "entity",
+			"type": "lepidodendron:sexed_entity",
 			"name": "S. polyspondyla",
-			"entity": "lepidodendron:prehistoric_flora_squaloraja",
-			"rotate": false,
-			"default_rotation": 0
+			"entity": "lepidodendron:prehistoric_flora_squaloraja{PNType:\"male\",AgeTicks:92000}",
+			"label": "Male",
+			"scale": "0.98324",
+			"offset": "-0.01563"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. polyspondyla",
+			"entity": "lepidodendron:prehistoric_flora_squaloraja{PNType:\"female\",AgeTicks:92000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.1375"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_squaloraja",

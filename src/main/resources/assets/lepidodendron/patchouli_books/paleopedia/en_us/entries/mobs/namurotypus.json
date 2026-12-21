@@ -11,13 +11,23 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Meganisoptera$(br)>Meganeuridae"
 		},
-        	{
+		{
             "type": "entity",
             "name": "N. sippeli",
             "entity": "lepidodendron:prehistoric_flora_namurotypus",
             "rotate": false,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_namurotypus_nymph",
+			"scale": "3.78",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.73",
+			"shiftY": "16.62"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_namurotypus",
 			"type": "text",

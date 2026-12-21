@@ -103,10 +103,21 @@ public class ModelPalaeodictyopteraNymph extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelPalaeodictyopteraNymph::new)) {
+            return;
+        }
         //setRotationAngles(f, f1, f2, f3, f4, f5, entity);
 
         this.body.render(f5);
 
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        this.body.offsetY = 1.0F;
+        // Set variant-specific book rotations here, before drawing the model.
+        this.body.render(f);
     }
 
     @Override

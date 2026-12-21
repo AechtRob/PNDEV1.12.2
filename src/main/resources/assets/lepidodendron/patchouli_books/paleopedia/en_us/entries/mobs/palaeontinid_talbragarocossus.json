@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_talbragarocossus_icon.png"
-			],
-			"title": "T. jurassicus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "T. jurassicus",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@talbragarocossus",
+			"scale": "4.3649",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "7.5",
+			"shiftY": "5.91"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_talbragarocossus",

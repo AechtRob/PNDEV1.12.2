@@ -43,6 +43,8 @@ import net.minecraft.util.text.translation.I18n;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.EnumDifficulty;
 import net.minecraft.world.World;
+import net.minecraft.world.WorldServer;
+import java.util.function.Consumer;
 import net.minecraft.world.chunk.storage.AnvilChunkLoader;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
@@ -833,6 +835,39 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         //Used for complex navigation only
         this.moveHelper = this.getMoveHelper();
         this.navigator = this.getNavigator();
+    }
+
+    // Metamorphosis also applies to adults registered without a vanilla spawn egg.
+    protected void matureInto(Class<? extends Entity> adultClass, @Nullable Consumer<EntityLiving> setVariant) {
+        if (!(world instanceof WorldServer) || !isEntityAlive() || getAgeScale() < 0.99) {
+            return;
+        }
+        Entity created = EntityList.createEntityByIDFromName(EntityList.getKey(adultClass), world);
+        if (!(created instanceof EntityLiving)) {
+            return;
+        }
+        EntityLiving adult = (EntityLiving) created;
+        BlockPos pos = getPosition();
+        adult.setLocationAndAngles(posX, posY, posZ, rotationYaw, 0F);
+        adult.onInitialSpawn(world.getDifficultyForLocation(pos), null);
+        // Initial spawning can randomise the adult's variant. Restore the juvenile's before syncing.
+        if (setVariant != null) {
+            setVariant.accept(adult);
+        }
+        if (hasCustomName()) {
+            adult.setCustomNameTag(getCustomNameTag());
+        }
+        if (isNoDespawnRequired()) {
+            adult.enablePersistence();
+        }
+        if (!world.spawnEntity(adult)) {
+            return;
+        }
+        setDead();
+        world.playSound(null, pos.up(), SoundEvents.BLOCK_SLIME_BREAK, SoundCategory.BLOCKS,
+                0.5F, 2.6F + (rand.nextFloat() - rand.nextFloat()) * 0.8F);
+        ((WorldServer) world).spawnParticle(EnumParticleTypes.EXPLOSION_NORMAL,
+                posX, posY, posZ, 8, 0.3, 0.3, 0.3, 0.1);
     }
 
     public static void summon(World worldIn, String mobToSpawn, String nbtStr, double xpos, double ypos, double zpos) {

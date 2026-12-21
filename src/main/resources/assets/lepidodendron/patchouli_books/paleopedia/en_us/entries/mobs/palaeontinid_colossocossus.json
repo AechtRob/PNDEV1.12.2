@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_colossocossus_icon.png"
-			],
-			"title": "C. loveridgei",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. loveridgei",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@colossocossus",
+			"scale": "2.491",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "8.17",
+			"shiftY": "3.46"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_colossocossus",

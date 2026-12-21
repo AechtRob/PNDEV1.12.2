@@ -111,6 +111,9 @@ public class ModelPalaeontinid extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelPalaeontinid::new)) {
+            return;
+        }
         GlStateManager.pushMatrix();
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
@@ -132,6 +135,18 @@ public class ModelPalaeontinid extends ModelBasePalaeopedia {
         this.body.offsetY = -0.3F;
         this.body.render(0.01f);
         resetToDefaultPose();
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        // Set variant-specific book rotations here, before drawing the model.
+        GlStateManager.pushMatrix();
+        GlStateManager.enableBlend();
+        GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+        this.body.render(f);
+        GlStateManager.disableBlend();
+        GlStateManager.popMatrix();
     }
 
     @Override

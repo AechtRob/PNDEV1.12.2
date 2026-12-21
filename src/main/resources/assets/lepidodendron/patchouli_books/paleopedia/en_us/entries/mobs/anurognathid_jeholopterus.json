@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Anurognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/jeholopterus.png"],
-			"title": "J. ningchengensis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "J. ningchengensis",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@jeholopterus",
+			"scale": "1.384",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-8.29",
+			"shiftY": "5.89"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_jeholopterus",

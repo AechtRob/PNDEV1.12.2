@@ -60,7 +60,7 @@ public class RenderSynophalos extends RenderLivingBaseWithBook<EntityPrehistoric
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 //End of renders
                 if (flag)

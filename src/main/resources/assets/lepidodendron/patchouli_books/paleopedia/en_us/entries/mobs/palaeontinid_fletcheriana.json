@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_fletcheriana_icon.png"
-			],
-			"title": "F. triassica",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "F. triassica",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@fletcheriana",
+			"scale": "2.7796",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "4.88",
+			"shiftY": "8.16"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",

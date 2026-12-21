@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Myriapoda$(br)>Chilopoda"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/velocipede.png"],
-			"title": "V. betimari",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "V. betimari",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@velocipede",
+			"scale": "4.1755",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.83",
+			"shiftY": "6.01"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_velocipede",

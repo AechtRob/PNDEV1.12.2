@@ -55,7 +55,7 @@ public class RenderCtenorhabdotus extends RenderLivingBaseWithBook<EntityPrehist
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 //Layer1:
                 this.bindTexture(LayerCtenorhabdotusEmissive.TEXTURE);
@@ -79,7 +79,7 @@ public class RenderCtenorhabdotus extends RenderLivingBaseWithBook<EntityPrehist
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
                 Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
                 this.bookModel.setModelAttributes(this.bookModel);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
                 i = entity.getBrightnessForRender();
                 j = i % 65536;

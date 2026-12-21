@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Grammolingiidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/grammolingia.png"],
-			"title": "G. boi",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "G. boi",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@grammolingia",
+			"scale": "3.2419",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "1.08",
+			"shiftY": "12.67"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_grammolingia",

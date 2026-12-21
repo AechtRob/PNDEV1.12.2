@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Argentinoptera$(br)>Argentinalidae"
 		},
-        	{
+		{
             "type": "entity",
             "name": "A. cristinae",
             "entity": "lepidodendron:prehistoric_flora_argentinala",
@@ -19,6 +19,16 @@
             "scale": 1.264706,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@argentinala",
+			"scale": "6.621",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.13",
+			"shiftY": "-69.6"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_argentinala",
 			"type": "text",

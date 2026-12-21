@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Batrachognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/sinomacrops.png"],
-			"title": "S. bondei",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "S. bondei",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@sinomacrops",
+			"scale": "2.5151",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-6.79",
+			"shiftY": "2.26"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_sinomacrops",

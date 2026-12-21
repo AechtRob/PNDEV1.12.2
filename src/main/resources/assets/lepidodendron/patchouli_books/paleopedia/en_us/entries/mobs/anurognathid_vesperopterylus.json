@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Anurognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/vesperopterylus.png"],
-			"title": "V. lamadongensis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "V. lamadongensis",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@vesperopterylus",
+			"scale": "0.9892",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.51",
+			"shiftY": "8.2"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_vesperopterylus",

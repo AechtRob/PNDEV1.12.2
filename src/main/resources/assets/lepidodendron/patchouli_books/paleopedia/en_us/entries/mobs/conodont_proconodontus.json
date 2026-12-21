@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Chordata$(br)>Conodonta$(br)>Proconodontida$(br)>Proconodontidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/proconodontus.png"],
-			"title": "P. serratus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. serratus",
+			"mob": "lepidodendron:prehistoric_flora_conodont@proconodontus",
+			"scale": "4.9144",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-19.86",
+			"shiftY": "18.67"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_proconodontus",

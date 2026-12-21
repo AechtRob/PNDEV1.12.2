@@ -18,6 +18,16 @@
 			"text": ""
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_dragonfly_nymph@dragonfly1",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_dragonfly",
 			"type": "text",
 			"text": "Dragonflies are a group of predatory insects belonging to the infraorder Anisoptera within the order Odonata. Despite having well-known relatives as far back as the Carboniferous, true dragonflies are much more modern, only appearing in the Jurassic. The earlier “giant dragonflies” of the Paleozoic are in reality equally closely related to both modern dragonflies and damselflies, and are very anatomically distinct from both."

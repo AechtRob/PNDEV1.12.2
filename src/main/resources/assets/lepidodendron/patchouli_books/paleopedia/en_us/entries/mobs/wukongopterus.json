@@ -11,13 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Wukongopteridae$(br)>Wukongopterinae"
 		},
-        	{
-            "type": "entity",
-            "name": "W. lii",
-            "entity": "lepidodendron:prehistoric_flora_wukongopterus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "W. lii",
+			"entity": "lepidodendron:prehistoric_flora_wukongopterus{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "0.89796",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "W. lii",
+			"entity": "lepidodendron:prehistoric_flora_wukongopterus{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.075"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_wukongopterus",
 			"type": "text",

@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Crustacea$(br)>Branchiopoda$(br)>Calmanostraca$(br)>Notostraca"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/strudops.png"],
-			"title": "S. goldenbergi",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "S. goldenbergi",
+			"mob": "lepidodendron:prehistoric_flora_notostracan@strudops",
+			"scale": "3.4924",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-19.8",
+			"shiftY": "18.32"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_strudops",

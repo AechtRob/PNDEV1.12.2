@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Erasipteridae"
 		},
-        	{
+		{
             "type": "entity",
             "name": "E. valentini",
             "entity": "lepidodendron:prehistoric_flora_erasipteroides",
@@ -20,6 +20,16 @@
             "offset": -0.009375,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_erasipteroides_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_erasipteroides",
 			"type": "text",

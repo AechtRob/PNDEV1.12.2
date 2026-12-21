@@ -57,7 +57,7 @@ public class RenderPalaeoctenophora extends RenderLivingBaseWithBook<EntityPrehi
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 //Layer1 (Body:
                 this.bindTexture(LayerPalaeoctenophoraBody.TEXTURE);
@@ -66,7 +66,7 @@ public class RenderPalaeoctenophora extends RenderLivingBaseWithBook<EntityPrehi
                 GlStateManager.enableNormalize();
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 GlStateManager.disableNormalize();
                 GlStateManager.popMatrix();
@@ -92,7 +92,7 @@ public class RenderPalaeoctenophora extends RenderLivingBaseWithBook<EntityPrehi
                 GlStateManager.color(0.2F, 0.2F, 0.2F, 1.0F);
                 Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
                 this.bookModel.setModelAttributes(this.bookModel);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
                 i = entity.getBrightnessForRender();
                 j = i % 65536;

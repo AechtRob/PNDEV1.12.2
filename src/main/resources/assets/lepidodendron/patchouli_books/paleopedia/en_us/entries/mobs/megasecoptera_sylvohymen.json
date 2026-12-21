@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Insecta$(br)>Megasecoptera$(br)>Bardohymenidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/sylvohymen.png"],
-			"title": "S. sibiricus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "S. sibiricus",
+			"mob": "lepidodendron:prehistoric_flora_megasecoptera@sylvohymen",
+			"scale": "3.6484",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.37",
+			"shiftY": "13.68"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_megasecoptera_nymph@sylvohymen",
+			"scale": "11.3401",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.73",
+			"shiftY": "16.62"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_sylvohymen",

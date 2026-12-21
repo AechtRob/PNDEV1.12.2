@@ -1374,6 +1374,8 @@ public class RenderHandler {
                 return new RenderMeganeuropsis(manager);
             }
         });
+        RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraNamurotypusNymph.class, RenderNamurotypusNymph::new);
+        RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraMegasecopteraNymph.class, RenderMegasecopteraNymph::new);
         RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraMeganeuropsisNymph.class, new IRenderFactory<EntityPrehistoricFloraMeganeuropsisNymph>() {
             @Override
             public Render<? super EntityPrehistoricFloraMeganeuropsisNymph> createRenderFor(RenderManager manager) {

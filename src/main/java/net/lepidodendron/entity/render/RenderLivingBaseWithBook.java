@@ -45,7 +45,7 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
                 {
                     return;
                 }
-                this.bookModel.renderStaticBook(this.prepareScale(entity, partialTicks));
+                this.bookModel.renderStaticBook(this.prepareScale(entity, partialTicks), entity);
                 if (flag)
                 {
                     this.unsetBrightness();

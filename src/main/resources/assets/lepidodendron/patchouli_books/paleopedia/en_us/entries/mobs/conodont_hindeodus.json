@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Triassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Anchignathodontidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/hindeodus.png"],
-			"title": "H. cristulus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "H. cristulus",
+			"mob": "lepidodendron:prehistoric_flora_conodont@hindeodus",
+			"scale": "2.2865",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.41",
+			"shiftY": "23.07"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_hindeodus",

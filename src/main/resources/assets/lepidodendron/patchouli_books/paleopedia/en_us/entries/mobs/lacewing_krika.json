@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Nemopteridae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/krika.png"],
-			"title": "K. pilosa",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "K. pilosa",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@krika",
+			"scale": "2.7899",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-18.48",
+			"shiftY": "17.44"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_krika",

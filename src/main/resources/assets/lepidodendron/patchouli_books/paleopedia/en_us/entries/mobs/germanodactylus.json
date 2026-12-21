@@ -11,14 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyloidea$(br)>Germanodactylidae"
 		},
-        	{
-            "type": "entity",
-            "name": "G. cristatus",
-            "entity": "lepidodendron:prehistoric_flora_germanodactylus",
-            "rotate": false,
-            "scale": 1.372881,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "G. cristatus",
+			"entity": "lepidodendron:prehistoric_flora_germanodactylus{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.372881",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "G. cristatus",
+			"entity": "lepidodendron:prehistoric_flora_germanodactylus{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.372881",
+			"offset": "-0.075"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_germanodactylus",
 			"type": "text",

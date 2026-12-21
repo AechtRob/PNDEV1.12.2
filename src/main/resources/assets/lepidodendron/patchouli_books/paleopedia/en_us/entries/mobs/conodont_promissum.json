@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Chordata$(br)>Conodonta$(br)>Balognathidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/promissum.png"],
-			"title": "P. pulchrum",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. pulchrum",
+			"mob": "lepidodendron:prehistoric_flora_conodont@promissum",
+			"scale": "1.2667",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-32.5",
+			"shiftY": "24.47"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_promissum",

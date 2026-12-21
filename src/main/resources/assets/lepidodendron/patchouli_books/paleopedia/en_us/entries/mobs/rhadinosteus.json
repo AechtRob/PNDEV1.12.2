@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Amphibia$(br)>Anura$(br)>Pipoidea"
 		},
-        	{
+		{
             "type": "entity",
             "name": "R. parvus",
             "entity": "lepidodendron:prehistoric_flora_rhadinosteus",
@@ -19,6 +19,16 @@
             "scale": 1.194444,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Tadpole",
+			"mob": "lepidodendron:prehistoric_flora_tadpole@rhadinosteus",
+			"scale": "15.6372",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.95",
+			"shiftY": "20.9"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_rhadinosteus",
 			"type": "text",

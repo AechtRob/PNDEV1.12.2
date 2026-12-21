@@ -57,7 +57,7 @@ public class RenderCyanorus extends RenderLivingBaseWithBook<EntityPrehistoricFl
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 //Layer1:
                 this.bindTexture(LayerCyanorusBody.TEXTURE);
@@ -66,7 +66,7 @@ public class RenderCyanorus extends RenderLivingBaseWithBook<EntityPrehistoricFl
                 GlStateManager.enableNormalize();
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                this.bookModel.renderStaticBook(scale);
+                this.bookModel.renderStaticBook(scale, entity);
                 GlStateManager.disableBlend();
                 GlStateManager.disableNormalize();
                 GlStateManager.popMatrix();

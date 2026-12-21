@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Spathognathodontidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/ozarkodina.png"],
-			"title": "O. derenjalensis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "O. derenjalensis",
+			"mob": "lepidodendron:prehistoric_flora_conodont@ozarkodina",
+			"scale": "2.0007",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.55",
+			"shiftY": "23.15"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_ozarkodina",

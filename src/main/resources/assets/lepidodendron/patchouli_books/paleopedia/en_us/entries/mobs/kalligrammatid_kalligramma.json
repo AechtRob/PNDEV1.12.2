@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/kalligramma.png"],
-			"title": "K. paradoxum",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "K. paradoxum",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@kalligramma",
+			"scale": "2.2135",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.2",
+			"shiftY": "11.25"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_kalligramma",

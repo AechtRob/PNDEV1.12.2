@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_pachypsyche_icon.png"
-			],
-			"title": "P. vidali",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. vidali",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@pachypsyche",
+			"scale": "5.4162",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "8.36",
+			"shiftY": "5.04"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_pachypsyche",

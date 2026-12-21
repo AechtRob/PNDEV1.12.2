@@ -11,14 +11,26 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Antliophora$(br)>Mecoptera"
 		},
-        	{
-            "type": "entity",
-            "name": "Scorpionfly sp.",
-            "entity": "lepidodendron:prehistoric_flora_scorpionfly",
-            "rotate": false,
-            "scale": 1.588235,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Scorpionfly sp.",
+			"mob": "lepidodendron:prehistoric_flora_scorpionfly@male",
+			"scale": "6.1887",
+			"yaw": "-53",
+			"pitch": "-30",
+			"shiftX": "3.87",
+			"shiftY": "9.28"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Scorpionfly sp.",
+			"mob": "lepidodendron:prehistoric_flora_scorpionfly@female",
+			"scale": "6.1887",
+			"yaw": "-53",
+			"pitch": "-30",
+			"shiftX": "3.87",
+			"shiftY": "9.28"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_scorpionfly",
 			"type": "text",

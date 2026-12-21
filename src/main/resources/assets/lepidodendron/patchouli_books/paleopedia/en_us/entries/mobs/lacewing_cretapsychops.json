@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Psychopsidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/cretapsychops.png"],
-			"title": "C. corami",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. corami",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@cretapsychops",
+			"scale": "3.3373",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.21",
+			"shiftY": "11.99"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_cretapsychops",

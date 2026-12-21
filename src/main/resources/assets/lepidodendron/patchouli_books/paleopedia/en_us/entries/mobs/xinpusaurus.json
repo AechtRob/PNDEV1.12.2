@@ -12,11 +12,20 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Thalattosauria$(br)>Thalattosauroidea"
 		},
 		{
-			"type": "entity",
+			"type": "lepidodendron:sexed_entity",
 			"name": "X. kohi",
-			"entity": "lepidodendron:prehistoric_flora_xinpusaurus",
-			"rotate": false,
-			"default_rotation": 0
+			"entity": "lepidodendron:prehistoric_flora_xinpusaurus{PNType:\"male\",AgeTicks:76000}",
+			"label": "Male",
+			"scale": "1",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "X. kohi",
+			"entity": "lepidodendron:prehistoric_flora_xinpusaurus{PNType:\"female\",AgeTicks:76000}",
+			"label": "Female",
+			"scale": "0.85437",
+			"offset": "0.10312"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_xinpusaurus",

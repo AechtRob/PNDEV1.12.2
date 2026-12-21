@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Saucrosmylidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/bellinympha.png"],
-			"title": "B. dancei",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "B. dancei",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@bellinympha",
+			"scale": "3.2419",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "1.08",
+			"shiftY": "12.67"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_bellinympha",

@@ -11,13 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Eugeneodontida$(br)>Helicoprionidae"
 		},
-        	{
-            "type": "entity",
-            "name": "S. edax",
-            "entity": "lepidodendron:prehistoric_flora_sarcoprion",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. edax",
+			"entity": "lepidodendron:prehistoric_flora_sarcoprion{PNType:\"male\",AgeTicks:84000}",
+			"label": "Male",
+			"scale": "1",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. edax",
+			"entity": "lepidodendron:prehistoric_flora_sarcoprion{PNType:\"female\",AgeTicks:84000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.1"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_sarcoprion",
 			"type": "text",

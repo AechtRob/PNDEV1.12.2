@@ -11,13 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Caenagnathidae"
 		},
-        	{
-            "type": "entity",
-            "name": "M. celer",
-            "entity": "lepidodendron:prehistoric_flora_microvenator",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. celer",
+			"entity": "lepidodendron:prehistoric_flora_microvenator{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "0.90722",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. celer",
+			"entity": "lepidodendron:prehistoric_flora_microvenator{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.07692"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_microvenator",
 			"type": "text",

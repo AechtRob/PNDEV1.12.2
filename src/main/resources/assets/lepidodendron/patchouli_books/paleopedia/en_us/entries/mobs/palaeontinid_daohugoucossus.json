@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_daohugoucossus_icon.png"
-			],
-			"title": "D. lii",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "D. lii",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@daohugoucossus",
+			"scale": "4.7596",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "6.13",
+			"shiftY": "6.78"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_daohugoucossus",

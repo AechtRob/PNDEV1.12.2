@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Orthoptera$(br)>Mesotitanidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/mesotitan.png"],
-			"title": "M. giganteus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. giganteus",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@mesotitan",
+			"scale": "2.9336",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "5.09",
+			"shiftY": "11.22"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera_nymph@mesotitan",
+			"scale": "1.4683",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "10.45",
+			"shiftY": "12.45"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_titanoptera_mesotitan",

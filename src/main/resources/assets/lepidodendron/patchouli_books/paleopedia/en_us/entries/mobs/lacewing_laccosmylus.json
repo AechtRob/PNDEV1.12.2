@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Saucrosmylidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/laccosmylus.png"],
-			"title": "L. latizonus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. latizonus",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@laccosmylus",
+			"scale": "3.3231",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.38",
+			"shiftY": "12.12"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lacewing_laccosmylus",

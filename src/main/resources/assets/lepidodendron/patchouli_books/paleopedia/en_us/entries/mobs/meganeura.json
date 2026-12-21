@@ -21,6 +21,16 @@
 			"default_rotation": 0
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_meganeura_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_meganeura",
 			"type": "text",
 			"text": "Meganeura is a carnivorous giant extinct 'griffinfly' from the Upper Carboniferous period. It had a wingspan ranging up to just under a meter long. It may have grown to such large proportions due to high oxygen levels and a lack of predators in its time. "

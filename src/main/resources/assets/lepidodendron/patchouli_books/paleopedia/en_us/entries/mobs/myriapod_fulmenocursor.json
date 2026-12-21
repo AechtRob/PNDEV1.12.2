@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Myriapoda$(br)>Chilopoda$(br)>Scutigeromorpha$(br)>Scutigeridae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/fulmenocursor.png"],
-			"title": "F. tevax",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "F. tevax",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@fulmenocursor",
+			"scale": "2.8136",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-0.7",
+			"shiftY": "6.33"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_fulmenocursor",

@@ -114,7 +114,18 @@ public class ModelArchoblattinaNymph extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelArchoblattinaNymph::new)) {
+            return;
+        }
         this.body.render(f5 * 0.38F);
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        this.body.offsetY = 0.91F;
+        // Set variant-specific book rotations here, before drawing the model.
+        this.body.render(f * 0.38F);
     }
 
     @Override

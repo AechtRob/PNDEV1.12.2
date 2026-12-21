@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/oregramma.png"
-			],
-			"title": "O. illecebrosa",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "O. illecebrosa",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma",
+			"scale": "2.2767",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.55",
+			"shiftY": "10.78"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_oregramma",

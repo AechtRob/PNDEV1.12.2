@@ -12,11 +12,20 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauromorpha$(br)>Crocopoda$(br)>Allokotosauria$(br)>Azendohsauridae"
 		},
 		{
-			"type": "entity",
+			"type": "lepidodendron:sexed_entity",
 			"name": "S. indicus",
-			"entity": "lepidodendron:prehistoric_flora_shringasaurus",
-			"rotate": false,
-			"default_rotation": 0
+			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. indicus",
+			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1",
+			"offset": "-0.07566"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_shringasaurus",

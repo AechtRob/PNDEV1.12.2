@@ -20,6 +20,16 @@
 			"default_rotation": 0
 		},
 		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Tadpole",
+			"mob": "lepidodendron:prehistoric_flora_tadpole@kururubatrachus",
+			"scale": "15.6372",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.95",
+			"shiftY": "20.9"
+		},
+		{
 			"advancement": "lepidodendron:pf_adv_book_kururubatrachus",
 			"type": "text",
 			"text": "Kururubatrachus gondwanicus comes from the Early Cretaceous, with fossils found in the Crato Formation, Brazil. It is a small neobatrach frog, growing up to 4.5 cm in length. It is most unique from other anurans from the Cato Formation due to its elongated skull, low premaxlia, and several other elongated bones. The generic name derives from the common name 'Kururu', given to an extant species of toad; and the Latin word 'batrachus', to mean 'toad'."

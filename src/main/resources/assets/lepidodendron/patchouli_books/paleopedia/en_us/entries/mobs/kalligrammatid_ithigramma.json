@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/ithigramma.png"],
-			"title": "I. multinervia",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "I. multinervia",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@ithigramma",
+			"scale": "2.3559",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "7.19",
+			"shiftY": "8.8"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_ithigramma",

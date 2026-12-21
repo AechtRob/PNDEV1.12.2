@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Titanoptera$(br)>Gigatitanidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/gigatitan.png"],
-			"title": "G. vulgaris",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "G. vulgaris",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@gigatitan",
+			"scale": "2.8195",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "5.07",
+			"shiftY": "11.11"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera_nymph@gigatitan",
+			"scale": "1.4683",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "10.45",
+			"shiftY": "12.45"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_titanoptera_gigatitan",

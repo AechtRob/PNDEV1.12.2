@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Batrachognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/cascocauda.png"],
-			"title": "C. rong",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. rong",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@cascocauda",
+			"scale": "2.5064",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-0.82",
+			"shiftY": "-2.45"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_cascocauda",

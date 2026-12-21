@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Anurognathidae$(br)>Anurognathinae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/anurognathus.png"],
-			"title": "A. ammoni",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. ammoni",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@anurognathus",
+			"scale": "2.7635",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-4.22",
+			"shiftY": "-0.17"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_anurognathid_anurognathus",

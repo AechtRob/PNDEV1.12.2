@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Devonian - Present$(br2)>Arthropoda$(br)>Myriapoda$(br)>Diplopoda$(br)>Chilognatha$(br)>Helminthomorpha$(br)>$(o)Juliformia"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/juliform.png"],
-			"title": "Juliformia",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "Juliformia",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@juliform",
+			"scale": "4.0012",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.48",
+			"shiftY": "2.23"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_juliform",

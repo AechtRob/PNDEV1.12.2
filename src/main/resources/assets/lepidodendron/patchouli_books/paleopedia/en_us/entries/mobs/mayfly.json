@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Pterygota$(br)>Ephemeroptera"
 		},
-        	{
+		{
             "type": "entity",
             "name": "Ephemeroptera",
             "entity": "lepidodendron:prehistoric_flora_mayfly",
@@ -19,6 +19,16 @@
             "scale": 1.8,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@mayfly",
+			"scale": "7.5931",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-17.07",
+			"shiftY": "21.21"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_mayfly",
 			"type": "text",

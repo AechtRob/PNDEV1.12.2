@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Myriapoda$(br)>Chilopoda$(br)>Devonobiomorpha$(br)>Devonobiidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/devonobius.png"],
-			"title": "D. delta",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "D. delta",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@devonobius",
+			"scale": "3.7686",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-0.44",
+			"shiftY": "5.05"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_myriapod_devonobius",

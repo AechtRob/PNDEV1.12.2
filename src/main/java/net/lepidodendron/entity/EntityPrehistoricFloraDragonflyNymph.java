@@ -421,31 +421,10 @@ public class EntityPrehistoricFloraDragonflyNymph extends EntityPrehistoricFlora
 		super.onLivingUpdate();
 	}
 
-	public void onEntityUpdate()
-	{
+	public void onEntityUpdate() {
 		super.onEntityUpdate();
-		Entity entity = null;
-		if (this.getAgeScale() >= 0.99)
-		{
-			if (!(world.isRemote)) {
-				BlockPos pos = this.getPosition();
-
-				entity = ItemMonsterPlacer.spawnCreature(this.getEntityWorld(), EntityList.getKey(EntityPrehistoricFloraDragonfly.class), (double) pos.getX() + 0.5D, (double) pos.getY() + 0.5D, (double) pos.getZ() + 0.5D);
-
-				if (entity != null) {
-					if (entity instanceof EntityPrehistoricFloraDragonfly) {
-						((EntityPrehistoricFloraDragonfly) entity).setPNType(EntityPrehistoricFloraDragonfly.Type.getTypeFromString(this.getPNType().getName()));
-					}
-					this.setDead();
-					if (world instanceof WorldServer) {
-						((WorldServer) world).playSound(null, pos.up(), SoundEvents.BLOCK_SLIME_BREAK, SoundCategory.BLOCKS, 0.5F, 2.6F + (rand.nextFloat() - rand.nextFloat()) * 0.8F);
-						for (int k = 0; k < 8; ++k) {
-							((WorldServer) world).spawnParticle(EnumParticleTypes.EXPLOSION_NORMAL, (double) pos.getX() + Math.random(), (double) pos.getY() + Math.random(), (double) pos.getZ() + Math.random() + Math.random(), (int) 1, 0.5, 0.5, 0.5, 0.1, new int[0]);
-						}
-					}
-				}
-			}
-		}
+		matureInto(EntityPrehistoricFloraDragonfly.class, adult ->
+			((EntityPrehistoricFloraDragonfly) adult).setPNType(EntityPrehistoricFloraDragonfly.Type.getTypeFromString(this.getPNType().getName())));
 	}
 
 }

@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Gladigondolellidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/misikella.png"],
-			"title": "M. posthernsteini",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. posthernsteini",
+			"mob": "lepidodendron:prehistoric_flora_conodont@misikella",
+			"scale": "2.6678",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.24",
+			"shiftY": "22.92"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_misikella",

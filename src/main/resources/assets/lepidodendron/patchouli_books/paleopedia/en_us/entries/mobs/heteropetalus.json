@@ -11,14 +11,22 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Debeeriidae"
 		},
-        	{
-            "type": "entity",
-            "name": "H. elegantulus",
-            "entity": "lepidodendron:prehistoric_flora_heteropetalus",
-            "rotate": false,
-            "scale": 1.072848,
-            "default_rotation": 0
-       	},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. elegantulus",
+			"entity": "lepidodendron:prehistoric_flora_heteropetalus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.072848",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. elegantulus",
+			"entity": "lepidodendron:prehistoric_flora_heteropetalus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.072848",
+			"offset": "-0.09884"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_heteropetalus",
 			"type": "text",

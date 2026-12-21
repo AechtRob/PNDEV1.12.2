@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/makarkinia.png"],
-			"title": "M. kerneri",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. kerneri",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@makarkinia",
+			"scale": "2.5117",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "8.1",
+			"shiftY": "9.5"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_makarkinia",

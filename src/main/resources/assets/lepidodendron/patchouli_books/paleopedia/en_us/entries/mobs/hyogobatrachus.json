@@ -11,7 +11,7 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Amphibia$(br)>Anura$(br)>incertae sedis"
 		},
-        	{
+		{
             "type": "entity",
             "name": "H. wadai",
             "entity": "lepidodendron:prehistoric_flora_hyogobatrachus",
@@ -19,6 +19,16 @@
             "scale": 1.457627,
             "default_rotation": 0
        	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Tadpole",
+			"mob": "lepidodendron:prehistoric_flora_tadpole@hyogobatrachus",
+			"scale": "15.6372",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-1.95",
+			"shiftY": "20.9"
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_hyogobatrachus",
 			"type": "text",

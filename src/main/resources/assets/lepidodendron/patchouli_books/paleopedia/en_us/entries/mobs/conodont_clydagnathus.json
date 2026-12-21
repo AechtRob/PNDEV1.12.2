@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Cavusgnathidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/clydagnathus.png"],
-			"title": "C. windsorensis",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. windsorensis",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clydagnathus",
+			"scale": "1.8725",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.2",
+			"shiftY": "23.11"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_clydagnathus",

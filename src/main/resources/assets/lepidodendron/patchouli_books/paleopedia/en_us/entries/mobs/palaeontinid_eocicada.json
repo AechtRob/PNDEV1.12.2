@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_eocicada_icon.png"
-			],
-			"title": "E. microcephala",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "E. microcephala",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@eocicada",
+			"scale": "2.4445",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "6.03",
+			"shiftY": "4.34"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_eocicada",

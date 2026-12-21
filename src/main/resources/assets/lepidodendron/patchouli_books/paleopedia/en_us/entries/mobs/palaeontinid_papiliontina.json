@@ -12,12 +12,14 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
 		},
 		{
-			"type": "image",
-			"images": [
-				"paleopedia:textures/items/palaeontinid_papiliontina_icon.png"
-			],
-			"title": "P. draconima",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. draconima",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@papiliontina",
+			"scale": "3.424",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "8.79",
+			"shiftY": "3.19"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeontinid_papiliontina",

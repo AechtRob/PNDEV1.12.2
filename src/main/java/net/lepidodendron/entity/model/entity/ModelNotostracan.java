@@ -302,6 +302,9 @@ public class ModelNotostracan extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelNotostracan::new)) {
+            return;
+        }
         //this.head.render(f5 * 0.25F);
         this.Body.render(f5);
     }
@@ -323,6 +326,13 @@ public class ModelNotostracan extends ModelBasePalaeopedia {
         this.Body.render(0.01F);
         resetToDefaultPose();
     }
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        // Set variant-specific book rotations here, before drawing the model.
+        this.Body.render(f);
+    }
+
     @Override
     public void renderStaticBook(float f) {
 

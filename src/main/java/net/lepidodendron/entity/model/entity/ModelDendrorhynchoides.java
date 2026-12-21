@@ -247,6 +247,9 @@ public class ModelDendrorhynchoides extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        if (renderVariantPose(entity, f5, ModelDendrorhynchoides::new)) {
+            return;
+        }
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.main.render(f5);
     }
@@ -423,6 +426,13 @@ public class ModelDendrorhynchoides extends ModelBasePalaeopedia {
         this.main.offsetY = 0.13F;
         this.main.render(0.01F);
         resetToDefaultPose();
+    }
+
+    @Override
+    public void renderStaticBook(float f, Entity entity) {
+        resetToDefaultPose();
+        // Set variant-specific book rotations here, before drawing the model.
+        this.main.render(f);
     }
 
     @Override

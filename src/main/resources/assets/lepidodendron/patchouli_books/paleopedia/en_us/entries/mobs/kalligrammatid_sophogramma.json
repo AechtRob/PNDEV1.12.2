@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/sophogramma.png"],
-			"title": "S. lii",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "S. lii",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@sophogramma",
+			"scale": "2.4126",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "6.18",
+			"shiftY": "9.84"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_sophogramma",

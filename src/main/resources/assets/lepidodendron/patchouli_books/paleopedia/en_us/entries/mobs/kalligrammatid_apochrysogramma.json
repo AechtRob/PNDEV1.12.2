@@ -12,10 +12,14 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/apochrysogramma.png"],
-			"title": "A. rotundum",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. rotundum",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@apochrysogramma",
+			"scale": "2.2827",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "1.01",
+			"shiftY": "12.14"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_apochrysogramma",

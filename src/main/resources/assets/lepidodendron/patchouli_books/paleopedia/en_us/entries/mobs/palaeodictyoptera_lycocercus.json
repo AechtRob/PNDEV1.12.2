@@ -12,10 +12,24 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeodictyoptera$(br)>Lycocercidae"
 		},
 		{
-			"type": "image",
-			"images": ["paleopedia:textures/lycocercus.png"],
-			"title": "L. pictus",
-			"text": ""
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. pictus",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@lycocercus",
+			"scale": "2.0383",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-14.01",
+			"shiftY": "15.37"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@lycocercus",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_lycocercus",
