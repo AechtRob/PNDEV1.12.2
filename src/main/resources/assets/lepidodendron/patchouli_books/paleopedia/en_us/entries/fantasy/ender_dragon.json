@@ -10,13 +10,7 @@
       "text": ""
     },
     {
-      "type": "entity",
-      "name": "Ender Dragon",
-      "entity": "minecraft:ender_dragon",
-      "rotate": false,
-      "default_rotation": -47,
-      "scale": 1.22,
-      "offset": -6.2
+      "type": "lepidodendron:dragon_preview"
     }
   ]
 }
