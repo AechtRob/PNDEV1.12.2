@@ -157,13 +157,13 @@ public class ModelArchoblattina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.thorax.offsetY = -3.139478F;
-        this.thorax.offsetX = -0.485835F;
-        this.thorax.rotateAngleY = (float) Math.toRadians(180);
-        this.thorax.rotateAngleX = (float) Math.toRadians(73);
-        this.thorax.rotateAngleZ = (float) Math.toRadians(-32);
+        this.thorax.offsetY = -2.618338F;
+        this.thorax.offsetX = -0.839657F;
+        this.thorax.rotateAngleY = (float) Math.toRadians(230);
+        this.thorax.rotateAngleX = (float) Math.toRadians(39);
+        this.thorax.rotateAngleZ = (float) Math.toRadians(0);
         this.thorax.scaleChildren = true;
-        float scaler = 3.746746F;
+        float scaler = 4.153312F;
         this.thorax.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

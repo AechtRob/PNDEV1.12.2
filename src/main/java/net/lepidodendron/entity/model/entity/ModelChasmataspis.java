@@ -271,14 +271,14 @@ public class ModelChasmataspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.281141F;
-        this.Body.offsetX = 0.50534F;
+        this.Body.offsetY = -1.922327F;
+        this.Body.offsetX = 0.468974F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 2.814001F;
+        float scaler = 3.042935F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(carapace, 0.1F, -0.1F, 0.0F);

@@ -221,14 +221,14 @@ public class ModelCephalaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.375422F;
-        this.head.offsetX = 0.518812F;
+        this.head.offsetY = -0.947986F;
+        this.head.offsetX = 0.220357F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(61);
-        this.head.rotateAngleZ = (float) Math.toRadians(-52);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(39);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 2.573454F;
+        float scaler = 2.725757F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0F, -0.0436F, 0.0F);

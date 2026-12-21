@@ -573,14 +573,14 @@ public class ModelKleptothule extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Kleptothule.offsetY = -1.434396F;
-        this.Kleptothule.offsetX = 1.78471F;
+        this.Kleptothule.offsetY = -1.29179F;
+        this.Kleptothule.offsetX = 1.564211F;
         this.Kleptothule.offsetZ = 2.0F;
-        this.Kleptothule.rotateAngleY = (float) Math.toRadians(180);
-        this.Kleptothule.rotateAngleX = (float) Math.toRadians(61);
-        this.Kleptothule.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Kleptothule.rotateAngleY = (float) Math.toRadians(230);
+        this.Kleptothule.rotateAngleX = (float) Math.toRadians(46);
+        this.Kleptothule.rotateAngleZ = (float) Math.toRadians(0);
         this.Kleptothule.scaleChildren = true;
-        float scaler = 5.082016F;
+        float scaler = 5.194758F;
         this.Kleptothule.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(head, 0.0F, 0.2F, 0.0F);

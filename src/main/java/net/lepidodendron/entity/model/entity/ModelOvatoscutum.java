@@ -37,13 +37,13 @@ public class ModelOvatoscutum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.980191F;
-        this.main.offsetX = -0.269361F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -1.871198F;
+        this.main.offsetX = -0.471125F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 3.143339F;
+        float scaler = 3.501809F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

@@ -501,14 +501,14 @@ public class ModelSiberion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.383011F;
-        this.head.offsetX = 0.010109F;
+        this.head.offsetY = -0.336297F;
+        this.head.offsetX = -0.052796F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(61);
-        this.head.rotateAngleZ = (float) Math.toRadians(-52);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(46);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 0.707191F;
+        float scaler = 0.791887F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0F, -0.1F, 0.0F);

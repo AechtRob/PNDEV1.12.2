@@ -61,13 +61,13 @@ public class ModelEoandromeda extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.585479F;
-        this.main.offsetX = -0.038723F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -1.647206F;
+        this.main.offsetX = 0.114038F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 8.891618F;
+        float scaler = 9.713599F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(bone, 0.5F, 0.0F, 0.0F);

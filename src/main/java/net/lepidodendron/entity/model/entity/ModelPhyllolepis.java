@@ -344,14 +344,14 @@ public class ModelPhyllolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.742516F;
-        this.main.offsetX = 0.467577F;
+        this.main.offsetY = -0.447665F;
+        this.main.offsetX = 0.249947F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 1.163289F;
+        float scaler = 1.169363F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

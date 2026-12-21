@@ -743,13 +743,13 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.725645F;
-        this.body.offsetX = 0.620708F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.offsetY = -0.454662F;
+        this.body.offsetX = 0.431676F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.89794F;
+        float scaler = 1.005693F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(appendageL1, 0.5236F, -0.1745F, 0.0F);

@@ -178,14 +178,14 @@ public class ModelTethybatis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.783111F;
-        this.body.offsetX = 0.979771F;
+        this.body.offsetY = -0.200293F;
+        this.body.offsetX = 0.86685F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 1.281736F;
+        float scaler = 1.435544F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

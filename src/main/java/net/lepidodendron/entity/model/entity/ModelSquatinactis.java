@@ -161,14 +161,14 @@ public class ModelSquatinactis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.35657F;
-        this.body.offsetX = 0.24656F;
+        this.body.offsetY = -0.203247F;
+        this.body.offsetX = 0.163938F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.494817F;
+        float scaler = 0.554195F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.1F, 0.0F);

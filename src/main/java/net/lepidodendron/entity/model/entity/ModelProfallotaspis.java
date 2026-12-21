@@ -516,14 +516,14 @@ public class ModelProfallotaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Profallotaspis.offsetY = -0.455296F;
-        this.Profallotaspis.offsetX = 0.136502F;
+        this.Profallotaspis.offsetY = -0.267434F;
+        this.Profallotaspis.offsetX = 0.174811F;
         this.Profallotaspis.offsetZ = 2.0F;
-        this.Profallotaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Profallotaspis.rotateAngleX = (float) Math.toRadians(73);
-        this.Profallotaspis.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Profallotaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Profallotaspis.rotateAngleX = (float) Math.toRadians(46);
+        this.Profallotaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Profallotaspis.scaleChildren = true;
-        float scaler = 0.807954F;
+        float scaler = 0.904908F;
         this.Profallotaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Thorax1, 0.0F, 0.2F, 0.0F);

@@ -600,13 +600,13 @@ public class ModelDigonus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Digonus.offsetY = -0.42222F;
-        this.Digonus.offsetX = 0.022376F;
-        this.Digonus.rotateAngleX = (float) Math.toRadians(73);
-        this.Digonus.rotateAngleY = (float) Math.toRadians(180);
-        this.Digonus.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Digonus.offsetY = -0.425804F;
+        this.Digonus.offsetX = 0.07525F;
+        this.Digonus.rotateAngleX = (float) Math.toRadians(30);
+        this.Digonus.rotateAngleY = (float) Math.toRadians(230);
+        this.Digonus.rotateAngleZ = (float) Math.toRadians(0);
         this.Digonus.scaleChildren = true;
-        float scaler = 0.653833F;
+        float scaler = 0.65975F;
         this.Digonus.setScale(scaler, scaler, scaler);
         //Start of pose:
 

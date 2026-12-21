@@ -299,13 +299,13 @@ public class ModelMieridduryn extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.782026F;
-        this.body.offsetX = 0.670654F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.offsetY = -1.690713F;
+        this.body.offsetX = 0.655803F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 2.947969F;
+        float scaler = 3.230954F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.7F, 0.0F);

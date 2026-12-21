@@ -432,14 +432,14 @@ public class ModelOrthrozanclus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Orthozanclus.offsetY = -1.909668F;
-        this.Orthozanclus.offsetX = 0.194494F;
+        this.Orthozanclus.offsetY = -1.600971F;
+        this.Orthozanclus.offsetX = -0.027563F;
         this.Orthozanclus.offsetZ = 2.0F;
-        this.Orthozanclus.rotateAngleY = (float) Math.toRadians(180);
-        this.Orthozanclus.rotateAngleX = (float) Math.toRadians(73);
-        this.Orthozanclus.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Orthozanclus.rotateAngleY = (float) Math.toRadians(230);
+        this.Orthozanclus.rotateAngleX = (float) Math.toRadians(30);
+        this.Orthozanclus.rotateAngleZ = (float) Math.toRadians(0);
         this.Orthozanclus.scaleChildren = true;
-        float scaler = 4.012341F;
+        float scaler = 4.493822F;
         this.Orthozanclus.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

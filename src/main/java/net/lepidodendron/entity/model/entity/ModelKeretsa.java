@@ -34,13 +34,13 @@ public class ModelKeretsa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.400123F;
-        this.main.offsetX = 0.067917F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -1.212778F;
+        this.main.offsetX = -0.117588F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 5.943902F;
+        float scaler = 6.415913F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

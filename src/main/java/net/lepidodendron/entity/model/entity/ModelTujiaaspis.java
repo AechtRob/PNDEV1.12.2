@@ -252,13 +252,13 @@ public class ModelTujiaaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.3782F;
-        this.main.offsetX = 0.367915F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -1.940699F;
+        this.main.offsetX = 0.229928F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 3.816968F;
+        float scaler = 4.148834F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

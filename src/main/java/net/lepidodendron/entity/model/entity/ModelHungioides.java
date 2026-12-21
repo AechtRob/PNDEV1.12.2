@@ -581,14 +581,14 @@ public class ModelHungioides extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Hungioides.offsetY = -0.884898F;
-        this.Hungioides.offsetX = -0.128573F;
+        this.Hungioides.offsetY = -0.883039F;
+        this.Hungioides.offsetX = -0.028908F;
         this.Hungioides.offsetZ = 2.0F;
-        this.Hungioides.rotateAngleY = (float) Math.toRadians(180);
-        this.Hungioides.rotateAngleX = (float) Math.toRadians(73);
-        this.Hungioides.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Hungioides.rotateAngleY = (float) Math.toRadians(230);
+        this.Hungioides.rotateAngleX = (float) Math.toRadians(46);
+        this.Hungioides.rotateAngleZ = (float) Math.toRadians(0);
         this.Hungioides.scaleChildren = true;
-        float scaler = 1.002647F;
+        float scaler = 1.122965F;
         this.Hungioides.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

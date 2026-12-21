@@ -234,14 +234,14 @@ public class ModelPseudodiscophyllum extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.486495F;
-        this.Body.offsetX = 0.001289F;
+        this.Body.offsetY = -2.822225F;
+        this.Body.offsetX = -0.010707F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(30);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 4.634224F;
+        float scaler = 4.806689F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

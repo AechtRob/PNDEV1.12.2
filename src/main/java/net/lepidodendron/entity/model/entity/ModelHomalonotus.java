@@ -365,13 +365,13 @@ public class ModelHomalonotus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.85018F;
-        this.main.offsetX = -0.241455F;
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -0.764529F;
+        this.main.offsetX = -0.268483F;
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 1.555957F;
+        float scaler = 1.742672F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(thorax, 0.0F, -0.2F, 0.0F);

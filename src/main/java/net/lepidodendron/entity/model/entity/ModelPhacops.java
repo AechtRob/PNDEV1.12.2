@@ -256,13 +256,13 @@ public class ModelPhacops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -2.453727F;
-        this.Body.offsetX = -0.371761F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.offsetY = -2.066519F;
+        this.Body.offsetX = -0.349963F;
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 3.629473F;
+        float scaler = 4.06501F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Body2, 0.0F, 0.05F, 0.0F);

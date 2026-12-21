@@ -275,14 +275,14 @@ public class ModelBertratis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.395466F;
-        this.main.offsetX = 0.167289F;
+        this.main.offsetY = -1.718882F;
+        this.main.offsetX = -0.607258F;
         this.main.offsetZ = 1.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 6.513562F;
+        float scaler = 7.295189F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

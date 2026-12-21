@@ -1101,14 +1101,14 @@ public class ModelArthropleura extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Arthropleura.offsetY = -0.605754F;
-        this.Arthropleura.offsetX = 0.923418F;
+        this.Arthropleura.offsetY = -0.072848F;
+        this.Arthropleura.offsetX = 0.77706F;
         this.Arthropleura.offsetZ = 1.8F;
-        this.Arthropleura.rotateAngleY = (float) Math.toRadians(180);
-        this.Arthropleura.rotateAngleX = (float) Math.toRadians(61);
-        this.Arthropleura.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Arthropleura.rotateAngleY = (float) Math.toRadians(230);
+        this.Arthropleura.rotateAngleX = (float) Math.toRadians(46);
+        this.Arthropleura.rotateAngleZ = (float) Math.toRadians(0);
         this.Arthropleura.scaleChildren = true;
-        float scaler = 0.591271F;
+        float scaler = 0.634996F;
         this.Arthropleura.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(FrontSegment3, -0.2182F, -0.1309F, 0.0F);

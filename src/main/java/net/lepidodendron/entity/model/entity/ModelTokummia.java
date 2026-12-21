@@ -527,14 +527,14 @@ public class ModelTokummia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.369074F;
-        this.body.offsetX = 0.201027F;
+        this.body.offsetY = -0.167321F;
+        this.body.offsetX = 0.059273F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.77829F;
+        float scaler = 0.852108F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

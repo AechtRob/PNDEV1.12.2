@@ -46,13 +46,13 @@ public class ModelCephalonega extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.947983F;
-        this.main.offsetX = -1.108706F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -2.733957F;
+        this.main.offsetX = -1.662F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 6.521008F;
+        float scaler = 7.303529F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

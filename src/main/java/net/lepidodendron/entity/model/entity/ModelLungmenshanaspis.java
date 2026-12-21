@@ -134,14 +134,14 @@ public class ModelLungmenshanaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Lungmenshanaspis.offsetY = -1.9753F;
-        this.Lungmenshanaspis.offsetX = 1.108653F;
+        this.Lungmenshanaspis.offsetY = -0.900886F;
+        this.Lungmenshanaspis.offsetX = -0.106059F;
         this.Lungmenshanaspis.offsetZ = 2.0F;
-        this.Lungmenshanaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Lungmenshanaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Lungmenshanaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Lungmenshanaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Lungmenshanaspis.rotateAngleX = (float) Math.toRadians(39);
+        this.Lungmenshanaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Lungmenshanaspis.scaleChildren = true;
-        float scaler = 3.078897F;
+        float scaler = 3.312159F;
         this.Lungmenshanaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(CornualPlateL, 0.0F, 0.0F, 0.0873F);

@@ -352,14 +352,14 @@ public class ModelCowralepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.35223F;
-        this.main.offsetX = 0.46761F;
+        this.main.offsetY = -0.972147F;
+        this.main.offsetX = 0.307301F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.513938F;
+        float scaler = 2.782353F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

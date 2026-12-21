@@ -290,14 +290,14 @@ public class ModelGemuendenaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.431102F;
-        this.main.offsetX = 0.776683F;
+        this.main.offsetY = -1.069846F;
+        this.main.offsetX = 0.47234F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 3.631751F;
+        float scaler = 3.681972F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

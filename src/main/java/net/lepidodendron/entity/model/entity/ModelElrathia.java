@@ -162,14 +162,14 @@ public class ModelElrathia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.745748F;
-        this.body.offsetX = -0.237667F;
+        this.body.offsetY = -0.632154F;
+        this.body.offsetX = -0.244209F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 1.211923F;
+        float scaler = 1.331942F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

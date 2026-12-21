@@ -270,14 +270,14 @@ public class ModelNeeyambaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.24065F;
-        this.main.offsetX = -0.379221F;
+        this.main.offsetY = -0.841915F;
+        this.main.offsetX = -0.705479F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.775489F;
+        float scaler = 3.108548F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(cube_r1, 0.2051F, 0.0F, 0.0F);

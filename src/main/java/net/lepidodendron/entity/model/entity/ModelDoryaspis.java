@@ -149,14 +149,14 @@ public class ModelDoryaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Doryaspis.offsetY = -2.932957F;
-        this.Doryaspis.offsetX = -0.015962F;
+        this.Doryaspis.offsetY = -2.479977F;
+        this.Doryaspis.offsetX = -0.027294F;
         this.Doryaspis.offsetZ = 2.0F;
-        this.Doryaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Doryaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Doryaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Doryaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Doryaspis.rotateAngleX = (float) Math.toRadians(30);
+        this.Doryaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Doryaspis.scaleChildren = true;
-        float scaler = 4.575056F;
+        float scaler = 4.627947F;
         this.Doryaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Head, 0.0F, -0.2F, 0.0F);

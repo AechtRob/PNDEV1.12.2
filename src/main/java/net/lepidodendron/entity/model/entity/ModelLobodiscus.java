@@ -61,13 +61,13 @@ public class ModelLobodiscus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.898982F;
-        this.main.offsetX = 0.06319F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -2.691918F;
+        this.main.offsetX = -0.23842F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.464379F;
+        float scaler = 5.000104F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

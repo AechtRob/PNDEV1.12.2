@@ -381,14 +381,14 @@ public class ModelArctolepis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.780356F;
-        this.main.offsetX = 0.379732F;
+        this.main.offsetY = -1.484045F;
+        this.main.offsetX = 0.216595F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.4979F;
+        float scaler = 2.797648F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

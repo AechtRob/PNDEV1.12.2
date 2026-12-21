@@ -504,14 +504,14 @@ public class ModelDrotops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Drotops.offsetY = -0.427647F;
-        this.Drotops.offsetX = -0.062238F;
+        this.Drotops.offsetY = -0.346861F;
+        this.Drotops.offsetX = -0.027992F;
         this.Drotops.offsetZ = 2.0F;
-        this.Drotops.rotateAngleY = (float) Math.toRadians(180);
-        this.Drotops.rotateAngleX = (float) Math.toRadians(73);
-        this.Drotops.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Drotops.rotateAngleY = (float) Math.toRadians(230);
+        this.Drotops.rotateAngleX = (float) Math.toRadians(39);
+        this.Drotops.rotateAngleZ = (float) Math.toRadians(0);
         this.Drotops.scaleChildren = true;
-        float scaler = 0.832938F;
+        float scaler = 0.932891F;
         this.Drotops.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

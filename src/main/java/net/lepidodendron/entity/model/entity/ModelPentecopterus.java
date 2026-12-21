@@ -910,13 +910,13 @@ public class ModelPentecopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.626764F;
-        this.body.offsetX = 0.190678F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.offsetY = -0.316741F;
+        this.body.offsetX = 0.010284F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.58867F;
+        float scaler = 0.65931F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

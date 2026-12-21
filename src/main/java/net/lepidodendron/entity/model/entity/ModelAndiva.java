@@ -34,13 +34,13 @@ public class ModelAndiva extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.923511F;
-        this.main.offsetX = -0.052088F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -1.794263F;
+        this.main.offsetX = -0.136647F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 3.844764F;
+        float scaler = 4.306136F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

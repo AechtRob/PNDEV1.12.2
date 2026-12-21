@@ -314,14 +314,14 @@ public class ModelMimetaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.458916F;
-        this.body.offsetX = 0.069013F;
+        this.body.offsetY = -0.410752F;
+        this.body.offsetX = 0.048502F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-18);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.674344F;
+        float scaler = 0.755265F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

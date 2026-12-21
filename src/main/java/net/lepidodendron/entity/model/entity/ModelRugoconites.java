@@ -53,13 +53,13 @@ public class ModelRugoconites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.135439F;
-        this.main.offsetX = 0.062105F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -1.926552F;
+        this.main.offsetX = -0.242161F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.503697F;
+        float scaler = 5.044141F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

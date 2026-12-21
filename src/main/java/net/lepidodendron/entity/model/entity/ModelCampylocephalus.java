@@ -176,14 +176,14 @@ public class ModelCampylocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.242753F;
-        this.carapace.offsetX = 0.285403F;
+        this.carapace.offsetY = -0.165538F;
+        this.carapace.offsetX = 0.197956F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float) Math.toRadians(180);
-        this.carapace.rotateAngleX = (float) Math.toRadians(61);
-        this.carapace.rotateAngleZ = (float) Math.toRadians(-52);
+        this.carapace.rotateAngleY = (float) Math.toRadians(230);
+        this.carapace.rotateAngleX = (float) Math.toRadians(30);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(0);
         this.carapace.scaleChildren = true;
-        float scaler = 1.046278F;
+        float scaler = 1.013818F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

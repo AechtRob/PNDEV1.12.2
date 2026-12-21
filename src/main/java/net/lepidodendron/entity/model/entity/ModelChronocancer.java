@@ -237,14 +237,14 @@ public class ModelChronocancer extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.792201F;
-        this.body.offsetX = 0.059416F;
+        this.body.offsetY = -2.142044F;
+        this.body.offsetX = 0.257822F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-18);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 5.938665F;
+        float scaler = 6.651305F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
        

@@ -655,14 +655,14 @@ public class ModelOgyginus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Ogyginus.offsetY = 0.742092F;
-        this.Ogyginus.offsetX = 0.673113F;
+        this.Ogyginus.offsetY = 0.717337F;
+        this.Ogyginus.offsetX = 0.823723F;
         this.Ogyginus.offsetZ = 4.0F;
-        this.Ogyginus.rotateAngleY = (float) Math.toRadians(180);
-        this.Ogyginus.rotateAngleX = (float) Math.toRadians(73);
-        this.Ogyginus.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Ogyginus.rotateAngleY = (float) Math.toRadians(230);
+        this.Ogyginus.rotateAngleX = (float) Math.toRadians(46);
+        this.Ogyginus.rotateAngleZ = (float) Math.toRadians(0);
         this.Ogyginus.scaleChildren = true;
-        float scaler = 0.494742F;
+        float scaler = 0.554111F;
         this.Ogyginus.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

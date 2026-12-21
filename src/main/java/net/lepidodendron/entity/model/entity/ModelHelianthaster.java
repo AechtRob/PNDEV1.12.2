@@ -626,14 +626,14 @@ public class ModelHelianthaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -6.662981F;
-        this.root.offsetX = 0.013831F;
+        this.root.offsetY = -6.613461F;
+        this.root.offsetX = -0.058295F;
         this.root.offsetZ = 2.0F;
-        this.root.rotateAngleY = (float) Math.toRadians(180);
-        this.root.rotateAngleX = (float) Math.toRadians(73);
-        this.root.rotateAngleZ = (float) Math.toRadians(-32);
+        this.root.rotateAngleY = (float) Math.toRadians(230);
+        this.root.rotateAngleX = (float) Math.toRadians(46);
+        this.root.rotateAngleZ = (float) Math.toRadians(0);
         this.root.scaleChildren = true;
-        float scaler = 2.847036F;
+        float scaler = 3.18868F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(arma, 0.0F, -0.2F, 0.0F);

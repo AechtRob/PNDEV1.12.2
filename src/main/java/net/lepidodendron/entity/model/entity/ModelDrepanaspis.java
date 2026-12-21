@@ -207,14 +207,14 @@ public class ModelDrepanaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.727805F;
-        this.body.offsetX = 0.324177F;
+        this.body.offsetY = -0.54397F;
+        this.body.offsetX = 0.237579F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 1.888277F;
+        float scaler = 1.882769F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.1F, -0.05F);

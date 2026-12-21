@@ -191,14 +191,14 @@ public class ModelGantarostrataspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Gantarostrataspis.offsetY = -2.024254F;
-        this.Gantarostrataspis.offsetX = 0.404809F;
+        this.Gantarostrataspis.offsetY = -1.799003F;
+        this.Gantarostrataspis.offsetX = 0.490516F;
         this.Gantarostrataspis.offsetZ = 2.0F;
-        this.Gantarostrataspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Gantarostrataspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Gantarostrataspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Gantarostrataspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Gantarostrataspis.rotateAngleX = (float) Math.toRadians(39);
+        this.Gantarostrataspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Gantarostrataspis.scaleChildren = true;
-        float scaler = 2.169478F;
+        float scaler = 2.279812F;
         this.Gantarostrataspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Tail1, -0.2F, 0.3F, 0.0F);

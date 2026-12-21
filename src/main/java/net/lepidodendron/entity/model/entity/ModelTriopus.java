@@ -177,13 +177,13 @@ public class ModelTriopus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.triopus.offsetY = -3.825139F;
-        this.triopus.offsetX = 0.013646F;
-        this.triopus.rotateAngleY = (float) Math.toRadians(180);
-        this.triopus.rotateAngleX = (float) Math.toRadians(61);
-        this.triopus.rotateAngleZ = (float) Math.toRadians(-52);
+        this.triopus.offsetY = -2.762365F;
+        this.triopus.offsetX = -0.657491F;
+        this.triopus.rotateAngleY = (float) Math.toRadians(230);
+        this.triopus.rotateAngleX = (float) Math.toRadians(39);
+        this.triopus.rotateAngleZ = (float) Math.toRadians(0);
         this.triopus.scaleChildren = true;
-        float scaler = 8.319851F;
+        float scaler = 9.318233F;
         this.triopus.setScale(scaler, scaler, scaler);
         //Start of pose:
 

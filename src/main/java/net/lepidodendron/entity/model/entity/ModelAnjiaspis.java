@@ -177,13 +177,13 @@ public class ModelAnjiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.563475F;
-        this.head.offsetX = 0.891954F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(61);
-        this.head.rotateAngleZ = (float) Math.toRadians(-52);
+        this.head.offsetY = -1.058535F;
+        this.head.offsetX = 0.704663F;
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(30);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 5.012393F;
+        float scaler = 5.554472F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
 

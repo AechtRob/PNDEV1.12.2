@@ -35,13 +35,13 @@ public class ModelYorgia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -1.677147F;
-        this.bone.offsetX = -0.013438F;
-        this.bone.rotateAngleY = (float) Math.toRadians(180);
-        this.bone.rotateAngleX = (float) Math.toRadians(73);
-        this.bone.rotateAngleZ = (float) Math.toRadians(-32);
+        this.bone.offsetY = -1.634563F;
+        this.bone.offsetX = -0.058004F;
+        this.bone.rotateAngleY = (float) Math.toRadians(230);
+        this.bone.rotateAngleX = (float) Math.toRadians(46);
+        this.bone.rotateAngleZ = (float) Math.toRadians(0);
         this.bone.scaleChildren = true;
-        float scaler = 2.570753F;
+        float scaler = 2.879243F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
 

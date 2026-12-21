@@ -258,14 +258,14 @@ public class ModelMixopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -1.818579F;
-        this.carapace.offsetX = 0.466517F;
+        this.carapace.offsetY = -0.936008F;
+        this.carapace.offsetX = 0.100524F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float) Math.toRadians(180);
-        this.carapace.rotateAngleX = (float) Math.toRadians(61);
-        this.carapace.rotateAngleZ = (float) Math.toRadians(-52);
+        this.carapace.rotateAngleY = (float) Math.toRadians(230);
+        this.carapace.rotateAngleX = (float) Math.toRadians(30);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(0);
         this.carapace.scaleChildren = true;
-        float scaler = 0.94854F;
+        float scaler = 1.062365F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.05F, 0.05F, 0.0F);

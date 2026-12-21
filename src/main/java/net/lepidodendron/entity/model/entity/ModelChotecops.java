@@ -260,14 +260,14 @@ public class ModelChotecops extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.653272F;
-        this.Body.offsetX = -0.148613F;
+        this.Body.offsetY = -0.549486F;
+        this.Body.offsetX = -0.136222F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 1.26562F;
+        float scaler = 1.417494F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

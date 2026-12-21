@@ -312,14 +312,14 @@ public class ModelAustrolimulus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.060021F;
-        this.carapace.offsetX = 0.2627F;
+        this.carapace.offsetY = -0.125406F;
+        this.carapace.offsetX = 0.368835F;
         this.carapace.offsetZ = 1.8F;
-        this.carapace.rotateAngleY = (float) Math.toRadians(180);
-        this.carapace.rotateAngleX = (float) Math.toRadians(73);
-        this.carapace.rotateAngleZ = (float) Math.toRadians(-18);
+        this.carapace.rotateAngleY = (float) Math.toRadians(230);
+        this.carapace.rotateAngleX = (float) Math.toRadians(39);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(0);
         this.carapace.scaleChildren = true;
-        float scaler = 0.899985F;
+        float scaler = 1.007983F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

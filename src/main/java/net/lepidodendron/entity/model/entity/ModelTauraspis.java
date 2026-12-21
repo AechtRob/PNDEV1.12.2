@@ -287,14 +287,14 @@ public class ModelTauraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Tauraspis.offsetY = -2.751603F;
-        this.Tauraspis.offsetX = 0.776818F;
+        this.Tauraspis.offsetY = -1.833266F;
+        this.Tauraspis.offsetX = 0.63584F;
         this.Tauraspis.offsetZ = 2.0F;
-        this.Tauraspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Tauraspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Tauraspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Tauraspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Tauraspis.rotateAngleX = (float) Math.toRadians(30);
+        this.Tauraspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Tauraspis.scaleChildren = true;
-        float scaler = 2.38498F;
+        float scaler = 2.584127F;
         this.Tauraspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0436F, 0.0F, 0.0F);

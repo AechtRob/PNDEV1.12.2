@@ -530,14 +530,14 @@ public class ModelPlumulites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -1.025914F;
-        this.base.offsetX = 0.959438F;
+        this.base.offsetY = -0.875756F;
+        this.base.offsetX = 0.865354F;
         this.base.offsetZ = 2.0F;
-        this.base.rotateAngleY = (float) Math.toRadians(180);
-        this.base.rotateAngleX = (float) Math.toRadians(61);
-        this.base.rotateAngleZ = (float) Math.toRadians(-52);
+        this.base.rotateAngleY = (float) Math.toRadians(230);
+        this.base.rotateAngleX = (float) Math.toRadians(46);
+        this.base.rotateAngleZ = (float) Math.toRadians(0);
         this.base.scaleChildren = true;
-        float scaler = 3.026188F;
+        float scaler = 3.024888F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

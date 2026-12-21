@@ -351,14 +351,14 @@ public class ModelEpipetalichthys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.850938F;
-        this.main.offsetX = 0.406721F;
+        this.main.offsetY = -0.577249F;
+        this.main.offsetX = 0.268335F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.33069F;
+        float scaler = 2.610373F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

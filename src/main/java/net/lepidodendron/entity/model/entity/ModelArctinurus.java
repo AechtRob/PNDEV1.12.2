@@ -391,13 +391,13 @@ public class ModelArctinurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.112399F;
-        this.body.offsetX = 0.567106F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.offsetY = -1.223655F;
+        this.body.offsetX = 0.79702F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 2.773392F;
+        float scaler = 3.106199F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

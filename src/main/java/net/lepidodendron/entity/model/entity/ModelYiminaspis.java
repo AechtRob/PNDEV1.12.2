@@ -328,14 +328,14 @@ public class ModelYiminaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.268461F;
-        this.main.offsetX = 0.374975F;
+        this.main.offsetY = 0.073002F;
+        this.main.offsetX = 0.201977F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.632415F;
+        float scaler = 2.815317F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

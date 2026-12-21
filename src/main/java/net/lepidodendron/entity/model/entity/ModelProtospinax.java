@@ -189,14 +189,14 @@ public class ModelProtospinax extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.210255F;
-        this.base.offsetX = 0.200362F;
+        this.base.offsetY = -0.40143F;
+        this.base.offsetX = 0.300321F;
         this.base.offsetZ = 2.0F;
-        this.base.rotateAngleY = (float) Math.toRadians(180);
-        this.base.rotateAngleX = (float) Math.toRadians(73);
-        this.base.rotateAngleZ = (float) Math.toRadians(-32);
+        this.base.rotateAngleY = (float) Math.toRadians(230);
+        this.base.rotateAngleX = (float) Math.toRadians(30);
+        this.base.rotateAngleZ = (float) Math.toRadians(0);
         this.base.scaleChildren = true;
-        float scaler = 0.656704F;
+        float scaler = 0.735508F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body1, 0.0F, -0.1F, 0.0F);

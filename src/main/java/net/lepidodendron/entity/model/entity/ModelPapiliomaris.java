@@ -155,14 +155,14 @@ public class ModelPapiliomaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.53265F;
-        this.body.offsetX = -0.055826F;
+        this.body.offsetY = -0.48702F;
+        this.body.offsetX = -0.065067F;
         this.body.offsetZ = 2.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.79184F;
+        float scaler = 0.886861F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

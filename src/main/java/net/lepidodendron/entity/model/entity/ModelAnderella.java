@@ -253,14 +253,14 @@ public class ModelAnderella extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.92472F;
-        this.body.offsetX = 1.465087F;
+        this.body.offsetY = -1.547359F;
+        this.body.offsetX = 1.934779F;
         this.body.offsetZ = 1.0F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 5.888664F;
+        float scaler = 6.272379F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);

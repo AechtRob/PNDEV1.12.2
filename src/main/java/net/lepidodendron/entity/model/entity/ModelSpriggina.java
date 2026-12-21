@@ -129,13 +129,13 @@ public class ModelSpriggina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body1.offsetY = -1.997904F;
-        this.body1.offsetX = 0.950363F;
-        this.body1.rotateAngleY = (float) Math.toRadians(180);
-        this.body1.rotateAngleX = (float) Math.toRadians(61);
-        this.body1.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body1.offsetY = -1.514013F;
+        this.body1.offsetX = 0.774758F;
+        this.body1.rotateAngleY = (float) Math.toRadians(230);
+        this.body1.rotateAngleX = (float) Math.toRadians(46);
+        this.body1.rotateAngleZ = (float) Math.toRadians(0);
         this.body1.scaleChildren = true;
-        float scaler = 4.377277F;
+        float scaler = 4.79073F;
         this.body1.setScale(scaler, scaler, scaler);
         //Start of pose:
 

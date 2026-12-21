@@ -12,7 +12,10 @@ import net.minecraft.advancements.AdvancementManager;
 import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityList;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.MultiPartEntityPart;
+import net.minecraft.entity.boss.EntityDragon;
 import net.minecraft.entity.boss.EntityWither;
 import net.minecraft.entity.monster.EntityIronGolem;
 import net.minecraft.entity.monster.EntitySnowman;
@@ -844,21 +847,17 @@ public class LepidodendronBookSubscribers {
 			}
 
 			// Resolve the actual target before checking its advancement, including submarine clicks.
+			if (entityClicked instanceof MultiPartEntityPart && ((MultiPartEntityPart) entityClicked).parent instanceof EntityDragon) {
+				entityClicked = (EntityDragon) ((MultiPartEntityPart) entityClicked).parent;
+			}
 			EntityPlayer player = event.getEntityPlayer();
 			if (entityClicked instanceof IAdvancementGranter) {
 				if (player instanceof EntityPlayerMP) {
 					triggerAdvancement((IAdvancementGranter) entityClicked, (EntityPlayerMP) player);
 				}
 			} else {
-				// Vanilla entities cannot implement the mod's interface.
-				CustomTrigger trigger;
-				if (entityClicked instanceof EntitySnowman) {
-					trigger = ModTriggers.CLICK_SNOW_GOLEM;
-				} else if (entityClicked instanceof EntityIronGolem) {
-					trigger = ModTriggers.CLICK_IRON_GOLEM;
-				} else if (entityClicked instanceof EntityWither) {
-					trigger = ModTriggers.CLICK_WITHER;
-				} else {
+				CustomTrigger trigger = getVanillaMobTrigger(entityClicked);
+				if (trigger == null) {
 					return;
 				}
 				if (player instanceof EntityPlayerMP) {
@@ -868,6 +867,66 @@ public class LepidodendronBookSubscribers {
 			player.swingArm(event.getHand());
 			deliverStatsEntity(event, entityClicked);
 			event.setCanceled(true);
+		}
+	}
+
+	private static CustomTrigger getVanillaMobTrigger(Entity target) {
+		// Preserve the existing golem and Wither checks, including subclasses.
+		if (target instanceof EntitySnowman) return ModTriggers.CLICK_SNOW_GOLEM;
+		if (target instanceof EntityIronGolem) return ModTriggers.CLICK_IRON_GOLEM;
+		if (target instanceof EntityWither) return ModTriggers.CLICK_WITHER;
+
+		// Match exact registry IDs so subclasses such as husks and cave spiders get their own entries.
+		ResourceLocation id = target == null ? null : EntityList.getKey(target);
+		if (id == null || !"minecraft".equals(id.getNamespace())) return null;
+		switch (id.getPath()) {
+			case "bat": return ModTriggers.CLICK_BAT;
+			case "blaze": return ModTriggers.CLICK_BLAZE;
+			case "cave_spider": return ModTriggers.CLICK_CAVE_SPIDER;
+			case "chicken": return ModTriggers.CLICK_CHICKEN;
+			case "cow": return ModTriggers.CLICK_COW;
+			case "creeper": return ModTriggers.CLICK_CREEPER;
+			case "donkey": return ModTriggers.CLICK_DONKEY;
+			case "elder_guardian": return ModTriggers.CLICK_ELDER_GUARDIAN;
+			case "ender_dragon": return ModTriggers.CLICK_ENDER_DRAGON;
+			case "enderman": return ModTriggers.CLICK_ENDERMAN;
+			case "endermite": return ModTriggers.CLICK_ENDERMITE;
+			case "evocation_illager": return ModTriggers.CLICK_EVOCATION_ILLAGER;
+			case "ghast": return ModTriggers.CLICK_GHAST;
+			case "giant": return ModTriggers.CLICK_GIANT;
+			case "guardian": return ModTriggers.CLICK_GUARDIAN;
+			case "horse": return ModTriggers.CLICK_HORSE;
+			case "husk": return ModTriggers.CLICK_HUSK;
+			case "illusion_illager": return ModTriggers.CLICK_ILLUSION_ILLAGER;
+			case "llama": return ModTriggers.CLICK_LLAMA;
+			case "magma_cube": return ModTriggers.CLICK_MAGMA_CUBE;
+			case "mooshroom": return ModTriggers.CLICK_MOOSHROOM;
+			case "mule": return ModTriggers.CLICK_MULE;
+			case "ocelot": return ModTriggers.CLICK_OCELOT;
+			case "parrot": return ModTriggers.CLICK_PARROT;
+			case "pig": return ModTriggers.CLICK_PIG;
+			case "polar_bear": return ModTriggers.CLICK_POLAR_BEAR;
+			case "rabbit": return ModTriggers.CLICK_RABBIT;
+			case "sheep": return ModTriggers.CLICK_SHEEP;
+			case "shulker": return ModTriggers.CLICK_SHULKER;
+			case "silverfish": return ModTriggers.CLICK_SILVERFISH;
+			case "skeleton": return ModTriggers.CLICK_SKELETON;
+			case "skeleton_horse": return ModTriggers.CLICK_SKELETON_HORSE;
+			case "slime": return ModTriggers.CLICK_SLIME;
+			case "spider": return ModTriggers.CLICK_SPIDER;
+			case "squid": return ModTriggers.CLICK_SQUID;
+			case "stray": return ModTriggers.CLICK_STRAY;
+			case "vex": return ModTriggers.CLICK_VEX;
+			case "villager": return ModTriggers.CLICK_VILLAGER;
+			case "vindication_illager": return ModTriggers.CLICK_VINDICATION_ILLAGER;
+			case "witch": return ModTriggers.CLICK_WITCH;
+			case "wither_skeleton": return ModTriggers.CLICK_WITHER_SKELETON;
+			case "wolf": return ModTriggers.CLICK_WOLF;
+			case "zombie": return ModTriggers.CLICK_ZOMBIE;
+			case "zombie_horse": return ModTriggers.CLICK_ZOMBIE_HORSE;
+			case "zombie_pigman": return ModTriggers.CLICK_ZOMBIE_PIGMAN;
+			case "zombie_villager": return ModTriggers.CLICK_ZOMBIE_VILLAGER;
+			default: return null;
 		}
 	}
 

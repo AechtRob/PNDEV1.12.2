@@ -636,14 +636,14 @@ public class ModelBundenbachiellus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.909187F;
-        this.Body.offsetX = 0.38727F;
+        this.Body.offsetY = -1.50714F;
+        this.Body.offsetX = 0.585637F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(61);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 2.229968F;
+        float scaler = 2.337438F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(ArmfillamentL1, 0.0F, 0.2618F, 0.0F);

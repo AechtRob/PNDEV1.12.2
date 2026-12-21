@@ -546,14 +546,14 @@ public class ModelLochmanolenellus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Lochmanolenellus.offsetY = -0.280602F;
-        this.Lochmanolenellus.offsetX = 0.005041F;
+        this.Lochmanolenellus.offsetY = -0.262973F;
+        this.Lochmanolenellus.offsetX = 0.062632F;
         this.Lochmanolenellus.offsetZ = 2.0F;
-        this.Lochmanolenellus.rotateAngleY = (float) Math.toRadians(180);
-        this.Lochmanolenellus.rotateAngleX = (float) Math.toRadians(73);
-        this.Lochmanolenellus.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Lochmanolenellus.rotateAngleY = (float) Math.toRadians(230);
+        this.Lochmanolenellus.rotateAngleX = (float) Math.toRadians(46);
+        this.Lochmanolenellus.rotateAngleZ = (float) Math.toRadians(0);
         this.Lochmanolenellus.scaleChildren = true;
-        float scaler = 0.70851F;
+        float scaler = 0.793531F;
         this.Lochmanolenellus.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

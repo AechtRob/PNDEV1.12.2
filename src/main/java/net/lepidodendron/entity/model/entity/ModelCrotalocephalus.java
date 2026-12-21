@@ -480,14 +480,14 @@ public class ModelCrotalocephalus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Crotalocephalus.offsetY = -1.135009F;
-        this.Crotalocephalus.offsetX = 0.616373F;
+        this.Crotalocephalus.offsetY = -1.119467F;
+        this.Crotalocephalus.offsetX = 0.791625F;
         this.Crotalocephalus.offsetZ = 2.0F;
-        this.Crotalocephalus.rotateAngleY = (float) Math.toRadians(180);
-        this.Crotalocephalus.rotateAngleX = (float) Math.toRadians(61);
-        this.Crotalocephalus.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Crotalocephalus.rotateAngleY = (float) Math.toRadians(230);
+        this.Crotalocephalus.rotateAngleX = (float) Math.toRadians(30);
+        this.Crotalocephalus.rotateAngleZ = (float) Math.toRadians(0);
         this.Crotalocephalus.scaleChildren = true;
-        float scaler = 2.57541F;
+        float scaler = 2.441008F;
         this.Crotalocephalus.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

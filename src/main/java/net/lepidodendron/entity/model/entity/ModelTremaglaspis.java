@@ -234,13 +234,13 @@ public class ModelTremaglaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.tremaglaspis.offsetY = -3.918087F;
-        this.tremaglaspis.offsetX = -0.443733F;
-        this.tremaglaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.tremaglaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.tremaglaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.tremaglaspis.offsetY = -3.113999F;
+        this.tremaglaspis.offsetX = -0.84054F;
+        this.tremaglaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.tremaglaspis.rotateAngleX = (float) Math.toRadians(39);
+        this.tremaglaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.tremaglaspis.scaleChildren = true;
-        float scaler = 8.683281F;
+        float scaler = 9.725275F;
         this.tremaglaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

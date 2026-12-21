@@ -59,13 +59,13 @@ public class ModelHallidaya extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.335434F;
-        this.main.offsetX = 0.065321F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -2.125718F;
+        this.main.offsetX = -0.240153F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.521568F;
+        float scaler = 5.064156F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

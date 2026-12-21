@@ -386,14 +386,14 @@ public class ModelRetifacies extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Retifacies.offsetY = -0.381401F;
-        this.Retifacies.offsetX = 0.102849F;
+        this.Retifacies.offsetY = -0.279738F;
+        this.Retifacies.offsetX = 0.095811F;
         this.Retifacies.offsetZ = 2.0F;
-        this.Retifacies.rotateAngleY = (float) Math.toRadians(180);
-        this.Retifacies.rotateAngleX = (float) Math.toRadians(61);
-        this.Retifacies.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Retifacies.rotateAngleY = (float) Math.toRadians(230);
+        this.Retifacies.rotateAngleX = (float) Math.toRadians(46);
+        this.Retifacies.rotateAngleZ = (float) Math.toRadians(0);
         this.Retifacies.scaleChildren = true;
-        float scaler = 0.914763F;
+        float scaler = 0.984511F;
         this.Retifacies.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

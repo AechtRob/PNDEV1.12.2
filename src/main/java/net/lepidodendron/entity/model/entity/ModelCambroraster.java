@@ -184,14 +184,14 @@ public class ModelCambroraster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase.offsetY = -0.740419F;
-        this.bodybase.offsetX = -0.031557F;
+        this.bodybase.offsetY = -0.655231F;
+        this.bodybase.offsetX = -0.141561F;
         this.bodybase.offsetZ = 2.0F;
-        this.bodybase.rotateAngleY = (float) Math.toRadians(180);
-        this.bodybase.rotateAngleX = (float) Math.toRadians(73);
-        this.bodybase.rotateAngleZ = (float) Math.toRadians(-32);
+        this.bodybase.rotateAngleY = (float) Math.toRadians(230);
+        this.bodybase.rotateAngleX = (float) Math.toRadians(30);
+        this.bodybase.rotateAngleZ = (float) Math.toRadians(0);
         this.bodybase.scaleChildren = true;
-        float scaler = 2.026093F;
+        float scaler = 2.168214F;
         this.bodybase.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

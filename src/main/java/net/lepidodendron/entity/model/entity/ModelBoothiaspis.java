@@ -137,14 +137,14 @@ public class ModelBoothiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.882755F;
-        this.head.offsetX = 0.394642F;
+        this.head.offsetY = -0.470018F;
+        this.head.offsetX = -0.538489F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(61);
-        this.head.rotateAngleZ = (float) Math.toRadians(-52);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(39);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 3.966702F;
+        float scaler = 4.422492F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(tail, 0.0F, -0.2F, 0.0F);

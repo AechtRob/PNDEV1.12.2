@@ -703,13 +703,13 @@ public class ModelSelenopeltis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Selenopeltis.offsetY = -1.234182F;
-        this.Selenopeltis.offsetX = 0.506793F;
-        this.Selenopeltis.rotateAngleX = (float) Math.toRadians(73);
-        this.Selenopeltis.rotateAngleY = (float) Math.toRadians(180);
-        this.Selenopeltis.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Selenopeltis.offsetY = -1.570972F;
+        this.Selenopeltis.offsetX = 0.742338F;
+        this.Selenopeltis.rotateAngleX = (float) Math.toRadians(39);
+        this.Selenopeltis.rotateAngleY = (float) Math.toRadians(230);
+        this.Selenopeltis.rotateAngleZ = (float) Math.toRadians(0);
         this.Selenopeltis.scaleChildren = true;
-        float scaler = 1.80175F;
+        float scaler = 1.941855F;
         this.Selenopeltis.setScale(scaler, scaler, scaler);
         //Start of pose:
 

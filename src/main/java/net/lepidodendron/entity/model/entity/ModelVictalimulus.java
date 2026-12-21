@@ -285,14 +285,14 @@ public class ModelVictalimulus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.838754F;
-        this.carapace.offsetX = 0.095474F;
+        this.carapace.offsetY = -0.607182F;
+        this.carapace.offsetX = 0.011143F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float) Math.toRadians(180);
-        this.carapace.rotateAngleX = (float) Math.toRadians(61);
-        this.carapace.rotateAngleZ = (float) Math.toRadians(-52);
+        this.carapace.rotateAngleY = (float) Math.toRadians(230);
+        this.carapace.rotateAngleX = (float) Math.toRadians(39);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(0);
         this.carapace.scaleChildren = true;
-        float scaler = 2.256889F;
+        float scaler = 2.485657F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

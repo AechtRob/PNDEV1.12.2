@@ -155,14 +155,14 @@ public class ModelPlatycaraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.platycaraspis.offsetY = -1.558746F;
-        this.platycaraspis.offsetX = 0.341494F;
+        this.platycaraspis.offsetY = -1.169508F;
+        this.platycaraspis.offsetX = 0.670467F;
         this.platycaraspis.offsetZ = 2.0F;
-        this.platycaraspis.rotateAngleY = (float) Math.toRadians(180);
-        this.platycaraspis.rotateAngleX = (float) Math.toRadians(73);
-        this.platycaraspis.rotateAngleZ = (float) Math.toRadians(-32);
+        this.platycaraspis.rotateAngleY = (float) Math.toRadians(230);
+        this.platycaraspis.rotateAngleX = (float) Math.toRadians(39);
+        this.platycaraspis.rotateAngleZ = (float) Math.toRadians(0);
         this.platycaraspis.scaleChildren = true;
-        float scaler = 2.48204F;
+        float scaler = 2.536888F;
         this.platycaraspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Body1, 0.0F, 0.1F, 0.0F);

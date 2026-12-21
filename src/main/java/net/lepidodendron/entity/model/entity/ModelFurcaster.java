@@ -180,14 +180,14 @@ public class ModelFurcaster extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.core.offsetY = -4.542424F;
-        this.core.offsetX = 0.159679F;
+        this.core.offsetY = -4.964712F;
+        this.core.offsetX = 0.317026F;
         this.core.offsetZ = 2.0F;
-        this.core.rotateAngleY = (float) Math.toRadians(180);
-        this.core.rotateAngleX = (float) Math.toRadians(73);
-        this.core.rotateAngleZ = (float) Math.toRadians(-32);
+        this.core.rotateAngleY = (float) Math.toRadians(230);
+        this.core.rotateAngleX = (float) Math.toRadians(46);
+        this.core.rotateAngleZ = (float) Math.toRadians(0);
         this.core.scaleChildren = true;
-        float scaler = 2.114362F;
+        float scaler = 2.368085F;
         this.core.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(arm1a, 0.0F, 0.2F, -0.0F);

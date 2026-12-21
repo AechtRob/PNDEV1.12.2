@@ -37,13 +37,13 @@ public class ModelTemnoxa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.736417F;
-        this.main.offsetX = 0.100455F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -1.6324F;
+        this.main.offsetX = -0.001208F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.667443F;
+        float scaler = 5.007881F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

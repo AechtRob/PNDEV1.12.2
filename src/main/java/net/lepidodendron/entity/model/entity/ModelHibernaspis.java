@@ -275,14 +275,14 @@ public class ModelHibernaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.353919F;
-        this.Body.offsetX = 0.092287F;
+        this.Body.offsetY = -0.438706F;
+        this.Body.offsetX = 0.504286F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(61);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(30);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 2.684541F;
+        float scaler = 2.282593F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Tail1, -0.1F, 0.1F, 0.0F);

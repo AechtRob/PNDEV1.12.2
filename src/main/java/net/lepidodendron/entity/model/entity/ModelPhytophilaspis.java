@@ -315,14 +315,14 @@ public class ModelPhytophilaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.phytophilaspis.offsetY = -2.460373F;
-        this.phytophilaspis.offsetX = -0.561258F;
+        this.phytophilaspis.offsetY = -2.341663F;
+        this.phytophilaspis.offsetX = -0.581975F;
         this.phytophilaspis.offsetZ = 2.0F;
-        this.phytophilaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.phytophilaspis.rotateAngleX = (float) Math.toRadians(73);
-        this.phytophilaspis.rotateAngleZ = (float) Math.toRadians(-32);
+        this.phytophilaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.phytophilaspis.rotateAngleX = (float) Math.toRadians(46);
+        this.phytophilaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.phytophilaspis.scaleChildren = true;
-        float scaler = 2.671938F;
+        float scaler = 2.992571F;
         this.phytophilaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Cephalon, 0.0F, 0.05F, 0.0F);

@@ -281,14 +281,14 @@ public class ModelHelmetia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Helmetia.offsetY = -0.460396F;
-        this.Helmetia.offsetX = -0.03075F;
+        this.Helmetia.offsetY = -0.479527F;
+        this.Helmetia.offsetX = 0.044927F;
         this.Helmetia.offsetZ = 2.0F;
-        this.Helmetia.rotateAngleY = (float) Math.toRadians(180);
-        this.Helmetia.rotateAngleX = (float) Math.toRadians(73);
-        this.Helmetia.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Helmetia.rotateAngleY = (float) Math.toRadians(230);
+        this.Helmetia.rotateAngleX = (float) Math.toRadians(39);
+        this.Helmetia.rotateAngleZ = (float) Math.toRadians(0);
         this.Helmetia.scaleChildren = true;
-        float scaler = 0.773344F;
+        float scaler = 0.864882F;
         this.Helmetia.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

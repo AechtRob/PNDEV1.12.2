@@ -215,13 +215,13 @@ public class ModelMegalithomerus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -2.448289F;
-        this.base.offsetX = 0.172091F;
-        this.base.rotateAngleY = (float) Math.toRadians(180);
-        this.base.rotateAngleX = (float) Math.toRadians(73);
-        this.base.rotateAngleZ = (float) Math.toRadians(-32);
+        this.base.offsetY = -2.262188F;
+        this.base.offsetX = 0.186925F;
+        this.base.rotateAngleY = (float) Math.toRadians(230);
+        this.base.rotateAngleX = (float) Math.toRadians(39);
+        this.base.rotateAngleZ = (float) Math.toRadians(0);
         this.base.scaleChildren = true;
-        float scaler = 3.985607F;
+        float scaler = 4.219303F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
 

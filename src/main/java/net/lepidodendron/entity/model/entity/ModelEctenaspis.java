@@ -446,13 +446,13 @@ public class ModelEctenaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.163302F;
-        this.main.offsetX = -0.005298F;
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -2.113072F;
+        this.main.offsetX = -0.020296F;
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 5.454176F;
+        float scaler = 6.108677F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

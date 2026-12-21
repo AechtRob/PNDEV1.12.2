@@ -614,14 +614,14 @@ public class ModelUralichas extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Uralichas.offsetY = 0.657934F;
-        this.Uralichas.offsetX = 0.558985F;
+        this.Uralichas.offsetY = 0.685753F;
+        this.Uralichas.offsetX = 0.743831F;
         this.Uralichas.offsetZ = 4.0F;
-        this.Uralichas.rotateAngleY = (float) Math.toRadians(180);
-        this.Uralichas.rotateAngleX = (float) Math.toRadians(73);
-        this.Uralichas.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Uralichas.rotateAngleY = (float) Math.toRadians(230);
+        this.Uralichas.rotateAngleX = (float) Math.toRadians(46);
+        this.Uralichas.rotateAngleZ = (float) Math.toRadians(0);
         this.Uralichas.scaleChildren = true;
-        float scaler = 0.577685F;
+        float scaler = 0.647007F;
         this.Uralichas.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

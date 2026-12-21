@@ -141,14 +141,14 @@ public class ModelBohemoharpes extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.880634F;
-        this.main.offsetX = -0.276058F;
+        this.main.offsetY = -2.583454F;
+        this.main.offsetX = -0.377448F;
         this.main.offsetZ = 1.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 6.558286F;
+        float scaler = 7.179491F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

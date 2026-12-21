@@ -277,13 +277,13 @@ public class ModelHughmilleria extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.604039F;
-        this.Body.offsetX = 1.433561F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(61);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.offsetY = -0.500344F;
+        this.Body.offsetX = 0.411336F;
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(30);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 3.652855F;
+        float scaler = 4.091198F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body1, -0.2F, 0.0F, 0.0F);

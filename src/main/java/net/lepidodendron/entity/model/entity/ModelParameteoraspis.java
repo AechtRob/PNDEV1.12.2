@@ -317,14 +317,14 @@ public class ModelParameteoraspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Parameteoraspis.offsetY = -0.808999F;
-        this.Parameteoraspis.offsetX = 0.996615F;
+        this.Parameteoraspis.offsetY = -0.359032F;
+        this.Parameteoraspis.offsetX = 0.909503F;
         this.Parameteoraspis.offsetZ = 2.0F;
-        this.Parameteoraspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Parameteoraspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Parameteoraspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Parameteoraspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Parameteoraspis.rotateAngleX = (float) Math.toRadians(30);
+        this.Parameteoraspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Parameteoraspis.scaleChildren = true;
-        float scaler = 0.954447F;
+        float scaler = 1.047526F;
         this.Parameteoraspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body4, 0.0F, 0.1F, 0.0F);

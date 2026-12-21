@@ -421,14 +421,14 @@ public class ModelTerataspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.base.offsetY = -0.469912F;
-        this.base.offsetX = -0.063252F;
+        this.base.offsetY = -0.423433F;
+        this.base.offsetX = -0.036695F;
         this.base.offsetZ = 2.0F;
-        this.base.rotateAngleY = (float) Math.toRadians(180);
-        this.base.rotateAngleX = (float) Math.toRadians(73);
-        this.base.rotateAngleZ = (float) Math.toRadians(-32);
+        this.base.rotateAngleY = (float) Math.toRadians(230);
+        this.base.rotateAngleX = (float) Math.toRadians(46);
+        this.base.rotateAngleZ = (float) Math.toRadians(0);
         this.base.scaleChildren = true;
-        float scaler = 0.513866F;
+        float scaler = 0.57553F;
         this.base.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

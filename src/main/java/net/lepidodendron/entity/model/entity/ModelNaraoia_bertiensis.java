@@ -201,13 +201,13 @@ public class ModelNaraoia_bertiensis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.n_bertiensis.offsetY = -2.047131F;
-        this.n_bertiensis.offsetX = -0.316101F;
-        this.n_bertiensis.rotateAngleY = (float) Math.toRadians(180);
-        this.n_bertiensis.rotateAngleX = (float) Math.toRadians(73);
-        this.n_bertiensis.rotateAngleZ = (float) Math.toRadians(-32);
+        this.n_bertiensis.offsetY = -1.307775F;
+        this.n_bertiensis.offsetX = -0.596214F;
+        this.n_bertiensis.rotateAngleY = (float) Math.toRadians(230);
+        this.n_bertiensis.rotateAngleX = (float) Math.toRadians(30);
+        this.n_bertiensis.rotateAngleZ = (float) Math.toRadians(0);
         this.n_bertiensis.scaleChildren = true;
-        float scaler = 5.492173F;
+        float scaler = 6.151234F;
         this.n_bertiensis.setScale(scaler, scaler, scaler);
         //Start of pose:
 

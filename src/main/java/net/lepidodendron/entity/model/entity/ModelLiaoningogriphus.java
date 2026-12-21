@@ -240,13 +240,13 @@ public class ModelLiaoningogriphus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -2.046164F;
-        this.body.offsetX = 0.18868F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.offsetY = -2.021532F;
+        this.body.offsetX = 0.34239F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 4.450058F;
+        float scaler = 4.766893F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

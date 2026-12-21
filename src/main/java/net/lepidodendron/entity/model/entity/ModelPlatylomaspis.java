@@ -239,14 +239,14 @@ public class ModelPlatylomaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Platylomaspis.offsetY = -2.644752F;
-        this.Platylomaspis.offsetX = 0.790569F;
+        this.Platylomaspis.offsetY = -1.765922F;
+        this.Platylomaspis.offsetX = -0.363492F;
         this.Platylomaspis.offsetZ = 2.0F;
-        this.Platylomaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Platylomaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Platylomaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Platylomaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Platylomaspis.rotateAngleX = (float) Math.toRadians(39);
+        this.Platylomaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Platylomaspis.scaleChildren = true;
-        float scaler = 2.55819F;
+        float scaler = 2.582079F;
         this.Platylomaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Body2, 0.1F, 0.05F, 0.0F);

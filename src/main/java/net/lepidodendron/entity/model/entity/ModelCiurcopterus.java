@@ -426,14 +426,14 @@ public class ModelCiurcopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Ciurcopterus.offsetY = -1.090456F;
-        this.Ciurcopterus.offsetX = 0.068419F;
+        this.Ciurcopterus.offsetY = -0.888962F;
+        this.Ciurcopterus.offsetX = 0.036228F;
         this.Ciurcopterus.offsetZ = 2.0F;
-        this.Ciurcopterus.rotateAngleY = (float) Math.toRadians(180);
-        this.Ciurcopterus.rotateAngleX = (float) Math.toRadians(61);
-        this.Ciurcopterus.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Ciurcopterus.rotateAngleY = (float) Math.toRadians(230);
+        this.Ciurcopterus.rotateAngleX = (float) Math.toRadians(39);
+        this.Ciurcopterus.rotateAngleZ = (float) Math.toRadians(0);
         this.Ciurcopterus.scaleChildren = true;
-        float scaler = 1.443577F;
+        float scaler = 1.616806F;
         this.Ciurcopterus.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Body, 0.0F, 0.0F, 0.0F);

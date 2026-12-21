@@ -546,13 +546,13 @@ public class ModelTrimerus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Trimerus.offsetY = -0.326491F;
-        this.Trimerus.offsetX = -0.060987F;
-        this.Trimerus.rotateAngleX = (float) Math.toRadians(73);
-        this.Trimerus.rotateAngleY = (float) Math.toRadians(180);
-        this.Trimerus.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Trimerus.offsetY = -0.361911F;
+        this.Trimerus.offsetX = 0.044493F;
+        this.Trimerus.rotateAngleX = (float) Math.toRadians(30);
+        this.Trimerus.rotateAngleY = (float) Math.toRadians(230);
+        this.Trimerus.rotateAngleZ = (float) Math.toRadians(0);
         this.Trimerus.scaleChildren = true;
-        float scaler = 0.681327F;
+        float scaler = 0.675781F;
         this.Trimerus.setScale(scaler, scaler, scaler);
         //Start of pose:
 

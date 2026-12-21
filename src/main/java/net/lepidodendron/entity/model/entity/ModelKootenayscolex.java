@@ -2108,14 +2108,14 @@ public class ModelKootenayscolex extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body1.offsetY = -3.778854F;
-        this.body1.offsetX = 3.661341F;
+        this.body1.offsetY = -3.30731F;
+        this.body1.offsetX = 3.822724F;
         this.body1.offsetZ = 2.0F;
-        this.body1.rotateAngleY = (float) Math.toRadians(180);
-        this.body1.rotateAngleX = (float) Math.toRadians(73);
-        this.body1.rotateAngleZ = (float) Math.toRadians(-18);
+        this.body1.rotateAngleY = (float) Math.toRadians(230);
+        this.body1.rotateAngleX = (float) Math.toRadians(39);
+        this.body1.rotateAngleZ = (float) Math.toRadians(0);
         this.body1.scaleChildren = true;
-        float scaler = 5.154887F;
+        float scaler = 5.773473F;
         this.body1.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.2F, 0.0F);

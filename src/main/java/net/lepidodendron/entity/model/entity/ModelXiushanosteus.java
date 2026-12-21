@@ -210,13 +210,13 @@ public class ModelXiushanosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.root.offsetY = -2.495495F;
-        this.root.offsetX = -0.085315F;
-        this.root.rotateAngleY = (float) Math.toRadians(180);
-        this.root.rotateAngleX = (float) Math.toRadians(73);
-        this.root.rotateAngleZ = (float) Math.toRadians(-52);
+        this.root.offsetY = -2.142239F;
+        this.root.offsetX = -0.253469F;
+        this.root.rotateAngleY = (float) Math.toRadians(230);
+        this.root.rotateAngleX = (float) Math.toRadians(30);
+        this.root.rotateAngleZ = (float) Math.toRadians(0);
         this.root.scaleChildren = true;
-        float scaler = 3.388578F;
+        float scaler = 3.795207F;
         this.root.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

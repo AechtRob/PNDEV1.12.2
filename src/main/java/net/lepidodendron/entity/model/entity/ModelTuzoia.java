@@ -426,13 +426,13 @@ public class ModelTuzoia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.744395F;
-        this.body.offsetX = 0.494227F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(73);
-        this.body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.body.offsetY = -2.061191F;
+        this.body.offsetX = 0.275751F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(30);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 3.697163F;
+        float scaler = 3.784534F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

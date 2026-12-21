@@ -324,14 +324,14 @@ public class ModelNarrominaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.391643F;
-        this.main.offsetX = 0.603845F;
+        this.main.offsetY = -1.026581F;
+        this.main.offsetX = 0.216372F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 3.445242F;
+        float scaler = 3.722814F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

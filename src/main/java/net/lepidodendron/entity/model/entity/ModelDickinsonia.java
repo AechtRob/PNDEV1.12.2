@@ -40,13 +40,13 @@ public class ModelDickinsonia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.507594F;
-        this.Body.offsetX = -0.010113F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Body.offsetY = -0.471166F;
+        this.Body.offsetX = -0.039714F;
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(46);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 1.099713F;
+        float scaler = 1.231679F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

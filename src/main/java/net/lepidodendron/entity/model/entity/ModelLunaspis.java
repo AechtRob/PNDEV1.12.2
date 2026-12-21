@@ -344,14 +344,14 @@ public class ModelLunaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -1.295834F;
-        this.main.offsetX = 0.116087F;
+        this.main.offsetY = -1.211874F;
+        this.main.offsetX = 0.229051F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(30);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 1.760203F;
+        float scaler = 1.971427F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

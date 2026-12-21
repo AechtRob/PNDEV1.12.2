@@ -87,13 +87,13 @@ public class ModelParvancorina extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -2.130075F;
-        this.bone.offsetX = -0.22359F;
-        this.bone.rotateAngleY = (float) Math.toRadians(180);
-        this.bone.rotateAngleX = (float) Math.toRadians(73);
-        this.bone.rotateAngleZ = (float) Math.toRadians(-32);
+        this.bone.offsetY = -1.926133F;
+        this.bone.offsetX = -0.284414F;
+        this.bone.rotateAngleY = (float) Math.toRadians(230);
+        this.bone.rotateAngleX = (float) Math.toRadians(39);
+        this.bone.rotateAngleZ = (float) Math.toRadians(0);
         this.bone.scaleChildren = true;
-        float scaler = 4.461018F;
+        float scaler = 4.99634F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
 

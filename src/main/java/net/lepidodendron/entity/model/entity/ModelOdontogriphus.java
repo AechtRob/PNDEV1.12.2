@@ -105,14 +105,14 @@ public class ModelOdontogriphus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.all.offsetY = -0.438266F;
-        this.all.offsetX = 0.08005F;
+        this.all.offsetY = -0.344225F;
+        this.all.offsetX = -0.059855F;
         this.all.offsetZ = 2.0F;
-        this.all.rotateAngleY = (float) Math.toRadians(180);
-        this.all.rotateAngleX = (float) Math.toRadians(61);
-        this.all.rotateAngleZ = (float) Math.toRadians(-52);
+        this.all.rotateAngleY = (float) Math.toRadians(230);
+        this.all.rotateAngleX = (float) Math.toRadians(39);
+        this.all.rotateAngleZ = (float) Math.toRadians(0);
         this.all.scaleChildren = true;
-        float scaler = 1.19336F;
+        float scaler = 1.336563F;
         this.all.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(frontbit, 0.2F, 0.0F, 0.0F);

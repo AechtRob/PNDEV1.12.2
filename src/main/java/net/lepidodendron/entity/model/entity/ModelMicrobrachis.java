@@ -227,13 +227,13 @@ public class ModelMicrobrachis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -1.48831F;
-        this.body.offsetX = 1.661084F;
-        this.body.rotateAngleY = (float) Math.toRadians(180);
-        this.body.rotateAngleX = (float) Math.toRadians(61);
-        this.body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.body.offsetY = -0.842778F;
+        this.body.offsetX = 1.088481F;
+        this.body.rotateAngleY = (float) Math.toRadians(230);
+        this.body.rotateAngleX = (float) Math.toRadians(39);
+        this.body.rotateAngleZ = (float) Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 4.131942F;
+        float scaler = 4.316663F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
 

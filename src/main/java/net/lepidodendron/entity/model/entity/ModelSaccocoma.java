@@ -327,14 +327,14 @@ public class ModelSaccocoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Base.offsetY = -2.808963F;
-        this.Base.offsetX = 0.187417F;
+        this.Base.offsetY = -2.679129F;
+        this.Base.offsetX = -0.215799F;
         this.Base.offsetZ = 2.0F;
-        this.Base.rotateAngleY = (float) Math.toRadians(180);
-        this.Base.rotateAngleX = (float) Math.toRadians(73);
-        this.Base.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Base.rotateAngleY = (float) Math.toRadians(230);
+        this.Base.rotateAngleX = (float) Math.toRadians(30);
+        this.Base.rotateAngleZ = (float) Math.toRadians(0);
         this.Base.scaleChildren = true;
-        float scaler = 2.948893F;
+        float scaler = 3.086519F;
         this.Base.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Arm1, 0.3F, -0.3F, 0.0F);

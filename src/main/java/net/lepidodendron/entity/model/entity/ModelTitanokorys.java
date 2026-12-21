@@ -480,13 +480,13 @@ public class ModelTitanokorys extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Titanokorys.offsetY = -1.048522F;
-        this.Titanokorys.offsetX = -0.243983F;
-        this.Titanokorys.rotateAngleY = (float) Math.toRadians(180);
-        this.Titanokorys.rotateAngleX = (float) Math.toRadians(61);
-        this.Titanokorys.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Titanokorys.offsetY = -1.136954F;
+        this.Titanokorys.offsetX = -0.218326F;
+        this.Titanokorys.rotateAngleY = (float) Math.toRadians(230);
+        this.Titanokorys.rotateAngleX = (float) Math.toRadians(30);
+        this.Titanokorys.rotateAngleZ = (float) Math.toRadians(0);
         this.Titanokorys.scaleChildren = true;
-        float scaler = 1.906488F;
+        float scaler = 2.000866F;
         this.Titanokorys.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body1, 0.0F, -0.2F, 0.0F);

@@ -301,14 +301,14 @@ public class ModelRhinocarcinosoma extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Rhinocarcinosoma.offsetY = -1.497194F;
-        this.Rhinocarcinosoma.offsetX = 0.93029F;
+        this.Rhinocarcinosoma.offsetY = -0.885182F;
+        this.Rhinocarcinosoma.offsetX = 0.989326F;
         this.Rhinocarcinosoma.offsetZ = 2.0F;
-        this.Rhinocarcinosoma.rotateAngleY = (float) Math.toRadians(180);
-        this.Rhinocarcinosoma.rotateAngleX = (float) Math.toRadians(61);
-        this.Rhinocarcinosoma.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Rhinocarcinosoma.rotateAngleY = (float) Math.toRadians(230);
+        this.Rhinocarcinosoma.rotateAngleX = (float) Math.toRadians(39);
+        this.Rhinocarcinosoma.rotateAngleZ = (float) Math.toRadians(0);
         this.Rhinocarcinosoma.scaleChildren = true;
-        float scaler = 3.076802F;
+        float scaler = 3.446018F;
         this.Rhinocarcinosoma.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

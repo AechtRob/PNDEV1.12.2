@@ -1369,6 +1369,52 @@ public class ModTriggers
     public static final CustomTrigger CLICK_IRON_GOLEM = new CustomTrigger("pf_book_iron_golem");
     public static final CustomTrigger CLICK_SNOW_GOLEM = new CustomTrigger("pf_book_snow_golem");
     public static final CustomTrigger CLICK_WITHER = new CustomTrigger("pf_book_wither");
+    public static final CustomTrigger CLICK_BAT = new CustomTrigger("pf_book_bat");
+    public static final CustomTrigger CLICK_BLAZE = new CustomTrigger("pf_book_blaze");
+    public static final CustomTrigger CLICK_CAVE_SPIDER = new CustomTrigger("pf_book_cave_spider");
+    public static final CustomTrigger CLICK_CHICKEN = new CustomTrigger("pf_book_chicken");
+    public static final CustomTrigger CLICK_COW = new CustomTrigger("pf_book_cow");
+    public static final CustomTrigger CLICK_CREEPER = new CustomTrigger("pf_book_creeper");
+    public static final CustomTrigger CLICK_DONKEY = new CustomTrigger("pf_book_donkey");
+    public static final CustomTrigger CLICK_ELDER_GUARDIAN = new CustomTrigger("pf_book_elder_guardian");
+    public static final CustomTrigger CLICK_ENDER_DRAGON = new CustomTrigger("pf_book_ender_dragon");
+    public static final CustomTrigger CLICK_ENDERMAN = new CustomTrigger("pf_book_enderman");
+    public static final CustomTrigger CLICK_ENDERMITE = new CustomTrigger("pf_book_endermite");
+    public static final CustomTrigger CLICK_EVOCATION_ILLAGER = new CustomTrigger("pf_book_evocation_illager");
+    public static final CustomTrigger CLICK_GHAST = new CustomTrigger("pf_book_ghast");
+    public static final CustomTrigger CLICK_GIANT = new CustomTrigger("pf_book_giant");
+    public static final CustomTrigger CLICK_GUARDIAN = new CustomTrigger("pf_book_guardian");
+    public static final CustomTrigger CLICK_HORSE = new CustomTrigger("pf_book_horse");
+    public static final CustomTrigger CLICK_HUSK = new CustomTrigger("pf_book_husk");
+    public static final CustomTrigger CLICK_ILLUSION_ILLAGER = new CustomTrigger("pf_book_illusion_illager");
+    public static final CustomTrigger CLICK_LLAMA = new CustomTrigger("pf_book_llama");
+    public static final CustomTrigger CLICK_MAGMA_CUBE = new CustomTrigger("pf_book_magma_cube");
+    public static final CustomTrigger CLICK_MOOSHROOM = new CustomTrigger("pf_book_mooshroom");
+    public static final CustomTrigger CLICK_MULE = new CustomTrigger("pf_book_mule");
+    public static final CustomTrigger CLICK_OCELOT = new CustomTrigger("pf_book_ocelot");
+    public static final CustomTrigger CLICK_PARROT = new CustomTrigger("pf_book_parrot");
+    public static final CustomTrigger CLICK_PIG = new CustomTrigger("pf_book_pig");
+    public static final CustomTrigger CLICK_POLAR_BEAR = new CustomTrigger("pf_book_polar_bear");
+    public static final CustomTrigger CLICK_RABBIT = new CustomTrigger("pf_book_rabbit");
+    public static final CustomTrigger CLICK_SHEEP = new CustomTrigger("pf_book_sheep");
+    public static final CustomTrigger CLICK_SHULKER = new CustomTrigger("pf_book_shulker");
+    public static final CustomTrigger CLICK_SILVERFISH = new CustomTrigger("pf_book_silverfish");
+    public static final CustomTrigger CLICK_SKELETON = new CustomTrigger("pf_book_skeleton");
+    public static final CustomTrigger CLICK_SKELETON_HORSE = new CustomTrigger("pf_book_skeleton_horse");
+    public static final CustomTrigger CLICK_SLIME = new CustomTrigger("pf_book_slime");
+    public static final CustomTrigger CLICK_SPIDER = new CustomTrigger("pf_book_spider");
+    public static final CustomTrigger CLICK_SQUID = new CustomTrigger("pf_book_squid");
+    public static final CustomTrigger CLICK_STRAY = new CustomTrigger("pf_book_stray");
+    public static final CustomTrigger CLICK_VEX = new CustomTrigger("pf_book_vex");
+    public static final CustomTrigger CLICK_VILLAGER = new CustomTrigger("pf_book_villager");
+    public static final CustomTrigger CLICK_VINDICATION_ILLAGER = new CustomTrigger("pf_book_vindication_illager");
+    public static final CustomTrigger CLICK_WITCH = new CustomTrigger("pf_book_witch");
+    public static final CustomTrigger CLICK_WITHER_SKELETON = new CustomTrigger("pf_book_wither_skeleton");
+    public static final CustomTrigger CLICK_WOLF = new CustomTrigger("pf_book_wolf");
+    public static final CustomTrigger CLICK_ZOMBIE = new CustomTrigger("pf_book_zombie");
+    public static final CustomTrigger CLICK_ZOMBIE_HORSE = new CustomTrigger("pf_book_zombie_horse");
+    public static final CustomTrigger CLICK_ZOMBIE_PIGMAN = new CustomTrigger("pf_book_zombie_pigman");
+    public static final CustomTrigger CLICK_ZOMBIE_VILLAGER = new CustomTrigger("pf_book_zombie_villager");
     public static final CustomTrigger CLICK_ORCANOPTERUS = new CustomTrigger("pf_book_orcanopterus");
     public static final CustomTrigger CLICK_ONYCHOPTERELLA = new CustomTrigger("pf_book_onychopterella");
     public static final CustomTrigger CLICK_STROBILOPTERUS = new CustomTrigger("pf_book_strobilopterus");
@@ -3816,6 +3862,52 @@ public class ModTriggers
             CLICK_IRON_GOLEM,
             CLICK_SNOW_GOLEM,
             CLICK_WITHER,
+            CLICK_BAT,
+            CLICK_BLAZE,
+            CLICK_CAVE_SPIDER,
+            CLICK_CHICKEN,
+            CLICK_COW,
+            CLICK_CREEPER,
+            CLICK_DONKEY,
+            CLICK_ELDER_GUARDIAN,
+            CLICK_ENDER_DRAGON,
+            CLICK_ENDERMAN,
+            CLICK_ENDERMITE,
+            CLICK_EVOCATION_ILLAGER,
+            CLICK_GHAST,
+            CLICK_GIANT,
+            CLICK_GUARDIAN,
+            CLICK_HORSE,
+            CLICK_HUSK,
+            CLICK_ILLUSION_ILLAGER,
+            CLICK_LLAMA,
+            CLICK_MAGMA_CUBE,
+            CLICK_MOOSHROOM,
+            CLICK_MULE,
+            CLICK_OCELOT,
+            CLICK_PARROT,
+            CLICK_PIG,
+            CLICK_POLAR_BEAR,
+            CLICK_RABBIT,
+            CLICK_SHEEP,
+            CLICK_SHULKER,
+            CLICK_SILVERFISH,
+            CLICK_SKELETON,
+            CLICK_SKELETON_HORSE,
+            CLICK_SLIME,
+            CLICK_SPIDER,
+            CLICK_SQUID,
+            CLICK_STRAY,
+            CLICK_VEX,
+            CLICK_VILLAGER,
+            CLICK_VINDICATION_ILLAGER,
+            CLICK_WITCH,
+            CLICK_WITHER_SKELETON,
+            CLICK_WOLF,
+            CLICK_ZOMBIE,
+            CLICK_ZOMBIE_HORSE,
+            CLICK_ZOMBIE_PIGMAN,
+            CLICK_ZOMBIE_VILLAGER,
             CLICK_ORCANOPTERUS,
             CLICK_ONYCHOPTERELLA,
             CLICK_STROBILOPTERUS,

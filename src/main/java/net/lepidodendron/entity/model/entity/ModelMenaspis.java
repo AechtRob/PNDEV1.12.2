@@ -226,14 +226,14 @@ public class ModelMenaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Bodyfront.offsetY = -1.856487F;
-        this.Bodyfront.offsetX = 0.641627F;
+        this.Bodyfront.offsetY = -1.575154F;
+        this.Bodyfront.offsetX = 0.865937F;
         this.Bodyfront.offsetZ = 2.0F;
-        this.Bodyfront.rotateAngleY = (float) Math.toRadians(180);
-        this.Bodyfront.rotateAngleX = (float) Math.toRadians(61);
-        this.Bodyfront.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Bodyfront.rotateAngleY = (float) Math.toRadians(230);
+        this.Bodyfront.rotateAngleX = (float) Math.toRadians(30);
+        this.Bodyfront.rotateAngleZ = (float) Math.toRadians(0);
         this.Bodyfront.scaleChildren = true;
-        float scaler = 3.194478F;
+        float scaler = 3.529765F;
         this.Bodyfront.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

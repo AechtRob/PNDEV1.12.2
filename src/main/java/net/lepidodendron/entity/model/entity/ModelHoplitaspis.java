@@ -208,14 +208,14 @@ public class ModelHoplitaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.21384F;
-        this.Root.offsetX = 0.783991F;
+        this.Root.offsetY = -0.783132F;
+        this.Root.offsetX = 0.657025F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float) Math.toRadians(180);
-        this.Root.rotateAngleX = (float) Math.toRadians(61);
-        this.Root.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Root.rotateAngleY = (float) Math.toRadians(230);
+        this.Root.rotateAngleX = (float) Math.toRadians(46);
+        this.Root.rotateAngleZ = (float) Math.toRadians(0);
         this.Root.scaleChildren = true;
-        float scaler = 2.144597F;
+        float scaler = 2.216229F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Head, 0.0F, 0.05F, 0.0F);

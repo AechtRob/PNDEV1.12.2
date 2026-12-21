@@ -210,14 +210,14 @@ public class ModelGabreyaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.gabreyaspis.offsetY = -0.927596F;
-        this.gabreyaspis.offsetX = 0.361536F;
+        this.gabreyaspis.offsetY = -0.789522F;
+        this.gabreyaspis.offsetX = 0.137288F;
         this.gabreyaspis.offsetZ = 2.0F;
-        this.gabreyaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.gabreyaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.gabreyaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.gabreyaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.gabreyaspis.rotateAngleX = (float) Math.toRadians(30);
+        this.gabreyaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.gabreyaspis.scaleChildren = true;
-        float scaler = 2.532785F;
+        float scaler = 2.836719F;
         this.gabreyaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(tail, -0.2F, -0.4F, 0.0F);

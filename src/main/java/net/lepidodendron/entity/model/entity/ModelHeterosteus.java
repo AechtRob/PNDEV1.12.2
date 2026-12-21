@@ -328,14 +328,14 @@ public class ModelHeterosteus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bodybase.offsetY = -1.038489F;
-        this.bodybase.offsetX = -0.261158F;
+        this.bodybase.offsetY = -0.961655F;
+        this.bodybase.offsetX = -0.277832F;
         this.bodybase.offsetZ = 3.0F;
-        this.bodybase.rotateAngleY = (float) Math.toRadians(180);
-        this.bodybase.rotateAngleX = (float) Math.toRadians(61);
-        this.bodybase.rotateAngleZ = (float) Math.toRadians(-52);
+        this.bodybase.rotateAngleY = (float) Math.toRadians(230);
+        this.bodybase.rotateAngleX = (float) Math.toRadians(30);
+        this.bodybase.rotateAngleZ = (float) Math.toRadians(0);
         this.bodybase.scaleChildren = true;
-        float scaler = 0.570753F;
+        float scaler = 0.557325F;
         this.bodybase.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);

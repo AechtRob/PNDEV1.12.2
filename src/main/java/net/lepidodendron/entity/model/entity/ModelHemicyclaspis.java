@@ -190,14 +190,14 @@ public class ModelHemicyclaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -1.386628F;
-        this.head.offsetX = 0.041506F;
+        this.head.offsetY = -1.489561F;
+        this.head.offsetX = -0.003428F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(61);
-        this.head.rotateAngleZ = (float) Math.toRadians(-52);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(30);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 1.769539F;
+        float scaler = 1.981884F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, -0.2F, 0.2F, 0.0F);

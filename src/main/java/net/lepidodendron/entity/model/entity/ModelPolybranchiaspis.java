@@ -193,14 +193,14 @@ public class ModelPolybranchiaspis extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Polybranchiaspis.offsetY = -2.024722F;
-        this.Polybranchiaspis.offsetX = 0.639127F;
+        this.Polybranchiaspis.offsetY = -1.169779F;
+        this.Polybranchiaspis.offsetX = 0.324558F;
         this.Polybranchiaspis.offsetZ = 2.0F;
-        this.Polybranchiaspis.rotateAngleY = (float) Math.toRadians(180);
-        this.Polybranchiaspis.rotateAngleX = (float) Math.toRadians(61);
-        this.Polybranchiaspis.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Polybranchiaspis.rotateAngleY = (float) Math.toRadians(230);
+        this.Polybranchiaspis.rotateAngleX = (float) Math.toRadians(39);
+        this.Polybranchiaspis.rotateAngleZ = (float) Math.toRadians(0);
         this.Polybranchiaspis.scaleChildren = true;
-        float scaler = 4.301117F;
+        float scaler = 4.754637F;
         this.Polybranchiaspis.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

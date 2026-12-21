@@ -331,14 +331,14 @@ public class ModelEusarcana extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Eusarcana.offsetY = -1.039684F;
-        this.Eusarcana.offsetX = 0.25992F;
+        this.Eusarcana.offsetY = -0.764863F;
+        this.Eusarcana.offsetX = 0.257437F;
         this.Eusarcana.offsetZ = 2.0F;
-        this.Eusarcana.rotateAngleY = (float) Math.toRadians(180);
-        this.Eusarcana.rotateAngleX = (float) Math.toRadians(61);
-        this.Eusarcana.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Eusarcana.rotateAngleY = (float) Math.toRadians(230);
+        this.Eusarcana.rotateAngleX = (float) Math.toRadians(39);
+        this.Eusarcana.rotateAngleZ = (float) Math.toRadians(0);
         this.Eusarcana.scaleChildren = true;
-        float scaler = 1.130668F;
+        float scaler = 1.266348F;
         this.Eusarcana.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

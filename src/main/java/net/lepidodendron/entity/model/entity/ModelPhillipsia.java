@@ -269,14 +269,14 @@ public class ModelPhillipsia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -1.89207F;
-        this.Body.offsetX = -0.200715F;
+        this.Body.offsetY = -1.670832F;
+        this.Body.offsetX = -0.159613F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(61);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 3.143309F;
+        float scaler = 3.379571F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Body2, 0.0F, 0.05F, 0.0F);

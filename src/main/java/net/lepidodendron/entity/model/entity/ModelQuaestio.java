@@ -53,13 +53,13 @@ public class ModelQuaestio extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -3.038301F;
-        this.main.offsetX = -0.310752F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(73);
-        this.main.rotateAngleZ = (float) Math.toRadians(-32);
+        this.main.offsetY = -2.998559F;
+        this.main.offsetX = -0.592112F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(46);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.523538F;
+        float scaler = 5.066363F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

@@ -109,14 +109,14 @@ public class ModelBushizheia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.696221F;
-        this.Body.offsetX = -0.039632F;
+        this.Body.offsetY = -0.574571F;
+        this.Body.offsetX = -0.071842F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(39);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 0.93418F;
+        float scaler = 1.046282F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

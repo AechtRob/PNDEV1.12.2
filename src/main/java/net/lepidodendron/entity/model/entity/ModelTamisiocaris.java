@@ -659,14 +659,14 @@ public class ModelTamisiocaris extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.17788F;
-        this.Root.offsetX = 0.507297F;
+        this.Root.offsetY = -1.303635F;
+        this.Root.offsetX = 0.502822F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float) Math.toRadians(180);
-        this.Root.rotateAngleX = (float) Math.toRadians(61);
-        this.Root.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Root.rotateAngleY = (float) Math.toRadians(230);
+        this.Root.rotateAngleX = (float) Math.toRadians(30);
+        this.Root.rotateAngleZ = (float) Math.toRadians(0);
         this.Root.scaleChildren = true;
-        float scaler = 1.791457F;
+        float scaler = 2.006432F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(TailR3, 0.0F, 1.2217F, 0.1309F);

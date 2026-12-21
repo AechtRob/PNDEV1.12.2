@@ -599,14 +599,14 @@ public class ModelJianshanopodia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.450757F;
-        this.head.offsetX = 0.036625F;
+        this.head.offsetY = -0.306211F;
+        this.head.offsetX = 0.033697F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(73);
-        this.head.rotateAngleZ = (float) Math.toRadians(-32);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(46);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 0.629612F;
+        float scaler = 0.705165F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.0F, 0.0F, 0.0F);

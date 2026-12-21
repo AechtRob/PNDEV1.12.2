@@ -232,13 +232,13 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.timorebestia.offsetY = -2.688665F;
-        this.timorebestia.offsetX = -0.512419F;
-        this.timorebestia.rotateAngleY = (float) Math.toRadians(180);
-        this.timorebestia.rotateAngleX = (float) Math.toRadians(61);
-        this.timorebestia.rotateAngleZ = (float) Math.toRadians(-52);
+        this.timorebestia.offsetY = -2.388592F;
+        this.timorebestia.offsetX = -0.639973F;
+        this.timorebestia.rotateAngleY = (float) Math.toRadians(230);
+        this.timorebestia.rotateAngleX = (float) Math.toRadians(46);
+        this.timorebestia.rotateAngleZ = (float) Math.toRadians(0);
         this.timorebestia.scaleChildren = true;
-        float scaler = 2.548245F;
+        float scaler = 2.854034F;
         this.timorebestia.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(head, -0.1F, -0.1F, 0.0F);

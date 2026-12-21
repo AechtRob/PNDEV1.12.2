@@ -1022,13 +1022,13 @@ public class ModelPambdelurion extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Pambdelurion.offsetY = -2.271832F;
-        this.Pambdelurion.offsetX = -0.626733F;
-        this.Pambdelurion.rotateAngleY = (float) Math.toRadians(180);
-        this.Pambdelurion.rotateAngleX = (float) Math.toRadians(61);
-        this.Pambdelurion.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Pambdelurion.offsetY = -2.136557F;
+        this.Pambdelurion.offsetX = -0.520861F;
+        this.Pambdelurion.rotateAngleY = (float) Math.toRadians(230);
+        this.Pambdelurion.rotateAngleX = (float) Math.toRadians(46);
+        this.Pambdelurion.rotateAngleZ = (float) Math.toRadians(0);
         this.Pambdelurion.scaleChildren = true;
-        float scaler = 1.677173F;
+        float scaler = 1.878434F;
         this.Pambdelurion.setScale(scaler, scaler, scaler);
         //Start of pose:
 

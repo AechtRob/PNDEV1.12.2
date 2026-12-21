@@ -226,14 +226,14 @@ public class ModelDalmanites extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Body.offsetY = -0.467969F;
-        this.Body.offsetX = -0.045502F;
+        this.Body.offsetY = -0.400855F;
+        this.Body.offsetX = -0.012915F;
         this.Body.offsetZ = 2.0F;
-        this.Body.rotateAngleY = (float) Math.toRadians(180);
-        this.Body.rotateAngleX = (float) Math.toRadians(73);
-        this.Body.rotateAngleZ = (float) Math.toRadians(-32);
+        this.Body.rotateAngleY = (float) Math.toRadians(230);
+        this.Body.rotateAngleX = (float) Math.toRadians(46);
+        this.Body.rotateAngleZ = (float) Math.toRadians(0);
         this.Body.scaleChildren = true;
-        float scaler = 0.682834F;
+        float scaler = 0.764774F;
         this.Body.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

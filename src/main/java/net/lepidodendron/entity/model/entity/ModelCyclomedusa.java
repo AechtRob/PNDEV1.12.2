@@ -42,13 +42,13 @@ public class ModelCyclomedusa extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.bone.offsetY = -0.671641F;
-        this.bone.offsetX = 0.008583F;
-        this.bone.rotateAngleY = (float) Math.toRadians(180);
-        this.bone.rotateAngleX = (float) Math.toRadians(73);
-        this.bone.rotateAngleZ = (float) Math.toRadians(-32);
+        this.bone.offsetY = -0.621067F;
+        this.bone.offsetX = -0.03406F;
+        this.bone.rotateAngleY = (float) Math.toRadians(230);
+        this.bone.rotateAngleX = (float) Math.toRadians(30);
+        this.bone.rotateAngleZ = (float) Math.toRadians(0);
         this.bone.scaleChildren = true;
-        float scaler = 2.452087F;
+        float scaler = 2.570763F;
         this.bone.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

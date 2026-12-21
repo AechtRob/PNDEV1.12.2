@@ -247,13 +247,13 @@ public class ModelTlalocbatos extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.67347F;
-        this.main.offsetX = 0.058327F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.offsetY = -2.267983F;
+        this.main.offsetX = -0.150078F;
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 2.94728F;
+        float scaler = 3.035314F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 

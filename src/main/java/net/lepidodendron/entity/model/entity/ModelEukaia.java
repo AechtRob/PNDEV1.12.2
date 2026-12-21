@@ -364,14 +364,14 @@ public class ModelEukaia extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -2.009398F;
-        this.main.offsetX = 0.686162F;
+        this.main.offsetY = -1.491753F;
+        this.main.offsetX = 0.343497F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float) Math.toRadians(180);
-        this.main.rotateAngleX = (float) Math.toRadians(61);
-        this.main.rotateAngleZ = (float) Math.toRadians(-52);
+        this.main.rotateAngleY = (float) Math.toRadians(230);
+        this.main.rotateAngleX = (float) Math.toRadians(39);
+        this.main.rotateAngleZ = (float) Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 4.588894F;
+        float scaler = 4.875528F;
         this.main.setScale(scaler, scaler, scaler);
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:

@@ -279,14 +279,14 @@ public class ModelHibbertopterus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.carapace.offsetY = -0.207625F;
-        this.carapace.offsetX = 0.106089F;
+        this.carapace.offsetY = -0.201341F;
+        this.carapace.offsetX = 0.180271F;
         this.carapace.offsetZ = 2.0F;
-        this.carapace.rotateAngleY = (float) Math.toRadians(180);
-        this.carapace.rotateAngleX = (float) Math.toRadians(61);
-        this.carapace.rotateAngleZ = (float) Math.toRadians(-52);
+        this.carapace.rotateAngleY = (float) Math.toRadians(230);
+        this.carapace.rotateAngleX = (float) Math.toRadians(30);
+        this.carapace.rotateAngleZ = (float) Math.toRadians(0);
         this.carapace.scaleChildren = true;
-        float scaler = 0.629222F;
+        float scaler = 0.624273F;
         this.carapace.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

@@ -502,14 +502,14 @@ public class ModelKodymirus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.head.offsetY = -0.585747F;
-        this.head.offsetX = -0.24808F;
+        this.head.offsetY = -0.469458F;
+        this.head.offsetX = -0.204246F;
         this.head.offsetZ = 2.0F;
-        this.head.rotateAngleY = (float) Math.toRadians(180);
-        this.head.rotateAngleX = (float) Math.toRadians(73);
-        this.head.rotateAngleZ = (float) Math.toRadians(-32);
+        this.head.rotateAngleY = (float) Math.toRadians(230);
+        this.head.rotateAngleX = (float) Math.toRadians(30);
+        this.head.rotateAngleZ = (float) Math.toRadians(0);
         this.head.scaleChildren = true;
-        float scaler = 0.883905F;
+        float scaler = 0.989974F;
         this.head.setScale(scaler, scaler, scaler);
         //Start of pose:
         //End of pose, now render the model:

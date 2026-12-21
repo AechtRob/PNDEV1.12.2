@@ -233,14 +233,14 @@ public class ModelSqualoraja extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.Root.offsetY = -1.206597F;
-        this.Root.offsetX = -0.049025F;
+        this.Root.offsetY = -1.444267F;
+        this.Root.offsetX = -0.179744F;
         this.Root.offsetZ = 2.0F;
-        this.Root.rotateAngleY = (float) Math.toRadians(180);
-        this.Root.rotateAngleX = (float) Math.toRadians(61);
-        this.Root.rotateAngleZ = (float) Math.toRadians(-52);
+        this.Root.rotateAngleY = (float) Math.toRadians(230);
+        this.Root.rotateAngleX = (float) Math.toRadians(39);
+        this.Root.rotateAngleZ = (float) Math.toRadians(0);
         this.Root.scaleChildren = true;
-        float scaler = 1.730461F;
+        float scaler = 1.769346F;
         this.Root.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(Bodyback, 0.0F, -0.0436F, 0.0F);
