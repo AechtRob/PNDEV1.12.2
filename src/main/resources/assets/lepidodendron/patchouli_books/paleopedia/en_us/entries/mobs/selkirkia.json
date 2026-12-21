@@ -1,7 +1,7 @@
 {
 	"name": "Selkirkia",
 	"read_by_default": true,
-	"icon": "lepidodendron:selkirkia",
+	"icon": "paleopedia:textures/items/selkirkia_icon.png",
 	"category": "lepidodendron:mobs",
 	"turnin": "lepidodendron:pf_adv_book_selkirkia",
 	"pages": [

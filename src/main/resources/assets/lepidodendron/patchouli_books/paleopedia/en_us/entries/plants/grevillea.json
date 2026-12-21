@@ -1,7 +1,7 @@
 {
   "name": "Grevillea",
   "read_by_default": true,
-  "icon": "lepidodendron:grevillea",
+  "icon": "paleopedia:textures/items/grevillea_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_grevillea",
   "pages": [

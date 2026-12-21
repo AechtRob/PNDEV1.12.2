@@ -1,7 +1,7 @@
 {
   "name": "Algae, Green Filamentous",
   "read_by_default": true,
-  "icon": "lepidodendron:green_filamentous_algae_item",
+  "icon": "paleopedia:textures/items/green_filamentous_algae_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_green",
   "pages": [

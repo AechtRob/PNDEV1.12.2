@@ -1,7 +1,7 @@
 {
 	"name": "Nailiana",
 	"read_by_default": true,
-	"icon": "lepidodendron:nailiana_icon",
+	"icon": "paleopedia:textures/items/nailiana_icon.png",
 	"category": "lepidodendron:statics",
 	"turnin": "lepidodendron:pf_adv_book_nailiana",
 	"pages": [

@@ -1,7 +1,7 @@
 {
   "name": "Isopogon, Pink",
   "read_by_default": true,
-  "icon": "lepidodendron:isopogon_pink",
+  "icon": "paleopedia:textures/items/isopogon_pink_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_isopogon",
   "pages": [

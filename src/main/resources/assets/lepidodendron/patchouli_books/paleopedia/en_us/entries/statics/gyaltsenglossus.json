@@ -1,7 +1,7 @@
 {
 	"name": "Gyaltsenglossus",
 	"read_by_default": true,
-	"icon": "lepidodendron:gyaltsenglossus_icon",
+	"icon": "paleopedia:textures/items/gyaltsenglossus_icon.png",
 	"category": "lepidodendron:statics",
 	"turnin": "lepidodendron:pf_adv_book_gyaltsenglossus",
 	"pages": [

@@ -1,7 +1,7 @@
 {
   "name": "Mimetes",
   "read_by_default": true,
-  "icon": "lepidodendron:mimetes",
+  "icon": "paleopedia:textures/items/mimetes_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_mimetes",
   "pages": [

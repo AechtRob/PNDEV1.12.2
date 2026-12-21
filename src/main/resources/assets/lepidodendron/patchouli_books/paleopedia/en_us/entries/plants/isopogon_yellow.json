@@ -1,7 +1,7 @@
 {
   "name": "Isopogon, Yellow",
   "read_by_default": true,
-  "icon": "lepidodendron:isopogon_yellow",
+  "icon": "paleopedia:textures/items/isopogon_yellow_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_isopogon",
   "pages": [

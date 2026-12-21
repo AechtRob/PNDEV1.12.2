@@ -1,7 +1,7 @@
 {
   "name": "Bottlebrush",
   "read_by_default": true,
-  "icon": "lepidodendron:bottlebrush",
+  "icon": "paleopedia:textures/items/bottlebrush_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_bottlebrush",
   "pages": [

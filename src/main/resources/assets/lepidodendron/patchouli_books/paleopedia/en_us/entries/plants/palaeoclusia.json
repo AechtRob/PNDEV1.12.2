@@ -1,7 +1,7 @@
 {
   "name": "Paleoclusia",
   "read_by_default": true,
-  "icon": "lepidodendron:palaeoclusia",
+  "icon": "paleopedia:textures/items/palaeoclusia_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_palaeoclusia",
   "pages": [
