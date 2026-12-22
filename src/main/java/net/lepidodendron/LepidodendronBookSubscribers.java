@@ -522,7 +522,7 @@ public class LepidodendronBookSubscribers {
 		deliverStatsEntity(event, event.getTarget());
 	}
 
-	private void deliverStatsEntity(PlayerInteractEvent.EntityInteract event, Entity target) {
+	private void deliverStatsEntity(PlayerInteractEvent event, Entity target) {
 		String agePercent = "";
 		double maxHealth = 0;
 		double actualHealth = 0;
@@ -779,7 +779,26 @@ public class LepidodendronBookSubscribers {
 
 	@SubscribeEvent
 	public void onUseBook(PlayerInteractEvent.EntityInteract event) {
-		// click on entities:
+		useBookOnEntity(event, event.getTarget());
+	}
+
+	@SubscribeEvent
+	public void onUseBookOnDragon(PlayerInteractEvent.EntityInteractSpecific event) {
+		// Forge sends precise hits before the general interaction.
+		Entity target = resolveDragonPart(event.getTarget());
+		if (target instanceof EntityDragon) {
+			useBookOnEntity(event, target);
+		}
+	}
+
+	private static Entity resolveDragonPart(Entity target) {
+		if (target instanceof MultiPartEntityPart && ((MultiPartEntityPart) target).parent instanceof EntityDragon) {
+			return (EntityDragon) ((MultiPartEntityPart) target).parent;
+		}
+		return target;
+	}
+
+	private void useBookOnEntity(PlayerInteractEvent event, Entity entityClicked) {
 		if (!event.getItemStack().getItem().getRegistryName().toString().equalsIgnoreCase("patchouli:guide_book")) {
 			return;
 		}
@@ -788,7 +807,6 @@ public class LepidodendronBookSubscribers {
 				return;
 			}
 
-			Entity entityClicked = event.getTarget();
 			if (entityClicked != null && entityClicked instanceof PrehistoricFloraSubmarine) {
 				PrehistoricFloraSubmarine entityBoat = (PrehistoricFloraSubmarine) entityClicked;
 				if (event.getEntityPlayer().isRiding()) {
@@ -811,9 +829,7 @@ public class LepidodendronBookSubscribers {
 			}
 
 			// Resolve the actual target before checking its advancement, including submarine clicks.
-			if (entityClicked instanceof MultiPartEntityPart && ((MultiPartEntityPart) entityClicked).parent instanceof EntityDragon) {
-				entityClicked = (EntityDragon) ((MultiPartEntityPart) entityClicked).parent;
-			}
+			entityClicked = resolveDragonPart(entityClicked);
 			EntityPlayer player = event.getEntityPlayer();
 			if (entityClicked instanceof IAdvancementGranter) {
 				if (player instanceof EntityPlayerMP) {
@@ -840,6 +856,7 @@ public class LepidodendronBookSubscribers {
 		if (target instanceof EntitySnowman) return ModTriggers.CLICK_SNOW_GOLEM;
 		if (target instanceof EntityIronGolem) return ModTriggers.CLICK_IRON_GOLEM;
 		if (target instanceof EntityWither) return ModTriggers.CLICK_WITHER;
+		if (target instanceof EntityDragon) return ModTriggers.CLICK_ENDER_DRAGON;
 
 		// Match exact registry IDs so subclasses such as husks and cave spiders get their own entries.
 		ResourceLocation id = target == null ? null : EntityList.getKey(target);
@@ -853,7 +870,6 @@ public class LepidodendronBookSubscribers {
 			case "creeper": return ModTriggers.CLICK_CREEPER;
 			case "donkey": return ModTriggers.CLICK_DONKEY;
 			case "elder_guardian": return ModTriggers.CLICK_ELDER_GUARDIAN;
-			case "ender_dragon": return ModTriggers.CLICK_ENDER_DRAGON;
 			case "enderman": return ModTriggers.CLICK_ENDERMAN;
 			case "endermite": return ModTriggers.CLICK_ENDERMITE;
 			case "evocation_illager": return ModTriggers.CLICK_EVOCATION_ILLAGER;
