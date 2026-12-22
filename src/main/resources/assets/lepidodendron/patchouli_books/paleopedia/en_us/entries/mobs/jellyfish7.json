@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_jellyfish7",
 			"title": "Atlantic Sea Nettle",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early Cretaceous - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Semaeostomeae$(br)>Pelagiidae$(br)>$(o)Chrysaora"
+			"text": "$(l)Temporal Range:$() Late Cretaceous - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Semaeostomeae$(br)>Pelagiidae$(br)>$(o)Chrysaora"
 		},
 		{
 			"type": "entity",
@@ -23,7 +23,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_jellyfish7",
 			"type": "text",
-			"text": "Jellyfish in modern forms have existed since at least the Cambrian period, and in very similar forms before even then. This exact species is a modern species but entirely similar to what has existed since ancient times. The Atlantic sea nettle is a jellyfish which inhabits the Atlantic coast of the United States. These jellyfish can sting and is severe to smaller prey but is not potent enough to kill humans."
+			"text": "Jellyfish in modern forms have existed since at least the Cambrian period, and in very similar forms before even then. In Prehistoric Nature, the modern Atlantic sea nettle represents similar jellyfish from the Late Cretaceous onwards. The Atlantic sea nettle is a jellyfish which inhabits the Atlantic coast of the United States. These jellyfish can sting and is severe to smaller prey but is not potent enough to kill humans."
 		},
 		{
 			"type": "lepidodendron:diet",

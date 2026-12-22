@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",
 			"title": "Fletcheriana",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
 		},
 		{
 			"type": "lepidodendron:variant_preview",
