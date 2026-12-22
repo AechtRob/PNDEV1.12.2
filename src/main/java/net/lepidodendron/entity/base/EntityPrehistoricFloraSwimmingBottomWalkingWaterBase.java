@@ -199,6 +199,13 @@ public abstract class EntityPrehistoricFloraSwimmingBottomWalkingWaterBase exten
         return 20;
     }
 
+    @Override
+    public float getModelTurnRate() {
+        if (!getIsSwimming()) return 0.0F;
+        float rate = maxTurnAngle();
+        return rate < 10.0F ? rate : 0.0F;
+    }
+
     public float maxTurnAngle() {
         if (this.getIsFast() || this.isInLove() || (this.getEatTarget() != null)) {
             return 1000F;
@@ -640,7 +647,7 @@ public abstract class EntityPrehistoricFloraSwimmingBottomWalkingWaterBase exten
                 distanceY /= distance;
                 float angle = (float) (Math.atan2(distanceZ, distanceX) * 180.0D / Math.PI) - 90.0F;
 
-                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, angle, this.EntityBase.maxTurnAngle());
+                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, angle, Math.max(10.0F, this.EntityBase.maxTurnAngle()));
                 float speed = (float)getAISpeedSwim();
                 this.EntityBase.setAIMoveSpeed(speed);
 

@@ -201,6 +201,12 @@ public abstract class EntityPrehistoricFloraNautiloidBase extends EntityPrehisto
         return movingobjectposition == null || movingobjectposition.typeOfHit != RayTraceResult.Type.BLOCK;
     }
 
+    @Override
+    public float getModelTurnRate() {
+        float rate = maxTurnAngle();
+        return rate < 10.0F ? rate : 0.0F;
+    }
+
     public float maxTurnAngle() {
         if (this.getIsFast() || this.isInLove() || (this.getEatTarget() != null)) {
             return 1000F;
@@ -296,7 +302,7 @@ public abstract class EntityPrehistoricFloraNautiloidBase extends EntityPrehisto
                 //this.PrehistoricFloraFishBase.rotationYaw = this.limitAngle(this.PrehistoricFloraFishBase.rotationYaw, angle, 30.0F);
                 //this.PrehistoricFloraFishBase.setAIMoveSpeed(0.65F);
 
-                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, angle, this.EntityBase.maxTurnAngle());
+                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, angle, Math.max(10.0F, this.EntityBase.maxTurnAngle()));
                 this.EntityBase.setAIMoveSpeed(getAISpeedNautiloid());
                 //System.err.println("Setting speed!");
 

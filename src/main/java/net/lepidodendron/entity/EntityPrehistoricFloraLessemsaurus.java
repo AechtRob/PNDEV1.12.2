@@ -63,15 +63,14 @@ public class EntityPrehistoricFloraLessemsaurus extends EntityPrehistoricFloraLa
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		setgetMaxTurnDistancePerTick(10.0F);
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 2.0F + (18.0F - (18.0F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

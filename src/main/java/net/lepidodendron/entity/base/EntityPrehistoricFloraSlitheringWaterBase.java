@@ -52,7 +52,6 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 	private int jumpTicks;
 	public int slitherStage;
 	public boolean slitherState;
-	public int rotationStage;
 	public int slitherTickCycle;
 	private static final DataParameter<Integer> TICKS = EntityDataManager.createKey(EntityPrehistoricFloraSlitheringWaterBase.class, DataSerializers.VARINT);
 	private static final DataParameter<Integer> MATEABLE = EntityDataManager.createKey(EntityPrehistoricFloraSlitheringWaterBase.class, DataSerializers.VARINT);
@@ -442,9 +441,7 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 			double d1 = this.posY + (this.interpTargetY - this.posY) / (double)this.newPosRotationIncrements;
 			double d2 = this.posZ + (this.interpTargetZ - this.posZ) / (double)this.newPosRotationIncrements;
 			double d3 = MathHelper.wrapDegrees(this.interpTargetYaw - (double)this.rotationYaw);
-			if (this.rotationStage > 155) {
-				this.rotationYaw = (float) ((double) this.rotationYaw + Math.min(2, (d3 / (double) this.newPosRotationIncrements)));
-			}
+			this.rotationYaw = (float) (this.rotationYaw + d3 / this.newPosRotationIncrements);
 			this.rotationPitch = (float)((double)this.rotationPitch + (this.interpTargetPitch - (double)this.rotationPitch) / (double)this.newPosRotationIncrements);
 			--this.newPosRotationIncrements;
 			this.setPosition(d0, d1, d2);
@@ -527,13 +524,6 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 	{
 		int i = this.getAir();
 		super.onEntityUpdate();
-
-		if (!(rotationStage > 0)) {rotationStage = 0;}
-		if (rotationStage > 180) {
-			rotationStage = 1;
-		} else {
-			rotationStage = rotationStage + rand.nextInt(2);
-		}
 
 		if (!(slitherStage > 0)) {slitherStage = 0;}
 
@@ -719,9 +709,8 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 					return;
 				}
 
-				float turn = (EntityBase.getMaxTurnDistancePerTick());
 				float f9 = (float) (MathHelper.atan2(d1, d0) * (180D / Math.PI)) - 90;
-				this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, f9, turn);
+				this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, f9, 20.0F);
 				//this.EntityBase.setAIMoveSpeed((float) (this.speed * this.EntityBase.getEntityAttribute(SharedMonsterAttributes.MOVEMENT_SPEED).getAttributeValue()));
 
 				//float speed = getAISpeedLand();
@@ -774,4 +763,14 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 		this.inPFLove = 0;
 	}
 
+
+	@Override
+	public void onUpdate() {
+		float previousBody = this.renderYawOffset;
+		super.onUpdate();
+		if (world.isRemote) {
+			float rate = getMaxTurnDistancePerTick();
+			if (rate < 20.0F) ModelTurn.updateBody(this, previousBody, rate);
+		}
+	}
 }

@@ -68,7 +68,6 @@ public class EntityPrehistoricFloraOmeisaurus extends EntityPrehistoricFloraLand
 			tailBuffer = new ChainBuffer();
 		}
 		NOISE_ANIMATION = Animation.create(120);
-		setgetMaxTurnDistancePerTick(7.5F);
 	}
 
 	@Override
@@ -77,11 +76,11 @@ public class EntityPrehistoricFloraOmeisaurus extends EntityPrehistoricFloraLand
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 1.0F + (19F - (19F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

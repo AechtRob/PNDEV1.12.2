@@ -65,7 +65,11 @@ public class EntityPrehistoricFloraBajadasaurus extends EntityPrehistoricFloraLa
         if (FMLCommonHandler.instance().getSide().isClient()) {
             tailBuffer = new ChainBuffer();
         }
-        setgetMaxTurnDistancePerTick(10.0F);
+    }
+
+    @Override
+    public float getModelTurnRate() {
+        return getIsFast() || getLaying() || isInLove() ? 20.0F : 10.0F;
     }
 
     @Override

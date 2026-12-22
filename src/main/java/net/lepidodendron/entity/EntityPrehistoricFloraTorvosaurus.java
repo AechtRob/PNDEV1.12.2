@@ -72,7 +72,11 @@ public class EntityPrehistoricFloraTorvosaurus extends EntityPrehistoricFloraLan
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		setgetMaxTurnDistancePerTick(15.0F);
+	}
+
+	@Override
+	public float getModelTurnRate() {
+		return getIsFast() || getLaying() || isInLove() ? 20.0F : 15.0F;
 	}
 
 	@Override

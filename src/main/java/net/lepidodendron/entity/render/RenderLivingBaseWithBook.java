@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render;
 
+import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
+import net.lepidodendron.entity.base.ModelTurn;
 import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.client.renderer.GlStateManager;
@@ -65,7 +67,26 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
                 GlStateManager.popMatrix();
             }
             else {
-                super.doRender(entity, x, y, z, entityYaw, partialTicks);
+                ModelTurn.Look look = entity instanceof EntityPrehistoricFloraAgeableBase
+                        ? ((EntityPrehistoricFloraAgeableBase) entity).getModelLook() : null;
+                if (look == null || entity.isRiding() || isBookPageCaller(callerClass)) {
+                    super.doRender(entity, x, y, z, entityYaw, partialTicks);
+                    return;
+                }
+                float yaw = entity.rotationYawHead, lastYaw = entity.prevRotationYawHead;
+                float pitch = entity.rotationPitch, lastPitch = entity.prevRotationPitch;
+                try {
+                    entity.rotationYawHead = look.yaw;
+                    entity.prevRotationYawHead = look.previousYaw;
+                    entity.rotationPitch = look.pitch;
+                    entity.prevRotationPitch = look.previousPitch;
+                    super.doRender(entity, x, y, z, entityYaw, partialTicks);
+                } finally {
+                    entity.rotationYawHead = yaw;
+                    entity.prevRotationYawHead = lastYaw;
+                    entity.rotationPitch = pitch;
+                    entity.prevRotationPitch = lastPitch;
+                }
             }
         }
         catch (Exception e)

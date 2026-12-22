@@ -104,7 +104,6 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
     public int alarmCooldown;
     public int warnCooldown;
     public int ticksExistedAnimated;
-    public float getMaxTurnDistancePerTick;
     public int homeCooldown;
 
     public EntityPrehistoricFloraAgeableBase(World worldIn) {
@@ -117,7 +116,6 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         ROAR_ANIMATION = Animation.create(this.getRoarLength());
         LAY_ANIMATION = Animation.create(this.getLayLength());
         MAKE_NEST_ANIMATION = Animation.create(this.getLayLength()); //Same as laying length
-        getMaxTurnDistancePerTick = 20.0F;
     }
 
     public boolean ignoreSizeForAvoidance() {
@@ -155,24 +153,15 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         this.alarmTimer = this.ticksExisted;
     }
 
-    public void setgetMaxTurnDistancePerTick(float turn) {
-        this.getMaxTurnDistancePerTick = turn;
+    /** Degrees per client tick, or zero to use vanilla body rotation. */
+    public float getModelTurnRate() {
+        return 0.0F;
     }
 
-    public float getgetMaxTurnDistancePerTick() {
-        if (this.getIsFast() || this.getLaying() || this.isInLove()) {
-            return 20.0F;
-        }
-        if (!this.getNavigator().noPath()) {
-            if (this.getDistance(
-                    this.getNavigator().getPath().getFinalPathPoint().x,
-                    this.posY,
-                    this.getNavigator().getPath().getFinalPathPoint().z)
-                < this.width * 1.5) {
-                return 20.0F;
-            }
-        }
-        return this.getMaxTurnDistancePerTick;
+    private ModelTurn.Look modelLook;
+
+    public ModelTurn.Look getModelLook() {
+        return modelLook;
     }
 
     public int warnDistance() {
@@ -236,7 +225,18 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         if (!this.updateBlocked) {
             this.ticksExistedAnimated += this.animSpeedAdder();
         }
+        float previousBody = this.renderYawOffset;
         super.onUpdate();
+        if (world.isRemote) {
+            float rate = getModelTurnRate();
+            if (rate > 0.0F) {
+                ModelTurn.updateBody(this, previousBody, rate);
+                if (this instanceof EntityPrehistoricFloraLandBase) {
+                    if (modelLook == null) modelLook = new ModelTurn.Look();
+                    modelLook.update(this, rate);
+                }
+            }
+        }
     }
 
     public int animSpeedAdder() {

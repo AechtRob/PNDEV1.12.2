@@ -70,7 +70,6 @@ public class EntityPrehistoricFloraMamenchisaurus extends EntityPrehistoricFlora
 			tailBuffer = new ChainBuffer();
 		}
 		NOISE_ANIMATION = Animation.create(120);
-		setgetMaxTurnDistancePerTick(7.5F);
 	}
 
 	@Override
@@ -79,11 +78,11 @@ public class EntityPrehistoricFloraMamenchisaurus extends EntityPrehistoricFlora
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 1.0F + (19F - (19F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

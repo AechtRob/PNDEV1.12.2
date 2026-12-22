@@ -67,15 +67,14 @@ public class EntityPrehistoricFloraStegosaurus extends EntityPrehistoricFloraLan
 			tailBuffer = new ChainBuffer();
 		}
 		NOISE_ANIMATION = Animation.create(this.getRoarLength());
-		setgetMaxTurnDistancePerTick(7.5F);
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 8.0F + (12.0F - (12.0F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

@@ -66,7 +66,6 @@ public class EntityPrehistoricFloraFukuititan extends EntityPrehistoricFloraLand
 		maxWidth = 1.95F;
 		maxHeight = 2.9F;
 		maxHealthAgeable = 85.0D;
-		setgetMaxTurnDistancePerTick(15.5F);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -78,11 +77,11 @@ public class EntityPrehistoricFloraFukuititan extends EntityPrehistoricFloraLand
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 1.0F + (19F - (19F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

@@ -73,15 +73,14 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 		}
 		IDLE_1 = Animation.create(80);
 		IDLE_2 = Animation.create(160);
-		setgetMaxTurnDistancePerTick(10.0F);
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 8.0F + (12.0F - (12.0F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

@@ -694,9 +694,8 @@ public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityTa
                     return;
                 }
 
-                float turn = (EntityBase.getMaxTurnDistancePerTick());
                 float f9 = (float) (MathHelper.atan2(d1, d0) * (180D / Math.PI)) - 90;
-                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, f9, turn);
+                this.EntityBase.rotationYaw = this.limitAngle(this.EntityBase.rotationYaw, f9, 20.0F);
                 //this.EntityBase.setAIMoveSpeed((float) (this.speed * this.EntityBase.getEntityAttribute(SharedMonsterAttributes.MOVEMENT_SPEED).getAttributeValue()));
 
                 //float speed = getAISpeedLand();
@@ -764,4 +763,14 @@ public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityTa
         this.inPFLove = 0;
     }
 
+
+    @Override
+    public void onUpdate() {
+        float previousBody = this.renderYawOffset;
+        super.onUpdate();
+        if (world.isRemote) {
+            float rate = getMaxTurnDistancePerTick();
+            if (rate < 20.0F) ModelTurn.updateBody(this, previousBody, rate);
+        }
+    }
 }

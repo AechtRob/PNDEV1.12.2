@@ -69,7 +69,6 @@ public class EntityPrehistoricFloraDemandasaurus extends EntityPrehistoricFloraL
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		setgetMaxTurnDistancePerTick(10.0F);
 
 	}
 
@@ -79,11 +78,11 @@ public class EntityPrehistoricFloraDemandasaurus extends EntityPrehistoricFloraL
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 8.0F + (12.0F - (12.0F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

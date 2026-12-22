@@ -74,7 +74,6 @@ public class EntityPrehistoricFloraDicraeosaurus extends EntityPrehistoricFloraL
 		}
 		NOISE_ANIMATION = Animation.create(55);
 		SOCIAL_ANIMATION = Animation.create(163);
-		setgetMaxTurnDistancePerTick(10.0F);
 
 	}
 
@@ -84,11 +83,11 @@ public class EntityPrehistoricFloraDicraeosaurus extends EntityPrehistoricFloraL
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 8.0F + (12.0F - (12.0F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override

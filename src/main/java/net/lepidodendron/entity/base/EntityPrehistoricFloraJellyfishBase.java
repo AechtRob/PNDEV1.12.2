@@ -44,7 +44,6 @@ public abstract class EntityPrehistoricFloraJellyfishBase extends EntityTameable
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)
     public ChainBuffer chainBuffer;
-    public int rotationStage;
     private int jumpTicks;
     private static final DataParameter<Integer> TICKS = EntityDataManager.createKey(EntityPrehistoricFloraJellyfishBase.class, DataSerializers.VARINT);
     private static final DataParameter<Integer> MATEABLE = EntityDataManager.createKey(EntityPrehistoricFloraJellyfishBase.class, DataSerializers.VARINT);
@@ -321,9 +320,7 @@ public abstract class EntityPrehistoricFloraJellyfishBase extends EntityTameable
             double d1 = this.posY + (this.interpTargetY - this.posY) / (double)this.newPosRotationIncrements;
             double d2 = this.posZ + (this.interpTargetZ - this.posZ) / (double)this.newPosRotationIncrements;
             double d3 = MathHelper.wrapDegrees(this.interpTargetYaw - (double)this.rotationYaw);
-            if (this.rotationStage > 155) {
-                this.rotationYaw = (float) ((double) this.rotationYaw + Math.min(2, (d3 / (double) this.newPosRotationIncrements)));
-            }
+            this.rotationYaw = (float) (this.rotationYaw + d3 / this.newPosRotationIncrements);
             this.rotationPitch = (float)((double)this.rotationPitch + (this.interpTargetPitch - (double)this.rotationPitch) / (double)this.newPosRotationIncrements);
             --this.newPosRotationIncrements;
             this.setPosition(d0, d1, d2);
@@ -405,13 +402,6 @@ public abstract class EntityPrehistoricFloraJellyfishBase extends EntityTameable
 
         int i = this.getAir();
         super.onEntityUpdate();
-
-        if (!(rotationStage > 0)) {rotationStage = 0;}
-        if (rotationStage > 180) {
-            rotationStage = 1;
-        } else {
-            rotationStage = rotationStage + rand.nextInt(2);
-        }
 
         if (this.isEntityAlive() && !isInWater())
         {
@@ -565,4 +555,13 @@ public abstract class EntityPrehistoricFloraJellyfishBase extends EntityTameable
         this.inPFLove = 0;
     }
 
+
+    @Override
+    public void onUpdate() {
+        float previousBody = this.renderYawOffset;
+        super.onUpdate();
+        if (world.isRemote) {
+            ModelTurn.updateBody(this, previousBody, 2.0F);
+        }
+    }
 }

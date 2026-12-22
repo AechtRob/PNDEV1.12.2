@@ -40,9 +40,18 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
         this.setMutexBits(1);
     }
 
+    // Routine spacing must wait for activities that finish or set cooldowns on their last tick.
+    private static boolean isBusy(EntityLivingBase mob) {
+        return mob instanceof EntityPrehistoricFloraAgeableBase
+                && ((EntityPrehistoricFloraAgeableBase) mob).getAnimation() != EntityPrehistoricFloraAgeableBase.NO_ANIMATION;
+    }
+
     @Override
     public boolean shouldExecute()
     {
+        if (isBusy(this.entity)) {
+            return false;
+        }
 
         if (this.entity.width <= 1) {
             return false;
@@ -137,15 +146,11 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
                     if (currentEntity.getDistanceSq(vec3d.x, vec3d.y, vec3d.z) < currentEntity.getDistanceSq(this.entity)) {
                         continue;
                     }
-                    this.path = entity.getNavigator().getPathToXYZ(vec3d.x, vec3d.y, vec3d.z);
-                    if (this.path != null) {
+                    if (entity.getNavigator().getPathToXYZ(vec3d.x, vec3d.y, vec3d.z) != null) {
                         this.x = vec3d.x;
                         this.y = vec3d.y;
                         this.z = vec3d.z;
                         this.closestLivingEntity = (EntityLivingBase) currentEntity;
-                        if (this.entity instanceof EntityPrehistoricFloraAgeableBase) {
-                            ((EntityPrehistoricFloraAgeableBase) this.entity).setAnimation(((EntityPrehistoricFloraAgeableBase) this.entity).NO_ANIMATION);
-                        }
                         return true;
                     }
                 }
@@ -161,6 +166,9 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
     @Override
     public boolean shouldContinueExecuting()
     {
+        if (isBusy(this.entity)) {
+            return false;
+        }
         if (entity.getNavigator().noPath()) {
             if (this.entity instanceof EntityPrehistoricFloraAgeableBase) {
                 ((EntityPrehistoricFloraAgeableBase)this.entity).setAvoidTarget(null);
@@ -230,6 +238,10 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
 
     @Override
     public void startExecuting() {
+        if (isBusy(this.entity)) {
+            resetTask();
+            return;
+        }
         if (this.closestLivingEntity == null) {
             if (this.entity instanceof EntityPrehistoricFloraAgeableBase) {
                 ((EntityPrehistoricFloraAgeableBase)this.entity).setAvoidTarget(null);
@@ -295,15 +307,14 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
                 return;
             }
         }
-        entity.getNavigator().tryMoveToXYZ(x, y, z, 1.0);
+        this.path = entity.getNavigator().tryMoveToXYZ(x, y, z, 1.0) ? entity.getNavigator().getPath() : null;
         if (entity instanceof EntityPrehistoricFloraAgeableBase) {
             EntityPrehistoricFloraAgeableBase entityBase = (EntityPrehistoricFloraAgeableBase) entity;
             if (entityBase.hasAlarm()) {
                 entityBase.setAlarmTarget(this.closestLivingEntity);
                 List<EntityPrehistoricFloraAgeableBase> AgeableBases = entity.world.getEntitiesWithinAABB(entityBase.getClass(), new AxisAlignedBB(entityBase.getPosition().add(-8, -4, -8), entityBase.getPosition().add(8, 4, 8)));
                 for (EntityPrehistoricFloraAgeableBase currentEntity : AgeableBases) {
-                    if (currentEntity.getClass() == entityBase.getClass()) {
-                        currentEntity.setAnimation(EntityPrehistoricFloraAgeableBase.NO_ANIMATION);
+                    if (currentEntity.getClass() == entityBase.getClass() && !isBusy(currentEntity)) {
                         currentEntity.setAlarmTarget(this.closestLivingEntity);
                         currentEntity.screamAlarmCooldown = entity.world.rand.nextInt(20);
                     }
@@ -316,6 +327,11 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
     @Override
     public void resetTask()
     {
+        // Leave any replacement path from a higher-priority task alone.
+        if (this.path != null && isBusy(this.entity) && entity.getNavigator().getPath() == this.path) {
+            entity.getNavigator().clearPath();
+        }
+        this.path = null;
         this.closestLivingEntity = null;
         if (this.entity instanceof EntityPrehistoricFloraAgeableBase) {
             ((EntityPrehistoricFloraAgeableBase)this.entity).setAvoidTarget(null);
@@ -325,6 +341,10 @@ public class AvoidEntityForSpaceReasonsPN extends EntityAIBase
     @Override
     public void updateTask()
     {
+        if (isBusy(this.entity)) {
+            resetTask();
+            return;
+        }
         if (this.closestLivingEntity == null || this.closestLivingEntity.isDead) {
             this.closestLivingEntity = null;
             if (this.entity instanceof EntityPrehistoricFloraAgeableBase) {

@@ -71,7 +71,6 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 			tailBuffer = new ChainBuffer();
 		}
 		NOISE_ANIMATION = Animation.create(40);
-		setgetMaxTurnDistancePerTick(7.5F);
 	}
 
 	@Override
@@ -80,11 +79,11 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 	}
 
 	@Override
-	public float getgetMaxTurnDistancePerTick() {
+	public float getModelTurnRate() {
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 1.0F + (19F - (19F * this.getAgeScale()));
 		}
-		return super.getgetMaxTurnDistancePerTick();
+		return 20.0F;
 	}
 
 	@Override
@@ -671,7 +670,7 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
 		if ((!this.world.isRemote) && this.getAnimation() == TAIL_ANIMATION
-				&& (this.getAnimationTick() == TAIL_ANIMATION.getDuration() - 1) || this.isReallyInWater()) {
+				&& (this.getAnimationTick() == TAIL_ANIMATION.getDuration() - 1 || this.isReallyInWater())) {
 			this.standCooldown = 3000;
 			this.setAnimation(NO_ANIMATION);
 		}
