@@ -95,29 +95,13 @@ public class BlockEggs extends ElementsLepidodendronMod.ModElement {
 
 		@Nullable
 		public static ItemStack getEggItemStack(World world, BlockPos pos) {
-			//Get the matching nest item for the nbt applied:
-			String creatureType = new Object() {
-				public String getValue(BlockPos pos1, String tag) {
-					TileEntity tileEntity = world.getTileEntity(pos1);
-					if (tileEntity != null)
-						return tileEntity.getTileData().getString(tag);
-					return "";
-				}
-			}.getValue(pos, "creature");
-
-			if (!creatureType.equals("")) {
-				//Get the item itself:
-				return new ItemStack(getEggItem(creatureType), 1);
-			}
-			return null;
+			TileEntity te = world.getTileEntity(pos);
+			return te == null ? null : BlockNest.BlockCustom.getEggItemStack(te.getTileData().getString("creature"));
 		}
 
 		@Nullable
 		public static Item getEggItem(String eggs) {
-			eggs = LepidodendronMod.MODID + ":eggs_" + eggs.substring(32);
-			Item item = ForgeRegistries.ITEMS.getValue(new ResourceLocation(eggs));
-			//System.err.println("Eggitem: " + item);
-			return item;
+			return BlockNest.BlockCustom.getEggItem(eggs);
 		}
 
 		@Override

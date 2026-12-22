@@ -233,17 +233,35 @@ public class BlockNest extends ElementsLepidodendronMod.ModElement {
 		}
 
 		@Nullable
-		public static ItemStack getEggItemStack(@Nullable String stringEgg) {
-			stringEgg = stringEgg.replace(LepidodendronMod.MODID + ":prehistoric_flora_", "");
-			stringEgg = stringEgg.replace("@male", "");
-			stringEgg = stringEgg.replace("@female", "");
-			stringEgg = stringEgg.replace("@", "_");
-			String eggs = LepidodendronMod.MODID + ":eggs_" + stringEgg;
-			Item eggItem = ForgeRegistries.ITEMS.getValue(new ResourceLocation(eggs));
-			if (eggItem != null) {
-				return new ItemStack(eggItem, 1);
+		public static Item getEggItem(@Nullable String creature) {
+			if (creature == null || creature.isEmpty()) return null;
+			String id = creature.replace(LepidodendronMod.MODID + ":prehistoric_flora_", "");
+			// Both sexes hatch from the same item. Named species variants have their own items.
+			int separator = id.indexOf('@');
+			if (separator >= 0) {
+				String variant = id.substring(separator + 1);
+				id = id.substring(0, separator);
+				if (!variant.isEmpty() && !variant.equals("male") && !variant.equals("female") && !variant.equals("gendered")) {
+					id += "_" + variant;
+				}
 			}
-			return null;
+			if (!id.matches("[a-z0-9_]+")) return null;
+			return ForgeRegistries.ITEMS.getValue(new ResourceLocation(LepidodendronMod.MODID, "eggs_" + id));
+		}
+
+		@Nullable
+		public static ItemStack getEggItemStack(@Nullable String creature) {
+			Item item = getEggItem(creature);
+			return item == null ? null : new ItemStack(item, 1);
+		}
+
+		public static void fillGeneratedNest(@Nullable TileEntity te, String creature, boolean mound) {
+			if (!(te instanceof TileEntityNest)) return;
+			ItemStack egg = getEggItemStack(creature);
+			if (egg == null || egg.isEmpty()) return;
+			te.getTileData().setString("creature", creature);
+			te.getTileData().setBoolean("isMound", mound);
+			((TileEntityNest) te).setInventorySlotContents(0, egg);
 		}
 
 		@Nullable

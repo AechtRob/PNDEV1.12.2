@@ -260,7 +260,8 @@ public class BlockRottenLog extends ElementsLepidodendronMod.ModElement {
 			if (eggType == 20 || eggType == 21 || eggType >= 40) {
 				return null;
 			}
-			return new EntityItem(world, pos.getX(), pos.getY(), pos.getZ(), new ItemStack(BlockEggs.BlockCustom.getEggItem(eggRenderType), 1));
+			ItemStack egg = BlockNest.BlockCustom.getEggItemStack(eggRenderType);
+			return egg == null || egg.isEmpty() ? null : new EntityItem(world, pos.getX(), pos.getY(), pos.getZ(), egg);
 		}
 
 		public void SpawnEggs(World world, BlockPos pos) {

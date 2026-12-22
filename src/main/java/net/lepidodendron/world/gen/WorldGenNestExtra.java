@@ -3,7 +3,6 @@ package net.lepidodendron.world.gen;
 import net.lepidodendron.block.BlockNest;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.util.Functions;
-import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
@@ -35,11 +34,7 @@ public class WorldGenNestExtra extends WorldGenerator
             if (entitiyIn != null && rand.nextInt(3) != 0) {
                 //Place some eggs too:
                 TileEntity te = worldIn.getTileEntity(blockpos);
-                te.getTileData().setString("creature", entitiyIn.getEntityId(entitiyIn));
-                te.getTileData().setBoolean("isMound", entitiyIn.isNestMound());
-                ItemStack stack = BlockNest.BlockCustom.getEggItemStack(entitiyIn.getEntityId(entitiyIn));
-                stack.setCount(1);
-                ((BlockNest.TileEntityNest) te).setInventorySlotContents((int) (0), stack);
+                BlockNest.BlockCustom.fillGeneratedNest(te, entitiyIn.getEntityId(entitiyIn), entitiyIn.isNestMound());
             }
             flag = true;
         }

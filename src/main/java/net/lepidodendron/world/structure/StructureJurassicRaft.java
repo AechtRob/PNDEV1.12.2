@@ -15,7 +15,6 @@ import net.minecraft.block.BlockLiquid;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.EntityList;
-import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.math.BlockPos;
@@ -455,11 +454,7 @@ public class StructureJurassicRaft extends ElementsLepidodendronMod.ModElement {
 				if (world.rand.nextInt(3) != 0) {
 					//Place some eggs too:
 					TileEntity te = world.getTileEntity(new BlockPos(x, (y + 1), z));
-					te.getTileData().setString("creature", "lepidodendron:prehistoric_flora_dorygnathus");
-					te.getTileData().setBoolean("isMound", false);
-					ItemStack stack = BlockNest.BlockCustom.getEggItemStack("lepidodendron:prehistoric_flora_dorygnathus");
-					stack.setCount(1);
-					((BlockNest.TileEntityNest) te).setInventorySlotContents((int) (0), stack);
+					BlockNest.BlockCustom.fillGeneratedNest(te, "lepidodendron:prehistoric_flora_dorygnathus", false);
 				}
 				if (!(world.isRemote)) {
 					EntityPrehistoricFloraAgeableBase.summon(world, EntityList.getKey(EntityPrehistoricFloraDorygnathus.class).toString(), "{AgeTicks:" + (new EntityPrehistoricFloraDorygnathus(world)).getAdultAge() + "}", x + 0.5 , y + 1.01, z + 0.5);

@@ -1923,25 +1923,32 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
                 //this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
                 if (this.testLay(world, this.getPosition())) {
                     BlockPos nestPos = this.getPosition();
-                    if (this.placesNest() && nestPos != null ) {
-                        world.setBlockState(nestPos, BlockNest.block.getDefaultState(), 3);
-                        TileEntity te = world.getTileEntity(nestPos);
-                        if (te != null) {
-                            te.getTileData().setString("creature", getEntityId(this));
-                            te.getTileData().setBoolean("isMound", this.isNestMound());
+                    String creature = getEntityId(this);
+                    boolean placeNest = this.placesNest();
+                    TileEntity te = world.getTileEntity(nestPos);
+                    ItemStack egg = ItemStack.EMPTY;
+                    if (placeNest || te instanceof BlockNest.TileEntityNest) {
+                        // Validate the egg before placing a nest or changing its owner.
+                        egg = BlockNest.BlockCustom.getEggItemStack(creature);
+                        if (egg == null || egg.isEmpty()) {
+                            org.apache.logging.log4j.LogManager.getLogger().warn("Missing nest egg for {}", creature);
+                            this.setLaying(false);
+                            this.setTicks(0);
+                            return;
                         }
                     }
+                    if (placeNest) {
+                        world.setBlockState(nestPos, BlockNest.block.getDefaultState(), 3);
+                        te = world.getTileEntity(nestPos);
+                    }
                     this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
-                    TileEntity te = world.getTileEntity(nestPos);
                     if (te != null) {
-                        if (te instanceof BlockNest.TileEntityNest) {
-                            te.getTileData().setString("creature", getEntityId(this));
-                            ItemStack stack = BlockNest.BlockCustom.getEggItemStack(getEntityId(this));
-                            stack.setCount(1);
-                            ((BlockNest.TileEntityNest) te).setInventorySlotContents((int) (0), stack);
+                        te.getTileData().setString("creature", creature);
+                        if (placeNest) {
+                            te.getTileData().setBoolean("isMound", this.isNestMound());
                         }
-                        else { //It must be moss or wood:
-                            te.getTileData().setString("creature", getEntityId(this));
+                        if (te instanceof BlockNest.TileEntityNest) {
+                            ((BlockNest.TileEntityNest) te).setInventorySlotContents(0, egg);
                         }
                     }
                     IBlockState state = world.getBlockState(nestPos);

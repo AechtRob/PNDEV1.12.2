@@ -1035,8 +1035,8 @@ public class LepidodendronEventSubscribers {
 						}
 					}
 					if (!eggRenderType.equalsIgnoreCase("")) {
-						if (BlockRottenLog.BlockCustom.hasBigEggs(eggRenderType, event.getWorld(), event.getPos()) != null) {
-							EntityItem entityToSpawn = new EntityItem(event.getWorld(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), BlockEggs.BlockCustom.getEggItemStack(event.getWorld(), event.getPos()));
+						EntityItem entityToSpawn = BlockRottenLog.BlockCustom.hasBigEggs(eggRenderType, event.getWorld(), event.getPos());
+						if (entityToSpawn != null) {
 							entityToSpawn.setPickupDelay(10);
 							event.getWorld().spawnEntity(entityToSpawn);
 						}

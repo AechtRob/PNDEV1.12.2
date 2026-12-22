@@ -1262,7 +1262,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                         if (te != null) {
 
                                                                             if (te instanceof BlockNest.TileEntityNest) {
-                                                                                String mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString();
+                                                                                String mobName = EntityLandBase.getEntityId(EntityLandBase);
                                                                                 if ((!(nbtStr.equalsIgnoreCase(""))) && entity instanceof EntityPrehistoricFloraAgeableBase) {
                                                                                     NBTTagCompound nbttagcompound = new NBTTagCompound();
                                                                                     try {
@@ -1272,7 +1272,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                         //do nothing
                                                                                     }
                                                                                     if (nbttagcompound.hasKey("PNType")) {
-                                                                                        mobName = mobName + "_" + nbttagcompound.getString("PNType");
+                                                                                        mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString() + "@" + nbttagcompound.getString("PNType");
                                                                                     }
                                                                                 }
 
@@ -1326,7 +1326,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                         TileEntity te = world.getTileEntity(pos1);
                                                                         if (te != null) {
                                                                             if (te instanceof BlockNest.TileEntityNest) {
-                                                                                String mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString();
+                                                                                String mobName = EntityLandBase.getEntityId(EntityLandBase);
                                                                                 if ((!(nbtStr.equalsIgnoreCase(""))) && entity instanceof EntityPrehistoricFloraAgeableBase) {
                                                                                     NBTTagCompound nbttagcompound = new NBTTagCompound();
                                                                                     try {
@@ -1336,7 +1336,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                         //do nothing
                                                                                     }
                                                                                     if (nbttagcompound.hasKey("PNType")) {
-                                                                                        mobName = mobName + "_" + nbttagcompound.getString("PNType");
+                                                                                        mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString() + "@" + nbttagcompound.getString("PNType");
                                                                                     }
                                                                                 }
 
@@ -1383,7 +1383,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                 TileEntity te = world.getTileEntity(spawnPos);
                                                                                 if (te != null) {
                                                                                     if (te instanceof BlockNest.TileEntityNest) {
-                                                                                        String mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString();
+                                                                                        String mobName = EntityLandBase.getEntityId(EntityLandBase);
                                                                                         String variantName = "";
                                                                                         if ((!(nbtStr.equalsIgnoreCase(""))) && entity instanceof EntityPrehistoricFloraAgeableBase) {
                                                                                             NBTTagCompound nbttagcompound = new NBTTagCompound();
@@ -1394,7 +1394,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                                 //do nothing
                                                                                             }
                                                                                             if (nbttagcompound.hasKey("PNType")) {
-                                                                                                mobName = mobName + "_" + nbttagcompound.getString("PNType");
+                                                                                                mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString() + "@" + nbttagcompound.getString("PNType");
                                                                                                 entity.readEntityFromNBT(nbttagcompound);
                                                                                             }
                                                                                         }
@@ -1424,7 +1424,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                 TileEntity te = world.getTileEntity(spawnPos);
                                                                                 if (te != null) {
                                                                                     if (te instanceof BlockNest.TileEntityNest) {
-                                                                                        String mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString();
+                                                                                        String mobName = EntityLandBase.getEntityId(EntityLandBase);
                                                                                         if ((!(nbtStr.equalsIgnoreCase(""))) && entity instanceof EntityPrehistoricFloraAgeableBase) {
                                                                                             NBTTagCompound nbttagcompound = new NBTTagCompound();
                                                                                             try {
@@ -1434,7 +1434,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                                                 //do nothing
                                                                                             }
                                                                                             if (nbttagcompound.hasKey("PNType")) {
-                                                                                                mobName = mobName + "_" + nbttagcompound.getString("PNType");
+                                                                                                mobName = EntityRegistry.getEntry(entity.getClass()).getRegistryName().toString() + "@" + nbttagcompound.getString("PNType");
                                                                                             }
                                                                                         }
                                                                                         te.getTileData().setString("creature", mobName);
