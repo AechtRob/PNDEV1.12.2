@@ -16,6 +16,12 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
 
     protected ModelBasePalaeopedia bookModel;
 
+    // The sexed pages call PageEntity.renderEntity directly, replacing its outer page frame.
+    protected static boolean isBookPageCaller(String callerClass) {
+        return "vazkii.patchouli.client.book.page.PageEntity".equals(callerClass)
+                || "net.lepidodendron.util.patchouli.GenderedEntityPage".equals(callerClass);
+    }
+
     public RenderLivingBaseWithBook(RenderManager rendermanagerIn, ModelBase modelbaseIn, ModelBasePalaeopedia modelBaseBook, float shadowsizeIn) {
         super(rendermanagerIn, modelbaseIn, shadowsizeIn);
         this.bookModel = modelBaseBook;
@@ -36,7 +42,7 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
         try {
             StackTraceElement[] elements = new Throwable().getStackTrace();
             String  callerClass = elements[4].getClassName();
-            if (this.bookModel != null && callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageEntity")) {
+            if (this.bookModel != null && isBookPageCaller(callerClass)) {
                 GlStateManager.pushMatrix();
                 GlStateManager.disableCull();
                 GlStateManager.enableAlpha();

@@ -16,7 +16,9 @@
 			"name": "G. tungshengi",
 			"entity": "lepidodendron:prehistoric_flora_gansuselache{PNType:\"male\"}",
 			"label": "Male",
-			"scale": "0.96703",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_gansuselache{PNType:\"female\"}",
 			"label": "Female",
 			"scale": "1",
-			"offset": "-0.1"
+			"shiftX": "0",
+			"shiftY": "-8",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_gansuselache",

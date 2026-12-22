@@ -25,7 +25,7 @@ public class RenderScorpionfly extends RenderLivingBaseWithBook<EntityPrehistori
         try {
             StackTraceElement[] elements = new Throwable().getStackTrace();
             String  callerClass = elements[4].getClassName();
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageEntity")) {
+            if (isBookPageCaller(callerClass)) {
                 GlStateManager.pushMatrix();
                 GlStateManager.disableCull();
                 GlStateManager.enableAlpha();
@@ -33,7 +33,7 @@ public class RenderScorpionfly extends RenderLivingBaseWithBook<EntityPrehistori
                 //Start of renders
                 float scale = this.prepareScale(entity, partialTicks);
                 //Main model
-                this.bindTexture(TEXTURE);
+                this.bindTexture(this.getEntityTexture(entity));
                 GlStateManager.enableBlend();
                 GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);

@@ -17,6 +17,8 @@
 			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"male\",AgeTicks:64000}",
 			"label": "Male",
 			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"female\",AgeTicks:64000}",
 			"label": "Female",
 			"scale": "1",
-			"offset": "-0.07566"
+			"shiftX": "-1",
+			"shiftY": "-5.75",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_shringasaurus",

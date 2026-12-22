@@ -12,24 +12,24 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Antliophora$(br)>Mecoptera"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "F. paradoxa",
-			"mob": "lepidodendron:prehistoric_flora_fortiholcorpa@male",
-			"scale": "3.9518",
-			"yaw": "-53",
-			"pitch": "-30",
-			"shiftX": "-13.34",
-			"shiftY": "18.28"
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. paradoxa",
+			"entity": "lepidodendron:prehistoric_flora_fortiholcorpa{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.173913",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "F. paradoxa",
-			"mob": "lepidodendron:prehistoric_flora_fortiholcorpa@female",
-			"scale": "5.4667",
-			"yaw": "-53",
-			"pitch": "-30",
-			"shiftX": "-2.73",
-			"shiftY": "14.35"
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. paradoxa",
+			"entity": "lepidodendron:prehistoric_flora_fortiholcorpa{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.173913",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_fortiholcorpa",

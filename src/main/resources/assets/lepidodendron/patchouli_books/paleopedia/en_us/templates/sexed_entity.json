@@ -9,7 +9,9 @@
       "name": "#name",
       "label": "#label",
       "scale": "#scale",
-      "offset": "#offset"
+      "offset": "#offset",
+      "shiftX": "#shiftX",
+      "shiftY": "#shiftY"
     }
   ]
 }

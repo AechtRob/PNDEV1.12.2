@@ -16,7 +16,9 @@
 			"name": "M. celer",
 			"entity": "lepidodendron:prehistoric_flora_microvenator{PNType:\"male\",AgeTicks:64000}",
 			"label": "Male",
-			"scale": "0.90722",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_microvenator{PNType:\"female\",AgeTicks:64000}",
 			"label": "Female",
 			"scale": "1",
-			"offset": "-0.07692"
+			"shiftX": "1.5",
+			"shiftY": "-6",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_microvenator",

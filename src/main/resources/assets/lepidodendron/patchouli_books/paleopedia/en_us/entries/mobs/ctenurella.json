@@ -17,6 +17,8 @@
 			"entity": "lepidodendron:prehistoric_flora_ctenurella{PNType:\"male\",AgeTicks:32000}",
 			"label": "Male",
 			"scale": "1.109589",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_ctenurella{PNType:\"female\",AgeTicks:32000}",
 			"label": "Female",
 			"scale": "1.109589",
-			"offset": "-0.12222"
+			"shiftX": "0",
+			"shiftY": "-11",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_ctenurella",

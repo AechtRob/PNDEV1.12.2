@@ -17,6 +17,8 @@
 			"entity": "lepidodendron:prehistoric_flora_hensodon{PNType:\"male\"}",
 			"label": "Male",
 			"scale": "1.372881",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_hensodon{PNType:\"female\"}",
 			"label": "Female",
 			"scale": "1.372881",
-			"offset": "-0.05455"
+			"shiftX": "-3.75",
+			"shiftY": "-6",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_hensodon",

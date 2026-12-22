@@ -17,6 +17,8 @@
 			"entity": "lepidodendron:prehistoric_flora_microbrachius{PNType:\"male\",AgeTicks:92000}",
 			"label": "Male",
 			"scale": "1.08",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,6 +27,8 @@
 			"entity": "lepidodendron:prehistoric_flora_microbrachius{PNType:\"female\",AgeTicks:92000}",
 			"label": "Female",
 			"scale": "1.08",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{

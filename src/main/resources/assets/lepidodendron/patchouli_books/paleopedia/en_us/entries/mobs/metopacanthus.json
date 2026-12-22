@@ -16,7 +16,9 @@
 			"name": "M. granulatus",
 			"entity": "lepidodendron:prehistoric_flora_metopacanthus{PNType:\"male\",AgeTicks:92000}",
 			"label": "Male",
-			"scale": "0.95652",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_metopacanthus{PNType:\"female\",AgeTicks:92000}",
 			"label": "Female",
 			"scale": "1",
-			"offset": "-0.125"
+			"shiftX": "0",
+			"shiftY": "-10",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_metopacanthus",

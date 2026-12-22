@@ -12,24 +12,24 @@
 			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Antliophora$(br)>Mecoptera"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "Scorpionfly sp.",
-			"mob": "lepidodendron:prehistoric_flora_scorpionfly@male",
-			"scale": "6.1887",
-			"yaw": "-53",
-			"pitch": "-30",
-			"shiftX": "3.87",
-			"shiftY": "9.28"
+			"type": "lepidodendron:sexed_entity",
+			"name": "Scorpionfly sp.",
+			"entity": "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.588235",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "Scorpionfly sp.",
-			"mob": "lepidodendron:prehistoric_flora_scorpionfly@female",
-			"scale": "6.1887",
-			"yaw": "-53",
-			"pitch": "-30",
-			"shiftX": "3.87",
-			"shiftY": "9.28"
+			"type": "lepidodendron:sexed_entity",
+			"name": "Scorpionfly sp.",
+			"entity": "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.588235",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_scorpionfly",

@@ -16,7 +16,9 @@
 			"name": "I. quenstedti",
 			"entity": "lepidodendron:prehistoric_flora_ischyodus{PNType:\"male\",AgeTicks:92000}",
 			"label": "Male",
-			"scale": "0.97778",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -24,7 +26,9 @@
 			"name": "I. quenstedti",
 			"entity": "lepidodendron:prehistoric_flora_ischyodus{PNType:\"female\",AgeTicks:92000}",
 			"label": "Female",
-			"scale": "0.97778",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{

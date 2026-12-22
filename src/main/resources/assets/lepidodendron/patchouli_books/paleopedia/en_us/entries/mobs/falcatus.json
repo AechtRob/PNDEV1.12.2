@@ -17,6 +17,8 @@
 			"entity": "lepidodendron:prehistoric_flora_falcatus{PNType:\"male\"}",
 			"label": "Male",
 			"scale": "1.396552",
+			"shiftX": "0",
+			"shiftY": "0",
 			"offset": "0"
 		},
 		{
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_falcatus{PNType:\"female\"}",
 			"label": "Female",
 			"scale": "1.396552",
-			"offset": "-0.09821"
+			"shiftX": "0",
+			"shiftY": "-11",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_falcatus",

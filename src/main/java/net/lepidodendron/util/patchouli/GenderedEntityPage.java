@@ -14,6 +14,11 @@ public class GenderedEntityPage implements ICustomComponent {
     @VariableHolder public String label;
     @VariableHolder public String scale;
     @VariableHolder public String offset;
+    @VariableHolder public String shiftX;
+    @VariableHolder public String shiftY;
+
+    // Page coordinates keep centring independent of the model's in-world scale.
+    private transient float centerX, centerY;
 
     private transient EntityUtil.EntityCreator creator;
     private transient Entity specimen;
@@ -22,6 +27,8 @@ public class GenderedEntityPage implements ICustomComponent {
     @Override
     public void build(int x, int y, int page) {
         creator = EntityUtil.loadEntity(entity);
+        centerX = 58F + Float.parseFloat(shiftX);
+        centerY = 60F + Float.parseFloat(shiftY);
     }
 
     @Override
@@ -40,8 +47,8 @@ public class GenderedEntityPage implements ICustomComponent {
     public void render(IComponentRenderContext context, float partialTicks, int mouseX, int mouseY) {
         VariantPage.drawFrame(context, name, label, specimen == null);
         if (specimen != null) {
-            PageEntity.renderEntity(specimen, context.getGui().mc.world, 58F,
-                    60F, 0F, renderScale, renderOffset);
+            PageEntity.renderEntity(specimen, context.getGui().mc.world, centerX,
+                    centerY, 0F, renderScale, renderOffset);
         }
     }
 }

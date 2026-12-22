@@ -16,8 +16,10 @@
 			"name": "S. polyspondyla",
 			"entity": "lepidodendron:prehistoric_flora_squaloraja{PNType:\"male\",AgeTicks:92000}",
 			"label": "Male",
-			"scale": "0.98324",
-			"offset": "-0.01563"
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "-1.25",
+			"offset": "0"
 		},
 		{
 			"type": "lepidodendron:sexed_entity",
@@ -25,7 +27,9 @@
 			"entity": "lepidodendron:prehistoric_flora_squaloraja{PNType:\"female\",AgeTicks:92000}",
 			"label": "Female",
 			"scale": "1",
-			"offset": "-0.1375"
+			"shiftX": "0",
+			"shiftY": "-11",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_squaloraja",

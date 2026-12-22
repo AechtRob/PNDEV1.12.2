@@ -12,24 +12,24 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Theropoda$(br)>Avialae$(br)>Confuciusornithiformes"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "E. zhengi",
-			"mob": "lepidodendron:prehistoric_flora_eoconfuciusornis@male",
-			"scale": "2.6703",
-			"yaw": "-65",
-			"pitch": "-12",
-			"shiftX": "-22.45",
-			"shiftY": "13.09"
+			"type": "lepidodendron:sexed_entity",
+			"name": "E. zhengi",
+			"entity": "lepidodendron:prehistoric_flora_eoconfuciusornis{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.208955",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
 		},
 		{
-			"type": "lepidodendron:variant_preview",
-			"heading": "E. zhengi",
-			"mob": "lepidodendron:prehistoric_flora_eoconfuciusornis@female",
-			"scale": "3.6826",
-			"yaw": "-65",
-			"pitch": "-12",
-			"shiftX": "-3.01",
-			"shiftY": "15.17"
+			"type": "lepidodendron:sexed_entity",
+			"name": "E. zhengi",
+			"entity": "lepidodendron:prehistoric_flora_eoconfuciusornis{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.208955",
+			"shiftX": "15",
+			"shiftY": "-7.25",
+			"offset": "0"
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_eoconfuciusornis",
