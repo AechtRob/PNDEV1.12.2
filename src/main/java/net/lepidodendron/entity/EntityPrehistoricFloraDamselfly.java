@@ -76,7 +76,7 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 	}
 
 	public static String getPeriod() {
-		return "Jurassic - Early Cretaceous";
+		return "Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]";
 	}
 
 	@Nullable

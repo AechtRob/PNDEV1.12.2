@@ -461,7 +461,6 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_heckelichthys:0:0:0",
                         "lepidodendron:prehistoric_flora_homarus:0:0:0",
                         "lepidodendron:prehistoric_flora_hyphalosaurus:0:0:0",
-                        "lepidodendron:prehistoric_flora_iansan:0:0:0",
                         "lepidodendron:prehistoric_flora_isisfordia:0:0:0",
                         "lepidodendron:prehistoric_flora_kostensuchus:0:0:0",
                         "lepidodendron:prehistoric_flora_laganosuchus:0:0:0",

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraCoelostylina extends EntityPrehistoricFloraSl
 		return true;
 	}
 
-	public static String getPeriod() {return "Permian";}
+	public static String getPeriod() {return "Permian - Triassic - Jurassic";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

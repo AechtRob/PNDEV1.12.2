@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraMotlayoichthys extends EntityPrehistoricFlora
 		return true;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous - [Late Cretaceous]";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
 
 
 	@Override

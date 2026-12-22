@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraApateon extends EntityPrehistoricFloraSwimmin
 		return true;
 	}
 
-	public static String getPeriod() {return "Carboniferous";}
+	public static String getPeriod() {return "Carboniferous - Permian";}
 
 	//public static String getHabitat() {return "Amphibious";}
 

@@ -43,7 +43,7 @@ public class EntityPrehistoricFloraMegazostrodon extends EntityPrehistoricFloraM
 		return ArrayUtils.addAll(DietString.BUG, DietString.MEAT);
 	}
 
-	public static String getPeriod() {return "Triassic";}
+	public static String getPeriod() {return "Triassic - Jurassic";}
 
 	//public static String getHabitat() {return "Terrestrial mammaliaform";}
 

@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraBoiotremus extends EntityPrehistoricFloraSlit
 		return true;
 	}
 
-	public static String getPeriod() {return "Silurian";}
+	public static String getPeriod() {return "Silurian - Devonian";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

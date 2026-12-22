@@ -2444,6 +2444,7 @@ public class ItemFossilClean extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tropidosuchus_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tropites_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tsuga_sapling_clean", "inventory"),
+				new ModelResourceLocation("lepidodendron:fossils/fossil_trypanognathus_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tuanshanzia_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tuditanus_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_tuditanus_clean", "inventory"),
