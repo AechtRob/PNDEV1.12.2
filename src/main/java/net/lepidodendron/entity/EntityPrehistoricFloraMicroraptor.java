@@ -182,7 +182,7 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.BUG, DietString.MEAT), DietString.FISH);
 	}
 
 	@Override

@@ -124,7 +124,7 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.MOSS);
+		return ArrayUtils.addAll(DietString.BUG);
 	}
 
 	@Override

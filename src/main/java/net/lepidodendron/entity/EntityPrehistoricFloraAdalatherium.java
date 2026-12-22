@@ -185,7 +185,7 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG, DietString.MEAT);
+		return ArrayUtils.addAll(DietString.ROOTS, DietString.PLANTS);
 	}
 
 	@Override

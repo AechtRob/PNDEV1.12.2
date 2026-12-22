@@ -110,7 +110,7 @@ public class EntityPrehistoricFloraRichmondichthys extends EntityPrehistoricFlor
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return DietString.FISH;
+		return DietString.FISHFOOD;
 	}
 
 	

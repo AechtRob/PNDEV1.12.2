@@ -301,7 +301,7 @@ public class EntityPrehistoricFloraIstiodactylus extends EntityPrehistoricFloraL
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FRUIT);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.MEAT, DietString.ROTTEN), DietString.FISH);
 	}
 
 	protected void initEntityAI() {

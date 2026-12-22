@@ -246,7 +246,7 @@ public class EntityPrehistoricFloraArchaeognatha_jungle extends EntityPrehistori
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG);
+		return ArrayUtils.addAll(DietString.ALGAE, DietString.ROTTEN);
 	}
 
 	@Override

@@ -156,7 +156,7 @@ public class EntityPrehistoricFloraMelanedaphodon extends EntityPrehistoricFlora
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.PLANTS);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.PLANTS, DietString.MEAT), DietString.FRUIT);
 	}
 
 	

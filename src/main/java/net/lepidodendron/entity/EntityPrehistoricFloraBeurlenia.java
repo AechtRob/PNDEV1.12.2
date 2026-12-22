@@ -287,7 +287,7 @@ public static String getHabitat() {
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FISH, DietString.MEAT);
+		return ArrayUtils.addAll(DietString.CRUSTACEAN, DietString.FISHFOOD);
 	}
 
 

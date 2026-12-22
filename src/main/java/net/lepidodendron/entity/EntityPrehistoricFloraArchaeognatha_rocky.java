@@ -249,7 +249,7 @@ public class EntityPrehistoricFloraArchaeognatha_rocky extends EntityPrehistoric
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG);
+		return ArrayUtils.addAll(DietString.ALGAE, DietString.ROTTEN);
 	}
 
 	@Override

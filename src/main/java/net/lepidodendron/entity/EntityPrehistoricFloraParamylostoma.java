@@ -139,7 +139,7 @@ public class EntityPrehistoricFloraParamylostoma extends EntityPrehistoricFloraA
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FISH, DietString.MEAT);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.SHELLFISH, DietString.CORAL), DietString.CRINOID);
 	}
 
 	@Override

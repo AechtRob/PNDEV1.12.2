@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraCratosirex extends EntityPrehistoricFloraInse
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.MEAT);
+		return ArrayUtils.addAll(DietString.SUGAR);
 	}
 
 	@Override

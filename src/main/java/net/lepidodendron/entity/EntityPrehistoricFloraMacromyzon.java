@@ -95,7 +95,7 @@ public class EntityPrehistoricFloraMacromyzon extends EntityPrehistoricFloraTril
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FISHFOOD);
+		return ArrayUtils.addAll(DietString.FISHFOOD, DietString.CRUSTACEAN);
 	}
 
 	@Override
