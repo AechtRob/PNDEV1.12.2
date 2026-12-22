@@ -83,6 +83,10 @@ public class LepidodendronGlassBottleSubscribers {
 				}
 				if (worldIn.getBlockState(blockpos).getMaterial() == MaterialResin.RESIN)
 				{
+					if (playerIn.isCreative()) {
+						event.setCanceled(true);
+						return;
+					}
 					if (worldIn.getBlockState(blockpos).getBlock() == (new FluidStack(FluidRegistry.getFluid("pn_resin"), 1000)).getFluid().getBlock()) {
 						event.getEntityPlayer().swingArm(event.getHand());
 						worldIn.playSound(playerIn, playerIn.posX, playerIn.posY, playerIn.posZ, SoundEvents.ITEM_BOTTLE_FILL, SoundCategory.NEUTRAL, 1.0F, 1.0F);
@@ -93,6 +97,10 @@ public class LepidodendronGlassBottleSubscribers {
 				}
 				if (worldIn.getBlockState(blockpos).getMaterial() == MaterialTar.TAR)
 				{
+					if (playerIn.isCreative()) {
+						event.setCanceled(true);
+						return;
+					}
 					if (worldIn.getBlockState(blockpos).getBlock() == (new FluidStack(FluidRegistry.getFluid("pn_tar"), 1000)).getFluid().getBlock()) {
 						event.getEntityPlayer().swingArm(event.getHand());
 						worldIn.playSound(playerIn, playerIn.posX, playerIn.posY, playerIn.posZ, SoundEvents.ITEM_BOTTLE_FILL, SoundCategory.NEUTRAL, 1.0F, 1.0F);

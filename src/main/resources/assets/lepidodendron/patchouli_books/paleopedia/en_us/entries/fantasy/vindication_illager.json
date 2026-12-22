@@ -2,11 +2,13 @@
   "name": "Vindicator",
   "read_by_default": true,
   "icon": "minecraft:iron_axe",
-  "category": "lepidodendron:fantasy_hostile",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_vindication_illager",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_vindication_illager",
+      "title": "Vindicator",
+      "type": "quest",
       "text": ""
     },
     {
@@ -15,6 +17,11 @@
       "entity": "minecraft:vindication_illager",
       "rotate": false,
       "default_rotation": -30
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_vindication_illager",
+      "type": "text",
+      "text": ""
     }
   ]
 }

@@ -155,6 +155,9 @@ public class BlockResinExtractorFull extends ElementsLepidodendronMod.ModElement
 		public boolean onBlockActivated(World world, BlockPos pos, IBlockState state, EntityPlayer entity, EnumHand hand, EnumFacing direction,
 										float hitX, float hitY, float hitZ) {
 			if (entity.getHeldItemMainhand().getItem() == new ItemStack(Items.GLASS_BOTTLE, (int) (1)).getItem()) {
+				if (entity.isCreative()) {
+					return true;
+				}
 				SoundEvent soundevent = SoundEvents.ITEM_BOTTLE_FILL;
 				entity.getEntityWorld().playSound(entity, entity.getPosition(), soundevent, SoundCategory.BLOCKS, 1.0F, 1.0F);
 				entity.inventory.clearMatchingItems(new ItemStack(Items.GLASS_BOTTLE, (int) (1)).getItem(), -1, (int) 1, null);

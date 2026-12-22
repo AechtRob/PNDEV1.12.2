@@ -2,11 +2,13 @@
   "name": "Silverfish",
   "read_by_default": true,
   "icon": "minecraft:stonebrick",
-  "category": "lepidodendron:fantasy_hostile",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_silverfish",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_silverfish",
+      "title": "Silverfish",
+      "type": "quest",
       "text": ""
     },
     {
@@ -17,6 +19,11 @@
       "default_rotation": -40,
       "scale": 1.02,
       "offset": -0.27
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_silverfish",
+      "type": "text",
+      "text": ""
     }
   ]
 }

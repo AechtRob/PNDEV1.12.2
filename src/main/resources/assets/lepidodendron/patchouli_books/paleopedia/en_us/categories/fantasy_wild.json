@@ -1,7 +1,0 @@
-{
-  "name": "Wild Animals",
-  "description": "Animals found in the wild, including those you can tame.",
-  "icon": "minecraft:feather",
-  "parent": "lepidodendron:fantasy",
-  "sortnum": 3
-}

@@ -2,11 +2,13 @@
   "name": "Skeleton Horse",
   "read_by_default": true,
   "icon": "minecraft:bone",
-  "category": "lepidodendron:fantasy_domestic",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_skeleton_horse",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_skeleton_horse",
+      "title": "Skeleton Horse",
+      "type": "quest",
       "text": ""
     },
     {
@@ -17,6 +19,11 @@
       "default_rotation": -30,
       "scale": 0.8,
       "offset": 0.19
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_skeleton_horse",
+      "type": "text",
+      "text": ""
     }
   ]
 }

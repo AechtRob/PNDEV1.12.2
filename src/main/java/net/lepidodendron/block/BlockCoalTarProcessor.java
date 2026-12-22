@@ -173,6 +173,9 @@ public class BlockCoalTarProcessor extends ElementsLepidodendronMod.ModElement {
 				BlockCoalTarProcessor.TileEntityCoalTarProcessor tile = (BlockCoalTarProcessor.TileEntityCoalTarProcessor)te;
 
 				if (item == Items.GLASS_BOTTLE && tile.getFluidAmount() >= 333) {
+					if (entity.isCreative()) {
+						return true;
+					}
 					if (!world.isRemote) {
 						stack.shrink(1);
 						ItemStack _setstack = new ItemStack(ItemBottleOfTar.block, 1);

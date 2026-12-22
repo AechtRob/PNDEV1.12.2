@@ -2,12 +2,14 @@
 	"name": "Wither",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/wither_icon.png",
-	"category": "lepidodendron:fantasy_golem",
+	"category": "lepidodendron:fantasy",
 	"turnin": "lepidodendron:pf_adv_book_wither",
 	"pages": [
 		{
-			"type": "text",
-			"text": "The Wither (Robotogolem marcescefer) is a native Minecraft creature: it is created by placing three Wither Skulls onto a body of Soul Sand. It is extremely dangerous and hostile, capable of inflicting great damage to players, other entities, and the general landscape."
+			"trigger": "lepidodendron:pf_adv_book_wither",
+			"title": "Wither",
+			"type": "quest",
+			"text": ""
 		},
 		{
 			"type": "entity",
@@ -17,6 +19,11 @@
 			"offset": 0.328125,
 			"scale": 1.191176,
 			"default_rotation": -30
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_wither",
+			"type": "text",
+			"text": "The Wither (Robotogolem marcescefer) is a native Minecraft creature: it is created by placing three Wither Skulls onto a body of Soul Sand. It is extremely dangerous and hostile, capable of inflicting great damage to players, other entities, and the general landscape."
 		},
 		{
 			"type": "multiblock",

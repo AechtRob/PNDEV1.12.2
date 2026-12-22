@@ -2,11 +2,13 @@
   "name": "Llama",
   "read_by_default": true,
   "icon": "minecraft:carpet",
-  "category": "lepidodendron:fantasy_domestic",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_llama",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_llama",
+      "title": "Llama",
+      "type": "quest",
       "text": ""
     },
     {
@@ -17,6 +19,11 @@
       "default_rotation": -30,
       "scale": 0.72,
       "offset": 0.38
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_llama",
+      "type": "text",
+      "text": ""
     }
   ]
 }

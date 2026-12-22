@@ -1,7 +1,0 @@
-{
-  "name": "Bosses",
-  "description": "The guardian of the End.",
-  "icon": "minecraft:dragon_egg",
-  "parent": "lepidodendron:fantasy",
-  "sortnum": 6
-}

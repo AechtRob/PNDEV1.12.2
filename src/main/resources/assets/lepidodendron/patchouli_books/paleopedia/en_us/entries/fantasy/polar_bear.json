@@ -2,11 +2,13 @@
   "name": "Polar Bear",
   "read_by_default": true,
   "icon": "minecraft:packed_ice",
-  "category": "lepidodendron:fantasy_wild",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_polar_bear",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_polar_bear",
+      "title": "Polar Bear",
+      "type": "quest",
       "text": ""
     },
     {
@@ -16,6 +18,11 @@
       "rotate": false,
       "default_rotation": -30,
       "scale": 0.74
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_polar_bear",
+      "type": "text",
+      "text": ""
     }
   ]
 }

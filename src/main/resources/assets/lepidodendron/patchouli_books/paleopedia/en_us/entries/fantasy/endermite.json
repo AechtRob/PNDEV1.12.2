@@ -2,11 +2,13 @@
   "name": "Endermite",
   "read_by_default": true,
   "icon": "minecraft:ender_eye",
-  "category": "lepidodendron:fantasy_hostile",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_endermite",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_endermite",
+      "title": "Endermite",
+      "type": "quest",
       "text": ""
     },
     {
@@ -17,6 +19,11 @@
       "default_rotation": -55,
       "scale": 1.87,
       "offset": -0.375
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_endermite",
+      "type": "text",
+      "text": ""
     }
   ]
 }

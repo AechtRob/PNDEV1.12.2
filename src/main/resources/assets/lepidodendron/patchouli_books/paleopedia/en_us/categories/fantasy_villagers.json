@@ -1,7 +1,0 @@
-{
-  "name": "Villagers",
-  "description": "The inhabitants of Minecraft villages.",
-  "icon": "minecraft:emerald",
-  "parent": "lepidodendron:fantasy",
-  "sortnum": 4
-}

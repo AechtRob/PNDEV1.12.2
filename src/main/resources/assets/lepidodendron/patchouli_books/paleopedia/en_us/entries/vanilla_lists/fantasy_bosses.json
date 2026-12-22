@@ -1,0 +1,20 @@
+{
+  "name": "Bosses",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:dragon_egg",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Bosses",
+      "text": "The guardian of the End."
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "Bosses",
+      "mob0": "ender_dragon",
+      "trigger0": "lepidodendron:pf_adv_book_ender_dragon"
+    }
+  ]
+}

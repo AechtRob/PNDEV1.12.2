@@ -1,0 +1,40 @@
+{
+  "name": "Domestic Animals",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:wheat",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Domestic Animals",
+      "text": "Animals kept on farms or raised as mounts."
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "Domestic Animals",
+      "mob0": "chicken",
+      "trigger0": "lepidodendron:pf_adv_book_chicken",
+      "mob1": "cow",
+      "trigger1": "lepidodendron:pf_adv_book_cow",
+      "mob2": "donkey",
+      "trigger2": "lepidodendron:pf_adv_book_donkey",
+      "mob3": "horse",
+      "trigger3": "lepidodendron:pf_adv_book_horse",
+      "mob4": "llama",
+      "trigger4": "lepidodendron:pf_adv_book_llama",
+      "mob5": "mooshroom",
+      "trigger5": "lepidodendron:pf_adv_book_mooshroom",
+      "mob6": "mule",
+      "trigger6": "lepidodendron:pf_adv_book_mule",
+      "mob7": "pig",
+      "trigger7": "lepidodendron:pf_adv_book_pig",
+      "mob8": "sheep",
+      "trigger8": "lepidodendron:pf_adv_book_sheep",
+      "mob9": "skeleton_horse",
+      "trigger9": "lepidodendron:pf_adv_book_skeleton_horse",
+      "mob10": "zombie_horse",
+      "trigger10": "lepidodendron:pf_adv_book_zombie_horse"
+    }
+  ]
+}

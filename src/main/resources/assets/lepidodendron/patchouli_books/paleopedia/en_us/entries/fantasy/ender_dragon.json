@@ -2,15 +2,22 @@
   "name": "Ender Dragon",
   "read_by_default": true,
   "icon": "minecraft:skull:5",
-  "category": "lepidodendron:fantasy_bosses",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_ender_dragon",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_ender_dragon",
+      "title": "Ender Dragon",
+      "type": "quest",
       "text": ""
     },
     {
       "type": "lepidodendron:dragon_preview"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ender_dragon",
+      "type": "text",
+      "text": ""
     }
   ]
 }

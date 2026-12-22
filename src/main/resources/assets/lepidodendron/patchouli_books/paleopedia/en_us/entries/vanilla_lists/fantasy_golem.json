@@ -1,0 +1,26 @@
+{
+  "name": "Golems",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:pumpkin",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Golems",
+      "text": "Golems are creatures which can be called into life by assembling blocks in a certain pattern."
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "Golems",
+      "mob0": "guano_golem",
+      "trigger0": "lepidodendron:pf_adv_book_guano_golem",
+      "mob1": "villager_golem",
+      "trigger1": "lepidodendron:pf_adv_book_iron_golem",
+      "mob2": "snowman",
+      "trigger2": "lepidodendron:pf_adv_book_snow_golem",
+      "mob3": "wither",
+      "trigger3": "lepidodendron:pf_adv_book_wither"
+    }
+  ]
+}

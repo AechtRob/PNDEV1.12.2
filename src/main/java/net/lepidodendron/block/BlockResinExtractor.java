@@ -202,6 +202,9 @@ public class BlockResinExtractor extends ElementsLepidodendronMod.ModElement {
 			if (mb >= 1000) {Bucketable = true;}
 			if (mb >= 333) {Bottleable = true;}
 			if (entity.getHeldItemMainhand().getItem() == new ItemStack(Items.GLASS_BOTTLE, (int) (1)).getItem() && Bottleable) {
+				if (entity.isCreative() && type == 1) {
+					return true;
+				}
 				SoundEvent soundevent = SoundEvents.ITEM_BOTTLE_FILL;
 				entity.getEntityWorld().playSound(entity, entity.getPosition(), soundevent, SoundCategory.BLOCKS, 1.0F, 1.0F);
 				entity.inventory.clearMatchingItems(new ItemStack(Items.GLASS_BOTTLE, (int) (1)).getItem(), -1, (int) 1, null);

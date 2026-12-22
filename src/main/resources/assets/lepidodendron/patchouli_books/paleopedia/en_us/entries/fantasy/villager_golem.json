@@ -2,12 +2,14 @@
 	"name": "Iron Golem",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/iron_golem_icon.png",
-	"category": "lepidodendron:fantasy_golem",
+	"category": "lepidodendron:fantasy",
 	"turnin": "lepidodendron:pf_adv_book_iron_golem",
 	"pages": [
 		{
-			"type": "text",
-			"text": "The Iron Golem (Robotogolem ferroviculensis) is a native Minecraft creature which spawns in villages: it is created by placing a carved pumpkin onto a body of iron. It attacks hostile mobs."
+			"trigger": "lepidodendron:pf_adv_book_iron_golem",
+			"title": "Iron Golem",
+			"type": "quest",
+			"text": ""
 		},
 		{
 			"type": "entity",
@@ -15,6 +17,11 @@
 			"entity": "minecraft:villager_golem",
 			"rotate": false,
 			"default_rotation": -30
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_iron_golem",
+			"type": "text",
+			"text": "The Iron Golem (Robotogolem ferroviculensis) is a native Minecraft creature which spawns in villages: it is created by placing a carved pumpkin onto a body of iron. It attacks hostile mobs."
 		},
 		{
 			"type": "multiblock",

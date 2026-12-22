@@ -159,6 +159,15 @@ public class BlockCoalTarProcessorCentre extends ElementsLepidodendronMod.ModEle
 		public boolean onBlockActivated(World world, BlockPos pos, IBlockState state, EntityPlayer entity, EnumHand hand, EnumFacing direction, float hitX, float hitY, float hitZ) {
 			super.onBlockActivated(world, pos, state, entity, hand, direction, hitX, hitY, hitZ);
 			if (entity instanceof EntityPlayer) {
+				Item heldItem = entity.getHeldItem(hand).getItem();
+				if (heldItem == Items.GLASS_BOTTLE || heldItem == Items.BUCKET) {
+					BlockPos basePos = pos.down();
+					IBlockState baseState = world.getBlockState(basePos);
+					if (baseState.getBlock() == BlockCoalTarProcessor.block
+							&& world.getTileEntity(basePos) instanceof BlockCoalTarProcessor.TileEntityCoalTarProcessor) {
+						return baseState.getBlock().onBlockActivated(world, basePos, baseState, entity, hand, direction, hitX, hitY, hitZ);
+					}
+				}
 				((EntityPlayer) entity).openGui(LepidodendronMod.instance, GUICoalTarProcessor.GUIID, world, pos.getX(), pos.getY() - 1, pos.getZ());
 			}
 			return true;

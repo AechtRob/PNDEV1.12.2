@@ -2,11 +2,13 @@
   "name": "Illusioner",
   "read_by_default": true,
   "icon": "minecraft:spectral_arrow",
-  "category": "lepidodendron:fantasy_hostile",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_illusion_illager",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_illusion_illager",
+      "title": "Illusioner",
+      "type": "quest",
       "text": ""
     },
     {
@@ -15,6 +17,11 @@
       "entity": "minecraft:illusion_illager",
       "rotate": false,
       "default_rotation": -30
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_illusion_illager",
+      "type": "text",
+      "text": ""
     }
   ]
 }

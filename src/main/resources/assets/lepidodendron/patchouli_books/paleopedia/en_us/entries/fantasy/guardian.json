@@ -2,11 +2,13 @@
   "name": "Guardian",
   "read_by_default": true,
   "icon": "minecraft:prismarine_shard",
-  "category": "lepidodendron:fantasy_hostile",
+  "category": "lepidodendron:fantasy",
   "turnin": "lepidodendron:pf_adv_book_guardian",
   "pages": [
     {
-      "type": "text",
+      "trigger": "lepidodendron:pf_adv_book_guardian",
+      "title": "Guardian",
+      "type": "quest",
       "text": ""
     },
     {
@@ -16,6 +18,11 @@
       "rotate": false,
       "default_rotation": 10,
       "scale": 0.8
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_guardian",
+      "type": "text",
+      "text": ""
     }
   ]
 }
