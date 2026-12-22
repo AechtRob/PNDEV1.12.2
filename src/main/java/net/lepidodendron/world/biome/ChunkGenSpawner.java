@@ -113,13 +113,12 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                     yMin = 85;
                 }
 
-                if (biome.getRegistryName().toString().startsWith("lepidodendron:")
-                    && biome.getRegistryName().toString().indexOf("creek") > 0) {
-                    Creeks = true;
-                }
-                if (genLakes) {
-                    Creeks = true;
-                }
+                String biomeId = biome.getRegistryName().toString();
+                // Riparian Wetlands and Flooded Rifts use normal spawn weights, even during lake generation.
+                Creeks = (genLakes || (biomeId.startsWith("lepidodendron:") && biomeId.contains("creek")))
+                        && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide")
+                        && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide_centre")
+                        && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift");
                 if (biome.getRegistryName().toString().equalsIgnoreCase("lepidoendron:ediacaran_stromatolite_pavement")
                         || biome.getRegistryName().toString().equalsIgnoreCase("lepidoendron:ediacaran_shallow_reef")
                         || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_ocean_shore_tethys_coral")
