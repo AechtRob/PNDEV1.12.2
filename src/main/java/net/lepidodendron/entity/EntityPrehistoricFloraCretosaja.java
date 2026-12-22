@@ -19,6 +19,7 @@ import net.lepidodendron.util.ModTriggers;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
+import net.minecraft.entity.EnumCreatureAttribute;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.IEntityLivingData;
@@ -147,6 +148,11 @@ public class EntityPrehistoricFloraCretosaja extends EntityPrehistoricFloraLandC
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
+
+	@Override
+	public EnumCreatureAttribute getCreatureAttribute() {
+		return EnumCreatureAttribute.ARTHROPOD;
+	}
 
 	@Override
 	public int getAdultAge() {
