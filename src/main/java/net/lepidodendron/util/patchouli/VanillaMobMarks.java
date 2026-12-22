@@ -16,7 +16,6 @@ import vazkii.patchouli.common.book.BookRegistry;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Provides links and advancement marks for the Minecraft Life lists. */
 public class VanillaMobMarks implements IComponentProcessor {
     private static final ResourceLocation BOOK = new ResourceLocation("lepidodendron", "paleopedia");
     private final List<String> triggers = new ArrayList<>();
@@ -34,8 +33,6 @@ public class VanillaMobMarks implements IComponentProcessor {
         for (int i = 0; vars.has("mob" + i); i++) {
             String id = vars.get("mob" + i);
             BookEntry entry = mob(id);
-            // Keep the entry in the book for links, search and bookmarks. Only the
-            // custom list should display its row in the Minecraft Life chapter.
             entry.getCategory().getEntries().remove(entry);
             links.add("$(l:fantasy/" + id + ")" + entry.getName() + "$(/l)");
             triggers.add(vars.get("trigger" + i));
@@ -56,7 +53,6 @@ public class VanillaMobMarks implements IComponentProcessor {
         return row < triggers.size() && (group.charAt(0) == 't') == ClientAdvancements.hasDone(triggers.get(row));
     }
 
-    // BookIcon handles both vanilla item metadata (including heads) and PNG icons.
     public static class Icons implements ICustomComponent {
         private transient int page;
         private transient final List<BookIcon> icons = new ArrayList<>();
