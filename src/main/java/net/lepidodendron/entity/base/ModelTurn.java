@@ -3,7 +3,6 @@ package net.lepidodendron.entity.base;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.util.math.MathHelper;
 
-/** Visual angles only. Steering, collision and targeting keep the actual entity angles. */
 public final class ModelTurn {
     private ModelTurn() {}
 
