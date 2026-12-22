@@ -393,7 +393,6 @@ public class ModelAetosauroides extends ModelBasePalaeopedia {
         float scaler = 0.8F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
-        this.setRotateAngle(main, 0.4F, 3.8F, -0.2F);
 
         //End of pose, now render the model:
         this.main.render(f);
