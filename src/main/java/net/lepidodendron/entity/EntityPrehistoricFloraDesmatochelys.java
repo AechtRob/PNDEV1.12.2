@@ -83,7 +83,7 @@ public class EntityPrehistoricFloraDesmatochelys extends EntityPrehistoricFloraS
 
 
 	public static String getPeriod() {
-		return "Late Cretaceous";
+		return "Early Cretaceous";
 	}
 
 	//public static String getHabitat() {

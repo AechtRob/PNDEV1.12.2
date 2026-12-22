@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraCheirurus extends EntityPrehistoricFloraTrilo
 		return true;
 	}
 
-	public static String getPeriod() {return "Ordovician - Silurian [ - Devonian]";}
+	public static String getPeriod() {return "Ordovician - Silurian - Devonian";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

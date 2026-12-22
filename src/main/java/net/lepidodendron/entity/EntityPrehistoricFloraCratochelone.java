@@ -83,7 +83,7 @@ public class EntityPrehistoricFloraCratochelone extends EntityPrehistoricFloraSw
 
 
 	public static String getPeriod() {
-		return "Late Cretaceous";
+		return "Early Cretaceous";
 	}
 
 	//public static String getHabitat() {

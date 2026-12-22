@@ -110,7 +110,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 	public Animation[] getAnimations() {
 		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, HURT_ANIMATION};
 	}
-	public static String getPeriod() {return "Late Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous";}
 
 	@Override
 	public int getEatLength() {

@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLa
 	}
 
 
-	public static String getPeriod() {return "Carboniferous [ - Permian]";}
+	public static String getPeriod() {return "Carboniferous - Permian";}
 
 	//public static String getHabitat() {return "Terrestrial";}
 

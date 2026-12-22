@@ -165,6 +165,7 @@ public class EntityLists {
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsMadagascarPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsSantaMariaPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsAustraliaPF);
+                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsLacustrineClearingPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsKarooWetPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsIschigualastoPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsKarooDryPF);
@@ -204,6 +205,7 @@ public class EntityLists {
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsAtollsPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsAtollsHillsPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaPF);
+                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaTorsPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaForestPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaBeachPF);
                 MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsWindsweptPF);
@@ -450,9 +452,7 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_changchunsaurus:0:0:0",
                         "lepidodendron:prehistoric_flora_concavotectum:0:0:0",
                         "lepidodendron:prehistoric_flora_cratoamia:0:0:0",
-                        "lepidodendron:prehistoric_flora_cratochelone:0:0:0",
                         "lepidodendron:prehistoric_flora_cyclurus:0:0:0",
-                        "lepidodendron:prehistoric_flora_desmatochelys:0:0:0",
                         "lepidodendron:prehistoric_flora_disaster:0:0:0",
                         "lepidodendron:prehistoric_flora_epoidesuchus:0:0:0",
                         "lepidodendron:prehistoric_flora_gyrodus:0:0:0",
@@ -475,10 +475,8 @@ public class EntityLists {
                         "lepidodendron:prehistoric_flora_murex:0:0:0",
                         "lepidodendron:prehistoric_flora_myobradypterygius:0:0:0",
                         "lepidodendron:prehistoric_flora_naomichelys:0:0:0",
-                        "lepidodendron:prehistoric_flora_neovenator:0:0:0",
                         "lepidodendron:prehistoric_flora_pachyamia:0:0:0",
                         "lepidodendron:prehistoric_flora_pentanogmius:0:0:0",
-                        "lepidodendron:prehistoric_flora_santanachelys:0:0:0",
                         "lepidodendron:prehistoric_flora_sarcosuchus:0:0:0",
                         "lepidodendron:prehistoric_flora_schizodactylus:0:0:0",
                         "lepidodendron:prehistoric_flora_strombus:0:0:0",
@@ -1971,6 +1969,9 @@ public class EntityLists {
                     || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_gondwanan_forest_clearing")) {
                 if (LepidodendronConfig.doSpawnsPrehistoricFloraDefault) {
                     MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsAustraliaPF);
+                    if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_gondwanan_forest_clearing")) {
+                        MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsLacustrineClearingPF);
+                    }
                 }
 //                if (LepidodendronConfig.doSpawnsFossilsArcheology && Loader.isModLoaded("fossil")) {
 //                    MobString = ArrayUtils.addAll(MobString, SpawnerConfigsTriassic.dimTriassicMobsCanyonsFA);
@@ -2369,6 +2370,9 @@ public class EntityLists {
                     || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_southern_taiga_hills")) {
                 if (LepidodendronConfig.doSpawnsPrehistoricFloraDefault) {
                     MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaPF);
+                    if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_southern_taiga_hills")) {
+                        MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaTorsPF);
+                    }
                 }
 //                if (LepidodendronConfig.doSpawnsFossilsArcheology && Loader.isModLoaded("fossil")) {
 //                    MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsTaigaFA);
