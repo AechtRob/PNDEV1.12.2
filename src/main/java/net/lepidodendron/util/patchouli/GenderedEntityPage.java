@@ -17,7 +17,6 @@ public class GenderedEntityPage implements ICustomComponent {
     @VariableHolder public String shiftX;
     @VariableHolder public String shiftY;
 
-    // Page coordinates keep centring independent of the model's in-world scale.
     private transient float centerX, centerY;
 
     private transient EntityUtil.EntityCreator creator;
