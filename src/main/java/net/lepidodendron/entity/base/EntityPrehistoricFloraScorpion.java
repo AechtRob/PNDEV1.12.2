@@ -1,6 +1,7 @@
 
 package net.lepidodendron.entity.base;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.properties.PropertyDirection;
@@ -200,7 +201,7 @@ abstract public class EntityPrehistoricFloraScorpion extends EntityPrehistoricFl
 			this.setTicks(0);
 		}
 
-		//AnimationHandler.INSTANCE.updateAnimations(this);
+		AnimationHandler.INSTANCE.updateAnimations(this);
 
 	}
 

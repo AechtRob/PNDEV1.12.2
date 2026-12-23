@@ -311,6 +311,10 @@ public class LepidodendronEventSubscribers {
 
 	@SubscribeEvent
 	public void killedEntity(LivingDropsEvent event) {
+		if (!event.getEntity().getEntityWorld().getGameRules().getBoolean("doMobLoot")) {
+			return;
+		}
+
 		if (event.getEntity().getClass() == EntityBat.class) {
 			int chancer = 30;
 			if (event.getLootingLevel() > 0) {

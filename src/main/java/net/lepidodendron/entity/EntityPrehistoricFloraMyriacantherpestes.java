@@ -5,7 +5,6 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
-import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
@@ -55,9 +54,7 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
 	private int stepSoundTick;
-	private Animation animation = NO_ANIMATION;
 	@SideOnly(Side.CLIENT)
 	public MillipedeBuffer arthropleuraBuffer;
 
@@ -103,33 +100,8 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	} //Only adults!
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
 	public float getAISpeedLand() {
 		return 0.2f * (float)Math.max(0.6, this.getAgeScale());
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
-	public Animation[] getAnimations() {
-		return null;
 	}
 
 	protected void initEntityAI() {

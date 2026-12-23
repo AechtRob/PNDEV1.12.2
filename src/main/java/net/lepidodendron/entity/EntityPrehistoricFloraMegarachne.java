@@ -1,6 +1,7 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -211,6 +212,7 @@ public class EntityPrehistoricFloraMegarachne extends EntityPrehistoricFloraEury
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 5 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
+		AnimationHandler.INSTANCE.updateAnimations(this);
 	}
 
 
