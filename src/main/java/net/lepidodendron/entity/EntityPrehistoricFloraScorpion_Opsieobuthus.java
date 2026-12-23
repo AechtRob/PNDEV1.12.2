@@ -191,9 +191,11 @@ public class EntityPrehistoricFloraScorpion_Opsieobuthus extends EntityPrehistor
 	//-------------------
 	//Entomology Case
 	public static double offsetCase(@Nullable String variant) {
-		return 0.185;
+		return 1.4354 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.45; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.39212;
+	}
 	//-------------------
 
 
@@ -239,7 +241,7 @@ public class EntityPrehistoricFloraScorpion_Opsieobuthus extends EntityPrehistor
 		return 0F;
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderScorpion_Opsieobuthus.getScaler() * 2.5F;
+		return 0.271F;
 	}
 	//-------------------
 

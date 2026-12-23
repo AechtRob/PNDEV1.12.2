@@ -141,9 +141,11 @@ public class EntityPrehistoricFloraVelisoptera extends EntityPrehistoricFloraMeg
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.40F;
+		return 1.48097 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.92; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.20463;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -188,7 +190,7 @@ public class EntityPrehistoricFloraVelisoptera extends EntityPrehistoricFloraMeg
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderVelisoptera.getScaler() * 2.5F;
+		return 0.8113F;
 	}
 
 }

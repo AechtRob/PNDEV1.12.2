@@ -275,9 +275,11 @@ public class EntityPrehistoricFloraKujiberotha extends EntityPrehistoricFloraIns
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.25F;
+		return 1.57618 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.0; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.90722;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -326,7 +328,7 @@ public class EntityPrehistoricFloraKujiberotha extends EntityPrehistoricFloraIns
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderKujiberotha.getScaler() * 4.0F;
+		return 0.5736F;
 	}
 
 }

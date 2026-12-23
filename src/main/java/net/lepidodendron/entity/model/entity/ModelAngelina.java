@@ -348,7 +348,7 @@ public class ModelAngelina extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Angelina.offsetY = -0.05F;
+        this.Angelina.offsetZ = 0.00375F;
         this.Angelina.render(0.01F);
         resetToDefaultPose();
     }

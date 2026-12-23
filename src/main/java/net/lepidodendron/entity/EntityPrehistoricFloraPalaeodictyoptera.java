@@ -628,70 +628,51 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 	//--------------------
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		switch (EntityPrehistoricFloraPalaeodictyoptera.Type.getTypeFromString(variant)) {
-			case DELITZSCHALA: default:
-				return 0.650;
+			case DELITZSCHALA:
+			default:
+				return 1.21604;
 
 			case DUNBARIA:
-				return 0.73;
+				return 0.75264;
 
 			case HOMALONEURA:
-				return 0.73;
+				return 0.75264;
 
 			case HOMOIOPTERA:
-				return 0.44;
+				return 0.38775;
 
 			case LITHOMANTIS:
-				return 0.73;
+				return 0.75264;
 
 			case LYCOCERCUS:
-				return 0.73;
+				return 0.75264;
 
 			case SINODUNBARIA:
-				return 0.650;
+				return 1.21604;
 
 			case STENODICTYA:
-				return 0.73;
+				return 0.75264;
 
 			case MAZOTHAIROS:
-				return 0.44;
+				return 0.38775;
 
 			case PSYCHROPTILUS:
-				return 0.650;
+				return 1.21604;
+		}
+	}
+
+	public static float getScalerCase(@Nullable String variant) {
+		switch (EntityPrehistoricFloraPalaeodictyoptera.Type.getTypeFromString(variant)) {
+			case HOMOIOPTERA:
+			case MAZOTHAIROS:
+				return 0.133F;
+			default:
+				return getScaler(variant);
 		}
 	}
 
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraPalaeodictyoptera.Type.getTypeFromString(variant)) {
-			case DELITZSCHALA: default:
-				return 0.30;
-				
-			case DUNBARIA:
-				return 0.27;
-
-			case HOMALONEURA:
-				return 0.34;
-
-			case HOMOIOPTERA:
-				return 0.29;
-
-			case LITHOMANTIS:
-				return 0.30;
-
-			case LYCOCERCUS:
-				return 0.31;
-
-			case SINODUNBARIA:
-				return 0.27;
-
-			case STENODICTYA:
-				return 0.36;
-
-			case MAZOTHAIROS:
-				return 0.36;
-
-			case PSYCHROPTILUS:
-				return 0.27;
-		}
+		return 1.44 * getScalerCase(variant) + 0.003125;
 	}
 
 	public static double offsetWall(@Nullable String variant) {
@@ -897,34 +878,34 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		switch (EntityPrehistoricFloraPalaeodictyoptera.Type.getTypeFromString(variant)) {
 			case DELITZSCHALA:
 			default:
-				return 0.60F;
+				return 0.8423F;
 
 			case DUNBARIA:
-				return 0.5F;
+				return 0.5205F;
 
 			case HOMALONEURA:
-				return 0.5F;
+				return 0.5205F;
 
 			case HOMOIOPTERA:
-				return 0.30F;
+				return 0.2671F;
 
 			case LITHOMANTIS:
-				return 0.5F;
+				return 0.5205F;
 
 			case LYCOCERCUS:
-				return 0.5F;
+				return 0.5205F;
 
 			case SINODUNBARIA:
-				return 0.60F;
+				return 0.8423F;
 
 			case STENODICTYA:
-				return 0.5F;
+				return 0.5205F;
 
 			case MAZOTHAIROS:
-				return 0.3F;
+				return 0.2671F;
 
 			case PSYCHROPTILUS:
-				return 0.60F;
+				return 0.8423F;
 		}
 	}
 

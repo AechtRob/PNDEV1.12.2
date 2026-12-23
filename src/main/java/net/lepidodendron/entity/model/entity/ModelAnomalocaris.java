@@ -436,9 +436,8 @@ public class ModelAnomalocaris extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.12F;
-        this.body.offsetY = -0.01F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.08864F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

@@ -268,8 +268,8 @@ public class ModelEoarthropleura extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.040F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.0206F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

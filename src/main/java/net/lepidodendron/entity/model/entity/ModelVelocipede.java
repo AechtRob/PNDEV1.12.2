@@ -803,8 +803,8 @@ public class ModelVelocipede extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.Velocipede.offsetZ = -0.080F;
-        this.Velocipede.render(0.01f);
+        this.Velocipede.offsetZ = -0.00435F;
+        this.Velocipede.render(0.01F);
         resetToDefaultPose();
     }
 

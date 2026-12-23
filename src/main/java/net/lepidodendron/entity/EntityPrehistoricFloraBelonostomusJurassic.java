@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraBelonostomusJurassic extends EntityPrehistori
 		return true;
 	}
 
-	public static String getPeriod() {return "Jurassic";}
+	public static String getPeriod() {return "Jurassic - Early Cretaceous - Late Cretaceous";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

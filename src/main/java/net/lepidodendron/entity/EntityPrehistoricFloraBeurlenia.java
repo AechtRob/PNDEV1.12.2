@@ -336,7 +336,17 @@ public static String getHabitat() {
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.44485 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.88376;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.6095F;
+	}
 
 	public static double offsetFloor(@Nullable String variant) {
 		return -0.02;

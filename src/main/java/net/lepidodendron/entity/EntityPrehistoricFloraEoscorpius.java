@@ -174,9 +174,11 @@ public class EntityPrehistoricFloraEoscorpius extends EntityPrehistoricFloraScor
 	//-------------------
 	//Displays general:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35F;
+		return 1.44294 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.9; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.74855;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -225,7 +227,7 @@ public class EntityPrehistoricFloraEoscorpius extends EntityPrehistoricFloraScor
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderEoscorpius.getScaler() * 2.5F;
+		return 0.5166F;
 	}
 
 }

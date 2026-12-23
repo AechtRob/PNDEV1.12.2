@@ -274,8 +274,8 @@ public class ModelArchaeognatha_rocky extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.root.render(0.01f);
+        this.root.offsetZ = 0.00655F;
+        this.root.render(0.01F);
         resetToDefaultPose();
     }
 

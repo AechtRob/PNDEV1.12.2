@@ -270,8 +270,9 @@ public class ModelHelenodora extends ModelBasePalaeopedia {
         this.setRotateAngle(body8, 0.0F, -0.15F, 0.0F);
         this.setRotateAngle(body9, 0.0F, 0.15F, 0.0F);
         this.setRotateAngle(body10, 0.0F, 0.15F, 0.0F);
-        this.body5.offsetZ = -0.030F;
-        this.body5.render(0.01f);
+        this.body5.offsetX = 0.01097F;
+        this.body5.offsetZ = -0.01607F;
+        this.body5.render(0.01F);
         resetToDefaultPose();
     }
 

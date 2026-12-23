@@ -253,8 +253,12 @@ public class ModelRafaeliana extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.thorax.render(0.01f);
+        this.setRotateAngle(LeftForewing, 0.0F, (float) Math.toRadians(19), 0.0F);
+        this.setRotateAngle(RightForewing, 0.0F, (float) Math.toRadians(-19), 0.0F);
+        this.setRotateAngle(LeftHindwing, 0.0F, (float) Math.toRadians(8), 0.0F);
+        this.setRotateAngle(RightHindwing, 0.0F, (float) Math.toRadians(-8), 0.0F);
+        this.thorax.offsetZ = 0.03404F;
+        this.thorax.render(0.01F);
         resetToDefaultPose();
     }
 

@@ -302,9 +302,15 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.437 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.803F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.15704;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

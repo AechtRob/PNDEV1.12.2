@@ -260,9 +260,11 @@ public class EntityPrehistoricFloraProtozygoptera extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.44868 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.41936;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -311,7 +313,7 @@ public class EntityPrehistoricFloraProtozygoptera extends EntityPrehistoricFlora
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderProtozygoptera.getScaler() * 4.0F;
+		return 0.9776F;
 	}
 	
 }

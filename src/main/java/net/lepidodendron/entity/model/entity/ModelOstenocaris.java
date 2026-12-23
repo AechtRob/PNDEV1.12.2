@@ -308,7 +308,7 @@ public class ModelOstenocaris extends ModelBasePalaeopedia {
         this.body.render(f5 );
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.02F;
+        this.body.offsetZ = 0.00576F;
         this.body.render(0.01F);
         resetToDefaultPose();
     }

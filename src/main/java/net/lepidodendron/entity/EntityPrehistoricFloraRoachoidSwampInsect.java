@@ -125,9 +125,11 @@ public class EntityPrehistoricFloraRoachoidSwampInsect extends EntityPrehistoric
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.25F;
+		return 1.61795 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.05; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.37337;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -176,7 +178,7 @@ public class EntityPrehistoricFloraRoachoidSwampInsect extends EntityPrehistoric
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderRoachoidSwamp.getScaler() * 4.0F;
+		return 0.8469F;
 	}
 
 

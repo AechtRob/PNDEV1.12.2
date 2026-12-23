@@ -127,9 +127,11 @@ public class EntityPrehistoricFloraMeganeurites extends EntityPrehistoricFloraMe
 	}
 	//Entomology Case
 	public static double offsetCase(@Nullable String variant) {
-		return 0.385;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.1; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.88613;
+	}
 	//-------------------
 
 
@@ -150,7 +152,7 @@ public class EntityPrehistoricFloraMeganeurites extends EntityPrehistoricFloraMe
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0F;}
 	public static float widthSupport(@Nullable String variant) {return 0.02F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderMeganeurites.getScaler() * 3.0F;
+		return 0.6132F;
 	}
 	//-------------------
 

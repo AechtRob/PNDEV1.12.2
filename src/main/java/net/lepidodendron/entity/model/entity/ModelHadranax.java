@@ -407,8 +407,8 @@ public class ModelHadranax extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.head.offsetZ = 0.030F;
-        this.head.render(0.01f);
+        this.head.offsetZ = 0.00751F;
+        this.head.render(0.01F);
         resetToDefaultPose();
     }
     @Override

@@ -241,9 +241,11 @@ public class EntityPrehistoricFloraArchoblattinaInsect extends EntityPrehistoric
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.63199 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.15; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.17358;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -288,7 +290,7 @@ public class EntityPrehistoricFloraArchoblattinaInsect extends EntityPrehistoric
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderArchoblattina.getScaler() * 3.5F;
+		return 0.7172F;
 	}
 
 }

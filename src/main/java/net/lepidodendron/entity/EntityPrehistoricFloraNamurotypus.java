@@ -122,7 +122,7 @@ public class EntityPrehistoricFloraNamurotypus extends EntityPrehistoricFloraMeg
 	}
 	//Entomology Case
 	public static double offsetCase(@Nullable String variant) {
-		return 0.385;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
 	//-------------------
 
@@ -130,7 +130,9 @@ public class EntityPrehistoricFloraNamurotypus extends EntityPrehistoricFloraMeg
 		//-------------------
 		//Taxidermy:
 		public static double offsetWall(@Nullable String variant) {return 0.060788;}
-		public static double offsetCaseMagnified(@Nullable String variant) { return 0.93; }
+		public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.88613;
+	}
 		public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 		public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 		public static double upperfrontlineoffset(@Nullable String variant) {return 0.02;}
@@ -145,7 +147,7 @@ public class EntityPrehistoricFloraNamurotypus extends EntityPrehistoricFloraMeg
 		public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0F;}
 		public static float widthSupport(@Nullable String variant) {return 0.02F;}
 		public static float getScalerMagnified(@Nullable String variant) {
-			return RenderNamurotypus.getScaler() * 2.5F;
-		}
+		return 0.6132F;
+	}
 		//-------------------
 	}

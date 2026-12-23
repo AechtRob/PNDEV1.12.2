@@ -338,7 +338,15 @@ public class EntityPrehistoricFloraStoermeropterus extends EntityPrehistoricFlor
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.36;
+		return 1.47713 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.35263;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.9136F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

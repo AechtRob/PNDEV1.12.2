@@ -267,9 +267,15 @@ public class EntityPrehistoricFloraPlesioblattogryllus extends EntityPrehistoric
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.44236 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.1442F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.65348;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

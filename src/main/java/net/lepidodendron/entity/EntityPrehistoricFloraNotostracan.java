@@ -380,19 +380,15 @@ public class EntityPrehistoricFloraNotostracan extends EntityPrehistoricFloraFis
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraNotostracan.Type.getTypeFromString(variant)) {
-			case STRUDOPS: default:
-				return 0.0;
+		return 1.47568 * getScaler(variant) + 0.003125;
+	}
 
-			case TRIOPS1:
-				return 0.0;
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.2365;
+	}
 
-			case TRIOPS2:
-				return 0.0;
-
-			case TRIOPS3:
-				return 0.0;
-		}
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.8358F;
 	}
 
 	public static double offsetWall(@Nullable String variant) {

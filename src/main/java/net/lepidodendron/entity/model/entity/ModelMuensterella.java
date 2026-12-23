@@ -500,6 +500,7 @@ public class ModelMuensterella extends ModelBasePalaeopedia {
         this.bone.render(f5 );
     }
     public void renderStaticDisplayCase(float f) {
+        this.bone.offsetZ = 0.0062F;
         this.bone.render(0.01F);
         resetToDefaultPose();
     }

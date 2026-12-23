@@ -186,7 +186,21 @@ public class EntityPrehistoricFloraDollocaris extends EntityPrehistoricFloraFish
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.36; }
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.226F;
+	}
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.34001 * getScalerCase(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.59782;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.4438F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

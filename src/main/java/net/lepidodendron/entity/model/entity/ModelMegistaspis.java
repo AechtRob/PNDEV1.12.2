@@ -366,7 +366,7 @@ public class ModelMegistaspis extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetY = -0.05F;
+        this.body.offsetZ = -0.05651F;
         this.body.render(0.01F);
         resetToDefaultPose();
     }

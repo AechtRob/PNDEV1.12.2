@@ -306,10 +306,9 @@ public class ModelPricyclopyge extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Smalltrilo.offsetY = -0.05F;
+        this.Smalltrilo.offsetZ = -0.02287F;
         this.Smalltrilo.render(0.01F);
         resetToDefaultPose();
-
     }
     @Override
     public void renderStaticBook(float f) {

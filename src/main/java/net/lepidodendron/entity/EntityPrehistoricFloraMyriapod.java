@@ -642,66 +642,68 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCaseMagnified(@Nullable String variant) { switch (EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) {
-		case PNEUMODESMUS:
-		default:
-			return 1.05;
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		switch (EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) {
+			case PNEUMODESMUS:
+			default:
+				return 1.56855;
 
-		case EOARTHROPLEURA:
-			return 1.15;
+			case EOARTHROPLEURA:
+				return 1.823;
 
-		case LATZELIA:
-			return 0.58;
+			case LATZELIA:
+				return 0.89944;
 
-		case CRUSSOLUM:
-			return 0.72;
+			case CRUSSOLUM:
+				return 1.09684;
 
-		case VELOCIPEDE:
-			return 0.74;
+			case VELOCIPEDE:
+				return 1.3793;
 
-		case FULMENOCURSOR:
-			return 0.74;
+			case FULMENOCURSOR:
+				return 0.99471;
 
-		case DEVONOBIUS:
-			return 1.15;
+			case DEVONOBIUS:
+				return 2.08995;
 
-		case JULIFORM:
-			return 0.85;
+			case JULIFORM:
+				return 1.57719;
 
-		case POLYDESMID:
-			return 0.86;
+			case POLYDESMID:
+				return 1.53984;
 
-	}}
+		}
+	}
 
 	public static double offsetCase(@Nullable String variant) {
 		switch (EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) {
 			case PNEUMODESMUS:
 			default:
-				return 0.3;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case EOARTHROPLEURA:
-				return 0.40;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case LATZELIA:
-				return 0.20;
+				return 1.55502 * getScaler(variant) + 0.003125;
 
 			case CRUSSOLUM:
-				return 0.24;
+				return 1.52924 * getScaler(variant) + 0.003125;
 
 			case VELOCIPEDE:
-				return 0.25;
+				return 1.48008 * getScaler(variant) + 0.003125;
 
 			case FULMENOCURSOR:
-				return 0.40;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case DEVONOBIUS:
-				return 0.40;
+				return 1.46413 * getScaler(variant) + 0.003125;
 
 			case JULIFORM:
-				return 0.30;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case POLYDESMID:
-				return 0.29;
+				return 1.44822 * getScaler(variant) + 0.003125;
 
 		}
 	}
@@ -849,7 +851,36 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderMyriapod.getScaler(EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) * 3.0F;
+		switch (EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) {
+			case PNEUMODESMUS:
+			default:
+				return 1.0871F;
+
+			case EOARTHROPLEURA:
+				return 1.2638F;
+
+			case LATZELIA:
+				return 0.5764F;
+
+			case CRUSSOLUM:
+				return 0.7152F;
+
+			case VELOCIPEDE:
+				return 0.9298F;
+
+			case FULMENOCURSOR:
+				return 0.6886F;
+
+			case DEVONOBIUS:
+				return 1.4253F;
+
+			case JULIFORM:
+				return 1.0931F;
+
+			case POLYDESMID:
+				return 1.0611F;
+
+		}
 	}
 
 }

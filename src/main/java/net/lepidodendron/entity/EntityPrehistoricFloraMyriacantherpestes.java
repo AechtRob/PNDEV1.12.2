@@ -300,9 +300,11 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.50F;
+		return 2.64106 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.47; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.55237;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.3;
 	}
@@ -352,7 +354,7 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	}
 	public static float getScaler(@Nullable String variant) {return RenderMyriacantherpestes.getScaler();}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderMyriacantherpestes.getScaler() * 3.0F;
+		return 0.5866F;
 	}
 
 }

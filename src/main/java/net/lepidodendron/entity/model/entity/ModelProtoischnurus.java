@@ -348,8 +348,8 @@ public class ModelProtoischnurus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.Protoischnurus.offsetZ = -0.020F;
-        this.Protoischnurus.render(0.01f);
+        this.Protoischnurus.offsetZ = 0.00618F;
+        this.Protoischnurus.render(0.01F);
         resetToDefaultPose();
     }
     @Override

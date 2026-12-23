@@ -270,8 +270,8 @@ public class ModelStoermeropterus extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.carapace.offsetZ = 0.030F;
-        this.carapace.render(0.01f);
+        this.carapace.offsetZ = -0.07731F;
+        this.carapace.render(0.01F);
         resetToDefaultPose();
     }
     @Override

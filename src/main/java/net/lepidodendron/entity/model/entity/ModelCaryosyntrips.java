@@ -734,9 +734,8 @@ public class ModelCaryosyntrips extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.1F;
-        this.body.offsetY = 0.12F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.03419F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

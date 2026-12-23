@@ -175,8 +175,8 @@ public class ModelBurgessia extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Burgessia.offsetZ = 0.030F;
-        this.Burgessia.render(0.01f);
+        this.Burgessia.offsetZ = 0.01385F;
+        this.Burgessia.render(0.01F);
         resetToDefaultPose();
     }
     @Override

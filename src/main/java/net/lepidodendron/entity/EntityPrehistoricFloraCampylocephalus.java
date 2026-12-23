@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraCampylocephalus extends EntityPrehistoricFlor
 		return this.getAgeScale() < 0.4;
 	}
 
-	public static String getPeriod() {return "Permian";}
+	public static String getPeriod() {return "[Carboniferous?] - Permian";}
 
 	//public static String getHabitat() {return "Amphibious";}
 

@@ -546,9 +546,7 @@ public class ModelBundenbachiellus extends ModelBasePalaeopedia {
     }
     public void renderStaticDisplayCase(float f) {
         this.Body.rotateAngleY = (float) Math.toRadians(90);
-        this.Body.offsetX = -0.05F;
-        this.Body.offsetY = -0F;
-        this.Body.offsetZ = 0.0F;
+        this.Body.offsetX = -0.05611F;
         this.Body.render(0.01F);
         resetToDefaultPose();
     }

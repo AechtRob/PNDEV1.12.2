@@ -186,7 +186,17 @@ public class EntityPrehistoricFloraConcavicaris extends EntityPrehistoricFloraFi
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.3; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.49502 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.69323;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.4616F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

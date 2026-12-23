@@ -509,10 +509,16 @@ public class EntityPrehistoricFloraMeganeuropsis extends EntityPrehistoricFloraI
 
 		//-------------------
 		//Taxidermy:
-		public static double offsetCase(@Nullable String variant) {
-			return 0.40;
+		public static float getScalerCase(@Nullable String variant) {
+			return 0.173F;
 		}
-		public static double offsetCaseMagnified(@Nullable String variant) { return 0.57; }
+
+		public static double offsetCase(@Nullable String variant) {
+			return 1.44 * getScalerCase(variant) + 0.003125;
+		}
+		public static double offsetCaseMagnified(@Nullable String variant) {
+			return 0.50194;
+		}
 		public static double offsetWall(@Nullable String variant) {return 0.075;}
 		public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.55;}
 		public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
@@ -527,7 +533,7 @@ public class EntityPrehistoricFloraMeganeuropsis extends EntityPrehistoricFloraI
 		public static double lowerbacklineoffset(@Nullable String variant) {return -0.0;}
 	    public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0F;}
 		public static float getScalerMagnified(@Nullable String variant) {
-			return RenderMeganeurites.getScaler() * 1.5F;
+			return 0.3464F;
 		}
 		//-------------------
 

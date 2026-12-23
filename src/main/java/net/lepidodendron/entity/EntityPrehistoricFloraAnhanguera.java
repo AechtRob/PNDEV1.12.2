@@ -177,7 +177,7 @@ public class EntityPrehistoricFloraAnhanguera extends EntityPrehistoricFloraLand
 		return false;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
 
 	//public static String getHabitat() {return "Terrestrial";}
 

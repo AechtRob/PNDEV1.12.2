@@ -132,7 +132,7 @@ public class ModelPalaeontinidShort extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetY = -0.3F;
+        this.body.offsetZ = -0.00873F;
         this.body.render(0.01f);
         resetToDefaultPose();
     }

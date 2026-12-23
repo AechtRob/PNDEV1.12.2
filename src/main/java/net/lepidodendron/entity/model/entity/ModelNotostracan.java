@@ -309,9 +309,7 @@ public class ModelNotostracan extends ModelBasePalaeopedia {
         this.Body.render(f5);
     }
     public void renderStaticDisplayCase(float f) {
-        this.Body.offsetY = -0.16F;
-        this.Body.offsetX = -0.04F;
-        this.Body.offsetZ = -0.25F;
+        this.Body.offsetZ = -0.06027F;
         this.Body.render(0.01F);
         resetToDefaultPose();
     }

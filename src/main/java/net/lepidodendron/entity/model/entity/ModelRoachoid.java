@@ -137,22 +137,21 @@ public class ModelRoachoid extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.thorax.offsetZ = 0.010F;
         this.setRotateAngle(legR3, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legR2, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legL3, 0.0F, 0.0F, 0.7854F);
         this.setRotateAngle(legL2, 0.0F, 0.0F, 0.7854F);
         this.setRotateAngle(legR1, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legL1, 0.0F, 0.0F, 0.7854F);
-        this.setRotateAngle(hindwingR, 0.0F, 0.3491F, 0.0F);
-        this.setRotateAngle(forewingR, 0.0F, -0.3491F, 0.0F);
-        this.setRotateAngle(forewingL, 0.0F, 0.3491F, 0.0F);
-        this.setRotateAngle(hindwingL, 0.0F, -0.3491F, 0.0F);
         this.setRotateAngle(antennaL, -0.2618F, -0.2618F, 0.0F);
         this.setRotateAngle(antennaR, -0.2618F, 0.2618F, 0.0F);
-        this.thorax.render(0.01f);
+        this.setRotateAngle(forewingL, 0.0F, (float) Math.toRadians(110), 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, (float) Math.toRadians(-110), 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, (float) Math.toRadians(80), 0.0F);
+        this.setRotateAngle(hindwingR, 0.0F, (float) Math.toRadians(-80), 0.0F);
+        this.thorax.offsetZ = 0.04212F;
+        this.thorax.render(0.01F);
         resetToDefaultPose();
-
     }
     @Override
     public void renderStaticBook(float f) {

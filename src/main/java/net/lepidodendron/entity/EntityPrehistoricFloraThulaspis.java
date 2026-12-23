@@ -158,7 +158,15 @@ public class EntityPrehistoricFloraThulaspis extends EntityPrehistoricFloraTrilo
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35;
+		return 1.44529 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 2.84948;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.9694F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

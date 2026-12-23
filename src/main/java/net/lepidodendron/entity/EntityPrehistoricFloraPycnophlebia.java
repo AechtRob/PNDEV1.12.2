@@ -428,8 +428,16 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.46; }
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.47; }
+	public static float getScalerCase(@Nullable String variant) {
+		return getScaler(variant) * 0.954F;
+	}
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.46477 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.501;
+	}
 	public static double offsetWall(@Nullable String variant) {return 0.0;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.5;}
@@ -467,11 +475,7 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 		return RenderPycnophlebia.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		float result = RenderPycnophlebia.getScaler() * 3.2F;
-		if ("female".equalsIgnoreCase(variant)) {
-			return result * 0.6F;
-		}
-		return result;
+		return 0.3399F;
 	}
 
 }

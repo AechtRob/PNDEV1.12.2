@@ -188,10 +188,16 @@ public class EntityPrehistoricFloraScorpion_Gigantoscorpio extends EntityPrehist
 
 	//-------------------
 	//Entomology Case
-	public static double offsetCase(@Nullable String variant) {
-		return 0.305;
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.138F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.55; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.4354 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.39212;
+	}
 	//-------------------
 
 
@@ -237,7 +243,7 @@ public class EntityPrehistoricFloraScorpion_Gigantoscorpio extends EntityPrehist
 		return 0F;
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderScorpion_Gigantoscorpio.getScaler() * 2.0F;
+		return 0.271F;
 	}
 	//-------------------
 

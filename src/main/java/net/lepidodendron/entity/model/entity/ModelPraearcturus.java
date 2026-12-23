@@ -316,8 +316,8 @@ public class ModelPraearcturus extends ModelBasePalaeopedia {
 
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.080F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.0975F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

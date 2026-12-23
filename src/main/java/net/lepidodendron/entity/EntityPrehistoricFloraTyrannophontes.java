@@ -219,7 +219,17 @@ public class EntityPrehistoricFloraTyrannophontes extends EntityPrehistoricFlora
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.19; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.50584 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.67262;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.4446F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

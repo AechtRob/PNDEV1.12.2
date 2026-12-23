@@ -65,7 +65,7 @@ public class ItemSpawnEggLacewingAetheogramma extends ElementsLepidodendronMod.M
 
 		@Override
 		public String getPeriod() {
-			return "Cretaceous";
+			return "Early Cretaceous";
 		}
 
 		//@Override

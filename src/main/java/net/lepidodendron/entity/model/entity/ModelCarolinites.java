@@ -299,7 +299,7 @@ public class ModelCarolinites extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Smalltrilo.offsetY = -0.05F;
+        this.Smalltrilo.offsetZ = -0.02325F;
         this.Smalltrilo.render(0.01F);
         resetToDefaultPose();
     }

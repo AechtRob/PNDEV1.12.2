@@ -419,6 +419,7 @@ public class ModelOrthrozanclus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
+        this.Orthozanclus.offsetZ = -0.00592F;
         this.Orthozanclus.render(0.015F);
         resetToDefaultPose();
     }

@@ -351,7 +351,8 @@ public class ModelJuracimbrophlebia extends ModelBasePalaeopedia {
         setRotateAngle(cube_r11, -0.2182F, 0.0F, 0.0F);
         setRotateAngle(cube_r12, -0.1309F, 0.3927F, 0.0F);
         setRotateAngle(cube_r13, -0.1309F, -0.3927F, 0.0F);
-        this.Juracimbrophlebia.render(0.01f);
+        this.Juracimbrophlebia.offsetZ = 0.01759F;
+        this.Juracimbrophlebia.render(0.01F);
         resetToDefaultPose();
     }
 

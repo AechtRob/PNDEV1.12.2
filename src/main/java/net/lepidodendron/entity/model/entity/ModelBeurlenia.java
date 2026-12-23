@@ -464,8 +464,8 @@ public class ModelBeurlenia extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = 0.030F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.00247F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

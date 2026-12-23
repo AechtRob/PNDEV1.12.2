@@ -428,8 +428,8 @@ public class ModelTrigonotarbid extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.body.render(0.01f);
+        this.body.offsetZ = 0.00234F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

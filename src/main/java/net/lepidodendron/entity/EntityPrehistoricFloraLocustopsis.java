@@ -281,9 +281,15 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.49408 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.5454F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.818;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

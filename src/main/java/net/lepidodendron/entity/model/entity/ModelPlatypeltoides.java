@@ -348,10 +348,8 @@ public class ModelPlatypeltoides extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Asaphellus.offsetY = -0.05F;
         this.Asaphellus.render(0.01F);
         resetToDefaultPose();
-
     }
     @Override
     public void renderStaticBook(float f) {

@@ -160,7 +160,17 @@ public class EntityPrehistoricFloraFlagellopantopus extends EntityPrehistoricFlo
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) {return 0.35;}
+	public static double offsetCase(@Nullable String variant) {
+		return 1.45014 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.86828;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.5966F;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}

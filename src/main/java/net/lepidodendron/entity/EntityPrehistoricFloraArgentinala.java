@@ -142,9 +142,11 @@ public class EntityPrehistoricFloraArgentinala extends EntityPrehistoricFloraMeg
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.24F;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.05; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.63781;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.027139;
 	}
@@ -191,7 +193,7 @@ public class EntityPrehistoricFloraArgentinala extends EntityPrehistoricFloraMeg
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderArgentinala.getScaler() * 5.0F;
+		return 1.1352F;
 	}
 
 }

@@ -123,10 +123,16 @@ public class EntityPrehistoricFloraMeganeura extends EntityPrehistoricFloraMegan
 
 	//-------------------
 	//Entomology Case
-	public static double offsetCase(@Nullable String variant) {
-		return 0.385;
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.173F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.57; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.44 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.50194;
+	}
 	//-------------------
 
 
@@ -173,7 +179,7 @@ public class EntityPrehistoricFloraMeganeura extends EntityPrehistoricFloraMegan
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.016F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderMeganeura.getScaler() * 1.5F;
+		return 0.3464F;
 	}
 	//-------------------
 

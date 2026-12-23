@@ -387,9 +387,11 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.2;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.76; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.76762;
+	}
 	public static double offsetFloor(@Nullable String variant) {
 		return -0.309921;
 	}
@@ -442,7 +444,7 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 		return RenderScorpionfly.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderScorpionfly.getScaler() * 4.0F;
+		return 0.5309F;
 	}
 
 }

@@ -198,7 +198,9 @@ public class EntityPrehistoricFloraTrigonotarbid_Gondwanarachne extends EntityPr
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelGondwanarachne;}
 	//Entomology Case
-	public static double offsetCase(@Nullable String variant) {return 0.25;}
+	public static double offsetCase(@Nullable String variant) {
+		return 1.77027 * getScaler(variant) + 0.003125;
+	}
 	//-------------------
 
 
@@ -208,7 +210,9 @@ public class EntityPrehistoricFloraTrigonotarbid_Gondwanarachne extends EntityPr
 		return 0.056547;
 	}
 	public static double offsetWall(@Nullable String variant) {return 0.075;}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.72256;
+	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.02;}
@@ -223,7 +227,7 @@ public class EntityPrehistoricFloraTrigonotarbid_Gondwanarachne extends EntityPr
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0F;}
 	public static float widthSupport(@Nullable String variant) {return 0.02F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderTrigonotarbid_Gondwanarachne.getScaler() * 5.0F;
+		return 0.4064F;
 	}
 	//-------------------
 

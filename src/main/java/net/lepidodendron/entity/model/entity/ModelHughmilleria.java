@@ -270,8 +270,8 @@ public class ModelHughmilleria extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Body.offsetZ = 0.030F;
-        this.Body.render(0.01f);
+        this.Body.offsetZ = -0.09193F;
+        this.Body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

@@ -187,8 +187,20 @@ public class EntityPrehistoricFloraUrsactis extends EntityPrehistoricFloraTrilob
 
 	//Rendering taxidermy:
 	//--------------------
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.26F;
+	}
+
 	public static double offsetCase(@Nullable String variant) {
-		return 0.05;
+		return 1.45327 * getScalerCase(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.74589;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.5111F;
 	}
 	public static double offsetFloor(@Nullable String variant) {
 		return -0.110771;

@@ -280,8 +280,12 @@ public class ModelPetropterix extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.thorax.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(5), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-5), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(35), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-35), 0.0F);
+        this.thorax.offsetZ = 0.01016F;
+        this.thorax.render(0.01F);
         resetToDefaultPose();
     }
 

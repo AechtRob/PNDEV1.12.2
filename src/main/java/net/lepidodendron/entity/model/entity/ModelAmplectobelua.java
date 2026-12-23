@@ -663,15 +663,9 @@ public class ModelAmplectobelua extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //GlStateManager.pushMatrix();
-        //GlStateManager.enableBlend();
-        //GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        //GlStateManager.disableCull();
-        this.body.offsetZ = -0.1F;
+        this.body.offsetZ = -0.14487F;
         this.body.render(0.01F);
-        //GlStateManager.enableCull();
-        //GlStateManager.disableBlend();
-        //GlStateManager.popMatrix();
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         this.setRotateAngle(appendageL1, 0.5236F, -0.1745F, 0.0F);

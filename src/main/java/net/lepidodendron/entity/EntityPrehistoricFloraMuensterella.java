@@ -153,7 +153,17 @@ public class EntityPrehistoricFloraMuensterella extends EntityPrehistoricFloraNa
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.3; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.45957 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.9717;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.6636F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

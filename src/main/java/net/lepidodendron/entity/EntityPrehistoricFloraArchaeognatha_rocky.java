@@ -335,9 +335,15 @@ public class EntityPrehistoricFloraArchaeognatha_rocky extends EntityPrehistoric
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.50583 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.8667F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.30822;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

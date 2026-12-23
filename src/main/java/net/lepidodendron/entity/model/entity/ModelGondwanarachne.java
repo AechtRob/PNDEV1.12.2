@@ -130,8 +130,8 @@ public class ModelGondwanarachne extends ModelBasePalaeopedia {
         this.body.render(f5);
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.0F;
-        this.body.render(0.01f);
+        this.body.offsetZ = 0.0128F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

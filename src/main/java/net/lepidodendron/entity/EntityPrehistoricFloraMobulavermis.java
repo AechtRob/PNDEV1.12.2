@@ -243,7 +243,15 @@ public class EntityPrehistoricFloraMobulavermis extends EntityPrehistoricFloraAg
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35;
+		return 1.47 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.73342;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.4968F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

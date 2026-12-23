@@ -187,8 +187,12 @@ public class ModelKujiberotha extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.body.render(0.01f);
+        this.setRotateAngle(forewingleft, 0.0F, (float) Math.toRadians(20), 0.0F);
+        this.setRotateAngle(forewingright, 0.0F, (float) Math.toRadians(-20), 0.0F);
+        this.setRotateAngle(hindwingleft, 0.0F, (float) Math.toRadians(-14), 0.0F);
+        this.setRotateAngle(hindwingright, 0.0F, (float) Math.toRadians(14), 0.0F);
+        this.body.offsetZ = 0.03247F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

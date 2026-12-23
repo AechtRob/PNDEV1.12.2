@@ -237,7 +237,17 @@ public class EntityPrehistoricFloraCaryosyntrips extends EntityPrehistoricFloraA
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.46; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.4556 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.92044;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.6302F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

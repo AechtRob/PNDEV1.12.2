@@ -175,9 +175,11 @@ public class EntityPrehistoricFloraProtoischnurus extends EntityPrehistoricFlora
 	//Displays general:
 
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.47577 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.99; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.2255;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -226,7 +228,7 @@ public class EntityPrehistoricFloraProtoischnurus extends EntityPrehistoricFlora
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderProtoischnurus.getScaler() * 3.5F;
+		return 0.8283F;
 	}
 
 }

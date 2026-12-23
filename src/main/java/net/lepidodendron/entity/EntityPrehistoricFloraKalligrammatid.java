@@ -361,36 +361,11 @@ public class EntityPrehistoricFloraKalligrammatid extends EntityPrehistoricFlora
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCaseMagnified(@Nullable String variant) { return -0.05; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.16549;
+	}
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraKalligrammatid.Type.getTypeFromString(variant)) {
-			case KALLIGRAMMA: default:
-				return 0.0;
-
-			case APOCHRYSOGRAMMA:
-				return 0.0;
-
-			case LIASSOPSYCHOPS:
-				return 0.0;
-
-			case MEIONEURITES:
-				return 0.0;
-
-			case ABRIGRAMMA:
-				return 0.0;
-
-			case ITHIGRAMMA:
-				return 0.0;
-
-			case OREGRAMMA:
-				return 0.0;
-
-			case MAKARKINIA:
-				return 0.0;
-
-			case SOPHOGRAMMA:
-				return 0.0;
-		}
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
 
 	public static double offsetWall(@Nullable String variant) {
@@ -537,7 +512,7 @@ public class EntityPrehistoricFloraKalligrammatid extends EntityPrehistoricFlora
 	}
 
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderKalligrammatid.getScaler(EntityPrehistoricFloraKalligrammatid.Type.getTypeFromString(variant)) * 3.0F;
+		return 0.8072F;
 	}
 
 	@Override

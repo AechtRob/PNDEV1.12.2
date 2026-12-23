@@ -161,7 +161,17 @@ public class EntityPrehistoricFloraAngelina extends EntityPrehistoricFloraTrilob
 		return LepidodendronMod.ANGELINA_LOOT;
 	}
 
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.43349 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.74496;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.2151F;
+	}
 	public static double offsetFloor(@Nullable String variant) {
 		return -0.012394;
 	}

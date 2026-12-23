@@ -303,8 +303,8 @@ public class ModelOrcanopterus extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.05F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.09614F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

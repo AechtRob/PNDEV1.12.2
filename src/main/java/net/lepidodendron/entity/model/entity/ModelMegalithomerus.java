@@ -207,8 +207,12 @@ public class ModelMegalithomerus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.base.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(90), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-90), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(-10), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(10), 0.0F);
+        this.base.offsetZ = 0.01334F;
+        this.base.render(0.01F);
         resetToDefaultPose();
     }
 

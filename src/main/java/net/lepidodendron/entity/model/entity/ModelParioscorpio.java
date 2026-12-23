@@ -318,8 +318,8 @@ public class ModelParioscorpio extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.head.offsetZ = -0.020F;
-        this.head.render(0.01f);
+        this.head.offsetZ = 0.01754F;
+        this.head.render(0.01F);
         resetToDefaultPose();
     }
     @Override

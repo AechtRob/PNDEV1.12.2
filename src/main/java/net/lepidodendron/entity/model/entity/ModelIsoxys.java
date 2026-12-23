@@ -258,8 +258,8 @@ public class ModelIsoxys extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.base.offsetZ = 0.030F;
-        this.base.render(0.01f);
+        this.base.offsetZ = -0.00028F;
+        this.base.render(0.01F);
         resetToDefaultPose();
     }
     @Override

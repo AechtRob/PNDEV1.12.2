@@ -364,8 +364,8 @@ public class ModelEryma extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.bone.offsetZ = 0.030F;
-        this.bone.render(0.01f);
+        this.bone.offsetZ = 0.08218F;
+        this.bone.render(0.01F);
         resetToDefaultPose();
     }
     @Override

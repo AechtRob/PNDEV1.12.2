@@ -162,7 +162,17 @@ public class EntityPrehistoricFloraMegistaspis extends EntityPrehistoricFloraTri
 		return LepidodendronMod.MEGISTASPIS_LOOT;
 	}
 
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.43268 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.24397;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.8661F;
+	}
 	public static double offsetFloor(@Nullable String variant) {
 		return -0.012619;
 	}

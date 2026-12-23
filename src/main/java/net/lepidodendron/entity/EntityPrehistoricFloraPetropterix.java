@@ -254,9 +254,15 @@ public class EntityPrehistoricFloraPetropterix extends EntityPrehistoricFloraLea
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.45158 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.6026F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 2.32942;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

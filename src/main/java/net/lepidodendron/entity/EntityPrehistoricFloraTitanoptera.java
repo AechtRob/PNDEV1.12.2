@@ -420,30 +420,18 @@ public class EntityPrehistoricFloraTitanoptera extends EntityPrehistoricFloraArc
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCaseMagnified(@Nullable String variant) {
-		switch (EntityPrehistoricFloraTitanoptera.Type.getTypeFromString(variant)) {
-			case CLATROTITAN: default:
-				return 1.00;
-
-			case GIGATITAN:
-				return 1.00;
-
-			case MESOTITAN:
-				return 1.00;
-
-		}
+		return 0.61666;
 	}
+	public static float getScalerCase(@Nullable String variant) {
+		return getScaler(variant) * 0.675F;
+	}
+
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraTitanoptera.Type.getTypeFromString(variant)) {
-			case CLATROTITAN: default:
-				return 0.42;
+		return 1.64928 * getScalerCase(variant) + 0.003125;
+	}
 
-			case GIGATITAN:
-				return 0.42;
-
-			case MESOTITAN:
-				return 0.42;
-
-		}
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.372F;
 	}
 
 	public static double offsetWall(@Nullable String variant) {

@@ -205,8 +205,8 @@ public class ModelSaperion extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.main.offsetZ = 0.030F;
-        this.main.render(0.01f);
+        this.main.offsetZ = 0.004F;
+        this.main.render(0.01F);
         resetToDefaultPose();
     }
     @Override

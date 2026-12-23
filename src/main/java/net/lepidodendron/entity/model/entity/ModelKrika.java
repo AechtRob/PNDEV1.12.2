@@ -252,8 +252,12 @@ public class ModelKrika extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-
-        this.Thorax.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(-6), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(6), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(44), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-44), 0.0F);
+        this.Thorax.offsetZ = -0.01891F;
+        this.Thorax.render(0.01F);
         resetToDefaultPose();
     }
 

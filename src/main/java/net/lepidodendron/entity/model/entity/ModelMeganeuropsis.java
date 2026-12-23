@@ -233,8 +233,8 @@ public class ModelMeganeuropsis extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.060F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.08436F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

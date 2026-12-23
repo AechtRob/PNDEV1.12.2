@@ -230,7 +230,21 @@ public class EntityPrehistoricFloraAmplectobelua extends EntityPrehistoricFloraA
 	}
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.48; }
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.252F;
+	}
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.66076 * getScalerCase(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.84297;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.5057F;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

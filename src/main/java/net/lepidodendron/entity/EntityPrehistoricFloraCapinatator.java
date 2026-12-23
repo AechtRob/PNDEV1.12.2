@@ -167,7 +167,15 @@ public class EntityPrehistoricFloraCapinatator extends EntityPrehistoricFloraFis
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35;
+		return 1.55518 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.58552;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.0175F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

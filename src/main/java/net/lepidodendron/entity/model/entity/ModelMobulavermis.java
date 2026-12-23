@@ -432,8 +432,8 @@ public class ModelMobulavermis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.Head.offsetZ = 0.030F;
-        this.Head.render(0.01f);
+        this.Head.offsetZ = -0.01393F;
+        this.Head.render(0.01F);
         resetToDefaultPose();
     }
 

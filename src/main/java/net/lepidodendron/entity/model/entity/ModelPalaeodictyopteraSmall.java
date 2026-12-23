@@ -192,8 +192,8 @@ public class ModelPalaeodictyopteraSmall extends ModelBasePalaeopedia {
         this.setRotateAngle(forewingR, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(hindwingL, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(hindwingR, 0.0F, 0.0F, 0.0F);
-        this.body.offsetY = -0.06F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.01159F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

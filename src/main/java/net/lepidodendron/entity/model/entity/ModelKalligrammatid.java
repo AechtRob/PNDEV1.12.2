@@ -159,8 +159,8 @@ public class ModelKalligrammatid extends ModelBasePalaeopedia {
         this.setRotateAngle(forewingR, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(antennaR, 0.0F, 0.2F, 0.0F);
         this.setRotateAngle(antennaL, 0.0F, -0.2F, 0.0F);
-        this.body.offsetY = -0.25F;
-        this.body.render(0.01f);
+        this.body.offsetZ = 0.0072F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

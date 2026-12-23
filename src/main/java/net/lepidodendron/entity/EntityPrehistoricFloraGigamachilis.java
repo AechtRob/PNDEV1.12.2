@@ -306,9 +306,15 @@ public class EntityPrehistoricFloraGigamachilis extends EntityPrehistoricFloraLe
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.47796 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.2159F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.80017;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

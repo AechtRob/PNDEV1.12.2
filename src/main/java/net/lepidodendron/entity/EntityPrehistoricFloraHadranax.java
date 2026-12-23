@@ -220,7 +220,15 @@ public class EntityPrehistoricFloraHadranax extends EntityPrehistoricFloraTrilob
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35;
+		return 1.46976 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.9595;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.6507F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

@@ -177,15 +177,15 @@ public class ModelArchocyrtus extends ModelBasePalaeopedia {
     public void renderStaticDisplayCase(float f) {
         this.setRotateAngle(Body, -0.3F, 0.0F, 0.0F);
         this.setRotateAngle(mouth, -0.8F, 0.0F, 0.0F);
-        this.setRotateAngle(WingL, 0.3F, -1.2F, 0.0F);
-        this.setRotateAngle(WingR, 0.3F, 1.2F, 0.0F);
         this.setRotateAngle(legR1, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(legR2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(legR3, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(legL, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(legL2, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(legL3, 0.0F, 0.0F, 0.0F);
-        this.Body.offsetY = 0.15F;
+        this.setRotateAngle(WingL, 0.0F, (float) Math.toRadians(110), 0.0F);
+        this.setRotateAngle(WingR, 0.0F, (float) Math.toRadians(-110), 0.0F);
+        this.Body.offsetZ = 0.09362F;
         this.Body.render(0.01F);
         resetToDefaultPose();
     }

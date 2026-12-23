@@ -437,8 +437,8 @@ public class ModelCapinatator extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.root.offsetZ = 0.030F;
-        this.root.render(0.01f);
+        this.root.offsetZ = -0.04264F;
+        this.root.render(0.01F);
         resetToDefaultPose();
     }
     @Override

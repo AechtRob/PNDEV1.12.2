@@ -159,7 +159,17 @@ public class EntityPrehistoricFloraChronocancer extends EntityPrehistoricFloraTr
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.51418 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.50019;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.9887F;
+	}
 
 	public static double offsetFloor(@Nullable String variant) {
 		return 0.22716;

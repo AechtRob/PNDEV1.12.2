@@ -144,9 +144,11 @@ public class EntityPrehistoricFloraGerarusInsect extends EntityPrehistoricFloraA
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.55268 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.12; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.09979;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -199,7 +201,7 @@ public class EntityPrehistoricFloraGerarusInsect extends EntityPrehistoricFloraA
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderGerarus.getScaler() * 3.0F;
+		return 0.7063F;
 	}
 
 }

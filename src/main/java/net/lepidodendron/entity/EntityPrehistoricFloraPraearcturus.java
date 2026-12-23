@@ -196,10 +196,16 @@ public class EntityPrehistoricFloraPraearcturus extends EntityPrehistoricFloraWa
 	}
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) {
-		return 0.56;
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.262F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.88; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.47117 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.77681;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}
@@ -249,7 +255,7 @@ public class EntityPrehistoricFloraPraearcturus extends EntityPrehistoricFloraWa
 		return RenderPraearcturus.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderPraearcturus.getScaler() * 1.5F;
+		return 0.5259F;
 	}
 
 	@Override

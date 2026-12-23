@@ -278,9 +278,15 @@ public class EntityPrehistoricFloraCratosirex extends EntityPrehistoricFloraInse
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.25F;
+		return 1.4384 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.0; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.2902F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.85895;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

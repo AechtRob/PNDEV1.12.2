@@ -221,9 +221,11 @@ public class EntityPrehistoricFloraTrigonotarbid_Eophrynus extends EntityPrehist
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.77027 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.70911;
+	}
 	public static double offsetFloor(@Nullable String variant) {
 		return 0.05378;
 	}
@@ -275,7 +277,7 @@ public class EntityPrehistoricFloraTrigonotarbid_Eophrynus extends EntityPrehist
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderTrigonotarbid_Eophrynus.getScaler() * 5.0F;
+		return 0.3988F;
 	}
 
 	@Nullable

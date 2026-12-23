@@ -440,8 +440,8 @@ public class ModelThulaspis extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Thulaspis.offsetZ = 0.030F;
-        this.Thulaspis.render(0.01f);
+        this.Thulaspis.offsetZ = -0.0007F;
+        this.Thulaspis.render(0.01F);
         resetToDefaultPose();
     }
     @Override

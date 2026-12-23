@@ -1048,9 +1048,9 @@ public class ModelUrsactis extends ModelBasePalaeopedia {
         this.setRotateAngle(body8, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(body9, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(body10, 0.0F, 0.0F, 0.0F);
-        this.head.offsetZ = -0.02F;
-        this.head.offsetY = -0.2F;
+        this.head.offsetZ = -0.04596F;
         this.head.render(0.01F);
+        resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);

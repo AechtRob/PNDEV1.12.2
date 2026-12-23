@@ -341,7 +341,12 @@ public class ModelFortiholcorpa extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.scorpionfly.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(23), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-23), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(-10), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(10), 0.0F);
+        this.scorpionfly.offsetZ = -0.05477F;
+        this.scorpionfly.render(0.01F);
         resetToDefaultPose();
     }
 

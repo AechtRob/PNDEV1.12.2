@@ -295,8 +295,12 @@ public class ModelCratosirex extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.main.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(20), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-20), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(9), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-9), 0.0F);
+        this.main.offsetZ = -0.02235F;
+        this.main.render(0.01F);
         resetToDefaultPose();
     }
 

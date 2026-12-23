@@ -123,7 +123,8 @@ public class ModelDamselfly extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.render(0.01f);
+        this.body.offsetZ = 0.00663F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

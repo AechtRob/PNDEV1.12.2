@@ -306,9 +306,15 @@ public class EntityPrehistoricFloraSchizodactylus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.45488 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.3759F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.55001;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

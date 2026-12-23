@@ -560,39 +560,11 @@ public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsec
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.14; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.68188;
+	}
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraDragonfly.Type.getTypeFromString(variant)) {
-			case DRAGONFLY1: default:
-				return 0.30;
-
-			case DRAGONFLY2:
-				return 0.30;
-
-			case DRAGONFLY3:
-				return 0.30;
-
-			case DRAGONFLY4:
-				return 0.30;
-
-			case DRAGONFLY5:
-				return 0.30;
-
-			case DRAGONFLY6:
-				return 0.30;
-
-			case DRAGONFLY7:
-				return 0.30;
-
-			case DRAGONFLY8:
-				return 0.30;
-
-			case DRAGONFLY9:
-				return 0.30;
-
-			case DRAGONFLY10:
-				return 0.30;
-		}
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
 
 	public static double offsetWall(@Nullable String variant) {
@@ -759,6 +731,6 @@ public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsec
 		return RenderDragonfly.getScaler(EntityPrehistoricFloraDragonfly.Type.getTypeFromString(variant));
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderDragonfly.getScaler(EntityPrehistoricFloraDragonfly.Type.getTypeFromString(variant)) * 3.5F;
+		return 1.1658F;
 	}
 }

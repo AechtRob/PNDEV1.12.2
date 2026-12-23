@@ -185,7 +185,17 @@ public class EntityPrehistoricFloraPricyclopyge extends EntityPrehistoricFloraFi
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.395 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.14814;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.8208F;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

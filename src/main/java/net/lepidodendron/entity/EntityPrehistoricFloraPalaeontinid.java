@@ -383,41 +383,42 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCaseMagnified(@Nullable String variant) { return -0.21; }
-	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraPalaeontinid.Type.getTypeFromString(variant)) {
-			case AUSTROPROSBOLOIDES: default:
-				return 0.0;
-
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		switch (Type.getTypeFromString(variant)) {
 			case FLETCHERIANA:
-				return 0.0;
-
-			case PAPILIONTINA:
-				return 0.0;
-
-			case EOCICADA:
-				return 0.0;
-
 			case TALBRAGAROCOSSUS:
-				return 0.0;
-
 			case MIRACOSSUS:
-				return 0.0;
-
 			case ILERDOCOSSUS:
-				return 0.0;
-
-			case BAEOCOSSUS:
-				return 0.0;
-
-			case COLOSSOCOSSUS:
-				return 0.0;
-
-			case PACHYPSYCHE:
-				return 0.0;
-
 			case DAOHUGOUCOSSUS:
-				return 0.0;
+				return 1.57950;
+			case PAPILIONTINA:
+			case EOCICADA:
+			case BAEOCOSSUS:
+			case COLOSSOCOSSUS:
+			case PACHYPSYCHE:
+				return 1.21918;
+			case AUSTROPROSBOLOIDES:
+			default:
+				return 1.983125;
+		}
+	}
+	public static double offsetCase(@Nullable String variant) {
+		switch (Type.getTypeFromString(variant)) {
+			case FLETCHERIANA:
+			case TALBRAGAROCOSSUS:
+			case MIRACOSSUS:
+			case ILERDOCOSSUS:
+			case DAOHUGOUCOSSUS:
+				return 1.50131 * getScaler(variant) + 0.003125;
+			case PAPILIONTINA:
+			case EOCICADA:
+			case BAEOCOSSUS:
+			case COLOSSOCOSSUS:
+			case PACHYPSYCHE:
+				return 1.50131 * getScaler(variant) + 0.003125;
+			case AUSTROPROSBOLOIDES:
+			default:
+				return 1.44 * getScaler(variant) + 0.003125;
 		}
 	}
 
@@ -536,13 +537,13 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 				return RenderPalaeontinid.TEXTURE_MIRACOSSUS;
 
 			case ILERDOCOSSUS:
-				return RenderPalaeontinid.TEXTURE_COLOSSOCOSSUS;
-
-			case BAEOCOSSUS:
 				return RenderPalaeontinid.TEXTURE_ILERDOCOSSUS;
 
-			case COLOSSOCOSSUS:
+			case BAEOCOSSUS:
 				return RenderPalaeontinid.TEXTURE_BAEOCOSSUS;
+
+			case COLOSSOCOSSUS:
+				return RenderPalaeontinid.TEXTURE_COLOSSOCOSSUS;
 
 			case PACHYPSYCHE:
 				return RenderPalaeontinid.TEXTURE_PACHYPSYCHE;
@@ -553,40 +554,22 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 	}
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {
-		switch (EntityPrehistoricFloraPalaeontinid.Type.getTypeFromString(variant)) {
+		switch (Type.getTypeFromString(variant)) {
+			case FLETCHERIANA:
+			case TALBRAGAROCOSSUS:
+			case MIRACOSSUS:
+			case ILERDOCOSSUS:
+			case DAOHUGOUCOSSUS:
+				return RenderDisplays.modelPalaeontinidLong;
+			case PAPILIONTINA:
+			case EOCICADA:
+			case BAEOCOSSUS:
+			case COLOSSOCOSSUS:
+			case PACHYPSYCHE:
+				return RenderDisplays.modelPalaeontinidShort;
 			case AUSTROPROSBOLOIDES:
 			default:
 				return RenderDisplays.modelPalaeontinid;
-
-			case FLETCHERIANA:
-				return RenderDisplays.modelPalaeontinid;
-
-			case PAPILIONTINA:
-				return RenderDisplays.modelPalaeontinid;
-
-			case EOCICADA:
-				return RenderDisplays.modelPalaeontinid;
-
-			case TALBRAGAROCOSSUS:
-				return RenderDisplays.modelPalaeontinid;
-
-			case MIRACOSSUS:
-				return RenderDisplays.modelPalaeontinid;
-
-			case ILERDOCOSSUS:
-				return RenderDisplays.modelKrika;
-
-			case BAEOCOSSUS:
-				return RenderDisplays.modelNuddsia;
-
-			case COLOSSOCOSSUS:
-				return RenderDisplays.modelKarenina;
-
-			case PACHYPSYCHE:
-				return RenderDisplays.modelKarenina;
-
-			case DAOHUGOUCOSSUS:
-				return RenderDisplays.modelKarenina;
 		}
 	}
 
@@ -595,7 +578,23 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 	}
 
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderPalaeontinid.getScaler(EntityPrehistoricFloraPalaeontinid.Type.getTypeFromString(variant)) * 3.0F;
+		switch (Type.getTypeFromString(variant)) {
+			case FLETCHERIANA:
+			case TALBRAGAROCOSSUS:
+			case MIRACOSSUS:
+			case ILERDOCOSSUS:
+			case DAOHUGOUCOSSUS:
+				return 1.05F;
+			case PAPILIONTINA:
+			case EOCICADA:
+			case BAEOCOSSUS:
+			case COLOSSOCOSSUS:
+			case PACHYPSYCHE:
+				return 0.81F;
+			case AUSTROPROSBOLOIDES:
+			default:
+				return 1.375F;
+		}
 	}
 
 	

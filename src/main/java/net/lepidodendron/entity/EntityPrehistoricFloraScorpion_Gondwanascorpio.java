@@ -191,9 +191,11 @@ public class EntityPrehistoricFloraScorpion_Gondwanascorpio extends EntityPrehis
 	//-------------------
 	//Entomology Case
 	public static double offsetCase(@Nullable String variant) {
-		return 0.17;
+		return 1.4354 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.44; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.39212;
+	}
 	//-------------------
 
 
@@ -239,7 +241,7 @@ public class EntityPrehistoricFloraScorpion_Gondwanascorpio extends EntityPrehis
 		return 0F;
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderScorpion_Gondwanascorpio.getScaler() * 3.0F;
+		return 0.271F;
 	}
 	//-------------------
 

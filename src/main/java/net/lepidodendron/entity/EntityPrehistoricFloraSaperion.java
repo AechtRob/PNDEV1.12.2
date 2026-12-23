@@ -159,7 +159,15 @@ public class EntityPrehistoricFloraSaperion extends EntityPrehistoricFloraTrilob
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.35;
+		return 1.43983 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 2.46438;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.7094F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

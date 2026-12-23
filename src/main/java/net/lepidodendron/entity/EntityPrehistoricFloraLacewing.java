@@ -351,63 +351,64 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 		switch (EntityPrehistoricFloraLacewing.Type.getTypeFromString(variant)) {
 			case AETHEOGRAMMA:
 			default:
-				return -0.21;
+				return 1.16549;
 
 			case CRETAPSYCHOPS:
-				return -0.21;
+				return 1.16549;
 
 			case LACCOSMYLUS:
-				return -0.21;
+				return 1.16549;
 
 			case LICHENIPOLYSTOECHOTES:
-				return -0.21;
+				return 1.16549;
 
 			case BELLINYMPHA:
-				return -0.21;
+				return 1.16549;
 
 			case GRAMMOLINGIA:
-				return -0.21;
+				return 1.16549;
 
 			case KRIKA:
-				return 0.725;
+				return 0.95212;
 
 			case NUDDSIA:
-				return 0.725;
+				return 0.59422;
 
 			case KARENINA:
-				return 0.725;
+				return 1.98066;
 		}
 	}
 
 
 	public static double offsetCase(@Nullable String variant) {
 		switch (EntityPrehistoricFloraLacewing.Type.getTypeFromString(variant)) {
-			case AETHEOGRAMMA: default:
-				return 0.0;
+			case AETHEOGRAMMA:
+			default:
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case CRETAPSYCHOPS:
-				return 0.0;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case LACCOSMYLUS:
-				return 0.0;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case LICHENIPOLYSTOECHOTES:
-				return 0.0;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case BELLINYMPHA:
-				return 0.0;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case GRAMMOLINGIA:
-				return 0.0;
+				return 1.44 * getScaler(variant) + 0.003125;
 
 			case KRIKA:
-				return 0.0;
+				return 1.45798 * getScaler(variant) + 0.003125;
 
 			case NUDDSIA:
-				return 0.0;
+				return 1.434 * getScaler(variant) + 0.003125;
 
 			case KARENINA:
-				return 0.0;
+				return 1.44546 * getScaler(variant) + 0.003125;
 		}
 	}
 
@@ -561,7 +562,35 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 	}
 
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderLacewing.getScaler(EntityPrehistoricFloraLacewing.Type.getTypeFromString(variant)) * 2.5F;
+		switch (EntityPrehistoricFloraLacewing.Type.getTypeFromString(variant)) {
+			case AETHEOGRAMMA:
+			default:
+				return 0.8072F;
+
+			case CRETAPSYCHOPS:
+				return 0.8072F;
+
+			case LACCOSMYLUS:
+				return 0.8072F;
+
+			case LICHENIPOLYSTOECHOTES:
+				return 0.8072F;
+
+			case BELLINYMPHA:
+				return 0.8072F;
+
+			case GRAMMOLINGIA:
+				return 0.8072F;
+
+			case KRIKA:
+				return 0.6509F;
+
+			case NUDDSIA:
+				return 0.4122F;
+
+			case KARENINA:
+				return 1.3681F;
+		}
 	}
 
 	

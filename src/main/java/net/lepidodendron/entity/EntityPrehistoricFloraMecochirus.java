@@ -165,7 +165,21 @@ public class EntityPrehistoricFloraMecochirus extends EntityPrehistoricFloraTril
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.18F;
+	}
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.51633 * getScalerCase(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.539;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.3534F;
+	}
 
 	public static double offsetFloor(@Nullable String variant) {
 		return 0.018501;

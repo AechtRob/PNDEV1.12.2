@@ -433,15 +433,11 @@ public class EntityPrehistoricFloraMegasecoptera extends EntityPrehistoricFloraI
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		switch (EntityPrehistoricFloraMegasecoptera.Type.getTypeFromString(variant)) {
-			case SYLVOHYMEN:
-			default:
-				return 0.45;
-
-
-		}
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.76; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.78397;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		switch (EntityPrehistoricFloraMegasecoptera.Type.getTypeFromString(variant)) {
@@ -516,7 +512,7 @@ public class EntityPrehistoricFloraMegasecoptera extends EntityPrehistoricFloraI
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return  RenderMegasecoptera.getScaler(EntityPrehistoricFloraMegasecoptera.Type.getTypeFromString(variant)) * 4.0F;
+		return 1.2367F;
 	}
 
 	

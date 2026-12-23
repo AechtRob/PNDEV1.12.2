@@ -277,7 +277,12 @@ public class ModelHangingfly extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.Hangingfly.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(18), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-18), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(-12), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(12), 0.0F);
+        this.Hangingfly.offsetZ = 0.01759F;
+        this.Hangingfly.render(0.01F);
         resetToDefaultPose();
     }
 

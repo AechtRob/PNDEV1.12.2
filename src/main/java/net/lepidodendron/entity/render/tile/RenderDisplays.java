@@ -693,6 +693,8 @@ public class RenderDisplays {
     public static final ModelPalaeoJelly4 modelPalaeoJelly4 = new ModelPalaeoJelly4();
     public static final ModelPalaeoniscum modelPalaeoniscum = new ModelPalaeoniscum();
     public static final ModelPalaeontinid modelPalaeontinid = new ModelPalaeontinid();
+    public static final ModelPalaeontinidLong modelPalaeontinidLong = new ModelPalaeontinidLong();
+    public static final ModelPalaeontinidShort modelPalaeontinidShort = new ModelPalaeontinidShort();
     public static final ModelPampaphoneus modelPampaphoneus = new ModelPampaphoneus();
     public static final ModelPanacanthocaris modelPanacanthocaris = new ModelPanacanthocaris();
     public static final ModelPanderichthys modelPanderichthys = new ModelPanderichthys();

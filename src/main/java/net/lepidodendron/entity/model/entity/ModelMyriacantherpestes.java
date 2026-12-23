@@ -1017,10 +1017,20 @@ public class ModelMyriacantherpestes extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        renderStaticFloor(f);
+        poseFloor();
+        this.main.offsetX = 0.03458F;
+        this.main.offsetZ = -0.15779F;
+        this.main.render(0.01F);
+        resetToDefaultPose();
     }
 
     public void renderStaticFloor(float f) {
+        poseFloor();
+        this.main.render(0.01F);
+        resetToDefaultPose();
+    }
+
+    private void poseFloor() {
         this.setRotateAngle(antennaL, 0.0F, -0.6109F, 0.0F);
         this.setRotateAngle(antennaR, 0.0F, 0.6109F, 0.0F);
         this.setRotateAngle(Body10, 0.0F, 0.0873F, 0.0F);
@@ -1163,8 +1173,6 @@ public class ModelMyriacantherpestes extends ModelBasePalaeopedia {
         this.setRotateAngle(telson, 0.0F, -0.1745F, 0.0F);
         this.main.offsetZ = -0.15F;
         this.main.offsetY = 0.2F;
-        this.main.render(0.01F);
-        resetToDefaultPose();
     }
 
     @Override

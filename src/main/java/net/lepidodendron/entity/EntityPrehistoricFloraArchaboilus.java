@@ -447,10 +447,16 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+	public static float getScalerCase(@Nullable String variant) {
+		return getScaler(variant) * 0.954F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.152; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.46477 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.501;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -510,11 +516,7 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 		return RenderArchaboilus.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		float result = RenderArchaboilus.getScaler() * 3.2F;
-		if ("female".equalsIgnoreCase(variant)) {
-			return result * 0.6F;
-		}
-		return result;
+		return 0.3399F;
 	}
 
 }

@@ -125,7 +125,7 @@ public class EntityPrehistoricFloraErasipteroides extends EntityPrehistoricFlora
 	}
 	//Entomology Case
 	public static double offsetCase(@Nullable String variant) {
-		return 0.385;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
 	//-------------------
 
@@ -134,7 +134,9 @@ public class EntityPrehistoricFloraErasipteroides extends EntityPrehistoricFlora
 	//Taxidermy:
 
 	public static double offsetWall(@Nullable String variant) {return 0.045468;}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.28; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.535;
+	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.59;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.02;}
@@ -149,7 +151,7 @@ public class EntityPrehistoricFloraErasipteroides extends EntityPrehistoricFlora
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return 0F;}
 	public static float widthSupport(@Nullable String variant) {return 0.02F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderErasipteroides.getScaler() * 3.5F;
+		return 1.0638F;
 	}
 	//-------------------
 }

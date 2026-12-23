@@ -2076,7 +2076,7 @@ public class ModelBalhuticaris extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.Body.offsetZ = -0.04F;
+        this.Body.offsetZ = -0.07654F;
         this.Body.render(0.01F);
         resetToDefaultPose();
     }

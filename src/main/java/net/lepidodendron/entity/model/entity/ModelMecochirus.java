@@ -361,7 +361,7 @@ public class ModelMecochirus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.01F;
+        this.body.offsetZ = 0.07023F;
         this.body.render(0.01F);
         resetToDefaultPose();
     }

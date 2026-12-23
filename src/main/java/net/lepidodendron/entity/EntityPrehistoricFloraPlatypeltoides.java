@@ -162,7 +162,17 @@ public class EntityPrehistoricFloraPlatypeltoides extends EntityPrehistoricFlora
 		return LepidodendronMod.PLATYPELTOIDES_LOOT;
 	}
 
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.44133 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.19654;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.828F;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

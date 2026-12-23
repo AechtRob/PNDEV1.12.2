@@ -355,9 +355,15 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.27F;
+		return 1.44601 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.31; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.7472F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 2.5296;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

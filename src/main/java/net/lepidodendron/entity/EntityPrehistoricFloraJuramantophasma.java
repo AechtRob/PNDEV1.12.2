@@ -241,9 +241,15 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.50F;
+		return 1.43669 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.47; }
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.4888F;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.70538;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.0; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.0; }

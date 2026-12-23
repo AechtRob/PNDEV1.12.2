@@ -220,10 +220,16 @@ public class EntityPrehistoricFloraHarvestman extends EntityPrehistoricFloraLand
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) {
-		return 0.20F;
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.117F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.39; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.46058 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.3392;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -272,7 +278,7 @@ public class EntityPrehistoricFloraHarvestman extends EntityPrehistoricFloraLand
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderHarvestman.getScaler() * 2.0F;
+		return 0.2301F;
 	}
 
 }

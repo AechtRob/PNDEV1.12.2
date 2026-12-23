@@ -172,7 +172,17 @@ public class EntityPrehistoricFloraBalhuticaris extends EntityPrehistoricFloraFi
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.26; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.46729 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.52475;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.3555F;
+	}
 	public static float widthSupport(@Nullable String variant) {return 0.018F;}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

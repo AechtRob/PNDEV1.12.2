@@ -324,9 +324,15 @@ public class ModelPlesioblattogryllus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.root.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(118), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-118), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(76), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-76), 0.0F);
+        this.setRotateAngle(leftHindwing2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwing2, 0.0F, 0.0F, 0.0F);
+        this.root.offsetZ = -0.01563F;
+        this.root.render(0.01F);
         resetToDefaultPose();
-
     }
 
     @Override

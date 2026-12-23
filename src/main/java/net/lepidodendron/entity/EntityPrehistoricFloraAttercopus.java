@@ -225,9 +225,11 @@ public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLand
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.26F;
+		return 1.77027 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.29; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.70911;
+	}
 	public static double offsetFloor(@Nullable String variant) {
 		return 0.05378;
 	}
@@ -279,7 +281,7 @@ public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLand
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderAttercopus.getScaler() * 5.0F;
+		return 0.3988F;
 	}
 
 }

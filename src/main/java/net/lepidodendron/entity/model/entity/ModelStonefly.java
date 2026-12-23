@@ -272,7 +272,14 @@ public class ModelStonefly extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.stonefly.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(112), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-112), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(76), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-76), 0.0F);
+        this.setRotateAngle(leftHindwing2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwing2, 0.0F, 0.0F, 0.0F);
+        this.stonefly.offsetZ = -0.01563F;
+        this.stonefly.render(0.01F);
         resetToDefaultPose();
     }
 

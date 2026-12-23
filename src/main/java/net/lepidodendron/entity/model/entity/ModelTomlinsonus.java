@@ -311,9 +311,8 @@ public class ModelTomlinsonus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.15F;
-        this.body.offsetY = 0.1F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.00576F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

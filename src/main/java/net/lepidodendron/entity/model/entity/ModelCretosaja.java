@@ -246,8 +246,14 @@ public class ModelCretosaja extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.body.render(0.01f);
+        this.setRotateAngle(elytronleft, 0.0F, (float) Math.toRadians(100), 0.0F);
+        this.setRotateAngle(elytronright, 0.0F, (float) Math.toRadians(-100), 0.0F);
+        this.setRotateAngle(hindwingleft, 0.0F, (float) Math.toRadians(10), 0.0F);
+        this.setRotateAngle(hindwingright, 0.0F, (float) Math.toRadians(-10), 0.0F);
+        this.setRotateAngle(hindwingleft2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(hindwingright2, 0.0F, 0.0F, 0.0F);
+        this.body.offsetZ = 0.01223F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

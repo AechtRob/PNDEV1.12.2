@@ -766,8 +766,8 @@ public class ModelJuliform extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.millipede.offsetZ = -0.080F;
-        this.millipede.render(0.01f);
+        this.millipede.offsetZ = 0.00958F;
+        this.millipede.render(0.01F);
         resetToDefaultPose();
     }
 

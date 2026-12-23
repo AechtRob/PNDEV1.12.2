@@ -331,8 +331,12 @@ public class ModelArchaboilus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.main.render(0.01f);
+        this.setRotateAngle(leftForewing, (float) Math.toRadians(106), 0.0F, (float) Math.toRadians(90));
+        this.setRotateAngle(rightForewing, (float) Math.toRadians(106), 0.0F, (float) Math.toRadians(-90));
+        this.setRotateAngle(leftHindwing, (float) Math.toRadians(67), 0.0F, (float) Math.toRadians(90));
+        this.setRotateAngle(rightHindwing, (float) Math.toRadians(67), 0.0F, (float) Math.toRadians(-90));
+        this.main.offsetZ = 0.0143F;
+        this.main.render(0.01F);
         resetToDefaultPose();
     }
 

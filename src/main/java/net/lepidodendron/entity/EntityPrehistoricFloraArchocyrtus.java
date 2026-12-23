@@ -218,9 +218,11 @@ public class EntityPrehistoricFloraArchocyrtus extends EntityPrehistoricFloraIns
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.50F;
+		return 1.68343 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.64; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.77498;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -269,7 +271,7 @@ public class EntityPrehistoricFloraArchocyrtus extends EntityPrehistoricFloraIns
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderArchocyrtus.getScaler() * 3.0F;
+		return 0.4585F;
 	}
 
 	@Override

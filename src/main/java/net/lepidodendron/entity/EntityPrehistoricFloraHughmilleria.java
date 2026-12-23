@@ -379,7 +379,15 @@ public class EntityPrehistoricFloraHughmilleria extends EntityPrehistoricFloraSw
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.36;
+		return 1.47268 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.52838;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 1.0357F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

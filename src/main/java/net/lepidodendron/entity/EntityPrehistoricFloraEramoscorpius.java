@@ -209,9 +209,11 @@ public class EntityPrehistoricFloraEramoscorpius extends EntityPrehistoricFloraW
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.2;
+		return 1.47117 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.51; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.77681;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}
@@ -261,7 +263,7 @@ public class EntityPrehistoricFloraEramoscorpius extends EntityPrehistoricFloraW
 		return RenderEramoscorpius.getScaler();
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderEramoscorpius.getScaler() * 2.5F;
+		return 0.5259F;
 	}
 
 	@Override

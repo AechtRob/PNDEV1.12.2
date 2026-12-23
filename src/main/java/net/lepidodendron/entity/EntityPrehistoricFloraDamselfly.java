@@ -131,9 +131,11 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 	//-------------------
 	//Taxidermy:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.30F;
+		return 1.44833 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.87; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.40931;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -178,7 +180,7 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderDamselfly.getScaler() * 3.0F;
+		return 0.9709F;
 	}
 
 }

@@ -394,8 +394,16 @@ public class ModelLocustopsis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.main.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(101), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-101), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(67), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-67), 0.0F);
+        this.setRotateAngle(leftHindwingFoldable, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwingFoldable, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftHindwingFoldable2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwingFoldable2, 0.0F, 0.0F, 0.0F);
+        this.main.offsetZ = 0.01284F;
+        this.main.render(0.01F);
         resetToDefaultPose();
     }
 

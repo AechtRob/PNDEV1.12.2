@@ -377,7 +377,7 @@ public class ModelSchugurocaris extends ModelBasePalaeopedia {
         this.body.render(f5 );
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.05F;
+        this.body.offsetZ = -0.0562F;
         this.body.render(0.01F);
         resetToDefaultPose();
     }

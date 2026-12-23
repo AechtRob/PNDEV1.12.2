@@ -345,8 +345,8 @@ public class ModelFlagellopantopus extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.Body.offsetZ = -0.080F;
-        this.Body.render(0.01f);
+        this.Body.offsetZ = -0.10069F;
+        this.Body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

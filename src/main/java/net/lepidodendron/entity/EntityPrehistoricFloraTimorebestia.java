@@ -249,7 +249,15 @@ public class EntityPrehistoricFloraTimorebestia extends EntityPrehistoricFloraAg
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.4;
+		return 1.452 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.44162;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.9907F;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

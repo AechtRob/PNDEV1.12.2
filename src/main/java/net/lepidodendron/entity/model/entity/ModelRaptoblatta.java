@@ -349,9 +349,15 @@ public class ModelRaptoblatta extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.thorax.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(12), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-12), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(70), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-70), 0.0F);
+        this.setRotateAngle(leftHindwingFoldable, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwingFoldable, 0.0F, 0.0F, 0.0F);
+        this.thorax.offsetZ = 0.03693F;
+        this.thorax.render(0.01F);
         resetToDefaultPose();
-
     }
 
     @Override

@@ -333,7 +333,13 @@ public class ModelMayfly extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.mayfly.render(0.01f);
+        this.setRotateAngle(leftForewing, (float) Math.toRadians(35), 0.0F, (float) Math.toRadians(90));
+        this.setRotateAngle(rightForwing, (float) Math.toRadians(35), 0.0F, (float) Math.toRadians(-90));
+        this.setRotateAngle(leftHindwing, (float) Math.toRadians(9), 0.0F, (float) Math.toRadians(90));
+        this.setRotateAngle(rightHindwing, (float) Math.toRadians(9), 0.0F, (float) Math.toRadians(-90));
+        this.mayfly.offsetX = -0.00009F;
+        this.mayfly.offsetZ = -0.05415F;
+        this.mayfly.render(0.01F);
         resetToDefaultPose();
     }
 

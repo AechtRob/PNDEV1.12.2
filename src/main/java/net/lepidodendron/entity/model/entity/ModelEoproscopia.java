@@ -249,8 +249,16 @@ public class ModelEoproscopia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.body.offsetZ = -0.080F;
-        this.body.render(0.01f);
+        this.setRotateAngle(leftForewing, 0.0F, (float) Math.toRadians(105), 0.0F);
+        this.setRotateAngle(rightForewing, 0.0F, (float) Math.toRadians(-105), 0.0F);
+        this.setRotateAngle(leftHindwing, 0.0F, (float) Math.toRadians(70), 0.0F);
+        this.setRotateAngle(rightHindwing, 0.0F, (float) Math.toRadians(-70), 0.0F);
+        this.setRotateAngle(leftHindwing2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwing2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(leftHindwing3, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(rightHindwing3, 0.0F, 0.0F, 0.0F);
+        this.body.offsetZ = -0.00379F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
 

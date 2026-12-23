@@ -140,10 +140,16 @@ public class EntityPrehistoricFloraMayfly extends EntityPrehistoricFloraMeganeur
 
 	//-------------------
 	//Taxidermy:
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.197F;
+	}
+
 	public static double offsetCase(@Nullable String variant) {
-			return 0.17F;
-		}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.54; }
+		return 1.461 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.56926;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -192,7 +198,7 @@ public class EntityPrehistoricFloraMayfly extends EntityPrehistoricFloraMeganeur
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderMayfly.getScaler() * 3.2F;
+		return 0.3875F;
 	}
 	
 }

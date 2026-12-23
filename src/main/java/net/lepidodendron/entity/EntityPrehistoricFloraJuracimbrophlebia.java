@@ -220,9 +220,11 @@ public class EntityPrehistoricFloraJuracimbrophlebia extends EntityPrehistoricFl
 	//-------------------
 	//Displays general:
 	public static double offsetCase(@Nullable String variant) {
-		return 0.24F;
+		return 1.44 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.70; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.70052;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -269,7 +271,7 @@ public class EntityPrehistoricFloraJuracimbrophlebia extends EntityPrehistoricFl
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderJuracimbrophlebia.getScaler() * 3.0F;
+		return 0.4843F;
 	}
 
 }

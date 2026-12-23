@@ -315,8 +315,8 @@ public class ModelEramoscorpius extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.body.offsetZ = -0.1F;
-        this.body.render(0.01f);
+        this.body.offsetZ = -0.0975F;
+        this.body.render(0.01F);
         resetToDefaultPose();
     }
     @Override

@@ -221,9 +221,15 @@ public class ModelSantanmantis extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.base.render(0.01f);
+        this.setRotateAngle(forewingleft, 0.0F, (float) Math.toRadians(14), 0.0F);
+        this.setRotateAngle(forewingright, 0.0F, (float) Math.toRadians(-14), 0.0F);
+        this.setRotateAngle(hindwingleft, 0.0F, (float) Math.toRadians(-13), 0.0F);
+        this.setRotateAngle(hindwingright, 0.0F, (float) Math.toRadians(13), 0.0F);
+        this.setRotateAngle(hindwingleft2, 0.0F, 0.0F, 0.0F);
+        this.setRotateAngle(hindwingright2, 0.0F, 0.0F, 0.0F);
+        this.base.offsetZ = 0.03014F;
+        this.base.render(0.01F);
         resetToDefaultPose();
-
     }
 
     @Override

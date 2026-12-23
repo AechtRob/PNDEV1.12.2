@@ -312,9 +312,11 @@ public class EntityPrehistoricFloraSantanmantis extends EntityPrehistoricFloraLe
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetCase(@Nullable String variant) {
-		return 0.32F;
+		return 1.44819 * getScaler(variant) + 0.003125;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 1.12; }
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 1.51648;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}
@@ -363,6 +365,6 @@ public class EntityPrehistoricFloraSantanmantis extends EntityPrehistoricFloraLe
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.012F;}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderSantanmantis.getScaler() * 4.5F;
+		return 1.045F;
 	}
 }

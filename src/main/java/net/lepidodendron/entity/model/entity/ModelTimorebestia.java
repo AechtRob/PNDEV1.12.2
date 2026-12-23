@@ -225,8 +225,8 @@ public class ModelTimorebestia extends ModelBasePalaeopedia {
         resetToDefaultPose();
     }
     public void renderStaticDisplayCase(float f) {
-        this.timorebestia.offsetZ = 0.030F;
-        this.timorebestia.render(0.01f);
+        this.timorebestia.offsetZ = 0.00854F;
+        this.timorebestia.render(0.01F);
         resetToDefaultPose();
     }
     @Override

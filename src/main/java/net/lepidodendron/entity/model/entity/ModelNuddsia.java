@@ -240,8 +240,12 @@ public class ModelNuddsia extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-
-        this.Body.render(0.01f);
+        this.setRotateAngle(Wing_F_L, 0.0F, (float) Math.toRadians(9), 0.0F);
+        this.setRotateAngle(Wing_F_R, 0.0F, (float) Math.toRadians(-9), 0.0F);
+        this.setRotateAngle(Wing_B_L, 0.0F, (float) Math.toRadians(5), 0.0F);
+        this.setRotateAngle(Wing_B_R, 0.0F, (float) Math.toRadians(-5), 0.0F);
+        this.Body.offsetZ = 0.22656F;
+        this.Body.render(0.01F);
         resetToDefaultPose();
     }
 

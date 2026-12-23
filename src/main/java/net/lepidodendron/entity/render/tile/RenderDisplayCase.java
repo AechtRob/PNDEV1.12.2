@@ -126,7 +126,10 @@ public class RenderDisplayCase extends TileEntitySpecialRenderer<BlockDisplayCas
                                 } else {
                                     itemRender = true;
                                 }
-                                method = Functions.testAndGetMethod(classEntity, "getScaler", params);
+                                method = Functions.testAndGetMethod(classEntity, "getScalerCase", params);
+                                if (method == null) {
+                                    method = Functions.testAndGetMethod(classEntity, "getScaler", params);
+                                }
                                 if (method != null) {
                                     try {
                                         getScaler = (float) method.invoke(null, PNVariant);
@@ -214,7 +217,10 @@ public class RenderDisplayCase extends TileEntitySpecialRenderer<BlockDisplayCas
                                 } else {
                                     itemRender = true;
                                 }
-                                method = Functions.testAndGetMethod(classEntity, "getScaler", params);
+                                method = Functions.testAndGetMethod(classEntity, "getScalerCase", params);
+                                if (method == null) {
+                                    method = Functions.testAndGetMethod(classEntity, "getScaler", params);
+                                }
                                 if (method != null) {
                                     try {
                                         getScaler = (float) method.invoke(null, PNVariant);

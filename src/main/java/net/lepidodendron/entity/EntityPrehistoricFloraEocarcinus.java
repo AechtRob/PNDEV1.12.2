@@ -165,7 +165,17 @@ public class EntityPrehistoricFloraEocarcinus extends EntityPrehistoricFloraTril
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetCase(@Nullable String variant) { return 0.34; }
+	public static double offsetCase(@Nullable String variant) {
+		return 1.44327 * getScaler(variant) + 0.003125;
+	}
+
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.85205;
+	}
+
+	public static float getScalerMagnified(@Nullable String variant) {
+		return 0.5882F;
+	}
 
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

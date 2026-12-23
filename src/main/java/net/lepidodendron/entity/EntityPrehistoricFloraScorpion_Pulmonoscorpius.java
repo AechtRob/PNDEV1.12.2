@@ -190,10 +190,16 @@ public class EntityPrehistoricFloraScorpion_Pulmonoscorpius extends EntityPrehis
 
 	//-------------------
 	//Entomology Case
-	public static double offsetCase(@Nullable String variant) {
-		return 0.410;
+	public static float getScalerCase(@Nullable String variant) {
+		return 0.138F;
 	}
-	public static double offsetCaseMagnified(@Nullable String variant) { return 0.65; }
+
+	public static double offsetCase(@Nullable String variant) {
+		return 1.4354 * getScalerCase(variant) + 0.003125;
+	}
+	public static double offsetCaseMagnified(@Nullable String variant) {
+		return 0.39212;
+	}
 	//-------------------
 
 
@@ -239,7 +245,7 @@ public class EntityPrehistoricFloraScorpion_Pulmonoscorpius extends EntityPrehis
 		return 0F;
 	}
 	public static float getScalerMagnified(@Nullable String variant) {
-		return RenderScorpion_Pulmonoscorpius.getScaler() * 1.5F;
+		return 0.271F;
 	}
 	//-------------------
 

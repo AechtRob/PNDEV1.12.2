@@ -308,7 +308,6 @@ public class ModelGerarus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        this.gerarus.offsetZ = 0.010F;
         this.setRotateAngle(abdomen, -0.2182F, 0.0F, 0.0F);
         this.setRotateAngle(head, 0.3927F, 0.0F, 0.0F);
         this.setRotateAngle(leftCercus, 0.0F, 0.5236F, 0.0F);
@@ -324,7 +323,8 @@ public class ModelGerarus extends ModelBasePalaeopedia {
         this.setRotateAngle(rightLeg1, -0.1543F, -0.8625F, 0.202F);
         this.setRotateAngle(rightLeg2, -0.2753F, 0.7926F, -0.3776F);
         this.setRotateAngle(rightLeg3, -0.5365F, 1.1615F, -0.5751F);
-        this.gerarus.render(0.01f);
+        this.gerarus.offsetZ = 0.03622F;
+        this.gerarus.render(0.01F);
         resetToDefaultPose();
     }
 

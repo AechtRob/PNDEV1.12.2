@@ -137,20 +137,20 @@ public class ModelArchoblattina extends ModelBasePalaeopedia {
     }
 
     public void renderStaticDisplayCase(float f) {
-        //this.thorax.offsetZ = -0.080F;
         this.setRotateAngle(legR3, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legR2, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legL3, 0.0F, 0.0F, 0.7854F);
         this.setRotateAngle(legL2, 0.0F, 0.0F, 0.7854F);
         this.setRotateAngle(legR1, 0.0F, 0.0F, -0.7854F);
         this.setRotateAngle(legL1, 0.0F, 0.0F, 0.7854F);
-        this.setRotateAngle(hindwingR, 0.0F, 0.3491F, 0.0F);
-        this.setRotateAngle(forewingR, 0.0F, -0.3491F, 0.0F);
-        this.setRotateAngle(forewingL, 0.0F, 0.3491F, 0.0F);
-        this.setRotateAngle(hindwingL, 0.0F, -0.3491F, 0.0F);
         this.setRotateAngle(antennaL, -0.2618F, -0.2618F, 0.0F);
         this.setRotateAngle(antennaR, -0.2618F, 0.2618F, 0.0F);
-        this.thorax.render(0.01f);
+        this.setRotateAngle(forewingL, 0.0F, (float) Math.toRadians(99), 0.0F);
+        this.setRotateAngle(forewingR, 0.0F, (float) Math.toRadians(-99), 0.0F);
+        this.setRotateAngle(hindwingL, 0.0F, (float) Math.toRadians(66), 0.0F);
+        this.setRotateAngle(hindwingR, 0.0F, (float) Math.toRadians(-66), 0.0F);
+        this.thorax.offsetZ = 0.00848F;
+        this.thorax.render(0.01F);
         resetToDefaultPose();
     }
 
