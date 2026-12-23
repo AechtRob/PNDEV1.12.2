@@ -101,7 +101,7 @@ public class EntityPrehistoricFloraUmenopterix extends EntityPrehistoricFloraLea
 		return 20 + rand.nextInt(40);
 	}
 
-	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous";}
 
 	@Override
 	public int getAdultAge() {

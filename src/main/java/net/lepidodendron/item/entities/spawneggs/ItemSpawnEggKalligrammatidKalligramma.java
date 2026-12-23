@@ -65,7 +65,7 @@ public class ItemSpawnEggKalligrammatidKalligramma extends ElementsLepidodendron
 
 		@Override
 		public String getPeriod() {
-			return "Jurassic - Cretaceous";
+			return "Jurassic - Early Cretaceous";
 		}
 
 		//@Override

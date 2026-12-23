@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraMaiaspondylus extends EntityPrehistoricFloraA
 		return this.getAgeScale() < 0.175;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
 
 	@Override
 	public int airTime() {

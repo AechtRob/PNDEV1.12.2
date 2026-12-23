@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_isanichthys",
 			"title": "Isanichthys",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Lepisosteiformes"
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Lepisosteiformes"
 		},
 		{
 			"type": "entity",
@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_isanichthys",
 			"type": "text",
-			"text": "Isanichthys is a ginglymodian actinopterygian fish known from Phu Kradung Formation, northeastern Thailand. Two species are described, I. palustris from the Early Cretaceous section and I. lertboosi from the Lower Jurassic section of same Formation, both reaching close to a metre. It is closely related to Lepidotes, but I. palustris is slenderer, which makes this fish look like a short-snouted gar."
+			"text": "Isanichthys was a ginglymodian fish from the Phu Kradung Formation of north-eastern Thailand. I. lertboosi is known from Late Jurassic rocks. The younger beds that yielded I. palustris may date to the Early Cretaceous, but the genus is unlikely to have survived into the Late Cretaceous. In Prehistoric Nature, it occurs only in the Jurassic.$(br2)The slender body and short snout of I. palustris give it a gar-like appearance."
 		},
 		{
 			"type": "lepidodendron:diet",

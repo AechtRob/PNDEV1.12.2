@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraDisaster extends EntityPrehistoricFloraSlithe
 		return true;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "[Jurassic - ] Early Cretaceous";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

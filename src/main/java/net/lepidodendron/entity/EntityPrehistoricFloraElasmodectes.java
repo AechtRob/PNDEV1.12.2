@@ -82,7 +82,7 @@ public class EntityPrehistoricFloraElasmodectes extends EntityPrehistoricFloraAg
 		return true;
 	}
 
-	public static String getPeriod() {return "Jurassic - Early Cretaceous";}
+	public static String getPeriod() {return "Jurassic - Early Cretaceous - Late Cretaceous";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

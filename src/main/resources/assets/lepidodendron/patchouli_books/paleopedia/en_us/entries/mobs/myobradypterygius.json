@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_myobradypterygius",
 			"title": "Myobradypterygius",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Ichthyosauria$(br)>Ophthalmosauridae"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Ichthyosauria$(br)>Ophthalmosauridae"
 		},
         	{
             "type": "entity",

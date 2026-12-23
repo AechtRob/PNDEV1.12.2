@@ -86,7 +86,7 @@ public class EntityPrehistoricFloraNaomichelys extends EntityPrehistoricFloraLan
 		return 0; //small
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
 
 	//public static String getHabitat() {return "Terrestrial Diadectomorph";}
 

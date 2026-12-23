@@ -51,7 +51,7 @@ public class EntityPrehistoricFloraHypophylloceras extends EntityPrehistoricFlor
 		return true;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

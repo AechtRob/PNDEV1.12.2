@@ -97,7 +97,7 @@ public class EntityPrehistoricFloraShachemys extends EntityPrehistoricFloraSwimm
 
 
 	public static String getPeriod() {
-		return "Early Cretaceous - Late Cretaceous - Paleogene";
+		return "Early Cretaceous - Late Cretaceous";
 	}
 
 	//public static String getHabitat() {

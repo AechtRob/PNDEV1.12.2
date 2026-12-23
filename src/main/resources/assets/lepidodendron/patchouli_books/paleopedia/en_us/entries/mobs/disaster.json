@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_disaster",
 			"title": "Disaster",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Echinodermata$(br)>Echinoidea$(br)>Irregularia$(br)>Disasteridae"
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Echinodermata$(br)>Echinoidea$(br)>Irregularia$(br)>Disasteridae"
 		},
         	{
             "type": "entity",
@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_disaster",
 			"type": "text",
-			"text": "Disaster is a genus of urchin from the family Disasteridae, related to heart urchins, from the Jurassic to Early Cretaceous of Europe. Despite being quite a commonly found urchin with multiple species and even having been sold online occasionally, Disaster has little to no online presence."
+			"text": "Disaster is a genus of urchin from the family Disasteridae, related to heart urchins, from the Jurassic to Early Cretaceous of Europe. Despite being quite a commonly found urchin with multiple species and even having been sold online occasionally, Disaster has little to no online presence.$(br2)In the mod, Disaster spawns naturally only in the Early Cretaceous dimension."
 		},
 		{
 			"type": "lepidodendron:diet",

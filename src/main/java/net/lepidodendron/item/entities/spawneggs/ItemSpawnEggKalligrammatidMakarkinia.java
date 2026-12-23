@@ -64,7 +64,7 @@ public class ItemSpawnEggKalligrammatidMakarkinia extends ElementsLepidodendronM
 
 		@Override
 		public String getPeriod() {
-			return "Cretaceous";
+			return "Early Cretaceous";
 		}
 
 		//@Override

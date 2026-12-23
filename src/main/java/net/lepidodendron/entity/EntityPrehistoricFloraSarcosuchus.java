@@ -87,7 +87,7 @@ public class EntityPrehistoricFloraSarcosuchus extends EntityPrehistoricFloraSwi
 
 
 	public static String getPeriod() {
-		return "Early Cretaceous - Late Cretaceous";
+		return "Early Cretaceous";
 	}
 
 	//public static String getHabitat() {

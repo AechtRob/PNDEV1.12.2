@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_ferussina",
 			"title": "Ferussina",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Mollusca$(br)>Gastropoda$(br)>Caenogastropoda$(br)>Architaenioglossa$(br)>Cyclophoroidea$(br)>Ferussinidae"
+			"text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene (Oligocene)$(br2)>Mollusca$(br)>Gastropoda$(br)>Caenogastropoda$(br)>Architaenioglossa$(br)>Cyclophoroidea$(br)>Ferussinidae"
 		},
         	{
             "type": "entity",

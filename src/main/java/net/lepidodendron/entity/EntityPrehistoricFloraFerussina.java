@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraFerussina extends EntityPrehistoricFloraLandS
 	}
 
 
-	public static String getPeriod() {return "Late Cretaceous - Palaeogene";}
+	public static String getPeriod() {return "Late Cretaceous - Paleogene (Oligocene)";}
 
 	//public static String getHabitat() {return "Terrestrial";}
 
