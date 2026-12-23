@@ -27,7 +27,8 @@ public class RenderTitanopteraNymph extends RenderLivingBaseWithBook<EntityPrehi
 
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraTitanopteraNymph entity, float f) {
-        GlStateManager.scale(0.7F, 0.7F, 0.7F);
+        float scale = entity.getAgeScale() * 0.7F;
+        GlStateManager.scale(scale, scale, scale);
     }
 
 }

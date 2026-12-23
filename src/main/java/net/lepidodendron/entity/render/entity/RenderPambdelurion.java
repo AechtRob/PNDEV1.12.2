@@ -32,6 +32,7 @@ public class RenderPambdelurion extends RenderLivingBaseWithBook<EntityPrehistor
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPambdelurion entity, float f) {
         float scale = this.getScaler()*getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = entity.width * scale * 0.38F;
     }

@@ -30,6 +30,7 @@ public class RenderPalaeocambarus extends RenderLivingBaseWithBook<EntityPrehist
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPalaeocambarus entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

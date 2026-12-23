@@ -33,6 +33,7 @@ public class RenderJeppssonoceras extends RenderLivingBaseWithBook<EntityPrehist
         if (scale < 0.1f) {
             scale = 0.1f;
         }
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = 0.01F;
     }

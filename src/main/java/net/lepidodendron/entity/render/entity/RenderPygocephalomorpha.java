@@ -104,6 +104,7 @@ public class RenderPygocephalomorpha extends RenderLivingBaseVariantModels<Entit
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPygocephalomorpha entity, float f) {
         float scale = 1.0F * getScaler(entity.getPNType());
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 

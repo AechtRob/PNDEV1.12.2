@@ -23,6 +23,7 @@ public class RenderMegasecopteraNymph extends RenderLivingBaseWithBook<EntityPre
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraMegasecopteraNymph entity, float f) {
         float scale = 4F * entity.getMaxWidth() / 0.6F;
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
 
     }

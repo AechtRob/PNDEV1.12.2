@@ -30,6 +30,7 @@ public class RenderPalaeoechinastacus extends RenderLivingBaseWithBook<EntityPre
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPalaeoechinastacus entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

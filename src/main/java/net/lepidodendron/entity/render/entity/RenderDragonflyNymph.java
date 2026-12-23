@@ -23,6 +23,7 @@ public class RenderDragonflyNymph extends RenderLivingBaseWithBook<EntityPrehist
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraDragonflyNymph entity, float f) {
         float scale = 0.11F;
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 

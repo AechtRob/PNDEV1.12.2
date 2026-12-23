@@ -4,6 +4,7 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.EntityPrehistoricFloraAustrolimulus;
 import net.lepidodendron.entity.model.entity.ModelAustrolimulus;
 import net.lepidodendron.entity.render.RenderLivingBaseWithBook;
+import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.util.ResourceLocation;
 
@@ -24,5 +25,9 @@ public class RenderAustrolimulus extends RenderLivingBaseWithBook<EntityPrehisto
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
     }
 
+    @Override
+    protected void preRenderCallback(EntityPrehistoricFloraAustrolimulus entity, float f) {
+        float scale = entity.getAgeScale();
+        GlStateManager.scale(scale, scale, scale);
+    }
 }
-

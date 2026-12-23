@@ -32,6 +32,7 @@ public class RenderAmmonite_Goniatites extends RenderLivingBaseWithBook<EntityPr
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraAmmonite_Goniatites entity, float f) {
         float scale = getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = entity.width * scale * 0.45F;
     }

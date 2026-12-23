@@ -32,6 +32,7 @@ public class RenderCordaticaris extends RenderLivingBaseWithBook<EntityPrehistor
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraCordaticaris entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = entity.width * scale * 0.38F;
     }

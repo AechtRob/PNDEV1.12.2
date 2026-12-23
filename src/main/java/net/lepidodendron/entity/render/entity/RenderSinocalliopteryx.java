@@ -30,6 +30,7 @@ public class RenderSinocalliopteryx extends RenderLivingBaseWithBook<EntityPrehi
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraSinocalliopteryx entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

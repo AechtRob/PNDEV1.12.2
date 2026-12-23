@@ -30,6 +30,7 @@ public class RenderDaurlong extends RenderLivingBaseWithBook<EntityPrehistoricFl
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraDaurlong entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

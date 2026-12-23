@@ -30,6 +30,7 @@ public class RenderMei extends RenderLivingBaseWithBook<EntityPrehistoricFloraMe
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraMei entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

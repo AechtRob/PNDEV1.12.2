@@ -23,6 +23,7 @@ public class RenderNamurotypusNymph extends RenderLivingBaseWithBook<EntityPrehi
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraNamurotypusNymph entity, float f) {
         float scale = 4F;
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         //this.shadowSize = entity.width * scale * 0.45F;
     }

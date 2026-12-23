@@ -30,6 +30,7 @@ public class RenderDugaldia extends RenderLivingBaseWithBook<EntityPrehistoricFl
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraDugaldia entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

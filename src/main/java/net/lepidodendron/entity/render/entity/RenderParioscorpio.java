@@ -30,6 +30,7 @@ public class RenderParioscorpio extends RenderLivingBaseWithBook<EntityPrehistor
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraParioscorpio entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

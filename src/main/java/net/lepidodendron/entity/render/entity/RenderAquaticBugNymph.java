@@ -85,6 +85,7 @@ public class RenderAquaticBugNymph extends RenderLivingBaseVariantModels<EntityP
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraAquaticBugNymph entity, float f) {
         float scale = 1.0F * getScaler(entity.getPNType());
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 

@@ -35,6 +35,7 @@ public class RenderTorpedaspis extends RenderLivingBaseWithBook<EntityPrehistori
         if (scale < 0.1f) {
             scale = 0.1f;
         }
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = 0;
     }

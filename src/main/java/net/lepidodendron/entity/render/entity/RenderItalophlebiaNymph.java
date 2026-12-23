@@ -4,6 +4,7 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.EntityPrehistoricFloraItalophlebiaNymph;
 import net.lepidodendron.entity.model.entity.ModelDamselflyNymph;
 import net.lepidodendron.entity.render.RenderLivingBaseWithBook;
+import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.util.ResourceLocation;
 
@@ -19,4 +20,9 @@ public class RenderItalophlebiaNymph extends RenderLivingBaseWithBook<EntityPreh
         return RenderItalophlebiaNymph.TEXTURE;
     }
 
+    @Override
+    protected void preRenderCallback(EntityPrehistoricFloraItalophlebiaNymph entity, float f) {
+        float scale = entity.getAgeScale();
+        GlStateManager.scale(scale, scale, scale);
+    }
 }

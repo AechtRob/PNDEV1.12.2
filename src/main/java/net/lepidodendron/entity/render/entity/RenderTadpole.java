@@ -31,6 +31,7 @@ public class RenderTadpole extends RenderLivingBaseWithBook<EntityPrehistoricFlo
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraTadpole entity, float f) {
         float scale = getScaler(entity.getPNType());
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 

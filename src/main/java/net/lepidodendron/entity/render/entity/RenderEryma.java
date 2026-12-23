@@ -30,6 +30,7 @@ public class RenderEryma extends RenderLivingBaseWithBook<EntityPrehistoricFlora
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraEryma entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

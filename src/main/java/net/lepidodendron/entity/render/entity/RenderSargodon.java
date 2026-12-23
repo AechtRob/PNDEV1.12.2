@@ -31,6 +31,7 @@ public class RenderSargodon extends RenderLivingBaseWithBook<EntityPrehistoricFl
     protected void preRenderCallback(EntityPrehistoricFloraSargodon entity, float f) {
         float scale = this.getScaler();
         if (scale < 0.1f) {scale = 0.1f;}
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = entity.width * scale * 0.0F;
     }

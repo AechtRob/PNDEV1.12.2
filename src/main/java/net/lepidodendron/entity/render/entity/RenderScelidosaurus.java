@@ -30,6 +30,7 @@ public class RenderScelidosaurus extends RenderLivingBaseWithBook<EntityPrehisto
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraScelidosaurus entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

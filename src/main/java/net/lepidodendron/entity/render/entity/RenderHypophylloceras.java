@@ -35,6 +35,7 @@ public class RenderHypophylloceras extends RenderLivingBaseWithBook<EntityPrehis
         if (scale < 0.1f) {
             scale = 0.1f;
         }
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = 0;
     }

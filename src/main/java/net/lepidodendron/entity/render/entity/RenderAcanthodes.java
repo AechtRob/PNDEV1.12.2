@@ -30,6 +30,7 @@ public class RenderAcanthodes extends RenderLivingBaseWithBook<EntityPrehistoric
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraAcanthodes entity, float f) {
         float scale = this.getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 }

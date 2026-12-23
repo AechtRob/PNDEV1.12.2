@@ -31,6 +31,7 @@ public class RenderAmmonite_Dactylioceras extends RenderLivingBaseWithBook<Entit
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraAmmonite_Dactylioceras entity, float f) {
         float scale = getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = entity.width * scale * 0.45F;
     }

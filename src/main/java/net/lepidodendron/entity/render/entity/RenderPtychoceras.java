@@ -32,6 +32,7 @@ public class RenderPtychoceras extends RenderLivingBaseWithBook<EntityPrehistori
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPtychoceras entity, float f) {
         float scale = getScaler();
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
         this.shadowSize = 0F;
     }

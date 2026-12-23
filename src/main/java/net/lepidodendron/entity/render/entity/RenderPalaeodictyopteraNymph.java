@@ -23,6 +23,7 @@ public class RenderPalaeodictyopteraNymph extends RenderLivingBaseWithBook<Entit
     @Override
     protected void preRenderCallback(EntityPrehistoricFloraPalaeodictyopteraNymph entity, float f) {
         float scale = 0.11F;
+        scale *= entity.getAgeScale();
         GlStateManager.scale(scale, scale, scale);
     }
 
