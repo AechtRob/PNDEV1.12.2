@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_otwayemys",
 			"title": "Otwayemys",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Testudines$(br)>Cryptodira$(br)>Eucryptodira"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Testudines$(br)>Cryptodira$(br)>Eucryptodira"
 		},
         	{
             "type": "entity",
@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_otwayemys",
 			"type": "text",
-			"text": "Otwayemys is a turtle discovered in Dinosaur cove of Australia, dating back to the Early Cretaceous. Its name is a reference to Cape Otway alongside the word for turtle 'chemys'. It was a small turtle with a carapace of about 25 centimeters."
+			"text": "Otwayemys is a turtle discovered in Dinosaur cove of Australia, dating back to the Early Cretaceous. Its name is a reference to Cape Otway alongside the word for turtle 'chemys'. It was a small turtle with a carapace of about 25 centimetres."
 		},
 		{
 			"type": "lepidodendron:diet",

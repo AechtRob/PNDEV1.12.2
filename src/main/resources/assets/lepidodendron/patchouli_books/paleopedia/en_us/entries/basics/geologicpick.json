@@ -6,7 +6,7 @@
 		{
 			"type": "text",
 			"title": "Geologic Pick",
-			"text": "The geologic pick is used to break fossiliferous stone, and when used for that has a chance to drop a period-speciic raw fossil from them. When unsuccessful the fossiliferous stone will just drop gravel. The geologic pick responds to the Fortune enchantment."
+			"text": "The geologic pick is used to break fossiliferous stone, and when used for that has a chance to drop a period-specific raw fossil from them. When unsuccessful the fossiliferous stone will just drop gravel. The geologic pick responds to the Fortune enchantment."
 		},
 		{
 			"type": "crafting",

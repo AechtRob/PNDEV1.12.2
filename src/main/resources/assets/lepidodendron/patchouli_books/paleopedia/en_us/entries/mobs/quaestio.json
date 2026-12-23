@@ -27,7 +27,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_quaestio",
 			"type": "text",
-			"text": "The generic name derives directly from the Latin word 'quaestio', to mean 'question'. The specific name derives from the Latinised surname of Ant Simpson and Mary Lou, in honor of their contributions to the research and conservation of Ediacaran fossil materials."
+			"text": "The generic name derives directly from the Latin word 'quaestio', to mean 'question'. The specific name derives from the Latinised surname of Ant Simpson and Mary Lou, in honour of their contributions to the research and conservation of Ediacaran fossil materials."
 		},
 		{
 			"type": "lepidodendron:diet",

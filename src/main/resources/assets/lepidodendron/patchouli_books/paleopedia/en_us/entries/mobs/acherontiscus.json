@@ -21,12 +21,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_acherontiscus",
 			"type": "text",
-			"text": "Acherontiscus caledoniae comes from the lower Carboniferous, with fossils that possibly hail from the Limestone Coal Group, Scotland (United Kingdom), although no collector or data of were it came from is known. It is a small adelospondylian, growing up to 14 cm in length overall."
+			"text": "Acherontiscus caledoniae comes from the lower Carboniferous, with fossils that possibly hail from the Limestone Coal Group, Scotland (United Kingdom), although no collector or data of where it came from is known. It is a small adelospondylian, growing up to 14 cm in length overall."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_acherontiscus",
 			"type": "text",
-			"text": "The generic name derives from the 'Acheron' river, in honor to Edward Drinker Cope's naming conventions of using names of 'tributaries' to the mythic 'Styx' river; and the Latin word 'icus', to mean 'belonging/related to'. The specific name derives from the Latinised name for 'Scotland', 'Caledonia'."
+			"text": "The generic name derives from the 'Acheron' river, in honour to Edward Drinker Cope's naming conventions of using names of 'tributaries' to the mythic 'Styx' river; and the Latin word 'icus', to mean 'belonging/related to'. The specific name derives from the Latinised name for 'Scotland', 'Caledonia'."
 		},
 		{
 			"type": "lepidodendron:diet",

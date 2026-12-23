@@ -6,7 +6,7 @@
 	"pages": [
 		{
 			"type": "text",
-			"text": "Unless you have altered the mod config, plants need to be propagated. There are several methods:$(li)Spore-bearing plants: collect spores by clicking an envelope onto the spore-bearing parts of the plant.$(li)Seed-bearing plans without cubic leafblocks: collect seeds by clicking an envelope onto the seed-bearing parts of the plant."
+			"text": "Unless you have altered the mod config, plants need to be propagated. There are several methods:$(li)Spore-bearing plants: collect spores by clicking an envelope onto the spore-bearing parts of the plant.$(li)Seed-bearing plants without cubic leafblocks: collect seeds by clicking an envelope onto the seed-bearing parts of the plant."
 		},
 		{
 			"type": "text",

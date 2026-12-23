@@ -184,7 +184,7 @@ public class EntityPrehistoricFloraPetrolacosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(ArrayUtils.addAll(ArrayUtils.addAll(DietString.PLANTS, DietString.SEED), DietString.BUG), DietString.FRUIT);
+		return ArrayUtils.addAll(DietString.BUG);
 	}
 
 	@Override

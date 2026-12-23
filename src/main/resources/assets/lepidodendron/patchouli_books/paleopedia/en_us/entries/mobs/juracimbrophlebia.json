@@ -26,12 +26,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_juracimbrophlebia",
 			"type": "text",
-			"text": "It is likely that this animal would hang onto Gingkoites trees in order to camouflage itself. Juracimbrophlebia was quite large compared to other insects, about 3.8 centimeters, meaning it would be noticed easier by insectivores, and so evolved camouflage to avoid detection."
+			"text": "It is likely that this animal would hang onto Gingkoites trees in order to camouflage itself. Juracimbrophlebia was quite large compared to other insects, about 3.8 centimetres, meaning it would be noticed easier by insectivores, and so evolved camouflage to avoid detection."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_juracimbrophlebia",
 			"type": "text",
-			"text": "The host tree may also benefit from this relationship, as herbivorous insects would be more wary about eating that tree after accidentally eating another insect. This unique trait is represented in the animal's name, meaning gingko leaved Jurassic Cimbrophlebia."
+			"text": "The host tree may also benefit from this relationship, as herbivorous insects would be more wary about eating that tree after accidentally eating another insect. This unique trait is represented in the animal's name, meaning ginkgo leaved Jurassic Cimbrophlebia."
 		},
 		{
 			"type": "lepidodendron:diet",

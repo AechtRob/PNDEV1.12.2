@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_fukuivenator",
 			"type": "text",
-			"text": "Fukuivenator, which was described in 2016, is one of the most complete dinosaurs known from Kitadani Formation. It was originally considered as a weird maniraptoran do to its similar appearance with dromaeosaurs, however a more recent study in 2021 revealed that it is more likely to be a basal therizinosaur instead. According to tooth shape, it have been at least omnivorous."
+			"text": "Fukuivenator, which was described in 2016, is one of the most complete dinosaurs known from Kitadani Formation. It was originally considered as a weird maniraptoran due to its similar appearance with dromaeosaurs, however a more recent study in 2021 revealed that it is more likely to be a basal therizinosaur instead. The shape of its teeth suggests that it may have been omnivorous."
 		},
 		{
 			"type": "lepidodendron:diet",

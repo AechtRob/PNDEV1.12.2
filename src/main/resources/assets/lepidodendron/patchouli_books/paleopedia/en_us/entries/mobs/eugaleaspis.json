@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_eugaleaspis",
 			"type": "text",
-			"text": "Eugaleaspis is the namesake genus to the order Eugaleaspiformes, it lived in the late Silurian to Lower Devonian of the Yunnan province of China. The animal, in many aspects similar to the slightly older Dunyu, was a small jawless fish possessing a long and thin medial opening on the top of the head, around 6 times longer than wide. The head armor was circular in shape and ending on two low horn like structures creating the vertices at the back of its head."
+			"text": "Eugaleaspis is the namesake genus to the order Eugaleaspiformes, it lived in the late Silurian to Lower Devonian of the Yunnan province of China. The animal, in many aspects similar to the slightly older Dunyu, was a small jawless fish possessing a long and thin medial opening on the top of the head, around 6 times longer than wide. The head armour was circular in shape and ending on two low horn like structures creating the vertices at the back of its head."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_eugaleaspis",
@@ -31,7 +31,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_eugaleaspis",
 			"type": "text",
-			"text": "Among the sites where this animal was found there is the Xishancun Formation in Qujing City, in strata overlying the older Silurian aged Yulungssu Formation, where the remains of Dunyu were discovered and described. Eugaleaspis had previously been thought to have lived during the Silurian as well, however that species has now been synonymized with Dunyu, leaving the only valid species in the Devonian."
+			"text": "Among the sites where this animal was found there is the Xishancun Formation in Qujing City, in strata overlying the older Silurian aged Yulungssu Formation, where the remains of Dunyu were discovered and described. Eugaleaspis had previously been thought to have lived during the Silurian as well, however that species has now been synonymised with Dunyu, leaving the only valid species in the Devonian."
 		},
 		{
 			"type": "lepidodendron:diet",

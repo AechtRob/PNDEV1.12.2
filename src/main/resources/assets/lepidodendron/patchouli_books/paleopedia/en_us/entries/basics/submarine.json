@@ -22,7 +22,7 @@
 		},
 		{
 			"type": "text",
-			"text": "An inventory-euipped submarine also has two extra pieces of functionality:$(br2)1. Catching mobs in buckets: if there are filled water buckets in the inventory, you can attempt to suck up bucketable mobs into the submarine. These need to be within range."
+			"text": "An inventory-equipped submarine also has two extra pieces of functionality:$(br2)1. Catching mobs in buckets: if there are filled water buckets in the inventory, you can attempt to suck up bucketable mobs into the submarine. These need to be within range."
 		},
 		{
 			"type": "text",

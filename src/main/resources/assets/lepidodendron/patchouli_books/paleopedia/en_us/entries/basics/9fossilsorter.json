@@ -14,7 +14,7 @@
 		},
 		{
 			"type": "text",
-			"text": "It will only output if there is a inventory-holding block ready to accept the output, like a chest or other hopper etc. Fungi and algae are included in the plants category for sorting."
+			"text": "It will only output if there is an inventory-holding block ready to accept the output, like a chest or other hopper etc. Fungi and algae are included in the plants category for sorting."
 		},
 		{
 			"type": "crafting",

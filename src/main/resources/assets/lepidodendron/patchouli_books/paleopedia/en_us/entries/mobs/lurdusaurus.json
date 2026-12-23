@@ -21,12 +21,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_lurdusaurus",
 			"type": "text",
-			"text": "Lurdusaurus was a ornithopod discovered in Elrhaz Formation of Niger, dating back to the Early Cretaceous. Its name means 'heavy lizard'. Lurdusaurus is estimated to have been 7 to 9 meters long and 2 meters tall while weighing a suspicious 2.5 to 5.5 metric tons. This was quite a lot for its size, making researchers speculate that it might've been graviportal. That would make it the first ornithischian to be identified as such."
+			"text": "Lurdusaurus was an ornithopod discovered in Elrhaz Formation of Niger, dating back to the Early Cretaceous. Its name means 'heavy lizard'. Lurdusaurus is estimated to have been 7 to 9 metres long and 2 metres tall while weighing a suspicious 2.5 to 5.5 metric tons. This was quite a lot for its size, making researchers speculate that it might've been graviportal. That would make it the first ornithischian to be identified as such."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lurdusaurus",
 			"type": "text",
-			"text": "Lurdusaurus was first described in Paleontologist Souad Chabli's PHD thesis as 'Gravisaurus tenerensis' but it was never published. It was later described by American paleontologist Dale Russell in 1999, giving it its current name. Due to its heavy and stocky build, it was speculated that it might have lived a lifestyle similar to hippopotamuses. That being semi aquatic."
+			"text": "Lurdusaurus was first described in Palaeontologist Souad Chabli's PHD thesis as 'Gravisaurus tenerensis' but it was never published. It was later described by American palaeontologist Dale Russell in 1999, giving it its current name. Due to its heavy and stocky build, it was speculated that it might have lived a lifestyle similar to hippopotamuses. That being semi aquatic."
 		},
 		{
 			"type": "lepidodendron:diet",

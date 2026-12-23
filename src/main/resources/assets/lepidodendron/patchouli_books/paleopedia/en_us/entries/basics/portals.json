@@ -17,7 +17,7 @@
 		},
 		{
 			"type": "text",
-			"text": "When a period has been researched up to the needed accuracy (5% by default) the research bar will turn green and then you will then be able to convert a portal block of any kind into a portal block for that period. The lowest art of the researcher machine is used for this: once you have your block inside it you will shown what periods are available to you, and you select the one you want by clicking on the green light beside it."
+			"text": "When a period has been researched up to the needed accuracy (5% by default) the research bar will turn green and then you will then be able to convert a portal block of any kind into a portal block for that period. The lowest art of the researcher machine is used for this: once you have your block inside it you will be shown what periods are available to you, and you select the one you want by clicking on the green light beside it."
 		}
 	]
 }

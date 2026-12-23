@@ -33,12 +33,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_sapeornis",
 			"type": "text",
-			"text": "Perhaps the most striking feature, however, is the wingspan of approximately 1.4 meters, certainly among the greatest known of all Mesozoic birds. These wings would suggest adept aerial behavior, while the bones of the animal tell a different story. The shoulder girdle appears ill-suited to flapping, raising questions as to whether this bird could even fly."
+			"text": "Perhaps the most striking feature, however, is the wingspan of approximately 1.4 metres, certainly among the greatest known of all Mesozoic birds. These wings would suggest adept aerial behaviour, while the bones of the animal tell a different story. The shoulder girdle appears ill-suited to flapping, raising questions as to whether this bird could even fly."
 		},
         {
             "advancement": "lepidodendron:pf_adv_book_sapeornis",
             "type": "text",
-            "text": "Some paleontologists have suggested that Sapeornis was adapted for soaring behavior, exploiting thermals in a similar manner to modern vultures. This would explain the utility of the immense wing surface in spite of poor adaptation for powered flight."
+            "text": "Some palaeontologists have suggested that Sapeornis was adapted for soaring behaviour, exploiting thermals in a similar manner to modern vultures. This would explain the utility of the immense wing surface in spite of poor adaptation for powered flight."
        },
 		{
 			"type": "lepidodendron:diet",

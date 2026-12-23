@@ -31,12 +31,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_lupeosaurus",
 			"type": "text",
-			"text": "Lupeosaurus is the largest known edaphosaurid, growing over 3 meters in length. Some older literature debates Lupeosaurus' inclusion in Edaphosauridae due to its combination of primitive and derived traits, such as the unique lack of knobs on its sail, however recent studies point to it being within Edaphosauridae. Despite its larger size, Lupeosaurus and other edaphosaurids would have grown slower than Permian carnivorous synapsids like Dimetrodon."
+			"text": "Lupeosaurus is the largest known edaphosaurid, growing over 3 metres in length. Some older literature debates Lupeosaurus' inclusion in Edaphosauridae due to its combination of primitive and derived traits, such as the unique lack of knobs on its sail, however recent studies point to it being within Edaphosauridae. Despite its larger size, Lupeosaurus and other edaphosaurids would have grown slower than Permian carnivorous synapsids like Dimetrodon."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_lupeosaurus",
 			"type": "text",
-			"text": "By analysing bone structure, researchers have found that the bones of edaphosaurids, including Lupeosaurus, are less vascularized than those in related Permian carnivores, meaning edaphosaurids grew at a much slower rate. It is hypothesised this is because of the lower required metabolic rate for herbivory than carnivory, meaning the edaphosaurids could afford to grow slower."
+			"text": "By analysing bone structure, researchers have found that the bones of edaphosaurids, including Lupeosaurus, are less vascularised than those in related Permian carnivores, meaning edaphosaurids grew at a much slower rate. It is hypothesised this is because of the lower required metabolic rate for herbivory than carnivory, meaning the edaphosaurids could afford to grow slower."
 		},
 		{
 			"type": "lepidodendron:diet",

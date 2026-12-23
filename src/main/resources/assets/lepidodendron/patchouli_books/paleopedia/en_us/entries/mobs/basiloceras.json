@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_basiloceras",
 			"type": "text",
-			"text": "Basiloceras is a orthocone cephalopod from the Devonian period. It had a much shorter shell than other orthocones and it would have moved around in an upright stance, like other orthocones. (The larger orthocones could not be in an upright stance for this mod due to minecraft's limitations, but they could've in real life.)"
+			"text": "Basiloceras is an orthocone cephalopod from the Devonian period. It had a much shorter shell than other orthocones and it would have moved around in an upright stance, like other orthocones. (The larger orthocones could not be in an upright stance for this mod due to minecraft's limitations, but they could've in real life.)"
 		},
 		{
 			"type": "lepidodendron:diet",

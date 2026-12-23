@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_ivoites",
 			"type": "text",
-			"text": "Ivoites is ammonoid cephalopod known from Devonian Hunsrück Slate, Germany. Like Ordovician nautiloid Aphetoceras, it is characterized with a loosely coiled shell. This seems to indicate the evolution of bactritids with straight shells into ammonoids with coiled shells."
+			"text": "Ivoites is ammonoid cephalopod known from Devonian Hunsrück Slate, Germany. Like Ordovician nautiloid Aphetoceras, it is characterised with a loosely coiled shell. This seems to indicate the evolution of bactritids with straight shells into ammonoids with coiled shells."
 		},
 		{
 			"type": "lepidodendron:diet",

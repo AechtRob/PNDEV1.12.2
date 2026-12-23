@@ -195,7 +195,7 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG);
+		return ArrayUtils.addAll(DietString.PLANTS);
 	}
 
 	@Override

@@ -31,12 +31,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_tenontosaurus",
 			"type": "text",
-			"text": "Like some other iguanodontians, Tenontosaurus was a facultative quadruped, being able to switch between quadrupedal and bipedal postures at will, depending on its needs. While it could move on four legs, it was improbable the animal was able to move at high speeds while in that posture, probably switching to a bipedal stance to run or gain better maneuverability."
+			"text": "Like some other iguanodontians, Tenontosaurus was a facultative quadruped, being able to switch between quadrupedal and bipedal postures at will, depending on its needs. While it could move on four legs, it was improbable the animal was able to move at high speeds while in that posture, probably switching to a bipedal stance to run or gain better manoeuvrability."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_tenontosaurus",
 			"type": "text",
-			"text": "Perhaps most famously depicted while being hunted by Deinonychus, Tenontosaurus remains are famously found in the same sites as Deinonychus or with signs of predation from the latter with around 20% of the total Tenontosaurus fossils showing signs of being at the very least scavanged by the dromaeosaur."
+			"text": "Perhaps most famously depicted while being hunted by Deinonychus, Tenontosaurus remains are famously found in the same sites as Deinonychus or with signs of predation from the latter with around 20% of the total Tenontosaurus fossils showing signs of being at the very least scavenged by the dromaeosaur."
 		},
 		{
 			"type": "lepidodendron:diet",

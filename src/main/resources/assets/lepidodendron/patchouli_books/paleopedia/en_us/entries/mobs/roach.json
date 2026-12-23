@@ -38,7 +38,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_roachoid",
 			"type": "text",
-			"text": "Roachoids are a stem group of the superorder Dictyoptera, lasting from the Carboniferous into the Cretaceous. Roachoids share a similar morphology to that of modern Cockroaches, which are apart of the order Blattodea, but are differetiated from this group by their longer ovipositors, which has led to the hypothosis that they also didn't lay ootheca, a type of egg capsule, like modern dictyopterans. As such, they lay outside of the Blattodea order."
+			"text": "Roachoids are a stem group of the superorder Dictyoptera, lasting from the Carboniferous into the Cretaceous. Roachoids share a similar morphology to that of modern Cockroaches, which are part of the order Blattodea, but are differetiated from this group by their longer ovipositors, which has led to the hypothosis that they also didn't lay ootheca, a type of egg capsule, like modern dictyopterans. As such, they lay outside of the Blattodea order."
 		},
 		{
 			"type": "lepidodendron:diet",

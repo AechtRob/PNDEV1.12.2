@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_paraleptolepis",
 			"type": "text",
-			"text": "Paraleptolepis is a genus of fish from the Wakino Formation of Japan, growing from 2-5 centimeters in length. It's name means 'Near leptolepis' due to it having some similarities with the Leptolepiformes. However it was explicitly marked as incertae sedis and has not had another phylogenetic analysis done on it. It is not to be confused with Longileptolepis, who was formerly named Paraleptolepis before being corrected due to the existence of this fish."
+			"text": "Paraleptolepis is a genus of fish from the Wakino Formation of Japan, growing from 2-5 centimetres in length. Its name means 'Near leptolepis' due to it having some similarities with the Leptolepiformes. However it was explicitly marked as incertae sedis and has not had another phylogenetic analysis done on it. It is not to be confused with Longileptolepis, who was formerly named Paraleptolepis before being corrected due to the existence of this fish."
 		},
 		{
 			"type": "lepidodendron:diet",

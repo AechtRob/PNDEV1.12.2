@@ -168,7 +168,7 @@ public class EntityPrehistoricFloraUmenopterix extends EntityPrehistoricFloraLea
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.BUG);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.PLANTS, DietString.FUNGI), DietString.MOSS);
 	}
 
 	@Override

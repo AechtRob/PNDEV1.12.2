@@ -5,7 +5,7 @@
 	"pages": [
 		{
 			"type": "text",
-			"text": "The respawner is an item similar in appearance to a bone wand. This item, that will also need to be enchanted with Time Reversal similarly to the bone wand, will allow a player to respawn all native animals in any any biome in a limited range around the player. Simply right clicking with the item in hand will force this respawning to take place."
+			"text": "The respawner is an item similar in appearance to a bone wand. This item, that will also need to be enchanted with Time Reversal similarly to the bone wand, will allow a player to respawn all native animals in any biome in a limited range around the player. Simply right clicking with the item in hand will force this respawning to take place."
 		},
 		{
 			"type": "crafting",

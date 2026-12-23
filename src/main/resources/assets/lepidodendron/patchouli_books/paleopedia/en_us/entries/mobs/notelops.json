@@ -21,17 +21,17 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_notelops",
 			"type": "text",
-			"text": "Notelops is a genus of elopomorph Teleost from the Late Cretaceous. The animal is known from hundreds of well preserved specimens from the Santana Formation in the famous Araripe Basin of Brazil, along with a single extralimitary record from the Mexican Tlayúa Quarry. Currently only one species is named, N. brama, that can grow up to 60 centimeters long. As the name suggests, the animal is related to the modern elops, also known as the ladyfish."
+			"text": "Notelops is a genus of elopomorph Teleost from the Late Cretaceous. The animal is known from hundreds of well preserved specimens from the Santana Formation in the famous Araripe Basin of Brazil, along with a single extralimitary record from the Mexican Tlayúa Quarry. Currently only one species is named, N. brama, that can grow up to 60 centimetres long. As the name suggests, the animal is related to the modern elops, also known as the ladyfish."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_notelops",
 			"type": "text",
-			"text": "One particularly remarkable thing about this taxon is the large amount of stomach preserving fossils. We have a detailed record of what Notelops ate, which included shrimp, small teleost fish, shrimp eggs, and even the contemporary fish Rhacolepis. Coprolites have also been preserved inside the gut of these fish, growing up to 10 centimeters in length. Portions of the animal's stomach and intestines have been preserved as well, in their original morphology."
+			"text": "One particularly remarkable thing about this taxon is the large amount of stomach preserving fossils. We have a detailed record of what Notelops ate, which included shrimp, small teleost fish, shrimp eggs, and even the contemporary fish Rhacolepis. Coprolites have also been preserved inside the gut of these fish, growing up to 10 centimetres in length. Portions of the animal's stomach and intestines have been preserved as well, in their original morphology."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_notelops",
 			"type": "text",
-			"text": "Muscular fibers of the fish have also potentially been found, but were unable to be differentiated from Rhacolepis by the researchers who studied those fossils. The animal likely would have been a fast hunter when looking for prey."
+			"text": "Muscular fibres of the fish have also potentially been found, but were unable to be differentiated from Rhacolepis by the researchers who studied those fossils. The animal likely would have been a fast hunter when looking for prey."
 		},
 		{
 			"type": "lepidodendron:diet",

@@ -128,7 +128,7 @@ public class EntityPrehistoricFloraTethybatis extends EntityPrehistoricFloraAgea
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FISH, DietString.MEAT);
+		return ArrayUtils.addAll(DietString.FISH, DietString.CRUSTACEAN);
 	}
 
 

@@ -14,7 +14,7 @@
 		},
 		{
 			"type": "text",
-			"text": "Right-clicking on the mob with a Palaeopedia will tell you if it has a nest, and right-clicking ona  nest will tell you if it has an owner. It will seek that its own known nest in preference to a new one, if it's empty, and they don't like to use belonging to other mobs. You can prompt a mob to build itself a nest by clicking nesting material onto it: provided it does not already have a nest it will then build one if the ground can support it."
+			"text": "Right-clicking on the mob with a Palaeopedia will tell you if it has a nest, and right-clicking on a nest will tell you if it has an owner. If its own nest is empty, the mob will prefer it to a new one. Mobs are reluctant to use nests belonging to other mobs. You can prompt a mob to build itself a nest by clicking nesting material onto it: provided it does not already have a nest it will then build one if the ground can support it."
 		},
 		{
 			"type": "text",

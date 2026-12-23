@@ -314,7 +314,7 @@ public static String getHabitat() {
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.FISH, DietString.MEAT);
+		return ArrayUtils.addAll(ArrayUtils.addAll(DietString.ENCRUSTER, DietString.CRUSTACEAN), DietString.SHELLFISH);
 	}
 
 

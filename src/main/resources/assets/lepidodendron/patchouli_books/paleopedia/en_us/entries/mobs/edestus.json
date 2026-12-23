@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_edestus",
 			"type": "text",
-			"text": "Edestus is a large eugeneodont from the Carboniferous period. It is characterized by its unique tooth whorls, and only a single whorl appeared in the midline of each jaw. Its tooth whorls were likely adapted to allow it to more easily slice up prey, which would get stuck in its mouth, making them easier to cut up and eat."
+			"text": "Edestus is a large eugeneodont from the Carboniferous period. It is characterised by its unique tooth whorls, and only a single whorl appeared in the midline of each jaw. Its tooth whorls were likely adapted to allow it to more easily slice up prey, which would get stuck in its mouth, making them easier to cut up and eat."
 		},
 		{
 			"type": "lepidodendron:diet",

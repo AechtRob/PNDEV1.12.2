@@ -32,7 +32,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_argentinala",
 			"type": "text",
-			"text": "Argentinala is a mid-sized stem-odonatopteran with a wingspan of 9 cm known from an almost complete specimen from the Guandacol Formation. Originally it was considered as a specimen of wing taxon for Eugeropteron. It is characterized by having six wings, like Palaeodictyopterans and Erasipteroides."
+			"text": "Argentinala is a mid-sized stem-odonatopteran with a wingspan of 9 cm known from an almost complete specimen from the Guandacol Formation. Originally it was considered as a specimen of wing taxon for Eugeropteron. It is characterised by having six wings, like Palaeodictyopterans and Erasipteroides."
 		},
 		{
 			"type": "lepidodendron:diet",

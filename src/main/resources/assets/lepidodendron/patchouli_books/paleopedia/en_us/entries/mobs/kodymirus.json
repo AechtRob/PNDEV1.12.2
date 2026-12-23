@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_kodymirus",
 			"type": "text",
-			"text": "Kodymirus is an early artiopod which bears resemblance to eurypterids, with fossils found in the Paseky Shale, Czech Republic. It could grow up to 8 cm in length, and tended to live in brackish waters, possibly making it the earliest known arthropod predator to live within a intertidal zone."
+			"text": "Kodymirus is an early artiopod which bears resemblance to eurypterids, with fossils found in the Paseky Shale, Czech Republic. It could grow up to 8 cm in length, and tended to live in brackish waters, possibly making it the earliest known arthropod predator to live within an intertidal zone."
 		},
 		{
 			"type": "lepidodendron:diet",

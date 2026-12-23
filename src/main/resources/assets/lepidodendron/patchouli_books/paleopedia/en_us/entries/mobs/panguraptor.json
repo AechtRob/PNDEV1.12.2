@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_panguraptor",
 			"type": "text",
-			"text": "Panguraptor lufengensis is a species of coelophysid coelophysoid from southern China. The name comes from the chinese Deity Pangu, as well as the supercontinent of Pangaea. Panguraptor was found to be basal to Coelophysidae, and shows several atopomorphies unique to itself, such as a bump after its eyes and a relatively blunt snout compared to other coelophysids."
+			"text": "Panguraptor lufengensis is a species of coelophysid coelophysoid from southern China. The name comes from the chinese Deity Pangu, as well as the supercontinent of Pangaea. Panguraptor was found to be basal to Coelophysidae, and shows several autapomorphies unique to itself, such as a bump after its eyes and a relatively blunt snout compared to other coelophysids."
 		},
 		{
 			"type": "lepidodendron:diet",

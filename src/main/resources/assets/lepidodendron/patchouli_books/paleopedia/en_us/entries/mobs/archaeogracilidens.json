@@ -22,12 +22,12 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_archaeogracilidens",
 			"type": "text",
-			"text": "Archaeogracilidens macer is a moderately sized Orthacodontid Elasmobranch from the Solnhofen limestone of the Late Jurassic in Germany. Unlike many of the more well known sharks of the Mesozoic, it has a relatively blunt and rounded head filled with long and narrow teeth specially designed for eating slippery prey like fish and squid, large broad pectoral fins, and a dorsal fin an the base of the tail."
+			"text": "Archaeogracilidens macer is a moderately sized Orthacodontid Elasmobranch from the Solnhofen limestone of the Late Jurassic in Germany. Unlike many of the more well known sharks of the Mesozoic, it has a relatively blunt and rounded head filled with long and narrow teeth specially designed for eating slippery prey like fish and squid, large broad pectoral fins, and a dorsal fin and the base of the tail."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_archaeogracilidens",
 			"type": "text",
-			"text": "Reaching about 2.5 meters, this shark was formerly assigned to Sphenodus before a study earlier this year questioned the validity of the genus and assigned the extremely well preserved specimens of S. macer and S. nitidus into Archaeogracilidens. As an Orthacodontid, its placement within Elasmobranchii is unknown, but likely within Synechodontiformes or Hexanchiformes."
+			"text": "Reaching about 2.5 metres, this shark was formerly assigned to Sphenodus before a study earlier this year questioned the validity of the genus and assigned the extremely well preserved specimens of S. macer and S. nitidus into Archaeogracilidens. As an Orthacodontid, its placement within Elasmobranchii is unknown, but likely within Synechodontiformes or Hexanchiformes."
 		},
 		{
 			"type": "lepidodendron:diet",
