@@ -659,16 +659,17 @@ public class BlockTimeResearcherFinderBottom extends ElementsLepidodendronMod.Mo
 							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(9)) * ((20 * 60 * 10) - 600)));
 						}
 						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilCretaceous.block)) {
-							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(10)) * ((20 * 60 * 10) - 600)));
+							float averageResearch = (timeResearcher.getResearchPercent(10) + timeResearcher.getResearchPercent(11)) / 2F;
+							return 600 + Math.round(((1 - averageResearch) * ((20 * 60 * 10) - 600)));
 						}
 						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilPaleogene.block)) {
-							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(11)) * ((20 * 60 * 10) - 600)));
-						}
-						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilNeogene.block)) {
 							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(12)) * ((20 * 60 * 10) - 600)));
 						}
-						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilPleistocene.block)) {
+						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilNeogene.block)) {
 							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(13)) * ((20 * 60 * 10) - 600)));
+						}
+						else if (this.getStackInSlot(1).getItem() == Item.getItemFromBlock(BlockFossilPleistocene.block)) {
+							return 600 + Math.round(((1 - timeResearcher.getResearchPercent(14)) * ((20 * 60 * 10) - 600)));
 						}
 					}
 				}

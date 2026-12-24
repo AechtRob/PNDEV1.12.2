@@ -1,6 +1,7 @@
 package net.lepidodendron.world.gen;
 
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
+import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.procedure.ProcedureWorldGenLeptophloeum;
 import net.lepidodendron.procedure.ProcedureWorldGenLeptophloeumYoung;
 import net.lepidodendron.procedure.ProcedureWorldGenWalchia;
@@ -94,7 +95,8 @@ public class WorldGenLeptophloeumTree extends WorldGenAbstractTree
 					$_dependencies.put("vines", true);
 					$_dependencies.put("vines2", true);
 					$_dependencies.put("SaplingSpawn", false);
-					if (position.getY() > (Functions.getAdjustedSeaLevel(worldIn, position)+15)) {
+					if (worldIn.provider.getDimension() != LepidodendronConfig.dimDevonian
+							&& position.getY() > (Functions.getAdjustedSeaLevel(worldIn, position)+15)) {
 						ProcedureWorldGenWalchia.executeProcedure($_dependencies);
 					}
 					else {

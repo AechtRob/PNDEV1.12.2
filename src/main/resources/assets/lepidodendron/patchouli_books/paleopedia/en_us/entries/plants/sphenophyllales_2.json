@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_sphenophyllales",
       "title": "Sturdy Sphenophyllales",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() [Devonian (?) -] Carboniferous - Permian [- Triassic]$(br2)$(l)Propagation:$() spores"
+      "text": "$(l)Temporal Range:$() [Devonian (?) -] Carboniferous - Permian - Triassic$(br2)$(l)Propagation:$() spores"
     },
     {
       "type": "multiblock",

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_sphenopteris_fern",
       "title": "Sphenopteris Fern",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous [- Permian] - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() spores"
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() spores"
     },
     {
       "type": "multiblock",

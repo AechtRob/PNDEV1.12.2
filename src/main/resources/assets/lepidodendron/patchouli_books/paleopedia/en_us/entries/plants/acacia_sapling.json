@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_acacia",
       "title": "Acacia",
       "type": "quest",
-      "text": "$(l)Growth:$() Grows from the matching vanilla sapling."
+      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Grows from the matching vanilla sapling."
     },
     {
       "type": "multiblock",

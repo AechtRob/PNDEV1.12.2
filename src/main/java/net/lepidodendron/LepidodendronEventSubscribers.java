@@ -1857,6 +1857,32 @@ public class LepidodendronEventSubscribers {
 			}
 		}
 
+		if (LepidodendronConfig.showTooltips) {
+			ItemStack plantStack = event.getItemStack();
+			if ((plantStack.getItem() == Item.getItemFromBlock(Blocks.TALLGRASS) && plantStack.getMetadata() == 2)
+					|| (plantStack.getItem() == Item.getItemFromBlock(Blocks.DOUBLE_PLANT) && plantStack.getMetadata() == 3)) {
+				event.getToolTip().add("Periods: Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
+			} else if ((plantStack.getItem() == Item.getItemFromBlock(Blocks.TALLGRASS) && plantStack.getMetadata() == 1)
+					|| (plantStack.getItem() == Item.getItemFromBlock(Blocks.DOUBLE_PLANT) && plantStack.getMetadata() == 2)) {
+				event.getToolTip().add("Periods: Neogene (Miocene) - Pleistocene - present");
+			} else if (plantStack.getItem() == Item.getItemFromBlock(Blocks.DOUBLE_PLANT)) {
+				switch (plantStack.getMetadata()) {
+					case 0: // sunflower
+						event.getToolTip().add("Periods: Neogene (Pliocene) - Pleistocene - present");
+						break;
+					case 1: // lilac
+						event.getToolTip().add("Periods: Neogene (Miocene) - Pleistocene - present");
+						break;
+					case 4: // rose
+						event.getToolTip().add("Periods: Paleogene (Eocene) - Neogene - Pleistocene - present");
+						break;
+					case 5: // peony
+						event.getToolTip().add("Periods: Paleogene (Oligocene) - Neogene - Pleistocene - present");
+						break;
+				}
+			}
+		}
+
 		if (event.getItemStack().getItem() == Item.getItemFromBlock(Blocks.SAPLING)) {
 			List<String> tt = event.getToolTip();
 			if (LepidodendronConfig.showTooltips) {
@@ -1894,7 +1920,7 @@ public class LepidodendronEventSubscribers {
 
 					case 5: //Dark Oak
 						tt.add("Type: Flowering tree");
-						tt.add("Periods: [Late Cretaceous (?) - ] Paleogene  - Neogene - Pleistocene - present");
+						tt.add("Periods: Paleogene - Neogene - Pleistocene - present");
 						tt.add("Propagation: acorns drop from leaves");
 						break;
 				}

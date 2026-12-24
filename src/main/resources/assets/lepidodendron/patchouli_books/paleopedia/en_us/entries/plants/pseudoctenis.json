@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_pseudoctenis",
       "title": "Pseudoctenis",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+      "text": "$(l)Temporal Range:$() Permian (?) - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
       "type": "multiblock",

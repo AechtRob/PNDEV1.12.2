@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_jungle",
       "title": "Jungle Tree",
       "type": "quest",
-      "text": "$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
+      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
     },
     {
       "type": "multiblock",

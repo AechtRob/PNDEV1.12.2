@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_coral",
       "title": "Stony Corals",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Jurassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa"
+      "text": "$(l)Temporal Range:$() Triassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa"
     },
     {
       "type": "multiblock",

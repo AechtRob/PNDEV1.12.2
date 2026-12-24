@@ -2,5 +2,30 @@
     "parent": "item/generated",
     "textures": {
         "layer0": "lepidodendron:items/entities/haimirichia_raw"
+    },
+  "display": {
+    "ground": {
+      "scale": [0.275, 0.275, 0.275]
+    },
+    "thirdperson_righthand": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, 1],
+      "scale": [0.3025, 0.3025, 0.3025]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1.13, 3.2, 1.13],
+      "scale": [0.374, 0.374, 0.374]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, 1],
+      "scale": [0.3025, 0.3025, 0.3025]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1.13, 3.2, 1.13],
+      "scale": [0.374, 0.374, 0.374]
     }
+  }
 }

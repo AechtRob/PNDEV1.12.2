@@ -119,8 +119,8 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                         && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide")
                         && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide_centre")
                         && !biomeId.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift");
-                if (biome.getRegistryName().toString().equalsIgnoreCase("lepidoendron:ediacaran_stromatolite_pavement")
-                        || biome.getRegistryName().toString().equalsIgnoreCase("lepidoendron:ediacaran_shallow_reef")
+                if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:ediacaran_stromatolite_pavement")
+                        || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:ediacaran_shallow_reef")
                         || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_ocean_shore_tethys_coral")
                         || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_ocean_shore_tethys_rudist")) {
                     Stromatolites = true;

@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_thalassiodracon",
 			"type": "text",
-			"text": "Thalassiodracon was around from the very end of the Triassic to Lower Jurassic and has only been found in England. It is known from a number of complete skeletons. It was thought to belong to the genus Plesiosaurus, but has since moved to its own after an examining the skull and could be ancestral to Pliosaurs."
+			"text": "Thalassiodracon was around from the very end of the Triassic to Lower Jurassic and has only been found in England. It is known from a number of complete skeletons. It was thought to belong to the genus Plesiosaurus, but has since moved to its own after an examining the skull and could be ancestral to Pliosaurs.$(br2)In the mod, Thalassiodracon spawns only in the Jurassic dimension."
 		},
 		{
 			"type": "lepidodendron:diet",

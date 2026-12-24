@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_dark_oak",
       "title": "Dark Oak",
       "type": "quest",
-      "text": "$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
+      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
     },
     {
       "type": "multiblock",

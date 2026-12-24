@@ -348,6 +348,18 @@ public class GUITimeResearcherFinderSelector extends GuiScreen
                 if (mobIn.equalsIgnoreCase("spruce_sapling")) {
                     return net.minecraft.util.text.translation.I18n.translateToLocal("tile.sapling.spruce.name");
                 }
+                if (mobIn.equalsIgnoreCase("rose")) {
+                    return net.minecraft.util.text.translation.I18n.translateToLocal("tile.doublePlant.rose.name");
+                }
+                if (mobIn.equalsIgnoreCase("peony")) {
+                    return net.minecraft.util.text.translation.I18n.translateToLocal("tile.doublePlant.paeonia.name");
+                }
+                if (mobIn.equalsIgnoreCase("lilac")) {
+                    return net.minecraft.util.text.translation.I18n.translateToLocal("tile.doublePlant.syringa.name");
+                }
+                if (mobIn.equalsIgnoreCase("sunflower")) {
+                    return net.minecraft.util.text.translation.I18n.translateToLocal("tile.doublePlant.sunflower.name");
+                }
                 if (mobIn.equalsIgnoreCase("small_grass") || mobIn.equalsIgnoreCase("large_grass")) {
                     return net.minecraft.util.text.translation.I18n.translateToLocal("tile.pf_" + mobIn + ".name");
                 }

@@ -44,7 +44,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_conulariid",
 			"type": "text",
-			"text": "Conulariids are a group of Palaeozoic and Triassic cnidarians that are commonly found all over the world. They possess a conical shell which would have surrounded their soft bodies. These organisms were also likely sessile feeders."
+			"text": "Conulariids are a group of Palaeozoic and Triassic cnidarians that are commonly found all over the world. They possess a conical shell which would have surrounded their soft bodies. These organisms were also likely sessile feeders.$(br2)In the mod, conulariids spawn only from the Cambrian onwards. You can find their possible relative $(l:statics/vendoconularia)Vendoconularia$(/l) in the Precambrian dimension."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_conulariid",

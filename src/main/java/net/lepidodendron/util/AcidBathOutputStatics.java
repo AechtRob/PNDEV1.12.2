@@ -631,6 +631,21 @@ public class AcidBathOutputStatics {
 
     public static String[] getTriassicCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockCoralTanStaghorn.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralBrain.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralBlueCrust.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralBlueStaghorn.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralCarnation.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralRedTree.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralSoftFan.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyBlooming.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyFractalBranching.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyLumpy.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyPipeStack.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyPuffy.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyRoughBranching.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonySparseBranching.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonyTubular.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockBryozoanReef.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockBrachiopodSpiriferid.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),

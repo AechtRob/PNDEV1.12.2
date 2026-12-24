@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_fern",
       "title": "Fern",
       "type": "quest",
-      "text": "$(l)Propagation:$() Collect with shears. Bone meal grows a fern into a large fern."
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Collect with shears. Bone meal grows a fern into a large fern."
     },
     {
       "type": "multiblock",

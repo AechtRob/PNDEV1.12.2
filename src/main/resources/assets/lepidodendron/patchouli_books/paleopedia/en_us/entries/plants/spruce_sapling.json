@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_spruce",
       "title": "Spruce",
       "type": "quest",
-      "text": "$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
     },
     {
       "type": "multiblock",

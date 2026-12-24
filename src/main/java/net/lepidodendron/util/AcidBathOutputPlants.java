@@ -517,6 +517,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getTriassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockGlossophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockStiffCycadSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAlgalReef.block).toString(),
@@ -885,7 +886,6 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockPodocarpSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPterophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPtilophyllumSapling.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockPtilozamites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockRedwoodSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSahnioxylonSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSciadopitysSapling.block).toString(),
@@ -1217,7 +1217,6 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockArtocarpusSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSoepadmoaSapling.block).toString(),
                 "minecraft:oak_sapling",
-                "minecraft:dark_oak_sapling",
                 "minecraft:spruce_sapling",
                 "minecraft:small_fern",
                 "minecraft:large_fern"

@@ -2092,7 +2092,7 @@ public class EntityLists {
 //                }
             } else if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_ocean_shore")
                 || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_beach")
-                || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_coastal_creek")) {
+                || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_creek_coastal")) {
                 if (LepidodendronConfig.doSpawnsPrehistoricFloraDefault) {
                     MobString = ArrayUtils.addAll(MobString, SpawnerConfigsJurassic.dimJurassicMobsOceanShallowPF);
                 }

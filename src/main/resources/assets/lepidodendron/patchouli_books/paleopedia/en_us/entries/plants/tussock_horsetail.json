@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_tussock_horsetail",
       "title": "Tussock Horsetail",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
     },
     {
       "type": "multiblock",
