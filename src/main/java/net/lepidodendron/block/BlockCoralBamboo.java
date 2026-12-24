@@ -134,7 +134,7 @@ public class BlockCoralBamboo extends ElementsLepidodendronMod.ModElement {
 			setSoundType(SoundType.STONE);
 			setHardness(0.2F);
 			setResistance(0.2F);
-			setLightLevel(3F); //Glows!
+			setLightLevel(1.0F); //Glows!
 			setLightOpacity(3);
 			//this.setTickRandomly(true);
 			setCreativeTab(TabLepidodendronStatic.tab);
@@ -409,7 +409,7 @@ public class BlockCoralBamboo extends ElementsLepidodendronMod.ModElement {
 		public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 			if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Coral");
-				tooltip.add("Periods: Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
+				tooltip.add("Periods: Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
 				super.addInformation(stack, player, tooltip, advanced);
 			}
 		}

@@ -147,6 +147,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getCambrianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBacterialLayer.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTawuia.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockGreenAlgaeMat.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockRedAlgaeMat.block).toString(),
@@ -163,6 +164,8 @@ public class AcidBathOutputPlants {
 
     public static String[] getOrdovicianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.ITEMS.getKey(ItemGreenFilamentousAlgaeItem.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBacterialLayer.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockDollyphyton.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockEdwardsiphyton.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockVolkhoviella.block).toString(),
@@ -190,6 +193,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getSilurianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.ITEMS.getKey(ItemGreenFilamentousAlgaeItem.block).toString(),
                 ForgeRegistries.ITEMS.getKey(ItemBaragwanathiaItem.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPrototaxites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockNematophyta.block).toString(),
@@ -221,6 +225,8 @@ public class AcidBathOutputPlants {
 
     public static String[] getDevonianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockSphenophyllales.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSphenophyllales1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAdoketophyton.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAneurophytonSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockArchaeopterisSapling.block).toString(),
@@ -301,6 +307,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getCarboniferousCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockArchaeopterisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAlethopterisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAlliopteris.block).toString(),
@@ -389,6 +396,12 @@ public class AcidBathOutputPlants {
 
     public static String[] getPermianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockCalamitesSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockDicranophyllum.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockOdontopterisSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSphenopterisSeed.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSphenopterisFern.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockPseudoctenis.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAlethopterisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAraucarioxylonSapling.block).toString(),
@@ -504,6 +517,11 @@ public class AcidBathOutputPlants {
 
     public static String[] getTriassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockStiffCycadSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockAlgalReef.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSphenophyllales2.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockQuadrocladus.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAethophyllum.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAlpiaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnomozamitesSapling.block).toString(),
@@ -546,7 +564,6 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockFurculaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockGiantHorsetail.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockGinkgoitesSapling.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockGinkgoSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockIschnophyton.block).toString(),
                 ForgeRegistries.ITEMS.getKey(ItemIsoetesItem.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLadiniaSapling.block).toString(),
@@ -562,7 +579,6 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockOtozamites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPachypterisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPetriellales.block).toString(),
-                ForgeRegistries.ITEMS.getKey(ItemPhyllothecaItem.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPleuromeiaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockRissikiaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPterophyllumSapling.block).toString(),
@@ -628,6 +644,7 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockTussockHorsetail.block).toString(),
                 ForgeRegistries.ITEMS.getKey(ItemMarginalHorsetailItem.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockMopHorsetail.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockDioonSapling.block).toString(),
                 "minecraft:small_fern",
                 "minecraft:large_fern"
 
@@ -638,6 +655,8 @@ public class AcidBathOutputPlants {
 
     public static String[] getJurassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockDicroidiumOSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnomozamitesSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockDichopterisSapling.block).toString(),
                 ForgeRegistries.ITEMS.getKey(ItemNeocalamitesItem.block).toString(),
@@ -784,6 +803,9 @@ public class AcidBathOutputPlants {
 
     public static String[] getCretaceousCleanedFossilsPlantsEarly() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockHemp.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockAraucaritesSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnomozamitesSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockRogersia.block).toString(),
@@ -863,6 +885,7 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockPodocarpSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPterophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPtilophyllumSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockPtilozamites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockRedwoodSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSahnioxylonSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSciadopitysSapling.block).toString(),
@@ -968,6 +991,11 @@ public class AcidBathOutputPlants {
 
     public static String[] getCretaceousCleanedFossilsPlantsLate() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockAraucaritesSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBeechSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockGrevillea.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockLiverwort.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAgathisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnomozamitesSapling.block).toString(),
@@ -1051,7 +1079,6 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockTaxodiumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTempskyaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTmesipteris.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockToditesSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTreefernBlackSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTreefernSilverSapling.block).toString(),
                 ForgeRegistries.ITEMS.getKey(ItemWaterHorsetailItem.block).toString(),
@@ -1114,11 +1141,8 @@ public class AcidBathOutputPlants {
                 ForgeRegistries.BLOCKS.getKey(BlockSeaGrass.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockMosacaulis.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockJerseyanthusSapling.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockPtilozamites.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockTicoaSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockPseudoctenis.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockWelwitschia.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockWelwitschiophyllum.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTreefernBurnishedSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockBirdsnestFern.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockTodea.block).toString(),
@@ -1203,6 +1227,14 @@ public class AcidBathOutputPlants {
 
     public static String[] getPaleogeneCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockAraucaritesSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBolbitis.block).toString(),
+                ForgeRegistries.ITEMS.getKey(ItemCobbaniaItem.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCypressTwiggySapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockLiverwort.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockPtilophyllumSapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockPterophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAgathisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAridHorsetail.block).toString(),
@@ -1399,6 +1431,11 @@ public class AcidBathOutputPlants {
 
     public static String[] getNeogeneCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBolbitis.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCypressTwiggySapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockLiverwort.block).toString(),
+                ForgeRegistries.ITEMS.getKey(ItemPrimevalGrassItem.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAgathisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCornusSapling.block).toString(),
@@ -1598,6 +1635,12 @@ public class AcidBathOutputPlants {
 
     public static String[] getPleistoceneCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBolbitis.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCypressTwiggySapling.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockLiverwort.block).toString(),
+                ForgeRegistries.ITEMS.getKey(ItemPrimevalGrassItem.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSycamoreSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAgathisSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCornusSapling.block).toString(),

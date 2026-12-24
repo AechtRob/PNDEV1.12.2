@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_reef_sponge",
 			"title": "Sponge Reef",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Permian - Present$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera"
+			"text": "$(l)Temporal Range:$() Devonian, Permian - Present$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera"
 		},
 		{
 			"type": "multiblock",
@@ -32,7 +32,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_sponge",
 			"type": "text",
-			"text": "Sponges, also known as Porifera, are possibly amongst the oldest known macroscopic animals still around today, with suggestions of their origins dating as far back as the Tonian period. Despite this, sponges didn't start forming proper reefs until the Permian period, although ever since then, they have become important reef-building organisms alongside corals, although have become much rarer since."
+			"text": "Sponges, also known as Porifera, are possibly amongst the oldest known macroscopic animals still around today, with suggestions of their origins dating as far back as the Tonian period. In the mod, sponge reefs occur in Devonian lagoons and reappear from the Permian onwards."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_sponge",

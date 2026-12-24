@@ -10,6 +10,7 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
+import net.minecraftforge.common.BiomeDictionary;
 import java.util.Random;
 
 public class FilamentousAlgaeGenerator extends WorldGenerator
@@ -31,7 +32,8 @@ public class FilamentousAlgaeGenerator extends WorldGenerator
     public boolean generate(World worldIn, Random rand, BlockPos position)
     {
 		int dimID = worldIn.provider.getDimension();
-    	boolean dimensionCriteria = false;
+		boolean inlandOnly = dimID == LepidodendronConfig.dimOrdovician || dimID == LepidodendronConfig.dimSilurian;
+		boolean dimensionCriteria = inlandOnly;
 		if (shouldGenerateInDimension(dimID, LepidodendronConfigPlants.dimModernSeaBlockLife))
 			dimensionCriteria = true;
 		if ((dimID == LepidodendronConfig.dimCarboniferous)
@@ -60,6 +62,10 @@ public class FilamentousAlgaeGenerator extends WorldGenerator
             int j = position.getX() + rand.nextInt(4) - rand.nextInt(4);
             int k = position.getY() + rand.nextInt(4) - rand.nextInt(4);
             int l = position.getZ() + rand.nextInt(4) - rand.nextInt(4);
+
+            if (inlandOnly && BiomeDictionary.hasType(worldIn.getBiome(new BlockPos(j, k, l)), BiomeDictionary.Type.OCEAN)) {
+                continue;
+            }
 
             if (k >= Functions.getAdjustedSeaLevel(worldIn, new BlockPos(j, k, l)) && canSurviveAt(worldIn, new BlockPos(j, k, l))
             	&& (worldIn.getBlockState(new BlockPos(j, k, l)).getMaterial().isReplaceable())

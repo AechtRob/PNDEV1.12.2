@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_hallipterus",
 			"title": "Hallipterus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Pterygotidae"
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Pterygotidae"
 		},
 		{
 			"type": "entity",

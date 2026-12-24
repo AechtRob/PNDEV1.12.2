@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_gordonopteris",
       "title": "Gordonopteris",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "multiblock",

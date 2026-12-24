@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_lepidocystis",
 			"title": "Lepidocystis",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian - Ordovician$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Eocrinoidea$(br)>Imbricata"
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Eocrinoidea$(br)>Imbricata"
 		},
 		{
 			"type": "multiblock",

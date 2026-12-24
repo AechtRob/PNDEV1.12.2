@@ -71,7 +71,7 @@ public class BlockCoralLantern extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public Item getItemDropped(IBlockState state, Random rand, int fortune)
 		{
-			return Item.getItemFromBlock(BlockCoralTanStaghorn.block);
+			return Item.getItemFromBlock(BlockCoralBamboo.block);
 		}
 
 		@Override

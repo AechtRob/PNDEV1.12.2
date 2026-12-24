@@ -10,6 +10,7 @@ import net.lepidodendron.creativetab.TabLepidodendronStatic;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.world.biome.ChunkGenSpawner;
+import net.lepidodendron.world.biome.devonian.BiomeDevonian;
 import net.lepidodendron.world.biome.silurian.BiomeSilurian;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockLiquid;
@@ -103,6 +104,7 @@ public class BlockCrinoidMarsupiocrinus extends ElementsLepidodendronMod.ModElem
 			dimensionCriteria = true;
 		}
 		if (dimID == LepidodendronConfig.dimSilurian
+				|| dimID == LepidodendronConfig.dimDevonian
 		) {
 			dimensionCriteria = true;
 		}
@@ -133,6 +135,16 @@ public class BlockCrinoidMarsupiocrinus extends ElementsLepidodendronMod.ModElem
 			if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:silurian_sea_garden")) {
 				biomeCriteria = true;
 				multiplier = 6;
+			}
+			else {
+				biomeCriteria = false;
+			}
+		}
+
+		if (biome instanceof BiomeDevonian) {
+			BiomeDevonian biomeDevonian = (BiomeDevonian) biome;
+			if (biomeDevonian.getRegistryName().toString().equalsIgnoreCase("lepidodendron:devonian_reef")) {
+				biomeCriteria = true;
 			}
 			else {
 				biomeCriteria = false;

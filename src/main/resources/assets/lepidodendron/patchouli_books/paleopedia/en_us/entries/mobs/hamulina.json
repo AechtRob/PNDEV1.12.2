@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_hamulina",
 			"title": "Hamulina",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cretaceous$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Ammonitida$(br)>Ancyloceratina$(br)>Hamulinidae"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Ammonitida$(br)>Ancyloceratina$(br)>Hamulinidae"
 		},
         	{
             "type": "entity",
@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_hamulina",
 			"type": "text",
-			"text": "Hamulina comes from the Cretaceous, with fossils being found across the globe. It is a small hamulinid, growing to 40 cm in length. They are known to be fast moving nektonic predators due to their streamlined shells."
+			"text": "Hamulina comes from the Early Cretaceous, with fossils being found across the globe. It is a small hamulinid, growing to 40 cm in length. They are known to be fast moving nektonic predators due to their streamlined shells."
 		},
 		{
 			"type": "lepidodendron:diet",

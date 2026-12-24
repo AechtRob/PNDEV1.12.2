@@ -79,11 +79,12 @@ public class BlockGreenFilamentousAlgae extends ElementsLepidodendronMod.ModElem
 
 		if ((dimID == LepidodendronConfig.dimPrecambrian)
 				|| (dimID == LepidodendronConfig.dimCambrian)
-				|| (dimID == LepidodendronConfig.dimOrdovician)
-				|| (dimID == LepidodendronConfig.dimSilurian)
 		)
 		{
 			biomeCriteria = false;
+		}
+		if (dimID == LepidodendronConfig.dimOrdovician || dimID == LepidodendronConfig.dimSilurian) {
+			biomeCriteria = !BiomeDictionary.hasType(biome, BiomeDictionary.Type.OCEAN);
 		}
 		if ((dimID == LepidodendronConfig.dimCarboniferous)
 			|| (dimID == LepidodendronConfig.dimDevonian)

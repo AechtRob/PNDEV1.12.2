@@ -190,8 +190,8 @@ public class AcidBathOutputJunk {
                 new ItemStack(Blocks.SAND, 1, 1),
                 new ItemStack(Blocks.STONE, 1, 0),
                 new ItemStack(Blocks.STONE, 1, 1),
-                new ItemStack(Blocks.STONE, 1, 2),
                 new ItemStack(Blocks.STONE, 1, 3),
+                new ItemStack(Blocks.STONE, 1, 5),
                 new ItemStack(BlockSandBlack.block, 1),
                 new ItemStack(BlockSandPangaean.block, 1),
                 //new ItemStack(BlockSandPaleoproterozoic.block, 1), //Removal of Ferric sand
@@ -236,8 +236,8 @@ public class AcidBathOutputJunk {
                 new ItemStack(Blocks.SAND, 1, 1),
                 new ItemStack(Blocks.STONE, 1, 0),
                 new ItemStack(Blocks.STONE, 1, 1),
-                new ItemStack(Blocks.STONE, 1, 2),
                 new ItemStack(Blocks.STONE, 1, 3),
+                new ItemStack(Blocks.STONE, 1, 5),
                 new ItemStack(BlockSandBlack.block, 1),
                 new ItemStack(BlockSandPangaean.block, 1),
                 //new ItemStack(BlockSandPaleoproterozoic.block, 1), //Removal of Ferric sand

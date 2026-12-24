@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_remigiomontanus",
 			"title": "Remigiomontanus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Synapsida$(br)>Edaphosauridae"
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Synapsida$(br)>Edaphosauridae"
 		},
 		{
 			"type": "entity",
@@ -23,7 +23,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_remigiomontanus",
 			"type": "text",
-			"text": "Remigiomontanus is a small edaphosaurid that existed from the Carboniferous to Permian periods. It is a European edaphosaur and the specimen discovered was moderately well preserved, though lacking a skull."
+			"text": "Remigiomontanus is a small edaphosaurid that lived during the Carboniferous. It is a European edaphosaur and the specimen discovered was moderately well preserved, though lacking a skull."
 		},
 		{
 			"type": "lepidodendron:diet",

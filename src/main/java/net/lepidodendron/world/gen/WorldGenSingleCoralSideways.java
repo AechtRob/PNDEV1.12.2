@@ -68,10 +68,11 @@ public class WorldGenSingleCoralSideways extends WorldGenerator
                     state = coralIn.getDefaultState();
                 }
                 else {
+                    // Glowing Bamboo Coral is reserved for special placements such as Early Cretaceous deep-ocean mounds.
                     switch (type) {
                         case 0:
                         default:
-                            state = BlockCoralBamboo.block.getDefaultState();
+                            state = BlockCoralTanStaghorn.block.getDefaultState();
                             break;
 
                         case 1:

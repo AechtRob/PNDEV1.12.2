@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_thamnobeatricea",
 			"title": "Thamnobeatricea",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>Demospongiae$(br)>Stromatoporoidea"
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>Demospongiae$(br)>Stromatoporoidea"
 		},
 		{
 			"type": "multiblock",
@@ -33,7 +33,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_thamnobeatricea",
 			"type": "text",
-			"text": "Thamnobeatricea is a genus of stromatoporoid sponges that may have formed sponge forests in the Ordovician and Silurian periods. They were large branching sponges."
+			"text": "Thamnobeatricea is a genus of stromatoporoid sponges that may have formed sponge forests in the Ordovician. They were large branching sponges."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_thamnobeatricea",

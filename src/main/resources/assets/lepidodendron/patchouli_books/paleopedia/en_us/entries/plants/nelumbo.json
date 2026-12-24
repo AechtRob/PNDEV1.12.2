@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_nelumbo",
       "title": "Nelumbo waterlily",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
     },
     {
       "type": "multiblock",

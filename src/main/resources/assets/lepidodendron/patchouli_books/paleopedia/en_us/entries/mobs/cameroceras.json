@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cameroceras",
 			"title": "Cameroceras",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Endocerida$(br)>Endoceratidae"
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Endocerida$(br)>Endoceratidae"
 		},
 		{
 			"type": "entity",
@@ -21,7 +21,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_cameroceras",
 			"type": "text",
-			"text": "Cameroceras (chambered horn) is a giant orthocone which lived during the Ordovician to Silurian periods. Cameroceras, originally erected in the 1840s for C. trentonense, has become a wastebasket taxon which has also been used to hold many different types of large to very large, straight-shelled endocerid nautiloids."
+			"text": "Cameroceras (chambered horn) is a giant orthocone which lived during the Ordovician. Cameroceras, originally erected in the 1840s for C. trentonense, has become a wastebasket taxon which has also been used to hold many different types of large to very large, straight-shelled endocerid nautiloids."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_cameroceras",

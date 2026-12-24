@@ -1,6 +1,9 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.LepidodendronConfig;
+import net.minecraft.client.util.ITooltipFlag;
+import java.util.List;
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfigPlants;
 import net.lepidodendron.LepidodendronSorter;
@@ -171,6 +174,16 @@ public class BlockSpongeReef extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public CustomTrigger getModTrigger() {
 			return ModTriggers.CLICK_REEF_SPONGE;
+		}
+
+		@SideOnly(Side.CLIENT)
+		@Override
+		public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
+			if (LepidodendronConfig.showTooltips) {
+				tooltip.add("Type: Reef organism");
+				tooltip.add("Periods: Devonian, Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
+			}
+			super.addInformation(stack, player, tooltip, advanced);
 		}
 
 		@Override

@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_maclurina",
 			"title": "Maclurina",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Mollusca$(br)>Gastropoda$(br)>Macluritoidea"
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Gastropoda$(br)>Macluritoidea"
 		},
 		{
 			"type": "entity",
@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_maclurina",
 			"type": "text",
-			"text": "Macluria is a relatively large Ordovician to Devonian gastropod. The base of its shell is generally flat and the upper side is concave. Maclurina likely would have behaved like modern sea snails in life."
+			"text": "Maclurina is a relatively large Ordovician gastropod. The base of its shell is generally flat and the upper side is concave. Maclurina likely would have behaved like modern sea snails in life."
 		},
 		{
 			"type": "lepidodendron:diet",

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_reef_algal",
       "title": "Algal Reef",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Marine$(br2)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+      "text": "$(l)Temporal Range:$() Ordovician, Triassic$(br2)$(l)Habitat:$() Marine$(br2)$(l)Method of Obtaining:$() Silktouch Pickaxe"
     },
     {
       "type": "multiblock",

@@ -30,7 +30,6 @@ public class WorldGenSingleCoral extends WorldGenerator
 
     public boolean generate(World worldIn, Random rand, BlockPos position, int minWaterDepth, int maxWaterDepth, int minY, int maxY, @Nullable Block coralIn)
     {
-        //NB does not include TanStaghorn as this glows and so is a special type
 
         if (maxY == 0) {
             maxY = Functions.getAdjustedSeaLevel(worldIn, position);
@@ -63,17 +62,18 @@ public class WorldGenSingleCoral extends WorldGenerator
                 continue;
             }
 
-            if (canAttachToSide(BlockCoralBamboo.block, worldIn, blockpos, EnumFacing.UP)) {
+            if (canAttachToSide(BlockCoralTanStaghorn.block, worldIn, blockpos, EnumFacing.UP)) {
                 int type = rand.nextInt(15);
-                IBlockState state = BlockCoralBamboo.block.getDefaultState();
+                IBlockState state = BlockCoralTanStaghorn.block.getDefaultState();
                 if (coralIn != null) {
                     state = coralIn.getDefaultState();
                 }
                 else {
+                    // Glowing Bamboo Coral is reserved for special placements such as Early Cretaceous deep-ocean mounds.
                     switch (type) {
                         case 0:
                         default:
-                            state = BlockCoralBamboo.block.getDefaultState();
+                            state = BlockCoralTanStaghorn.block.getDefaultState();
                             break;
 
                         case 1:

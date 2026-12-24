@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_campylocephalus",
 			"title": "Campylocephalus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Carboniferous - Permian [although see below]$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
 		},
 		{
 			"type": "entity",
@@ -23,7 +23,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_campylocephalus",
 			"type": "text",
-			"text": "Campylocephalus hails from the upper Carboniferous into the middle Permian, with fossils found in the Ostrava Formation, Czech Republic, and somewhere in Russia. It was a large hibbertopterid, growing up to 40 cm in length. Sporting the classic large, domal carapace that hibbertopterids are known for, Campylocephalus was also amongst the last known surviving eurypterids, lasting until just before the Permian–Triassic extinction event."
+			"text": "The species represented here, Campylocephalus oculatus, lived during the Permian. It was a large hibbertopterid, growing up to 40 cm in length. Sporting the classic large, domal carapace that hibbertopterids are known for, Campylocephalus was also amongst the last known surviving eurypterids, lasting until just before the Permian–Triassic extinction event."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_campylocephalus",

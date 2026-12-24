@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
 			"title": "Pseudocrinites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
+			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
 		},
 		{
 			"type": "multiblock",
@@ -29,7 +29,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
 			"type": "text",
-			"text": "Pseudocrinites is a cystoid from the Silurian to Devonian periods which may have lived attached to the sides of reefs and rocks bent upwards. It had a large bulb with many small tentacles lining the sides of the bulb."
+			"text": "Pseudocrinites is a cystoid from the Silurian which may have lived attached to the sides of reefs and rocks bent upwards. It had a large bulb with many small tentacles lining the sides of the bulb."
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",

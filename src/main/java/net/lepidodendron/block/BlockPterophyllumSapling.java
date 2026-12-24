@@ -213,7 +213,7 @@ public class BlockPterophyllumSapling extends ElementsLepidodendronMod.ModElemen
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Bennettitales shrub");
-				tooltip.add("Periods: Permian (?) - Triassic - Jurassic - Early Cretaceous - Late Cretaceous");
+				tooltip.add("Periods: Permian (?) - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene (Oligocene)");
 				tooltip.add("Propagation: Seeds");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

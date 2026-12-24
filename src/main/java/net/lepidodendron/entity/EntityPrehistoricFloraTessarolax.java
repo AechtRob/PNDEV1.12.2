@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraTessarolax extends EntityPrehistoricFloraSlit
 		return true;
 	}
 
-	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous";}
+	public static String getPeriod() {return "Early Cretaceous - Late Cretaceous - Paleogene (Paleocene)";}
 
 	//public static String getHabitat() {return "Aquatic";}
 

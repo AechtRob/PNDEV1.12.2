@@ -356,6 +356,7 @@ public class AcidBathOutputStatics {
                 ForgeRegistries.BLOCKS.getKey(BlockCrinoidCallicrinus.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCrinoidCaryocrinites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockDictyonema.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockOrthograptus.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockFenestella1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockFenestella2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockFenestella3.block).toString(),
@@ -401,6 +402,9 @@ public class AcidBathOutputStatics {
 
     public static String[] getDevonianCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockCrinoidPisocrinus.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCrinoidMarsupiocrinus.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockSpongeReef.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -627,6 +631,8 @@ public class AcidBathOutputStatics {
 
     public static String[] getTriassicCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBryozoanReef.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBrachiopodSpiriferid.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -680,6 +686,7 @@ public class AcidBathOutputStatics {
 
     public static String[] getJurassicCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBrachiopodSpiriferid.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -715,7 +722,6 @@ public class AcidBathOutputStatics {
                 ForgeRegistries.BLOCKS.getKey(BlockCoralBrain.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralBlueStaghorn.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralRedTree.block).toString(),
-                ForgeRegistries.BLOCKS.getKey(BlockCoralBamboo.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralBlueCrust.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralCarnation.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralSoftFan.block).toString(),
@@ -725,6 +731,7 @@ public class AcidBathOutputStatics {
                 ForgeRegistries.BLOCKS.getKey(BlockCoralStonyPipeStack.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralStonyPuffy.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCoralStonyRoughBranching.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockCoralStonySparseBranching.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCrinoidSeirocrinus.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCrinoidBalanocrinus.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockCrinoidPentacrinites.block).toString(),
@@ -831,6 +838,9 @@ public class AcidBathOutputStatics {
 
     public static String[] getCretaceousCleanedFossilsStaticsLate() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBivalveActinoceramus.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBivalveChama.block).toString(),
+                ForgeRegistries.BLOCKS.getKey(BlockBivalvePolyconites.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -901,6 +911,7 @@ public class AcidBathOutputStatics {
 
     public static String[] getPaleogeneCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBivalveChama.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -961,6 +972,7 @@ public class AcidBathOutputStatics {
 
     public static String[] getNeogeneCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBivalveChama.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
@@ -1020,6 +1032,7 @@ public class AcidBathOutputStatics {
 
     public static String[] getPleistoceneCleanedFossilsStatics() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBivalveChama.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone2.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnemone3.block).toString(),
