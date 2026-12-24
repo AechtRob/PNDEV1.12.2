@@ -11,7 +11,7 @@ import net.minecraft.util.text.TextFormatting;
 
 public class RenderMoutoniceras extends RenderLivingBaseWithBook<EntityPrehistoricFloraMoutoniceras> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/moutoniceras.png");
-    private static final ResourceLocation TEXTURE_2 = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/moutoniceras_poly.png");
+    private static final ResourceLocation TEXTURE_2 = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/moutoniceras_saxophone.png");
 
     public static float getScaler() {
         return 0.435F;

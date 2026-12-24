@@ -1,7 +1,8 @@
 {
   "variants": {
     "normal": [
-      {"model": "lepidodendron:jerseyanthus_flower"}
+      {"model": "lepidodendron:jerseyanthus_flower_1"},
+      {"model": "lepidodendron:jerseyanthus_flower_2"}
     ],
     "facing=north": [
       {"model": "lepidodendron:jerseyanthus_flower_1", "x": 90},

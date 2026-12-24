@@ -3,7 +3,7 @@
 	"textures": {
 		"1": "lepidodendron:blocks/glass_sponge_1",
 		"particle": "lepidodendron:blocks/glass_sponge_main",
-		"shade": false, "texture":  "lepidodendron:blocks/glass_sponge_main"
+		"texture":  "lepidodendron:blocks/glass_sponge_main"
 	},
 	"elements": [
 		{

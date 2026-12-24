@@ -1,5 +1,5 @@
 {
-  "parent": "lepidodendron:block/tempskya_leaves",
+  "parent": "lepidodendron:block/tempskya_leaf_1",
   "display": {
     "thirdperson": {
       "rotation": [

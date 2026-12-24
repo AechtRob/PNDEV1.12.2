@@ -1,7 +1,10 @@
 {
   "variants": {
     "normal": [
-      {"model": "lepidodendron:retiophyllia"}
+      {"model": "lepidodendron:retiophyllia_1"},
+      {"model": "lepidodendron:retiophyllia_2"},
+      {"model": "lepidodendron:retiophyllia_3"},
+      {"model": "lepidodendron:retiophyllia_4"}
     ],
     "facing=north": [
       {"model": "lepidodendron:retiophyllia_1"},

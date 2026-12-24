@@ -1,7 +1,7 @@
 {
   "variants": {
     "normal": {
-      "model": "lepidodendron:sanfordiacaulis_shoot"
+      "model": "lepidodendron:sanfordiacaulis_shoot_side", "y": -90
     },
     "facing=north": {
       "model": "lepidodendron:sanfordiacaulis_shoot_side", "y": -90
