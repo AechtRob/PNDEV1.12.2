@@ -343,7 +343,7 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.MEAT);
+		return ArrayUtils.addAll(DietString.FRUIT);
 	}
 
 	protected void initEntityAI() {

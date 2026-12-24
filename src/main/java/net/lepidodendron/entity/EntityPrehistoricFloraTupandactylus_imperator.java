@@ -416,7 +416,7 @@ public class EntityPrehistoricFloraTupandactylus_imperator extends EntityPrehist
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return ArrayUtils.addAll(DietString.MEAT);
+		return ArrayUtils.addAll(DietString.FRUIT);
 	}
 
 	protected void initEntityAI() {

@@ -90,6 +90,7 @@ public class VariantPage implements ICustomComponent {
             if (pose == null) {
                 pose = new ModelBasePalaeopedia.VariantPose();
             }
+            GlStateManager.color(1F, 1F, 1F, 1F);
             pose.draw(specimen, () -> manager.renderEntity(specimen, 0, 0, 0, 0F, 1F, false));
         } finally {
             manager.playerViewY = oldView;
