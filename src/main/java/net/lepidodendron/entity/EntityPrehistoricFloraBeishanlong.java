@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -68,7 +70,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 
 	}
@@ -98,91 +100,19 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 		return 1000;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up(2)))) {
-			return false;
-		}
-
-		if (world.getBlockState(pos.offset(facing).offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up(2)))) {
-			return false;
-		}
-
-		if (world.getBlockState(pos.offset(facing).offset(facing).offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).offset(facing).up(2)))) {
-			return false;
-		}
-		return true;
+	@Override
+	protected float adultDrinkReach() {
+		return 2.27F;
 	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
+	protected int drinkClearance() {
+		return 3;
+	}
 
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						(this.world.getBlockState(entityPos.north(3).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south(3).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east(3).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west(3).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(3).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(3).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(entityPos.east(3).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(entityPos.west(3).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(entityPos.offset(facing).offset(facing).offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
+	@Override
+	public boolean isDrinking() {
+		return isPFAdult() && aimAtWater();
 	}
 
 	@Override
@@ -206,7 +136,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 45;
 	}
 
 	@Override
@@ -283,12 +213,12 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 			int num = this.rand.nextInt(10);
 
 			if(num < 5) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else  {
 				if (this.world.getBlockState(this.getPosition().down()).getMaterial() == Material.GROUND || this.world.getBlockState(this.getPosition().down()).getMaterial() == Material.SAND || this.world.getBlockState(this.getPosition().down()).getMaterial() == Material.GRASS) {
-					this.setAnimation(SAND_ANIMATION);
+					IdleAnimation.start(this, SAND_ANIMATION, mob -> mob.standCooldown = 3000);
 				} else {
-					this.setAnimation(STAND_ANIMATION);
+					IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 				}
 			}
 

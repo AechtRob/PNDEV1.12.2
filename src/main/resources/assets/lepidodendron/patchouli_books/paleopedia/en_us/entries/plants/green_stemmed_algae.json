@@ -1,0 +1,46 @@
+{
+  "name": "Algae, Green Stemmed",
+  "read_by_default": true,
+  "icon": "lepidodendron:green_stemmed_algae",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_green",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_green",
+      "title": "Green Stemmed Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous onwards$(br2)$(l)Habitat:$() Various, always with water: some under water, some next to water, some on water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Green Stemmed Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:green_stemmed_algae"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "advancement": "lepidodendron:pf_adv_book_algae_green",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/green_stemmed_algae"
+    }
+  ]
+}

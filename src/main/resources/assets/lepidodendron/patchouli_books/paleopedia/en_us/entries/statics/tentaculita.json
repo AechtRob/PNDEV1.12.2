@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br)>Tentaculita"
 		},
 		{
-			"type": "multiblock",
-			"name": "Tentaculita",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tentaculita",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 2
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_tentaculita",
@@ -35,6 +86,10 @@
 			"advancement": "lepidodendron:pf_adv_book_tentaculita",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/tentaculita"
 		}
 	]
 }

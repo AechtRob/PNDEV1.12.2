@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Twiggy Cypress",
       "enable_visualize": false,
       "multiblock": {
@@ -322,12 +322,19 @@
           "C": "lepidodendron:cypress_log[facing=up]",
           "D": "lepidodendron:cypress_log[facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:cypress_twiggy_leaves": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_cypress_twiggy",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cypress_twiggy"
     }
   ]
 }

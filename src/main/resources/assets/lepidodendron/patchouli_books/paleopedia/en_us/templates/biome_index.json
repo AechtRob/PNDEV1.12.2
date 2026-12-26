@@ -1,0 +1,443 @@
+{
+  "processor": "net.lepidodendron.util.patchouli.BiomeIndexPage",
+  "components": [
+    {
+      "type": "header",
+      "text": "#heading",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet0",
+      "x": 0,
+      "y": 18
+    },
+    {
+      "type": "text",
+      "text": "#row0",
+      "x": 7,
+      "y": 18
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t0",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 18
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c0",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 18
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet1",
+      "x": 0,
+      "y": 28
+    },
+    {
+      "type": "text",
+      "text": "#row1",
+      "x": 7,
+      "y": 28
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t1",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 28
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c1",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 28
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet2",
+      "x": 0,
+      "y": 38
+    },
+    {
+      "type": "text",
+      "text": "#row2",
+      "x": 7,
+      "y": 38
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t2",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 38
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c2",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 38
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet3",
+      "x": 0,
+      "y": 48
+    },
+    {
+      "type": "text",
+      "text": "#row3",
+      "x": 7,
+      "y": 48
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t3",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 48
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c3",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 48
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet4",
+      "x": 0,
+      "y": 58
+    },
+    {
+      "type": "text",
+      "text": "#row4",
+      "x": 7,
+      "y": 58
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t4",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 58
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c4",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 58
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet5",
+      "x": 0,
+      "y": 68
+    },
+    {
+      "type": "text",
+      "text": "#row5",
+      "x": 7,
+      "y": 68
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t5",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 68
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c5",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 68
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet6",
+      "x": 0,
+      "y": 78
+    },
+    {
+      "type": "text",
+      "text": "#row6",
+      "x": 7,
+      "y": 78
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t6",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 78
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c6",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 78
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet7",
+      "x": 0,
+      "y": 88
+    },
+    {
+      "type": "text",
+      "text": "#row7",
+      "x": 7,
+      "y": 88
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t7",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 88
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c7",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 88
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet8",
+      "x": 0,
+      "y": 98
+    },
+    {
+      "type": "text",
+      "text": "#row8",
+      "x": 7,
+      "y": 98
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t8",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 98
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c8",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 98
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet9",
+      "x": 0,
+      "y": 108
+    },
+    {
+      "type": "text",
+      "text": "#row9",
+      "x": 7,
+      "y": 108
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t9",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 108
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c9",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 108
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet10",
+      "x": 0,
+      "y": 118
+    },
+    {
+      "type": "text",
+      "text": "#row10",
+      "x": 7,
+      "y": 118
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t10",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 118
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c10",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 118
+    },
+    {
+      "type": "text",
+      "text": "#rowBullet11",
+      "x": 0,
+      "y": 128
+    },
+    {
+      "type": "text",
+      "text": "#row11",
+      "x": 7,
+      "y": 128
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/tick.png",
+      "group": "t11",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 128
+    },
+    {
+      "type": "image",
+      "image": "lepidodendron:textures/blocks/cross.png",
+      "group": "c11",
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 0.5,
+      "x": 110,
+      "y": 128
+    }
+  ]
+}

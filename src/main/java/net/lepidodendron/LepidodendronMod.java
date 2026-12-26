@@ -3653,8 +3653,6 @@ public class LepidodendronMod {
 	static final int ENTITY_AFROVENATOR = 1495;
     public static final ResourceLocation AFROVENATOR_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/afrovenator"));
     public static final ResourceLocation AFROVENATOR_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/afrovenator_young"));
-	static final int ENTITY_EOSINOPTERYX = 1496;
-    public static final ResourceLocation EOSINOPTERYX_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/eosinopteryx"));
 	static final int ENTITY_MANIDENS = 1497;
     public static final ResourceLocation MANIDENS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/manidens"));
 	static final int ENTITY_MYXINEIDUS = 1498;

@@ -12,12 +12,16 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ankyropteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["   ", "   ", "   "],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
           [
             "   ",
             " AB",
@@ -61,12 +65,19 @@
           "H": "lepidodendron:ankyropteris_stem_sw[facing=north,joined=true]",
           "I": "lepidodendron:ankyropteris_stem_sw[facing=west,joined=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ankyropteris_stem": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_ankyropteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ankyropteris"
     }
   ]
 }

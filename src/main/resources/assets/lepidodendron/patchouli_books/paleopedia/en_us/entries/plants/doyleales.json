@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants with cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Doyleales",
       "enable_visualize": false,
       "multiblock": {
@@ -160,6 +160,9 @@
           "C": "lepidodendron:doyleales_log[facing=up]",
           "D": "lepidodendron:doyleales_log[facing=north]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:doyleales_leaves": 0
       }
     },
     {
@@ -176,6 +179,10 @@
       "advancement": "lepidodendron:pf_adv_book_doyleales",
       "type": "text",
       "text": "For our mod we have preferred this latter suggestion and have reconstructed our plant as a small tree, with obvious similarities to pines. We have declined to give this a genus name, and this is a very generalised and speculative example of the Order only."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/doyleales"
     }
   ]
 }

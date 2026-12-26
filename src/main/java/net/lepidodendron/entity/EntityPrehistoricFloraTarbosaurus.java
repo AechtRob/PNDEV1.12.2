@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -49,7 +51,6 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 	public Animation STAND_ANIMATION;
 	private int standCooldown = 1500 + getRNG().nextInt(1501);
 	public int ambientSoundTime;
-	public Animation NOISE_ANIMATION;
 
 	public EntityPrehistoricFloraTarbosaurus(World world) {
 		super(world);
@@ -59,7 +60,6 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 		maxHeight = 3.5F;
 		maxHealthAgeable = 100.0D;
 		STAND_ANIMATION = Animation.create(280);
-		NOISE_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -94,7 +94,7 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -300,7 +300,7 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 			if (soundevent != null)
 			{
 				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
+					IdleAnimation.start(this, NOISE_ANIMATION);
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
 				}
@@ -310,7 +310,7 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.

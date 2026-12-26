@@ -1,0 +1,32 @@
+{
+  "name": "Carboniferous Biomes",
+  "category": "lepidodendron:carboniferous/carboniferous_biome",
+  "icon": "paleopedia:textures/category_icon/icon_carboniferous.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Carboniferous",
+      "biomeIndex": {
+        "carboniferous_biomes/carboniferous_bay": "pf_adv_biomes_carboniferous_biome_carboniferous_bay",
+        "carboniferous_biomes/carboniferous_beach": "pf_adv_biomes_carboniferous_biome_carboniferous_beach",
+        "carboniferous_biomes/carboniferous_cold_savanna": "pf_adv_biomes_carboniferous_biome_carboniferous_cold_savanna",
+        "carboniferous_biomes/carboniferous_cold_woodland": "pf_adv_biomes_carboniferous_biome_carboniferous_cold_woodland",
+        "carboniferous_biomes/carboniferous_estuary": "pf_adv_biomes_carboniferous_estuary_mixed",
+        "carboniferous_biomes/carboniferous_fen": "pf_adv_biomes_carboniferous_biome_carboniferous_fen",
+        "carboniferous_biomes/carboniferous_hills": "pf_adv_biomes_carboniferous_hills_mixed",
+        "carboniferous_biomes/carboniferous_hills_high": "pf_adv_biomes_carboniferous_biome_carboniferous_hills_high",
+        "carboniferous_biomes/carboniferous_marsh": "pf_adv_biomes_carboniferous_biome_carboniferous_marsh",
+        "carboniferous_biomes/carboniferous_ocean": "pf_adv_biomes_carboniferous_ocean_mixed",
+        "carboniferous_biomes/carboniferous_ocean_cliff": "pf_adv_biomes_carboniferous_ocean_mixed",
+        "carboniferous_biomes/carboniferous_ocean_shore": "pf_adv_biomes_carboniferous_biome_carboniferous_ocean_shore",
+        "carboniferous_biomes/carboniferous_polar_desert": "pf_adv_biomes_carboniferous_polar_desert_mixed",
+        "carboniferous_biomes/carboniferous_polar_desert_spikes": "pf_adv_biomes_carboniferous_biome_carboniferous_polar_desert_spikes",
+        "carboniferous_biomes/carboniferous_polar_lakes": "pf_adv_biomes_carboniferous_biome_carboniferous_polar_lakes",
+        "carboniferous_biomes/carboniferous_swamp": "pf_adv_biomes_carboniferous_swamp_mixed",
+        "carboniferous_biomes/carboniferous_swamp_burnt": "pf_adv_biomes_carboniferous_biome_carboniferous_swamp_burnt",
+        "carboniferous_biomes/carboniferous_volcanic_tarns_crater_water": "pf_adv_biomes_carboniferous_volcanic_tarns_crater_mixed"
+      }
+    }
+  ]
+}

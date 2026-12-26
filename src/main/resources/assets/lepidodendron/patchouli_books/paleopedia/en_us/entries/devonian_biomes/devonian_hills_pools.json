@@ -1,106 +1,17 @@
 {
-	"name": "Forest Puddles",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_devonian.png",
-	"category": "lepidodendron:devonian/devonian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Devonian Forest Puddles$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:devonian_hills_pools",
-			"imageid0": "lepidodendron:devonian_hills_pools",
-			"imageid1": "lepidodendron:devonian_hills_pools",
-			"imageid2": "lepidodendron:devonian_hills_pools",
-			"imageid3": "lepidodendron:devonian_hills_pools",
-			"imageid4": "lepidodendron:devonian_hills_pools",
-			"imageid5": "lepidodendron:devonian_hills_pools",
-			"imageid6": "lepidodendron:devonian_hills_pools",
-			"imageid7": "lepidodendron:devonian_hills_pools",
-			"imageid8": "lepidodendron:devonian_hills_pools",
-			"imageid9": "lepidodendron:devonian_hills_pools",
-			"imageid10": "lepidodendron:devonian_hills_pools",
-			"imageid11": "lepidodendron:devonian_hills_pools",
-			"imageid12": "lepidodendron:devonian_hills_pools",
-			"imageid13": "lepidodendron:devonian_hills_pools"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:devonian_hills_pools",
-			"imageid0": "lepidodendron:devonian_hills_pools",
-			"imageid1": "lepidodendron:devonian_hills_pools",
-			"imageid2": "lepidodendron:devonian_hills_pools",
-			"imageid3": "lepidodendron:devonian_hills_pools",
-			"imageid4": "lepidodendron:devonian_hills_pools",
-			"imageid5": "lepidodendron:devonian_hills_pools",
-			"imageid6": "lepidodendron:devonian_hills_pools",
-			"imageid7": "lepidodendron:devonian_hills_pools",
-			"imageid8": "lepidodendron:devonian_hills_pools",
-			"imageid9": "lepidodendron:devonian_hills_pools",
-			"imageid10": "lepidodendron:devonian_hills_pools",
-			"imageid11": "lepidodendron:devonian_hills_pools",
-			"imageid12": "lepidodendron:devonian_hills_pools",
-			"imageid13": "lepidodendron:devonian_hills_pools",
-			"imageid14": "lepidodendron:devonian_hills_pools"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:devonian_hills_pools",
-			"imageid0": "lepidodendron:devonian_hills_pools",
-			"imageid1": "lepidodendron:devonian_hills_pools",
-			"imageid2": "lepidodendron:devonian_hills_pools",
-			"imageid3": "lepidodendron:devonian_hills_pools",
-			"imageid4": "lepidodendron:devonian_hills_pools",
-			"imageid5": "lepidodendron:devonian_hills_pools",
-			"imageid6": "lepidodendron:devonian_hills_pools",
-			"imageid7": "lepidodendron:devonian_hills_pools",
-			"imageid8": "lepidodendron:devonian_hills_pools",
-			"imageid9": "lepidodendron:devonian_hills_pools",
-			"imageid10": "lepidodendron:devonian_hills_pools",
-			"imageid11": "lepidodendron:devonian_hills_pools",
-			"imageid12": "lepidodendron:devonian_hills_pools",
-			"imageid13": "lepidodendron:devonian_hills_pools",
-			"imageid14": "lepidodendron:devonian_hills_pools"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:devonian_hills_pools",
-			"imageid0": "lepidodendron:devonian_hills_pools",
-			"imageid1": "lepidodendron:devonian_hills_pools",
-			"imageid2": "lepidodendron:devonian_hills_pools",
-			"imageid3": "lepidodendron:devonian_hills_pools",
-			"imageid4": "lepidodendron:devonian_hills_pools",
-			"imageid5": "lepidodendron:devonian_hills_pools",
-			"imageid6": "lepidodendron:devonian_hills_pools",
-			"imageid7": "lepidodendron:devonian_hills_pools",
-			"imageid8": "lepidodendron:devonian_hills_pools",
-			"imageid9": "lepidodendron:devonian_hills_pools",
-			"imageid10": "lepidodendron:devonian_hills_pools",
-			"imageid11": "lepidodendron:devonian_hills_pools",
-			"imageid12": "lepidodendron:devonian_hills_pools",
-			"imageid13": "lepidodendron:devonian_hills_pools",
-			"imageid14": "lepidodendron:devonian_hills_pools"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:devonian_hills_pools",
-			"imageid0": "lepidodendron:devonian_hills_pools",
-			"imageid1": "lepidodendron:devonian_hills_pools",
-			"imageid2": "lepidodendron:devonian_hills_pools",
-			"imageid3": "lepidodendron:devonian_hills_pools",
-			"imageid4": "lepidodendron:devonian_hills_pools",
-			"imageid5": "lepidodendron:devonian_hills_pools",
-			"imageid6": "lepidodendron:devonian_hills_pools",
-			"imageid7": "lepidodendron:devonian_hills_pools",
-			"imageid8": "lepidodendron:devonian_hills_pools",
-			"imageid9": "lepidodendron:devonian_hills_pools",
-			"imageid10": "lepidodendron:devonian_hills_pools",
-			"imageid11": "lepidodendron:devonian_hills_pools",
-			"imageid12": "lepidodendron:devonian_hills_pools",
-			"imageid13": "lepidodendron:devonian_hills_pools",
-			"imageid14": "lepidodendron:devonian_hills_pools"
-		}
-	]
+  "name": "Forest Puddles",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Devonian Forest Puddles$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "devonian_biomes/devonian_hills_pools",
+      "registry": "lepidodendron:devonian_hills_pools"
+    }
+  ]
 }

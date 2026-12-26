@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -50,7 +52,6 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 	public Animation STAND_ANIMATION;
 	public Animation PREEN_ANIMATION;
 	private int standCooldown = 1000 + getRNG().nextInt(1001);
-	public Animation NOISE_ANIMATION;
 	public int ambientSoundTime;
 	public EntityPrehistoricFloraUtahraptor(World world) {
 		super(world);
@@ -60,7 +61,6 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 		maxHeight = 2.0F;
 		maxHealthAgeable = 45.0D;
 		STAND_ANIMATION = Animation.create(100);//alert
-		NOISE_ANIMATION = Animation.create(80);
 		PREEN_ANIMATION = Animation.create(100);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
@@ -96,7 +96,7 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -308,9 +308,9 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 				//Random sound animations
 				if (this.getAnimation() == NO_ANIMATION) {
 					if (next > 7) {
-						this.setAnimation(NOISE_ANIMATION);
+						IdleAnimation.start(this, NOISE_ANIMATION);
 					} else {
-						this.setAnimation(ROAR_ANIMATION);
+						IdleAnimation.start(this, ROAR_ANIMATION);
 					}
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
@@ -323,9 +323,9 @@ public class EntityPrehistoricFloraUtahraptor extends EntityPrehistoricFloraLand
 			int num = rand.nextInt(10);
 			System.out.println(num);
 			if (num >=0 && num < 5) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else {
-				this.setAnimation(PREEN_ANIMATION);
+				IdleAnimation.start(this, PREEN_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			this.standCooldown = 2000;
 		}

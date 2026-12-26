@@ -12,43 +12,53 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Microvictoria waterlily",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
             " A ",
-            "A A",
+            "AFA",
             " A "
           ],
           [
-            "   ",
-            "   ",
-            "   "
+            "WWW",
+            "WWW",
+            "WWW"
           ],
           [
-            " B ",
-            "B B",
-            " B "
+            "WBW",
+            "BBB",
+            "WBW"
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "WWW",
+            "W0W",
+            "WWW"
           ]
         ],
         "mapping": {
           "0": "lepidodendron:microvictoria[level=0]",
           "A": "lepidodendron:microvictoria_leaves",
-          "B": "lepidodendron:microvictoria_stem[level=0]"
+          "B": "lepidodendron:microvictoria_stem[level=0]",
+          "W": "minecraft:water[level=0]",
+          "F": "lepidodendron:microvictoria_flower_worldgen"
         }
-      }
+      },
+      "modelSlots": {
+        "lepidodendron:microvictoria_leaves": 0
+      },
+      "previewLift": 0.0625
     },
     {
       "advancement": "lepidodendron:pf_adv_book_microvictoria",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/microvictoria"
     }
   ]
 }

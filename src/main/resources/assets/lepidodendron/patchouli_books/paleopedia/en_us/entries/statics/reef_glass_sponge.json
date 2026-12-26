@@ -12,21 +12,76 @@
 			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>$(o)Hexactinellida"
 		},
 		{
-			"type": "multiblock",
-			"name": "Hexactinellid",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "   ","   ","   " ],
-					[ "   ","   ","   " ],
-					[ " 1 ","11 "," 11" ],
-					[ "   "," 0 ","   " ]
-				],
-				"mapping": {
-					"1": "lepidodendron:glass_sponge_reef",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Hexactinellid",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        " 1 ",
+		        "11 ",
+		        " 11"
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:glass_sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:glass_sponge_reef": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Hexactinellid",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        " 1 ",
+		        "11 ",
+		        " 11"
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:glass_sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:glass_sponge_reef": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_glass_sponge",
@@ -42,6 +97,10 @@
 			"advancement": "lepidodendron:pf_adv_book_reef_glass_sponge",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_glass_sponge"
 		}
 	]
 }

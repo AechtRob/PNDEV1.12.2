@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Ctenophora (?)$()$(br)>Dinomischidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "D. isolatus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:dinomischus",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_dinomischus",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_dinomischus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/dinomischus"
 		}
 	]
 }

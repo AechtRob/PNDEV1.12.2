@@ -23,6 +23,10 @@
   "facing=up": [
       {"model": "lepidodendron:bivalve_polyconites"},
       {"model": "lepidodendron:bivalve_polyconites_var"}
+    ],
+  "facing=down": [
+      {"model": "lepidodendron:bivalve_polyconites", "x": 180},
+      {"model": "lepidodendron:bivalve_polyconites_var", "x": 180}
     ]
   }
 }

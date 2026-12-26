@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lesleya",
       "enable_visualize": false,
       "multiblock": {
@@ -29,7 +29,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:lesleya[check_decay=false,decayable=false]",
+          "1": "lepidodendron:lesleya_shoot_cone[check_decay=false,decayable=false]",
           "A": "minecraft:air"
         }
       }
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_lesleya",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lesleya"
     }
   ]
 }

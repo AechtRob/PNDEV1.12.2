@@ -1,106 +1,17 @@
 {
-	"name": "Neoproterozoic Microbial Plains",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Neoproterozoic Microbial Plains$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:neoproterozoic_plains",
-			"imageid0": "lepidodendron:neoproterozoic_plains",
-			"imageid1": "lepidodendron:neoproterozoic_plains",
-			"imageid2": "lepidodendron:neoproterozoic_plains",
-			"imageid3": "lepidodendron:neoproterozoic_plains",
-			"imageid4": "lepidodendron:neoproterozoic_plains",
-			"imageid5": "lepidodendron:neoproterozoic_plains",
-			"imageid6": "lepidodendron:neoproterozoic_plains",
-			"imageid7": "lepidodendron:neoproterozoic_plains",
-			"imageid8": "lepidodendron:neoproterozoic_plains",
-			"imageid9": "lepidodendron:neoproterozoic_plains",
-			"imageid10": "lepidodendron:neoproterozoic_plains",
-			"imageid11": "lepidodendron:neoproterozoic_plains",
-			"imageid12": "lepidodendron:neoproterozoic_plains",
-			"imageid13": "lepidodendron:neoproterozoic_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:neoproterozoic_plains",
-			"imageid0": "lepidodendron:neoproterozoic_plains",
-			"imageid1": "lepidodendron:neoproterozoic_plains",
-			"imageid2": "lepidodendron:neoproterozoic_plains",
-			"imageid3": "lepidodendron:neoproterozoic_plains",
-			"imageid4": "lepidodendron:neoproterozoic_plains",
-			"imageid5": "lepidodendron:neoproterozoic_plains",
-			"imageid6": "lepidodendron:neoproterozoic_plains",
-			"imageid7": "lepidodendron:neoproterozoic_plains",
-			"imageid8": "lepidodendron:neoproterozoic_plains",
-			"imageid9": "lepidodendron:neoproterozoic_plains",
-			"imageid10": "lepidodendron:neoproterozoic_plains",
-			"imageid11": "lepidodendron:neoproterozoic_plains",
-			"imageid12": "lepidodendron:neoproterozoic_plains",
-			"imageid13": "lepidodendron:neoproterozoic_plains",
-			"imageid14": "lepidodendron:neoproterozoic_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:neoproterozoic_plains",
-			"imageid0": "lepidodendron:neoproterozoic_plains",
-			"imageid1": "lepidodendron:neoproterozoic_plains",
-			"imageid2": "lepidodendron:neoproterozoic_plains",
-			"imageid3": "lepidodendron:neoproterozoic_plains",
-			"imageid4": "lepidodendron:neoproterozoic_plains",
-			"imageid5": "lepidodendron:neoproterozoic_plains",
-			"imageid6": "lepidodendron:neoproterozoic_plains",
-			"imageid7": "lepidodendron:neoproterozoic_plains",
-			"imageid8": "lepidodendron:neoproterozoic_plains",
-			"imageid9": "lepidodendron:neoproterozoic_plains",
-			"imageid10": "lepidodendron:neoproterozoic_plains",
-			"imageid11": "lepidodendron:neoproterozoic_plains",
-			"imageid12": "lepidodendron:neoproterozoic_plains",
-			"imageid13": "lepidodendron:neoproterozoic_plains",
-			"imageid14": "lepidodendron:neoproterozoic_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:neoproterozoic_plains",
-			"imageid0": "lepidodendron:neoproterozoic_plains",
-			"imageid1": "lepidodendron:neoproterozoic_plains",
-			"imageid2": "lepidodendron:neoproterozoic_plains",
-			"imageid3": "lepidodendron:neoproterozoic_plains",
-			"imageid4": "lepidodendron:neoproterozoic_plains",
-			"imageid5": "lepidodendron:neoproterozoic_plains",
-			"imageid6": "lepidodendron:neoproterozoic_plains",
-			"imageid7": "lepidodendron:neoproterozoic_plains",
-			"imageid8": "lepidodendron:neoproterozoic_plains",
-			"imageid9": "lepidodendron:neoproterozoic_plains",
-			"imageid10": "lepidodendron:neoproterozoic_plains",
-			"imageid11": "lepidodendron:neoproterozoic_plains",
-			"imageid12": "lepidodendron:neoproterozoic_plains",
-			"imageid13": "lepidodendron:neoproterozoic_plains",
-			"imageid14": "lepidodendron:neoproterozoic_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:neoproterozoic_plains",
-			"imageid0": "lepidodendron:neoproterozoic_plains",
-			"imageid1": "lepidodendron:neoproterozoic_plains",
-			"imageid2": "lepidodendron:neoproterozoic_plains",
-			"imageid3": "lepidodendron:neoproterozoic_plains",
-			"imageid4": "lepidodendron:neoproterozoic_plains",
-			"imageid5": "lepidodendron:neoproterozoic_plains",
-			"imageid6": "lepidodendron:neoproterozoic_plains",
-			"imageid7": "lepidodendron:neoproterozoic_plains",
-			"imageid8": "lepidodendron:neoproterozoic_plains",
-			"imageid9": "lepidodendron:neoproterozoic_plains",
-			"imageid10": "lepidodendron:neoproterozoic_plains",
-			"imageid11": "lepidodendron:neoproterozoic_plains",
-			"imageid12": "lepidodendron:neoproterozoic_plains",
-			"imageid13": "lepidodendron:neoproterozoic_plains",
-			"imageid14": "lepidodendron:neoproterozoic_plains"
-		}
-	]
+  "name": "Neoproterozoic Microbial Plains",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Neoproterozoic Microbial Plains$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/neoproterozoic_plains",
+      "registry": "lepidodendron:neoproterozoic_plains"
+    }
+  ]
 }

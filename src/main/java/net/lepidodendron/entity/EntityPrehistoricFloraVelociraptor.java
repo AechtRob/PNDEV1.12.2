@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -55,6 +57,11 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 	private int standCooldown = 1000 + getRNG().nextInt(1001);
 	private boolean grappleResponder;
 
+	@Override
+	public int getNoiseLength() {
+		return getRoarLength();
+	}
+
 	public EntityPrehistoricFloraVelociraptor(World world) {
 		super(world);
 		setSize(0.8F, 0.8F);
@@ -76,7 +83,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -89,7 +96,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, GRAPPLE_ANIMATION_FEMALE, RELAX_ANIMATION, YAWN_ANIMATION, PREEN_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, GRAPPLE_ANIMATION_FEMALE, RELAX_ANIMATION, YAWN_ANIMATION, PREEN_ANIMATION, NOISE_ANIMATION};
 	}
 	@Override
 	public int grappleChance() {
@@ -377,11 +384,11 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			int animRand = this.rand.nextInt(15);
 			if(animRand < 5){
-				this.setAnimation(RELAX_ANIMATION);
+				IdleAnimation.startRest(this, RELAX_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else if(animRand > 10){
-				this.setAnimation(YAWN_ANIMATION);
+				IdleAnimation.start(this, YAWN_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else {
-				this.setAnimation(PREEN_ANIMATION);
+				IdleAnimation.start(this, PREEN_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			this.standCooldown = 2000;
 		}

@@ -89,6 +89,8 @@ public class ClientProxyLepidodendronMod implements IProxyLepidodendronMod {
 
 	@Override
 	public void preInit(FMLPreInitializationEvent event) {
+		vazkii.patchouli.client.book.ClientBookRegistry.INSTANCE.pageTypes.put("lepidodendron:plant_variant", net.lepidodendron.util.patchouli.PlantVariantPage.class);
+		vazkii.patchouli.client.book.ClientBookRegistry.INSTANCE.pageTypes.put("lepidodendron:locations", net.lepidodendron.util.patchouli.LocationPages.class);
 		OBJLoader.INSTANCE.addDomain("lepidodendron");
 		RenderHandler.RegisterEntityRenders();
 	}

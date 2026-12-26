@@ -1,106 +1,17 @@
 {
-	"name": "Beach & Coastal Creek",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_silurian.png",
-	"category": "lepidodendron:silurian/silurian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Silurian Beach & Coastal Creek$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:silurian_beach",
-			"imageid0": "lepidodendron:silurian_beach",
-			"imageid1": "lepidodendron:silurian_beach",
-			"imageid2": "lepidodendron:silurian_beach",
-			"imageid3": "lepidodendron:silurian_beach",
-			"imageid4": "lepidodendron:silurian_beach",
-			"imageid5": "lepidodendron:silurian_beach",
-			"imageid6": "lepidodendron:silurian_beach",
-			"imageid7": "lepidodendron:silurian_beach",
-			"imageid8": "lepidodendron:silurian_beach",
-			"imageid9": "lepidodendron:silurian_beach",
-			"imageid10": "lepidodendron:silurian_beach",
-			"imageid11": "lepidodendron:silurian_beach",
-			"imageid12": "lepidodendron:silurian_beach",
-			"imageid13": "lepidodendron:silurian_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:silurian_beach",
-			"imageid0": "lepidodendron:silurian_beach",
-			"imageid1": "lepidodendron:silurian_beach",
-			"imageid2": "lepidodendron:silurian_beach",
-			"imageid3": "lepidodendron:silurian_beach",
-			"imageid4": "lepidodendron:silurian_beach",
-			"imageid5": "lepidodendron:silurian_beach",
-			"imageid6": "lepidodendron:silurian_beach",
-			"imageid7": "lepidodendron:silurian_beach",
-			"imageid8": "lepidodendron:silurian_beach",
-			"imageid9": "lepidodendron:silurian_beach",
-			"imageid10": "lepidodendron:silurian_beach",
-			"imageid11": "lepidodendron:silurian_beach",
-			"imageid12": "lepidodendron:silurian_beach",
-			"imageid13": "lepidodendron:silurian_beach",
-			"imageid14": "lepidodendron:silurian_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:silurian_beach",
-			"imageid0": "lepidodendron:silurian_beach",
-			"imageid1": "lepidodendron:silurian_beach",
-			"imageid2": "lepidodendron:silurian_beach",
-			"imageid3": "lepidodendron:silurian_beach",
-			"imageid4": "lepidodendron:silurian_beach",
-			"imageid5": "lepidodendron:silurian_beach",
-			"imageid6": "lepidodendron:silurian_beach",
-			"imageid7": "lepidodendron:silurian_beach",
-			"imageid8": "lepidodendron:silurian_beach",
-			"imageid9": "lepidodendron:silurian_beach",
-			"imageid10": "lepidodendron:silurian_beach",
-			"imageid11": "lepidodendron:silurian_beach",
-			"imageid12": "lepidodendron:silurian_beach",
-			"imageid13": "lepidodendron:silurian_beach",
-			"imageid14": "lepidodendron:silurian_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:silurian_beach",
-			"imageid0": "lepidodendron:silurian_beach",
-			"imageid1": "lepidodendron:silurian_beach",
-			"imageid2": "lepidodendron:silurian_beach",
-			"imageid3": "lepidodendron:silurian_beach",
-			"imageid4": "lepidodendron:silurian_beach",
-			"imageid5": "lepidodendron:silurian_beach",
-			"imageid6": "lepidodendron:silurian_beach",
-			"imageid7": "lepidodendron:silurian_beach",
-			"imageid8": "lepidodendron:silurian_beach",
-			"imageid9": "lepidodendron:silurian_beach",
-			"imageid10": "lepidodendron:silurian_beach",
-			"imageid11": "lepidodendron:silurian_beach",
-			"imageid12": "lepidodendron:silurian_beach",
-			"imageid13": "lepidodendron:silurian_beach",
-			"imageid14": "lepidodendron:silurian_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:silurian_beach",
-			"imageid0": "lepidodendron:silurian_beach",
-			"imageid1": "lepidodendron:silurian_beach",
-			"imageid2": "lepidodendron:silurian_beach",
-			"imageid3": "lepidodendron:silurian_beach",
-			"imageid4": "lepidodendron:silurian_beach",
-			"imageid5": "lepidodendron:silurian_beach",
-			"imageid6": "lepidodendron:silurian_beach",
-			"imageid7": "lepidodendron:silurian_beach",
-			"imageid8": "lepidodendron:silurian_beach",
-			"imageid9": "lepidodendron:silurian_beach",
-			"imageid10": "lepidodendron:silurian_beach",
-			"imageid11": "lepidodendron:silurian_beach",
-			"imageid12": "lepidodendron:silurian_beach",
-			"imageid13": "lepidodendron:silurian_beach",
-			"imageid14": "lepidodendron:silurian_beach"
-		}
-	]
+  "name": "Beach & Coastal Creek",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Silurian Beach & Coastal Creek$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "silurian_biomes/silurian_beach",
+      "registry": "lepidodendron:silurian_beach"
+    }
+  ]
 }

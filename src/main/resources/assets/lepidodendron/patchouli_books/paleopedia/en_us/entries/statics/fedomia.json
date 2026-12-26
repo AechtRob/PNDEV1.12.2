@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera (?)"
 		},
 		{
-			"type": "multiblock",
-			"name": "F. mikhaili",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:fedomia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "F. mikhaili",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fedomia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fedomia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "F. mikhaili",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fedomia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fedomia": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_fedomia",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_fedomia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/fedomia"
 		}
 	]
 }

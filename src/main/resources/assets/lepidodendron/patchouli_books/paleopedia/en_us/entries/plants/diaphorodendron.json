@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Diaphorodendron",
       "enable_visualize": false,
       "multiblock": {
@@ -445,9 +445,120 @@
       }
     },
     {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Diaphorodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  C  ",
+            "  A  ",
+            "BA0AB",
+            "  A  ",
+            "  C  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:diaphorodendron_log[facing=north]",
+          "A": "lepidodendron:diaphorodendron_log[facing=north]",
+          "B": "lepidodendron:diaphorodendron_log[facing=west]",
+          "C": "lepidodendron:diaphorodendron_log[facing=up]",
+          "D": "lepidodendron:diaphorodendron_leaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
       "advancement": "lepidodendron:pf_adv_book_diaphorodendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/diaphorodendron"
     }
   ]
 }

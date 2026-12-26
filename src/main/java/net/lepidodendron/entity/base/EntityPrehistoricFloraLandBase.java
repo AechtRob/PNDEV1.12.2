@@ -199,55 +199,254 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         return true;
     }
 
+    // Both animation slots are used for grazing. The coordinates describe the
+    // adult mouth at the bite frame, in blocks relative to the feet.
+    private GrazeBite grazeBite;
+
+    private static final class GrazeBite {
+        final Animation animation;
+        final BlockPos pos;
+        final IBlockState state;
+        final float forward, up, side, yaw;
+        final int tick;
+        final boolean harvest;
+        boolean taken;
+
+        GrazeBite(Animation animation, BlockPos pos, IBlockState state, float forward, float up,
+                  float side, float yaw, int tick, boolean harvest) {
+            this.animation = animation;
+            this.pos = pos;
+            this.state = state;
+            this.forward = forward;
+            this.up = up;
+            this.side = side;
+            this.yaw = yaw;
+            this.tick = tick;
+            this.harvest = harvest;
+        }
+    }
+
+    private Vec3d grazeMouth(float forward, float up, float side, float yaw) {
+        double angle = Math.toRadians(yaw);
+        double scale = getAgeScale();
+        return new Vec3d(posX + (side * Math.cos(angle) - forward * Math.sin(angle)) * scale,
+                posY + up * scale, posZ + (forward * Math.cos(angle) + side * Math.sin(angle)) * scale);
+    }
+
+    private boolean canReachBite(BlockPos pos, Vec3d mouth) {
+        Vec3d start = new Vec3d(posX, posY + height * 0.75D, posZ);
+        RayTraceResult hit = world.rayTraceBlocks(start, mouth, false, true, false);
+        return hit == null || pos.equals(hit.getBlockPos());
+    }
+
+    private boolean touchesGrazeBlock(BlockPos pos, Material material, Vec3d mouth) {
+        if (MathHelper.floor(mouth.x) != pos.getX() || MathHelper.floor(mouth.z) != pos.getZ()) return false;
+        if (material != Material.GRASS && material != Material.GROUND && material != Material.SAND) {
+            return MathHelper.floor(mouth.y) == pos.getY();
+        }
+        Material above = world.getBlockState(pos.up()).getMaterial();
+        return Math.abs(mouth.y - pos.getY() - 1D) <= 0.35D && above.isReplaceable() && !above.isLiquid();
+    }
+
+    protected boolean aimAtGraze(Animation animation, float forward, float up, float side,
+                                 int tick, boolean harvest, Material... allowed) {
+        if (world.isRemote || getAnimation() != NO_ANIMATION || animation.getDuration() <= 0
+                || (animation == DRINK_ANIMATION ? getPFDrinking() : getPFGrazing()) > 0
+                || getIsFast() || !onGround || isReallyInWater() || getAttackTarget() != null
+                || (ticksExisted + getEntityId()) % 10 != 0) return false;
+
+        Vec3d mouth = grazeMouth(forward, up, side, renderYawOffset);
+        BlockPos at = new BlockPos(mouth);
+        for (int offset = 0; offset <= 1; offset++) {
+            BlockPos pos = at.down(offset);
+            if (!world.isBlockLoaded(pos)) continue;
+            IBlockState state = world.getBlockState(pos);
+            Material material = state.getMaterial();
+            boolean edible = false;
+            for (Material accepted : allowed) {
+                if (material == accepted) edible = true;
+            }
+            if (!edible) continue;
+            if (!touchesGrazeBlock(pos, material, mouth)) continue;
+            if (!canReachBite(pos, mouth)) continue;
+            grazeBite = new GrazeBite(animation, pos, state, forward, up, side, renderYawOffset, tick, harvest);
+            if (animation == DRINK_ANIMATION) setDrinkingFrom(pos);
+            else setGrazingFrom(pos);
+            return true;
+        }
+        return false;
+    }
+
+    private void updateGrazeBite() {
+        GrazeBite bite = grazeBite;
+        if (bite == null) return;
+        if (getAnimation() != bite.animation) {
+            grazeBite = null;
+            return;
+        }
+        rotationYaw = rotationYawHead = renderYawOffset = bite.yaw;
+        if (bite.taken) return;
+        BlockPos pos = bite.pos;
+        Vec3d mouth = grazeMouth(bite.forward, bite.up, bite.side, bite.yaw);
+        if (!world.isBlockLoaded(pos) || world.getBlockState(pos) != bite.state
+                || !pos.equals(bite.animation == DRINK_ANIMATION ? getDrinkingFrom() : getGrazingFrom())
+                || !touchesGrazeBlock(pos, bite.state.getMaterial(), mouth) || !canReachBite(pos, mouth)) {
+            IdleAnimation.interrupt(this);
+            grazeBite = null;
+            return;
+        }
+        if (getAnimationTick() < bite.tick) return;
+        bite.taken = true;
+        if (!net.lepidodendron.LepidodendronConfig.doGrazeGrief || !world.getGameRules().getBoolean("mobGriefing")
+                || !net.minecraftforge.event.ForgeEventFactory.getMobGriefingEvent(world, this)
+                || world.getTileEntity(pos) != null || !bite.state.getBlock().canEntityDestroy(bite.state, world, pos, this)
+                || world.getBlockState(pos) != bite.state) return;
+
+        if (bite.state.getBlock() == net.minecraft.init.Blocks.GRASS) {
+            if (world.setBlockState(pos, net.minecraft.init.Blocks.DIRT.getDefaultState(), 3)) {
+                world.playEvent(2001, pos, net.minecraft.block.Block.getStateId(bite.state));
+            }
+        } else if (bite.harvest && getWillHunt() && (bite.state.getMaterial() == Material.LEAVES
+                || bite.state.getMaterial() == Material.PLANTS) && bite.state.getBlockHardness(world, pos) >= 0F) {
+            ItemStack item = new ItemStack(bite.state.getBlock());
+            if (world.destroyBlock(pos, true)) {
+                float nutrition = item.getItem() instanceof ItemFood ? ((ItemFood) item.getItem()).getHealAmount(item) : 0.5F;
+                setHealth(Math.min(getHealth() + nutrition, getMaxHealth()));
+            }
+        }
+    }
+
     public boolean isGrazing() {
         return false;
     }
 
-    public boolean isDrinking()
-    {
+    // Horizontal reach of the lowered mouth in blocks at full render scale.
+    protected float adultDrinkReach() {
+        return 1F;
+    }
 
-        BlockPos entityPos = Functions.getEntityBlockPos(this);
-        
-        if (this.drinksWater()) {
-            boolean test = (this.getPFDrinking() <= 0
-                    && (!world.isRemote)
-                    && (!this.getIsFast())
-                    //&& !this.getIsMoving()
-                    && this.DRINK_ANIMATION.getDuration() > 0
-                    && this.getAnimation() == NO_ANIMATION
-                    && this.onGround
-                    && (!this.isReallyInWater())
-                    &&
-                        (this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.WATER
-                        || this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.WATER
-                        || this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.WATER
-                        || this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.WATER
-                        )
-                );
-            if (test) {
-                //Which one is water?
-                EnumFacing facing = null;
-                if (this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.WATER) {
-                    facing = EnumFacing.NORTH;
-                }
-                else if (this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.WATER) {
-                    facing = EnumFacing.SOUTH;
-                }
-                else if (this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.WATER) {
-                    facing = EnumFacing.EAST;
-                }
-                else if (this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.WATER) {
-                    facing = EnumFacing.WEST;
-                }
-                if (facing != null
-                        && !this.world.getBlockState(entityPos.offset(facing)).causesSuffocation()) {
-                    this.setDrinkingFrom(entityPos.offset(facing));
-                    this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
+    protected int drinkClearance() {
+        return 1;
+    }
+
+    protected boolean wadingDrink() {
+        return false;
+    }
+
+    protected float wadingDrinkReach() {
+        return 0F;
+    }
+
+    private float drinkReach() {
+        return wadingDrink() ? wadingDrinkReach() : adultDrinkReach() * getAgeScale();
+    }
+
+    private BlockPos waterTarget;
+    private int lastWaterAim;
+
+    private float drinkYaw(BlockPos target) {
+        return (float) Math.toDegrees(Math.atan2(target.getZ() + 0.5 - posZ, target.getX() + 0.5 - posX)) - 90F;
+    }
+
+    private boolean clearDrinkPath(BlockPos target, double reach) {
+        if (target == null || !world.isBlockLoaded(target) || world.getBlockState(target.down()).getMaterial() != Material.WATER
+                || world.getBlockState(target).getMaterial() == Material.WATER) return false;
+        if (target.getY() != MathHelper.floor(posY) + (wadingDrink() ? 1 : 0)
+                || (isReallyInWater() && !wadingDrink())
+                || reach <= 0) {
+            return false;
+        }
+        double yaw = Math.toRadians(drinkYaw(target));
+        double dx = -Math.sin(yaw) * reach;
+        double dz = Math.cos(yaw) * reach;
+        if (!target.equals(new BlockPos(posX + dx, target.getY(), posZ + dz))) return false;
+
+        int height = Math.max(1, MathHelper.ceil(drinkClearance() * getAgeScale()));
+        // Traverse each crossed column, including short diagonal crossings.
+        int x = MathHelper.floor(posX), z = MathHelper.floor(posZ);
+        int sx = Integer.signum(target.getX() - x), sz = Integer.signum(target.getZ() - z);
+        while (true) {
+            BlockPos column = new BlockPos(x, target.getY(), z);
+            if (!world.isBlockLoaded(column)) return false;
+            for (int y = MathHelper.floor(posY) - target.getY(); y < height; y++) {
+                BlockPos p = column.up(y);
+                net.minecraft.block.state.IBlockState state = world.getBlockState(p);
+                if (state.getBlock().causesSuffocation(state) || state.getCollisionBoundingBox(world, p) != null) return false;
+            }
+            if (column.equals(target)) return true;
+            double tx = x == target.getX() ? Double.POSITIVE_INFINITY : (x + (sx > 0 ? 1 : 0) - posX) / dx;
+            double tz = z == target.getZ() ? Double.POSITIVE_INFINITY : (z + (sz > 0 ? 1 : 0) - posZ) / dz;
+            if (tx <= tz) x += sx;
+            if (tz <= tx) z += sz;
+        }
+    }
+
+    protected boolean aimAtWater() {
+        if (world.isRemote || getAttackTarget() != null || getPFDrinking() > 0 || getIsFast() || !onGround || (isReallyInWater() && !wadingDrink())
+                || DRINK_ANIMATION.getDuration() <= 0 || getAnimation() != NO_ANIMATION) return false;
+
+        lastWaterAim = ticksExisted;
+        double reach = drinkReach();
+        if (reach <= 0) return false;
+        int targetY = MathHelper.floor(posY) + (wadingDrink() ? 1 : 0);
+        if (!clearDrinkPath(waterTarget, reach)) {
+            waterTarget = null;
+            // Stagger shoreline searches. Try the current heading first, then either side.
+            if ((ticksExisted + getEntityId()) % 10 != 0) return false;
+            int samples = Math.max(8, MathHelper.ceil(4 * Math.PI * reach));
+            for (int i = 0; i < samples; i++) {
+                int offset = (i % 2 == 0 ? -i : i + 1) / 2;
+                double yaw = Math.toRadians(rotationYaw + offset * 360D / samples);
+                BlockPos candidate = new BlockPos(posX - Math.sin(yaw) * reach, targetY, posZ + Math.cos(yaw) * reach);
+                if (clearDrinkPath(candidate, reach)) {
+                    waterTarget = candidate;
+                    break;
                 }
             }
-            return test;
+        }
+        if (waterTarget == null) return false;
+        float yaw = drinkYaw(waterTarget);
+        if (Math.abs(MathHelper.wrapDegrees(yaw - rotationYaw)) > 1F
+                || Math.abs(MathHelper.wrapDegrees(yaw - renderYawOffset)) > 1F
+                || Math.abs(MathHelper.wrapDegrees(yaw - rotationYawHead)) > 1F) return false;
+        setDrinkingFrom(waterTarget);
+        return true;
+    }
+
+    @Override
+    public void onUpdate() {
+        float body = renderYawOffset, head = rotationYawHead, facing = rotationYaw;
+        super.onUpdate();
+        if (world.isRemote) return;
+        if (grazeBite != null && getAnimation() == grazeBite.animation) {
+            rotationYaw = rotationYawHead = renderYawOffset = grazeBite.yaw;
+            return;
+        }
+        if (waterTarget == null) return;
+        if (getAnimation() == DRINK_ANIMATION && waterTarget.equals(getDrinkingFrom())) {
+            if (!clearDrinkPath(waterTarget, drinkReach())) {
+                IdleAnimation.interrupt(this);
+                waterTarget = null;
+                return;
+            }
+            rotationYaw += MathHelper.wrapDegrees(drinkYaw(waterTarget) - rotationYaw);
+            rotationYawHead = renderYawOffset = rotationYaw;
+        } else if (getAnimation() == NO_ANIMATION && lastWaterAim == ticksExisted && getPFDrinking() <= 0) {
+            float yaw = drinkYaw(waterTarget);
+            rotationYaw = updateRotation(facing, yaw, 10F);
+            rotationYawHead = updateRotation(head, yaw, 10F);
+            renderYawOffset = updateRotation(body, yaw, 10F);
+        } else {
+            waterTarget = null;
+        }
+    }
+
+    public boolean isDrinking() {
+        if (this.drinksWater()) {
+            return aimAtWater();
         }
         else {
+            BlockPos entityPos = Functions.getEntityBlockPos(this);
             //Is GRAZING!
             EnumFacing facing = this.getAdjustedHorizontalFacing();
             boolean test = (this.getPFDrinking() <= 0
@@ -292,6 +491,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
 
     public void faceBlock(@Nullable BlockPos pos, float maxYawIncrease, float maxPitchIncrease)
     {
+        if (grazeBite != null && getAnimation() == grazeBite.animation) return;
         if (pos == null) {
             return;
         }
@@ -389,6 +589,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
 
     @Override
     public boolean attackEntityFrom(DamageSource ds, float i) {
+        IdleAnimation.interrupt(this);
         if (this.getAnimationCountdown() >= 0) {
             this.setAnimationCountdown(-1);
         }
@@ -418,6 +619,11 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
 
     public float getTravelSpeed() {
         return this.getAISpeedLand();
+    }
+
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedLand() <= 0;
     }
 
     public abstract float getAISpeedLand();
@@ -497,8 +703,12 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         super.onEntityUpdate();
 
         if (!world.isRemote) {
+            updateGrazeBite();
             if (this.isDrinking() && this.getAnimation() != DRINK_ANIMATION && this.getAnimation() != GRAZE_ANIMATION) {
-                this.setAnimation(DRINK_ANIMATION);
+                IdleAnimation.start(this, DRINK_ANIMATION, mob -> {
+                    mob.setIsDrinking(Math.max(1, mob.getDrinkCooldown()));
+                    mob.setDrinkingFrom(null);
+                });
             }
 
             if (this.getAnimation() == DRINK_ANIMATION && this.getAnimationTick() >= DRINK_ANIMATION.getDuration() - 1) {
@@ -510,7 +720,10 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             }
 
             if (this.isGrazing() && this.getAnimation() != DRINK_ANIMATION && this.getAnimation() != GRAZE_ANIMATION) {
-                this.setAnimation(GRAZE_ANIMATION);
+                IdleAnimation.start(this, GRAZE_ANIMATION, mob -> {
+                    mob.setIsGrazing(Math.max(1, mob.getGrazeCooldown()));
+                    mob.setGrazingFrom(null);
+                });
             }
 
             if (this.getAnimation() == GRAZE_ANIMATION && this.getAnimationTick() >= GRAZE_ANIMATION.getDuration() - 1) {

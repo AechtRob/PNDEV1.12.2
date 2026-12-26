@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -75,7 +77,7 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 
 //		if (world.isRemote) {
@@ -223,85 +225,13 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 		return 2400;
 	}
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.LEAVES || state.getMaterial() == Material.PLANTS || state.getMaterial() == Material.GRASS);
-	}
 
-	private boolean isGrazable(World world, BlockPos pos, EnumFacing facing) {
-		return true;
-	}
 
 	@Override
-	public boolean isGrazing()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test2 = false;
-		boolean test = (this.getPFGrazing() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.GRAZE_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						(isBlockGrazable(this.world.getBlockState(entityPos.north()))
-								&& isGrazable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.south()))
-								&& isGrazable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.east()))
-								&& isGrazable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.west()))
-								&& isGrazable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is Grazable?
-			EnumFacing facing = null;
-			if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.north()))) {
-				facing = EnumFacing.NORTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() >= 0.7D
-						&& Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.south()))) {
-				facing = EnumFacing.SOUTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() >= 0.7D
-						&& Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.east()))) {
-				facing = EnumFacing.EAST;
-				if (Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() >= 0.7D
-						&& Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.west()))) {
-				facing = EnumFacing.WEST;
-				if (Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() >= 0.7D
-						&& Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			if (facing != null && test && test2) {
-				this.setGrazingFrom(entityPos.offset(facing));
-				this.faceBlock(this.getGrazingFrom(), 10F, 10F);
-			}
-		}
-		return test && test2;
-
-	}
+	public boolean isGrazing() {
+        return isPFAdult() && aimAtGraze(GRAZE_ANIMATION, 0.22F, 0.09F, -0.01F, 123, true,
+                Material.LEAVES, Material.PLANTS, Material.GRASS);
+    }
 
 	
 	
@@ -389,7 +319,7 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 		//Sometimes stand up and look around:
 		if ((!this.getScreaming()) && (!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null && this.getAlarmTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(ALERT_ANIMATION);
+			IdleAnimation.start(this, ALERT_ANIMATION, mob -> mob.standCooldown = 2000);
 			SoundEvent soundevent = this.getAlarmSound();
 			if (soundevent != null)
 			{
@@ -415,17 +345,6 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 			launchAttack();
 		}
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		if (this.standCooldown > 0) {
 			this.standCooldown -= rand.nextInt(3) + 1;

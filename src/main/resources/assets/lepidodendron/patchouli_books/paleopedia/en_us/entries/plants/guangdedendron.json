@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Plant next to water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Guangdedendron",
       "enable_visualize": false,
       "multiblock": {
@@ -47,7 +47,7 @@
           "A": "lepidodendron:guangdedendron[age=0,bottom=false,stem=false]",
           "B": "lepidodendron:guangdedendron[age=0,bottom=true,stem=false]",
           "C": "lepidodendron:guangdedendron[age=0,bottom=true,stem=true]",
-          "D": "lepidodendron:guangdedendron_shoot_nospore[age=0]"
+          "D": "lepidodendron:guangdedendron_shoot[age=0]"
         }
       }
     },
@@ -55,6 +55,10 @@
       "advancement": "lepidodendron:pf_adv_book_guangdedendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/guangdedendron"
     }
   ]
 }

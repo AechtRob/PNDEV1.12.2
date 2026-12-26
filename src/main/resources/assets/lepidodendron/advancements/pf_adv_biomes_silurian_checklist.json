@@ -1,4 +1,7 @@
 {
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "pnsilurian" }
+  ],
   "display": {
     "icon": {
       "item": "lepidodendron:mob_bucket",

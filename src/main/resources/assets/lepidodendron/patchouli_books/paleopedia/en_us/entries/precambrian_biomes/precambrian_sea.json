@@ -1,106 +1,17 @@
 {
-	"name": "Ediacaran Shallow Sea",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Ediacaran Shallow Sea$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:precambrian_sea",
-			"imageid0": "lepidodendron:precambrian_sea",
-			"imageid1": "lepidodendron:precambrian_sea",
-			"imageid2": "lepidodendron:precambrian_sea",
-			"imageid3": "lepidodendron:precambrian_sea",
-			"imageid4": "lepidodendron:precambrian_sea",
-			"imageid5": "lepidodendron:precambrian_sea",
-			"imageid6": "lepidodendron:precambrian_sea",
-			"imageid7": "lepidodendron:precambrian_sea",
-			"imageid8": "lepidodendron:precambrian_sea",
-			"imageid9": "lepidodendron:precambrian_sea",
-			"imageid10": "lepidodendron:precambrian_sea",
-			"imageid11": "lepidodendron:precambrian_sea",
-			"imageid12": "lepidodendron:precambrian_sea",
-			"imageid13": "lepidodendron:precambrian_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:precambrian_sea",
-			"imageid0": "lepidodendron:precambrian_sea",
-			"imageid1": "lepidodendron:precambrian_sea",
-			"imageid2": "lepidodendron:precambrian_sea",
-			"imageid3": "lepidodendron:precambrian_sea",
-			"imageid4": "lepidodendron:precambrian_sea",
-			"imageid5": "lepidodendron:precambrian_sea",
-			"imageid6": "lepidodendron:precambrian_sea",
-			"imageid7": "lepidodendron:precambrian_sea",
-			"imageid8": "lepidodendron:precambrian_sea",
-			"imageid9": "lepidodendron:precambrian_sea",
-			"imageid10": "lepidodendron:precambrian_sea",
-			"imageid11": "lepidodendron:precambrian_sea",
-			"imageid12": "lepidodendron:precambrian_sea",
-			"imageid13": "lepidodendron:precambrian_sea",
-			"imageid14": "lepidodendron:precambrian_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:precambrian_sea",
-			"imageid0": "lepidodendron:precambrian_sea",
-			"imageid1": "lepidodendron:precambrian_sea",
-			"imageid2": "lepidodendron:precambrian_sea",
-			"imageid3": "lepidodendron:precambrian_sea",
-			"imageid4": "lepidodendron:precambrian_sea",
-			"imageid5": "lepidodendron:precambrian_sea",
-			"imageid6": "lepidodendron:precambrian_sea",
-			"imageid7": "lepidodendron:precambrian_sea",
-			"imageid8": "lepidodendron:precambrian_sea",
-			"imageid9": "lepidodendron:precambrian_sea",
-			"imageid10": "lepidodendron:precambrian_sea",
-			"imageid11": "lepidodendron:precambrian_sea",
-			"imageid12": "lepidodendron:precambrian_sea",
-			"imageid13": "lepidodendron:precambrian_sea",
-			"imageid14": "lepidodendron:precambrian_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:precambrian_sea",
-			"imageid0": "lepidodendron:precambrian_sea",
-			"imageid1": "lepidodendron:precambrian_sea",
-			"imageid2": "lepidodendron:precambrian_sea",
-			"imageid3": "lepidodendron:precambrian_sea",
-			"imageid4": "lepidodendron:precambrian_sea",
-			"imageid5": "lepidodendron:precambrian_sea",
-			"imageid6": "lepidodendron:precambrian_sea",
-			"imageid7": "lepidodendron:precambrian_sea",
-			"imageid8": "lepidodendron:precambrian_sea",
-			"imageid9": "lepidodendron:precambrian_sea",
-			"imageid10": "lepidodendron:precambrian_sea",
-			"imageid11": "lepidodendron:precambrian_sea",
-			"imageid12": "lepidodendron:precambrian_sea",
-			"imageid13": "lepidodendron:precambrian_sea",
-			"imageid14": "lepidodendron:precambrian_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:precambrian_sea",
-			"imageid0": "lepidodendron:precambrian_sea",
-			"imageid1": "lepidodendron:precambrian_sea",
-			"imageid2": "lepidodendron:precambrian_sea",
-			"imageid3": "lepidodendron:precambrian_sea",
-			"imageid4": "lepidodendron:precambrian_sea",
-			"imageid5": "lepidodendron:precambrian_sea",
-			"imageid6": "lepidodendron:precambrian_sea",
-			"imageid7": "lepidodendron:precambrian_sea",
-			"imageid8": "lepidodendron:precambrian_sea",
-			"imageid9": "lepidodendron:precambrian_sea",
-			"imageid10": "lepidodendron:precambrian_sea",
-			"imageid11": "lepidodendron:precambrian_sea",
-			"imageid12": "lepidodendron:precambrian_sea",
-			"imageid13": "lepidodendron:precambrian_sea",
-			"imageid14": "lepidodendron:precambrian_sea"
-		}
-	]
+  "name": "Ediacaran Shallow Sea",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Shallow Sea$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/precambrian_sea",
+      "registry": "lepidodendron:precambrian_sea"
+    }
+  ]
 }

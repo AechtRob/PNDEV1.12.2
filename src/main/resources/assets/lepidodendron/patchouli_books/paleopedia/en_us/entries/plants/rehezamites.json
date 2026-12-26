@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Rehezamites",
       "enable_visualize": false,
       "multiblock": {
@@ -32,16 +32,24 @@
         ],
         "mapping": {
           "0": "minecraft:air",
+          "1": "lepidodendron:rehezamites[check_decay=false,decayable=false]",
           "A": "lepidodendron:rehezamites_centre[check_decay=false,decayable=false]",
-          "B": "lepidodendron:rehezamites_top[check_decay=false,decayable=false]",
-          "1": "lepidodendron:rehezamites[check_decay=false,decayable=false]"
+          "B": "lepidodendron:rehezamites_top[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:rehezamites_centre": 1,
+        "lepidodendron:rehezamites_top": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_rehezamites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rehezamites"
     }
   ]
 }

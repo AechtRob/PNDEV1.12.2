@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lepidodendron",
       "enable_visualize": false,
       "multiblock": {
@@ -599,16 +599,72 @@
       }
     },
     {
-      "type": "multiblock",
-      "name": "Lepidodendron (Burnt)",
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidodendron 1",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
             "     ",
             "     ",
-            "  A  ",
+            "  D  ",
             "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            " DDD ",
+            "DDDDD",
+            "DDADD",
+            "DDDDD",
+            " DDD "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
             "     "
           ],
           [
@@ -676,172 +732,101 @@
           ],
           [
             "     ",
-            "     ",
             "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "  B  ",
-            " B0A ",
+            " AAA ",
             "  A  ",
             "     "
           ],
           [
             "  C  ",
-            "  B  ",
-            "DBBBD",
-            "  B  ",
+            "  A  ",
+            "BA0AB",
+            "  A  ",
             "  C  "
           ]
         ],
         "mapping": {
           "0": "lepidodendron:woodenlog[facing=south]",
-          "A": "lepidodendron:burnt_log[facing=south]",
-          "B": "lepidodendron:woodenlog[facing=south]",
+          "A": "lepidodendron:woodenlog[facing=south]",
+          "B": "lepidodendron:woodenlog[facing=west]",
           "C": "lepidodendron:woodenlog[facing=up]",
-          "D": "lepidodendron:woodenlog[facing=west]"
+          "D": "lepidodendron:treeleaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidodendron 2",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " C ",
+            "B0B",
+            " C "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:woodenlog[facing=south]",
+          "A": "lepidodendron:woodenlog[facing=south]",
+          "B": "lepidodendron:woodenlog[facing=west]",
+          "C": "lepidodendron:woodenlog[facing=up]",
+          "D": "lepidodendron:treeleaves[check_decay=true,decayable=true]"
         }
       }
     },
@@ -869,6 +854,10 @@
       "advancement": "lepidodendron:pf_adv_book_lepidodendron",
       "type": "text",
       "text": "during the Permian and going extinct finally by the end of the Permian. We do not know how fast these plants grew or if they died after setting spores. The dense burying of these trees in often-anoxic swamp conditions, and a comparative lack of fungi and bacteria capable of breaking their woody tissue down, led to the greatest period of coal-formation on earth."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lepidodendron"
     }
   ]
 }

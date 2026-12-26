@@ -147,69 +147,14 @@ public class EntityPrehistoricFloraYanornis extends EntityPrehistoricFloraLandCl
 		this.setIsClimbing(false);
 		return false;
 	}
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-
-		return true;
-	}
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
+	protected float adultDrinkReach() {
+		return 0.54F;
+	}
 
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test2 = false;
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						(this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-
-			}
-			else if (this.world.getBlockState(entityPos.east(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-
-			}
-			else if (this.world.getBlockState(entityPos.west(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-
-			}
-			if (facing != null && test & test2) {
-				this.setDrinkingFrom(entityPos.offset(facing).offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test && test2;
+	@Override
+	public boolean isDrinking() {
+		return isPFAdult() && aimAtWater();
 	}
 	public AxisAlignedBB getAttackBoundingBox() {
 		float size = this.getRenderSizeModifier() * 0.25F;

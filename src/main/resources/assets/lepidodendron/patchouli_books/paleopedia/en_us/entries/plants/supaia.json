@@ -12,62 +12,70 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Supaia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            " ",
-            " ",
-            " "
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            " ",
-            "A",
-            "A"
+            "   ",
+            " B ",
+            "   "
           ],
           [
-            "A",
-            "B",
-            "F"
+            "   ",
+            " BA",
+            "   "
           ],
           [
-            "B",
-            "C",
-            "A"
+            "   ",
+            " BB",
+            "   "
           ],
           [
-            "A",
-            "D",
-            "E"
+            "   ",
+            "AB ",
+            "   "
           ],
           [
-            "B",
-            "C",
-            " "
+            "   ",
+            "BB ",
+            "   "
           ],
           [
-            "D",
-            "0",
-            " "
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
-          "0": "lepidodendron:supaia_log[down=true,east=false,leaves=false,north=false,south=false,up=true,west=true]",
-          "A": "lepidodendron:supaia_shoot_worldgen[check_decay=false,decayable=false]",
-          "B": "lepidodendron:supaia_log[down=true,east=true,leaves=true,north=false,south=false,up=true,west=false]",
-          "C": "lepidodendron:supaia_log[down=true,east=false,leaves=false,north=false,south=false,up=true,west=true]",
-          "D": "lepidodendron:supaia_log[down=true,east=true,leaves=false,north=false,south=false,up=true,west=false]",
-          "E": "lepidodendron:supaia_log[down=false,east=false,leaves=true,north=false,south=false,up=true,west=true]",
-          "F": "lepidodendron:supaia_log[down=true,east=false,leaves=true,north=false,south=false,up=true,west=true]"
+          "0": "lepidodendron:supaia_log",
+          "B": "lepidodendron:supaia_log",
+          "A": "lepidodendron:supaia_shoot_worldgen[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:supaia_log": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_supaia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/supaia"
     }
   ]
 }

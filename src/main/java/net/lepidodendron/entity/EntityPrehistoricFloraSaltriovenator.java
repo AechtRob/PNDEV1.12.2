@@ -89,7 +89,7 @@ public class EntityPrehistoricFloraSaltriovenator extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 

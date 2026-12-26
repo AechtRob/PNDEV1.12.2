@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Cambrian - Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>Demospongiae$(br)>Protomonaxonida"
 		},
 		{
-			"type": "multiblock",
-			"name": "Choiid",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:choia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Choiid",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:choia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:choia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Choiid",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:choia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:choia": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Choiid",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:choia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:choia": 2
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_choia",
@@ -40,6 +91,10 @@
 			"advancement": "lepidodendron:pf_adv_book_choia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/choia"
 		}
 	]
 }

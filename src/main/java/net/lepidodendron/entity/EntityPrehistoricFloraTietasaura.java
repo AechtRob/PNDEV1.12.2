@@ -67,7 +67,7 @@ public class EntityPrehistoricFloraTietasaura extends EntityPrehistoricFloraLand
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -203,85 +203,13 @@ public class EntityPrehistoricFloraTietasaura extends EntityPrehistoricFloraLand
 		return 2400;
 	}
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.LEAVES || state.getMaterial() == Material.PLANTS || state.getMaterial() == Material.GRASS);
-	}
 
-	private boolean isGrazable(World world, BlockPos pos, EnumFacing facing) {
-		return true;
-	}
 
 	@Override
-	public boolean isGrazing()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test2 = false;
-		boolean test = (this.getPFGrazing() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.GRAZE_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						(isBlockGrazable(this.world.getBlockState(entityPos.north()))
-								&& isGrazable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.south()))
-								&& isGrazable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.east()))
-								&& isGrazable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (isBlockGrazable(this.world.getBlockState(entityPos.west()))
-								&& isGrazable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is Grazable?
-			EnumFacing facing = null;
-			if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.north()))) {
-				facing = EnumFacing.NORTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() >= 0.7D
-						&& Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.south()))) {
-				facing = EnumFacing.SOUTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() >= 0.7D
-						&& Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.east()))) {
-				facing = EnumFacing.EAST;
-				if (Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() >= 0.7D
-						&& Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.west()))) {
-				facing = EnumFacing.WEST;
-				if (Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() >= 0.7D
-						&& Functions.getEntityCentre(this).x - Functions.getEntityBlockPos(this).getX() <= 0.9D) {
-					test2 = true;
-				}
-			}
-			if (facing != null && test && test2) {
-				this.setGrazingFrom(entityPos.offset(facing));
-				this.faceBlock(this.getGrazingFrom(), 10F, 10F);
-			}
-		}
-		return test && test2;
-
-	}
+	public boolean isGrazing() {
+        return isPFAdult() && aimAtGraze(GRAZE_ANIMATION, 1.22F, 0.2F, -0.02F, 135, true,
+                Material.LEAVES, Material.PLANTS, Material.GRASS);
+    }
 
 	@Override
 	public EnumCreatureAttribute getCreatureAttribute() {
@@ -400,17 +328,6 @@ public class EntityPrehistoricFloraTietasaura extends EntityPrehistoricFloraLand
 			launchAttack();
 		}
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		AnimationHandler.INSTANCE.updateAnimations(this);
 

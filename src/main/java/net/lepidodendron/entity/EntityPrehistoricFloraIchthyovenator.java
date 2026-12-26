@@ -17,14 +17,11 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraLandWadingBase;
 import net.lepidodendron.entity.render.entity.RenderIchthyovenator;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
-import net.lepidodendron.entity.util.PathNavigateGroundNoDeepWater;
 import net.lepidodendron.util.CustomTrigger;
-import net.lepidodendron.util.Functions;
 import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.world.biome.FishingRodDrops;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.material.EnumPushReaction;
-import net.minecraft.block.material.Material;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.Entity;
@@ -54,6 +51,9 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
+
+	// Jaw strike in ModelIchthyovenator.animFishing (game ticks).
+	private static final int FISHING_STRIKE_TICK = 685;
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 	public void onEntityUpdate() {
 		super.onEntityUpdate();
 		if (this.getAnimation() == DRINK_ANIMATION) {
-			if (this.getAnimationTick() == 690) {
+			if (this.getAnimationTick() == FISHING_STRIKE_TICK) {
 				if (this.world instanceof WorldServer) {
 					Vec3d eventpos = new Vec3d(this.getDrinkingFrom().getX() + 0.5, this.getDrinkingFrom().getY(), this.getDrinkingFrom().getZ() + 0.5);
 					for (int j = 0; (float) j < 200F; ++j) {
@@ -115,84 +115,9 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 		return 3200;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up(2)))) {
-			return false;
-		}
-
-		if (world.getBlockState(pos.offset(facing).offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up(2)))) {
-			return false;
-		}
-
-		return true;
-	}
-
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this).up();
-
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& this.onGround
-				&& this.isReallyInWater()
-				&& !PathNavigateGroundNoDeepWater.isTooDeep(this.world, entityPos)
-				&&
-				(
-						(this.world.getBlockState(entityPos.north(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(entityPos.east(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(entityPos.west(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(entityPos.offset(facing, 2));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
+	protected float getAdultFishingReach() {
+		return 4.2F;
 	}
 
 	@Override
@@ -219,7 +144,7 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -514,7 +439,7 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 
 		if (this.getAnimation() == DRINK_ANIMATION) {
 			//fish are generated with this block of code
-			if ((!world.isRemote) && this.getAnimationTick() == Math.round(this.getAnimation().getDuration() * 0.9F)) {
+			if ((!world.isRemote) && this.getAnimationTick() == FISHING_STRIKE_TICK) {
 				Item fishDrop = getFishDrop();
 				if(fishDrop != null) {
 					ItemStack stack = new ItemStack(fishDrop, 1);

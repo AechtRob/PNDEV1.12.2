@@ -12,12 +12,14 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Cyclodendron",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [" "],
+          [
+            " "
+          ],
           [
             "1"
           ],
@@ -29,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:cyclodendron"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:cyclodendron": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_cyclodendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cyclodendron"
     }
   ]
 }

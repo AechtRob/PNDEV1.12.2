@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Cladophlebis",
       "enable_visualize": false,
       "multiblock": {
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_cladophlebis",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cladophlebis"
     }
   ]
 }

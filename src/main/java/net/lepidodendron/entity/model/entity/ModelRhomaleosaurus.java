@@ -1,5 +1,6 @@
 package net.lepidodendron.entity.model.entity;
 
+import net.minecraft.util.math.MathHelper;
 import net.ilexiconn.llibrary.client.model.ModelAnimator;
 import net.ilexiconn.llibrary.client.model.tools.AdvancedModelRenderer;
 import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
@@ -1524,11 +1525,13 @@ public class ModelRhomaleosaurus extends ModelBasePalaeopedia {
 
         //this.body.offsetY = 1.50F;
 
-        this.faceTarget(f3, f4, 5, Neck1);
-        this.faceTarget(f3, f4, 5, Neck2);
-        this.faceTarget(f3, f4, 5, Neck3);
-        this.faceTarget(f3, f4, 5, Neck4);
-        this.faceTarget(f3, f4, 5, Head);
+        float neckYaw = MathHelper.clamp(MathHelper.wrapDegrees(f3), -90F, 90F);
+
+        this.faceTarget(neckYaw, f4, 3, Neck1);
+        this.faceTarget(neckYaw, f4, 3, Neck2);
+        this.faceTarget(neckYaw, f4, 3, Neck3);
+        this.faceTarget(neckYaw, f4, 3, Neck4);
+        this.faceTarget(neckYaw, f4, 3, Head);
 
         AdvancedModelRenderer[] fishTail = {this.Tail1, this.Tail2, this.Tail3, this.Tail4};
 

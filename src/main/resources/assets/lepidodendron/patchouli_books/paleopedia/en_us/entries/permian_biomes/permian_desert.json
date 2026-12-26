@@ -1,106 +1,17 @@
 {
-	"name": "Desert",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_permian.png",
-	"category": "lepidodendron:permian/permian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Permian Desert$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:permian_desert",
-			"imageid0": "lepidodendron:permian_desert",
-			"imageid1": "lepidodendron:permian_desert",
-			"imageid2": "lepidodendron:permian_desert",
-			"imageid3": "lepidodendron:permian_desert",
-			"imageid4": "lepidodendron:permian_desert",
-			"imageid5": "lepidodendron:permian_desert",
-			"imageid6": "lepidodendron:permian_desert",
-			"imageid7": "lepidodendron:permian_desert",
-			"imageid8": "lepidodendron:permian_desert",
-			"imageid9": "lepidodendron:permian_desert",
-			"imageid10": "lepidodendron:permian_desert",
-			"imageid11": "lepidodendron:permian_desert",
-			"imageid12": "lepidodendron:permian_desert",
-			"imageid13": "lepidodendron:permian_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:permian_desert",
-			"imageid0": "lepidodendron:permian_desert",
-			"imageid1": "lepidodendron:permian_desert",
-			"imageid2": "lepidodendron:permian_desert",
-			"imageid3": "lepidodendron:permian_desert",
-			"imageid4": "lepidodendron:permian_desert",
-			"imageid5": "lepidodendron:permian_desert",
-			"imageid6": "lepidodendron:permian_desert",
-			"imageid7": "lepidodendron:permian_desert",
-			"imageid8": "lepidodendron:permian_desert",
-			"imageid9": "lepidodendron:permian_desert",
-			"imageid10": "lepidodendron:permian_desert",
-			"imageid11": "lepidodendron:permian_desert",
-			"imageid12": "lepidodendron:permian_desert",
-			"imageid13": "lepidodendron:permian_desert",
-			"imageid14": "lepidodendron:permian_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:permian_desert",
-			"imageid0": "lepidodendron:permian_desert",
-			"imageid1": "lepidodendron:permian_desert",
-			"imageid2": "lepidodendron:permian_desert",
-			"imageid3": "lepidodendron:permian_desert",
-			"imageid4": "lepidodendron:permian_desert",
-			"imageid5": "lepidodendron:permian_desert",
-			"imageid6": "lepidodendron:permian_desert",
-			"imageid7": "lepidodendron:permian_desert",
-			"imageid8": "lepidodendron:permian_desert",
-			"imageid9": "lepidodendron:permian_desert",
-			"imageid10": "lepidodendron:permian_desert",
-			"imageid11": "lepidodendron:permian_desert",
-			"imageid12": "lepidodendron:permian_desert",
-			"imageid13": "lepidodendron:permian_desert",
-			"imageid14": "lepidodendron:permian_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:permian_desert",
-			"imageid0": "lepidodendron:permian_desert",
-			"imageid1": "lepidodendron:permian_desert",
-			"imageid2": "lepidodendron:permian_desert",
-			"imageid3": "lepidodendron:permian_desert",
-			"imageid4": "lepidodendron:permian_desert",
-			"imageid5": "lepidodendron:permian_desert",
-			"imageid6": "lepidodendron:permian_desert",
-			"imageid7": "lepidodendron:permian_desert",
-			"imageid8": "lepidodendron:permian_desert",
-			"imageid9": "lepidodendron:permian_desert",
-			"imageid10": "lepidodendron:permian_desert",
-			"imageid11": "lepidodendron:permian_desert",
-			"imageid12": "lepidodendron:permian_desert",
-			"imageid13": "lepidodendron:permian_desert",
-			"imageid14": "lepidodendron:permian_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:permian_desert",
-			"imageid0": "lepidodendron:permian_desert",
-			"imageid1": "lepidodendron:permian_desert",
-			"imageid2": "lepidodendron:permian_desert",
-			"imageid3": "lepidodendron:permian_desert",
-			"imageid4": "lepidodendron:permian_desert",
-			"imageid5": "lepidodendron:permian_desert",
-			"imageid6": "lepidodendron:permian_desert",
-			"imageid7": "lepidodendron:permian_desert",
-			"imageid8": "lepidodendron:permian_desert",
-			"imageid9": "lepidodendron:permian_desert",
-			"imageid10": "lepidodendron:permian_desert",
-			"imageid11": "lepidodendron:permian_desert",
-			"imageid12": "lepidodendron:permian_desert",
-			"imageid13": "lepidodendron:permian_desert",
-			"imageid14": "lepidodendron:permian_desert"
-		}
-	]
+  "name": "Desert",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_permian.png",
+  "category": "lepidodendron:permian/permian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Permian Desert$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "permian_biomes/permian_desert",
+      "registry": "lepidodendron:permian_desert"
+    }
+  ]
 }

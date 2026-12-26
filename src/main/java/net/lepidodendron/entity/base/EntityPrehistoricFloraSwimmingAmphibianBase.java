@@ -73,6 +73,11 @@ public abstract class EntityPrehistoricFloraSwimmingAmphibianBase extends Entity
         }
     }
 
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedSwimmingAmphibian() <= 0;
+    }
+
     protected abstract float getAISpeedSwimmingAmphibian();
     protected boolean isWaterNavigator;
     protected boolean isSeekingWater;
@@ -212,7 +217,7 @@ public abstract class EntityPrehistoricFloraSwimmingAmphibianBase extends Entity
         if (this.isReallyInWater()) return;
         if (this.getAnimation() != null) {
             if (this.getAnimation() == NO_ANIMATION && !world.isRemote) {
-                this.setAnimation(ROAR_ANIMATION);
+                IdleAnimation.start(this, ROAR_ANIMATION);
                 SoundEvent soundevent = this.getAmbientSound();
 
                 if (soundevent != null)

@@ -2488,13 +2488,18 @@ public class ModelGastonia extends ModelBasePalaeopedia {
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) {
             animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
-        else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The roar/warn anim
+        else if (ee.getAnimation() == ee.ROAR_ANIMATION || ee.getAnimation() == ee.NOISE_ANIMATION) { //The roar/warn anim
             animRoar(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.HIDE_ANIMATION) { //The roar/warn anim
             animHide(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
 
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            float tick = ee.getAnimationTick() + partialTickTime;
+            float weight = Math.min(1F, Math.min(tick, ee.DRINK_ANIMATION.getDuration() - tick) / 15F);
+            this.neck.rotateAngleX += 0.48F * Math.max(0F, weight);
+        }
     }
 
     public void animGraze(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {

@@ -928,6 +928,9 @@ public class ModelBeipiaosaurus extends ModelBasePalaeopedia {
         }
 
 
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+        }
     }
     public void animIdle(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraBeipiaosaurus entity = (EntityPrehistoricFloraBeipiaosaurus) entitylivingbaseIn;

@@ -663,6 +663,7 @@ public class ModelOmeisaurus extends ModelBasePalaeopedia {
         }
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) { //The leaves grazing anim
             animDrink(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            this.neck.rotateAngleX -= ee.wadingDrinkPitch(partialTickTime);
         }
         else if (ee.getAnimation() == ee.LOOK_ANIMATION) { //The leaves grazing anim
             animLook(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

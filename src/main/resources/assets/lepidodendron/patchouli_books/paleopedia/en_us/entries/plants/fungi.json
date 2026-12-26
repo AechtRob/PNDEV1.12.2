@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Pleistocene [ - present]$(br2)$(l)Habitat:$() Terrestrial$(br2)>Fungi"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Spotted Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Tufting Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -50,7 +50,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Yellow Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -69,7 +69,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Russet Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -88,7 +88,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Firey Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -107,7 +107,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Pale Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -126,7 +126,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Beige Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -145,7 +145,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Brown Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -164,7 +164,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Gray Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -183,7 +183,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Orange Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -202,7 +202,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Trumpet Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -221,7 +221,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Creamy Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -240,7 +240,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Small Ball Fungus",
       "enable_visualize": false,
       "multiblock": {
@@ -262,6 +262,10 @@
       "advancement": "lepidodendron:pf_adv_book_fungi",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/fungi"
     }
   ]
 }

@@ -8,6 +8,7 @@ import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.block.base.IPottable;
 import net.lepidodendron.block.base.SeedSporeBushBase;
 import net.lepidodendron.creativetab.TabLepidodendronPlants;
+import net.lepidodendron.item.ItemCollectionEnvelope;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.block.Block;
@@ -23,7 +24,7 @@ import net.minecraft.entity.item.EntityItem;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Items;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemBlock;
+import net.lepidodendron.item.ItemBlockOrchid;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
@@ -57,7 +58,7 @@ public class BlockOrchidPyramidal extends ElementsLepidodendronMod.ModElement {
 	@Override
 	public void initElements() {
 		elements.blocks.add(() -> new BlockCustomFlower());
-		elements.items.add(() -> new ItemBlock(block).setRegistryName(block.getRegistryName()));
+		elements.items.add(() -> new ItemBlockOrchid(block).setRegistryName(block.getRegistryName()));
 	}
 
 	@SideOnly(Side.CLIENT)
@@ -65,6 +66,8 @@ public class BlockOrchidPyramidal extends ElementsLepidodendronMod.ModElement {
 	public void registerModels(ModelRegistryEvent event) {
 		ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 0,
 				new ModelResourceLocation("lepidodendron:orchid_pyramidal", "inventory"));
+		ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 1,
+				new ModelResourceLocation("lepidodendron:orchid_pyramidal_seeds", "inventory"));
 	}
 
 	@Override
@@ -152,7 +155,7 @@ public class BlockOrchidPyramidal extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public ItemStack getPickBlock(IBlockState state, RayTraceResult target, World world, BlockPos pos, EntityPlayer player) {
-			return new ItemStack(Item.getItemFromBlock(this), 1, this.damageDropped(state));
+			return new ItemStack(Item.getItemFromBlock(this), 1, this.getMetaFromState(state));
 		}
 
 		@Override
@@ -186,15 +189,23 @@ public class BlockOrchidPyramidal extends ElementsLepidodendronMod.ModElement {
 		}
 
 		public int getMetaFromState(IBlockState state) {
-			int i = 0;
-			if (!(Boolean) state.getValue(SEEDS))
-				i |= 1;
-			return i;
+			return state.getValue(SEEDS) ? 1 : 0;
 		}
 
 		@Override
 		public boolean onBlockActivated(World world, BlockPos pos, IBlockState state, EntityPlayer player, EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ)
 		{
+			// Let the envelope collect seeds through its normal onItemUse handler.
+			if (player.capabilities.allowEdit && state.getValue(SEEDS)) {
+				ItemStack held = player.getHeldItem(hand);
+				if (hand == EnumHand.MAIN_HAND && held.isEmpty()) {
+					held = player.getHeldItemOffhand();
+				}
+				if (held.getItem() == ItemCollectionEnvelope.block
+						&& (!held.hasTagCompound() || held.getTagCompound().getString("plant").isEmpty())) {
+					return false;
+				}
+			}
 			if ((!player.capabilities.allowEdit) || state.getValue(SEEDS) || (player.getHeldItemMainhand().getItem() != new ItemStack(BlockOrchidPyramidal.block, (int) (1)).getItem()) || !LepidodendronConfig.doPropagation)
 			{
 				return true;

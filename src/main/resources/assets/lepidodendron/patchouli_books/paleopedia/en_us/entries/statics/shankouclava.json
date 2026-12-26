@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Chordata$(br)>Tunicata"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "S. anningense",
 			"enable_visualize": false,
 			"multiblock": {
@@ -35,6 +35,10 @@
 			"advancement": "lepidodendron:pf_adv_book_shankouclava",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/shankouclava"
 		}
 	]
 }

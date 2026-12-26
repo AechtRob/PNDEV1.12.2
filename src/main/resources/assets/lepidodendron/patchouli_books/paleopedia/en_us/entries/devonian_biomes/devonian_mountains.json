@@ -1,106 +1,17 @@
 {
-	"name": "Mountains",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_devonian.png",
-	"category": "lepidodendron:devonian/devonian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Devonian Mountains$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:devonian_mountains",
-			"imageid0": "lepidodendron:devonian_mountains",
-			"imageid1": "lepidodendron:devonian_mountains",
-			"imageid2": "lepidodendron:devonian_mountains",
-			"imageid3": "lepidodendron:devonian_mountains",
-			"imageid4": "lepidodendron:devonian_mountains",
-			"imageid5": "lepidodendron:devonian_mountains",
-			"imageid6": "lepidodendron:devonian_mountains",
-			"imageid7": "lepidodendron:devonian_mountains",
-			"imageid8": "lepidodendron:devonian_mountains",
-			"imageid9": "lepidodendron:devonian_mountains",
-			"imageid10": "lepidodendron:devonian_mountains",
-			"imageid11": "lepidodendron:devonian_mountains",
-			"imageid12": "lepidodendron:devonian_mountains",
-			"imageid13": "lepidodendron:devonian_mountains"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:devonian_mountains",
-			"imageid0": "lepidodendron:devonian_mountains",
-			"imageid1": "lepidodendron:devonian_mountains",
-			"imageid2": "lepidodendron:devonian_mountains",
-			"imageid3": "lepidodendron:devonian_mountains",
-			"imageid4": "lepidodendron:devonian_mountains",
-			"imageid5": "lepidodendron:devonian_mountains",
-			"imageid6": "lepidodendron:devonian_mountains",
-			"imageid7": "lepidodendron:devonian_mountains",
-			"imageid8": "lepidodendron:devonian_mountains",
-			"imageid9": "lepidodendron:devonian_mountains",
-			"imageid10": "lepidodendron:devonian_mountains",
-			"imageid11": "lepidodendron:devonian_mountains",
-			"imageid12": "lepidodendron:devonian_mountains",
-			"imageid13": "lepidodendron:devonian_mountains",
-			"imageid14": "lepidodendron:devonian_mountains"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:devonian_mountains",
-			"imageid0": "lepidodendron:devonian_mountains",
-			"imageid1": "lepidodendron:devonian_mountains",
-			"imageid2": "lepidodendron:devonian_mountains",
-			"imageid3": "lepidodendron:devonian_mountains",
-			"imageid4": "lepidodendron:devonian_mountains",
-			"imageid5": "lepidodendron:devonian_mountains",
-			"imageid6": "lepidodendron:devonian_mountains",
-			"imageid7": "lepidodendron:devonian_mountains",
-			"imageid8": "lepidodendron:devonian_mountains",
-			"imageid9": "lepidodendron:devonian_mountains",
-			"imageid10": "lepidodendron:devonian_mountains",
-			"imageid11": "lepidodendron:devonian_mountains",
-			"imageid12": "lepidodendron:devonian_mountains",
-			"imageid13": "lepidodendron:devonian_mountains",
-			"imageid14": "lepidodendron:devonian_mountains"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:devonian_mountains",
-			"imageid0": "lepidodendron:devonian_mountains",
-			"imageid1": "lepidodendron:devonian_mountains",
-			"imageid2": "lepidodendron:devonian_mountains",
-			"imageid3": "lepidodendron:devonian_mountains",
-			"imageid4": "lepidodendron:devonian_mountains",
-			"imageid5": "lepidodendron:devonian_mountains",
-			"imageid6": "lepidodendron:devonian_mountains",
-			"imageid7": "lepidodendron:devonian_mountains",
-			"imageid8": "lepidodendron:devonian_mountains",
-			"imageid9": "lepidodendron:devonian_mountains",
-			"imageid10": "lepidodendron:devonian_mountains",
-			"imageid11": "lepidodendron:devonian_mountains",
-			"imageid12": "lepidodendron:devonian_mountains",
-			"imageid13": "lepidodendron:devonian_mountains",
-			"imageid14": "lepidodendron:devonian_mountains"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:devonian_mountains",
-			"imageid0": "lepidodendron:devonian_mountains",
-			"imageid1": "lepidodendron:devonian_mountains",
-			"imageid2": "lepidodendron:devonian_mountains",
-			"imageid3": "lepidodendron:devonian_mountains",
-			"imageid4": "lepidodendron:devonian_mountains",
-			"imageid5": "lepidodendron:devonian_mountains",
-			"imageid6": "lepidodendron:devonian_mountains",
-			"imageid7": "lepidodendron:devonian_mountains",
-			"imageid8": "lepidodendron:devonian_mountains",
-			"imageid9": "lepidodendron:devonian_mountains",
-			"imageid10": "lepidodendron:devonian_mountains",
-			"imageid11": "lepidodendron:devonian_mountains",
-			"imageid12": "lepidodendron:devonian_mountains",
-			"imageid13": "lepidodendron:devonian_mountains",
-			"imageid14": "lepidodendron:devonian_mountains"
-		}
-	]
+  "name": "Mountains",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Devonian Mountains$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "devonian_biomes/devonian_mountains",
+      "registry": "lepidodendron:devonian_mountains"
+    }
+  ]
 }

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.minecraft.block.material.Material;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -236,7 +238,7 @@ public class EntityPrehistoricFloraAetosauroides extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -497,5 +499,11 @@ public class EntityPrehistoricFloraAetosauroides extends EntityPrehistoricFloraL
     }
     public static float getScaler(String variant) {
         return 0.62F;
+    }
+
+    @Override
+    public boolean isDrinking() {
+        return aimAtGraze(DRINK_ANIMATION, 0.46F, 0.08F, -0.02F, 53, false,
+                Material.GROUND, Material.GRASS);
     }
 }

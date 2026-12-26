@@ -1,106 +1,17 @@
 {
-	"name": "Lush Patch",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_silurian.png",
-	"category": "lepidodendron:silurian/silurian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Silurian Lush Patch$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:silurian_lush_patch",
-			"imageid0": "lepidodendron:silurian_lush_patch",
-			"imageid1": "lepidodendron:silurian_lush_patch",
-			"imageid2": "lepidodendron:silurian_lush_patch",
-			"imageid3": "lepidodendron:silurian_lush_patch",
-			"imageid4": "lepidodendron:silurian_lush_patch",
-			"imageid5": "lepidodendron:silurian_lush_patch",
-			"imageid6": "lepidodendron:silurian_lush_patch",
-			"imageid7": "lepidodendron:silurian_lush_patch",
-			"imageid8": "lepidodendron:silurian_lush_patch",
-			"imageid9": "lepidodendron:silurian_lush_patch",
-			"imageid10": "lepidodendron:silurian_lush_patch",
-			"imageid11": "lepidodendron:silurian_lush_patch",
-			"imageid12": "lepidodendron:silurian_lush_patch",
-			"imageid13": "lepidodendron:silurian_lush_patch"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:silurian_lush_patch",
-			"imageid0": "lepidodendron:silurian_lush_patch",
-			"imageid1": "lepidodendron:silurian_lush_patch",
-			"imageid2": "lepidodendron:silurian_lush_patch",
-			"imageid3": "lepidodendron:silurian_lush_patch",
-			"imageid4": "lepidodendron:silurian_lush_patch",
-			"imageid5": "lepidodendron:silurian_lush_patch",
-			"imageid6": "lepidodendron:silurian_lush_patch",
-			"imageid7": "lepidodendron:silurian_lush_patch",
-			"imageid8": "lepidodendron:silurian_lush_patch",
-			"imageid9": "lepidodendron:silurian_lush_patch",
-			"imageid10": "lepidodendron:silurian_lush_patch",
-			"imageid11": "lepidodendron:silurian_lush_patch",
-			"imageid12": "lepidodendron:silurian_lush_patch",
-			"imageid13": "lepidodendron:silurian_lush_patch",
-			"imageid14": "lepidodendron:silurian_lush_patch"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:silurian_lush_patch",
-			"imageid0": "lepidodendron:silurian_lush_patch",
-			"imageid1": "lepidodendron:silurian_lush_patch",
-			"imageid2": "lepidodendron:silurian_lush_patch",
-			"imageid3": "lepidodendron:silurian_lush_patch",
-			"imageid4": "lepidodendron:silurian_lush_patch",
-			"imageid5": "lepidodendron:silurian_lush_patch",
-			"imageid6": "lepidodendron:silurian_lush_patch",
-			"imageid7": "lepidodendron:silurian_lush_patch",
-			"imageid8": "lepidodendron:silurian_lush_patch",
-			"imageid9": "lepidodendron:silurian_lush_patch",
-			"imageid10": "lepidodendron:silurian_lush_patch",
-			"imageid11": "lepidodendron:silurian_lush_patch",
-			"imageid12": "lepidodendron:silurian_lush_patch",
-			"imageid13": "lepidodendron:silurian_lush_patch",
-			"imageid14": "lepidodendron:silurian_lush_patch"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:silurian_lush_patch",
-			"imageid0": "lepidodendron:silurian_lush_patch",
-			"imageid1": "lepidodendron:silurian_lush_patch",
-			"imageid2": "lepidodendron:silurian_lush_patch",
-			"imageid3": "lepidodendron:silurian_lush_patch",
-			"imageid4": "lepidodendron:silurian_lush_patch",
-			"imageid5": "lepidodendron:silurian_lush_patch",
-			"imageid6": "lepidodendron:silurian_lush_patch",
-			"imageid7": "lepidodendron:silurian_lush_patch",
-			"imageid8": "lepidodendron:silurian_lush_patch",
-			"imageid9": "lepidodendron:silurian_lush_patch",
-			"imageid10": "lepidodendron:silurian_lush_patch",
-			"imageid11": "lepidodendron:silurian_lush_patch",
-			"imageid12": "lepidodendron:silurian_lush_patch",
-			"imageid13": "lepidodendron:silurian_lush_patch",
-			"imageid14": "lepidodendron:silurian_lush_patch"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:silurian_lush_patch",
-			"imageid0": "lepidodendron:silurian_lush_patch",
-			"imageid1": "lepidodendron:silurian_lush_patch",
-			"imageid2": "lepidodendron:silurian_lush_patch",
-			"imageid3": "lepidodendron:silurian_lush_patch",
-			"imageid4": "lepidodendron:silurian_lush_patch",
-			"imageid5": "lepidodendron:silurian_lush_patch",
-			"imageid6": "lepidodendron:silurian_lush_patch",
-			"imageid7": "lepidodendron:silurian_lush_patch",
-			"imageid8": "lepidodendron:silurian_lush_patch",
-			"imageid9": "lepidodendron:silurian_lush_patch",
-			"imageid10": "lepidodendron:silurian_lush_patch",
-			"imageid11": "lepidodendron:silurian_lush_patch",
-			"imageid12": "lepidodendron:silurian_lush_patch",
-			"imageid13": "lepidodendron:silurian_lush_patch",
-			"imageid14": "lepidodendron:silurian_lush_patch"
-		}
-	]
+  "name": "Lush Patch",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Silurian Lush Patch$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "silurian_biomes/silurian_lush_patch",
+      "registry": "lepidodendron:silurian_lush_patch"
+    }
+  ]
 }

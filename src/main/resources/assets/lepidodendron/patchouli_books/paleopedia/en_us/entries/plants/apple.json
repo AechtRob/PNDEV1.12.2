@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Apple",
       "enable_visualize": false,
       "multiblock": {
@@ -163,6 +163,10 @@
       "advancement": "lepidodendron:pf_adv_book_apple",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/apple"
     }
   ]
 }

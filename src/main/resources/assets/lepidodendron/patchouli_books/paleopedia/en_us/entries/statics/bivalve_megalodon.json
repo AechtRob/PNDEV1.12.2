@@ -12,19 +12,114 @@
 			"text": "$(l)Temporal Range:$() Devonian - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Bivalvia$(br)>Megalodontida$(br)>Megalodontidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "Megalodon sp.",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bivalve_megalodon",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Megalodon sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_megalodon"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_megalodon": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Megalodon sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_megalodon"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_megalodon": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Megalodon sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_megalodon"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_megalodon": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Megalodon sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_megalodon"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_megalodon": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Megalodon sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_megalodon"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_megalodon": 4
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_megalodon",
@@ -35,6 +130,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_megalodon",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Punch/Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_megalodon"
 		}
 	]
 }

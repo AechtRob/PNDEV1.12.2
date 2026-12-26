@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Scarburgia",
       "enable_visualize": false,
       "multiblock": {
@@ -379,12 +379,19 @@
           "E": "lepidodendron:podocarp_log[facing=west]",
           "F": "lepidodendron:podocarp_log[facing=east]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:scarburgia_leaves_berries": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_scarburgia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/scarburgia"
     }
   ]
 }

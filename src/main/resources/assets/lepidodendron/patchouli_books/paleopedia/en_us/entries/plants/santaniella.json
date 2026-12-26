@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Santaniella",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:santaniella"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:santaniella": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_santaniella",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/santaniella"
     }
   ]
 }

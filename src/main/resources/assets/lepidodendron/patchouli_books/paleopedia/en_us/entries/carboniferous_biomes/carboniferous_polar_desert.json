@@ -1,106 +1,17 @@
 {
-	"name": "Polar Desert",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_carboniferous.png",
-	"category": "lepidodendron:carboniferous/carboniferous_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Carboniferous Polar Desert$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:carboniferous_polar_desert",
-			"imageid0": "lepidodendron:carboniferous_polar_desert",
-			"imageid1": "lepidodendron:carboniferous_polar_desert",
-			"imageid2": "lepidodendron:carboniferous_polar_desert",
-			"imageid3": "lepidodendron:carboniferous_polar_desert",
-			"imageid4": "lepidodendron:carboniferous_polar_desert",
-			"imageid5": "lepidodendron:carboniferous_polar_desert",
-			"imageid6": "lepidodendron:carboniferous_polar_desert",
-			"imageid7": "lepidodendron:carboniferous_polar_desert",
-			"imageid8": "lepidodendron:carboniferous_polar_desert",
-			"imageid9": "lepidodendron:carboniferous_polar_desert",
-			"imageid10": "lepidodendron:carboniferous_polar_desert",
-			"imageid11": "lepidodendron:carboniferous_polar_desert",
-			"imageid12": "lepidodendron:carboniferous_polar_desert",
-			"imageid13": "lepidodendron:carboniferous_polar_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:carboniferous_polar_desert",
-			"imageid0": "lepidodendron:carboniferous_polar_desert",
-			"imageid1": "lepidodendron:carboniferous_polar_desert",
-			"imageid2": "lepidodendron:carboniferous_polar_desert",
-			"imageid3": "lepidodendron:carboniferous_polar_desert",
-			"imageid4": "lepidodendron:carboniferous_polar_desert",
-			"imageid5": "lepidodendron:carboniferous_polar_desert",
-			"imageid6": "lepidodendron:carboniferous_polar_desert",
-			"imageid7": "lepidodendron:carboniferous_polar_desert",
-			"imageid8": "lepidodendron:carboniferous_polar_desert",
-			"imageid9": "lepidodendron:carboniferous_polar_desert",
-			"imageid10": "lepidodendron:carboniferous_polar_desert",
-			"imageid11": "lepidodendron:carboniferous_polar_desert",
-			"imageid12": "lepidodendron:carboniferous_polar_desert",
-			"imageid13": "lepidodendron:carboniferous_polar_desert",
-			"imageid14": "lepidodendron:carboniferous_polar_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:carboniferous_polar_desert",
-			"imageid0": "lepidodendron:carboniferous_polar_desert",
-			"imageid1": "lepidodendron:carboniferous_polar_desert",
-			"imageid2": "lepidodendron:carboniferous_polar_desert",
-			"imageid3": "lepidodendron:carboniferous_polar_desert",
-			"imageid4": "lepidodendron:carboniferous_polar_desert",
-			"imageid5": "lepidodendron:carboniferous_polar_desert",
-			"imageid6": "lepidodendron:carboniferous_polar_desert",
-			"imageid7": "lepidodendron:carboniferous_polar_desert",
-			"imageid8": "lepidodendron:carboniferous_polar_desert",
-			"imageid9": "lepidodendron:carboniferous_polar_desert",
-			"imageid10": "lepidodendron:carboniferous_polar_desert",
-			"imageid11": "lepidodendron:carboniferous_polar_desert",
-			"imageid12": "lepidodendron:carboniferous_polar_desert",
-			"imageid13": "lepidodendron:carboniferous_polar_desert",
-			"imageid14": "lepidodendron:carboniferous_polar_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:carboniferous_polar_desert",
-			"imageid0": "lepidodendron:carboniferous_polar_desert",
-			"imageid1": "lepidodendron:carboniferous_polar_desert",
-			"imageid2": "lepidodendron:carboniferous_polar_desert",
-			"imageid3": "lepidodendron:carboniferous_polar_desert",
-			"imageid4": "lepidodendron:carboniferous_polar_desert",
-			"imageid5": "lepidodendron:carboniferous_polar_desert",
-			"imageid6": "lepidodendron:carboniferous_polar_desert",
-			"imageid7": "lepidodendron:carboniferous_polar_desert",
-			"imageid8": "lepidodendron:carboniferous_polar_desert",
-			"imageid9": "lepidodendron:carboniferous_polar_desert",
-			"imageid10": "lepidodendron:carboniferous_polar_desert",
-			"imageid11": "lepidodendron:carboniferous_polar_desert",
-			"imageid12": "lepidodendron:carboniferous_polar_desert",
-			"imageid13": "lepidodendron:carboniferous_polar_desert",
-			"imageid14": "lepidodendron:carboniferous_polar_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:carboniferous_polar_desert",
-			"imageid0": "lepidodendron:carboniferous_polar_desert",
-			"imageid1": "lepidodendron:carboniferous_polar_desert",
-			"imageid2": "lepidodendron:carboniferous_polar_desert",
-			"imageid3": "lepidodendron:carboniferous_polar_desert",
-			"imageid4": "lepidodendron:carboniferous_polar_desert",
-			"imageid5": "lepidodendron:carboniferous_polar_desert",
-			"imageid6": "lepidodendron:carboniferous_polar_desert",
-			"imageid7": "lepidodendron:carboniferous_polar_desert",
-			"imageid8": "lepidodendron:carboniferous_polar_desert",
-			"imageid9": "lepidodendron:carboniferous_polar_desert",
-			"imageid10": "lepidodendron:carboniferous_polar_desert",
-			"imageid11": "lepidodendron:carboniferous_polar_desert",
-			"imageid12": "lepidodendron:carboniferous_polar_desert",
-			"imageid13": "lepidodendron:carboniferous_polar_desert",
-			"imageid14": "lepidodendron:carboniferous_polar_desert"
-		}
-	]
+  "name": "Polar Desert",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_carboniferous.png",
+  "category": "lepidodendron:carboniferous/carboniferous_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Carboniferous Polar Desert$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "carboniferous_biomes/carboniferous_polar_desert",
+      "registry": "lepidodendron:carboniferous_polar_desert"
+    }
+  ]
 }

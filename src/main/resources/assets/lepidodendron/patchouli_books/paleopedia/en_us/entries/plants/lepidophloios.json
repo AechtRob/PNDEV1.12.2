@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lepidophloios",
       "enable_visualize": false,
       "multiblock": {
@@ -526,9 +526,245 @@
       }
     },
     {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidophloios 1",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            " DDD ",
+            "DDDDD",
+            "DDADD",
+            "DDDDD",
+            " DDD "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  C  ",
+            "  A  ",
+            "BA0AB",
+            "  A  ",
+            "  C  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lepidophloios_log[facing=south]",
+          "A": "lepidodendron:lepidophloios_log[facing=south]",
+          "B": "lepidodendron:lepidophloios_log[facing=west]",
+          "C": "lepidodendron:lepidophloios_log[facing=up]",
+          "D": "lepidodendron:lepidophloios_leaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidophloios 2",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " C ",
+            "B0B",
+            " C "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lepidophloios_log[facing=south]",
+          "A": "lepidodendron:lepidophloios_log[facing=south]",
+          "B": "lepidodendron:lepidophloios_log[facing=west]",
+          "C": "lepidodendron:lepidophloios_log[facing=up]",
+          "D": "lepidodendron:lepidophloios_leaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
       "advancement": "lepidodendron:pf_adv_book_lepidophloios",
       "type": "text",
       "text": "For general details on the Lepidodendrales Order, see $(l:plants/lepidodendron)Lepidodendron$(/l). Lepiodophloios is member of this Order, very similar to Lepidodendron, but which had spores enclosed in a fleshy layer for protection, somewhat like fruit."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lepidophloios"
     }
   ]
 }

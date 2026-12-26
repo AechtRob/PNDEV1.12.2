@@ -65,7 +65,7 @@ public class EntityPrehistoricFloraIncisivosaurus extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 
 	}
@@ -95,52 +95,10 @@ public class EntityPrehistoricFloraIncisivosaurus extends EntityPrehistoricFlora
 		return 400;
 	}
 
-	public boolean isDrinking()
-	{
-		//Is GRAZING!
-		EnumFacing facing = this.getAdjustedHorizontalFacing();
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&& (this.world.getBlockState(this.getPosition().offset(facing)).getMaterial() == Material.GRASS
-				|| this.world.getBlockState(this.getPosition().offset(facing)).getMaterial() == Material.PLANTS
-				|| this.world.getBlockState(this.getPosition().offset(facing)).getMaterial() == Material.LEAVES)
-		);
-		if (test) {
-			//Which one is water?
-			facing = null;
-			if (this.world.getBlockState(this.getPosition().north()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().north()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().north()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(this.getPosition().south()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().south()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().south()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(this.getPosition().east()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().east()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().east()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(this.getPosition().west()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().west()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().west()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(this.getPosition().offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
-
-	}
+	public boolean isDrinking() {
+        return !getIsMoving() && aimAtGraze(DRINK_ANIMATION, 0.32F, 0.25F, 0F, 123, false,
+                Material.GRASS, Material.PLANTS, Material.LEAVES);
+    }
 
 	@Override
 	public int getEatLength() {

@@ -12,31 +12,45 @@
       "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sublepidodendron",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            " "
+            "T"
           ],
           [
-            "1"
+            "S"
+          ],
+          [
+            "S"
+          ],
+          [
+            "S"
           ],
           [
             "0"
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:sublepidodendron[age=0,bottom=true,stage=1]"
+          "0": "lepidodendron:sublepidodendron[age=0,bottom=true,stage=0]",
+          "T": "lepidodendron:sublepidodendron[age=0,bottom=false,stage=3]",
+          "S": "lepidodendron:sublepidodendron[age=0,bottom=false,stage=0]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:sublepidodendron": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_sublepidodendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sublepidodendron"
     }
   ]
 }

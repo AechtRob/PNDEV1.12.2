@@ -1,0 +1,53 @@
+{
+  "name": "Triassic Biomes",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Triassic",
+      "biomeIndex": {
+        "triassic_biomes/triassic_beach": "pf_adv_biomes_triassic_beach_mixed",
+        "triassic_biomes/triassic_beach_black": "pf_adv_biomes_triassic_biome_triassic_beach_black",
+        "triassic_biomes/triassic_beach_white": "pf_adv_biomes_triassic_biome_triassic_beach_white",
+        "triassic_biomes/triassic_cathay_lakes": "pf_adv_biomes_triassic_biome_triassic_china_lakes",
+        "triassic_biomes/triassic_china_swamp": "pf_adv_biomes_triassic_china_trees_mixed",
+        "triassic_biomes/triassic_chinle_flats": "pf_adv_biomes_triassic_chinle_flats_mixed",
+        "triassic_biomes/triassic_delta_flats": "pf_adv_biomes_triassic_delta_flats_mixed",
+        "triassic_biomes/triassic_desert_plateau": "pf_adv_biomes_triassic_desert_sandy_mixed",
+        "triassic_biomes/triassic_desert_pleuromeia_beds": "pf_adv_biomes_triassic_biome_triassic_desert_pleuromeia_beds",
+        "triassic_biomes/triassic_desert_rocky": "pf_adv_biomes_triassic_desert_sandy_mixed",
+        "triassic_biomes/triassic_desert_sandy": "pf_adv_biomes_triassic_desert_sandy_mixed",
+        "triassic_biomes/triassic_estuary": "pf_adv_biomes_triassic_estuary_mixed",
+        "triassic_biomes/triassic_flooded_forest": "pf_adv_biomes_triassic_flooded_forest_mixed",
+        "triassic_biomes/triassic_gondwanan_forest": "pf_adv_biomes_triassic_gondwanan_forest_mixed",
+        "triassic_biomes/triassic_gondwanan_forest_clearing": "pf_adv_biomes_triassic_gondwanan_forest_clearing_mixed",
+        "triassic_biomes/triassic_gondwanan_forest_dry_bayou": "pf_adv_biomes_triassic_biome_triassic_gondwanan_forest_dry_bayou",
+        "triassic_biomes/triassic_gondwanan_plain": "pf_adv_biomes_triassic_gondwanan_plain_mixed",
+        "triassic_biomes/triassic_horsetails": "pf_adv_biomes_triassic_horsetails_mixed",
+        "triassic_biomes/triassic_karoo_forest": "pf_adv_biomes_triassic_karoo_forest_mixed",
+        "triassic_biomes/triassic_karoo_plains": "pf_adv_biomes_triassic_biome_triassic_karoo_plains",
+        "triassic_biomes/triassic_karoo_swamp": "pf_adv_biomes_triassic_karoo_swamp_mixed",
+        "triassic_biomes/triassic_karoo_swamp_copse": "pf_adv_biomes_triassic_karoo_swamp_mixed",
+        "triassic_biomes/triassic_lossiemouth": "pf_adv_biomes_triassic_lossiemouth_mixed",
+        "triassic_biomes/triassic_madagascar_flats": "pf_adv_biomes_triassic_biome_triassic_madagascar_flats",
+        "triassic_biomes/triassic_mountains": "pf_adv_biomes_triassic_biome_triassic_mountains",
+        "triassic_biomes/triassic_ocean": "pf_adv_biomes_triassic_biome_triassic_ocean",
+        "triassic_biomes/triassic_ocean_clam_beds": "pf_adv_biomes_triassic_biome_triassic_ocean_clam_beds",
+        "triassic_biomes/triassic_ocean_reef": "pf_adv_biomes_triassic_biome_triassic_ocean_reef",
+        "triassic_biomes/triassic_ocean_shore": "pf_adv_biomes_triassic_biome_triassic_ocean_shore",
+        "triassic_biomes/triassic_river": "pf_adv_biomes_triassic_biome_triassic_river",
+        "triassic_biomes/triassic_riverbank": "pf_adv_biomes_triassic_riverbank_mixed",
+        "triassic_biomes/triassic_volcanic_islands": "pf_adv_biomes_triassic_biome_triassic_volcanic_islands",
+        "triassic_biomes/triassic_warm_lakeland": "pf_adv_biomes_triassic_warm_lakeland_mixed",
+        "triassic_biomes/triassic_warm_volcanic_hills": "pf_adv_biomes_triassic_warm_lakeland_mixed",
+        "triassic_biomes/triassic_warm_volcanic_hills_valley": "pf_adv_biomes_triassic_warm_volcanic_hills_valley_mixed",
+        "triassic_biomes/triassic_woodland": "pf_adv_biomes_triassic_woodland_mixed",
+        "triassic_biomes/triassic_woodland_field": "pf_adv_biomes_triassic_woodland_field_mixed",
+        "triassic_biomes/triassic_woodland_polje": "pf_adv_biomes_triassic_woodland_polje_mixed",
+        "triassic_biomes/triassic_xeric_forest": "pf_adv_biomes_triassic_xeric_forest_mixed"
+      }
+    }
+  ]
+}

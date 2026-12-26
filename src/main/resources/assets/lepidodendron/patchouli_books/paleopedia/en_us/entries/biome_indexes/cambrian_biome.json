@@ -1,0 +1,27 @@
+{
+  "name": "Cambrian Biomes",
+  "category": "lepidodendron:cambrian/cambrian_biome",
+  "icon": "paleopedia:textures/category_icon/icon_cambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Cambrian",
+      "biomeIndex": {
+        "cambrian_biomes/cambrian_abyssal": "pf_adv_biomes_cambrian_biome_cambrian_abyssal",
+        "cambrian_biomes/cambrian_beach": "pf_adv_biomes_cambrian_biome_cambrian_beach",
+        "cambrian_biomes/cambrian_biome": "pf_adv_biomes_cambrian_biome_cambrian_land",
+        "cambrian_biomes/cambrian_crags": "pf_adv_biomes_cambrian_biome_cambrian_crags",
+        "cambrian_biomes/cambrian_dusty": "pf_adv_biomes_cambrian_biome_cambrian_dusty",
+        "cambrian_biomes/cambrian_estuary": "pf_adv_biomes_cambrian_estuary_mixed",
+        "cambrian_biomes/cambrian_foreshore": "pf_adv_biomes_cambrian_foreshore_mixed",
+        "cambrian_biomes/cambrian_hills": "pf_adv_biomes_cambrian_biome_cambrian_hills",
+        "cambrian_biomes/cambrian_moist": "pf_adv_biomes_cambrian_biome_cambrian_moist",
+        "cambrian_biomes/cambrian_sea": "pf_adv_biomes_cambrian_biome_cambrian_sea",
+        "cambrian_biomes/cambrian_sea_reefs": "pf_adv_biomes_cambrian_biome_cambrian_sea_reefs",
+        "cambrian_biomes/cambrian_sea_shore": "pf_adv_biomes_cambrian_biome_cambrian_sea_shore",
+        "cambrian_biomes/cambrian_sea_siphusauctum": "pf_adv_biomes_cambrian_biome_cambrian_sea_siphusauctum"
+      }
+    }
+  ]
+}

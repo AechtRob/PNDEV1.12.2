@@ -12,13 +12,29 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dinophyton",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["     ", "     ", "     ", "     ", "     ", "     ", "     "],
-          ["     ", "     ", "     ", "     ", "     ", "     ", "     "],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
           [
             "   A ",
             "     ",
@@ -82,18 +98,33 @@
             "     ",
             "     "
           ],
-          ["     ", "     ", "     ", "     ", "     ", "     ", "     "]
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ]
         ],
         "mapping": {
           "0": "AIR",
           "A": "lepidodendron:dinophyton_leaves[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:dinophyton_leaves": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_dinophyton",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dinophyton"
     }
   ]
 }

@@ -812,6 +812,11 @@ public class ModelMuttaburrasaurus extends ModelBasePalaeopedia {
             animIdle2(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
 
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            float tick = ee.getAnimationTick() + partialTickTime;
+            float weight = Math.min(1F, Math.min(tick, ee.DRINK_ANIMATION.getDuration() - tick) / 15F);
+            this.neck3.rotateAngleX += 1.43F * Math.max(0F, weight);
+        }
     }
 
     public void animEat(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {

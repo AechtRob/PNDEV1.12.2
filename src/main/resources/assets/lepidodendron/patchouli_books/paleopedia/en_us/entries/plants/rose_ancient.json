@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous (?)$(br2)$(l)Propagation:$() Clowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ancient Rose",
       "enable_visualize": false,
       "multiblock": {
@@ -37,6 +37,10 @@
       "advancement": "lepidodendron:pf_adv_book_rose_ancient",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rose_ancient"
     }
   ]
 }

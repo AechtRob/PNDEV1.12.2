@@ -64,7 +64,7 @@ public class EntityPrehistoricFloraVadasaurus extends EntityPrehistoricFloraSwim
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 5, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 5, 5F, this);
 		}
 	}
 

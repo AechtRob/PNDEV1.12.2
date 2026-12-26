@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Pleistocene - present$(br2)$(l)Propagation:$() Flowers and collection envelope"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pyramidal Orchid",
       "enable_visualize": false,
       "multiblock": {
@@ -32,12 +32,45 @@
           "1": "lepidodendron:orchid_pyramidal[seeds=false]",
           "A": "minecraft:air"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_pyramidal": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pyramidal Orchid (seed pods)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orchid_pyramidal[seeds=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_pyramidal": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_orchid_pyramidal",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/orchid_pyramidal"
     }
   ]
 }

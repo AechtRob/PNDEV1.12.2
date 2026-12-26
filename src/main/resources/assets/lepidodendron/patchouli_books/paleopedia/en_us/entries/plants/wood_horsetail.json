@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Grows in the shade and spreads to surrounding grass and dirt"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Wood Horsetail",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:wood_horsetail"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:wood_horsetail": 36
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_wood_horsetail",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/wood_horsetail"
     }
   ]
 }

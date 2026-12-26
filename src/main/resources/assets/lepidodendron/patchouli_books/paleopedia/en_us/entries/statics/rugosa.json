@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Hexacorallia/Tetracoralla$(br)>$(o)Rugosa"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Rugosa",
 			"enable_visualize": false,
 			"multiblock": {
@@ -27,7 +27,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Rugosa",
 			"enable_visualize": false,
 			"multiblock": {
@@ -42,7 +42,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Rugosa",
 			"enable_visualize": false,
 			"multiblock": {
@@ -57,7 +57,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Rugosa",
 			"enable_visualize": false,
 			"multiblock": {
@@ -72,7 +72,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Rugosa",
 			"enable_visualize": false,
 			"multiblock": {
@@ -101,6 +101,10 @@
 			"advancement": "lepidodendron:pf_adv_book_rugosa",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/rugosa"
 		}
 	]
 }

@@ -1,106 +1,17 @@
 {
-	"name": "East Gondwana Winter Paddock",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
-	"category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Early Cretaceous East Gondwana Winter Paddock$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid0": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid1": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid2": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid3": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid4": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid5": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid6": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid7": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid8": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid9": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid10": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid11": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid12": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid13": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid0": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid1": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid2": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid3": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid4": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid5": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid6": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid7": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid8": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid9": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid10": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid11": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid12": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid13": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid14": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid0": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid1": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid2": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid3": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid4": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid5": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid6": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid7": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid8": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid9": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid10": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid11": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid12": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid13": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid14": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid0": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid1": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid2": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid3": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid4": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid5": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid6": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid7": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid8": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid9": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid10": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid11": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid12": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid13": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid14": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid0": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid1": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid2": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid3": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid4": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid5": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid6": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid7": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid8": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid9": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid10": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid11": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid12": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid13": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter",
-			"imageid14": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
-		}
-	]
+  "name": "East Gondwana Winter Paddock",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Early Cretaceous East Gondwana Winter Paddock$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock_winter",
+      "registry": "lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"
+    }
+  ]
 }

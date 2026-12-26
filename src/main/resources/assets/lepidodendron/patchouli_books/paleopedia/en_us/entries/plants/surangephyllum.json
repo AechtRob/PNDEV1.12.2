@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Surangephyllum",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,23 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:surangephyllum_top[check_decay=false,decayable=false,var=true]",
-          "1": "lepidodendron:surangephyllum[check_decay=false,decayable=false,var=true]"
+          "1": "lepidodendron:surangephyllum[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:surangephyllum_top[check_decay=false,decayable=false,var=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:surangephyllum": 0,
+        "lepidodendron:surangephyllum_top": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_surangephyllum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/surangephyllum"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Leptocycas",
       "enable_visualize": false,
       "multiblock": {
@@ -35,12 +35,19 @@
           "A": "lepidodendron:leptocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
           "B": "lepidodendron:leptocycas_shoot_cone[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:leptocycas_shoot_cone": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_leptocycas",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/leptocycas"
     }
   ]
 }

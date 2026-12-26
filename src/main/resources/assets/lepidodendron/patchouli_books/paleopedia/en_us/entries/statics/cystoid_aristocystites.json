@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Diploporita$(br)>Aristocystitidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "A. bohemicus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:cystoid_aristocystites",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. bohemicus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_aristocystites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_aristocystites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. bohemicus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_aristocystites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_aristocystites": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_aristocystites",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_cystoid_aristocystites",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/cystoid_aristocystites"
 		}
 	]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous (Albian) - Late Cretaceous (Cenomanian)$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)True, flower-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Archaeanthus",
       "enable_visualize": false,
       "multiblock": {
@@ -115,6 +115,10 @@
       "advancement": "lepidodendron:pf_adv_book_archaeanthus",
       "type": "text",
       "text": "Its very detailed affinities are unclear, as it possesses some detailed characteristics of both Magnolia and Liriodendron, although a recent study has proposed it is basal particularly to Liriodendron."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/archaeanthus"
     }
   ]
 }

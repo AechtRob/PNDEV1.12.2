@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Palaeoproterozoic (Statherian) - Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tawuia",
       "enable_visualize": false,
       "multiblock": {
@@ -28,9 +28,12 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:tawuia",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:tawuia"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:tawuia": 0
       }
     },
     {
@@ -42,6 +45,10 @@
       "advancement": "lepidodendron:pf_adv_book_tawuia",
       "type": "text",
       "text": "similar to modern slime moulds. These two ideas were upheld for many decades by their respective parties, but recent evidence shows that Tawuia may instead be a macroalgae, and one that may also be coenocytic, which is where a single celled organism contains multiple nuclei, and multiple nuclei within in a single cell of a multicellular organism."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tawuia"
     }
   ]
 }

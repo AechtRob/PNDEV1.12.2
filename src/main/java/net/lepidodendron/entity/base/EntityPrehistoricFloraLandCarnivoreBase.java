@@ -14,7 +14,7 @@ import javax.annotation.Nullable;
 
 public abstract class EntityPrehistoricFloraLandCarnivoreBase extends EntityPrehistoricFloraLandBase {
 
-    public static Animation NOISE_ANIMATION; //Ambient noises (roar is re-purposed for warning)
+    public final Animation NOISE_ANIMATION; //Ambient noises (roar is re-purposed for warning)
     public Animation HURT_ANIMATION;
 
     public EntityPrehistoricFloraLandCarnivoreBase(World world) {
@@ -50,7 +50,7 @@ public abstract class EntityPrehistoricFloraLandCarnivoreBase extends EntityPreh
     public void playLivingSound() {
         if (this.getAnimation() == NO_ANIMATION && (!this.getIsSneaking())) {
             if (!this.world.isRemote) {
-                this.setAnimation(NOISE_ANIMATION);
+                IdleAnimation.start(this, NOISE_ANIMATION);
                 SoundEvent soundevent = this.getAmbientSound();
                 if (soundevent != null)
                 {

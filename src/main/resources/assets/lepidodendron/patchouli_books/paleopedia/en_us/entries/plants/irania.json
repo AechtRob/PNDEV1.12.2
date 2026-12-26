@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Irania",
       "enable_visualize": false,
       "multiblock": {
@@ -39,12 +39,69 @@
           "B": "lepidodendron:irania4_var[check_decay=false,decayable=false,var=true]",
           "C": "lepidodendron:irania5_var[check_decay=false,decayable=false,var=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:irania_land": 0,
+        "lepidodendron:irania3_var": 0,
+        "lepidodendron:irania4_var": 0,
+        "lepidodendron:irania5_var": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Irania (Water)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " C ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:irania[var=false]",
+          "A": "lepidodendron:irania3_var[check_decay=false,decayable=false,var=false]",
+          "B": "lepidodendron:irania4_var[check_decay=false,decayable=false,var=false]",
+          "C": "lepidodendron:irania5_var[check_decay=false,decayable=false,var=false]",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:irania3_var": 0,
+        "lepidodendron:irania4_var": 0,
+        "lepidodendron:irania5_var": 0,
+        "lepidodendron:irania": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_irania",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/irania"
     }
   ]
 }

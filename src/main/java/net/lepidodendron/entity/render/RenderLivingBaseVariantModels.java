@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render;
 
+import net.lepidodendron.entity.base.ModelTurn;
+
 import com.google.common.collect.Lists;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
@@ -155,7 +157,9 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 {
                     f5 = 1.0F;
                 }
-                f2 = f1 - f; // Forge: Fix MC-1207
+                ModelTurn.Look look = ModelTurn.look(entity);
+                f2 = look.yaw(partialTicks);
+                f7 = look.pitch(partialTicks);
             }
 
             GlStateManager.enableAlpha();

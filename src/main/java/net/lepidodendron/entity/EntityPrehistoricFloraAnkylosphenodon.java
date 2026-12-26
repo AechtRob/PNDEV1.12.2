@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -67,7 +69,7 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 5, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 5, 5F, this);
 		}
 	}
 
@@ -328,9 +330,9 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 				if (this.getAnimation() == NO_ANIMATION) {
 					int next = rand.nextInt(10);
 					if(next > 5) {
-						this.setAnimation(NOISE2_ANIMATION);
+						IdleAnimation.start(this, NOISE2_ANIMATION);
 					} else {
-						this.setAnimation(ROAR_ANIMATION);
+						IdleAnimation.start(this, ROAR_ANIMATION);
 					}
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
@@ -344,9 +346,9 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 				if (this.getAnimation() == NO_ANIMATION) {
 					int next = rand.nextInt(10);
 					if (next > 5) {
-						this.setAnimation(DIG_ANIMATION);
+						IdleAnimation.start(this, DIG_ANIMATION, mob -> mob.standCooldown = 2000);
 					} else {
-						this.setAnimation(STAND_ANIMATION);
+						IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 2000);
 					}
 				}
 				this.standCooldown = 2000;

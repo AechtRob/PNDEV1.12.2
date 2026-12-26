@@ -76,7 +76,7 @@ public class EntityPrehistoricFloraSarcoprion extends EntityPrehistoricFloraAgea
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 10, 5F, this);
 		}
 	}
 
@@ -414,26 +414,6 @@ public class EntityPrehistoricFloraSarcoprion extends EntityPrehistoricFloraAgea
 		return movingobjectposition == null || movingobjectposition.typeOfHit != RayTraceResult.Type.BLOCK;
 	}
 
-	//Rendering taxidermy:
-
-//	@SideOnly(Side.CLIENT)
-//	public static ResourceLocation textureDisplay(@Nullable String variant) {
-//		if (variant.equalsIgnoreCase("female")) {
-//			return RenderFalcatus.TEXTURE_F;
-//		}
-//		return RenderFalcatus.TEXTURE;
-//	}
-//	@SideOnly(Side.CLIENT)
-//	public static ModelBase modelDisplay(@Nullable String variant) {
-//		return RenderDisplays.modelFalcatus;
-//	}
-//	public static float getScaler(@Nullable String variant) {
-//		if (variant.equalsIgnoreCase("female")) {
-//			return RenderFalcatus.getScaler() * 0.8F;
-//		}
-//		return RenderFalcatus.getScaler();
-//	}
-
 	@Nullable
 	@Override
 	public CustomTrigger getModTrigger() {
@@ -441,28 +421,35 @@ public class EntityPrehistoricFloraSarcoprion extends EntityPrehistoricFloraAgea
 	}
 
     // Taxidermy display
+    private static double supportDepth(double depth, String variant) {
+        // The fish scales around the block centre, half a block from either mounting face.
+        return 0.5D + (depth - 0.5D) * getScaler(variant);
+    }
+
     public static double offsetWall(String variant) { return 0.0; }
-    public static double upperfrontverticallinedepth(String variant) { return 1.708249; }
+    public static double upperfrontverticallinedepth(String variant) { return supportDepth(1.708249, variant); }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double upperbackverticallinedepth(String variant) { return 1.833064; }
-    public static double upperbacklineoffset(String variant) { return 0.024764; }
-    public static double upperbacklineoffsetperpendiular(String variant) { return -0.708; }
-    public static double lowerfrontverticallinedepth(String variant) { return 1.92904; }
+    public static double upperbackverticallinedepth(String variant) { return supportDepth(1.833064, variant); }
+    public static double upperbacklineoffset(String variant) { return 0.024764 * getScaler(variant); }
+    public static double upperbacklineoffsetperpendiular(String variant) { return -0.708 * getScaler(variant); }
+    public static double lowerfrontverticallinedepth(String variant) { return supportDepth(1.92904, variant); }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerbackverticallinedepth(String variant) { return 1.804224; }
-    public static double lowerbacklineoffset(String variant) { return 0.024764; }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.708; }
+    public static double lowerbackverticallinedepth(String variant) { return supportDepth(1.804224, variant); }
+    public static double lowerbacklineoffset(String variant) { return 0.024764 * getScaler(variant); }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.708 * getScaler(variant); }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
-        return net.lepidodendron.entity.render.entity.RenderSarcoprion.TEXTURE;
+        return "female".equalsIgnoreCase(variant)
+                ? net.lepidodendron.entity.render.entity.RenderSarcoprion.TEXTURE_F
+                : net.lepidodendron.entity.render.entity.RenderSarcoprion.TEXTURE;
     }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.client.model.ModelBase modelDisplay(String variant) {
         return net.lepidodendron.entity.render.tile.RenderDisplays.modelSarcoprion;
     }
     public static float getScaler(String variant) {
-        return 1.0F;
+        return "female".equalsIgnoreCase(variant) ? 0.8F : 1.0F;
     }
 }

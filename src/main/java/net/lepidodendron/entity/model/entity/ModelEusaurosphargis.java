@@ -2759,7 +2759,7 @@ public class ModelEusaurosphargis extends ModelBasePalaeopedia {
         EntityPrehistoricFloraEusaurosphargis e = (EntityPrehistoricFloraEusaurosphargis) entity;
         animator.update(entity);
 
-        animator.setAnimation(e.ROAR_ANIMATION);
+        animator.setAnimation(e.getAnimation() == e.NOISE_ANIMATION ? e.NOISE_ANIMATION : e.ROAR_ANIMATION);
         animator.startKeyframe(10);
         animator.move(this.neck, 0,0,-0.5F);
         animator.rotate(this.head, (float) Math.toRadians(-17), (float) Math.toRadians(0), (float) Math.toRadians(0));

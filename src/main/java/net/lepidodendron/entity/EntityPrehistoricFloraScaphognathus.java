@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -232,7 +234,7 @@ public class EntityPrehistoricFloraScaphognathus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 12;
+		return 30;
 	}
 
 	@Override
@@ -245,7 +247,7 @@ public class EntityPrehistoricFloraScaphognathus extends EntityPrehistoricFloraL
 		if (this.getAnimation() == NO_ANIMATION && ((this.getAttachmentPos() != null && this.checkFlyConditions())
 				|| this.getAttachmentPos() == null)) {
 			if (!this.world.isRemote) {
-				this.setAnimation(ROAR_ANIMATION);
+				IdleAnimation.start(this, ROAR_ANIMATION);
 				SoundEvent soundevent = this.getAmbientSound();
 				if (soundevent != null)
 				{

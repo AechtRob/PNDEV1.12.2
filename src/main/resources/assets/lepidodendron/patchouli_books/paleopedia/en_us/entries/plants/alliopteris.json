@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Alliopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_alliopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/alliopteris"
     }
   ]
 }

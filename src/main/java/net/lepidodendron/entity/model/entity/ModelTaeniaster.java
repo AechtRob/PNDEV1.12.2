@@ -73,14 +73,14 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
         this.armA.cubeList.add(new ModelBox(armA, 0, 4, -0.5F, 0.0F, -3.0F, 1, 1, 3, -0.003F, false));
 
         this.armA2 = new AdvancedModelRenderer(this);
-        this.armA2.setRotationPoint(0.0F, 0.5F, -3.0F);
+        this.armA2.setRotationPoint(0.0F, 0.5F, -2.84F);
         this.armA.addChild(armA2);
-        this.armA2.cubeList.add(new ModelBox(armA2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armA2.cubeList.add(new ModelBox(armA2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.005F, false));
 
         this.armA3 = new AdvancedModelRenderer(this);
-        this.armA3.setRotationPoint(0.0F, 0.0F, -2.0F);
+        this.armA3.setRotationPoint(0.0F, 0.0F, -1.84F);
         this.armA2.addChild(armA3);
-        this.armA3.cubeList.add(new ModelBox(armA3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armA3.cubeList.add(new ModelBox(armA3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.007F, false));
 
         this.armB = new AdvancedModelRenderer(this);
         this.armB.setRotationPoint(-0.3638F, -0.5F, -0.3199F);
@@ -89,14 +89,14 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
         this.armB.cubeList.add(new ModelBox(armB, 0, 4, -0.5F, -0.5F, -3.0F, 1, 1, 3, -0.003F, false));
 
         this.armB2 = new AdvancedModelRenderer(this);
-        this.armB2.setRotationPoint(0.0F, 0.0F, -3.0F);
+        this.armB2.setRotationPoint(0.0F, 0.0F, -2.84F);
         this.armB.addChild(armB2);
-        this.armB2.cubeList.add(new ModelBox(armB2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armB2.cubeList.add(new ModelBox(armB2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.005F, false));
 
         this.armB3 = new AdvancedModelRenderer(this);
-        this.armB3.setRotationPoint(0.0F, 0.0F, -2.0F);
+        this.armB3.setRotationPoint(0.0F, 0.0F, -1.84F);
         this.armB2.addChild(armB3);
-        this.armB3.cubeList.add(new ModelBox(armB3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armB3.cubeList.add(new ModelBox(armB3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.007F, false));
 
         this.armD = new AdvancedModelRenderer(this);
         this.armD.setRotationPoint(-0.677F, -0.525F, 0.095F);
@@ -105,14 +105,14 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
         this.armD.cubeList.add(new ModelBox(armD, 0, 4, -0.5F, -0.5F, -3.0F, 1, 1, 3, -0.003F, false));
 
         this.armD2 = new AdvancedModelRenderer(this);
-        this.armD2.setRotationPoint(0.8608F, 0.0F, -3.0F);
+        this.armD2.setRotationPoint(0.0F, 0.0F, -2.84F);
         this.armD.addChild(armD2);
-        this.armD2.cubeList.add(new ModelBox(armD2, 1, 5, -1.3608F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armD2.cubeList.add(new ModelBox(armD2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.005F, false));
 
         this.armD3 = new AdvancedModelRenderer(this);
-        this.armD3.setRotationPoint(0.0F, 0.0F, -2.0F);
+        this.armD3.setRotationPoint(0.0F, 0.0F, -1.84F);
         this.armD2.addChild(armD3);
-        this.armD3.cubeList.add(new ModelBox(armD3, 1, 5, -1.3608F, -0.5F, -2.0F, 1, 1, 2, -0.003F, false));
+        this.armD3.cubeList.add(new ModelBox(armD3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.007F, false));
 
         this.armE = new AdvancedModelRenderer(this);
         this.armE.setRotationPoint(0.677F, -0.525F, 0.095F);
@@ -121,14 +121,14 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
         this.armE.cubeList.add(new ModelBox(armE, 0, 4, -0.5F, -0.5F, -3.0F, 1, 1, 3, -0.003F, true));
 
         this.armE2 = new AdvancedModelRenderer(this);
-        this.armE2.setRotationPoint(-0.8608F, 0.0F, -3.0F);
+        this.armE2.setRotationPoint(0.0F, 0.0F, -2.84F);
         this.armE.addChild(armE2);
-        this.armE2.cubeList.add(new ModelBox(armE2, 1, 5, 0.3608F, -0.5F, -2.0F, 1, 1, 2, -0.003F, true));
+        this.armE2.cubeList.add(new ModelBox(armE2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.005F, true));
 
         this.armE3 = new AdvancedModelRenderer(this);
-        this.armE3.setRotationPoint(0.0F, 0.0F, -2.0F);
+        this.armE3.setRotationPoint(0.0F, 0.0F, -1.84F);
         this.armE2.addChild(armE3);
-        this.armE3.cubeList.add(new ModelBox(armE3, 1, 5, 0.3608F, -0.5F, -2.0F, 1, 1, 2, -0.003F, true));
+        this.armE3.cubeList.add(new ModelBox(armE3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.007F, true));
 
         this.armC = new AdvancedModelRenderer(this);
         this.armC.setRotationPoint(0.3638F, -0.5F, -0.3199F);
@@ -137,14 +137,14 @@ public class ModelTaeniaster extends ModelBasePalaeopedia {
         this.armC.cubeList.add(new ModelBox(armC, 0, 4, -0.5F, -0.5F, -3.0F, 1, 1, 3, -0.003F, true));
 
         this.armC2 = new AdvancedModelRenderer(this);
-        this.armC2.setRotationPoint(0.0F, 0.0F, -3.0F);
+        this.armC2.setRotationPoint(0.0F, 0.0F, -2.84F);
         this.armC.addChild(armC2);
-        this.armC2.cubeList.add(new ModelBox(armC2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, true));
+        this.armC2.cubeList.add(new ModelBox(armC2, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.005F, true));
 
         this.armC3 = new AdvancedModelRenderer(this);
-        this.armC3.setRotationPoint(0.0F, 0.0F, -2.0F);
+        this.armC3.setRotationPoint(0.0F, 0.0F, -1.84F);
         this.armC2.addChild(armC3);
-        this.armC3.cubeList.add(new ModelBox(armC3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.003F, true));
+        this.armC3.cubeList.add(new ModelBox(armC3, 1, 5, -0.5F, -0.5F, -2.0F, 1, 1, 2, -0.007F, true));
 
 
         updateDefaultPose();

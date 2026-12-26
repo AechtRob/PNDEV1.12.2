@@ -1,106 +1,17 @@
 {
-	"name": "Mudbanks",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_jurassic.png",
-	"category": "lepidodendron:jurassic/jurassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Jurassic Mudbanks$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:jurassic_mudflats",
-			"imageid0": "lepidodendron:jurassic_mudflats",
-			"imageid1": "lepidodendron:jurassic_mudflats",
-			"imageid2": "lepidodendron:jurassic_mudflats",
-			"imageid3": "lepidodendron:jurassic_mudflats",
-			"imageid4": "lepidodendron:jurassic_mudflats",
-			"imageid5": "lepidodendron:jurassic_mudflats",
-			"imageid6": "lepidodendron:jurassic_mudflats",
-			"imageid7": "lepidodendron:jurassic_mudflats",
-			"imageid8": "lepidodendron:jurassic_mudflats",
-			"imageid9": "lepidodendron:jurassic_mudflats",
-			"imageid10": "lepidodendron:jurassic_mudflats",
-			"imageid11": "lepidodendron:jurassic_mudflats",
-			"imageid12": "lepidodendron:jurassic_mudflats",
-			"imageid13": "lepidodendron:jurassic_mudflats"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:jurassic_mudflats",
-			"imageid0": "lepidodendron:jurassic_mudflats",
-			"imageid1": "lepidodendron:jurassic_mudflats",
-			"imageid2": "lepidodendron:jurassic_mudflats",
-			"imageid3": "lepidodendron:jurassic_mudflats",
-			"imageid4": "lepidodendron:jurassic_mudflats",
-			"imageid5": "lepidodendron:jurassic_mudflats",
-			"imageid6": "lepidodendron:jurassic_mudflats",
-			"imageid7": "lepidodendron:jurassic_mudflats",
-			"imageid8": "lepidodendron:jurassic_mudflats",
-			"imageid9": "lepidodendron:jurassic_mudflats",
-			"imageid10": "lepidodendron:jurassic_mudflats",
-			"imageid11": "lepidodendron:jurassic_mudflats",
-			"imageid12": "lepidodendron:jurassic_mudflats",
-			"imageid13": "lepidodendron:jurassic_mudflats",
-			"imageid14": "lepidodendron:jurassic_mudflats"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:jurassic_mudflats",
-			"imageid0": "lepidodendron:jurassic_mudflats",
-			"imageid1": "lepidodendron:jurassic_mudflats",
-			"imageid2": "lepidodendron:jurassic_mudflats",
-			"imageid3": "lepidodendron:jurassic_mudflats",
-			"imageid4": "lepidodendron:jurassic_mudflats",
-			"imageid5": "lepidodendron:jurassic_mudflats",
-			"imageid6": "lepidodendron:jurassic_mudflats",
-			"imageid7": "lepidodendron:jurassic_mudflats",
-			"imageid8": "lepidodendron:jurassic_mudflats",
-			"imageid9": "lepidodendron:jurassic_mudflats",
-			"imageid10": "lepidodendron:jurassic_mudflats",
-			"imageid11": "lepidodendron:jurassic_mudflats",
-			"imageid12": "lepidodendron:jurassic_mudflats",
-			"imageid13": "lepidodendron:jurassic_mudflats",
-			"imageid14": "lepidodendron:jurassic_mudflats"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:jurassic_mudflats",
-			"imageid0": "lepidodendron:jurassic_mudflats",
-			"imageid1": "lepidodendron:jurassic_mudflats",
-			"imageid2": "lepidodendron:jurassic_mudflats",
-			"imageid3": "lepidodendron:jurassic_mudflats",
-			"imageid4": "lepidodendron:jurassic_mudflats",
-			"imageid5": "lepidodendron:jurassic_mudflats",
-			"imageid6": "lepidodendron:jurassic_mudflats",
-			"imageid7": "lepidodendron:jurassic_mudflats",
-			"imageid8": "lepidodendron:jurassic_mudflats",
-			"imageid9": "lepidodendron:jurassic_mudflats",
-			"imageid10": "lepidodendron:jurassic_mudflats",
-			"imageid11": "lepidodendron:jurassic_mudflats",
-			"imageid12": "lepidodendron:jurassic_mudflats",
-			"imageid13": "lepidodendron:jurassic_mudflats",
-			"imageid14": "lepidodendron:jurassic_mudflats"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:jurassic_mudflats",
-			"imageid0": "lepidodendron:jurassic_mudflats",
-			"imageid1": "lepidodendron:jurassic_mudflats",
-			"imageid2": "lepidodendron:jurassic_mudflats",
-			"imageid3": "lepidodendron:jurassic_mudflats",
-			"imageid4": "lepidodendron:jurassic_mudflats",
-			"imageid5": "lepidodendron:jurassic_mudflats",
-			"imageid6": "lepidodendron:jurassic_mudflats",
-			"imageid7": "lepidodendron:jurassic_mudflats",
-			"imageid8": "lepidodendron:jurassic_mudflats",
-			"imageid9": "lepidodendron:jurassic_mudflats",
-			"imageid10": "lepidodendron:jurassic_mudflats",
-			"imageid11": "lepidodendron:jurassic_mudflats",
-			"imageid12": "lepidodendron:jurassic_mudflats",
-			"imageid13": "lepidodendron:jurassic_mudflats",
-			"imageid14": "lepidodendron:jurassic_mudflats"
-		}
-	]
+  "name": "Mudbanks",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Mudbanks$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_mudflats",
+      "registry": "lepidodendron:jurassic_mudflats"
+    }
+  ]
 }

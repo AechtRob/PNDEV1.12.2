@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera (?)$()$(br)>Olgunidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "V. velikanovi",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tribrachidium",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "V. velikanovi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tribrachidium"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tribrachidium": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "V. velikanovi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tribrachidium"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tribrachidium": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "V. velikanovi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tribrachidium"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tribrachidium": 2
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_vaveliksia",
@@ -40,6 +91,10 @@
 			"advancement": "lepidodendron:pf_adv_book_vaveliksia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/tribrachidium"
 		}
 	]
 }

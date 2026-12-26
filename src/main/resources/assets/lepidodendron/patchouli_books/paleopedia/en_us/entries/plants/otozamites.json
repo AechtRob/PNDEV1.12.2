@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic-Early Cretaceous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Otozamites",
       "enable_visualize": false,
       "multiblock": {
@@ -28,10 +28,13 @@
           ]
         ],
         "mapping": {
+          "0": "minecraft:air",
           "B": "lepidodendron:otozamites_top",
-          "A": "lepidodendron:otozamites",
-          "0": "minecraft:air"
+          "A": "lepidodendron:otozamites"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:otozamites_top": 2
       }
     },
     {
@@ -53,6 +56,10 @@
       "advancement": "lepidodendron:pf_adv_book_otozamites",
       "type": "text",
       "text": "they have been placed onto a small woody shrub with a generally bushy habit in our mod. Bennettites were not Angiosperms, but are known to have usually produced sometimes dramatic flower-like or cone-like structures for pollination and seed production, and so we have added the suggestion of floral structures to our plant."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/otozamites"
     }
   ]
 }

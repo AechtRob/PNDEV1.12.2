@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Bumbudendron",
       "enable_visualize": false,
       "multiblock": {
@@ -21,23 +21,53 @@
             "1"
           ],
           [
-            "A"
-          ],
-          [
             "0"
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:bumbudendron_water",
-          "A": "minecraft:air"
+          "1": "lepidodendron:bumbudendron_land"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:bumbudendron_land": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bumbudendron (Water)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " 1 ",
+            "   "
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:bumbudendron_water",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bumbudendron_water": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_bumbudendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/bumbudendron"
     }
   ]
 }

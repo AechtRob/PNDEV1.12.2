@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -195,7 +197,7 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote)  && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
@@ -328,7 +330,7 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 	protected void collideWithEntity(Entity entityIn) {
 		super.collideWithEntity(entityIn);
 		if (this.onGround && (!this.isReallyInWater())  && this.getAnimation() != STAND_ANIMATION){
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 		}
 	}
 

@@ -2288,7 +2288,6 @@ public class ModTriggers
     public static final CustomTrigger CLICK_LANGOBARDISAURUS = new CustomTrigger("pf_book_langobardisaurus");
     public static final CustomTrigger CLICK_SCUTELLOSAURUS = new CustomTrigger("pf_book_scutellosaurus");
     public static final CustomTrigger CLICK_AFROVENATOR = new CustomTrigger("pf_book_afrovenator");
-    public static final CustomTrigger CLICK_EOSINOPTERYX = new CustomTrigger("pf_book_eosinopteryx");
     public static final CustomTrigger CLICK_MANIDENS = new CustomTrigger("pf_book_manidens");
     public static final CustomTrigger CLICK_MYXINEIDUS = new CustomTrigger("pf_book_myxineidus");
     public static final CustomTrigger CLICK_TREMATASPIS = new CustomTrigger("pf_book_tremataspis");
@@ -4787,7 +4786,6 @@ public class ModTriggers
             CLICK_EUSAUROSPHARGIS,
             CLICK_SCUTELLOSAURUS,
             CLICK_AFROVENATOR,
-            CLICK_EOSINOPTERYX,
             CLICK_MANIDENS,
             CLICK_MYXINEIDUS,
             CLICK_TREMATASPIS,

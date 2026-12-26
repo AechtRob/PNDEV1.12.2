@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian-Oligocene$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pterophyllum",
       "enable_visualize": false,
       "multiblock": {
@@ -47,6 +47,9 @@
           "A": "lepidodendron:pterophyllum_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
           "B": "lepidodendron:pterophyllum_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:pterophyllum_shoot_worldgen": 8
       }
     },
     {
@@ -68,6 +71,10 @@
       "advancement": "lepidodendron:pf_adv_book_pterophyllum",
       "type": "text",
       "text": " or cone-like structures for pollination and seed production, and so we have added the suggestion of floral structures to our plant.$(br2)Pterophyllum leaves are one of the most abundant and widespread forms of Bennettites foliage and probably come from a wide range of different plants. However, in the mod we have given it a somewhat archaic look, with cycad-like tufts of leaves and a thin branching stem."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pterophyllum"
     }
   ]
 }

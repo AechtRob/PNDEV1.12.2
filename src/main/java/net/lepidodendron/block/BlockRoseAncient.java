@@ -204,7 +204,7 @@ public class BlockRoseAncient extends ElementsLepidodendronMod.ModElement {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Flowering plant");
 	        	tooltip.add("Periods: Early Cretaceous (?) - Late Cretaceous (?)");
-	        	tooltip.add("Propagation: Clowers");}
+	        	tooltip.add("Propagation: Flowers");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }
 

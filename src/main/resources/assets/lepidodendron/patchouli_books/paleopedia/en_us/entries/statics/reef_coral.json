@@ -12,40 +12,820 @@
 			"text": "$(l)Temporal Range:$() Silurian - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>$(o)Anthozoa"
 		},
 		{
-			"type": "multiblock",
-			"name": "Anthozoa",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "   ","   ","   ","   ","   " ],
-					[ "   ","   "," 1 ","   ","   " ],
-					[ "   "," 1 "," 1 ","   ","   " ],
-					[ "   "," 11","111"," 1 ","   " ],
-					[ "   ","   "," 0 ","   ","   " ]
-				],
-				"mapping": {
-					"1": "lepidodendron:coral",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 0
+		  }
 		},
 		{
-			"type": "multiblock",
-			"name": "Anthozoa (Bleached)",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "   ","   ","   ","   ","   " ],
-					[ "   ","   "," 1 ","   ","   " ],
-					[ "   "," 1 "," 1 ","   ","   " ],
-					[ "   "," 11","111"," 1 ","   " ],
-					[ "   ","   "," 0 ","   ","   " ]
-				],
-				"mapping": {
-					"1": "lepidodendron:coral_bleached",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 5
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 6
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 7
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 8
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral": 9
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Anthozoa (Bleached)",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        " 1 ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:coral_bleached"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:coral_bleached": 5
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_coral",
@@ -56,6 +836,10 @@
 			"advancement": "lepidodendron:pf_adv_book_reef_coral",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_coral"
 		}
 	]
 }

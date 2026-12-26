@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -63,7 +65,7 @@ public class EntityPrehistoricFloraEurhinosaurus extends EntityPrehistoricFloraA
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 10, 5F, this);
 		}
 	}
 
@@ -136,7 +138,7 @@ public class EntityPrehistoricFloraEurhinosaurus extends EntityPrehistoricFloraA
 				soundevent = this.getAmbientSound();
 			}
 			if (this.getAnimation() == NO_ANIMATION && !world.isRemote) {
-				this.setAnimation(ROAR_ANIMATION);
+				IdleAnimation.start(this, ROAR_ANIMATION);
 				if (soundevent != null)
 				{
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());

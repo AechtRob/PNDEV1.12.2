@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Taxodium",
       "enable_visualize": false,
       "multiblock": {
@@ -901,6 +901,10 @@
       "advancement": "lepidodendron:pf_adv_book_taxodium",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/taxodium"
     }
   ]
 }

@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Eocrinoidea$(br)>Gogiida$(br)>Eocrinidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "G. prolifica",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:gogia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. prolifica",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:gogia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:gogia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. prolifica",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:gogia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:gogia": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_gogia",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_gogia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/gogia"
 		}
 	]
 }

@@ -1,0 +1,32 @@
+{
+  "name": "Ordovician Biomes",
+  "category": "lepidodendron:ordovician/ordovician_biome",
+  "icon": "paleopedia:textures/category_icon/icon_ordovician.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Ordovician",
+      "biomeIndex": {
+        "ordovician_biomes/ordovician_algal_reef": "pf_adv_biomes_ordovician_biome_ordovician_algal_reef",
+        "ordovician_biomes/ordovician_beach": "pf_adv_biomes_ordovician_biome_ordovician_beach",
+        "ordovician_biomes/ordovician_beach_frozen": "pf_adv_biomes_ordovician_biome_ordovician_beach_frozen",
+        "ordovician_biomes/ordovician_bog": "pf_adv_biomes_ordovician_biome_ordovician_bog",
+        "ordovician_biomes/ordovician_bryozoan_reef": "pf_adv_biomes_ordovician_biome_ordovician_bryozoan_reef",
+        "ordovician_biomes/ordovician_crags": "pf_adv_biomes_ordovician_biome_ordovician_crags",
+        "ordovician_biomes/ordovician_hills": "pf_adv_biomes_ordovician_biome_ordovician_hills",
+        "ordovician_biomes/ordovician_hills_frozen": "pf_adv_biomes_ordovician_biome_ordovician_hills_frozen",
+        "ordovician_biomes/ordovician_lagoon": "pf_adv_biomes_ordovician_lagoon_mixed",
+        "ordovician_biomes/ordovician_land": "pf_adv_biomes_ordovician_land_mixed",
+        "ordovician_biomes/ordovician_land_frozen": "pf_adv_biomes_ordovician_biome_ordovician_land_frozen",
+        "ordovician_biomes/ordovician_sea": "pf_adv_biomes_ordovician_biome_ordovician_sea",
+        "ordovician_biomes/ordovician_sea_ice": "pf_adv_biomes_ordovician_biome_ordovician_sea_ice",
+        "ordovician_biomes/ordovician_sea_icebergs": "pf_adv_biomes_ordovician_biome_ordovician_sea_icebergs",
+        "ordovician_biomes/ordovician_sea_ice_trench": "pf_adv_biomes_ordovician_biome_ordovician_sea_ice_trench",
+        "ordovician_biomes/ordovician_sea_shore": "pf_adv_biomes_ordovician_biome_ordovician_sea_shore",
+        "ordovician_biomes/ordovician_sea_shore_frozen": "pf_adv_biomes_ordovician_biome_ordovician_sea_shore_frozen",
+        "ordovician_biomes/ordovician_sponge_forest": "pf_adv_biomes_ordovician_biome_ordovician_sponge_forest"
+      }
+    }
+  ]
+}

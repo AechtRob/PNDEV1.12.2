@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(O)incertae sedis (Cyanobacteria ?)$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Beltanelliformis",
       "enable_visualize": false,
       "multiblock": {
@@ -25,15 +25,22 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:beltanelliformis",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:beltanelliformis"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:beltanelliformis": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_beltanelliformis",
       "type": "text",
       "text": "Beltanelliformis is an enigmatic discoid organism from the Ediacaran period that is typically found in clusters containing dozens of individuals. It is currently believed to be a macroscopic form of cyanobacteria similar in appearance to the modern algae genus Valonia."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/beltanelliformis"
     }
   ]
 }

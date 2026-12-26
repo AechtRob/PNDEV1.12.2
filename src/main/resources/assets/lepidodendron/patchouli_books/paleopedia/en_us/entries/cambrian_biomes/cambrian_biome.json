@@ -1,106 +1,17 @@
 {
-	"name": "Wastes",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_cambrian.png",
-	"category": "lepidodendron:cambrian/cambrian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Cambrian Wastes$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cambrian_biome",
-			"imageid0": "lepidodendron:cambrian_biome",
-			"imageid1": "lepidodendron:cambrian_biome",
-			"imageid2": "lepidodendron:cambrian_biome",
-			"imageid3": "lepidodendron:cambrian_biome",
-			"imageid4": "lepidodendron:cambrian_biome",
-			"imageid5": "lepidodendron:cambrian_biome",
-			"imageid6": "lepidodendron:cambrian_biome",
-			"imageid7": "lepidodendron:cambrian_biome",
-			"imageid8": "lepidodendron:cambrian_biome",
-			"imageid9": "lepidodendron:cambrian_biome",
-			"imageid10": "lepidodendron:cambrian_biome",
-			"imageid11": "lepidodendron:cambrian_biome",
-			"imageid12": "lepidodendron:cambrian_biome",
-			"imageid13": "lepidodendron:cambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cambrian_biome",
-			"imageid0": "lepidodendron:cambrian_biome",
-			"imageid1": "lepidodendron:cambrian_biome",
-			"imageid2": "lepidodendron:cambrian_biome",
-			"imageid3": "lepidodendron:cambrian_biome",
-			"imageid4": "lepidodendron:cambrian_biome",
-			"imageid5": "lepidodendron:cambrian_biome",
-			"imageid6": "lepidodendron:cambrian_biome",
-			"imageid7": "lepidodendron:cambrian_biome",
-			"imageid8": "lepidodendron:cambrian_biome",
-			"imageid9": "lepidodendron:cambrian_biome",
-			"imageid10": "lepidodendron:cambrian_biome",
-			"imageid11": "lepidodendron:cambrian_biome",
-			"imageid12": "lepidodendron:cambrian_biome",
-			"imageid13": "lepidodendron:cambrian_biome",
-			"imageid14": "lepidodendron:cambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cambrian_biome",
-			"imageid0": "lepidodendron:cambrian_biome",
-			"imageid1": "lepidodendron:cambrian_biome",
-			"imageid2": "lepidodendron:cambrian_biome",
-			"imageid3": "lepidodendron:cambrian_biome",
-			"imageid4": "lepidodendron:cambrian_biome",
-			"imageid5": "lepidodendron:cambrian_biome",
-			"imageid6": "lepidodendron:cambrian_biome",
-			"imageid7": "lepidodendron:cambrian_biome",
-			"imageid8": "lepidodendron:cambrian_biome",
-			"imageid9": "lepidodendron:cambrian_biome",
-			"imageid10": "lepidodendron:cambrian_biome",
-			"imageid11": "lepidodendron:cambrian_biome",
-			"imageid12": "lepidodendron:cambrian_biome",
-			"imageid13": "lepidodendron:cambrian_biome",
-			"imageid14": "lepidodendron:cambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cambrian_biome",
-			"imageid0": "lepidodendron:cambrian_biome",
-			"imageid1": "lepidodendron:cambrian_biome",
-			"imageid2": "lepidodendron:cambrian_biome",
-			"imageid3": "lepidodendron:cambrian_biome",
-			"imageid4": "lepidodendron:cambrian_biome",
-			"imageid5": "lepidodendron:cambrian_biome",
-			"imageid6": "lepidodendron:cambrian_biome",
-			"imageid7": "lepidodendron:cambrian_biome",
-			"imageid8": "lepidodendron:cambrian_biome",
-			"imageid9": "lepidodendron:cambrian_biome",
-			"imageid10": "lepidodendron:cambrian_biome",
-			"imageid11": "lepidodendron:cambrian_biome",
-			"imageid12": "lepidodendron:cambrian_biome",
-			"imageid13": "lepidodendron:cambrian_biome",
-			"imageid14": "lepidodendron:cambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cambrian_biome",
-			"imageid0": "lepidodendron:cambrian_biome",
-			"imageid1": "lepidodendron:cambrian_biome",
-			"imageid2": "lepidodendron:cambrian_biome",
-			"imageid3": "lepidodendron:cambrian_biome",
-			"imageid4": "lepidodendron:cambrian_biome",
-			"imageid5": "lepidodendron:cambrian_biome",
-			"imageid6": "lepidodendron:cambrian_biome",
-			"imageid7": "lepidodendron:cambrian_biome",
-			"imageid8": "lepidodendron:cambrian_biome",
-			"imageid9": "lepidodendron:cambrian_biome",
-			"imageid10": "lepidodendron:cambrian_biome",
-			"imageid11": "lepidodendron:cambrian_biome",
-			"imageid12": "lepidodendron:cambrian_biome",
-			"imageid13": "lepidodendron:cambrian_biome",
-			"imageid14": "lepidodendron:cambrian_biome"
-		}
-	]
+  "name": "Wastes",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_cambrian.png",
+  "category": "lepidodendron:cambrian/cambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Cambrian Wastes$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cambrian_biomes/cambrian_biome",
+      "registry": "lepidodendron:cambrian_biome"
+    }
+  ]
 }

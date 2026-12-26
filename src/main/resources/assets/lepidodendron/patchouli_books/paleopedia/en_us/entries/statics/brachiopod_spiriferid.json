@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Spiriferida"
 		},
 		{
-			"type": "multiblock",
-			"name": "Spiriferida",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					["1"],
-					["0"]
-				],
-				"mapping": {
-					"1": "lepidodendron:brachiopod_spiriferid[facing=east]",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Spiriferida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_spiriferid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Spiriferida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_spiriferid": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Spiriferida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_spiriferid": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_spiriferid",
@@ -35,6 +86,10 @@
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_spiriferid",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiopod_spiriferid"
 		}
 	]
 }

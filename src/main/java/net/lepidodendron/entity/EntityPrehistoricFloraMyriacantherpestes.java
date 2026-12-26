@@ -128,7 +128,7 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			arthropleuraBuffer.calculateChainSwingBuffer(120, 8, 2.5F, this);
+			arthropleuraBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 8, 2.5F, this);
 		}
 	}
 

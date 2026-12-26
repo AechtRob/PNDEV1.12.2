@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Silurian, Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Lophophorata$(br)>$(o)Bryozoa$(br)>Stenolaemata"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Stenolaemata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -42,6 +42,10 @@
 			"advancement": "lepidodendron:pf_adv_book_reef_bryozoan",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_bryozoan"
 		}
 	]
 }

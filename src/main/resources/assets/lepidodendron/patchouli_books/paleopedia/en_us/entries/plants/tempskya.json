@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tempskya",
       "enable_visualize": false,
       "multiblock": {
@@ -62,12 +62,19 @@
           "E": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
           "F": "lepidodendron:tempskya_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:tempskya_leaves_worldgen": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_tempskya",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tempskya"
     }
   ]
 }

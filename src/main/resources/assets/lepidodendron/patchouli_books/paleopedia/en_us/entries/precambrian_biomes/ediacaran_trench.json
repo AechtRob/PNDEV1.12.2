@@ -1,106 +1,17 @@
 {
-	"name": "Ediacaran Deep Trench",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Ediacaran Deep Trench$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:ediacaran_trench",
-			"imageid0": "lepidodendron:ediacaran_trench",
-			"imageid1": "lepidodendron:ediacaran_trench",
-			"imageid2": "lepidodendron:ediacaran_trench",
-			"imageid3": "lepidodendron:ediacaran_trench",
-			"imageid4": "lepidodendron:ediacaran_trench",
-			"imageid5": "lepidodendron:ediacaran_trench",
-			"imageid6": "lepidodendron:ediacaran_trench",
-			"imageid7": "lepidodendron:ediacaran_trench",
-			"imageid8": "lepidodendron:ediacaran_trench",
-			"imageid9": "lepidodendron:ediacaran_trench",
-			"imageid10": "lepidodendron:ediacaran_trench",
-			"imageid11": "lepidodendron:ediacaran_trench",
-			"imageid12": "lepidodendron:ediacaran_trench",
-			"imageid13": "lepidodendron:ediacaran_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:ediacaran_trench",
-			"imageid0": "lepidodendron:ediacaran_trench",
-			"imageid1": "lepidodendron:ediacaran_trench",
-			"imageid2": "lepidodendron:ediacaran_trench",
-			"imageid3": "lepidodendron:ediacaran_trench",
-			"imageid4": "lepidodendron:ediacaran_trench",
-			"imageid5": "lepidodendron:ediacaran_trench",
-			"imageid6": "lepidodendron:ediacaran_trench",
-			"imageid7": "lepidodendron:ediacaran_trench",
-			"imageid8": "lepidodendron:ediacaran_trench",
-			"imageid9": "lepidodendron:ediacaran_trench",
-			"imageid10": "lepidodendron:ediacaran_trench",
-			"imageid11": "lepidodendron:ediacaran_trench",
-			"imageid12": "lepidodendron:ediacaran_trench",
-			"imageid13": "lepidodendron:ediacaran_trench",
-			"imageid14": "lepidodendron:ediacaran_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:ediacaran_trench",
-			"imageid0": "lepidodendron:ediacaran_trench",
-			"imageid1": "lepidodendron:ediacaran_trench",
-			"imageid2": "lepidodendron:ediacaran_trench",
-			"imageid3": "lepidodendron:ediacaran_trench",
-			"imageid4": "lepidodendron:ediacaran_trench",
-			"imageid5": "lepidodendron:ediacaran_trench",
-			"imageid6": "lepidodendron:ediacaran_trench",
-			"imageid7": "lepidodendron:ediacaran_trench",
-			"imageid8": "lepidodendron:ediacaran_trench",
-			"imageid9": "lepidodendron:ediacaran_trench",
-			"imageid10": "lepidodendron:ediacaran_trench",
-			"imageid11": "lepidodendron:ediacaran_trench",
-			"imageid12": "lepidodendron:ediacaran_trench",
-			"imageid13": "lepidodendron:ediacaran_trench",
-			"imageid14": "lepidodendron:ediacaran_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:ediacaran_trench",
-			"imageid0": "lepidodendron:ediacaran_trench",
-			"imageid1": "lepidodendron:ediacaran_trench",
-			"imageid2": "lepidodendron:ediacaran_trench",
-			"imageid3": "lepidodendron:ediacaran_trench",
-			"imageid4": "lepidodendron:ediacaran_trench",
-			"imageid5": "lepidodendron:ediacaran_trench",
-			"imageid6": "lepidodendron:ediacaran_trench",
-			"imageid7": "lepidodendron:ediacaran_trench",
-			"imageid8": "lepidodendron:ediacaran_trench",
-			"imageid9": "lepidodendron:ediacaran_trench",
-			"imageid10": "lepidodendron:ediacaran_trench",
-			"imageid11": "lepidodendron:ediacaran_trench",
-			"imageid12": "lepidodendron:ediacaran_trench",
-			"imageid13": "lepidodendron:ediacaran_trench",
-			"imageid14": "lepidodendron:ediacaran_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:ediacaran_trench",
-			"imageid0": "lepidodendron:ediacaran_trench",
-			"imageid1": "lepidodendron:ediacaran_trench",
-			"imageid2": "lepidodendron:ediacaran_trench",
-			"imageid3": "lepidodendron:ediacaran_trench",
-			"imageid4": "lepidodendron:ediacaran_trench",
-			"imageid5": "lepidodendron:ediacaran_trench",
-			"imageid6": "lepidodendron:ediacaran_trench",
-			"imageid7": "lepidodendron:ediacaran_trench",
-			"imageid8": "lepidodendron:ediacaran_trench",
-			"imageid9": "lepidodendron:ediacaran_trench",
-			"imageid10": "lepidodendron:ediacaran_trench",
-			"imageid11": "lepidodendron:ediacaran_trench",
-			"imageid12": "lepidodendron:ediacaran_trench",
-			"imageid13": "lepidodendron:ediacaran_trench",
-			"imageid14": "lepidodendron:ediacaran_trench"
-		}
-	]
+  "name": "Ediacaran Deep Trench",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Deep Trench$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/ediacaran_trench",
+      "registry": "lepidodendron:ediacaran_trench"
+    }
+  ]
 }

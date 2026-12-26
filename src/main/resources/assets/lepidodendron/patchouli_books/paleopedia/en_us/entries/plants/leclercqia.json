@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Leclercqia",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_leclercqia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/leclercqia"
     }
   ]
 }

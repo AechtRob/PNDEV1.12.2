@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Hydrangea",
       "enable_visualize": false,
       "multiblock": {
@@ -32,12 +32,71 @@
           "1": "lepidodendron:hydrangea[colour=0]",
           "A": "minecraft:air"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:hydrangea": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Hydrangea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:hydrangea[colour=1]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:hydrangea": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Hydrangea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:hydrangea[colour=2]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:hydrangea": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_hydrangea",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/hydrangea"
     }
   ]
 }

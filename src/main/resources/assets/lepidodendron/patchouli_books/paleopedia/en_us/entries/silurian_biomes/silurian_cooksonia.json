@@ -1,106 +1,17 @@
 {
-	"name": "Cooksonia Fields",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_silurian.png",
-	"category": "lepidodendron:silurian/silurian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Silurian Cooksonia Fields$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:silurian_cooksonia",
-			"imageid0": "lepidodendron:silurian_cooksonia",
-			"imageid1": "lepidodendron:silurian_cooksonia",
-			"imageid2": "lepidodendron:silurian_cooksonia",
-			"imageid3": "lepidodendron:silurian_cooksonia",
-			"imageid4": "lepidodendron:silurian_cooksonia",
-			"imageid5": "lepidodendron:silurian_cooksonia",
-			"imageid6": "lepidodendron:silurian_cooksonia",
-			"imageid7": "lepidodendron:silurian_cooksonia",
-			"imageid8": "lepidodendron:silurian_cooksonia",
-			"imageid9": "lepidodendron:silurian_cooksonia",
-			"imageid10": "lepidodendron:silurian_cooksonia",
-			"imageid11": "lepidodendron:silurian_cooksonia",
-			"imageid12": "lepidodendron:silurian_cooksonia",
-			"imageid13": "lepidodendron:silurian_cooksonia"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:silurian_cooksonia",
-			"imageid0": "lepidodendron:silurian_cooksonia",
-			"imageid1": "lepidodendron:silurian_cooksonia",
-			"imageid2": "lepidodendron:silurian_cooksonia",
-			"imageid3": "lepidodendron:silurian_cooksonia",
-			"imageid4": "lepidodendron:silurian_cooksonia",
-			"imageid5": "lepidodendron:silurian_cooksonia",
-			"imageid6": "lepidodendron:silurian_cooksonia",
-			"imageid7": "lepidodendron:silurian_cooksonia",
-			"imageid8": "lepidodendron:silurian_cooksonia",
-			"imageid9": "lepidodendron:silurian_cooksonia",
-			"imageid10": "lepidodendron:silurian_cooksonia",
-			"imageid11": "lepidodendron:silurian_cooksonia",
-			"imageid12": "lepidodendron:silurian_cooksonia",
-			"imageid13": "lepidodendron:silurian_cooksonia",
-			"imageid14": "lepidodendron:silurian_cooksonia"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:silurian_cooksonia",
-			"imageid0": "lepidodendron:silurian_cooksonia",
-			"imageid1": "lepidodendron:silurian_cooksonia",
-			"imageid2": "lepidodendron:silurian_cooksonia",
-			"imageid3": "lepidodendron:silurian_cooksonia",
-			"imageid4": "lepidodendron:silurian_cooksonia",
-			"imageid5": "lepidodendron:silurian_cooksonia",
-			"imageid6": "lepidodendron:silurian_cooksonia",
-			"imageid7": "lepidodendron:silurian_cooksonia",
-			"imageid8": "lepidodendron:silurian_cooksonia",
-			"imageid9": "lepidodendron:silurian_cooksonia",
-			"imageid10": "lepidodendron:silurian_cooksonia",
-			"imageid11": "lepidodendron:silurian_cooksonia",
-			"imageid12": "lepidodendron:silurian_cooksonia",
-			"imageid13": "lepidodendron:silurian_cooksonia",
-			"imageid14": "lepidodendron:silurian_cooksonia"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:silurian_cooksonia",
-			"imageid0": "lepidodendron:silurian_cooksonia",
-			"imageid1": "lepidodendron:silurian_cooksonia",
-			"imageid2": "lepidodendron:silurian_cooksonia",
-			"imageid3": "lepidodendron:silurian_cooksonia",
-			"imageid4": "lepidodendron:silurian_cooksonia",
-			"imageid5": "lepidodendron:silurian_cooksonia",
-			"imageid6": "lepidodendron:silurian_cooksonia",
-			"imageid7": "lepidodendron:silurian_cooksonia",
-			"imageid8": "lepidodendron:silurian_cooksonia",
-			"imageid9": "lepidodendron:silurian_cooksonia",
-			"imageid10": "lepidodendron:silurian_cooksonia",
-			"imageid11": "lepidodendron:silurian_cooksonia",
-			"imageid12": "lepidodendron:silurian_cooksonia",
-			"imageid13": "lepidodendron:silurian_cooksonia",
-			"imageid14": "lepidodendron:silurian_cooksonia"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:silurian_cooksonia",
-			"imageid0": "lepidodendron:silurian_cooksonia",
-			"imageid1": "lepidodendron:silurian_cooksonia",
-			"imageid2": "lepidodendron:silurian_cooksonia",
-			"imageid3": "lepidodendron:silurian_cooksonia",
-			"imageid4": "lepidodendron:silurian_cooksonia",
-			"imageid5": "lepidodendron:silurian_cooksonia",
-			"imageid6": "lepidodendron:silurian_cooksonia",
-			"imageid7": "lepidodendron:silurian_cooksonia",
-			"imageid8": "lepidodendron:silurian_cooksonia",
-			"imageid9": "lepidodendron:silurian_cooksonia",
-			"imageid10": "lepidodendron:silurian_cooksonia",
-			"imageid11": "lepidodendron:silurian_cooksonia",
-			"imageid12": "lepidodendron:silurian_cooksonia",
-			"imageid13": "lepidodendron:silurian_cooksonia",
-			"imageid14": "lepidodendron:silurian_cooksonia"
-		}
-	]
+  "name": "Cooksonia Fields",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Silurian Cooksonia Fields$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "silurian_biomes/silurian_cooksonia",
+      "registry": "lepidodendron:silurian_cooksonia"
+    }
+  ]
 }

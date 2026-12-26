@@ -1,0 +1,40 @@
+{
+  "name": "Devonian Biomes",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Devonian",
+      "biomeIndex": {
+        "devonian_biomes/devonian_aztec": "pf_adv_biomes_devonian_aztec_mixed",
+        "devonian_biomes/devonian_beach": "pf_adv_biomes_devonian_beach_mixed",
+        "devonian_biomes/devonian_brackish": "pf_adv_biomes_devonian_brackish_mixed",
+        "devonian_biomes/devonian_conulariid": "pf_adv_biomes_devonian_conulariid_mixed",
+        "devonian_biomes/devonian_floodplain": "pf_adv_biomes_devonian_floodplain_mixed",
+        "devonian_biomes/devonian_gilboa": "pf_adv_biomes_devonian_gilboa_mixed",
+        "devonian_biomes/devonian_gilboa_lake": "pf_adv_biomes_devonian_biome_devonian_gilboa_lake",
+        "devonian_biomes/devonian_hills": "pf_adv_biomes_devonian_hills_mixed",
+        "devonian_biomes/devonian_hills_pools": "pf_adv_biomes_devonian_biome_devonian_hills_pools",
+        "devonian_biomes/devonian_hypersaline_sinkhole": "pf_adv_biomes_devonian_hypersaline_sinkhole_mixed",
+        "devonian_biomes/devonian_lagoon": "pf_adv_biomes_devonian_lagoon_mixed",
+        "devonian_biomes/devonian_lycopsid_spinney": "pf_adv_biomes_devonian_lycopsid_spinney_mixed",
+        "devonian_biomes/devonian_meadow": "pf_adv_biomes_devonian_meadow_mixed",
+        "devonian_biomes/devonian_mountains": "pf_adv_biomes_devonian_mountains_mixed",
+        "devonian_biomes/devonian_ocean": "pf_adv_biomes_devonian_biome_devonian_ocean",
+        "devonian_biomes/devonian_ocean_algae": "pf_adv_biomes_devonian_biome_devonian_ocean_algae",
+        "devonian_biomes/devonian_ocean_dead_reef": "pf_adv_biomes_devonian_biome_devonian_ocean_dead_reef",
+        "devonian_biomes/devonian_ocean_deep": "pf_adv_biomes_devonian_biome_devonian_ocean_deep",
+        "devonian_biomes/devonian_ocean_deep_rocky": "pf_adv_biomes_devonian_biome_devonian_ocean_deep_rocky",
+        "devonian_biomes/devonian_reef": "pf_adv_biomes_devonian_reef_mixed",
+        "devonian_biomes/devonian_reef2": "pf_adv_biomes_devonian_biome_devonian_reef2",
+        "devonian_biomes/devonian_savanna": "pf_adv_biomes_devonian_savanna_mixed",
+        "devonian_biomes/devonian_spikes": "pf_adv_biomes_devonian_biome_devonian_spikes",
+        "devonian_biomes/devonian_springs": "pf_adv_biomes_devonian_biome_devonian_springs",
+        "devonian_biomes/devonian_swamp": "pf_adv_biomes_devonian_swamp_mixed",
+        "devonian_biomes/devonian_vale": "pf_adv_biomes_devonian_vale_mixed"
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Gastropoda$(br)>Gigantocapulidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "G. giganteus",
 			"enable_visualize": false,
 			"multiblock": {
@@ -35,6 +35,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/gigantocapulus"
 		}
 	]
 }

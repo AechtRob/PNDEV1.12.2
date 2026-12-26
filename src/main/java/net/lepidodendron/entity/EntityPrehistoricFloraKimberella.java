@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -138,7 +140,7 @@ public class EntityPrehistoricFloraKimberella extends EntityPrehistoricFloraSlit
 		super.onEntityUpdate();
 		//Alert animation
 		if ((!this.world.isRemote) && this.getAnimation() == NO_ANIMATION && standCooldown == 0 && world.getBlockState(this.getPosition().down()).getBlock() == BlockBacterialLayer.block) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 400);
 			this.standCooldown = 300;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.

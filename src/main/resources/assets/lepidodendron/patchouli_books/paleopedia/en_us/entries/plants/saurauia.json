@@ -12,13 +12,37 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Saurauia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           "],
-          ["           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           "],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
           [
             "           ",
             "           ",
@@ -217,6 +241,10 @@
       "advancement": "lepidodendron:pf_adv_book_saurauia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/saurauia"
     }
   ]
 }

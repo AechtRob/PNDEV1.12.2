@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -16,14 +18,11 @@ import net.lepidodendron.entity.base.EntityPrehistoricFloraLandWadingBase;
 import net.lepidodendron.entity.render.entity.RenderSpinosaurus;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
-import net.lepidodendron.entity.util.PathNavigateGroundNoDeepWater;
 import net.lepidodendron.util.CustomTrigger;
-import net.lepidodendron.util.Functions;
 import net.lepidodendron.util.ModTriggers;
 import net.lepidodendron.world.biome.FishingRodDrops;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.material.EnumPushReaction;
-import net.minecraft.block.material.Material;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.Entity;
@@ -39,6 +38,8 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.*;
+import net.minecraft.block.material.Material;
+import net.minecraft.init.MobEffects;
 import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.RayTraceResult;
@@ -54,6 +55,9 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
 
+	// Jaw strike in ModelSpinosaurus.animFishing (game ticks).
+	private static final int FISHING_STRIKE_TICK = 462;
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -62,10 +66,10 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 
 	public EntityPrehistoricFloraSpinosaurus(World world) {
 		super(world);
-		setSize(2F, 2.5F);
+		setSize(2F, 3.5F);
 		minWidth = 0.20F;
 		maxWidth = 2F;
-		maxHeight = 2.5F;
+		maxHeight = 3.5F;
 		maxHealthAgeable = 100.0D;
 		STAND_ANIMATION = Animation.create(550);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -76,7 +80,26 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public float getSwimHeight() {
-		return this.height * 0.05F;
+		return this.height * 0.5F;
+	}
+
+	@Override
+	public void travel(float strafe, float vertical, float forward) {
+		// Keep the hips near the surface while swimming. Leave bank jumps and wading alone.
+		if (isServerWorld() && !collidedHorizontally && !hasNoGravity()
+				&& !isPotionActive(MobEffects.LEVITATION) && isInWater() && isSwimmingInWater()) {
+			double swimLine = posY + Math.max(getSwimHeight() - 0.2D, 0.1D);
+			BlockPos surface = new BlockPos(posX, swimLine, posZ);
+			if (world.isAirBlock(surface)) {
+				while (surface.getY() > Math.floor(posY) && world.isAirBlock(surface.down())) {
+					surface = surface.down();
+				}
+				if (world.getBlockState(surface.down()).getMaterial() == Material.WATER) {
+					motionY = Math.max(-0.12D, (surface.getY() - swimLine) * 0.25D);
+				}
+			}
+		}
+		super.travel(strafe, vertical, forward);
 	}
 
 	@Override
@@ -107,7 +130,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0 && !this.isInWater()) {
 			if (this.getAnimation() == NO_ANIMATION) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.startRest(this, STAND_ANIMATION, mob -> mob.standCooldown = 4000);
 			}
 			this.standCooldown = 4000;
 		}
@@ -117,7 +140,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 		}
 
 		if (this.getAnimation() == DRINK_ANIMATION) {
-			if (this.getAnimationTick() == 690) {
+			if (this.getAnimationTick() == FISHING_STRIKE_TICK) {
 				if (this.world instanceof WorldServer) {
 					Vec3d eventpos = new Vec3d(this.getDrinkingFrom().getX() + 0.5, this.getDrinkingFrom().getY(), this.getDrinkingFrom().getZ() + 0.5);
 					for (int j = 0; (float) j < 200F; ++j) {
@@ -132,6 +155,14 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	}
 
 	@Override
+	public float getModelTurnRate() {
+		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
+			return 5F + 15F * (1F - this.getAgeScale());
+		}
+		return 20.0F;
+	}
+
+	@Override
 	public int getDrinkLength() {
 		return 585;
 	}
@@ -141,84 +172,9 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 		return 3200;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).up(2)))) {
-			return false;
-		}
-
-		if (world.getBlockState(pos.offset(facing).offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing)))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up()).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up()))) {
-			return false;
-		}
-		if (world.getBlockState(pos.offset(facing).offset(facing).up(2)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing).offset(facing).up(2)))) {
-			return false;
-		}
-
-		return true;
-	}
-
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this).up();
-
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& this.onGround
-				&& this.isReallyInWater()
-				&& !PathNavigateGroundNoDeepWater.isTooDeep(this.world, entityPos)
-				&&
-				(
-						(this.world.getBlockState(entityPos.north(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west(2).down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(entityPos.east(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(entityPos.west(2).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(entityPos.offset(facing, 2));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
+	protected float getAdultFishingReach() {
+		return 4.9F;
 	}
 
 	@Override
@@ -245,7 +201,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -327,7 +283,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	@SideOnly(Side.CLIENT)
 	public AxisAlignedBB getRenderBoundingBox() {
 		if (LepidodendronConfig.renderBigMobsProperly) {
-			return this.getEntityBoundingBox().grow(12.0, 10.00, 12.0);
+			return this.getEntityBoundingBox().grow(16.0, 12.0, 16.0);
 		}
 		return this.getEntityBoundingBox();
 	}
@@ -341,7 +297,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 	protected void initEntityAI() {
 		tasks.addTask(0, new EntityMateAIAgeableBase(this, 1.0D));
 		tasks.addTask(1, new EntityTemptAI(this, 1, false, true, (float) this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE).getAttributeValue() * 0.33F));
-		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, true));
+		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, false));
 		tasks.addTask(3, new AgeableWarnEntity(this, EntityPlayer.class, 4));
 		tasks.addTask(4, new AttackAI(this, 1.0D, false, this.getAttackLength()));
 		tasks.addTask(5, new LandWanderNestAI(this));
@@ -486,7 +442,7 @@ public class EntityPrehistoricFloraSpinosaurus extends EntityPrehistoricFloraLan
 
 		if (this.getAnimation() == DRINK_ANIMATION) {
 			//fish are generated with this block of code
-			if ((!world.isRemote) && this.getAnimationTick() == Math.round(this.getAnimation().getDuration() * 0.9F)) {
+			if ((!world.isRemote) && this.getAnimationTick() == FISHING_STRIKE_TICK) {
 				Item fishDrop = getFishDrop();
 				if(fishDrop != null) {
 					ItemStack stack = new ItemStack(fishDrop, 1);

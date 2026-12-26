@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Hippuritidina$(br)>Radiolitoidea$(br)>Caprinoidea$(br)>Caprinuloideidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "Texicaprina sp.",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bivalve_texicaprina",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Texicaprina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_texicaprina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_texicaprina": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Texicaprina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_texicaprina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_texicaprina": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Texicaprina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_texicaprina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_texicaprina": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Texicaprina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_texicaprina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_texicaprina": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_texicaprina",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_texicaprina",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_texicaprina"
 		}
 	]
 }

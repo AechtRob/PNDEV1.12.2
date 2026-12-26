@@ -20,6 +20,17 @@ import java.util.Arrays;
 
 public class PercentageCollected {
 
+    // Several Palaeopedia links can share one discovery, particularly algae.
+    private static java.util.Collection<PlantSpawns.PPEntry> plantAdvancements(String[] fossils) {
+        java.util.Map<String, PlantSpawns.PPEntry> unique = new java.util.LinkedHashMap<>();
+        for (PlantSpawns.PPEntry plant : PlantSpawns.getPlantEntries(fossils)) {
+            String icon = plant.getIconPath().replace("paleopedia:textures/items/", "").replace("_icon.png", "");
+            String discovery = PlantSpawns.getAmendedAdv(icon);
+            unique.putIfAbsent(discovery.startsWith("algae_") ? discovery : plant.getEntry(), plant);
+        }
+        return unique.values();
+    }
+
     @SideOnly(Side.CLIENT)
     public static ClientAdvancementManager getAdvancementManageClient(EntityPlayer player) {
         return Minecraft.getMinecraft().player.connection.getAdvancementManager();
@@ -205,7 +216,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
+        java.util.Collection<PlantSpawns.PPEntry> plantListInterim = plantAdvancements(lifeList);
 
         plantCounter = plantCounter + plantListInterim.size();
         for (PlantSpawns.PPEntry entry : plantListInterim) {
@@ -510,7 +521,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
+        java.util.Collection<PlantSpawns.PPEntry> plantListInterim = plantAdvancements(lifeList);
 
         for (PlantSpawns.PPEntry entry : plantListInterim) {
             String advStr = entry.getIconPath();
@@ -780,7 +791,7 @@ public class PercentageCollected {
                 break;
         }
 
-        ObjectArrayList<PlantSpawns.PPEntry> plantListInterim = PlantSpawns.getPlantEntries(lifeList);
+        java.util.Collection<PlantSpawns.PPEntry> plantListInterim = plantAdvancements(lifeList);
 
         plantCounter = plantCounter + plantListInterim.size();
 

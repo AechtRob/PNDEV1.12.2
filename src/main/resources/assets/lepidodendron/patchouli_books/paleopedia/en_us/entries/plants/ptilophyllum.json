@@ -12,13 +12,27 @@
       "text": "$(l)Temporal Range:$() Triassic-Oligocene$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ptilophyllum",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       "],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
           [
             "       ",
             "       ",
@@ -115,6 +129,10 @@
           "C": "lepidodendron:ptilophyllum_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
           "D": "lepidodendron:ptilophyllum_leaves_worldgen[check_decay=true,decayable=true,facing=north]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ptilophyllum_log": 2,
+        "lepidodendron:ptilophyllum_leaves_worldgen": 3
       }
     },
     {
@@ -141,6 +159,10 @@
       "advancement": "lepidodendron:pf_adv_book_ptilophyllum",
       "type": "text",
       "text": "it is unlikely that they all come from the same plant or even similar plants, beyond being Bennettites."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ptilophyllum"
     }
   ]
 }

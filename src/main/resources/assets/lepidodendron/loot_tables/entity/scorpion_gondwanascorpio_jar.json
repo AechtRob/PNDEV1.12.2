@@ -1,12 +1,12 @@
 {
   "pools": [
     {
-      "name": "scorpion_waeringoscorpio",
+      "name": "scorpion_gondwanascorpio",
       "rolls": 1,
       "entries": [
         {
           "type": "item",
-          "name": "lepidodendron:scorpion_waeringoscorpio_raw",
+          "name": "lepidodendron:scorpion_gondwanascorpio_raw",
           "weight": 1,
           "functions": [
             {

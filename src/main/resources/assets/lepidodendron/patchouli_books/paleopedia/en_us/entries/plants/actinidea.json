@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Actinidea",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,41 @@
           "0": "minecraft:air",
           "1": "lepidodendron:actinidea[east=false,north=false,south=false,up=false,west=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:actinidea": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Actinidea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:actinidea_fruit[east=false,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:actinidea_fruit": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_actinidea",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/actinidea"
     }
   ]
 }

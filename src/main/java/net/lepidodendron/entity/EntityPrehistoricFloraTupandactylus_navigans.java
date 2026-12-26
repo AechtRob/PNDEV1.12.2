@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -384,9 +386,9 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 			int num = this.rand.nextInt(10);
 
 			if(num < 5) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else  {
-				this.setAnimation(ALERT_ANIMATION);
+				IdleAnimation.start(this, ALERT_ANIMATION, mob -> mob.standCooldown = 3000);
 			}
 
 			this.standCooldown = 3000;
@@ -416,74 +418,14 @@ public class EntityPrehistoricFloraTupandactylus_navigans extends EntityPrehisto
 		return 140;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-
-		return true;
+	@Override
+	protected float adultDrinkReach() {
+		return 0.11F;
 	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		if (this.isReallyFlying()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		//boolean test2 = false;
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						(this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.WATER
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-
-			}
-			else if (this.world.getBlockState(entityPos.east(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-
-			}
-			else if (this.world.getBlockState(entityPos.west(1).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-
-			}
-			if (facing != null && test) { // & test2) {
-				this.setDrinkingFrom(entityPos.offset(facing).offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;// && test2;
+	public boolean isDrinking() {
+		return isPFAdult() && !isReallyFlying() && aimAtWater();
 	}
 
 	@Override

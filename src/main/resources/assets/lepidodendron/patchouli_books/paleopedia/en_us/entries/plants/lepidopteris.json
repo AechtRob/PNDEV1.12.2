@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lepidopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:lepidopteris"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:lepidopteris": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_lepidopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lepidopteris"
     }
   ]
 }

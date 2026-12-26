@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene (Paleocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Trochodendroides",
       "enable_visualize": false,
       "multiblock": {
@@ -654,6 +654,10 @@
       "advancement": "lepidodendron:pf_adv_book_trochodendroides",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/trochodendroides"
     }
   ]
 }

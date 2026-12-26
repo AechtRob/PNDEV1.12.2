@@ -41,19 +41,7 @@
 			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
 		},
 		{
-			"type": "lepidodendron:biomelocations1",
-			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
-		},
-		{
-			"type": "lepidodendron:biomelocations2",
-			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
-		},
-		{
-			"type": "lepidodendron:biomelocations3",
-			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
-		},
-		{
-			"type": "lepidodendron:biomelocations4",
+			"type": "lepidodendron:locations",
 			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
 		}
 	]

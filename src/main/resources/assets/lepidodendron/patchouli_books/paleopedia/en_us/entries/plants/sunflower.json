@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene (Pliocene) - present$(br2)$(l)Propagation:$() Apply bone meal to obtain another plant."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Helianthus sp.",
       "enable_visualize": false,
       "multiblock": {
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_sunflower",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sunflower"
     }
   ]
 }

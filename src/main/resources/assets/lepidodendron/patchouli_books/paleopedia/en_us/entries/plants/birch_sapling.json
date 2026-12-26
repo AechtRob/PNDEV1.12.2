@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Grows from the matching vanilla sapling."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Birch",
       "enable_visualize": false,
       "multiblock": {
@@ -86,6 +86,10 @@
       "advancement": "lepidodendron:pf_adv_book_birch",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/birch_sapling"
     }
   ]
 }

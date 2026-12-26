@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -151,7 +153,7 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -281,90 +283,32 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 		return 800;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		int x = 8;
-		int y = 8;
-		for (int xx = 0; xx < x; xx++) {
-			for (int yy = 0; yy < y; yy++) {
-				if (world.getBlockState(pos.offset(facing, xx).up(yy)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing, xx).up(yy)))) {
-					return false;
-				}
-			}
-		}
-		return true;
+	@Override
+	protected float wadingDrinkReach() {
+		return drinkAtSize(4.68F, 7.02F, 9.26F);
 	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-		
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test = (this.getPFDrinking() <= 0
-			&& !world.isRemote
-			&& !this.getIsFast()
-			//&& !this.getIsMoving()
-			&& this.DRINK_ANIMATION.getDuration() > 0
-			&& this.getAnimation() == NO_ANIMATION
-			&& this.onGround
-			&& !this.isReallyInWater()
-			&&
-			(
-				(this.world.getBlockState(entityPos.north(8).down()).getMaterial() == Material.WATER
-				&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-				|| (this.world.getBlockState(entityPos.south(8).down()).getMaterial() == Material.WATER
-				&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-				|| (this.world.getBlockState(entityPos.east(8).down()).getMaterial() == Material.WATER
-				&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-				|| (this.world.getBlockState(entityPos.west(8).down()).getMaterial() == Material.WATER
-				&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-			)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(8).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(8).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(entityPos.east(8).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(entityPos.west(8).down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(entityPos.offset(facing, 8));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
+	protected float wadingNeckDegrees() {
+		return drinkAtSize(13.14F, 8.95F, 6.83F);
 	}
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.LEAVES || state.getMaterial() == Material.PLANTS);
+	@Override
+	protected float adultDrinkReach() {
+		return 8.94F;
 	}
 
-	private boolean isGrazable(World world, BlockPos pos, EnumFacing facing) {
-		int x = 5;
-		int y = 12;
-		for (int xx = 0; xx < x; xx++) {
-			for (int yy = 0; yy < y; yy++) {
-				if (world.getBlockState(pos.offset(facing, xx).up(yy)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing, xx).up(yy)))) {
-					return false;
-				}
-			}
-		}
-		return true;
+	@Override
+	protected int drinkClearance() {
+		return 8;
 	}
+
+	@Override
+	public boolean isDrinking() {
+		return isPFAdult() && aimAtWater();
+	}
+
+
 
 	@Override
 	public boolean isGrazing()
@@ -436,17 +380,6 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 			this.standCooldown = Math.max(0, this.standCooldown - (rand.nextInt(3) + 1));
 		}
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
 			launchAttack();
@@ -533,7 +466,7 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(LOOK_ANIMATION);
+			IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
@@ -550,7 +483,7 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 			if (soundevent != null)
 			{
 				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
+					IdleAnimation.start(this, NOISE_ANIMATION);
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
 				}

@@ -1,106 +1,17 @@
 {
-	"name": "West Gondwana S. America Sandy Desert",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
-	"category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Early Cretaceous West Gondwana S. America Sandy Desert$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid0": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid1": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid2": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid3": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid4": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid5": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid6": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid7": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid8": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid9": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid10": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid11": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid12": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid13": "lepidodendron:cretaceous_early_samerica_sandy_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid0": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid1": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid2": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid3": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid4": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid5": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid6": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid7": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid8": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid9": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid10": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid11": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid12": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid13": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid14": "lepidodendron:cretaceous_early_samerica_sandy_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid0": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid1": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid2": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid3": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid4": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid5": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid6": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid7": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid8": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid9": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid10": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid11": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid12": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid13": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid14": "lepidodendron:cretaceous_early_samerica_sandy_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid0": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid1": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid2": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid3": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid4": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid5": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid6": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid7": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid8": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid9": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid10": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid11": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid12": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid13": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid14": "lepidodendron:cretaceous_early_samerica_sandy_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid0": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid1": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid2": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid3": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid4": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid5": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid6": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid7": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid8": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid9": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid10": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid11": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid12": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid13": "lepidodendron:cretaceous_early_samerica_sandy_desert",
-			"imageid14": "lepidodendron:cretaceous_early_samerica_sandy_desert"
-		}
-	]
+  "name": "West Gondwana S. America Sandy Desert",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Early Cretaceous West Gondwana S. America Sandy Desert$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert",
+      "registry": "lepidodendron:cretaceous_early_samerica_sandy_desert"
+    }
+  ]
 }

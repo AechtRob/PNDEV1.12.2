@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -103,7 +105,7 @@ public class EntityPrehistoricFloraTorvosaurus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -309,10 +311,10 @@ public class EntityPrehistoricFloraTorvosaurus extends EntityPrehistoricFloraLan
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			if (next < 5) {
-				this.setAnimation(IDLE1_ANIMATION);
+				IdleAnimation.start(this, IDLE1_ANIMATION, mob -> mob.standCooldown = 2000);
 				this.standCooldown = 2000;
 			} else {
-				this.setAnimation(IDLE2_ANIMATION);
+				IdleAnimation.start(this, IDLE2_ANIMATION, mob -> mob.standCooldown = 2000);
 				this.standCooldown = 2000;
 			}
 		}

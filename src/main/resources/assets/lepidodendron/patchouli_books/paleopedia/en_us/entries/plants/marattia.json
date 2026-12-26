@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Marattia",
       "enable_visualize": false,
       "multiblock": {
@@ -42,6 +42,10 @@
       "advancement": "lepidodendron:pf_adv_book_marattia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/marattia"
     }
   ]
 }

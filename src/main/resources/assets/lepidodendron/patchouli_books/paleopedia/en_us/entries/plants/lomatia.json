@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lomatia",
       "enable_visualize": false,
       "multiblock": {
@@ -32,16 +32,57 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:lomatia2[flowers=true]",
-          "B": "lepidodendron:lomatia3[flowers=true]",
-          "1": "lepidodendron:lomatia[flowers=true]"
+          "1": "lepidodendron:lomatia[flowers=false]",
+          "A": "lepidodendron:lomatia2[flowers=false]",
+          "B": "lepidodendron:lomatia3[flowers=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:lomatia": 0,
+        "lepidodendron:lomatia2": 0,
+        "lepidodendron:lomatia3": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lomatia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lomatia[flowers=true]",
+          "A": "lepidodendron:lomatia2[flowers=true]",
+          "B": "lepidodendron:lomatia3[flowers=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lomatia": 0,
+        "lepidodendron:lomatia2": 0,
+        "lepidodendron:lomatia3": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_lomatia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lomatia"
     }
   ]
 }

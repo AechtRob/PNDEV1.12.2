@@ -56,6 +56,21 @@ import java.util.Random;
 
 public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable implements IAnimatedEntity, IPrehistoricDiet {
 
+    @Override
+    public void addVelocity(double x, double y, double z) {
+        if (x != 0 || y != 0 || z != 0) IdleAnimation.pushed(this);
+        super.addVelocity(x, y, z);
+    }
+
+    @Override
+    public void move(net.minecraft.entity.MoverType type, double x, double y, double z) {
+        if (type == net.minecraft.entity.MoverType.PISTON || type == net.minecraft.entity.MoverType.SHULKER_BOX) {
+            IdleAnimation.pushed(this);
+        }
+        super.move(type, x, y, z);
+    }
+
+
     private static final DataParameter<Integer> AGETICKS = EntityDataManager.createKey(EntityPrehistoricFloraAgeableBase.class, DataSerializers.VARINT);
     private static final DataParameter<Boolean> HUNTING = EntityDataManager.createKey(EntityPrehistoricFloraAgeableBase.class, DataSerializers.BOOLEAN);
     private static final DataParameter<Integer> TICKS = EntityDataManager.createKey(EntityPrehistoricFloraAgeableBase.class, DataSerializers.VARINT);
@@ -128,6 +143,22 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         return null;
     }
 
+    // Both ChainBuffer and MillipedeBuffer gate new yaw input on
+    // abs(yawVariation) < maxAngle. A zero limit still ticks the decay timer.
+    protected final float swingBufferLimit(float normalLimit) {
+        Animation animation = getAnimation();
+        if (animation == null || animation == NO_ANIMATION) return normalLimit;
+        if (isAnimationDirectionLocked(animation) || getTicks() < 0 || animationStopsTravel()) return 0F;
+
+        // Some ambient poses stop via their AI rather than a speed override.
+        if (!getIsMoving() && getDistanceSq(prevPosX, prevPosY, prevPosZ) < 1.0E-6D) return 0F;
+        return normalLimit;
+    }
+
+    protected boolean animationStopsTravel() {
+        return false;
+    }
+
     public boolean isAnimationDirectionLocked(Animation animation) {
         /**
          * If it must not pathfind, rotate or change its look angle while it is happening
@@ -156,12 +187,6 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
     /** Degrees per client tick, or zero to use vanilla body rotation. */
     public float getModelTurnRate() {
         return 0.0F;
-    }
-
-    private ModelTurn.Look modelLook;
-
-    public ModelTurn.Look getModelLook() {
-        return modelLook;
     }
 
     public int warnDistance() {
@@ -231,10 +256,6 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
             float rate = getModelTurnRate();
             if (rate > 0.0F) {
                 ModelTurn.updateBody(this, previousBody, rate);
-                if (this instanceof EntityPrehistoricFloraLandBase) {
-                    if (modelLook == null) modelLook = new ModelTurn.Look();
-                    modelLook.update(this, rate);
-                }
             }
         }
     }
@@ -1585,10 +1606,10 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         if (this.getAnimation() == NO_ANIMATION && (!this.getIsSneaking())) {
             if (!this.world.isRemote) {
                 if (this instanceof EntityPrehistoricFloraLandCarnivoreBase) {
-                    this.setAnimation(EntityPrehistoricFloraLandCarnivoreBase.NOISE_ANIMATION);
+                    IdleAnimation.start(this, ((EntityPrehistoricFloraLandCarnivoreBase) this).NOISE_ANIMATION);
                 }
                 else {
-                    this.setAnimation(ROAR_ANIMATION);
+                    IdleAnimation.start(this, ROAR_ANIMATION);
                 }
                 super.playLivingSound();
             }

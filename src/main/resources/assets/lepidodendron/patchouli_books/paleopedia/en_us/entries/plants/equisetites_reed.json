@@ -12,32 +12,53 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Cretaceous$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Reed-like Equisetites",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "   ",
+            " B ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            " "
+            "WWW",
+            "WCW",
+            "WWW"
           ],
           [
-            "C"
+            "WWW",
+            "WCW",
+            "WWW"
           ],
           [
-            "0"
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
           ]
         ],
         "mapping": {
           "0": "lepidodendron:equisetites_reed_stem[level=0]",
           "A": "lepidodendron:equisetites_reed[age=0,water=true]",
-          "B": "lepidodendron:equisetites_reed_shoot[age=0]",
-          "C": "lepidodendron:equisetites_reed_stem[level=0]"
+          "B": "lepidodendron:equisetites_reed_shoot_spore[age=0]",
+          "C": "lepidodendron:equisetites_reed_stem[level=0]",
+          "W": "minecraft:water[level=0]"
         }
       }
     },
@@ -45,6 +66,10 @@
       "advancement": "lepidodendron:pf_adv_book_equisetites_reed",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/equisetites_reed"
     }
   ]
 }

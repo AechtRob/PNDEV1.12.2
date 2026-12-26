@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lyginopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -113,12 +113,19 @@
           "N": "lepidodendron:lyginopteris_stem_sw[facing=east,joined=true]",
           "O": "lepidodendron:lyginopteris_stem_sw[facing=south,joined=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:lyginopteris_stem": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_lyginopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lyginopteris"
     }
   ]
 }

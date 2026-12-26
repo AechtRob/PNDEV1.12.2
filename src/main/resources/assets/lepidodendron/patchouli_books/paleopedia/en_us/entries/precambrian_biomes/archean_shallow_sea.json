@@ -1,106 +1,17 @@
 {
-	"name": "Shallow Sea",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_archean_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Archean Shallow Sea$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:archean_shallow_sea",
-			"imageid0": "lepidodendron:archean_shallow_sea",
-			"imageid1": "lepidodendron:archean_shallow_sea",
-			"imageid2": "lepidodendron:archean_shallow_sea",
-			"imageid3": "lepidodendron:archean_shallow_sea",
-			"imageid4": "lepidodendron:archean_shallow_sea",
-			"imageid5": "lepidodendron:archean_shallow_sea",
-			"imageid6": "lepidodendron:archean_shallow_sea",
-			"imageid7": "lepidodendron:archean_shallow_sea",
-			"imageid8": "lepidodendron:archean_shallow_sea",
-			"imageid9": "lepidodendron:archean_shallow_sea",
-			"imageid10": "lepidodendron:archean_shallow_sea",
-			"imageid11": "lepidodendron:archean_shallow_sea",
-			"imageid12": "lepidodendron:archean_shallow_sea",
-			"imageid13": "lepidodendron:archean_shallow_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:archean_shallow_sea",
-			"imageid0": "lepidodendron:archean_shallow_sea",
-			"imageid1": "lepidodendron:archean_shallow_sea",
-			"imageid2": "lepidodendron:archean_shallow_sea",
-			"imageid3": "lepidodendron:archean_shallow_sea",
-			"imageid4": "lepidodendron:archean_shallow_sea",
-			"imageid5": "lepidodendron:archean_shallow_sea",
-			"imageid6": "lepidodendron:archean_shallow_sea",
-			"imageid7": "lepidodendron:archean_shallow_sea",
-			"imageid8": "lepidodendron:archean_shallow_sea",
-			"imageid9": "lepidodendron:archean_shallow_sea",
-			"imageid10": "lepidodendron:archean_shallow_sea",
-			"imageid11": "lepidodendron:archean_shallow_sea",
-			"imageid12": "lepidodendron:archean_shallow_sea",
-			"imageid13": "lepidodendron:archean_shallow_sea",
-			"imageid14": "lepidodendron:archean_shallow_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:archean_shallow_sea",
-			"imageid0": "lepidodendron:archean_shallow_sea",
-			"imageid1": "lepidodendron:archean_shallow_sea",
-			"imageid2": "lepidodendron:archean_shallow_sea",
-			"imageid3": "lepidodendron:archean_shallow_sea",
-			"imageid4": "lepidodendron:archean_shallow_sea",
-			"imageid5": "lepidodendron:archean_shallow_sea",
-			"imageid6": "lepidodendron:archean_shallow_sea",
-			"imageid7": "lepidodendron:archean_shallow_sea",
-			"imageid8": "lepidodendron:archean_shallow_sea",
-			"imageid9": "lepidodendron:archean_shallow_sea",
-			"imageid10": "lepidodendron:archean_shallow_sea",
-			"imageid11": "lepidodendron:archean_shallow_sea",
-			"imageid12": "lepidodendron:archean_shallow_sea",
-			"imageid13": "lepidodendron:archean_shallow_sea",
-			"imageid14": "lepidodendron:archean_shallow_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:archean_shallow_sea",
-			"imageid0": "lepidodendron:archean_shallow_sea",
-			"imageid1": "lepidodendron:archean_shallow_sea",
-			"imageid2": "lepidodendron:archean_shallow_sea",
-			"imageid3": "lepidodendron:archean_shallow_sea",
-			"imageid4": "lepidodendron:archean_shallow_sea",
-			"imageid5": "lepidodendron:archean_shallow_sea",
-			"imageid6": "lepidodendron:archean_shallow_sea",
-			"imageid7": "lepidodendron:archean_shallow_sea",
-			"imageid8": "lepidodendron:archean_shallow_sea",
-			"imageid9": "lepidodendron:archean_shallow_sea",
-			"imageid10": "lepidodendron:archean_shallow_sea",
-			"imageid11": "lepidodendron:archean_shallow_sea",
-			"imageid12": "lepidodendron:archean_shallow_sea",
-			"imageid13": "lepidodendron:archean_shallow_sea",
-			"imageid14": "lepidodendron:archean_shallow_sea"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:archean_shallow_sea",
-			"imageid0": "lepidodendron:archean_shallow_sea",
-			"imageid1": "lepidodendron:archean_shallow_sea",
-			"imageid2": "lepidodendron:archean_shallow_sea",
-			"imageid3": "lepidodendron:archean_shallow_sea",
-			"imageid4": "lepidodendron:archean_shallow_sea",
-			"imageid5": "lepidodendron:archean_shallow_sea",
-			"imageid6": "lepidodendron:archean_shallow_sea",
-			"imageid7": "lepidodendron:archean_shallow_sea",
-			"imageid8": "lepidodendron:archean_shallow_sea",
-			"imageid9": "lepidodendron:archean_shallow_sea",
-			"imageid10": "lepidodendron:archean_shallow_sea",
-			"imageid11": "lepidodendron:archean_shallow_sea",
-			"imageid12": "lepidodendron:archean_shallow_sea",
-			"imageid13": "lepidodendron:archean_shallow_sea",
-			"imageid14": "lepidodendron:archean_shallow_sea"
-		}
-	]
+  "name": "Shallow Sea",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Archean Shallow Sea$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/archean_shallow_sea",
+      "registry": "lepidodendron:archean_shallow_sea"
+    }
+  ]
 }

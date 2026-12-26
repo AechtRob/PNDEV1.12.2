@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Kajanthus",
       "enable_visualize": false,
       "multiblock": {
@@ -26,7 +26,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:kajanthus[east=false,north=false,south=false,up=false,west=false]"
+          "1": "lepidodendron:kajanthus_flower[east=false,north=false,south=false,up=false,west=false]"
         }
       }
     },
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_kajanthus",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/kajanthus"
     }
   ]
 }

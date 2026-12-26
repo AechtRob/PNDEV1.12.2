@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Early Cretaceous - Present$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Venerida$(br)>Chamidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "C. lazarus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bivalve_chama",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_chama",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_chama",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_chama"
 		}
 	]
 }

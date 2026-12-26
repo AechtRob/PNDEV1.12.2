@@ -607,6 +607,13 @@ public class ModelStruthiocephalus extends ModelBasePalaeopedia {
         }
 
 
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+        }
+        if (ee.getAnimation() == ee.GRAZE_ANIMATION) {
+            float tick = ee.getAnimationTick() + partialTickTime;
+            this.neck.rotateAngleX += 0.65F * Math.max(0F, Math.min(1F, Math.min(tick, ee.GRAZE_ANIMATION.getDuration() - tick) / 15F));
+        }
     }
 
     public void animGraze(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {

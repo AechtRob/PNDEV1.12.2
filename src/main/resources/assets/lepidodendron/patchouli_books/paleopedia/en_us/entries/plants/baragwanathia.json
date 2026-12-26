@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Silurian - Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay, stone or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Baragwanathia",
       "enable_visualize": false,
       "multiblock": {
@@ -30,14 +30,21 @@
         "mapping": {
           "0": "minecraft:air",
           "1": "lepidodendron:baragwanathia",
-          "A": "minecraft:air"
+          "A": "minecraft:water[level=0]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:baragwanathia": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_baragwanathia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/baragwanathia"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Early Cretaceous (?) -] Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dawn Redwood",
       "enable_visualize": false,
       "multiblock": {
@@ -435,7 +435,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dawn Redwood Autumnal",
       "enable_visualize": false,
       "multiblock": {
@@ -861,6 +861,10 @@
       "advancement": "lepidodendron:pf_adv_book_dawn_redwood",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dawn_redwood"
     }
   ]
 }

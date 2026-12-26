@@ -1,106 +1,17 @@
 {
-	"name": "Glass Sponge Reef",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_jurassic.png",
-	"category": "lepidodendron:jurassic/jurassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Jurassic Glass Sponge Reef$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid0": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid1": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid2": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid3": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid4": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid5": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid6": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid7": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid8": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid9": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid10": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid11": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid12": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid13": "lepidodendron:jurassic_ocean_glass_sponge_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid0": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid1": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid2": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid3": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid4": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid5": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid6": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid7": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid8": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid9": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid10": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid11": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid12": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid13": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid14": "lepidodendron:jurassic_ocean_glass_sponge_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid0": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid1": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid2": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid3": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid4": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid5": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid6": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid7": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid8": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid9": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid10": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid11": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid12": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid13": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid14": "lepidodendron:jurassic_ocean_glass_sponge_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid0": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid1": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid2": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid3": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid4": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid5": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid6": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid7": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid8": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid9": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid10": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid11": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid12": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid13": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid14": "lepidodendron:jurassic_ocean_glass_sponge_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid0": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid1": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid2": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid3": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid4": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid5": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid6": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid7": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid8": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid9": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid10": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid11": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid12": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid13": "lepidodendron:jurassic_ocean_glass_sponge_reef",
-			"imageid14": "lepidodendron:jurassic_ocean_glass_sponge_reef"
-		}
-	]
+  "name": "Glass Sponge Reef",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Glass Sponge Reef$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_ocean_glass_sponge_reef",
+      "registry": "lepidodendron:jurassic_ocean_glass_sponge_reef"
+    }
+  ]
 }

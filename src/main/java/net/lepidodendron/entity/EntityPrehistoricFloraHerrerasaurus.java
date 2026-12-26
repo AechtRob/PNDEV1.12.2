@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraHerrerasaurus extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -73,6 +73,11 @@ public class EntityPrehistoricFloraHerrerasaurus extends EntityPrehistoricFloraL
 	@Override
 	public Animation[] getAnimations() {
 		return new Animation[]{ATTACK_ANIMATION, MAKE_NEST_ANIMATION, DRINK_ANIMATION, NOISE_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, HURT_ANIMATION};
+	}
+
+	@Override
+	protected float adultDrinkReach() {
+		return 1.11F;
 	}
 
 	@Override

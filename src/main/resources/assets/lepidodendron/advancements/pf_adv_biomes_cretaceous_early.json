@@ -1,4 +1,7 @@
 {
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "pncretaceousearly" }
+  ],
   "display": {
     "icon": {
       "item": "lepidodendron:mob_bucket",
@@ -132,12 +135,6 @@
         "biome": "lepidodendron:cretaceous_early_australia_antarctica_creek"
       }
     },
-    "cretaceous_early_australia_antarctica_divider": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "biome": "lepidodendron:cretaceous_early_australia_antarctica_divider"
-      }
-    },
     "cretaceous_early_australia_antarctica_lakes": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -202,12 +199,6 @@
       "trigger": "minecraft:location",
       "conditions": {
         "biome": "lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes"
-      }
-    },
-    "cretaceous_early_austro_antarctic_subalpine_lakes_peaks": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "biome": "lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes_peaks"
       }
     },
     "cretaceous_early_austro_antarctic_subalpine_lakes_rim_inner": {
@@ -873,7 +864,9 @@
       "cretaceous_early_australia_antarctica_lakes_edge"
     ],
     [
-      "cretaceous_early_australia_antarctica_crater",
+      "cretaceous_early_australia_antarctica_crater"
+    ],
+    [
       "cretaceous_early_australia_antarctica_crater_rim"
     ],
     [

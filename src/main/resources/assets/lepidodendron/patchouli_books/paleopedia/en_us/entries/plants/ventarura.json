@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ventarura",
       "enable_visualize": false,
       "multiblock": {
@@ -29,14 +29,21 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:ventarura"
+          "1": "lepidodendron:ventarura_spore"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ventarura_spore": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_ventarura",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ventarura"
     }
   ]
 }

@@ -12,32 +12,48 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Phyllotheca",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "B"
+            "   ",
+            " B ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            " "
+            "WWW",
+            "WWW",
+            "WWW"
           ],
           [
-            "C"
+            "WWW",
+            "WCW",
+            "WWW"
           ],
           [
-            "0"
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
           ]
         ],
         "mapping": {
           "0": "lepidodendron:phyllotheca_stem[level=0]",
           "A": "lepidodendron:phyllotheca[age=0,water=true]",
           "B": "lepidodendron:phyllotheca_shoot[age=0]",
-          "C": "lepidodendron:phyllotheca_stem[level=0]"
+          "C": "lepidodendron:phyllotheca_stem[level=0]",
+          "W": "minecraft:water[level=0]"
         }
       }
     },
@@ -45,6 +61,10 @@
       "advancement": "lepidodendron:pf_adv_book_phyllotheca",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/phyllotheca"
     }
   ]
 }

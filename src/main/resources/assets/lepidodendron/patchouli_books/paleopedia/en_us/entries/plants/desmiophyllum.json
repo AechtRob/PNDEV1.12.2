@@ -12,12 +12,16 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Desmiophyllum",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["     ", "     ", "     "],
+          [
+            "     ",
+            "     ",
+            "     "
+          ],
           [
             "     ",
             " AAA ",
@@ -56,12 +60,19 @@
           "C": "lepidodendron:desmiophyllum_leaves_berries[check_decay=true,decayable=true,fruits=true]",
           "D": "lepidodendron:czekanowskia_log[facing=east]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:desmiophyllum_leaves_berries": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_desmiophyllum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/desmiophyllum"
     }
   ]
 }

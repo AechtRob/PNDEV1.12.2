@@ -12,24 +12,70 @@
 			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Monobathrida"
 		},
 		{
-			"type": "multiblock",
-			"name": "S. elegans",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "2" ],
-					[ "2" ],
-					[ "3" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"3": "lepidodendron:crinoid_scyphocrinus[topshoot=false]",
-					"2": "lepidodendron:crinoid_scyphocrinus[topshoot=true]",
-					"1": "lepidodendron:crinoid_scyphocrinus_float",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. elegans",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "2"
+		      ],
+		      [
+		        "2"
+		      ],
+		      [
+		        "3"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:crinoid_scyphocrinus_float",
+		      "2": "lepidodendron:crinoid_scyphocrinus[topshoot=true]",
+		      "3": "lepidodendron:crinoid_scyphocrinus[topshoot=false]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:crinoid_scyphocrinus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. elegans",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "2"
+		      ],
+		      [
+		        "2"
+		      ],
+		      [
+		        "3"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:crinoid_scyphocrinus_float",
+		      "2": "lepidodendron:crinoid_scyphocrinus[topshoot=true]",
+		      "3": "lepidodendron:crinoid_scyphocrinus[topshoot=false]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:crinoid_scyphocrinus": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_crinoid_scyphocrinus",
@@ -40,6 +86,10 @@
 			"advancement": "lepidodendron:pf_adv_book_crinoid_scyphocrinus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_scyphocrinus_item"
 		}
 	]
 }

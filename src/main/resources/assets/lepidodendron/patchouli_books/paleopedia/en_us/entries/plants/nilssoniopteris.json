@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Nilssoniopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,22 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "minecraft:air",
-          "1": "lepidodendron:nilssoniopteris"
+          "1": "lepidodendron:nilssoniopteris",
+          "A": "minecraft:air"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:nilssoniopteris": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_nilssoniopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nilssoniopteris"
     }
   ]
 }

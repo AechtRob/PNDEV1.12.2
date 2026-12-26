@@ -4554,509 +4554,571 @@ public class ModelUtahraptor extends ModelBasePalaeopedia {
 
     }
     public void animNoise(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
-        EntityPrehistoricFloraUtahraptor entity = (EntityPrehistoricFloraUtahraptor) entitylivingbaseIn;
-        int animCycle = 80;
-        double tickAnim = animTick + partialTickTime;
-        double xx = 0;
-        double yy = 0;
-        double zz = 0;
-         if (tickAnim >= 0 && tickAnim < 12) {
-            xx = 0 + (((tickAnim - 0) / 12) * (7.74793-(0)));
-            yy = 0 + (((tickAnim - 0) / 12) * (-6.77413-(0)));
-            zz = 0 + (((tickAnim - 0) / 12) * (-4.521-(0)));
+        // Blockbench vocal keyframes are in seconds. Preserve sub-tick timing.
+        double seconds = (animTick + partialTickTime) / 20.0D;
+        double xx, yy, zz, fraction;
+
+        if (seconds < 0.5833D) {
+            fraction = (seconds - 0D) / (0.5833D - 0D);
+            xx = 0D + fraction * (7.7479D - 0D);
+            yy = 0D + fraction * (-6.7741D - 0D);
+            zz = 0D + fraction * (-4.521D - 0D);
         }
-        else if (tickAnim >= 12 && tickAnim < 34) {
-            xx = 7.74793 + (((tickAnim - 12) / 22) * (-7.14999-(7.74793)));
-            yy = -6.77413 + (((tickAnim - 12) / 22) * (5.97835-(-6.77413)));
-            zz = -4.521 + (((tickAnim - 12) / 22) * (4.43612-(-4.521)));
+        else if (seconds < 1.7083D) {
+            fraction = (seconds - 0.5833D) / (1.7083D - 0.5833D);
+            xx = 7.7479D + fraction * (-7.15D - 7.7479D);
+            yy = -6.7741D + fraction * (5.9783D - -6.7741D);
+            zz = -4.521D + fraction * (4.4361D - -4.521D);
         }
-        else if (tickAnim >= 34 && tickAnim < 37) {
-            xx = -7.14999 + (((tickAnim - 34) / 3) * (-3.805-(-7.14999)));
-            yy = 5.97835 + (((tickAnim - 34) / 3) * (6.58417-(5.97835)));
-            zz = 4.43612 + (((tickAnim - 34) / 3) * (4.20306-(4.43612)));
+        else if (seconds < 1.8333D) {
+            fraction = (seconds - 1.7083D) / (1.8333D - 1.7083D);
+            xx = -7.15D + fraction * (-3.805D - -7.15D);
+            yy = 5.9783D + fraction * (6.5842D - 5.9783D);
+            zz = 4.4361D + fraction * (4.2031D - 4.4361D);
         }
-        else if (tickAnim >= 37 && tickAnim < 39) {
-            xx = -3.805 + (((tickAnim - 37) / 2) * (-6.46-(-3.805)));
-            yy = 6.58417 + (((tickAnim - 37) / 2) * (8.19-(6.58417)));
-            zz = 4.20306 + (((tickAnim - 37) / 2) * (4.47-(4.20306)));
+        else if (seconds < 1.9583D) {
+            fraction = (seconds - 1.8333D) / (1.9583D - 1.8333D);
+            xx = -3.805D + fraction * (-6.46D - -3.805D);
+            yy = 6.5842D + fraction * (8.19D - 6.5842D);
+            zz = 4.2031D + fraction * (4.47D - 4.2031D);
         }
-        else if (tickAnim >= 39 && tickAnim < 41) {
-            xx = -6.46 + (((tickAnim - 39) / 2) * (-3.228-(-6.46)));
-            yy = 8.19 + (((tickAnim - 39) / 2) * (9.594-(8.19)));
-            zz = 4.47 + (((tickAnim - 39) / 2) * (4.014-(4.47)));
+        else if (seconds < 2.0417D) {
+            fraction = (seconds - 1.9583D) / (2.0417D - 1.9583D);
+            xx = -6.46D + fraction * (-3.228D - -6.46D);
+            yy = 8.19D + fraction * (9.594D - 8.19D);
+            zz = 4.47D + fraction * (4.014D - 4.47D);
         }
-        else if (tickAnim >= 41 && tickAnim < 43) {
-            xx = -3.228 + (((tickAnim - 41) / 2) * (-5.88-(-3.228)));
-            yy = 9.594 + (((tickAnim - 41) / 2) * (11.6-(9.594)));
-            zz = 4.014 + (((tickAnim - 41) / 2) * (3.28-(4.014)));
+        else if (seconds < 2.1667D) {
+            fraction = (seconds - 2.0417D) / (2.1667D - 2.0417D);
+            xx = -3.228D + fraction * (-5.88D - -3.228D);
+            yy = 9.594D + fraction * (11.6D - 9.594D);
+            zz = 4.014D + fraction * (3.28D - 4.014D);
         }
-        else if (tickAnim >= 43 && tickAnim < 46) {
-            xx = -5.88 + (((tickAnim - 43) / 3) * (-2.53286-(-5.88)));
-            yy = 11.6 + (((tickAnim - 43) / 3) * (13.10429-(11.6)));
-            zz = 3.28 + (((tickAnim - 43) / 3) * (2.24429-(3.28)));
+        else if (seconds < 2.2917D) {
+            fraction = (seconds - 2.1667D) / (2.2917D - 2.1667D);
+            xx = -5.88D + fraction * (-2.5329D - -5.88D);
+            yy = 11.6D + fraction * (13.1043D - 11.6D);
+            zz = 3.28D + fraction * (2.2443D - 3.28D);
         }
-        else if (tickAnim >= 46 && tickAnim < 49) {
-            xx = -2.53286 + (((tickAnim - 46) / 3) * (-5.07-(-2.53286)));
-            yy = 13.10429 + (((tickAnim - 46) / 3) * (14.91-(13.10429)));
-            zz = 2.24429 + (((tickAnim - 46) / 3) * (0.23-(2.24429)));
+        else if (seconds < 2.4583D) {
+            fraction = (seconds - 2.2917D) / (2.4583D - 2.2917D);
+            xx = -2.5329D + fraction * (-5.07D - -2.5329D);
+            yy = 13.1043D + fraction * (14.91D - 13.1043D);
+            zz = 2.2443D + fraction * (0.23D - 2.2443D);
         }
-        else if (tickAnim >= 49 && tickAnim < 52) {
-            xx = -5.07 + (((tickAnim - 49) / 3) * (-1.725-(-5.07)));
-            yy = 14.91 + (((tickAnim - 49) / 3) * (15.815-(14.91)));
-            zz = 0.23 + (((tickAnim - 49) / 3) * (-2.005-(0.23)));
+        else if (seconds < 2.5833D) {
+            fraction = (seconds - 2.4583D) / (2.5833D - 2.4583D);
+            xx = -5.07D + fraction * (-1.725D - -5.07D);
+            yy = 14.91D + fraction * (15.815D - 14.91D);
+            zz = 0.23D + fraction * (-2.005D - 0.23D);
         }
-        else if (tickAnim >= 52 && tickAnim < 54) {
-            xx = -1.725 + (((tickAnim - 52) / 2) * (-4.38-(-1.725)));
-            yy = 15.815 + (((tickAnim - 52) / 2) * (16.92-(15.815)));
-            zz = -2.005 + (((tickAnim - 52) / 2) * (-4.64-(-2.005)));
+        else if (seconds < 2.7083D) {
+            fraction = (seconds - 2.5833D) / (2.7083D - 2.5833D);
+            xx = -1.725D + fraction * (-4.38D - -1.725D);
+            yy = 15.815D + fraction * (16.92D - 15.815D);
+            zz = -2.005D + fraction * (-4.64D - -2.005D);
         }
-        else if (tickAnim >= 54 && tickAnim < 57) {
-            xx = -4.38 + (((tickAnim - 54) / 3) * (-1.03286-(-4.38)));
-            yy = 16.92 + (((tickAnim - 54) / 3) * (17.92429-(16.92)));
-            zz = -4.64 + (((tickAnim - 54) / 3) * (-6.67571-(-4.64)));
+        else if (seconds < 2.8333D) {
+            fraction = (seconds - 2.7083D) / (2.8333D - 2.7083D);
+            xx = -4.38D + fraction * (-1.0329D - -4.38D);
+            yy = 16.92D + fraction * (17.9243D - 16.92D);
+            zz = -4.64D + fraction * (-6.6757D - -4.64D);
         }
-        else if (tickAnim >= 57 && tickAnim < 60) {
-            xx = -1.03286 + (((tickAnim - 57) / 3) * (-3.57-(-1.03286)));
-            yy = 17.92429 + (((tickAnim - 57) / 3) * (18.13-(17.92429)));
-            zz = -6.67571 + (((tickAnim - 57) / 3) * (-11.09-(-6.67571)));
+        else if (seconds < 3D) {
+            fraction = (seconds - 2.8333D) / (3D - 2.8333D);
+            xx = -1.0329D + fraction * (-3.57D - -1.0329D);
+            yy = 17.9243D + fraction * (18.13D - 17.9243D);
+            zz = -6.6757D + fraction * (-11.09D - -6.6757D);
         }
-        else if (tickAnim >= 60 && tickAnim < 63) {
-            xx = -3.57 + (((tickAnim - 60) / 3) * (-0.22511-(-3.57)));
-            yy = 18.13 + (((tickAnim - 60) / 3) * (18.2303-(18.13)));
-            zz = -11.09 + (((tickAnim - 60) / 3) * (-13.12298-(-11.09)));
+        else if (seconds < 3.125D) {
+            fraction = (seconds - 3D) / (3.125D - 3D);
+            xx = -3.57D + fraction * (-0.2251D - -3.57D);
+            yy = 18.13D + fraction * (18.2303D - 18.13D);
+            zz = -11.09D + fraction * (-13.123D - -11.09D);
         }
-        else if (tickAnim >= 63 && tickAnim < 65) {
-            xx = -0.22511 + (((tickAnim - 63) / 2) * (-2.88022-(-0.22511)));
-            yy = 18.2303 + (((tickAnim - 63) / 2) * (17.5306-(18.2303)));
-            zz = -13.12298 + (((tickAnim - 63) / 2) * (-14.15596-(-13.12298)));
+        else if (seconds < 3.25D) {
+            fraction = (seconds - 3.125D) / (3.25D - 3.125D);
+            xx = -0.2251D + fraction * (-2.8802D - -0.2251D);
+            yy = 18.2303D + fraction * (17.5306D - 18.2303D);
+            zz = -13.123D + fraction * (-14.156D - -13.123D);
         }
-        else if (tickAnim >= 65 && tickAnim < 80) {
-            xx = -2.88022 + (((tickAnim - 65) / 15) * (0-(-2.88022)));
-            yy = 17.5306 + (((tickAnim - 65) / 15) * (0-(17.5306)));
-            zz = -14.15596 + (((tickAnim - 65) / 15) * (0-(-14.15596)));
+        else if (seconds < 4D) {
+            fraction = (seconds - 3.25D) / (4D - 3.25D);
+            xx = -2.8802D + fraction * (0D - -2.8802D);
+            yy = 17.5306D + fraction * (0D - 17.5306D);
+            zz = -14.156D + fraction * (0D - -14.156D);
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(neck3, neck3.rotateAngleX + (float) Math.toRadians(xx), neck3.rotateAngleY + (float) Math.toRadians(yy), neck3.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 15) {
-            xx = 0 + (((tickAnim - 0) / 15) * (24.5-(0)));
-            yy = 0 + (((tickAnim - 0) / 15) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 15) * (0-(0)));
+        if (seconds < 0.75D) {
+            fraction = (seconds - 0D) / (0.75D - 0D);
+            xx = 0D + fraction * (24.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 15 && tickAnim < 19) {
-            xx = 24.5 + (((tickAnim - 15) / 4) * (35.46-(24.5)));
-            yy = 0 + (((tickAnim - 15) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 15) / 4) * (0-(0)));
+        else if (seconds < 0.9583D) {
+            fraction = (seconds - 0.75D) / (0.9583D - 0.75D);
+            xx = 24.5D + fraction * (35.46D - 24.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 19 && tickAnim < 27) {
-            xx = 35.46 + (((tickAnim - 19) / 8) * (16-(35.46)));
-            yy = 0 + (((tickAnim - 19) / 8) * (0-(0)));
-            zz = 0 + (((tickAnim - 19) / 8) * (0-(0)));
+        else if (seconds < 1.3333D) {
+            fraction = (seconds - 0.9583D) / (1.3333D - 0.9583D);
+            xx = 35.46D + fraction * (16D - 35.46D);
+            yy = 0D;
+            zz = 0D;
         }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+        else { // Hold the final throat keyframe until the call ends.
+            xx = 16D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(throat2, throat2.rotateAngleX + (float) Math.toRadians(xx), throat2.rotateAngleY + (float) Math.toRadians(yy), throat2.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-        if (tickAnim >= 0 && tickAnim < 15) {
-            xx = 0 + (((tickAnim - 0) / 15) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 15) * (1.51-(0)));
-            zz = 0 + (((tickAnim - 0) / 15) * (-1.025-(0)));
+        if (seconds < 0.75D) {
+            fraction = (seconds - 0D) / (0.75D - 0D);
+            xx = 0D;
+            yy = 0D + fraction * (1.51D - 0D);
+            zz = 0D + fraction * (-1.025D - 0D);
         }
-        else if (tickAnim >= 15 && tickAnim < 19) {
-            xx = 0 + (((tickAnim - 15) / 4) * (0-(0)));
-            yy = 1.51 + (((tickAnim - 15) / 4) * (2.565-(1.51)));
-            zz = -1.025 + (((tickAnim - 15) / 4) * (-1.585-(-1.025)));
+        else if (seconds < 0.9583D) {
+            fraction = (seconds - 0.75D) / (0.9583D - 0.75D);
+            xx = 0D;
+            yy = 1.51D + fraction * (2.565D - 1.51D);
+            zz = -1.025D + fraction * (-1.585D - -1.025D);
         }
-        else if (tickAnim >= 19 && tickAnim < 27) {
-            xx = 0 + (((tickAnim - 19) / 8) * (0-(0)));
-            yy = 2.565 + (((tickAnim - 19) / 8) * (1.175-(2.565)));
-            zz = -1.585 + (((tickAnim - 19) / 8) * (0-(-1.585)));
+        else if (seconds < 1.3333D) {
+            fraction = (seconds - 0.9583D) / (1.3333D - 0.9583D);
+            xx = 0D;
+            yy = 2.565D + fraction * (1.175D - 2.565D);
+            zz = -1.585D + fraction * (0D - -1.585D);
         }
-        else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+        else { // Hold the final throat keyframe until the call ends.
+            xx = 0D;
+            yy = 1.175D;
+            zz = 0D;
         }
         this.throat2.rotationPointX = this.throat2.rotationPointX + (float)(xx);
         this.throat2.rotationPointY = this.throat2.rotationPointY - (float)(yy);
         this.throat2.rotationPointZ = this.throat2.rotationPointZ + (float)(zz);
 
-
-        if (tickAnim >= 0 && tickAnim < 15) {
-            xx = 1 + (((tickAnim - 0) / 15) * (1-(1)));
-            yy = 1 + (((tickAnim - 0) / 15) * (1-(1)));
-            zz = 1 + (((tickAnim - 0) / 15) * (1-(1)));
+        if (seconds < 0.75D) {
+            fraction = (seconds - 0D) / (0.75D - 0D);
+            xx = 1D;
+            yy = 1D;
+            zz = 1D;
         }
-        else if (tickAnim >= 15 && tickAnim < 19) {
-            xx = 1 + (((tickAnim - 15) / 4) * (1-(1)));
-            yy = 1 + (((tickAnim - 15) / 4) * (1-(1)));
-            zz = 1 + (((tickAnim - 15) / 4) * (1.2-(1)));
+        else if (seconds < 0.9583D) {
+            fraction = (seconds - 0.75D) / (0.9583D - 0.75D);
+            xx = 1D;
+            yy = 1D;
+            zz = 1D + fraction * (1.2D - 1D);
         }
-        else if (tickAnim >= 19 && tickAnim < 27) {
-            xx = 1 + (((tickAnim - 19) / 8) * (1-(1)));
-            yy = 1 + (((tickAnim - 19) / 8) * (1-(1)));
-            zz = 1.2 + (((tickAnim - 19) / 8) * (1-(1.2)));
+        else if (seconds < 1.3333D) {
+            fraction = (seconds - 0.9583D) / (1.3333D - 0.9583D);
+            xx = 1D;
+            yy = 1D;
+            zz = 1.2D + fraction * (1D - 1.2D);
         }
         else {
-            xx = 1;
-            yy = 1;
-            zz = 1;
+            xx = 1D;
+            yy = 1D;
+            zz = 1D;
         }
         this.throat2.setScale((float)xx, (float)yy, (float)zz);
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 8) {
-            xx = 0 + (((tickAnim - 0) / 8) * (12.5-(0)));
-            yy = 0 + (((tickAnim - 0) / 8) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 8) * (0-(0)));
+        if (seconds < 0.375D) {
+            fraction = (seconds - 0D) / (0.375D - 0D);
+            xx = 0D + fraction * (12.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 8 && tickAnim < 18) {
-            xx = 12.5 + (((tickAnim - 8) / 10) * (-30-(12.5)));
-            yy = 0 + (((tickAnim - 8) / 10) * (0-(0)));
-            zz = 0 + (((tickAnim - 8) / 10) * (0-(0)));
+        else if (seconds < 0.9167D) {
+            fraction = (seconds - 0.375D) / (0.9167D - 0.375D);
+            xx = 12.5D + fraction * (-30D - 12.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 18 && tickAnim < 32) {
-            xx = -30 + (((tickAnim - 18) / 14) * (10.77-(-30)));
-            yy = 0 + (((tickAnim - 18) / 14) * (0-(0)));
-            zz = 0 + (((tickAnim - 18) / 14) * (0-(0)));
+        else if (seconds < 1.5833D) {
+            fraction = (seconds - 0.9167D) / (1.5833D - 0.9167D);
+            xx = -30D + fraction * (10.77D - -30D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 32 && tickAnim < 34) {
-            xx = 10.77 + (((tickAnim - 32) / 2) * (4.63-(10.77)));
-            yy = 0 + (((tickAnim - 32) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 32) / 2) * (0-(0)));
+        else if (seconds < 1.7083D) {
+            fraction = (seconds - 1.5833D) / (1.7083D - 1.5833D);
+            xx = 10.77D + fraction * (4.63D - 10.77D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 34 && tickAnim < 37) {
-            xx = 4.63 + (((tickAnim - 34) / 3) * (8.49-(4.63)));
-            yy = 0 + (((tickAnim - 34) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 34) / 3) * (0-(0)));
+        else if (seconds < 1.8333D) {
+            fraction = (seconds - 1.7083D) / (1.8333D - 1.7083D);
+            xx = 4.63D + fraction * (8.49D - 4.63D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 37 && tickAnim < 38) {
-            xx = 8.49 + (((tickAnim - 37) / 1) * (2.73-(8.49)));
-            yy = 0 + (((tickAnim - 37) / 1) * (0-(0)));
-            zz = 0 + (((tickAnim - 37) / 1) * (0-(0)));
+        else if (seconds < 1.9167D) {
+            fraction = (seconds - 1.8333D) / (1.9167D - 1.8333D);
+            xx = 8.49D + fraction * (2.73D - 8.49D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 38 && tickAnim < 41) {
-            xx = 2.73 + (((tickAnim - 38) / 3) * (6.59-(2.73)));
-            yy = 0 + (((tickAnim - 38) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 38) / 3) * (0-(0)));
+        else if (seconds < 2.0417D) {
+            fraction = (seconds - 1.9167D) / (2.0417D - 1.9167D);
+            xx = 2.73D + fraction * (6.59D - 2.73D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 41 && tickAnim < 43) {
-            xx = 6.59 + (((tickAnim - 41) / 2) * (0.45-(6.59)));
-            yy = 0 + (((tickAnim - 41) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 41) / 2) * (0-(0)));
+        else if (seconds < 2.1667D) {
+            fraction = (seconds - 2.0417D) / (2.1667D - 2.0417D);
+            xx = 6.59D + fraction * (0.45D - 6.59D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 43 && tickAnim < 47) {
-            xx = 0.45 + (((tickAnim - 43) / 4) * (3.94-(0.45)));
-            yy = 0 + (((tickAnim - 43) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 43) / 4) * (0-(0)));
+        else if (seconds < 2.3333D) {
+            fraction = (seconds - 2.1667D) / (2.3333D - 2.1667D);
+            xx = 0.45D + fraction * (3.94D - 0.45D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 47 && tickAnim < 49) {
-            xx = 3.94 + (((tickAnim - 47) / 2) * (-2.19-(3.94)));
-            yy = 0 + (((tickAnim - 47) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 47) / 2) * (0-(0)));
+        else if (seconds < 2.4583D) {
+            fraction = (seconds - 2.3333D) / (2.4583D - 2.3333D);
+            xx = 3.94D + fraction * (-2.19D - 3.94D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 49 && tickAnim < 52) {
-            xx = -2.19 + (((tickAnim - 49) / 3) * (1.67-(-2.19)));
-            yy = 0 + (((tickAnim - 49) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 49) / 3) * (0-(0)));
+        else if (seconds < 2.5833D) {
+            fraction = (seconds - 2.4583D) / (2.5833D - 2.4583D);
+            xx = -2.19D + fraction * (1.67D - -2.19D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 52 && tickAnim < 54) {
-            xx = 1.67 + (((tickAnim - 52) / 2) * (-4.47-(1.67)));
-            yy = 0 + (((tickAnim - 52) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 52) / 2) * (0-(0)));
+        else if (seconds < 2.7083D) {
+            fraction = (seconds - 2.5833D) / (2.7083D - 2.5833D);
+            xx = 1.67D + fraction * (-4.47D - 1.67D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 54 && tickAnim < 58) {
-            xx = -4.47 + (((tickAnim - 54) / 4) * (-0.98-(-4.47)));
-            yy = 0 + (((tickAnim - 54) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 54) / 4) * (0-(0)));
+        else if (seconds < 2.875D) {
+            fraction = (seconds - 2.7083D) / (2.875D - 2.7083D);
+            xx = -4.47D + fraction * (-0.98D - -4.47D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 58 && tickAnim < 60) {
-            xx = -0.98 + (((tickAnim - 58) / 2) * (-7.12-(-0.98)));
-            yy = 0 + (((tickAnim - 58) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 58) / 2) * (0-(0)));
+        else if (seconds < 3D) {
+            fraction = (seconds - 2.875D) / (3D - 2.875D);
+            xx = -0.98D + fraction * (-7.12D - -0.98D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 60 && tickAnim < 63) {
-            xx = -7.12 + (((tickAnim - 60) / 3) * (-3.26-(-7.12)));
-            yy = 0 + (((tickAnim - 60) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 60) / 3) * (0-(0)));
+        else if (seconds < 3.125D) {
+            fraction = (seconds - 3D) / (3.125D - 3D);
+            xx = -7.12D + fraction * (-3.26D - -7.12D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 63 && tickAnim < 80) {
-            xx = -3.26 + (((tickAnim - 63) / 17) * (0-(-3.26)));
-            yy = 0 + (((tickAnim - 63) / 17) * (0-(0)));
-            zz = 0 + (((tickAnim - 63) / 17) * (0-(0)));
+        else if (seconds < 4D) {
+            fraction = (seconds - 3.125D) / (4D - 3.125D);
+            xx = -3.26D + fraction * (0D - -3.26D);
+            yy = 0D;
+            zz = 0D;
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(head, head.rotateAngleX + (float) Math.toRadians(xx), head.rotateAngleY + (float) Math.toRadians(yy), head.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 27) {
-            xx = 0 + (((tickAnim - 0) / 27) * (0-(0)));
-            yy = 0 + (((tickAnim - 0) / 27) * (0-(0)));
-            zz = 0 + (((tickAnim - 0) / 27) * (0-(0)));
+        if (seconds < 1.3333D) {
+            fraction = (seconds - 0D) / (1.3333D - 0D);
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 27 && tickAnim < 37) {
-            xx = 0 + (((tickAnim - 27) / 10) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 27) / 10) * (0-(0)));
-            zz = 0 + (((tickAnim - 27) / 10) * (0-(0)));
+        else if (seconds < 1.8333D) {
+            fraction = (seconds - 1.3333D) / (1.8333D - 1.3333D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 37 && tickAnim < 39) {
-            xx = 26.5 + (((tickAnim - 37) / 2) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 37) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 37) / 2) * (0-(0)));
+        else if (seconds < 1.9583D) {
+            fraction = (seconds - 1.8333D) / (1.9583D - 1.8333D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 39 && tickAnim < 42) {
-            xx = 0 + (((tickAnim - 39) / 3) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 39) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 39) / 3) * (0-(0)));
+        else if (seconds < 2.0833D) {
+            fraction = (seconds - 1.9583D) / (2.0833D - 1.9583D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 42 && tickAnim < 43) {
-            xx = 26.5 + (((tickAnim - 42) / 1) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 42) / 1) * (0-(0)));
-            zz = 0 + (((tickAnim - 42) / 1) * (0-(0)));
+        else if (seconds < 2.1667D) {
+            fraction = (seconds - 2.0833D) / (2.1667D - 2.0833D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 43 && tickAnim < 46) {
-            xx = 0 + (((tickAnim - 43) / 3) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 43) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 43) / 3) * (0-(0)));
+        else if (seconds < 2.2917D) {
+            fraction = (seconds - 2.1667D) / (2.2917D - 2.1667D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 46 && tickAnim < 48) {
-            xx = 26.5 + (((tickAnim - 46) / 2) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 46) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 46) / 2) * (0-(0)));
+        else if (seconds < 2.4167D) {
+            fraction = (seconds - 2.2917D) / (2.4167D - 2.2917D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 48 && tickAnim < 52) {
-            xx = 0 + (((tickAnim - 48) / 4) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 48) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 48) / 4) * (0-(0)));
+        else if (seconds < 2.5833D) {
+            fraction = (seconds - 2.4167D) / (2.5833D - 2.4167D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 52 && tickAnim < 54) {
-            xx = 26.5 + (((tickAnim - 52) / 2) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 52) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 52) / 2) * (0-(0)));
+        else if (seconds < 2.7083D) {
+            fraction = (seconds - 2.5833D) / (2.7083D - 2.5833D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 54 && tickAnim < 57) {
-            xx = 0 + (((tickAnim - 54) / 3) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 54) / 3) * (0-(0)));
-            zz = 0 + (((tickAnim - 54) / 3) * (0-(0)));
+        else if (seconds < 2.8333D) {
+            fraction = (seconds - 2.7083D) / (2.8333D - 2.7083D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 57 && tickAnim < 59) {
-            xx = 26.5 + (((tickAnim - 57) / 2) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 57) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 57) / 2) * (0-(0)));
+        else if (seconds < 2.9583D) {
+            fraction = (seconds - 2.8333D) / (2.9583D - 2.8333D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 59 && tickAnim < 63) {
-            xx = 0 + (((tickAnim - 59) / 4) * (26.5-(0)));
-            yy = 0 + (((tickAnim - 59) / 4) * (0-(0)));
-            zz = 0 + (((tickAnim - 59) / 4) * (0-(0)));
+        else if (seconds < 3.125D) {
+            fraction = (seconds - 2.9583D) / (3.125D - 2.9583D);
+            xx = 0D + fraction * (26.5D - 0D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 63 && tickAnim < 65) {
-            xx = 26.5 + (((tickAnim - 63) / 2) * (0-(26.5)));
-            yy = 0 + (((tickAnim - 63) / 2) * (0-(0)));
-            zz = 0 + (((tickAnim - 63) / 2) * (0-(0)));
+        else if (seconds < 3.25D) {
+            fraction = (seconds - 3.125D) / (3.25D - 3.125D);
+            xx = 26.5D + fraction * (0D - 26.5D);
+            yy = 0D;
+            zz = 0D;
         }
-        else if (tickAnim >= 65 && tickAnim < 80) {
-            xx = 0 + (((tickAnim - 65) / 15) * (0-(0)));
-            yy = 0 + (((tickAnim - 65) / 15) * (0-(0)));
-            zz = 0 + (((tickAnim - 65) / 15) * (0-(0)));
+        else if (seconds < 4D) {
+            fraction = (seconds - 3.25D) / (4D - 3.25D);
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(jaw, jaw.rotateAngleX + (float) Math.toRadians(xx), jaw.rotateAngleY + (float) Math.toRadians(yy), jaw.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 13) {
-            xx = 0 + (((tickAnim - 0) / 13) * (7.74793-(0)));
-            yy = 0 + (((tickAnim - 0) / 13) * (6.62587-(0)));
-            zz = 0 + (((tickAnim - 0) / 13) * (2.479-(0)));
+        if (seconds < 0.625D) {
+            fraction = (seconds - 0D) / (0.625D - 0D);
+            xx = 0D + fraction * (7.7479D - 0D);
+            yy = 0D + fraction * (6.6259D - 0D);
+            zz = 0D + fraction * (2.479D - 0D);
         }
-        else if (tickAnim >= 13 && tickAnim < 35) {
-            xx = 7.74793 + (((tickAnim - 13) / 22) * (0.25001-(7.74793)));
-            yy = 6.62587 + (((tickAnim - 13) / 22) * (0.17835-(6.62587)));
-            zz = 2.479 + (((tickAnim - 13) / 22) * (3.03612-(2.479)));
+        else if (seconds < 1.75D) {
+            fraction = (seconds - 0.625D) / (1.75D - 0.625D);
+            xx = 7.7479D + fraction * (0.25D - 7.7479D);
+            yy = 6.6259D + fraction * (0.1783D - 6.6259D);
+            zz = 2.479D + fraction * (3.0361D - 2.479D);
         }
-        else if (tickAnim >= 35 && tickAnim < 38) {
-            xx = 0.25001 + (((tickAnim - 35) / 3) * (6.595-(0.25001)));
-            yy = 0.17835 + (((tickAnim - 35) / 3) * (2.18417-(0.17835)));
-            zz = 3.03612 + (((tickAnim - 35) / 3) * (2.80306-(3.03612)));
+        else if (seconds < 1.875D) {
+            fraction = (seconds - 1.75D) / (1.875D - 1.75D);
+            xx = 0.25D + fraction * (6.595D - 0.25D);
+            yy = 0.1783D + fraction * (2.1842D - 0.1783D);
+            zz = 3.0361D + fraction * (2.8031D - 3.0361D);
         }
-        else if (tickAnim >= 38 && tickAnim < 40) {
-            xx = 6.595 + (((tickAnim - 38) / 2) * (0.94-(6.595)));
-            yy = 2.18417 + (((tickAnim - 38) / 2) * (4.69-(2.18417)));
-            zz = 2.80306 + (((tickAnim - 38) / 2) * (2.27-(2.80306)));
+        else if (seconds < 2D) {
+            fraction = (seconds - 1.875D) / (2D - 1.875D);
+            xx = 6.595D + fraction * (0.94D - 6.595D);
+            yy = 2.1842D + fraction * (4.69D - 2.1842D);
+            zz = 2.8031D + fraction * (2.27D - 2.8031D);
         }
-        else if (tickAnim >= 40 && tickAnim < 42) {
-            xx = 0.94 + (((tickAnim - 40) / 2) * (7.172-(0.94)));
-            yy = 4.69 + (((tickAnim - 40) / 2) * (6.694-(4.69)));
-            zz = 2.27 + (((tickAnim - 40) / 2) * (1.514-(2.27)));
+        else if (seconds < 2.0833D) {
+            fraction = (seconds - 2D) / (2.0833D - 2D);
+            xx = 0.94D + fraction * (7.172D - 0.94D);
+            yy = 4.69D + fraction * (6.694D - 4.69D);
+            zz = 2.27D + fraction * (1.514D - 2.27D);
         }
-        else if (tickAnim >= 42 && tickAnim < 44) {
-            xx = 7.172 + (((tickAnim - 42) / 2) * (1.52-(7.172)));
-            yy = 6.694 + (((tickAnim - 42) / 2) * (7.9-(6.694)));
-            zz = 1.514 + (((tickAnim - 42) / 2) * (0.38-(1.514)));
+        else if (seconds < 2.2083D) {
+            fraction = (seconds - 2.0833D) / (2.2083D - 2.0833D);
+            xx = 7.172D + fraction * (1.52D - 7.172D);
+            yy = 6.694D + fraction * (7.9D - 6.694D);
+            zz = 1.514D + fraction * (0.38D - 1.514D);
         }
-        else if (tickAnim >= 44 && tickAnim < 47) {
-            xx = 1.52 + (((tickAnim - 44) / 3) * (7.86714-(1.52)));
-            yy = 7.9 + (((tickAnim - 44) / 3) * (8.90429-(7.9)));
-            zz = 0.38 + (((tickAnim - 44) / 3) * (-0.35571-(0.38)));
+        else if (seconds < 2.3333D) {
+            fraction = (seconds - 2.2083D) / (2.3333D - 2.2083D);
+            xx = 1.52D + fraction * (7.8671D - 1.52D);
+            yy = 7.9D + fraction * (8.9043D - 7.9D);
+            zz = 0.38D + fraction * (-0.3557D - 0.38D);
         }
-        else if (tickAnim >= 47 && tickAnim < 50) {
-            xx = 7.86714 + (((tickAnim - 47) / 3) * (2.33-(7.86714)));
-            yy = 8.90429 + (((tickAnim - 47) / 3) * (9.01-(8.90429)));
-            zz = -0.35571 + (((tickAnim - 47) / 3) * (-1.47-(-0.35571)));
+        else if (seconds < 2.5D) {
+            fraction = (seconds - 2.3333D) / (2.5D - 2.3333D);
+            xx = 7.8671D + fraction * (2.33D - 7.8671D);
+            yy = 8.9043D + fraction * (9.01D - 8.9043D);
+            zz = -0.3557D + fraction * (-1.47D - -0.3557D);
         }
-        else if (tickAnim >= 50 && tickAnim < 53) {
-            xx = 2.33 + (((tickAnim - 50) / 3) * (8.675-(2.33)));
-            yy = 9.01 + (((tickAnim - 50) / 3) * (8.315-(9.01)));
-            zz = -1.47 + (((tickAnim - 50) / 3) * (-2.605-(-1.47)));
+        else if (seconds < 2.625D) {
+            fraction = (seconds - 2.5D) / (2.625D - 2.5D);
+            xx = 2.33D + fraction * (8.675D - 2.33D);
+            yy = 9.01D + fraction * (8.315D - 9.01D);
+            zz = -1.47D + fraction * (-2.605D - -1.47D);
         }
-        else if (tickAnim >= 53 && tickAnim < 55) {
-            xx = 8.675 + (((tickAnim - 53) / 2) * (3.02-(8.675)));
-            yy = 8.315 + (((tickAnim - 53) / 2) * (7.62-(8.315)));
-            zz = -2.605 + (((tickAnim - 53) / 2) * (-3.54-(-2.605)));
+        else if (seconds < 2.75D) {
+            fraction = (seconds - 2.625D) / (2.75D - 2.625D);
+            xx = 8.675D + fraction * (3.02D - 8.675D);
+            yy = 8.315D + fraction * (7.62D - 8.315D);
+            zz = -2.605D + fraction * (-3.54D - -2.605D);
         }
-        else if (tickAnim >= 55 && tickAnim < 58) {
-            xx = 3.02 + (((tickAnim - 55) / 3) * (9.36714-(3.02)));
-            yy = 7.62 + (((tickAnim - 55) / 3) * (6.92429-(7.62)));
-            zz = -3.54 + (((tickAnim - 55) / 3) * (-3.87571-(-3.54)));
+        else if (seconds < 2.875D) {
+            fraction = (seconds - 2.75D) / (2.875D - 2.75D);
+            xx = 3.02D + fraction * (9.3671D - 3.02D);
+            yy = 7.62D + fraction * (6.9243D - 7.62D);
+            zz = -3.54D + fraction * (-3.8757D - -3.54D);
         }
-        else if (tickAnim >= 58 && tickAnim < 61) {
-            xx = 9.36714 + (((tickAnim - 58) / 3) * (3.83-(9.36714)));
-            yy = 6.92429 + (((tickAnim - 58) / 3) * (6.13-(6.92429)));
-            zz = -3.87571 + (((tickAnim - 58) / 3) * (-4.29-(-3.87571)));
+        else if (seconds < 3.0417D) {
+            fraction = (seconds - 2.875D) / (3.0417D - 2.875D);
+            xx = 9.3671D + fraction * (3.83D - 9.3671D);
+            yy = 6.9243D + fraction * (6.13D - 6.9243D);
+            zz = -3.8757D + fraction * (-4.29D - -3.8757D);
         }
-        else if (tickAnim >= 61 && tickAnim < 63) {
-            xx = 3.83 + (((tickAnim - 61) / 2) * (10.17489-(3.83)));
-            yy = 6.13 + (((tickAnim - 61) / 2) * (5.4303-(6.13)));
-            zz = -4.29 + (((tickAnim - 61) / 2) * (-4.42298-(-4.29)));
+        else if (seconds < 3.1667D) {
+            fraction = (seconds - 3.0417D) / (3.1667D - 3.0417D);
+            xx = 3.83D + fraction * (10.1749D - 3.83D);
+            yy = 6.13D + fraction * (5.4303D - 6.13D);
+            zz = -4.29D + fraction * (-4.423D - -4.29D);
         }
-        else if (tickAnim >= 63 && tickAnim < 67) {
-            xx = 10.17489 + (((tickAnim - 63) / 4) * (4.51978-(10.17489)));
-            yy = 5.4303 + (((tickAnim - 63) / 4) * (4.0306-(5.4303)));
-            zz = -4.42298 + (((tickAnim - 63) / 4) * (-4.35596-(-4.42298)));
+        else if (seconds < 3.3333D) {
+            fraction = (seconds - 3.1667D) / (3.3333D - 3.1667D);
+            xx = 10.1749D + fraction * (4.5198D - 10.1749D);
+            yy = 5.4303D + fraction * (4.0306D - 5.4303D);
+            zz = -4.423D + fraction * (-4.356D - -4.423D);
         }
-        else if (tickAnim >= 67 && tickAnim < 80) {
-            xx = 4.51978 + (((tickAnim - 67) / 13) * (0-(4.51978)));
-            yy = 4.0306 + (((tickAnim - 67) / 13) * (0-(4.0306)));
-            zz = -4.35596 + (((tickAnim - 67) / 13) * (0-(-4.35596)));
+        else if (seconds < 4D) {
+            fraction = (seconds - 3.3333D) / (4D - 3.3333D);
+            xx = 4.5198D + fraction * (0D - 4.5198D);
+            yy = 4.0306D + fraction * (0D - 4.0306D);
+            zz = -4.356D + fraction * (0D - -4.356D);
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(neck2, neck2.rotateAngleX + (float) Math.toRadians(xx), neck2.rotateAngleY + (float) Math.toRadians(yy), neck2.rotateAngleZ + (float) Math.toRadians(zz));
 
-
-
-
-        if (tickAnim >= 0 && tickAnim < 13) {
-            xx = 0 + (((tickAnim - 0) / 13) * (7.74793-(0)));
-            yy = 0 + (((tickAnim - 0) / 13) * (6.62587-(0)));
-            zz = 0 + (((tickAnim - 0) / 13) * (2.479-(0)));
+        if (seconds < 0.6667D) {
+            fraction = (seconds - 0D) / (0.6667D - 0D);
+            xx = 0D + fraction * (7.7479D - 0D);
+            yy = 0D + fraction * (6.6259D - 0D);
+            zz = 0D + fraction * (2.479D - 0D);
         }
-        else if (tickAnim >= 13 && tickAnim < 36) {
-            xx = 7.74793 + (((tickAnim - 13) / 23) * (-8.54999-(7.74793)));
-            yy = 6.62587 + (((tickAnim - 13) / 23) * (9.07835-(6.62587)));
-            zz = 2.479 + (((tickAnim - 13) / 23) * (1.53612-(2.479)));
+        else if (seconds < 1.7917D) {
+            fraction = (seconds - 0.6667D) / (1.7917D - 0.6667D);
+            xx = 7.7479D + fraction * (-8.55D - 7.7479D);
+            yy = 6.6259D + fraction * (9.0783D - 6.6259D);
+            zz = 2.479D + fraction * (1.5361D - 2.479D);
         }
-        else if (tickAnim >= 36 && tickAnim < 38) {
-            xx = -8.54999 + (((tickAnim - 36) / 2) * (-3.205-(-8.54999)));
-            yy = 9.07835 + (((tickAnim - 36) / 2) * (8.98417-(9.07835)));
-            zz = 1.53612 + (((tickAnim - 36) / 2) * (1.20306-(1.53612)));
+        else if (seconds < 1.9167D) {
+            fraction = (seconds - 1.7917D) / (1.9167D - 1.7917D);
+            xx = -8.55D + fraction * (-3.205D - -8.55D);
+            yy = 9.0783D + fraction * (8.9842D - 9.0783D);
+            zz = 1.5361D + fraction * (1.2031D - 1.5361D);
         }
-        else if (tickAnim >= 38 && tickAnim < 41) {
-            xx = -3.205 + (((tickAnim - 38) / 3) * (-7.86-(-3.205)));
-            yy = 8.98417 + (((tickAnim - 38) / 3) * (7.69-(8.98417)));
-            zz = 1.20306 + (((tickAnim - 38) / 3) * (1.17-(1.20306)));
+        else if (seconds < 2.0417D) {
+            fraction = (seconds - 1.9167D) / (2.0417D - 1.9167D);
+            xx = -3.205D + fraction * (-7.86D - -3.205D);
+            yy = 8.9842D + fraction * (7.69D - 8.9842D);
+            zz = 1.2031D + fraction * (1.17D - 1.2031D);
         }
-        else if (tickAnim >= 41 && tickAnim < 43) {
-            xx = -7.86 + (((tickAnim - 41) / 2) * (-2.628-(-7.86)));
-            yy = 7.69 + (((tickAnim - 41) / 2) * (5.594-(7.69)));
-            zz = 1.17 + (((tickAnim - 41) / 2) * (1.714-(1.17)));
+        else if (seconds < 2.125D) {
+            fraction = (seconds - 2.0417D) / (2.125D - 2.0417D);
+            xx = -7.86D + fraction * (-2.628D - -7.86D);
+            yy = 7.69D + fraction * (5.594D - 7.69D);
+            zz = 1.17D + fraction * (1.714D - 1.17D);
         }
-        else if (tickAnim >= 43 && tickAnim < 45) {
-            xx = -2.628 + (((tickAnim - 43) / 2) * (-7.28-(-2.628)));
-            yy = 5.594 + (((tickAnim - 43) / 2) * (1.5-(5.594)));
-            zz = 1.714 + (((tickAnim - 43) / 2) * (2.28-(1.714)));
+        else if (seconds < 2.25D) {
+            fraction = (seconds - 2.125D) / (2.25D - 2.125D);
+            xx = -2.628D + fraction * (-7.28D - -2.628D);
+            yy = 5.594D + fraction * (1.5D - 5.594D);
+            zz = 1.714D + fraction * (2.28D - 1.714D);
         }
-        else if (tickAnim >= 45 && tickAnim < 48) {
-            xx = -7.28 + (((tickAnim - 45) / 3) * (-1.93286-(-7.28)));
-            yy = 1.5 + (((tickAnim - 45) / 3) * (0.70429-(1.5)));
-            zz = 2.28 + (((tickAnim - 45) / 3) * (2.94429-(2.28)));
+        else if (seconds < 2.375D) {
+            fraction = (seconds - 2.25D) / (2.375D - 2.25D);
+            xx = -7.28D + fraction * (-1.9329D - -7.28D);
+            yy = 1.5D + fraction * (0.7043D - 1.5D);
+            zz = 2.28D + fraction * (2.9443D - 2.28D);
         }
-        else if (tickAnim >= 48 && tickAnim < 51) {
-            xx = -1.93286 + (((tickAnim - 48) / 3) * (-6.47-(-1.93286)));
-            yy = 0.70429 + (((tickAnim - 48) / 3) * (-0.79-(0.70429)));
-            zz = 2.94429 + (((tickAnim - 48) / 3) * (4.23-(2.94429)));
+        else if (seconds < 2.5417D) {
+            fraction = (seconds - 2.375D) / (2.5417D - 2.375D);
+            xx = -1.9329D + fraction * (-6.47D - -1.9329D);
+            yy = 0.7043D + fraction * (-0.79D - 0.7043D);
+            zz = 2.9443D + fraction * (4.23D - 2.9443D);
         }
-        else if (tickAnim >= 51 && tickAnim < 53) {
-            xx = -6.47 + (((tickAnim - 51) / 2) * (-1.125-(-6.47)));
-            yy = -0.79 + (((tickAnim - 51) / 2) * (-1.685-(-0.79)));
-            zz = 4.23 + (((tickAnim - 51) / 2) * (5.095-(4.23)));
+        else if (seconds < 2.6667D) {
+            fraction = (seconds - 2.5417D) / (2.6667D - 2.5417D);
+            xx = -6.47D + fraction * (-1.125D - -6.47D);
+            yy = -0.79D + fraction * (-1.685D - -0.79D);
+            zz = 4.23D + fraction * (5.095D - 4.23D);
         }
-        else if (tickAnim >= 53 && tickAnim < 56) {
-            xx = -1.125 + (((tickAnim - 53) / 3) * (-5.78-(-1.125)));
-            yy = -1.685 + (((tickAnim - 53) / 3) * (-2.78-(-1.685)));
-            zz = 5.095 + (((tickAnim - 53) / 3) * (5.86-(5.095)));
+        else if (seconds < 2.7917D) {
+            fraction = (seconds - 2.6667D) / (2.7917D - 2.6667D);
+            xx = -1.125D + fraction * (-5.78D - -1.125D);
+            yy = -1.685D + fraction * (-2.78D - -1.685D);
+            zz = 5.095D + fraction * (5.86D - 5.095D);
         }
-        else if (tickAnim >= 56 && tickAnim < 58) {
-            xx = -5.78 + (((tickAnim - 56) / 2) * (-0.43286-(-5.78)));
-            yy = -2.78 + (((tickAnim - 56) / 2) * (-4.37571-(-2.78)));
-            zz = 5.86 + (((tickAnim - 56) / 2) * (7.02429-(5.86)));
+        else if (seconds < 2.9167D) {
+            fraction = (seconds - 2.7917D) / (2.9167D - 2.7917D);
+            xx = -5.78D + fraction * (-0.4329D - -5.78D);
+            yy = -2.78D + fraction * (-4.3757D - -2.78D);
+            zz = 5.86D + fraction * (7.0243D - 5.86D);
         }
-        else if (tickAnim >= 58 && tickAnim < 62) {
-            xx = -0.43286 + (((tickAnim - 58) / 4) * (-4.97-(-0.43286)));
-            yy = -4.37571 + (((tickAnim - 58) / 4) * (-5.97-(-4.37571)));
-            zz = 7.02429 + (((tickAnim - 58) / 4) * (7.51-(7.02429)));
+        else if (seconds < 3.0833D) {
+            fraction = (seconds - 2.9167D) / (3.0833D - 2.9167D);
+            xx = -0.4329D + fraction * (-4.97D - -0.4329D);
+            yy = -4.3757D + fraction * (-5.97D - -4.3757D);
+            zz = 7.0243D + fraction * (7.51D - 7.0243D);
         }
-        else if (tickAnim >= 62 && tickAnim < 64) {
-            xx = -4.97 + (((tickAnim - 62) / 2) * (0.37489-(-4.97)));
-            yy = -5.97 + (((tickAnim - 62) / 2) * (-6.9697-(-5.97)));
-            zz = 7.51 + (((tickAnim - 62) / 2) * (7.67702-(7.51)));
+        else if (seconds < 3.2083D) {
+            fraction = (seconds - 3.0833D) / (3.2083D - 3.0833D);
+            xx = -4.97D + fraction * (0.3749D - -4.97D);
+            yy = -5.97D + fraction * (-6.9697D - -5.97D);
+            zz = 7.51D + fraction * (7.677D - 7.51D);
         }
-        else if (tickAnim >= 64 && tickAnim < 67) {
-            xx = 0.37489 + (((tickAnim - 64) / 3) * (-4.28022-(0.37489)));
-            yy = -6.9697 + (((tickAnim - 64) / 3) * (-6.9694-(-6.9697)));
-            zz = 7.67702 + (((tickAnim - 64) / 3) * (7.44404-(7.67702)));
+        else if (seconds < 3.3333D) {
+            fraction = (seconds - 3.2083D) / (3.3333D - 3.2083D);
+            xx = 0.3749D + fraction * (-4.2802D - 0.3749D);
+            yy = -6.9697D + fraction * (-6.9694D - -6.9697D);
+            zz = 7.677D + fraction * (7.444D - 7.677D);
         }
-        else if (tickAnim >= 67 && tickAnim < 80) {
-            xx = -4.28022 + (((tickAnim - 67) / 13) * (0-(-4.28022)));
-            yy = -6.9694 + (((tickAnim - 67) / 13) * (0-(-6.9694)));
-            zz = 7.44404 + (((tickAnim - 67) / 13) * (0-(7.44404)));
+        else if (seconds < 4D) {
+            fraction = (seconds - 3.3333D) / (4D - 3.3333D);
+            xx = -4.2802D + fraction * (0D - -4.2802D);
+            yy = -6.9694D + fraction * (0D - -6.9694D);
+            zz = 7.444D + fraction * (0D - 7.444D);
         }
         else {
-            xx = 0;
-            yy = 0;
-            zz = 0;
+            xx = 0D;
+            yy = 0D;
+            zz = 0D;
         }
         this.setRotateAngle(neck, neck.rotateAngleX + (float) Math.toRadians(xx), neck.rotateAngleY + (float) Math.toRadians(yy), neck.rotateAngleZ + (float) Math.toRadians(zz));
-
-
-
     }
     public void animIdle(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraUtahraptor entity = (EntityPrehistoricFloraUtahraptor) entitylivingbaseIn;

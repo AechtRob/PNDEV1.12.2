@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Nypa",
       "enable_visualize": false,
       "multiblock": {
@@ -101,12 +101,33 @@
           "r": "lepidodendron:nypa_shoot_side_corner[facing=west,var=false]",
           "s": "lepidodendron:nypa_shoot_worldgen[check_decay=true,decayable=true,var=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:nypa_shoot_02": 0,
+        "lepidodendron:nypa_shoot_02_side": 0,
+        "lepidodendron:nypa_shoot_02_side_corner": 0,
+        "lepidodendron:nypa_shoot_03": 0,
+        "lepidodendron:nypa_shoot_03_side": 0,
+        "lepidodendron:nypa_shoot_03_side_corner": 0,
+        "lepidodendron:nypa_shoot_04": 0,
+        "lepidodendron:nypa_shoot_04_side": 0,
+        "lepidodendron:nypa_shoot_04_side_corner": 0,
+        "lepidodendron:nypa_shoot_05": 0,
+        "lepidodendron:nypa_shoot_05_side": 0,
+        "lepidodendron:nypa_shoot_05_side_corner": 0,
+        "lepidodendron:nypa_shoot_side": 0,
+        "lepidodendron:nypa_shoot_side_corner": 0,
+        "lepidodendron:nypa_shoot_worldgen": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_nypa",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nypa"
     }
   ]
 }

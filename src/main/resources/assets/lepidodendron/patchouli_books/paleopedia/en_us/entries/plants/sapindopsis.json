@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sapindopsis",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:sapindopsis[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:sapindopsis": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_sapindopsis",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sapindopsis"
     }
   ]
 }

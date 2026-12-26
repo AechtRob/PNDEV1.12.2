@@ -12,13 +12,29 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ticoa",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       "],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
           [
             "       ",
             "       ",
@@ -116,12 +132,19 @@
           "B": "lepidodendron:ticoa_shoot_worldgen[check_decay=true,decayable=true]",
           "C": "lepidodendron:ticoa_shoot_cone[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ticoa_log": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_ticoa",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ticoa"
     }
   ]
 }

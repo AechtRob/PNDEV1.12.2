@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene (Miocene) - present$(br2)$(l)Propagation:$() Collect with a Spore and Seed Collection Envelope when vanilla propagation is enabled."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Grass",
       "enable_visualize": false,
       "multiblock": {
@@ -34,7 +34,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tall Grass",
       "enable_visualize": false,
       "multiblock": {
@@ -60,6 +60,10 @@
       "advancement": "lepidodendron:pf_adv_book_grass",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/small_grass"
     }
   ]
 }

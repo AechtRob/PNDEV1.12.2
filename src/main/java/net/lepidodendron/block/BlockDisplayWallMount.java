@@ -95,7 +95,7 @@ public class BlockDisplayWallMount extends ElementsLepidodendronMod.ModElement {
 				if (te instanceof BlockDisplayWallMount.TileEntityDisplayWallMount) {
 					BlockDisplayWallMount.TileEntityDisplayWallMount tee = (BlockDisplayWallMount.TileEntityDisplayWallMount) te;
 					if (tee.hasItem()) {
-						return tee.getStackInSlot(0);
+						return tee.getStackInSlot(0).copy();
 					}
 				}
 			}

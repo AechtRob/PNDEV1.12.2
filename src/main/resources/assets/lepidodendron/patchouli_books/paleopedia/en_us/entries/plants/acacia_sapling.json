@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Grows from the matching vanilla sapling."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Acacia",
       "enable_visualize": false,
       "multiblock": {
@@ -141,6 +141,10 @@
       "advancement": "lepidodendron:pf_adv_book_acacia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/acacia_sapling"
     }
   ]
 }

@@ -88,41 +88,13 @@ public class EntityPrehistoricFloraEosimops extends EntityPrehistoricFloraDiicto
 	}
 
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.GROUND
-		|| state.getMaterial() == Material.GRASS );
-	}
 
 
 	@Override
-	public boolean isDrinking()
-	{
-		//Is GRAZING!
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						isBlockGrazable(this.world.getBlockState(entityPos.down()))
-				)
-		);
-		if (test) {
-			this.setDrinkingFrom(entityPos.down());
-			this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-		}
-		return test;
-
-	}
+	public boolean isDrinking() {
+        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 0.141F, -0.003F, 0.021F, 33, false,
+                Material.GROUND, Material.GRASS);
+    }
 
 	@Override
 	public boolean drinksWater() {

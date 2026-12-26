@@ -101,85 +101,13 @@ public class EntityPrehistoricFloraTiarajudens extends EntityPrehistoricFloraLan
 		return 400;
 	}
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.GROUND);
-	}
 
-	private boolean isGrazable(World world, BlockPos pos, EnumFacing facing) {
-		if (world.getBlockState(pos.offset(facing)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing)))) {
-			return false;
-		}
-		return true;
-	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		//Is GRAZING!
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test2 = false;
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-					(isBlockGrazable(this.world.getBlockState(entityPos.north().down()))
-					&& isGrazable(this.world, entityPos, EnumFacing.NORTH))
-
-					|| (isBlockGrazable(this.world.getBlockState(entityPos.south().down()))
-					&& isGrazable(this.world, entityPos, EnumFacing.SOUTH))
-
-					|| (isBlockGrazable(this.world.getBlockState(entityPos.east().down()))
-					&& isGrazable(this.world, entityPos, EnumFacing.EAST))
-
-					|| (isBlockGrazable(this.world.getBlockState(entityPos.west().down()))
-					&& isGrazable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is Grazable?
-			EnumFacing facing = null;
-			if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.north().down()))) {
-				facing = EnumFacing.NORTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() <= 0.2D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.south().down()))) {
-				facing = EnumFacing.SOUTH;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getZ() >= 0.2D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.east().down()))) {
-				facing = EnumFacing.EAST;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getX() >= 0.2D) {
-					test2 = true;
-				}
-			}
-			else if (!test2 && isBlockGrazable(this.world.getBlockState(entityPos.west().down()))) {
-				facing = EnumFacing.WEST;
-				if (Functions.getEntityCentre(this).z - Functions.getEntityBlockPos(this).getX() <= 0.2D) {
-					test2 = true;
-				}
-			}
-			if (facing != null && test && test2) {
-				this.setDrinkingFrom(entityPos.offset(facing).down());
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test && test2;
-
-	}
+	public boolean isDrinking() {
+        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 0.42F, 0F, 0F, 30, false,
+                Material.GROUND);
+    }
 
 	@Override
 	public boolean dropsEggs() {

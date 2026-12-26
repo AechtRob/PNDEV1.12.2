@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Bryozoa$(br)>Fenestrida$(br)>Fenestellidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Fenestella sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -27,7 +27,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Fenestella sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -42,7 +42,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Fenestella sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -57,7 +57,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Fenestella sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -72,7 +72,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Fenestella sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -95,6 +95,10 @@
 			"advancement": "lepidodendron:pf_adv_book_fenestella",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/fenestella"
 		}
 	]
 }

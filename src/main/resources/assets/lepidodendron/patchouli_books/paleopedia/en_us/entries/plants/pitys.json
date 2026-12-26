@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pitys",
       "enable_visualize": false,
       "multiblock": {
@@ -472,6 +472,10 @@
       "advancement": "lepidodendron:pf_adv_book_pitys",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pitys"
     }
   ]
 }

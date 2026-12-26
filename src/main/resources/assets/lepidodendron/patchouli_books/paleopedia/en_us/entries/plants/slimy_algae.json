@@ -1,5 +1,5 @@
 {
-  "name": "Algae, Slimy",
+  "name": "Algae, Green Slimy",
   "read_by_default": true,
   "icon": "lepidodendron:slimy_algae_item",
   "category": "lepidodendron:plants",
@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Silurian - Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Slimy Algae",
       "enable_visualize": false,
       "multiblock": {
@@ -21,23 +21,26 @@
             "1"
           ],
           [
-            "A"
-          ],
-          [
             "0"
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:slimy_algae_water",
-          "A": "minecraft:air"
+          "1": "lepidodendron:slimy_algae_land"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:slimy_algae_land": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_algae_green",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/slimy_algae"
     }
   ]
 }

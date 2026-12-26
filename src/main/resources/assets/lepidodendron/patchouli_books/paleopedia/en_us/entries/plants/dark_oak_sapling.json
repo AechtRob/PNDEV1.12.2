@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dark Oak",
       "enable_visualize": false,
       "multiblock": {
@@ -140,6 +140,10 @@
       "advancement": "lepidodendron:pf_adv_book_dark_oak",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dark_oak_sapling"
     }
   ]
 }

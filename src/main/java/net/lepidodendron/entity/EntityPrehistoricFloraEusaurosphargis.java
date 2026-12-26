@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -72,7 +74,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -103,7 +105,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 
 	@Override
 	public int getNoiseLength() {
-		return 70;
+		return getRoarLength();
 	}
 
 	@Override
@@ -253,7 +255,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(IDLE1);
+			IdleAnimation.start(this, IDLE1, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
@@ -282,17 +284,6 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 			}
 		}
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		//Propagate alert from the roar signal:
 		if ((!this.world.isRemote) && this.getAnimation() == ROAR_ANIMATION && this.getWarnTarget() != null
@@ -311,7 +302,7 @@ public class EntityPrehistoricFloraEusaurosphargis extends EntityPrehistoricFlor
 
 			if (this.getAnimation() == NO_ANIMATION && (state.getMaterial() == Material.GROUND || state.getMaterial() == Material.SAND || state.getMaterial() == Material.GRASS)) {
 				System.out.println("[DEBUG] PLAYING IDLE");
-				this.setAnimation(IDLE2);
+				IdleAnimation.start(this, IDLE2, mob -> mob.standCooldown = 3000);
 			}
 		}
 

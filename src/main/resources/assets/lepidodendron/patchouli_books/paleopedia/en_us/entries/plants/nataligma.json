@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Nataligma",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,22 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:nataligma_top[age=0]",
-          "1": "lepidodendron:nataligma[age=0,base=false,lower=false]"
+          "1": "lepidodendron:nataligma[age=0,base=false,lower=false]",
+          "A": "lepidodendron:nataligma_top[age=0]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:nataligma": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_nataligma",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nataligma"
     }
   ]
 }

@@ -68,7 +68,7 @@ public class EntityPrehistoricFloraAcanthostega extends EntityPrehistoricFloraSw
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(45, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(45), 10, 5F, this);
 		}
 	}
 

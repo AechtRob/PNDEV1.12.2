@@ -1,4 +1,7 @@
 {
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "pnpermian" }
+  ],
   "display": {
     "icon": {
       "item": "lepidodendron:mob_bucket",

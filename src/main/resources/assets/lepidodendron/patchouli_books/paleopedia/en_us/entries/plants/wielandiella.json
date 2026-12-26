@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic-Jurassic$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Wielandiella",
       "enable_visualize": false,
       "multiblock": {
@@ -28,10 +28,13 @@
           ]
         ],
         "mapping": {
+          "0": "minecraft:air",
           "B": "lepidodendron:wielandiella_top",
-          "A": "lepidodendron:wielandiella",
-          "0": "minecraft:air"
+          "A": "lepidodendron:wielandiella"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:wielandiella_top": 3
       }
     },
     {
@@ -58,6 +61,10 @@
       "advancement": "lepidodendron:pf_adv_book_wielandiella",
       "type": "text",
       "text": "Various subtle differences in stem and leaf have led to a few different species being proposed for Wielandiella plants. None bore very large examples of the Anomozamites leaves, and the stems are typically narrow, suggesting a smallish shrubby-growth."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/wielandiella"
     }
   ]
 }

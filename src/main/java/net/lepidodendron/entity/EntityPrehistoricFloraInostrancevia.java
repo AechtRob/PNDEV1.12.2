@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -40,11 +42,15 @@ public class EntityPrehistoricFloraInostrancevia extends EntityPrehistoricFloraL
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	public Animation NOISE_ANIMATION;
 	public Animation RELAX_ANIMATION;
 	public Animation YAWN_ANIMATION;
 	public Animation SNIFF_ANIMATION;
 	private int standCooldown = 1000 + getRNG().nextInt(1001);
+
+	@Override
+	public int getNoiseLength() {
+		return 40;
+	}
 
 	public EntityPrehistoricFloraInostrancevia(World world) {
 		super(world);
@@ -53,7 +59,6 @@ public class EntityPrehistoricFloraInostrancevia extends EntityPrehistoricFloraL
 		maxWidth = 0.99F;
 		maxHeight = 1.6F;
 		maxHealthAgeable = 46.0D;
-		NOISE_ANIMATION = Animation.create(40);
 		RELAX_ANIMATION = Animation.create(400);
 		SNIFF_ANIMATION = Animation.create(60);
 		YAWN_ANIMATION = Animation.create(70);
@@ -85,7 +90,7 @@ public class EntityPrehistoricFloraInostrancevia extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -121,6 +126,11 @@ public class EntityPrehistoricFloraInostrancevia extends EntityPrehistoricFloraL
 				|| animation == DRINK_ANIMATION
 				|| animation == RELAX_ANIMATION
 				|| animation == SNIFF_ANIMATION;
+	}
+
+	@Override
+	protected float adultDrinkReach() {
+		return 1.2F;
 	}
 
 	@Override
@@ -357,13 +367,13 @@ public class EntityPrehistoricFloraInostrancevia extends EntityPrehistoricFloraL
 			int next = rand.nextInt(3);
 			switch (next) {
 				case 0: default:
-					this.setAnimation(RELAX_ANIMATION);
+					IdleAnimation.startRest(this, RELAX_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 				case 1:
-					this.setAnimation(SNIFF_ANIMATION);
+					IdleAnimation.start(this, SNIFF_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 				case 2:
-					this.setAnimation(YAWN_ANIMATION);
+					IdleAnimation.start(this, YAWN_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 			}
 			this.standCooldown = 2000;

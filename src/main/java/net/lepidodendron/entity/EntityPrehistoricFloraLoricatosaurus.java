@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -106,7 +108,7 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -164,15 +166,15 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 			switch (next) {
 				case 0:
 				default:
-					this.setAnimation(IDLE_1);
+					IdleAnimation.start(this, IDLE_1, mob -> mob.standCooldown = 3000);
 					break;
 
 				case 1:
-					this.setAnimation(IDLE_2);
+					IdleAnimation.start(this, IDLE_2, mob -> mob.standCooldown = 3000);
 					break;
 
 				case 2:
-					this.setAnimation(IDLE_3);
+					IdleAnimation.start(this, IDLE_3, mob -> mob.standCooldown = 3000);
 					break;
 			}
 			this.standCooldown = 2000;
@@ -336,52 +338,10 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 		return 1000;
 	}
 
-	public boolean isDrinking()
-	{
-		//Is GRAZING!
-		EnumFacing facing = this.getAdjustedHorizontalFacing();
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&& (this.world.getBlockState(this.getPosition().offset(facing).down()).getMaterial() == Material.GRASS
-				|| this.world.getBlockState(this.getPosition().offset(facing).down()).getMaterial() == Material.PLANTS
-				|| this.world.getBlockState(this.getPosition().offset(facing).down()).getMaterial() == Material.LEAVES)
-		);
-		if (test) {
-			//Which one is water?
-			facing = null;
-			if (this.world.getBlockState(this.getPosition().north(2).down()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().north(2).down()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().north(2).down()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(this.getPosition().south(2).down()).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().south(2).down()).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().south(2).down()).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(this.getPosition().east().down(2)).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().east().down(2)).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().east().down(2)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(this.getPosition().west().down(2)).getMaterial() == Material.GRASS
-					|| this.world.getBlockState(this.getPosition().west().down(2)).getMaterial() == Material.PLANTS
-					|| this.world.getBlockState(this.getPosition().west().down(2)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(this.getPosition().offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
-
-	}
+	public boolean isDrinking() {
+        return !getIsMoving() && aimAtGraze(DRINK_ANIMATION, 1.64F, 0.27F, -0.03F, 75, false,
+                Material.GRASS, Material.PLANTS, Material.LEAVES);
+    }
 
 
 	@Override
@@ -438,18 +398,6 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				//if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
 			launchAttack();

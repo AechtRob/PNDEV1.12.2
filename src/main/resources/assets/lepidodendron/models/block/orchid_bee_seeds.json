@@ -1,7 +1,8 @@
 {
-  "parent": "block/cross",
+  "parent": "lepidodendron:block/orchid_bee",
   "textures": {
-    "cross": "lepidodendron:blocks/bee_orchid_seeds",
+    "0": "lepidodendron:blocks/bee_orchid_seeds",
+    "1": "lepidodendron:blocks/bee_orchid_seeds",
     "particle": "lepidodendron:blocks/bee_orchid_seeds"
   }
 }

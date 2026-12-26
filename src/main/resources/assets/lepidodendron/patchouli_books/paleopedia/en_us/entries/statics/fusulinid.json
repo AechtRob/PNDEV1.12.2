@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Eukaryota$(br)>Sar$(br)>Rhizaria$(br)>Retaria$(br)>Foraminifera$(br)>$(o)Globothalamea (?)$(br)>$(o)Fusulinida"
 		},
 		{
-			"type": "multiblock",
-			"name": "Fusulinid Foraminifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:fusulinid",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Fusulinid Foraminifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fusulinid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fusulinid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Fusulinid Foraminifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fusulinid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fusulinid": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_fusulinid",
@@ -45,6 +74,10 @@
 			"advancement": "lepidodendron:pf_adv_book_fusulinid",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/fusulinid"
 		}
 	]
 }

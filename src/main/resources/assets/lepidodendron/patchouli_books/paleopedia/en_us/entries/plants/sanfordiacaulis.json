@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sanfordiacaulis",
       "enable_visualize": false,
       "multiblock": {
@@ -86,12 +86,19 @@
           "H": "lepidodendron:sanfordiacaulis_shoot_side[facing=south]",
           "I": "lepidodendron:sanfordiacaulis_shoot_side[facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:sanfordiacaulis_log": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_sanfordiacaulis",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sanfordiacaulis"
     }
   ]
 }

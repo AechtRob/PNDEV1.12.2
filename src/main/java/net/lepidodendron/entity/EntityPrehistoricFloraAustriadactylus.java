@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -266,7 +268,7 @@ public class EntityPrehistoricFloraAustriadactylus extends EntityPrehistoricFlor
 		if (this.getAnimation() == NO_ANIMATION && ((this.getAttachmentPos() != null && this.checkFlyConditions())
 				|| this.getAttachmentPos() == null)) {
 			if (!this.world.isRemote) {
-				this.setAnimation(ROAR_ANIMATION);
+				IdleAnimation.start(this, ROAR_ANIMATION);
 				SoundEvent soundevent = this.getAmbientSound();
 				if (soundevent != null)
 				{

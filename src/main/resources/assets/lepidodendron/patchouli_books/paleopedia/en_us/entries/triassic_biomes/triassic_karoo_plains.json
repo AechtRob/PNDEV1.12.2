@@ -1,106 +1,17 @@
 {
-	"name": "Southern Plains",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Southern Plains$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_karoo_plains",
-			"imageid0": "lepidodendron:triassic_karoo_plains",
-			"imageid1": "lepidodendron:triassic_karoo_plains",
-			"imageid2": "lepidodendron:triassic_karoo_plains",
-			"imageid3": "lepidodendron:triassic_karoo_plains",
-			"imageid4": "lepidodendron:triassic_karoo_plains",
-			"imageid5": "lepidodendron:triassic_karoo_plains",
-			"imageid6": "lepidodendron:triassic_karoo_plains",
-			"imageid7": "lepidodendron:triassic_karoo_plains",
-			"imageid8": "lepidodendron:triassic_karoo_plains",
-			"imageid9": "lepidodendron:triassic_karoo_plains",
-			"imageid10": "lepidodendron:triassic_karoo_plains",
-			"imageid11": "lepidodendron:triassic_karoo_plains",
-			"imageid12": "lepidodendron:triassic_karoo_plains",
-			"imageid13": "lepidodendron:triassic_karoo_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_karoo_plains",
-			"imageid0": "lepidodendron:triassic_karoo_plains",
-			"imageid1": "lepidodendron:triassic_karoo_plains",
-			"imageid2": "lepidodendron:triassic_karoo_plains",
-			"imageid3": "lepidodendron:triassic_karoo_plains",
-			"imageid4": "lepidodendron:triassic_karoo_plains",
-			"imageid5": "lepidodendron:triassic_karoo_plains",
-			"imageid6": "lepidodendron:triassic_karoo_plains",
-			"imageid7": "lepidodendron:triassic_karoo_plains",
-			"imageid8": "lepidodendron:triassic_karoo_plains",
-			"imageid9": "lepidodendron:triassic_karoo_plains",
-			"imageid10": "lepidodendron:triassic_karoo_plains",
-			"imageid11": "lepidodendron:triassic_karoo_plains",
-			"imageid12": "lepidodendron:triassic_karoo_plains",
-			"imageid13": "lepidodendron:triassic_karoo_plains",
-			"imageid14": "lepidodendron:triassic_karoo_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_karoo_plains",
-			"imageid0": "lepidodendron:triassic_karoo_plains",
-			"imageid1": "lepidodendron:triassic_karoo_plains",
-			"imageid2": "lepidodendron:triassic_karoo_plains",
-			"imageid3": "lepidodendron:triassic_karoo_plains",
-			"imageid4": "lepidodendron:triassic_karoo_plains",
-			"imageid5": "lepidodendron:triassic_karoo_plains",
-			"imageid6": "lepidodendron:triassic_karoo_plains",
-			"imageid7": "lepidodendron:triassic_karoo_plains",
-			"imageid8": "lepidodendron:triassic_karoo_plains",
-			"imageid9": "lepidodendron:triassic_karoo_plains",
-			"imageid10": "lepidodendron:triassic_karoo_plains",
-			"imageid11": "lepidodendron:triassic_karoo_plains",
-			"imageid12": "lepidodendron:triassic_karoo_plains",
-			"imageid13": "lepidodendron:triassic_karoo_plains",
-			"imageid14": "lepidodendron:triassic_karoo_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_karoo_plains",
-			"imageid0": "lepidodendron:triassic_karoo_plains",
-			"imageid1": "lepidodendron:triassic_karoo_plains",
-			"imageid2": "lepidodendron:triassic_karoo_plains",
-			"imageid3": "lepidodendron:triassic_karoo_plains",
-			"imageid4": "lepidodendron:triassic_karoo_plains",
-			"imageid5": "lepidodendron:triassic_karoo_plains",
-			"imageid6": "lepidodendron:triassic_karoo_plains",
-			"imageid7": "lepidodendron:triassic_karoo_plains",
-			"imageid8": "lepidodendron:triassic_karoo_plains",
-			"imageid9": "lepidodendron:triassic_karoo_plains",
-			"imageid10": "lepidodendron:triassic_karoo_plains",
-			"imageid11": "lepidodendron:triassic_karoo_plains",
-			"imageid12": "lepidodendron:triassic_karoo_plains",
-			"imageid13": "lepidodendron:triassic_karoo_plains",
-			"imageid14": "lepidodendron:triassic_karoo_plains"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_karoo_plains",
-			"imageid0": "lepidodendron:triassic_karoo_plains",
-			"imageid1": "lepidodendron:triassic_karoo_plains",
-			"imageid2": "lepidodendron:triassic_karoo_plains",
-			"imageid3": "lepidodendron:triassic_karoo_plains",
-			"imageid4": "lepidodendron:triassic_karoo_plains",
-			"imageid5": "lepidodendron:triassic_karoo_plains",
-			"imageid6": "lepidodendron:triassic_karoo_plains",
-			"imageid7": "lepidodendron:triassic_karoo_plains",
-			"imageid8": "lepidodendron:triassic_karoo_plains",
-			"imageid9": "lepidodendron:triassic_karoo_plains",
-			"imageid10": "lepidodendron:triassic_karoo_plains",
-			"imageid11": "lepidodendron:triassic_karoo_plains",
-			"imageid12": "lepidodendron:triassic_karoo_plains",
-			"imageid13": "lepidodendron:triassic_karoo_plains",
-			"imageid14": "lepidodendron:triassic_karoo_plains"
-		}
-	]
+  "name": "Southern Plains",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Southern Plains$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_karoo_plains",
+      "registry": "lepidodendron:triassic_karoo_plains"
+    }
+  ]
 }

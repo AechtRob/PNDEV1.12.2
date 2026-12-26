@@ -1,106 +1,17 @@
 {
-	"name": "East Gondwana Dune Beach",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
-	"category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Early Cretaceous East Gondwana Dune Beach$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid0": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid1": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid2": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid3": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid4": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid5": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid6": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid7": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid8": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid9": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid10": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid11": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid12": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid13": "lepidodendron:cretaceous_early_beach_australia_antarctica"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid0": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid1": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid2": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid3": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid4": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid5": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid6": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid7": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid8": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid9": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid10": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid11": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid12": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid13": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid14": "lepidodendron:cretaceous_early_beach_australia_antarctica"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid0": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid1": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid2": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid3": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid4": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid5": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid6": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid7": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid8": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid9": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid10": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid11": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid12": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid13": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid14": "lepidodendron:cretaceous_early_beach_australia_antarctica"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid0": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid1": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid2": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid3": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid4": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid5": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid6": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid7": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid8": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid9": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid10": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid11": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid12": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid13": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid14": "lepidodendron:cretaceous_early_beach_australia_antarctica"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid0": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid1": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid2": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid3": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid4": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid5": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid6": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid7": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid8": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid9": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid10": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid11": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid12": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid13": "lepidodendron:cretaceous_early_beach_australia_antarctica",
-			"imageid14": "lepidodendron:cretaceous_early_beach_australia_antarctica"
-		}
-	]
+  "name": "East Gondwana Dune Beach",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Early Cretaceous East Gondwana Dune Beach$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica",
+      "registry": "lepidodendron:cretaceous_early_beach_australia_antarctica"
+    }
+  ]
 }

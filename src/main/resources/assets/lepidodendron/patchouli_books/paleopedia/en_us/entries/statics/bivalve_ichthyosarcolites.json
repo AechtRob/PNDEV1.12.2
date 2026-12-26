@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Ichthyosarcolitidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "I. triangularis",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bivalve_ichthyosarcolites",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "I. triangularis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_ichthyosarcolites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_ichthyosarcolites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "I. triangularis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_ichthyosarcolites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_ichthyosarcolites": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_ichthyosarcolites"
 		}
 	]
 }

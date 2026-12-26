@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Cretaceous - Present$(br2)$(l)Habitat:$() Deep Marine$(br2)>Annelida$(br)>Pleistoannelida$(br)>Sedentaria$(br)>Sabellida$(br)>Siboglinidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "O. rubiplumus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bone_worm",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "O. rubiplumus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bone_worm"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bone_worm": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "O. rubiplumus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bone_worm"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bone_worm": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bone_worm",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bone_worm",
 			"type": "text",
 			"text": "Whilst they today are most known for feeding on whale bones, Osedax have a generalist diet, feeding on the bones of fishes, turtles, and even birds. The current earliest known traces of Osedax have been found on a plesiosaur humerus from the Cambridge Greensand, England (United Kingdom). The generic name derives from the Latin words 'ōs', to mean 'bone'; and 'edāx', to mean 'devourer'."
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bone_worm"
 		}
 	]
 }

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -94,7 +96,7 @@ public class EntityPrehistoricFloraAllosaurus extends EntityPrehistoricFloraLand
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -292,15 +294,15 @@ public class EntityPrehistoricFloraAllosaurus extends EntityPrehistoricFloraLand
 			int animRand = rand.nextInt(25);
 
 			if(animRand < 5){
-				this.setAnimation(SNIFF_ANIMATION);
+				IdleAnimation.start(this, SNIFF_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else if (animRand < 10){
-				this.setAnimation(LOOKDOWNLEFT_ANIMATION);
+				IdleAnimation.start(this, LOOKDOWNLEFT_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else if (animRand < 15){
-				this.setAnimation(LOOKDOWNRIGHT_ANIMATION);
+				IdleAnimation.start(this, LOOKDOWNRIGHT_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else if (animRand < 20) {
-				this.setAnimation(LOOK_RIGHT_ANIMATION);
+				IdleAnimation.start(this, LOOK_RIGHT_ANIMATION, mob -> mob.standCooldown = 3000);
 			} else {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			}
 
 			this.standCooldown = 3000;

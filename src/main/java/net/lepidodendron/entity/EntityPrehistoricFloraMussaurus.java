@@ -1,6 +1,10 @@
 
 package net.lepidodendron.entity;
 
+import net.minecraft.block.material.Material;
+
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -69,7 +73,7 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -110,11 +114,9 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 
 	@Override
 	public boolean isDrinking() {
-		if (!this.isPFAdult()) {
-			return false;
-		}
-		return super.isDrinking();
-	}
+        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 2.54F, 0.25F, 0F, 20, false,
+                Material.GROUND, Material.GRASS);
+    }
 
 	public int getStandLength() {
 		return 220; //6 seconds
@@ -302,7 +304,7 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 2000;
 		}
 
@@ -344,7 +346,7 @@ public class EntityPrehistoricFloraMussaurus extends EntityPrehistoricFloraLandB
 			if (soundevent != null)
 			{
 				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
+					IdleAnimation.start(this, NOISE_ANIMATION);
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
 				}

@@ -10,7 +10,10 @@
       {"model": "lepidodendron:orchid_mirror", "y": 270 }
     ],
     "seeds=true": [
-      {"model": "lepidodendron:orchid_mirror_seeds"}
+      {"model": "lepidodendron:orchid_mirror_seeds"},
+      {"model": "lepidodendron:orchid_mirror_seeds", "y": 90 },
+      {"model": "lepidodendron:orchid_mirror_seeds", "y": 180 },
+      {"model": "lepidodendron:orchid_mirror_seeds", "y": 270 }
     ]
   }
 }

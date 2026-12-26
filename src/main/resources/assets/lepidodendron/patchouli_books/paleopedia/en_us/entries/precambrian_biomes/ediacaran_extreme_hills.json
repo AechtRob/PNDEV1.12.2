@@ -1,106 +1,17 @@
 {
-	"name": "Ediacaran Extreme Sea Hills",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Ediacaran Extreme Sea Hills$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:ediacaran_extreme_hills",
-			"imageid0": "lepidodendron:ediacaran_extreme_hills",
-			"imageid1": "lepidodendron:ediacaran_extreme_hills",
-			"imageid2": "lepidodendron:ediacaran_extreme_hills",
-			"imageid3": "lepidodendron:ediacaran_extreme_hills",
-			"imageid4": "lepidodendron:ediacaran_extreme_hills",
-			"imageid5": "lepidodendron:ediacaran_extreme_hills",
-			"imageid6": "lepidodendron:ediacaran_extreme_hills",
-			"imageid7": "lepidodendron:ediacaran_extreme_hills",
-			"imageid8": "lepidodendron:ediacaran_extreme_hills",
-			"imageid9": "lepidodendron:ediacaran_extreme_hills",
-			"imageid10": "lepidodendron:ediacaran_extreme_hills",
-			"imageid11": "lepidodendron:ediacaran_extreme_hills",
-			"imageid12": "lepidodendron:ediacaran_extreme_hills",
-			"imageid13": "lepidodendron:ediacaran_extreme_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:ediacaran_extreme_hills",
-			"imageid0": "lepidodendron:ediacaran_extreme_hills",
-			"imageid1": "lepidodendron:ediacaran_extreme_hills",
-			"imageid2": "lepidodendron:ediacaran_extreme_hills",
-			"imageid3": "lepidodendron:ediacaran_extreme_hills",
-			"imageid4": "lepidodendron:ediacaran_extreme_hills",
-			"imageid5": "lepidodendron:ediacaran_extreme_hills",
-			"imageid6": "lepidodendron:ediacaran_extreme_hills",
-			"imageid7": "lepidodendron:ediacaran_extreme_hills",
-			"imageid8": "lepidodendron:ediacaran_extreme_hills",
-			"imageid9": "lepidodendron:ediacaran_extreme_hills",
-			"imageid10": "lepidodendron:ediacaran_extreme_hills",
-			"imageid11": "lepidodendron:ediacaran_extreme_hills",
-			"imageid12": "lepidodendron:ediacaran_extreme_hills",
-			"imageid13": "lepidodendron:ediacaran_extreme_hills",
-			"imageid14": "lepidodendron:ediacaran_extreme_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:ediacaran_extreme_hills",
-			"imageid0": "lepidodendron:ediacaran_extreme_hills",
-			"imageid1": "lepidodendron:ediacaran_extreme_hills",
-			"imageid2": "lepidodendron:ediacaran_extreme_hills",
-			"imageid3": "lepidodendron:ediacaran_extreme_hills",
-			"imageid4": "lepidodendron:ediacaran_extreme_hills",
-			"imageid5": "lepidodendron:ediacaran_extreme_hills",
-			"imageid6": "lepidodendron:ediacaran_extreme_hills",
-			"imageid7": "lepidodendron:ediacaran_extreme_hills",
-			"imageid8": "lepidodendron:ediacaran_extreme_hills",
-			"imageid9": "lepidodendron:ediacaran_extreme_hills",
-			"imageid10": "lepidodendron:ediacaran_extreme_hills",
-			"imageid11": "lepidodendron:ediacaran_extreme_hills",
-			"imageid12": "lepidodendron:ediacaran_extreme_hills",
-			"imageid13": "lepidodendron:ediacaran_extreme_hills",
-			"imageid14": "lepidodendron:ediacaran_extreme_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:ediacaran_extreme_hills",
-			"imageid0": "lepidodendron:ediacaran_extreme_hills",
-			"imageid1": "lepidodendron:ediacaran_extreme_hills",
-			"imageid2": "lepidodendron:ediacaran_extreme_hills",
-			"imageid3": "lepidodendron:ediacaran_extreme_hills",
-			"imageid4": "lepidodendron:ediacaran_extreme_hills",
-			"imageid5": "lepidodendron:ediacaran_extreme_hills",
-			"imageid6": "lepidodendron:ediacaran_extreme_hills",
-			"imageid7": "lepidodendron:ediacaran_extreme_hills",
-			"imageid8": "lepidodendron:ediacaran_extreme_hills",
-			"imageid9": "lepidodendron:ediacaran_extreme_hills",
-			"imageid10": "lepidodendron:ediacaran_extreme_hills",
-			"imageid11": "lepidodendron:ediacaran_extreme_hills",
-			"imageid12": "lepidodendron:ediacaran_extreme_hills",
-			"imageid13": "lepidodendron:ediacaran_extreme_hills",
-			"imageid14": "lepidodendron:ediacaran_extreme_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:ediacaran_extreme_hills",
-			"imageid0": "lepidodendron:ediacaran_extreme_hills",
-			"imageid1": "lepidodendron:ediacaran_extreme_hills",
-			"imageid2": "lepidodendron:ediacaran_extreme_hills",
-			"imageid3": "lepidodendron:ediacaran_extreme_hills",
-			"imageid4": "lepidodendron:ediacaran_extreme_hills",
-			"imageid5": "lepidodendron:ediacaran_extreme_hills",
-			"imageid6": "lepidodendron:ediacaran_extreme_hills",
-			"imageid7": "lepidodendron:ediacaran_extreme_hills",
-			"imageid8": "lepidodendron:ediacaran_extreme_hills",
-			"imageid9": "lepidodendron:ediacaran_extreme_hills",
-			"imageid10": "lepidodendron:ediacaran_extreme_hills",
-			"imageid11": "lepidodendron:ediacaran_extreme_hills",
-			"imageid12": "lepidodendron:ediacaran_extreme_hills",
-			"imageid13": "lepidodendron:ediacaran_extreme_hills",
-			"imageid14": "lepidodendron:ediacaran_extreme_hills"
-		}
-	]
+  "name": "Ediacaran Extreme Sea Hills",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Extreme Sea Hills$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/ediacaran_extreme_hills",
+      "registry": "lepidodendron:ediacaran_extreme_hills"
+    }
+  ]
 }

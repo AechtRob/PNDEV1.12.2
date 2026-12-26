@@ -48,6 +48,11 @@ public abstract class EntityPrehistoricFloraSwimmingBottomWalkingWaterBase exten
         return 10;
     }
 
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedSwim() <= 0;
+    }
+
     protected abstract double getAISpeedSwim();
 
     //how long is the transition animation length for walking -> swimming

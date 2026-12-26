@@ -12,28 +12,45 @@
       "text": "$(l)Temporal Range:$() [Carboniferous (?) -] Permian - Triassic - Jurassic$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Neocalamites",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "C"
+            "   ",
+            " C ",
+            "   "
           ],
           [
-            "B"
+            "   ",
+            " B ",
+            "   "
           ],
           [
-            "A"
+            "   ",
+            " A ",
+            "   "
           ],
           [
-            " "
+            "WWW",
+            "WWW",
+            "WWW"
           ],
           [
-            "D"
+            "WWW",
+            "WDW",
+            "WWW"
           ],
           [
-            "0"
+            "WWW",
+            "WDW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
           ]
         ],
         "mapping": {
@@ -41,7 +58,8 @@
           "A": "lepidodendron:neocalamites[age=0,water=true]",
           "B": "lepidodendron:neocalamites_2[age=0]",
           "C": "lepidodendron:neocalamites_3[age=0]",
-          "D": "lepidodendron:neocalamites_stem[level=0]"
+          "D": "lepidodendron:neocalamites_stem[level=0]",
+          "W": "minecraft:water[level=0]"
         }
       }
     },
@@ -49,6 +67,10 @@
       "advancement": "lepidodendron:pf_adv_book_neocalamites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/neocalamites"
     }
   ]
 }

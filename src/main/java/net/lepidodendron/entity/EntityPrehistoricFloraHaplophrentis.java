@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -87,7 +89,7 @@ public class EntityPrehistoricFloraHaplophrentis extends EntityPrehistoricFloraW
 	public void playLivingSound() {
 		if (this.getAnimation() != null) {
 			if (this.getAnimation() == NO_ANIMATION && !world.isRemote) {
-				this.setAnimation(ROAR_ANIMATION);
+				IdleAnimation.start(this, ROAR_ANIMATION);
 			}
 		}
 	}

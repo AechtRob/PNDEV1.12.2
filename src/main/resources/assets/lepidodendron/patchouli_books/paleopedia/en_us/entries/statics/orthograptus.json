@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Early Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Hemichordata$(br)>Pterobranchia$(br)>Graptolithina$(br)>Diplograptidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Orthograptus sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -35,6 +35,10 @@
 			"advancement": "lepidodendron:pf_adv_book_orthograptus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/orthograptus"
 		}
 	]
 }

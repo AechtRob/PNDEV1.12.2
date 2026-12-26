@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Archaefructus",
       "enable_visualize": false,
       "multiblock": {
@@ -30,14 +30,21 @@
         "mapping": {
           "0": "minecraft:air",
           "1": "lepidodendron:archaefructus",
-          "A": "minecraft:air"
+          "A": "minecraft:water[level=0]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:archaefructus": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_archaefructus",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/archaefructus"
     }
   ]
 }

@@ -1,106 +1,17 @@
 {
-	"name": "Rocky Ocean",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_devonian.png",
-	"category": "lepidodendron:devonian/devonian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Devonian Rocky Ocean$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid0": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid1": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid2": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid3": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid4": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid5": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid6": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid7": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid8": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid9": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid10": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid11": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid12": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid13": "lepidodendron:devonian_ocean_deep_rocky"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid0": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid1": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid2": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid3": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid4": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid5": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid6": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid7": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid8": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid9": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid10": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid11": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid12": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid13": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid14": "lepidodendron:devonian_ocean_deep_rocky"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid0": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid1": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid2": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid3": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid4": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid5": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid6": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid7": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid8": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid9": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid10": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid11": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid12": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid13": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid14": "lepidodendron:devonian_ocean_deep_rocky"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid0": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid1": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid2": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid3": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid4": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid5": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid6": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid7": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid8": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid9": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid10": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid11": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid12": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid13": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid14": "lepidodendron:devonian_ocean_deep_rocky"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid0": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid1": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid2": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid3": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid4": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid5": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid6": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid7": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid8": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid9": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid10": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid11": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid12": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid13": "lepidodendron:devonian_ocean_deep_rocky",
-			"imageid14": "lepidodendron:devonian_ocean_deep_rocky"
-		}
-	]
+  "name": "Rocky Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Devonian Rocky Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "devonian_biomes/devonian_ocean_deep_rocky",
+      "registry": "lepidodendron:devonian_ocean_deep_rocky"
+    }
+  ]
 }

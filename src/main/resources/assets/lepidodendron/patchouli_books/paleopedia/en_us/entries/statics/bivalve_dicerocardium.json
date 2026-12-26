@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Megalodontida$(br)>Dicerocardiidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "D. jani",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:bivalve_dicerocardium",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. jani",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_dicerocardium"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_dicerocardium": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. jani",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_dicerocardium"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_dicerocardium": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_dicerocardium",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_bivalve_dicerocardium",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Punch/Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_dicerocardium"
 		}
 	]
 }

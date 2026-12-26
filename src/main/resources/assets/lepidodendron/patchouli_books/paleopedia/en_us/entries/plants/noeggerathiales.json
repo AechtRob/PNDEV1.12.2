@@ -12,12 +12,16 @@
       "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Noeggerathiales",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["   ", "   ", "   "],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
           [
             "BBB",
             "BCB",
@@ -60,12 +64,20 @@
           "B": "lepidodendron:noeggerathiales_shoot_side[check_decay=false,decayable=false,side=0]",
           "C": "lepidodendron:noeggerathiales_shoot_worldgen[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:noeggerathiales_log": 0,
+        "lepidodendron:noeggerathiales_shoot_worldgen": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_noeggerathiales",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/noeggerathiales"
     }
   ]
 }

@@ -12,12 +12,18 @@
       "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Wattieza",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["     ", "     ", "     ", "     ", "     "],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
           [
             "  K  ",
             "     ",
@@ -108,6 +114,13 @@
             "  0  ",
             "     ",
             "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  Z  ",
+            "     ",
+            "     "
           ]
         ],
         "mapping": {
@@ -123,7 +136,8 @@
           "I": "lepidodendron:wattieza_shoot_side_03[facing=north]",
           "J": "lepidodendron:wattieza_shoot_side_03[facing=south]",
           "K": "lepidodendron:wattieza_shoot_side_03[facing=west]",
-          "L": "lepidodendron:wattieza_shoot_worldgen[check_decay=true,decayable=true]"
+          "L": "lepidodendron:wattieza_shoot_worldgen[check_decay=true,decayable=true]",
+          "Z": "minecraft:dirt"
         }
       }
     },
@@ -131,6 +145,10 @@
       "advancement": "lepidodendron:pf_adv_book_wattieza",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/wattieza"
     }
   ]
 }

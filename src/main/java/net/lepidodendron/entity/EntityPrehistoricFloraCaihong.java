@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -237,10 +239,10 @@ public class EntityPrehistoricFloraCaihong extends EntityPrehistoricFloraLandCli
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getAlarmTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && !this.getIsFlying() && !this.getIsClimbing() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			if (rand.nextInt(5) != 0) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			else {
-				this.setAnimation(DISPLAY_ANIMATION);
+				IdleAnimation.start(this, DISPLAY_ANIMATION, mob -> mob.standCooldown = 2000);
 				this.playThreatSound();
 			}
 			this.standCooldown = 2000;

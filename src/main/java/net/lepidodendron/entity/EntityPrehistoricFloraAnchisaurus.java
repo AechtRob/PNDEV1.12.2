@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -86,7 +88,7 @@ public class EntityPrehistoricFloraAnchisaurus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -278,41 +280,13 @@ public class EntityPrehistoricFloraAnchisaurus extends EntityPrehistoricFloraLan
 		this.getEntityAttribute(SharedMonsterAttributes.KNOCKBACK_RESISTANCE).setBaseValue(0.2D);
 	}
 
-	private boolean isBlockGrazable(IBlockState state) {
-		return (state.getMaterial() == Material.LEAVES || state.getMaterial() == Material.PLANTS);
-	}
 
-	private boolean isGrazable(World world, BlockPos pos, EnumFacing facing) {
-		return true;
-	}
 
 	@Override
-	public boolean isGrazing()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test = (this.getPFGrazing() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.GRAZE_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(
-						isBlockGrazable(this.world.getBlockState(entityPos.up()))
-				)
-		);
-		if (test) {
-			this.setGrazingFrom(entityPos.up());
-
-		}
-		return test;
-	}
+	public boolean isGrazing() {
+        return isPFAdult() && aimAtGraze(GRAZE_ANIMATION, 1.11F, 1.25F, -0.04F, 33, false,
+                Material.LEAVES, Material.PLANTS);
+    }
 
 
 	@Override
@@ -398,7 +372,7 @@ public class EntityPrehistoricFloraAnchisaurus extends EntityPrehistoricFloraLan
 			{
 				//Random sound animations
 				if (this.getAnimation() == NO_ANIMATION) {
-					this.setAnimation(NOISE_ANIMATION);
+					IdleAnimation.start(this, NOISE_ANIMATION);
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
 				}
@@ -409,11 +383,11 @@ public class EntityPrehistoricFloraAnchisaurus extends EntityPrehistoricFloraLan
 			if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 					&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 				if (next < 3) {
-					this.setAnimation(SCRATCH_RIGHT_ANIMATION);
+					IdleAnimation.start(this, SCRATCH_RIGHT_ANIMATION, mob -> mob.standCooldown = 2000);
 				} else if(next < 7){
-					this.setAnimation(SCRATCH_LEFT_ANIMATION);
+					IdleAnimation.start(this, SCRATCH_LEFT_ANIMATION, mob -> mob.standCooldown = 2000);
 				} else {
-					this.setAnimation(LOOK_ANIMATION);
+					IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.standCooldown = 2000);
 				}
 				this.standCooldown = 2000;
 			}

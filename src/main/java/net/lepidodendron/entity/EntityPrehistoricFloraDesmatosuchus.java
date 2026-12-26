@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraDesmatosuchus extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -75,7 +75,12 @@ public class EntityPrehistoricFloraDesmatosuchus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 23;
+	}
+
+	@Override
+	protected float adultDrinkReach() {
+		return 0.92F;
 	}
 
 	@Override

@@ -71,7 +71,7 @@ public class EntityPrehistoricFloraStanocephalosaurus extends EntityPrehistoricF
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(20, 5, 10F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(20), 5, 10F, this);
 		}
 	}
 

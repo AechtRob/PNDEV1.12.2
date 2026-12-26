@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic - Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() placed at water surface of water 1 block deep; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Water Clover",
       "enable_visualize": false,
       "multiblock": {
@@ -28,15 +28,22 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
+          "0": "minecraft:water[level=0]",
           "1": "lepidodendron:water_clover"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:water_clover": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_water_clover",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/water_clover"
     }
   ]
 }

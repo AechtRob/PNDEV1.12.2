@@ -678,6 +678,7 @@ public class ModelCamarasaurus extends ModelBasePalaeopedia {
         }
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) { //The drink anim
             animDrink(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            this.neck1.rotateAngleX -= ee.wadingDrinkPitch(partialTickTime);
         }
         else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The roar anim
             animRoar(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

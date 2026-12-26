@@ -166,6 +166,53 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         return this.getEntityBoundingBox().grow(0.5F, 2.0F, 0.5F);
     }
 
+    private int stalledFlightTicks;
+    private double flightCheckX, flightCheckY, flightCheckZ;
+
+    private void checkFlightProgress() {
+        if (!isReallyFlying() || !isEntityAlive() || isAIDisabled() || isInWater() || isInLava()
+                || isRiding() || isBeingRidden() || getLeashed() || getLaying() || inPFLove > 0
+                || getAnimation() != NO_ANIMATION || getAttackTarget() != null) {
+            stalledFlightTicks = 0;
+            return;
+        }
+        if (stalledFlightTicks == 0 || getDistanceSq(flightCheckX, flightCheckY, flightCheckZ) > 0.0625D) {
+            flightCheckX = posX;
+            flightCheckY = posY;
+            flightCheckZ = posZ;
+            stalledFlightTicks = 1;
+            return;
+        }
+        if (++stalledFlightTicks < 40) return;
+        stalledFlightTicks = 0;
+
+        // A stationary flier has no gravity. Reissue movement even if the saved target is stale.
+        getNavigator().clearPath();
+        setFlyTarget(null);
+        double feet = getEntityBoundingBox().minY;
+        BlockPos support = new BlockPos(posX, feet - 0.001D, posZ);
+        if (canWalk() && Math.abs(feet - support.getY() - 1) < 0.001D && world.isSideSolid(support, EnumFacing.UP)) {
+            setAttachmentPos(support);
+            dataManager.set(SIT_FACE, EnumFacing.UP);
+            setAnimation(UNFLY_ANIMATION);
+            selectNavigator();
+            return;
+        }
+
+        selectNavigator();
+        for (int i = 0; i < 9; i++) {
+            int dx = i == 0 ? 0 : rand.nextInt(9) - 4;
+            int dy = i == 0 ? 4 : rand.nextInt(5) - 2;
+            int dz = i == 0 ? 0 : rand.nextInt(9) - 4;
+            if (dx * dx + dy * dy + dz * dz < 9) continue;
+            BlockPos target = new BlockPos(posX + dx, posY + dy, posZ + dz);
+            if (!world.isBlockLoaded(target) || !world.isAirBlock(target)) continue;
+            if (!world.getCollisionBoxes(this, getEntityBoundingBox().expand(dx, dy, dz)).isEmpty()) continue;
+            getMoveHelper().setMoveTo(posX + dx, posY + dy, posZ + dz, 1.0D);
+            return;
+        }
+    }
+
     public boolean isReallyFlying() {
         return this.isFlying() && this.getAnimation() != this.FLY_ANIMATION;
     }
@@ -175,6 +222,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         super.onUpdate();
 
         if (!world.isRemote) {
+            checkFlightProgress();
             if (this.motionX != 0 || this.motionZ != 0
                     || (Math.abs(this.motionY) >= 0.1)
                     || (this.motionY != 0 && this.getAttachmentFacing() != EnumFacing.UP) ){
@@ -267,6 +315,17 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         this.setHeadCollided(false);
         this.ticksFreeflight = this.fliesAwayFromNestFor();
         this.climbingpause = -this.climbsFor() + rand.nextInt(this.climbsFor() + this.pausesClimbFor());
+        // getPosition() uses eye height here. Test the feet before the first collision tick.
+        if (!world.isRemote && canWalk() && getAttachmentPos() == null && getFlyTarget() == null
+                && getAttachmentFacing() == EnumFacing.DOWN && sitCooldown == 0) {
+            double feetY = getEntityBoundingBox().minY;
+            BlockPos support = new BlockPos(posX, feetY - 0.001D, posZ);
+            if (Math.abs(feetY - (support.getY() + 1)) <= 0.001D && world.isSideSolid(support, EnumFacing.UP)) {
+                setAttachmentPos(support);
+                dataManager.set(SIT_FACE, EnumFacing.UP);
+                selectNavigator();
+            }
+        }
         return livingdata;
     }
 
@@ -770,7 +829,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                         this.motionY += 0.12D;
                     }
                 } else {
-                    if ((!collided) && sitCooldown == 0 && (!(sidewaysTries > 0))) {
+                    if (!collided && sitCooldown == 0 && (!this.canClimb() || sidewaysTries <= 0)) {
                         //Have we tried to land sideways first?
                         this.motionY -= 0.12D;
                     }

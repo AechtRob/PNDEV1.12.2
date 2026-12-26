@@ -17,23 +17,61 @@ public final class ModelTurn {
         mob.renderYawOffset = step(previous, mob.rotationYaw, rate);
     }
 
-    public static final class Look {
-        private boolean initialized;
-        public float yaw, previousYaw, pitch, previousPitch;
+    // Client render state only. Model instances are shared, so keep each mob's
+    // look separate and let unloaded entities disappear from the cache.
+    private static final java.util.Map<EntityLivingBase, Look> LOOKS = new java.util.WeakHashMap<>();
 
-        void update(EntityLivingBase mob, float rate) {
-            float offset = MathHelper.wrapDegrees(mob.rotationYawHead - mob.renderYawOffset);
-            float target = mob.renderYawOffset + MathHelper.clamp(offset, -60.0F, 60.0F);
-            if (!initialized || mob.isRiding()) {
-                yaw = target;
-                pitch = mob.rotationPitch;
-                initialized = true;
+    public static Look look(EntityLivingBase mob) {
+        Look look = LOOKS.computeIfAbsent(mob, ignored -> new Look());
+        if (look.tick != mob.ticksExisted) {
+            float rate = 0F;
+            if (mob instanceof EntityPrehistoricFloraAgeableBase) {
+                rate = ((EntityPrehistoricFloraAgeableBase) mob).getModelTurnRate();
+            } else if (mob instanceof EntityPrehistoricFloraSlitheringWaterBase) {
+                rate = ((EntityPrehistoricFloraSlitheringWaterBase) mob).getMaxTurnDistancePerTick();
+            } else if (mob instanceof EntityPrehistoricFloraTrilobiteBottomBase) {
+                rate = ((EntityPrehistoricFloraTrilobiteBottomBase) mob).getMaxTurnDistancePerTick();
             }
-            previousYaw = MathHelper.wrapDegrees(yaw);
-            previousPitch = pitch;
-            float lookRate = Math.max(4.0F, rate * 2.0F);
-            yaw = step(previousYaw, target, lookRate);
-            pitch = step(pitch, mob.rotationPitch, lookRate);
+            look.update(mob, rate);
+        }
+        return look;
+    }
+
+    public static final class Look {
+        private int tick = Integer.MIN_VALUE;
+        private float yaw, previousYaw, pitch, previousPitch;
+
+        private void update(EntityLivingBase mob, float rate) {
+            float offset = MathHelper.wrapDegrees(mob.rotationYawHead - mob.renderYawOffset);
+            // A target directly behind the mob has no stable left/right side.
+            // Ease back towards centre as it passes behind the body.
+            float limit = Math.min(60F, 180F - Math.abs(offset));
+            float target = MathHelper.clamp(offset, -limit, limit);
+            float speed = rate > 0F ? MathHelper.clamp(rate, 2F, 12F) : 8F;
+            int elapsed = mob.ticksExisted - tick;
+            if (tick == Integer.MIN_VALUE || elapsed <= 0 || elapsed > 20) {
+                previousYaw = yaw = target;
+                previousPitch = pitch = mob.rotationPitch;
+            } else {
+                // Relative angles must pass through zero when changing sides.
+                previousYaw = approach(yaw, target, speed * (elapsed - 1));
+                previousPitch = approach(pitch, mob.rotationPitch, speed * (elapsed - 1));
+                yaw = approach(previousYaw, target, speed);
+                pitch = approach(previousPitch, mob.rotationPitch, speed);
+            }
+            tick = mob.ticksExisted;
+        }
+
+        private static float approach(float from, float to, float amount) {
+            return from + MathHelper.clamp(to - from, -amount, amount);
+        }
+
+        public float yaw(float partialTicks) {
+            return previousYaw + (yaw - previousYaw) * partialTicks;
+        }
+
+        public float pitch(float partialTicks) {
+            return previousPitch + (pitch - previousPitch) * partialTicks;
         }
     }
 }

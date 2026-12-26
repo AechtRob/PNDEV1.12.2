@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -41,10 +43,14 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	public Animation NOISE_ANIMATION;
 	public Animation YAWN_ANIMATION;
 	public Animation ALERT_ANIMATION;
 	private int standCooldown = 1000 + getRNG().nextInt(1001);
+
+	@Override
+	public int getNoiseLength() {
+		return 40;
+	}
 
 	public EntityPrehistoricFloraTitanophoneus(World world) {
 		super(world);
@@ -53,7 +59,6 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 		maxWidth = 0.95F;
 		maxHeight = 0.8F;
 		maxHealthAgeable = 28.0D;
-		NOISE_ANIMATION = Animation.create(40);
 		YAWN_ANIMATION = Animation.create(50);
 		ALERT_ANIMATION = Animation.create(210);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -65,7 +70,7 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -308,9 +313,9 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			int animRand = this.rand.nextInt(20);
 			 if(animRand > 10){
-				this.setAnimation(YAWN_ANIMATION);
+				IdleAnimation.start(this, YAWN_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else {
-				this.setAnimation(ALERT_ANIMATION);
+				IdleAnimation.start(this, ALERT_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			this.standCooldown = 2000;
 		}

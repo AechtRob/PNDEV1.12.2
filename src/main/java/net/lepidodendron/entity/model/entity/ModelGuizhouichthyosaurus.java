@@ -386,9 +386,14 @@ public class ModelGuizhouichthyosaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraGuizhouichthyosaurus ee = (EntityPrehistoricFloraGuizhouichthyosaurus) entitylivingbaseIn;
 
         if (isBeached(ee)) {
-
-        }
-        else {
+            // Stranded animals still move when their walking speed is zero.
+            float time = ee.ticksExisted + ee.getTickOffset() + partialTickTime;
+            float speed = 0.18F;
+            this.bob(main, speed * 1.8F, 0.6F, true, time, 1F);
+            AdvancedModelRenderer[] tailChain = {body3, tail, tail2, tail3, tail4};
+            this.chainWave(tailChain, speed * 1.5F, 0.0025F, -0.1, time, 0.4F);
+            this.chainSwing(tailChain, speed * 1.5F, 0.01F, -0.25, time, 0.2F);
+        } else {
 
             if (ee.getIsFast()) { //Running
                 animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);

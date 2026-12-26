@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ephedra",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,41 @@
           "0": "minecraft:air",
           "1": "lepidodendron:ephedra"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ephedra": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Ephedra",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:ephedra"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:ephedra": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_ephedra",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ephedra"
     }
   ]
 }

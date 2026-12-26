@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Gansufructus",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:gansufructus"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:gansufructus": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_gansufructus",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/gansufructus"
     }
   ]
 }

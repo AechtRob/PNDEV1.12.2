@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Nereocystis Kelp",
       "enable_visualize": false,
       "multiblock": {
@@ -44,6 +44,10 @@
       "advancement": "lepidodendron:pf_adv_book_kelp",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nereocystis_kelp"
     }
   ]
 }

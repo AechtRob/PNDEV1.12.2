@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Ordovician - Silurian - Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water$(br2)$(l)Growth:$() Placed at water surface of water 1 block deep; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Green Filamentous Algae",
       "enable_visualize": false,
       "multiblock": {
@@ -25,7 +25,7 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
+          "0": "minecraft:water[level=0]",
           "1": "lepidodendron:green_filamentous_algae"
         }
       }
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_algae_green",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/green_filamentous_algae"
     }
   ]
 }

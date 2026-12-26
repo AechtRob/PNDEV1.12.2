@@ -12,13 +12,13 @@
       "text": "$(l)Temporal Range:$() [Late Silurian (?) - ] Devonian - Early Carboniferous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity, but cannot be right next to water, and spreads to surrounding sand and dirt"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sawdonia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            " "
+            "2"
           ],
           [
             "1"
@@ -29,7 +29,8 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "lepidodendron:sawdonia"
+          "1": "lepidodendron:sawdonia_stem",
+          "2": "lepidodendron:sawdonia_spore"
         }
       }
     },
@@ -37,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_sawdonia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sawdonia"
     }
   ]
 }

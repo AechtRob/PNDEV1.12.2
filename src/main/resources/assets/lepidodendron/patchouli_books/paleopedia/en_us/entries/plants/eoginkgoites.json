@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Eoginkgoites",
       "enable_visualize": false,
       "multiblock": {
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_eoginkgoites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eoginkgoites"
     }
   ]
 }

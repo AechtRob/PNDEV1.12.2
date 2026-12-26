@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
@@ -122,11 +124,11 @@ public class EntityPrehistoricFloraGobiconodon extends EntityPrehistoricFloraMor
 			switch (next) {
 				case 0:
 				default:
-					this.setAnimation(STAND_ANIMATION);
+					IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 
 				case 1:
-					this.setAnimation(ALERT_ANIMATION);
+					IdleAnimation.start(this, ALERT_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 			}
 			this.standCooldown = 2000;

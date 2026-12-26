@@ -364,6 +364,7 @@ public class StaticSpawns {
     }
 
     public static String getHyperlink(String staticStr) {
+        if ("bivalve_inoceramus_gigantocapulus".equals(staticStr)) return "gigantocapulus";
         if (staticStr.equalsIgnoreCase("bivalve_cream")
                 || staticStr.equalsIgnoreCase("bivalve_dark")
                 || staticStr.equalsIgnoreCase("bivalve_green")

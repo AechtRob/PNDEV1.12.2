@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -200,7 +202,7 @@ public class EntityPrehistoricFloraHadranax extends EntityPrehistoricFloraTrilob
 		//this.renderYawOffset = this.rotationYaw;
 
 		if (this.getLookTick() == 1000 && this.currentAnimation == NO_ANIMATION) {
-			this.setAnimation(LOOK_ANIMATION);
+			IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.setLookTick(0));
 			this.setLookTick((int) Math.round(Math.random() * 1000D));
 		}
 

@@ -79,6 +79,35 @@ public class BlockHemp extends ElementsLepidodendronMod.ModElement {
 	}
 
 
+	// Sparse surface growth, including slopes above the usual Hemp height limit.
+	private void generateFoothillsHemp(World world, Random random, int chunkX, int chunkZ, Biome foothills) {
+		if (random.nextInt(4) != 0) {
+			return;
+		}
+		for (int attempt = 0; attempt < 4; attempt++) {
+			BlockPos pos = world.getHeight(new BlockPos(chunkX + 8 + random.nextInt(16), 0, chunkZ + 8 + random.nextInt(16)));
+			// The population area can straddle the Yixian rim.
+			if (world.getBiome(pos) != foothills || pos.getY() < world.getSeaLevel() + 2
+					|| !((BlockCustomFlower) block).canBlockStay(world, pos)) {
+				continue;
+			}
+			int top = Math.max(2, 1 + random.nextInt(random.nextInt(5) + 1));
+			if (pos.getY() + top >= world.getHeight() || !world.isAirBlock(pos)
+					|| !world.isAirBlock(pos.up()) || !world.isAirBlock(pos.up(2))) {
+				continue;
+			}
+			int stem = 2;
+			while (stem < top && world.isAirBlock(pos.up(stem + 1))) {
+				stem++;
+			}
+			for (int k = 0; k < stem; k++) {
+				world.setBlockState(pos.up(k), block.getDefaultState(), 2);
+			}
+			world.setBlockState(pos.up(stem), BlockHempTop.block.getDefaultState(), 2);
+			return;
+		}
+	}
+
 	@Override
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
 		boolean dimensionCriteria = false;
@@ -117,15 +146,12 @@ public class BlockHemp extends ElementsLepidodendronMod.ModElement {
 
 		boolean heightCheck = false;
 
-		if (biome instanceof BiomeCretaceousEarly)
-		{
-			BiomeCretaceousEarly biomeCretaceousEarly = (BiomeCretaceousEarly) biome;
-			if (biomeCretaceousEarly.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_asia_yixian_foothills")) {
-				heightCheck = true;
+
+		if (dimID == LepidodendronConfig.dimCretaceousEarly || biome instanceof BiomeCretaceousEarly) {
+			if (biomeCriteria && "lepidodendron:cretaceous_early_asia_yixian_foothills".equals(String.valueOf(biome.getRegistryName()))) {
+				generateFoothillsHemp(world, random, chunkX, chunkZ, biome);
 			}
-			else {
-				biomeCriteria = false;
-			}
+			return;
 		}
 
 		if (biome instanceof BiomeCretaceousLate)

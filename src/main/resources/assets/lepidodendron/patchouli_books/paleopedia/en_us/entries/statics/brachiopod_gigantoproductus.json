@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Strophomenata$(br)>Productida$(br)>Monticuliferidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "G. giganteus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:brachiopod_gigantoproductus",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. giganteus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_gigantoproductus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_gigantoproductus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. giganteus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_gigantoproductus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_gigantoproductus": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. giganteus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_gigantoproductus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_gigantoproductus": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "G. giganteus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_gigantoproductus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_gigantoproductus": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_gigantoproductus",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_gigantoproductus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiopod_gigantoproductus"
 		}
 	]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tongchuanophyllum",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,23 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:tongchuanophyllum_top[check_decay=false,decayable=false,var=3]",
-          "1": "lepidodendron:tongchuanophyllum[check_decay=false,decayable=false,var=3]"
+          "1": "lepidodendron:tongchuanophyllum[check_decay=false,decayable=false,var=3]",
+          "A": "lepidodendron:tongchuanophyllum_top[check_decay=false,decayable=false,var=3]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:tongchuanophyllum": 0,
+        "lepidodendron:tongchuanophyllum_top": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_tongchuanophyllum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tongchuanophyllum"
     }
   ]
 }

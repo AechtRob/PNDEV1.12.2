@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraTriodus extends EntityPrehistoricFloraAgeable
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 10, 5F, this);
 		}
 	}
 	@Override

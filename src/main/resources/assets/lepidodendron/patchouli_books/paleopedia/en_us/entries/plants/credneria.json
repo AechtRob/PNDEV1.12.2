@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Credneria",
       "enable_visualize": false,
       "multiblock": {
@@ -585,6 +585,10 @@
       "advancement": "lepidodendron:pf_adv_book_credneria",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/credneria"
     }
   ]
 }

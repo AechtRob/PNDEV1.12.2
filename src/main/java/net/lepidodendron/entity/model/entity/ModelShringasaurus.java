@@ -563,13 +563,11 @@ public class ModelShringasaurus extends ModelBasePalaeopedia {
         animator.setStaticKeyframe(30);
         animator.resetKeyframe(10);
 
-        animator.setAnimation(e.DRINK_ANIMATION); //120
-        animator.startKeyframe(10);
-        //animator.rotate(this.Neck, (float) Math.toRadians(-15), (float) Math.toRadians(0), (float) Math.toRadians(0));
-        //animator.rotate(this.Head, (float) Math.toRadians(-5), (float) Math.toRadians(0), (float) Math.toRadians(0));
-        //animator.rotate(this.Jaw, (float) Math.toRadians(20), (float) Math.toRadians(0), (float) Math.toRadians(0));
+        animator.setAnimation(e.DRINK_ANIMATION);
+        animator.startKeyframe(20);
+        animator.rotate(this.Neck, 1.08F, 0, 0);
         animator.endKeyframe();
-        animator.setStaticKeyframe(10);
-        animator.resetKeyframe(10);
+        animator.setStaticKeyframe(80);
+        animator.resetKeyframe(20);
     }
 }

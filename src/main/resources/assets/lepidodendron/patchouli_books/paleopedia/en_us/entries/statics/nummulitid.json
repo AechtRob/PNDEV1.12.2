@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Late Cretaceous - Present$(br2)$(l)Habitat:$() Marine$(br2)>Eukaryota$(br)>Sar$(br)>Rhizaria$(br)>Retaria$(br)>Foraminifera$(br)>Globothalamea$(br)>$(o)Nummulitidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "Nummulitid Foraminifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:nummulitid",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Nummulitid Foraminifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:nummulitid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:nummulitid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Nummulitid Foraminifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:nummulitid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:nummulitid": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_nummulitid",
@@ -40,6 +69,10 @@
 			"advancement": "lepidodendron:pf_adv_book_nummulitid",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/nummulitid"
 		}
 	]
 }

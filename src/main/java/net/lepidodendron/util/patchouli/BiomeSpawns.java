@@ -56,29 +56,61 @@ public class BiomeSpawns {
             }
             return "";
         }
-        String[] mobList = EntityLists.mobString(biome);
+        List<DimensionSpawns.PPEntry> spawnListInterim = entries(biomeID, biome, new java.util.HashMap<>());
+        if (!spawnListInterim.isEmpty()) {
+            if (type == 2) {
+                //icons:
+                if (from < spawnListInterim.size()) {
+                    return spawnListInterim.get(from).getIconPath();
+                }
+                else {
+                    return "";
+                }
+            }
+
+            if (to + 1 > spawnListInterim.size()) {
+                to = spawnListInterim.size() - 1;
+            }
+            if (from + 1 <= spawnListInterim.size()) {
+                for (int i = from; i <= to; i++) {
+                    spawnListFinal = spawnListFinal + spawnListInterim.get(i).getEntry() + "$(br)";
+                }
+            }
+            if (spawnListFinal.length() >= 1) {
+                return spawnListFinal;
+            }
+            if (from == 0) {
+                return spawnsEmpty;
+            }
+        }
+
+        if (from == 0) {
+            return spawnsEmpty;
+        }
+        return "";
+    }
+
+    // Resolve variants once per book build, including the existing grouped biome rules.
+    static List<DimensionSpawns.PPEntry> entries(String biomeID, Biome biome, java.util.Map<String, String[]> names) {
+        String[] mobList = biome == null ? new String[0] : EntityLists.mobString(biome);
         if (biomeID.equalsIgnoreCase("lepidodendron:carboniferous_volcanic_tarns_crater_water")) {
-            //Need to combine two biomes together for this one!
-            ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
-            biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:carboniferous_volcanic_tarns_crater"));
-            String[] mobList1 = EntityLists.mobString(biome);
-            ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
-            spawnListJoiner.addAll(spawnListJoiner1);
-            mobList = spawnListJoiner.toArray(mobList);
-            biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:carboniferous_volcanic_tarns"));
-            mobList1 = EntityLists.mobString(biome);
-            spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
-            spawnListJoiner.addAll(spawnListJoiner1);
-            mobList = spawnListJoiner.toArray(mobList);
+            // Combine the four Tarns variants without repeating shared spawn rules.
+            java.util.Set<String> combined = new java.util.LinkedHashSet<>(Arrays.asList(mobList));
+            for (String variant : new String[]{"carboniferous_volcanic_tarns_crater",
+                    "carboniferous_volcanic_tarns", "carboniferous_volcanic_tarns_ash"}) {
+                Biome related = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron", variant));
+                if (related != null) combined.addAll(Arrays.asList(EntityLists.mobString(related)));
+            }
+            mobList = combined.toArray(new String[0]);
         }
         if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_island_large_field")) {
             //Need to combine several biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_scrub"));
-            String[] mobList1 = EntityLists.mobString(biome);
+            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_wet"));
-            String[] mobList2 = EntityLists.mobString(biome);
+            String[] mobList2 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner2 = new ObjectArrayList<String>(Arrays.asList(mobList2));
             spawnListJoiner.addAll(spawnListJoiner1);
             spawnListJoiner.addAll(spawnListJoiner2);
@@ -88,7 +120,7 @@ public class BiomeSpawns {
             //Need to combine two biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_creek_desert"));
-            String[] mobList1 = EntityLists.mobString(biome);
+            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
             spawnListJoiner.addAll(spawnListJoiner1);
             mobList = spawnListJoiner.toArray(mobList);
@@ -97,7 +129,7 @@ public class BiomeSpawns {
             //Need to combine two biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_outcrops_edge"));
-            String[] mobList1 = EntityLists.mobString(biome);
+            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
             spawnListJoiner.addAll(spawnListJoiner1);
             mobList = spawnListJoiner.toArray(mobList);
@@ -106,7 +138,7 @@ public class BiomeSpawns {
             //Need to combine two biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_beach_forested_island"));
-            String[] mobList1 = EntityLists.mobString(biome);
+            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
             spawnListJoiner.addAll(spawnListJoiner1);
             mobList = spawnListJoiner.toArray(mobList);
@@ -115,7 +147,7 @@ public class BiomeSpawns {
             //Need to combine two biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:triassic_china_trees"));
-            String[] mobList1 = EntityLists.mobString(biome);
+            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
             ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
             spawnListJoiner.addAll(spawnListJoiner1);
             mobList = spawnListJoiner.toArray(mobList);
@@ -172,12 +204,18 @@ public class BiomeSpawns {
                 String strNBT = "";
                 if (entry.indexOf("{") >= 0) {
                     entryName = entry.substring(0, entry.indexOf("{"));
-                    strNBT = entry.substring(entry.indexOf("{"), entry.indexOf("}:") + 1);
+                    int endTag = entry.lastIndexOf('}');
+                    if (endTag >= entry.indexOf("{")) strNBT = entry.substring(entry.indexOf("{"), endTag + 1);
                 }
                 if (entryName.indexOf(":", entryName.indexOf(":") + 1) >= 0) {
                     entryName = entryName.substring(0, entryName.indexOf(":", entryName.indexOf(":") + 1));
                 }
-                String mobName[] = getMobName(entryName, strNBT);
+                String key = entryName + strNBT;
+                String[] mobName = names.get(key);
+                if (mobName == null) {
+                    mobName = getMobName(entryName, strNBT);
+                    names.put(key, mobName == null ? new String[0] : mobName);
+                }
                 if (mobName != null) {
                     for (String name : mobName) {
                         String nameSimple = name;
@@ -212,37 +250,8 @@ public class BiomeSpawns {
                     return s1.getSortKey().compareToIgnoreCase(s2.getSortKey());
                 }
             });
-
-            if (type == 2) {
-                //icons:
-                if (from < spawnListInterim.size()) {
-                    return spawnListInterim.get(from).getIconPath();
-                }
-                else {
-                    return "";
-                }
-            }
-
-            if (to + 1 > spawnListInterim.size()) {
-                to = spawnListInterim.size() - 1;
-            }
-            if (from + 1 <= spawnListInterim.size()) {
-                for (int i = from; i <= to; i++) {
-                    spawnListFinal = spawnListFinal + spawnListInterim.get(i).getEntry() + "$(br)";
-                }
-            }
-            if (spawnListFinal.length() >= 1) {
-                return spawnListFinal;
-            }
-            if (from == 0) {
-                return spawnsEmpty;
-            }
         }
-
-        if (from == 0) {
-            return spawnsEmpty;
-        }
-        return "";
+        return spawnListInterim;
     }
 
     public static boolean alreadyInList(ObjectArrayList<DimensionSpawns.PPEntry> list, DimensionSpawns.PPEntry entry) {

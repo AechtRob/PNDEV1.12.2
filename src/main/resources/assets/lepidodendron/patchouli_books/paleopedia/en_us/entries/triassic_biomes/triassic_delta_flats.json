@@ -1,106 +1,17 @@
 {
-	"name": "Delta",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Delta$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_delta_flats",
-			"imageid0": "lepidodendron:triassic_delta_flats",
-			"imageid1": "lepidodendron:triassic_delta_flats",
-			"imageid2": "lepidodendron:triassic_delta_flats",
-			"imageid3": "lepidodendron:triassic_delta_flats",
-			"imageid4": "lepidodendron:triassic_delta_flats",
-			"imageid5": "lepidodendron:triassic_delta_flats",
-			"imageid6": "lepidodendron:triassic_delta_flats",
-			"imageid7": "lepidodendron:triassic_delta_flats",
-			"imageid8": "lepidodendron:triassic_delta_flats",
-			"imageid9": "lepidodendron:triassic_delta_flats",
-			"imageid10": "lepidodendron:triassic_delta_flats",
-			"imageid11": "lepidodendron:triassic_delta_flats",
-			"imageid12": "lepidodendron:triassic_delta_flats",
-			"imageid13": "lepidodendron:triassic_delta_flats"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_delta_flats",
-			"imageid0": "lepidodendron:triassic_delta_flats",
-			"imageid1": "lepidodendron:triassic_delta_flats",
-			"imageid2": "lepidodendron:triassic_delta_flats",
-			"imageid3": "lepidodendron:triassic_delta_flats",
-			"imageid4": "lepidodendron:triassic_delta_flats",
-			"imageid5": "lepidodendron:triassic_delta_flats",
-			"imageid6": "lepidodendron:triassic_delta_flats",
-			"imageid7": "lepidodendron:triassic_delta_flats",
-			"imageid8": "lepidodendron:triassic_delta_flats",
-			"imageid9": "lepidodendron:triassic_delta_flats",
-			"imageid10": "lepidodendron:triassic_delta_flats",
-			"imageid11": "lepidodendron:triassic_delta_flats",
-			"imageid12": "lepidodendron:triassic_delta_flats",
-			"imageid13": "lepidodendron:triassic_delta_flats",
-			"imageid14": "lepidodendron:triassic_delta_flats"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_delta_flats",
-			"imageid0": "lepidodendron:triassic_delta_flats",
-			"imageid1": "lepidodendron:triassic_delta_flats",
-			"imageid2": "lepidodendron:triassic_delta_flats",
-			"imageid3": "lepidodendron:triassic_delta_flats",
-			"imageid4": "lepidodendron:triassic_delta_flats",
-			"imageid5": "lepidodendron:triassic_delta_flats",
-			"imageid6": "lepidodendron:triassic_delta_flats",
-			"imageid7": "lepidodendron:triassic_delta_flats",
-			"imageid8": "lepidodendron:triassic_delta_flats",
-			"imageid9": "lepidodendron:triassic_delta_flats",
-			"imageid10": "lepidodendron:triassic_delta_flats",
-			"imageid11": "lepidodendron:triassic_delta_flats",
-			"imageid12": "lepidodendron:triassic_delta_flats",
-			"imageid13": "lepidodendron:triassic_delta_flats",
-			"imageid14": "lepidodendron:triassic_delta_flats"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_delta_flats",
-			"imageid0": "lepidodendron:triassic_delta_flats",
-			"imageid1": "lepidodendron:triassic_delta_flats",
-			"imageid2": "lepidodendron:triassic_delta_flats",
-			"imageid3": "lepidodendron:triassic_delta_flats",
-			"imageid4": "lepidodendron:triassic_delta_flats",
-			"imageid5": "lepidodendron:triassic_delta_flats",
-			"imageid6": "lepidodendron:triassic_delta_flats",
-			"imageid7": "lepidodendron:triassic_delta_flats",
-			"imageid8": "lepidodendron:triassic_delta_flats",
-			"imageid9": "lepidodendron:triassic_delta_flats",
-			"imageid10": "lepidodendron:triassic_delta_flats",
-			"imageid11": "lepidodendron:triassic_delta_flats",
-			"imageid12": "lepidodendron:triassic_delta_flats",
-			"imageid13": "lepidodendron:triassic_delta_flats",
-			"imageid14": "lepidodendron:triassic_delta_flats"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_delta_flats",
-			"imageid0": "lepidodendron:triassic_delta_flats",
-			"imageid1": "lepidodendron:triassic_delta_flats",
-			"imageid2": "lepidodendron:triassic_delta_flats",
-			"imageid3": "lepidodendron:triassic_delta_flats",
-			"imageid4": "lepidodendron:triassic_delta_flats",
-			"imageid5": "lepidodendron:triassic_delta_flats",
-			"imageid6": "lepidodendron:triassic_delta_flats",
-			"imageid7": "lepidodendron:triassic_delta_flats",
-			"imageid8": "lepidodendron:triassic_delta_flats",
-			"imageid9": "lepidodendron:triassic_delta_flats",
-			"imageid10": "lepidodendron:triassic_delta_flats",
-			"imageid11": "lepidodendron:triassic_delta_flats",
-			"imageid12": "lepidodendron:triassic_delta_flats",
-			"imageid13": "lepidodendron:triassic_delta_flats",
-			"imageid14": "lepidodendron:triassic_delta_flats"
-		}
-	]
+  "name": "Delta",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Delta$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_delta_flats",
+      "registry": "lepidodendron:triassic_delta_flats"
+    }
+  ]
 }

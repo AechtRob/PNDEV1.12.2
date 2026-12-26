@@ -1,106 +1,17 @@
 {
-	"name": "Desert",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_jurassic.png",
-	"category": "lepidodendron:jurassic/jurassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Jurassic Desert$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order. Many spawn only within the gulleys found in the desert."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:jurassic_desert",
-			"imageid0": "lepidodendron:jurassic_desert",
-			"imageid1": "lepidodendron:jurassic_desert",
-			"imageid2": "lepidodendron:jurassic_desert",
-			"imageid3": "lepidodendron:jurassic_desert",
-			"imageid4": "lepidodendron:jurassic_desert",
-			"imageid5": "lepidodendron:jurassic_desert",
-			"imageid6": "lepidodendron:jurassic_desert",
-			"imageid7": "lepidodendron:jurassic_desert",
-			"imageid8": "lepidodendron:jurassic_desert",
-			"imageid9": "lepidodendron:jurassic_desert",
-			"imageid10": "lepidodendron:jurassic_desert",
-			"imageid11": "lepidodendron:jurassic_desert",
-			"imageid12": "lepidodendron:jurassic_desert",
-			"imageid13": "lepidodendron:jurassic_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:jurassic_desert",
-			"imageid0": "lepidodendron:jurassic_desert",
-			"imageid1": "lepidodendron:jurassic_desert",
-			"imageid2": "lepidodendron:jurassic_desert",
-			"imageid3": "lepidodendron:jurassic_desert",
-			"imageid4": "lepidodendron:jurassic_desert",
-			"imageid5": "lepidodendron:jurassic_desert",
-			"imageid6": "lepidodendron:jurassic_desert",
-			"imageid7": "lepidodendron:jurassic_desert",
-			"imageid8": "lepidodendron:jurassic_desert",
-			"imageid9": "lepidodendron:jurassic_desert",
-			"imageid10": "lepidodendron:jurassic_desert",
-			"imageid11": "lepidodendron:jurassic_desert",
-			"imageid12": "lepidodendron:jurassic_desert",
-			"imageid13": "lepidodendron:jurassic_desert",
-			"imageid14": "lepidodendron:jurassic_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:jurassic_desert",
-			"imageid0": "lepidodendron:jurassic_desert",
-			"imageid1": "lepidodendron:jurassic_desert",
-			"imageid2": "lepidodendron:jurassic_desert",
-			"imageid3": "lepidodendron:jurassic_desert",
-			"imageid4": "lepidodendron:jurassic_desert",
-			"imageid5": "lepidodendron:jurassic_desert",
-			"imageid6": "lepidodendron:jurassic_desert",
-			"imageid7": "lepidodendron:jurassic_desert",
-			"imageid8": "lepidodendron:jurassic_desert",
-			"imageid9": "lepidodendron:jurassic_desert",
-			"imageid10": "lepidodendron:jurassic_desert",
-			"imageid11": "lepidodendron:jurassic_desert",
-			"imageid12": "lepidodendron:jurassic_desert",
-			"imageid13": "lepidodendron:jurassic_desert",
-			"imageid14": "lepidodendron:jurassic_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:jurassic_desert",
-			"imageid0": "lepidodendron:jurassic_desert",
-			"imageid1": "lepidodendron:jurassic_desert",
-			"imageid2": "lepidodendron:jurassic_desert",
-			"imageid3": "lepidodendron:jurassic_desert",
-			"imageid4": "lepidodendron:jurassic_desert",
-			"imageid5": "lepidodendron:jurassic_desert",
-			"imageid6": "lepidodendron:jurassic_desert",
-			"imageid7": "lepidodendron:jurassic_desert",
-			"imageid8": "lepidodendron:jurassic_desert",
-			"imageid9": "lepidodendron:jurassic_desert",
-			"imageid10": "lepidodendron:jurassic_desert",
-			"imageid11": "lepidodendron:jurassic_desert",
-			"imageid12": "lepidodendron:jurassic_desert",
-			"imageid13": "lepidodendron:jurassic_desert",
-			"imageid14": "lepidodendron:jurassic_desert"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:jurassic_desert",
-			"imageid0": "lepidodendron:jurassic_desert",
-			"imageid1": "lepidodendron:jurassic_desert",
-			"imageid2": "lepidodendron:jurassic_desert",
-			"imageid3": "lepidodendron:jurassic_desert",
-			"imageid4": "lepidodendron:jurassic_desert",
-			"imageid5": "lepidodendron:jurassic_desert",
-			"imageid6": "lepidodendron:jurassic_desert",
-			"imageid7": "lepidodendron:jurassic_desert",
-			"imageid8": "lepidodendron:jurassic_desert",
-			"imageid9": "lepidodendron:jurassic_desert",
-			"imageid10": "lepidodendron:jurassic_desert",
-			"imageid11": "lepidodendron:jurassic_desert",
-			"imageid12": "lepidodendron:jurassic_desert",
-			"imageid13": "lepidodendron:jurassic_desert",
-			"imageid14": "lepidodendron:jurassic_desert"
-		}
-	]
+  "name": "Desert",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Desert$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section. Many creatures spawn only within the gulleys found in the desert."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_desert",
+      "registry": "lepidodendron:jurassic_desert"
+    }
+  ]
 }

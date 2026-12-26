@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -78,7 +80,7 @@ public class EntityPrehistoricFloraPambdelurion extends EntityPrehistoricFloraAg
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 8, 2.5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 8, 2.5F, this);
 		}
 	}
 
@@ -389,7 +391,7 @@ public class EntityPrehistoricFloraPambdelurion extends EntityPrehistoricFloraAg
 		}
 		else {
 			if (this.getLookTick() == 1000 && this.getAnimation() == NO_ANIMATION) {
-				this.setAnimation(LOOK_ANIMATION);
+				IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.setLookTick(0));
 				this.setLookTick((int) Math.round(Math.random() * 1000D));
 			}
 

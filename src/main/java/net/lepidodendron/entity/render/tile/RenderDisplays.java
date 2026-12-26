@@ -1170,7 +1170,6 @@ public class RenderDisplays {
     public static final ModelLajasvenator modelLajasvenator = new ModelLajasvenator();
     public static final ModelXinjiangtitan modelXinjiangtitan = new ModelXinjiangtitan();
     public static final ModelAfrovenator modelAfrovenator = new ModelAfrovenator();
-    public static final ModelEosinopteryx modelEosinopteryx = new ModelEosinopteryx();
     public static final ModelShachemys modelShachemys = new ModelShachemys();
     public static final ModelAustralovenator modelAustralovenator = new ModelAustralovenator();
     public static final ModelNedcolbertia modelNedcolbertia = new ModelNedcolbertia();

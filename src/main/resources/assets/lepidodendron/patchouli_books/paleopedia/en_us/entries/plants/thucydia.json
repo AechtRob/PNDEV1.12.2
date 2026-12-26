@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Thucydia",
       "enable_visualize": false,
       "multiblock": {
@@ -32,16 +32,25 @@
         ],
         "mapping": {
           "0": "minecraft:air",
+          "1": "lepidodendron:thucydia[check_decay=false,decayable=false,var=true]",
           "A": "lepidodendron:thucydia2[check_decay=false,decayable=false,var=true]",
-          "B": "lepidodendron:thucydia3[check_decay=false,decayable=false,var=true]",
-          "1": "lepidodendron:thucydia[check_decay=false,decayable=false,var=true]"
+          "B": "lepidodendron:thucydia3[check_decay=false,decayable=false,var=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:thucydia": 0,
+        "lepidodendron:thucydia2": 0,
+        "lepidodendron:thucydia3": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_thucydia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/thucydia"
     }
   ]
 }

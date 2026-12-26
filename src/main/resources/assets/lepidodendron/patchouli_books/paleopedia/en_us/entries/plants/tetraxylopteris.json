@@ -12,13 +12,13 @@
       "text": "$(l)Temporal Range:$() Middle Devonian - Late Devonian$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tetraxylopteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            " "
+            "S"
           ],
           [
             "A"
@@ -32,8 +32,9 @@
         ],
         "mapping": {
           "0": "minecraft:air",
+          "1": "lepidodendron:tetraxylopteris[check_decay=false,decayable=false]",
           "A": "lepidodendron:tetraxylopteris_top[check_decay=false,decayable=false]",
-          "1": "lepidodendron:tetraxylopteris[check_decay=false,decayable=false]"
+          "S": "lepidodendron:tetraxylopteris_spore"
         }
       }
     },
@@ -41,6 +42,10 @@
       "advancement": "lepidodendron:pf_adv_book_tetraxylopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tetraxylopteris"
     }
   ]
 }

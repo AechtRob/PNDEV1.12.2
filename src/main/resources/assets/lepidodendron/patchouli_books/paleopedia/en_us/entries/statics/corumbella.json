@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Corumbellidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "C. werneri",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:corumbella",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 8
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_corumbella",
@@ -35,6 +86,10 @@
 			"advancement": "lepidodendron:pf_adv_book_corumbella",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/corumbella"
 		}
 	]
 }

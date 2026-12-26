@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Archean - Devonian$(br2)$(l)Habitat:$() Terrestrial$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Bacterial Crust",
       "enable_visualize": false,
       "multiblock": {
@@ -39,6 +39,10 @@
       "advancement": "lepidodendron:pf_adv_book_bacterial_crust",
       "type": "text",
       "text": "As more complex life began to colonise land, these crusts were degraded. Bacterial crusts still exist today, although they are very rare, and only occur in undisturbed landscapes."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/bacterial_crust"
     }
   ]
 }

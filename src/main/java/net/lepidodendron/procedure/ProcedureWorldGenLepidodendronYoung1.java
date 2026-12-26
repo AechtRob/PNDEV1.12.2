@@ -21,33 +21,37 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 	}
 
 	public static void executeProcedure ( Object2ObjectOpenHashMap <String, Object> dependencies ) {
+		generate(dependencies, BlockWoodenLog.block, BlockTreeLeaves.block);
+	}
+
+	static boolean generate(Object2ObjectOpenHashMap<String, Object> dependencies, Block log, Block leaves) {
 		if (dependencies.get("x") == null) {
 			System.err.println("Failed to load dependency x for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("y") == null) {
 			System.err.println("Failed to load dependency y for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("z") == null) {
 			System.err.println("Failed to load dependency z for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("world") == null) {
 			System.err.println("Failed to load dependency world for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("vines") == null) {
 			System.err.println("Failed to load dependency vines for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("vines2") == null) {
 			System.err.println("Failed to load dependency vines2 for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		if (dependencies.get("SaplingSpawn") == null) {
 			System.err.println("Failed to load dependency SaplingSpawn for procedure WorldGenLepidodendronYoung1!");
-			return;
+			return false;
 		}
 		int x = (int) dependencies.get("x");
 		int y = (int) dependencies.get("y");
@@ -79,7 +83,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 						&& ((world.getBlockState(new BlockPos((int) x, (int) y + 3, (int) z))).getMaterial() == Material.WATER)
 						&& (world.canSeeSky(new BlockPos((int) x, (int) y + 4, (int) z))))) {
 			world.setBlockToAir(new BlockPos((int) x, (int) y, (int) z));
-			Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+			Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) z), log.getDefaultState(), 3);
 			
 			Block block = world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) z)), world,
@@ -90,7 +94,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 1))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 1))), world,
@@ -101,7 +105,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 1)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 1)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 1)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z + 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z + 1)), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2))), world,
@@ -112,7 +116,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z + 2)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z + 2)), log.getDefaultState(), 3);
 				try {
 					IBlockState _bs = world.getBlockState(new BlockPos((int) x, (int) y, (int) (z + 2)));
 					for (IProperty<?> prop : _bs.getProperties().keySet()) {
@@ -134,7 +138,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 1)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 1)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 1)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z - 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z - 1)), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2))), world,
@@ -145,7 +149,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z - 2)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) y, (int) (z - 2)), log.getDefaultState(), 3);
 				try {
 					IBlockState _bs = world.getBlockState(new BlockPos((int) x, (int) y, (int) (z - 2)));
 					for (IProperty<?> prop : _bs.getProperties().keySet()) {
@@ -167,7 +171,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) y, (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) y, (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) y, (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) y, (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) y, (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z)), world,
@@ -178,7 +182,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 2), (int) y, (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 2), (int) y, (int) z), log.getDefaultState(), 3);
 				try {
 					IBlockState _bs = world.getBlockState(new BlockPos((int) (x + 2), (int) y, (int) z));
 					for (IProperty<?> prop : _bs.getProperties().keySet()) {
@@ -200,7 +204,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) y, (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) y, (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) y, (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) y, (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) y, (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z)), world,
@@ -211,7 +215,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 2), (int) y, (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 2), (int) y, (int) z), log.getDefaultState(), 3);
 				try {
 					IBlockState _bs = world.getBlockState(new BlockPos((int) (x - 2), (int) y, (int) z));
 					for (IProperty<?> prop : _bs.getProperties().keySet()) {
@@ -233,7 +237,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) (y + 1), (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) (y + 1), (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x + 1), (int) (y + 1), (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) (y + 1), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) (y + 1), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) (x - 1), (int) (y + 1), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) (x - 1), (int) (y + 1), (int) z)), world,
@@ -244,7 +248,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) (y + 1), (int) z))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) (y + 1), (int) z))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) (x - 1), (int) (y + 1), (int) z))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) (y + 1), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) (y + 1), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z + 1))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z + 1))), world,
@@ -255,7 +259,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z + 1)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z + 1)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z + 1)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) (z + 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) (z + 1)), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z - 1))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z - 1))), world,
@@ -266,7 +270,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z - 1)))).getMaterial() == Material.WATER)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z - 1)))).getMaterial() == Material.PLANTS)
 					|| ((world.getBlockState(new BlockPos((int) x, (int) (y + 1), (int) (z - 1)))).getMaterial() == Material.LEAVES)) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) (z - 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) (y + 1), (int) (z - 1)), log.getDefaultState(), 3);
 			}
 			
 			//height = (double) (18) + Math.round((Math.random() * 10) / 2) + Math.round((Math.random() * 10) / 2)
@@ -277,10 +281,10 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 				block = world.getBlockState(new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z)).getBlock();
 				if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z)), world,
 						new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z))) {
-					Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+					Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z), log.getDefaultState(), 3);
 				}
 				else if (world.getBlockState(new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z)).getMaterial() == Material.WATER) {
-					Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+					Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((y + 1) + (counter)), (int) z), log.getDefaultState(), 3);
 				}
 				counter = (double) ((counter) + 1);
 			}
@@ -304,54 +308,54 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos((int) (x + 1), (int) ((height) + (y + 1)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) (x + 1), (int) ((height) + (y + 1)), (int) z)), world,
 					new BlockPos((int) (x + 1), (int) ((height) + (y + 1)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) ((height) + (y + 1)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x + 1), (int) ((height) + (y + 1)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) (x - 1), (int) ((height) + (y + 1)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) (x - 1), (int) ((height) + (y + 1)), (int) z)), world,
 					new BlockPos((int) (x - 1), (int) ((height) + (y + 1)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) ((height) + (y + 1)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) (x - 1), (int) ((height) + (y + 1)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z + 1))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z + 1))), world,
 					new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z + 1)))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z + 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z + 1)), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z - 1))).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z - 1))), world,
 					new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z - 1)))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z - 1)), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) (z - 1)), log.getDefaultState(), 3);
 			}
 			
 			//Add a core to support leaves:
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 1)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 1)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 1)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 2)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 2)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 2)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 2)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 2)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 3)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 3)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 3)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 3)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 3)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 4)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 4)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 4)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 4)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 4)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 5)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 5)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 5)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 5)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 5)), (int) z), log.getDefaultState(), 3);
 			}
 			block = world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 6)), (int) z)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos((int) x, (int) ((height) + (y + 6)), (int) z)), world,
 					new BlockPos((int) x, (int) ((height) + (y + 6)), (int) z))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 6)), (int) z), BlockWoodenLog.block.getDefaultState(), 3);
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos((int) x, (int) ((height) + (y + 6)), (int) z), log.getDefaultState(), 3);
 			}
 
 			//Leaf shoot:
@@ -361,7 +365,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -370,7 +374,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -379,7 +383,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -388,7 +392,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -397,7 +401,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -406,7 +410,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -415,7 +419,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -424,7 +428,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -433,7 +437,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -442,7 +446,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -451,7 +455,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -460,7 +464,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -469,7 +473,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -478,7 +482,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -487,7 +491,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -496,7 +500,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -505,7 +509,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -514,7 +518,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -523,7 +527,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -532,7 +536,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -541,7 +545,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -550,7 +554,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -559,7 +563,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -568,7 +572,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -577,7 +581,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -586,7 +590,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -595,7 +599,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -604,7 +608,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -614,7 +618,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -623,7 +627,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -632,7 +636,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -641,7 +645,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -650,7 +654,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -659,7 +663,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -668,7 +672,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -677,7 +681,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -686,7 +690,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -695,7 +699,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -704,7 +708,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -714,7 +718,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -723,7 +727,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -732,7 +736,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -741,7 +745,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -750,7 +754,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -759,7 +763,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -768,7 +772,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -777,7 +781,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -786,7 +790,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -795,7 +799,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -804,7 +808,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -814,7 +818,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -823,7 +827,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -832,7 +836,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -841,7 +845,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}yy = yy + 1;
 			xx = x + 1;
@@ -849,7 +853,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -858,7 +862,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -867,7 +871,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -876,7 +880,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -886,7 +890,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 
@@ -896,7 +900,7 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
 			
@@ -906,10 +910,11 @@ public class ProcedureWorldGenLepidodendronYoung1 extends ElementsLepidodendronM
 			block = world.getBlockState(new BlockPos(xx, yy, zz)).getBlock();
 			if (block.canBeReplacedByLeaves(world.getBlockState(new BlockPos(xx, yy, zz)), world,
 					new BlockPos(xx, yy, zz))) {
-				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), BlockTreeLeaves.block.getDefaultState(),
+				Functions.setBlockStateAndCheckForDoublePlant(world,new BlockPos(xx, yy, zz), leaves.getDefaultState(),
 						3);
 			}
-
+			return true;
 		}
+		return false;
 	}
 }

@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Deep Marine$(br2)>Petalonamae$(br)>Rangeomorpha"
 		},
 		{
-			"type": "multiblock",
-			"name": "F. misrai",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:fractofusus",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "F. misrai",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fractofusus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fractofusus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "F. misrai",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:fractofusus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:fractofusus": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_fractofusus",
@@ -40,6 +69,10 @@
 			"advancement": "lepidodendron:pf_adv_book_fractofusus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/fractofusus"
 		}
 	]
 }

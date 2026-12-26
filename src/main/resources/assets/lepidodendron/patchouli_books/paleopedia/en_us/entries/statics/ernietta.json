@@ -12,19 +12,356 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Petalonamae$(br)>Erniettomorpha"
 		},
 		{
-			"type": "multiblock",
-			"name": "E. plateauensis",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:ernietta",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 5
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 6
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 7
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 8
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 9
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 10
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 11
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 12
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 13
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 14
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. plateauensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:ernietta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:ernietta": 15
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_ernietta",
@@ -40,6 +377,10 @@
 			"advancement": "lepidodendron:pf_adv_book_ernietta",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/ernietta"
 		}
 	]
 }

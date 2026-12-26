@@ -12,12 +12,14 @@
       "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Discalis",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [" "],
+          [
+            " "
+          ],
           [
             "1"
           ],
@@ -29,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:discalis"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:discalis": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_discalis",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/discalis"
     }
   ]
 }

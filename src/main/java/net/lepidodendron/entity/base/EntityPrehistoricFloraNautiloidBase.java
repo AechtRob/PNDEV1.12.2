@@ -66,6 +66,11 @@ public abstract class EntityPrehistoricFloraNautiloidBase extends EntityPrehisto
 
     //public AnimationAI currentAnim;
 
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedNautiloid() <= 0;
+    }
+
     protected abstract float getAISpeedNautiloid();
 
     protected void initEntityAI() {

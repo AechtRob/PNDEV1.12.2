@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic - Jurassic (?)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dicroidium odontopteroides",
       "enable_visualize": false,
       "multiblock": {
@@ -252,6 +252,10 @@
       "advancement": "lepidodendron:pf_adv_book_dicroidium_o",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dicroidium_o"
     }
   ]
 }

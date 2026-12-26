@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Triassic - [Jurassic]$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Scleractinia$(br)>Distichophylliina$(br)>Reimaniphylliidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "Retiophyllia sp.",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:retiophyllia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Retiophyllia sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:retiophyllia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:retiophyllia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Retiophyllia sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:retiophyllia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:retiophyllia": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Retiophyllia sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:retiophyllia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:retiophyllia": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Retiophyllia sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:retiophyllia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:retiophyllia": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_retiophyllia",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_retiophyllia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/retiophyllia"
 		}
 	]
 }

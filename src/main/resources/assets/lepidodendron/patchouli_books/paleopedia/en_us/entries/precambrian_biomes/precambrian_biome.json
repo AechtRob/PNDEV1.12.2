@@ -1,106 +1,17 @@
 {
-	"name": "Volcanic Wastes",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_hadean_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Hadean Volcanic Wastes$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:precambrian_biome",
-			"imageid0": "lepidodendron:precambrian_biome",
-			"imageid1": "lepidodendron:precambrian_biome",
-			"imageid2": "lepidodendron:precambrian_biome",
-			"imageid3": "lepidodendron:precambrian_biome",
-			"imageid4": "lepidodendron:precambrian_biome",
-			"imageid5": "lepidodendron:precambrian_biome",
-			"imageid6": "lepidodendron:precambrian_biome",
-			"imageid7": "lepidodendron:precambrian_biome",
-			"imageid8": "lepidodendron:precambrian_biome",
-			"imageid9": "lepidodendron:precambrian_biome",
-			"imageid10": "lepidodendron:precambrian_biome",
-			"imageid11": "lepidodendron:precambrian_biome",
-			"imageid12": "lepidodendron:precambrian_biome",
-			"imageid13": "lepidodendron:precambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:precambrian_biome",
-			"imageid0": "lepidodendron:precambrian_biome",
-			"imageid1": "lepidodendron:precambrian_biome",
-			"imageid2": "lepidodendron:precambrian_biome",
-			"imageid3": "lepidodendron:precambrian_biome",
-			"imageid4": "lepidodendron:precambrian_biome",
-			"imageid5": "lepidodendron:precambrian_biome",
-			"imageid6": "lepidodendron:precambrian_biome",
-			"imageid7": "lepidodendron:precambrian_biome",
-			"imageid8": "lepidodendron:precambrian_biome",
-			"imageid9": "lepidodendron:precambrian_biome",
-			"imageid10": "lepidodendron:precambrian_biome",
-			"imageid11": "lepidodendron:precambrian_biome",
-			"imageid12": "lepidodendron:precambrian_biome",
-			"imageid13": "lepidodendron:precambrian_biome",
-			"imageid14": "lepidodendron:precambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:precambrian_biome",
-			"imageid0": "lepidodendron:precambrian_biome",
-			"imageid1": "lepidodendron:precambrian_biome",
-			"imageid2": "lepidodendron:precambrian_biome",
-			"imageid3": "lepidodendron:precambrian_biome",
-			"imageid4": "lepidodendron:precambrian_biome",
-			"imageid5": "lepidodendron:precambrian_biome",
-			"imageid6": "lepidodendron:precambrian_biome",
-			"imageid7": "lepidodendron:precambrian_biome",
-			"imageid8": "lepidodendron:precambrian_biome",
-			"imageid9": "lepidodendron:precambrian_biome",
-			"imageid10": "lepidodendron:precambrian_biome",
-			"imageid11": "lepidodendron:precambrian_biome",
-			"imageid12": "lepidodendron:precambrian_biome",
-			"imageid13": "lepidodendron:precambrian_biome",
-			"imageid14": "lepidodendron:precambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:precambrian_biome",
-			"imageid0": "lepidodendron:precambrian_biome",
-			"imageid1": "lepidodendron:precambrian_biome",
-			"imageid2": "lepidodendron:precambrian_biome",
-			"imageid3": "lepidodendron:precambrian_biome",
-			"imageid4": "lepidodendron:precambrian_biome",
-			"imageid5": "lepidodendron:precambrian_biome",
-			"imageid6": "lepidodendron:precambrian_biome",
-			"imageid7": "lepidodendron:precambrian_biome",
-			"imageid8": "lepidodendron:precambrian_biome",
-			"imageid9": "lepidodendron:precambrian_biome",
-			"imageid10": "lepidodendron:precambrian_biome",
-			"imageid11": "lepidodendron:precambrian_biome",
-			"imageid12": "lepidodendron:precambrian_biome",
-			"imageid13": "lepidodendron:precambrian_biome",
-			"imageid14": "lepidodendron:precambrian_biome"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:precambrian_biome",
-			"imageid0": "lepidodendron:precambrian_biome",
-			"imageid1": "lepidodendron:precambrian_biome",
-			"imageid2": "lepidodendron:precambrian_biome",
-			"imageid3": "lepidodendron:precambrian_biome",
-			"imageid4": "lepidodendron:precambrian_biome",
-			"imageid5": "lepidodendron:precambrian_biome",
-			"imageid6": "lepidodendron:precambrian_biome",
-			"imageid7": "lepidodendron:precambrian_biome",
-			"imageid8": "lepidodendron:precambrian_biome",
-			"imageid9": "lepidodendron:precambrian_biome",
-			"imageid10": "lepidodendron:precambrian_biome",
-			"imageid11": "lepidodendron:precambrian_biome",
-			"imageid12": "lepidodendron:precambrian_biome",
-			"imageid13": "lepidodendron:precambrian_biome",
-			"imageid14": "lepidodendron:precambrian_biome"
-		}
-	]
+  "name": "Volcanic Wastes",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Hadean Volcanic Wastes$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/precambrian_biome",
+      "registry": "lepidodendron:precambrian_biome"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Seedy Grass",
       "enable_visualize": false,
       "multiblock": {
@@ -31,7 +31,7 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
+          "0": "minecraft:water[level=0]",
           "1": "lepidodendron:seedy_grass_water",
           "A": "minecraft:air"
         }
@@ -41,6 +41,10 @@
       "advancement": "lepidodendron:pf_adv_book_seedy_grass",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/seedy_grass"
     }
   ]
 }

@@ -12,14 +12,35 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Anomozamites",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       "],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
           [
             "     B ",
             "B      ",
@@ -109,12 +130,20 @@
           "D": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
           "E": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:anomozamites_log": 0,
+        "lepidodendron:anomozamites_leaves_worldgen": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_anomozamites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/anomozamites"
     }
   ]
 }

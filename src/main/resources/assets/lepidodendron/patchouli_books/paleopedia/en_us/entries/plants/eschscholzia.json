@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene (Miocene) (?) - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Eschscholzia",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:eschscholzia"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:eschscholzia": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_eschscholzia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eschscholzia"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Spruce",
       "enable_visualize": false,
       "multiblock": {
@@ -99,6 +99,10 @@
       "advancement": "lepidodendron:pf_adv_book_spruce",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/spruce_sapling"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Palissya",
       "enable_visualize": false,
       "multiblock": {
@@ -45,6 +45,10 @@
       "advancement": "lepidodendron:pf_adv_book_palissya",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/palissya"
     }
   ]
 }

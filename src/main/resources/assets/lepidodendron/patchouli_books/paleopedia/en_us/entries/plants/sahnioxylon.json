@@ -12,13 +12,33 @@
       "text": "$(l)Temporal Range:$() Triassic-Late Cretaceous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sahnioxylon",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],
-          ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
           [
             "      C ",
             "    C   ",
@@ -236,6 +256,10 @@
           "C": "lepidodendron:sahnioxylon_shoot_top[check_decay=false,decayable=false]",
           "D": "lepidodendron:sahnioxylon_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:sahnioxylon_log": 0,
+        "lepidodendron:sahnioxylon_leaves_worldgen": 0
       }
     },
     {
@@ -252,6 +276,10 @@
       "advancement": "lepidodendron:pf_adv_book_sahnioxylon",
       "type": "text",
       "text": "which then branched behind the cone (again very like modern Banksia), and we show that shape here in the Sahnioxylon plant. Bennettites were not Angiosperms, but are known to have usually produced sometimes dramatic flower-like or cone-like structures for pollination and seed production, and so we have added the suggestion of floral structures to our plant."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sahnioxylon"
     }
   ]
 }

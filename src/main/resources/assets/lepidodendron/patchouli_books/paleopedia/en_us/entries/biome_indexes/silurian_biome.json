@@ -1,0 +1,29 @@
+{
+  "name": "Silurian Biomes",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Silurian",
+      "biomeIndex": {
+        "silurian_biomes/silurian_beach": "pf_adv_biomes_silurian_beach_mixed",
+        "silurian_biomes/silurian_cooksonia": "pf_adv_biomes_silurian_biome_silurian_cooksonia",
+        "silurian_biomes/silurian_coral": "pf_adv_biomes_silurian_biome_silurian_coral",
+        "silurian_biomes/silurian_crags": "pf_adv_biomes_silurian_biome_silurian_crags",
+        "silurian_biomes/silurian_creek_inland": "pf_adv_biomes_silurian_creek_mixed",
+        "silurian_biomes/silurian_hills": "pf_adv_biomes_silurian_biome_silurian_hills",
+        "silurian_biomes/silurian_lagoon": "pf_adv_biomes_silurian_lagoon_mixed",
+        "silurian_biomes/silurian_land": "pf_adv_biomes_silurian_biome_silurian_land",
+        "silurian_biomes/silurian_lush_patch": "pf_adv_biomes_silurian_biome_silurian_lush_patch",
+        "silurian_biomes/silurian_reef": "pf_adv_biomes_silurian_biome_silurian_reef",
+        "silurian_biomes/silurian_sea": "pf_adv_biomes_silurian_biome_silurian_sea",
+        "silurian_biomes/silurian_sea_garden": "pf_adv_biomes_silurian_biome_silurian_sea_garden",
+        "silurian_biomes/silurian_sea_sandy": "pf_adv_biomes_silurian_biome_silurian_sea_sandy",
+        "silurian_biomes/silurian_sea_shore": "pf_adv_biomes_silurian_sea_shore_mixed",
+        "silurian_biomes/silurian_silty_swamp": "pf_adv_biomes_silurian_biome_silurian_silty_swamp"
+      }
+    }
+  ]
+}

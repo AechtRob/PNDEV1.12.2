@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Scytophyllum",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,22 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:scytophyllum_top[check_decay=false,decayable=false]",
-          "1": "lepidodendron:scytophyllum[check_decay=false,decayable=false]"
+          "1": "lepidodendron:scytophyllum[check_decay=false,decayable=false]",
+          "A": "lepidodendron:scytophyllum_top[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:scytophyllum_top": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_scytophyllum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/scytophyllum"
     }
   ]
 }

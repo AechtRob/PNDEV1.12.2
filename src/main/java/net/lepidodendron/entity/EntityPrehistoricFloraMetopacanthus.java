@@ -259,7 +259,7 @@ public class EntityPrehistoricFloraMetopacanthus extends EntityPrehistoricFloraA
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(50, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(50), 10, 5F, this);
 		}
 	}
 	@Override

@@ -47,7 +47,11 @@ public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLan
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	public Animation NOISE_ANIMATION;
+
+	@Override
+	public int getNoiseLength() {
+		return 25;
+	}
 
 	public EntityPrehistoricFloraPostosuchus(World world) {
 		super(world);
@@ -56,7 +60,6 @@ public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLan
 		maxWidth = 0.95F;
 		maxHeight = 1.92F;
 		maxHealthAgeable = 60.0D;
-		NOISE_ANIMATION = Animation.create(25);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -66,7 +69,7 @@ public class EntityPrehistoricFloraPostosuchus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 

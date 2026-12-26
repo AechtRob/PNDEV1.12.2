@@ -1,106 +1,17 @@
 {
-	"name": "Magma Fields",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_hadean_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Hadean Magma Fields$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:hadean_lava",
-			"imageid0": "lepidodendron:hadean_lava",
-			"imageid1": "lepidodendron:hadean_lava",
-			"imageid2": "lepidodendron:hadean_lava",
-			"imageid3": "lepidodendron:hadean_lava",
-			"imageid4": "lepidodendron:hadean_lava",
-			"imageid5": "lepidodendron:hadean_lava",
-			"imageid6": "lepidodendron:hadean_lava",
-			"imageid7": "lepidodendron:hadean_lava",
-			"imageid8": "lepidodendron:hadean_lava",
-			"imageid9": "lepidodendron:hadean_lava",
-			"imageid10": "lepidodendron:hadean_lava",
-			"imageid11": "lepidodendron:hadean_lava",
-			"imageid12": "lepidodendron:hadean_lava",
-			"imageid13": "lepidodendron:hadean_lava"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:hadean_lava",
-			"imageid0": "lepidodendron:hadean_lava",
-			"imageid1": "lepidodendron:hadean_lava",
-			"imageid2": "lepidodendron:hadean_lava",
-			"imageid3": "lepidodendron:hadean_lava",
-			"imageid4": "lepidodendron:hadean_lava",
-			"imageid5": "lepidodendron:hadean_lava",
-			"imageid6": "lepidodendron:hadean_lava",
-			"imageid7": "lepidodendron:hadean_lava",
-			"imageid8": "lepidodendron:hadean_lava",
-			"imageid9": "lepidodendron:hadean_lava",
-			"imageid10": "lepidodendron:hadean_lava",
-			"imageid11": "lepidodendron:hadean_lava",
-			"imageid12": "lepidodendron:hadean_lava",
-			"imageid13": "lepidodendron:hadean_lava",
-			"imageid14": "lepidodendron:hadean_lava"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:hadean_lava",
-			"imageid0": "lepidodendron:hadean_lava",
-			"imageid1": "lepidodendron:hadean_lava",
-			"imageid2": "lepidodendron:hadean_lava",
-			"imageid3": "lepidodendron:hadean_lava",
-			"imageid4": "lepidodendron:hadean_lava",
-			"imageid5": "lepidodendron:hadean_lava",
-			"imageid6": "lepidodendron:hadean_lava",
-			"imageid7": "lepidodendron:hadean_lava",
-			"imageid8": "lepidodendron:hadean_lava",
-			"imageid9": "lepidodendron:hadean_lava",
-			"imageid10": "lepidodendron:hadean_lava",
-			"imageid11": "lepidodendron:hadean_lava",
-			"imageid12": "lepidodendron:hadean_lava",
-			"imageid13": "lepidodendron:hadean_lava",
-			"imageid14": "lepidodendron:hadean_lava"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:hadean_lava",
-			"imageid0": "lepidodendron:hadean_lava",
-			"imageid1": "lepidodendron:hadean_lava",
-			"imageid2": "lepidodendron:hadean_lava",
-			"imageid3": "lepidodendron:hadean_lava",
-			"imageid4": "lepidodendron:hadean_lava",
-			"imageid5": "lepidodendron:hadean_lava",
-			"imageid6": "lepidodendron:hadean_lava",
-			"imageid7": "lepidodendron:hadean_lava",
-			"imageid8": "lepidodendron:hadean_lava",
-			"imageid9": "lepidodendron:hadean_lava",
-			"imageid10": "lepidodendron:hadean_lava",
-			"imageid11": "lepidodendron:hadean_lava",
-			"imageid12": "lepidodendron:hadean_lava",
-			"imageid13": "lepidodendron:hadean_lava",
-			"imageid14": "lepidodendron:hadean_lava"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:hadean_lava",
-			"imageid0": "lepidodendron:hadean_lava",
-			"imageid1": "lepidodendron:hadean_lava",
-			"imageid2": "lepidodendron:hadean_lava",
-			"imageid3": "lepidodendron:hadean_lava",
-			"imageid4": "lepidodendron:hadean_lava",
-			"imageid5": "lepidodendron:hadean_lava",
-			"imageid6": "lepidodendron:hadean_lava",
-			"imageid7": "lepidodendron:hadean_lava",
-			"imageid8": "lepidodendron:hadean_lava",
-			"imageid9": "lepidodendron:hadean_lava",
-			"imageid10": "lepidodendron:hadean_lava",
-			"imageid11": "lepidodendron:hadean_lava",
-			"imageid12": "lepidodendron:hadean_lava",
-			"imageid13": "lepidodendron:hadean_lava",
-			"imageid14": "lepidodendron:hadean_lava"
-		}
-	]
+  "name": "Magma Fields",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Hadean Magma Fields$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/hadean_lava",
+      "registry": "lepidodendron:hadean_lava"
+    }
+  ]
 }

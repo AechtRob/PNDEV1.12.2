@@ -2065,7 +2065,7 @@ public class ModelSpicomellus extends ModelBasePalaeopedia {
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) {
             animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
-        else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The roar/warn anim
+        else if (ee.getAnimation() == ee.ROAR_ANIMATION || ee.getAnimation() == ee.NOISE_ANIMATION) { //The roar/warn anim
             animRoar(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.HIDE_ANIMATION) { //The roar/warn anim

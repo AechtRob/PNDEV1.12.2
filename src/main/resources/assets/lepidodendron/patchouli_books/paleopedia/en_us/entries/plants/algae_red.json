@@ -1,5 +1,5 @@
 {
-  "name": "Algae, Red",
+  "name": "Algae, Red Mat",
   "read_by_default": true,
   "icon": "lepidodendron:red_algae_mat",
   "category": "lepidodendron:plants",
@@ -7,12 +7,12 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_algae_red",
-      "title": "Red Algae",
+      "title": "Red Algae Mat",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Mesoproterozoic onwards$(br2)$(l)Habitat:$() under water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Red Algae Mat",
       "enable_visualize": false,
       "multiblock": {
@@ -25,49 +25,8 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:red_algae_mat",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Red Leafy Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            " "
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:red_leafy_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Red Tufted Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:red_tufted_algae",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:red_algae_mat"
         }
       }
     },
@@ -90,6 +49,10 @@
       "advancement": "lepidodendron:pf_adv_book_algae_red",
       "type": "text",
       "text": "Green algae are of particular interest in our mod, as it is thought that Chara-like green algae were the organisms which began to give rise to the earliest primitive plants during the late Cambrian or Ordovician."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/algae_red"
     }
   ]
 }

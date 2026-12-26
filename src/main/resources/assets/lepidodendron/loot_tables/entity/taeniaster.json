@@ -6,7 +6,7 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "lepidodendron:taeniaster_raw",
+                    "name": "lepidodendron:taeniaster_item",
                     "weight": 1,
                     "functions": [
                         {

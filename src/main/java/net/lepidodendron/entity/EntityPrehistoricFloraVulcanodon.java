@@ -8,7 +8,7 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
-import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
+import net.lepidodendron.entity.base.EntityPrehistoricFloraLandWadingBase;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.Functions;
@@ -39,7 +39,26 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
+public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
+
+	@Override
+	public float getSwimHeight() {
+		return this.height * 0.20F;
+	}
+
+	@Override
+	protected float getJumpUpwardsMotion() {
+		if (this.isInWater()) {
+			return super.getJumpUpwardsMotion() * 1.5F;
+		}
+		if (this.isReallyInWater()) {
+			return super.getJumpUpwardsMotion() * 1.25F;
+		}
+		if (this.isPFAdult()) {
+			return 0.6F;
+		}
+		return super.getJumpUpwardsMotion();
+	}
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -68,7 +87,7 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -92,7 +111,7 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION, HURT_ANIMATION, DRINK_ANIMATION, NOISE_ANIMATION};
 	}
 
 	@Override
@@ -110,77 +129,16 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 		return 315;
 	}
 
-	private boolean isDrinkable(World world, BlockPos pos, EnumFacing facing) {
-		int x = 8;
-		int y = 8;
-		for (int xx = 0; xx < x; xx++) {
-			for (int yy = 0; yy < y; yy++) {
-				if (world.getBlockState(pos.offset(facing, xx).up(yy)).getBlock().causesSuffocation(world.getBlockState(pos.offset(facing, xx).up(yy)))) {
-					return false;
-				}
-			}
-		}
-		return true;
-	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		if (!this.isPFAdult()) {
-			return false;
-		}
-
-		BlockPos entityPos = Functions.getEntityBlockPos(this);
-
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				//&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& this.onGround
-				&& !this.isReallyInWater()
-				&&
-				(
-						(this.world.getBlockState(entityPos.north(3).up(4)).getMaterial() == Material.LEAVES
-								&& isDrinkable(this.world, entityPos, EnumFacing.NORTH))
-
-								|| (this.world.getBlockState(entityPos.south(3).up(4)).getMaterial() == Material.LEAVES
-								&& isDrinkable(this.world, entityPos, EnumFacing.SOUTH))
-
-								|| (this.world.getBlockState(entityPos.east(3).up(4)).getMaterial() == Material.LEAVES
-								&& isDrinkable(this.world, entityPos, EnumFacing.EAST))
-
-								|| (this.world.getBlockState(entityPos.west(3).up(4)).getMaterial() == Material.LEAVES
-								&& isDrinkable(this.world, entityPos, EnumFacing.WEST))
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(entityPos.north(3).up(4)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.NORTH;
-			}
-			else if (this.world.getBlockState(entityPos.south(3).up(4)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.SOUTH;
-			}
-			else if (this.world.getBlockState(entityPos.east(3).up(4)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.EAST;
-			}
-			else if (this.world.getBlockState(entityPos.west(3).up(4)).getMaterial() == Material.LEAVES) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(entityPos.offset(facing, 8));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
-	}
+	public boolean isDrinking() {
+        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 2.36F, 2.57F, -0.11F, 207, false,
+                Material.LEAVES);
+    }
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 45;
 	}
 
 	@Override
@@ -286,7 +244,7 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 		tasks.addTask(4, new PanicAI(this, 1.0));
 		tasks.addTask(5, new LandWanderNestAI(this));
 		tasks.addTask(6, new LandWanderFollowParent(this, 1.05D));
-		tasks.addTask(7, new LandWanderAvoidWaterAI(this, 1.0D));
+		tasks.addTask(7, new LandWanderAvoidDeepWaterAI(this, 1.0D));
 		tasks.addTask(8, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));
 		tasks.addTask(9, new EntityWatchClosestAI(this, EntityPrehistoricFloraAgeableBase.class, 8.0F));
 		tasks.addTask(10, new EntityLookIdleAI(this));

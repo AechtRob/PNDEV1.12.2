@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Rissikia",
       "enable_visualize": false,
       "multiblock": {
@@ -267,12 +267,19 @@
           "E": "lepidodendron:podocarp_log[facing=up]",
           "F": "lepidodendron:podocarp_log[facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:rissikia_leaves_berries": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_rissikia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rissikia"
     }
   ]
 }

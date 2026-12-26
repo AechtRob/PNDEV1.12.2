@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.minecraft.block.material.Material;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -255,7 +257,7 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -552,4 +554,10 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 		return RenderShringasaurus.getScaler();
 	}
 
+
+    @Override
+    public boolean isDrinking() {
+        return aimAtGraze(DRINK_ANIMATION, 1.11F, 0.05F, 0F, 60, false,
+                Material.GROUND, Material.GRASS);
+    }
 }

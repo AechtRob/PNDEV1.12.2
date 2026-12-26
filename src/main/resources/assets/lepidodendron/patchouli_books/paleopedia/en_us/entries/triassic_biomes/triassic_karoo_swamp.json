@@ -1,106 +1,17 @@
 {
-	"name": "Southern Swampy Woods",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Southern Swampy Woods$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_karoo_swamp",
-			"imageid0": "lepidodendron:triassic_karoo_swamp",
-			"imageid1": "lepidodendron:triassic_karoo_swamp",
-			"imageid2": "lepidodendron:triassic_karoo_swamp",
-			"imageid3": "lepidodendron:triassic_karoo_swamp",
-			"imageid4": "lepidodendron:triassic_karoo_swamp",
-			"imageid5": "lepidodendron:triassic_karoo_swamp",
-			"imageid6": "lepidodendron:triassic_karoo_swamp",
-			"imageid7": "lepidodendron:triassic_karoo_swamp",
-			"imageid8": "lepidodendron:triassic_karoo_swamp",
-			"imageid9": "lepidodendron:triassic_karoo_swamp",
-			"imageid10": "lepidodendron:triassic_karoo_swamp",
-			"imageid11": "lepidodendron:triassic_karoo_swamp",
-			"imageid12": "lepidodendron:triassic_karoo_swamp",
-			"imageid13": "lepidodendron:triassic_karoo_swamp"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_karoo_swamp",
-			"imageid0": "lepidodendron:triassic_karoo_swamp",
-			"imageid1": "lepidodendron:triassic_karoo_swamp",
-			"imageid2": "lepidodendron:triassic_karoo_swamp",
-			"imageid3": "lepidodendron:triassic_karoo_swamp",
-			"imageid4": "lepidodendron:triassic_karoo_swamp",
-			"imageid5": "lepidodendron:triassic_karoo_swamp",
-			"imageid6": "lepidodendron:triassic_karoo_swamp",
-			"imageid7": "lepidodendron:triassic_karoo_swamp",
-			"imageid8": "lepidodendron:triassic_karoo_swamp",
-			"imageid9": "lepidodendron:triassic_karoo_swamp",
-			"imageid10": "lepidodendron:triassic_karoo_swamp",
-			"imageid11": "lepidodendron:triassic_karoo_swamp",
-			"imageid12": "lepidodendron:triassic_karoo_swamp",
-			"imageid13": "lepidodendron:triassic_karoo_swamp",
-			"imageid14": "lepidodendron:triassic_karoo_swamp"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_karoo_swamp",
-			"imageid0": "lepidodendron:triassic_karoo_swamp",
-			"imageid1": "lepidodendron:triassic_karoo_swamp",
-			"imageid2": "lepidodendron:triassic_karoo_swamp",
-			"imageid3": "lepidodendron:triassic_karoo_swamp",
-			"imageid4": "lepidodendron:triassic_karoo_swamp",
-			"imageid5": "lepidodendron:triassic_karoo_swamp",
-			"imageid6": "lepidodendron:triassic_karoo_swamp",
-			"imageid7": "lepidodendron:triassic_karoo_swamp",
-			"imageid8": "lepidodendron:triassic_karoo_swamp",
-			"imageid9": "lepidodendron:triassic_karoo_swamp",
-			"imageid10": "lepidodendron:triassic_karoo_swamp",
-			"imageid11": "lepidodendron:triassic_karoo_swamp",
-			"imageid12": "lepidodendron:triassic_karoo_swamp",
-			"imageid13": "lepidodendron:triassic_karoo_swamp",
-			"imageid14": "lepidodendron:triassic_karoo_swamp"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_karoo_swamp",
-			"imageid0": "lepidodendron:triassic_karoo_swamp",
-			"imageid1": "lepidodendron:triassic_karoo_swamp",
-			"imageid2": "lepidodendron:triassic_karoo_swamp",
-			"imageid3": "lepidodendron:triassic_karoo_swamp",
-			"imageid4": "lepidodendron:triassic_karoo_swamp",
-			"imageid5": "lepidodendron:triassic_karoo_swamp",
-			"imageid6": "lepidodendron:triassic_karoo_swamp",
-			"imageid7": "lepidodendron:triassic_karoo_swamp",
-			"imageid8": "lepidodendron:triassic_karoo_swamp",
-			"imageid9": "lepidodendron:triassic_karoo_swamp",
-			"imageid10": "lepidodendron:triassic_karoo_swamp",
-			"imageid11": "lepidodendron:triassic_karoo_swamp",
-			"imageid12": "lepidodendron:triassic_karoo_swamp",
-			"imageid13": "lepidodendron:triassic_karoo_swamp",
-			"imageid14": "lepidodendron:triassic_karoo_swamp"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_karoo_swamp",
-			"imageid0": "lepidodendron:triassic_karoo_swamp",
-			"imageid1": "lepidodendron:triassic_karoo_swamp",
-			"imageid2": "lepidodendron:triassic_karoo_swamp",
-			"imageid3": "lepidodendron:triassic_karoo_swamp",
-			"imageid4": "lepidodendron:triassic_karoo_swamp",
-			"imageid5": "lepidodendron:triassic_karoo_swamp",
-			"imageid6": "lepidodendron:triassic_karoo_swamp",
-			"imageid7": "lepidodendron:triassic_karoo_swamp",
-			"imageid8": "lepidodendron:triassic_karoo_swamp",
-			"imageid9": "lepidodendron:triassic_karoo_swamp",
-			"imageid10": "lepidodendron:triassic_karoo_swamp",
-			"imageid11": "lepidodendron:triassic_karoo_swamp",
-			"imageid12": "lepidodendron:triassic_karoo_swamp",
-			"imageid13": "lepidodendron:triassic_karoo_swamp",
-			"imageid14": "lepidodendron:triassic_karoo_swamp"
-		}
-	]
+  "name": "Southern Swampy Woods",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Southern Swampy Woods$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_karoo_swamp",
+      "registry": "lepidodendron:triassic_karoo_swamp"
+    }
+  ]
 }

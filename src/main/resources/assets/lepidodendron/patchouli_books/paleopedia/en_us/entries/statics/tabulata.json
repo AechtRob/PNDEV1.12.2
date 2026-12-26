@@ -12,22 +12,51 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>$(o)Tabulata"
 		},
 		{
-			"type": "multiblock",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_1",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tabulata",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tabulata_1"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tabulata_1": 0
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tabulata",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tabulata_1"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tabulata_1": 1
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -42,22 +71,51 @@
 			}
 		},
 		{
-			"type": "multiblock",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_2",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tabulata",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tabulata_2"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tabulata_2": 0
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tabulata",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tabulata_2"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tabulata_2": 1
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -72,7 +130,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -88,7 +146,7 @@
 		},
 
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -103,7 +161,7 @@
 			}
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
 			"multiblock": {
@@ -126,6 +184,10 @@
 			"advancement": "lepidodendron:pf_adv_book_tabulata",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/tabulata"
 		}
 	]
 }

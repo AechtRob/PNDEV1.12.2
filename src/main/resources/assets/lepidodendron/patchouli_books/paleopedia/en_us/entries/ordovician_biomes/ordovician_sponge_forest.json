@@ -1,106 +1,17 @@
 {
-	"name": "Sponge Forest",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_ordovician.png",
-	"category": "lepidodendron:ordovician/ordovician_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Ordovician Sponge Forest$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:ordovician_sponge_forest",
-			"imageid0": "lepidodendron:ordovician_sponge_forest",
-			"imageid1": "lepidodendron:ordovician_sponge_forest",
-			"imageid2": "lepidodendron:ordovician_sponge_forest",
-			"imageid3": "lepidodendron:ordovician_sponge_forest",
-			"imageid4": "lepidodendron:ordovician_sponge_forest",
-			"imageid5": "lepidodendron:ordovician_sponge_forest",
-			"imageid6": "lepidodendron:ordovician_sponge_forest",
-			"imageid7": "lepidodendron:ordovician_sponge_forest",
-			"imageid8": "lepidodendron:ordovician_sponge_forest",
-			"imageid9": "lepidodendron:ordovician_sponge_forest",
-			"imageid10": "lepidodendron:ordovician_sponge_forest",
-			"imageid11": "lepidodendron:ordovician_sponge_forest",
-			"imageid12": "lepidodendron:ordovician_sponge_forest",
-			"imageid13": "lepidodendron:ordovician_sponge_forest"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:ordovician_sponge_forest",
-			"imageid0": "lepidodendron:ordovician_sponge_forest",
-			"imageid1": "lepidodendron:ordovician_sponge_forest",
-			"imageid2": "lepidodendron:ordovician_sponge_forest",
-			"imageid3": "lepidodendron:ordovician_sponge_forest",
-			"imageid4": "lepidodendron:ordovician_sponge_forest",
-			"imageid5": "lepidodendron:ordovician_sponge_forest",
-			"imageid6": "lepidodendron:ordovician_sponge_forest",
-			"imageid7": "lepidodendron:ordovician_sponge_forest",
-			"imageid8": "lepidodendron:ordovician_sponge_forest",
-			"imageid9": "lepidodendron:ordovician_sponge_forest",
-			"imageid10": "lepidodendron:ordovician_sponge_forest",
-			"imageid11": "lepidodendron:ordovician_sponge_forest",
-			"imageid12": "lepidodendron:ordovician_sponge_forest",
-			"imageid13": "lepidodendron:ordovician_sponge_forest",
-			"imageid14": "lepidodendron:ordovician_sponge_forest"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:ordovician_sponge_forest",
-			"imageid0": "lepidodendron:ordovician_sponge_forest",
-			"imageid1": "lepidodendron:ordovician_sponge_forest",
-			"imageid2": "lepidodendron:ordovician_sponge_forest",
-			"imageid3": "lepidodendron:ordovician_sponge_forest",
-			"imageid4": "lepidodendron:ordovician_sponge_forest",
-			"imageid5": "lepidodendron:ordovician_sponge_forest",
-			"imageid6": "lepidodendron:ordovician_sponge_forest",
-			"imageid7": "lepidodendron:ordovician_sponge_forest",
-			"imageid8": "lepidodendron:ordovician_sponge_forest",
-			"imageid9": "lepidodendron:ordovician_sponge_forest",
-			"imageid10": "lepidodendron:ordovician_sponge_forest",
-			"imageid11": "lepidodendron:ordovician_sponge_forest",
-			"imageid12": "lepidodendron:ordovician_sponge_forest",
-			"imageid13": "lepidodendron:ordovician_sponge_forest",
-			"imageid14": "lepidodendron:ordovician_sponge_forest"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:ordovician_sponge_forest",
-			"imageid0": "lepidodendron:ordovician_sponge_forest",
-			"imageid1": "lepidodendron:ordovician_sponge_forest",
-			"imageid2": "lepidodendron:ordovician_sponge_forest",
-			"imageid3": "lepidodendron:ordovician_sponge_forest",
-			"imageid4": "lepidodendron:ordovician_sponge_forest",
-			"imageid5": "lepidodendron:ordovician_sponge_forest",
-			"imageid6": "lepidodendron:ordovician_sponge_forest",
-			"imageid7": "lepidodendron:ordovician_sponge_forest",
-			"imageid8": "lepidodendron:ordovician_sponge_forest",
-			"imageid9": "lepidodendron:ordovician_sponge_forest",
-			"imageid10": "lepidodendron:ordovician_sponge_forest",
-			"imageid11": "lepidodendron:ordovician_sponge_forest",
-			"imageid12": "lepidodendron:ordovician_sponge_forest",
-			"imageid13": "lepidodendron:ordovician_sponge_forest",
-			"imageid14": "lepidodendron:ordovician_sponge_forest"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:ordovician_sponge_forest",
-			"imageid0": "lepidodendron:ordovician_sponge_forest",
-			"imageid1": "lepidodendron:ordovician_sponge_forest",
-			"imageid2": "lepidodendron:ordovician_sponge_forest",
-			"imageid3": "lepidodendron:ordovician_sponge_forest",
-			"imageid4": "lepidodendron:ordovician_sponge_forest",
-			"imageid5": "lepidodendron:ordovician_sponge_forest",
-			"imageid6": "lepidodendron:ordovician_sponge_forest",
-			"imageid7": "lepidodendron:ordovician_sponge_forest",
-			"imageid8": "lepidodendron:ordovician_sponge_forest",
-			"imageid9": "lepidodendron:ordovician_sponge_forest",
-			"imageid10": "lepidodendron:ordovician_sponge_forest",
-			"imageid11": "lepidodendron:ordovician_sponge_forest",
-			"imageid12": "lepidodendron:ordovician_sponge_forest",
-			"imageid13": "lepidodendron:ordovician_sponge_forest",
-			"imageid14": "lepidodendron:ordovician_sponge_forest"
-		}
-	]
+  "name": "Sponge Forest",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_ordovician.png",
+  "category": "lepidodendron:ordovician/ordovician_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ordovician Sponge Forest$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "ordovician_biomes/ordovician_sponge_forest",
+      "registry": "lepidodendron:ordovician_sponge_forest"
+    }
+  ]
 }

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -46,7 +48,6 @@ public class EntityPrehistoricFloraEocarcharia extends EntityPrehistoricFloraLan
 	//alert
 	public Animation STAND_ANIMATION;
 	private int standCooldown = 1500 + getRNG().nextInt(1501);
-	public Animation NOISE_ANIMATION;
 	public int ambientSoundTime;
 
 	public EntityPrehistoricFloraEocarcharia(World world) {
@@ -57,7 +58,6 @@ public class EntityPrehistoricFloraEocarcharia extends EntityPrehistoricFloraLan
 		maxHeight = 3F;
 		maxHealthAgeable = 70.0D;
 		STAND_ANIMATION = Animation.create(245);
-		NOISE_ANIMATION = Animation.create(49); //rumble
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraEocarcharia extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -123,7 +123,7 @@ public class EntityPrehistoricFloraEocarcharia extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getNoiseLength() {
-		return 40;
+		return 49;
 	} //Roar
 
 	@Override
@@ -288,7 +288,7 @@ public class EntityPrehistoricFloraEocarcharia extends EntityPrehistoricFloraLan
 		//Sometimes stand up and look around:
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.

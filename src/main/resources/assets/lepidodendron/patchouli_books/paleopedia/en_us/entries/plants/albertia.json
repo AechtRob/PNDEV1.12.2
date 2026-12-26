@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Albertia",
       "enable_visualize": false,
       "multiblock": {
@@ -175,6 +175,10 @@
       "advancement": "lepidodendron:pf_adv_book_albertia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/albertia"
     }
   ]
 }

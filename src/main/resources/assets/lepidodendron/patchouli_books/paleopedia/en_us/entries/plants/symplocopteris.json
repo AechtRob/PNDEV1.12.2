@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous [ - Permian]$(br2)$(l)Habitat:$() Terrestrial$(br2)>Tracheophyta$(br)>Zygopteridales"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "S. wyattii",
       "enable_visualize": false,
       "multiblock": {
@@ -39,6 +39,10 @@
       "advancement": "lepidodendron:pf_adv_book_symplocopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/symplocopteris"
     }
   ]
 }

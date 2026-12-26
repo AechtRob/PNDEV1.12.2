@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic-Late Cretaceous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Williamsonia",
       "enable_visualize": false,
       "multiblock": {
@@ -58,6 +58,10 @@
           "F": "lepidodendron:williamsonia_shoot_top[check_decay=false,decayable=false]",
           "G": "lepidodendron:williamsonia_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:williamsonia_log": 2,
+        "lepidodendron:williamsonia_leaves_worldgen": 5
       }
     },
     {
@@ -84,6 +88,10 @@
       "advancement": "lepidodendron:pf_adv_book_williamsonia",
       "type": "text",
       "text": "We have taken inspiration from a Bucklandia-like stem for this plant, and followed a reconstruction along the lines of the published Williamsonia sewardiana. Of course Williamsonia flowers will be found on most of the Bennettites plants in the mod nonetheless, although not bearing that explicit name in those."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/williamsonia"
     }
   ]
 }

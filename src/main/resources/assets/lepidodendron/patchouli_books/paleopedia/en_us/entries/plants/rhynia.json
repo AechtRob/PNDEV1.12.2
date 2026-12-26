@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Rhynia",
       "enable_visualize": false,
       "multiblock": {
@@ -28,15 +28,22 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:rhynia_water"
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:rhynia_water_spore"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:rhynia_water_spore": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_rhynia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rhynia"
     }
   ]
 }

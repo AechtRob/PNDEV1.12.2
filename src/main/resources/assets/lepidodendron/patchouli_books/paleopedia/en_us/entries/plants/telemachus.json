@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants with cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Telemachus",
       "enable_visualize": false,
       "multiblock": {
@@ -242,6 +242,10 @@
       "advancement": "lepidodendron:pf_adv_book_telemachus",
       "type": "text",
       "text": "may also match the shapes of leaves on other, unknown, conifers as well the one here!$(br2)Finally, from the depositional settings of these fossils, we are fairly confident this conifer grew in wet, peat-forming soils, in dense stands."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/telemachus"
     }
   ]
 }

@@ -2481,8 +2481,6 @@ public class LepidodendronSorter {
     public static final int eggs_eoscorpius = 2466; // Eoscorpius Nymph
     public static final int eosimops_raw = 2467; // Raw Eosimops
     public static final int eggs_eosimops = 2468; // Eosimops Eggs
-    public static final int eosinopteryx_raw = 2469; // Raw Eosinopteryx
-    public static final int eggs_eosinopteryx = 2470; // Eosinopteryx Eggs
     public static final int eotyrannus_raw = 2471; // Raw Eotyrannus
     public static final int eggs_eotyrannus = 2472; // Eotyrannus Eggs
     public static final int epaelops_raw = 2473; // Raw Epaelops

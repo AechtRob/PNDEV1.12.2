@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Palaeostachya",
       "enable_visualize": false,
       "multiblock": {
@@ -36,12 +36,19 @@
           "B": "lepidodendron:palaeostachya_stem[check_decay=false,decayable=false]",
           "C": "lepidodendron:palaeostachya_top[check_decay=false,decayable=false]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:palaeostachya_stem": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_palaeostachya",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/palaeostachya"
     }
   ]
 }

@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Habitat:$() Marine Driftwood$(br2)>Echinodermata$(br)>Crinoidea$(br)>Isocrinida$(br)>Pentacrinitidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "S.. subangularis",
 			"enable_visualize": false,
 			"multiblock": {
@@ -36,6 +36,10 @@
 			"advancement": "lepidodendron:pf_adv_book_crinoid_seirocrinus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_seirocrinus"
 		}
 	]
 }

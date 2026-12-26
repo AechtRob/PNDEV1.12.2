@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Ordovician - Silurian - Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Liverwort",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_liverwort",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/liverwort"
     }
   ]
 }

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -40,11 +42,15 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	public Animation NOISE_ANIMATION;
 	public Animation BASK_ANIMATION;
 	public Animation YAWN_ANIMATION;
 	public Animation ALERT_ANIMATION;
 	private int standCooldown = 1000 + getRNG().nextInt(1001);
+
+	@Override
+	public int getNoiseLength() {
+		return 53;
+	}
 
 	public EntityPrehistoricFloraKostensuchus(World world) {
 		super(world);
@@ -53,7 +59,6 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 		maxWidth = 0.95F;
 		maxHeight = 1.3F;
 		maxHealthAgeable = 40.0D;
-		NOISE_ANIMATION = Animation.create(53);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(78);
 		ALERT_ANIMATION = Animation.create(154);
@@ -66,7 +71,7 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -312,11 +317,11 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			int animRand = this.rand.nextInt(15);
 			if(animRand < 5){
-				this.setAnimation(BASK_ANIMATION);
+				IdleAnimation.startRest(this, BASK_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else if(animRand > 10){
-				this.setAnimation(YAWN_ANIMATION);
+				IdleAnimation.start(this, YAWN_ANIMATION, mob -> mob.standCooldown = 2000);
 			} else {
-				this.setAnimation(ALERT_ANIMATION);
+				IdleAnimation.start(this, ALERT_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			this.standCooldown = 2000;
 		}

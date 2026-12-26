@@ -1,106 +1,17 @@
 {
-	"name": "Volcanic Beach",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_jurassic.png",
-	"category": "lepidodendron:jurassic/jurassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Jurassic Volcanic Beach$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:jurassic_beach_black",
-			"imageid0": "lepidodendron:jurassic_beach_black",
-			"imageid1": "lepidodendron:jurassic_beach_black",
-			"imageid2": "lepidodendron:jurassic_beach_black",
-			"imageid3": "lepidodendron:jurassic_beach_black",
-			"imageid4": "lepidodendron:jurassic_beach_black",
-			"imageid5": "lepidodendron:jurassic_beach_black",
-			"imageid6": "lepidodendron:jurassic_beach_black",
-			"imageid7": "lepidodendron:jurassic_beach_black",
-			"imageid8": "lepidodendron:jurassic_beach_black",
-			"imageid9": "lepidodendron:jurassic_beach_black",
-			"imageid10": "lepidodendron:jurassic_beach_black",
-			"imageid11": "lepidodendron:jurassic_beach_black",
-			"imageid12": "lepidodendron:jurassic_beach_black",
-			"imageid13": "lepidodendron:jurassic_beach_black"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:jurassic_beach_black",
-			"imageid0": "lepidodendron:jurassic_beach_black",
-			"imageid1": "lepidodendron:jurassic_beach_black",
-			"imageid2": "lepidodendron:jurassic_beach_black",
-			"imageid3": "lepidodendron:jurassic_beach_black",
-			"imageid4": "lepidodendron:jurassic_beach_black",
-			"imageid5": "lepidodendron:jurassic_beach_black",
-			"imageid6": "lepidodendron:jurassic_beach_black",
-			"imageid7": "lepidodendron:jurassic_beach_black",
-			"imageid8": "lepidodendron:jurassic_beach_black",
-			"imageid9": "lepidodendron:jurassic_beach_black",
-			"imageid10": "lepidodendron:jurassic_beach_black",
-			"imageid11": "lepidodendron:jurassic_beach_black",
-			"imageid12": "lepidodendron:jurassic_beach_black",
-			"imageid13": "lepidodendron:jurassic_beach_black",
-			"imageid14": "lepidodendron:jurassic_beach_black"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:jurassic_beach_black",
-			"imageid0": "lepidodendron:jurassic_beach_black",
-			"imageid1": "lepidodendron:jurassic_beach_black",
-			"imageid2": "lepidodendron:jurassic_beach_black",
-			"imageid3": "lepidodendron:jurassic_beach_black",
-			"imageid4": "lepidodendron:jurassic_beach_black",
-			"imageid5": "lepidodendron:jurassic_beach_black",
-			"imageid6": "lepidodendron:jurassic_beach_black",
-			"imageid7": "lepidodendron:jurassic_beach_black",
-			"imageid8": "lepidodendron:jurassic_beach_black",
-			"imageid9": "lepidodendron:jurassic_beach_black",
-			"imageid10": "lepidodendron:jurassic_beach_black",
-			"imageid11": "lepidodendron:jurassic_beach_black",
-			"imageid12": "lepidodendron:jurassic_beach_black",
-			"imageid13": "lepidodendron:jurassic_beach_black",
-			"imageid14": "lepidodendron:jurassic_beach_black"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:jurassic_beach_black",
-			"imageid0": "lepidodendron:jurassic_beach_black",
-			"imageid1": "lepidodendron:jurassic_beach_black",
-			"imageid2": "lepidodendron:jurassic_beach_black",
-			"imageid3": "lepidodendron:jurassic_beach_black",
-			"imageid4": "lepidodendron:jurassic_beach_black",
-			"imageid5": "lepidodendron:jurassic_beach_black",
-			"imageid6": "lepidodendron:jurassic_beach_black",
-			"imageid7": "lepidodendron:jurassic_beach_black",
-			"imageid8": "lepidodendron:jurassic_beach_black",
-			"imageid9": "lepidodendron:jurassic_beach_black",
-			"imageid10": "lepidodendron:jurassic_beach_black",
-			"imageid11": "lepidodendron:jurassic_beach_black",
-			"imageid12": "lepidodendron:jurassic_beach_black",
-			"imageid13": "lepidodendron:jurassic_beach_black",
-			"imageid14": "lepidodendron:jurassic_beach_black"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:jurassic_beach_black",
-			"imageid0": "lepidodendron:jurassic_beach_black",
-			"imageid1": "lepidodendron:jurassic_beach_black",
-			"imageid2": "lepidodendron:jurassic_beach_black",
-			"imageid3": "lepidodendron:jurassic_beach_black",
-			"imageid4": "lepidodendron:jurassic_beach_black",
-			"imageid5": "lepidodendron:jurassic_beach_black",
-			"imageid6": "lepidodendron:jurassic_beach_black",
-			"imageid7": "lepidodendron:jurassic_beach_black",
-			"imageid8": "lepidodendron:jurassic_beach_black",
-			"imageid9": "lepidodendron:jurassic_beach_black",
-			"imageid10": "lepidodendron:jurassic_beach_black",
-			"imageid11": "lepidodendron:jurassic_beach_black",
-			"imageid12": "lepidodendron:jurassic_beach_black",
-			"imageid13": "lepidodendron:jurassic_beach_black",
-			"imageid14": "lepidodendron:jurassic_beach_black"
-		}
-	]
+  "name": "Volcanic Beach",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Volcanic Beach$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_beach_black",
+      "registry": "lepidodendron:jurassic_beach_black"
+    }
+  ]
 }

@@ -46,6 +46,21 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityTameable implements IAnimatedEntity, IPrehistoricDiet {
+
+    @Override
+    public void addVelocity(double x, double y, double z) {
+        if (x != 0 || y != 0 || z != 0) IdleAnimation.pushed(this);
+        super.addVelocity(x, y, z);
+    }
+
+    @Override
+    public void move(net.minecraft.entity.MoverType type, double x, double y, double z) {
+        if (type == net.minecraft.entity.MoverType.PISTON || type == net.minecraft.entity.MoverType.SHULKER_BOX) {
+            IdleAnimation.pushed(this);
+        }
+        super.move(type, x, y, z);
+    }
+
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)
     public ChainBuffer chainBuffer;

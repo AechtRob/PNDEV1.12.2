@@ -25,6 +25,8 @@ public class LandWanderAvoidDeepWaterAI extends AnimationAINoAnimation<EntityPre
     protected int executionChance; //an integer fom 1 upwards, where 1 means not still
     protected int executionChanceInWater;
     protected boolean mustUpdate;
+    private static final int WADING_PAUSE_TICKS = 30;
+    private int nextWadingWanderTick;
 
     public LandWanderAvoidDeepWaterAI(EntityPrehistoricFloraLandBase creatureIn, double speedIn)
     {
@@ -47,6 +49,15 @@ public class LandWanderAvoidDeepWaterAI extends AnimationAINoAnimation<EntityPre
         this.setMutexBits(1);
     }
 
+    @Override
+    public void resetTask() {
+        super.resetTask();
+        if (entity.isReallyInWater() && !entity.isSwimmingInWater()) {
+            nextWadingWanderTick = entity.ticksExisted + WADING_PAUSE_TICKS;
+        }
+    }
+
+    @Override
     public boolean shouldExecute()
     {
         if (entity.isAnimationDirectionLocked(this.entity.getAnimation())) {
@@ -66,6 +77,10 @@ public class LandWanderAvoidDeepWaterAI extends AnimationAINoAnimation<EntityPre
 
         if (!this.mustUpdate)
         {
+            if (entity.ticksExisted < nextWadingWanderTick && entity.isReallyInWater() && !entity.isSwimmingInWater()) {
+                return false;
+            }
+
             if (this.entity.getIdleTime() >= 100 && !this.entity.isReallyInWater())
             {
                 return false;

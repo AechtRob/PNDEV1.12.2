@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Cambrian - Devonian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Graptolithina$(br)>Dendroidea$(br)>Dendrograptidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "D. retiforme",
 			"enable_visualize": false,
 			"multiblock": {
@@ -36,6 +36,10 @@
 			"advancement": "lepidodendron:pf_adv_book_dictyonema",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/dictyonema"
 		}
 	]
 }

@@ -1,106 +1,17 @@
 {
-	"name": "Abyssal Chasm",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_archean_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Archean Abyssal Chasm$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:archean_trench",
-			"imageid0": "lepidodendron:archean_trench",
-			"imageid1": "lepidodendron:archean_trench",
-			"imageid2": "lepidodendron:archean_trench",
-			"imageid3": "lepidodendron:archean_trench",
-			"imageid4": "lepidodendron:archean_trench",
-			"imageid5": "lepidodendron:archean_trench",
-			"imageid6": "lepidodendron:archean_trench",
-			"imageid7": "lepidodendron:archean_trench",
-			"imageid8": "lepidodendron:archean_trench",
-			"imageid9": "lepidodendron:archean_trench",
-			"imageid10": "lepidodendron:archean_trench",
-			"imageid11": "lepidodendron:archean_trench",
-			"imageid12": "lepidodendron:archean_trench",
-			"imageid13": "lepidodendron:archean_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:archean_trench",
-			"imageid0": "lepidodendron:archean_trench",
-			"imageid1": "lepidodendron:archean_trench",
-			"imageid2": "lepidodendron:archean_trench",
-			"imageid3": "lepidodendron:archean_trench",
-			"imageid4": "lepidodendron:archean_trench",
-			"imageid5": "lepidodendron:archean_trench",
-			"imageid6": "lepidodendron:archean_trench",
-			"imageid7": "lepidodendron:archean_trench",
-			"imageid8": "lepidodendron:archean_trench",
-			"imageid9": "lepidodendron:archean_trench",
-			"imageid10": "lepidodendron:archean_trench",
-			"imageid11": "lepidodendron:archean_trench",
-			"imageid12": "lepidodendron:archean_trench",
-			"imageid13": "lepidodendron:archean_trench",
-			"imageid14": "lepidodendron:archean_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:archean_trench",
-			"imageid0": "lepidodendron:archean_trench",
-			"imageid1": "lepidodendron:archean_trench",
-			"imageid2": "lepidodendron:archean_trench",
-			"imageid3": "lepidodendron:archean_trench",
-			"imageid4": "lepidodendron:archean_trench",
-			"imageid5": "lepidodendron:archean_trench",
-			"imageid6": "lepidodendron:archean_trench",
-			"imageid7": "lepidodendron:archean_trench",
-			"imageid8": "lepidodendron:archean_trench",
-			"imageid9": "lepidodendron:archean_trench",
-			"imageid10": "lepidodendron:archean_trench",
-			"imageid11": "lepidodendron:archean_trench",
-			"imageid12": "lepidodendron:archean_trench",
-			"imageid13": "lepidodendron:archean_trench",
-			"imageid14": "lepidodendron:archean_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:archean_trench",
-			"imageid0": "lepidodendron:archean_trench",
-			"imageid1": "lepidodendron:archean_trench",
-			"imageid2": "lepidodendron:archean_trench",
-			"imageid3": "lepidodendron:archean_trench",
-			"imageid4": "lepidodendron:archean_trench",
-			"imageid5": "lepidodendron:archean_trench",
-			"imageid6": "lepidodendron:archean_trench",
-			"imageid7": "lepidodendron:archean_trench",
-			"imageid8": "lepidodendron:archean_trench",
-			"imageid9": "lepidodendron:archean_trench",
-			"imageid10": "lepidodendron:archean_trench",
-			"imageid11": "lepidodendron:archean_trench",
-			"imageid12": "lepidodendron:archean_trench",
-			"imageid13": "lepidodendron:archean_trench",
-			"imageid14": "lepidodendron:archean_trench"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:archean_trench",
-			"imageid0": "lepidodendron:archean_trench",
-			"imageid1": "lepidodendron:archean_trench",
-			"imageid2": "lepidodendron:archean_trench",
-			"imageid3": "lepidodendron:archean_trench",
-			"imageid4": "lepidodendron:archean_trench",
-			"imageid5": "lepidodendron:archean_trench",
-			"imageid6": "lepidodendron:archean_trench",
-			"imageid7": "lepidodendron:archean_trench",
-			"imageid8": "lepidodendron:archean_trench",
-			"imageid9": "lepidodendron:archean_trench",
-			"imageid10": "lepidodendron:archean_trench",
-			"imageid11": "lepidodendron:archean_trench",
-			"imageid12": "lepidodendron:archean_trench",
-			"imageid13": "lepidodendron:archean_trench",
-			"imageid14": "lepidodendron:archean_trench"
-		}
-	]
+  "name": "Abyssal Chasm",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Archean Abyssal Chasm$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/archean_trench",
+      "registry": "lepidodendron:archean_trench"
+    }
+  ]
 }

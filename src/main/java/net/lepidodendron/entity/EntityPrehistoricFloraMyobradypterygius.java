@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -54,7 +56,7 @@ public class EntityPrehistoricFloraMyobradypterygius extends EntityPrehistoricFl
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 10, 5F, this);
 		}
 	}
 
@@ -127,7 +129,7 @@ public class EntityPrehistoricFloraMyobradypterygius extends EntityPrehistoricFl
 				soundevent = this.getAmbientSound();
 			}
 			if (this.getAnimation() == NO_ANIMATION && !world.isRemote) {
-				this.setAnimation(ROAR_ANIMATION);
+				IdleAnimation.start(this, ROAR_ANIMATION);
 				if (soundevent != null)
 				{
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());

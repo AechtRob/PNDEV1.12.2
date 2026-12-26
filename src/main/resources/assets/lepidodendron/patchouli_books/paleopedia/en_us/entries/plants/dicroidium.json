@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dicroidium zuberi",
       "enable_visualize": false,
       "multiblock": {
@@ -92,12 +92,21 @@
           "N": "lepidodendron:dicroidium_leaves_top[check_decay=false,decayable=false,facing=up]",
           "O": "lepidodendron:dicroidium_leaves_worldgen[check_decay=true,decayable=true,facing=up]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:dicroidium_leaves_small_worldgen": 1,
+        "lepidodendron:dicroidium_leaves_top": 1,
+        "lepidodendron:dicroidium_leaves_top[facing=up]": 3
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_dicroidium",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dicroidium"
     }
   ]
 }

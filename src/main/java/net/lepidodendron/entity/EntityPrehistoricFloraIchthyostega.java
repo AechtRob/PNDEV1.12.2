@@ -80,7 +80,7 @@ public class EntityPrehistoricFloraIchthyostega extends EntityPrehistoricFloraSw
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(45, 5, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(45), 5, 5F, this);
 		}
 	}
 

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Eremopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_eremopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eremopteris"
     }
   ]
 }

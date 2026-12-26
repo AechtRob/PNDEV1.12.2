@@ -12,13 +12,35 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pachypteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],
-          ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
+          [
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        ",
+            "        "
+          ],
           [
             "    B   ",
             "  B    B",
@@ -193,12 +215,20 @@
           "A": "lepidodendron:pachypteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
           "B": "lepidodendron:pachypteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:pachypteris_shoot_worldgen": 2,
+        "lepidodendron:pachypteris_log": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_pachypteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pachypteris"
     }
   ]
 }

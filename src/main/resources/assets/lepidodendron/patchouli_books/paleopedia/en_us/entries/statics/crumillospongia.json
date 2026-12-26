@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Porifera$(br)>Demospongiae$(br)>Protomonaxonida$(br)>Hazeliidae"
 		},
 		{
-			"type": "multiblock",
+			"type": "lepidodendron:plant_variant",
 			"name": "Crumillospongia sp.",
 			"enable_visualize": false,
 			"multiblock": {
@@ -35,6 +35,10 @@
 			"advancement": "lepidodendron:pf_adv_book_crumillospongia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crumillospongia"
 		}
 	]
 }

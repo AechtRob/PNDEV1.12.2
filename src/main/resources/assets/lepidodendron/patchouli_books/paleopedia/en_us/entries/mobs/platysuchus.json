@@ -27,21 +27,9 @@
 "type": "lepidodendron:diet",
 "mob": "lepidodendron:prehistoric_flora_platysuchus"
 },
-{
-"type": "lepidodendron:biomelocations1",
-"mob": "lepidodendron:prehistoric_flora_platysuchus"
-},
-{
-"type": "lepidodendron:biomelocations2",
-"mob": "lepidodendron:prehistoric_flora_platysuchus"
-},
-{
-"type": "lepidodendron:biomelocations3",
-"mob": "lepidodendron:prehistoric_flora_platysuchus"
-},
-{
-"type": "lepidodendron:biomelocations4",
-"mob": "lepidodendron:prehistoric_flora_platysuchus"
-}
+        {
+          "type": "lepidodendron:locations",
+          "mob": "lepidodendron:prehistoric_flora_platysuchus"
+        }
 ]
 }

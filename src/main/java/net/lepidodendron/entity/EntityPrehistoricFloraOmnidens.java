@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -89,7 +91,7 @@ public class EntityPrehistoricFloraOmnidens extends EntityPrehistoricFloraAgeabl
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 8, 2.5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 8, 2.5F, this);
 		}
 	}
 
@@ -400,7 +402,7 @@ public class EntityPrehistoricFloraOmnidens extends EntityPrehistoricFloraAgeabl
 		}
 		else {
 			if (this.getLookTick() == 1000 && this.getAnimation() == NO_ANIMATION) {
-				this.setAnimation(LOOK_ANIMATION);
+				IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.setLookTick(0));
 				this.setLookTick((int) Math.round(Math.random() * 1000D));
 			}
 

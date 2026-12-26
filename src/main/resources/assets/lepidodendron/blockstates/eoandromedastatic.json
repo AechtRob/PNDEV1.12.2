@@ -29,6 +29,11 @@
       {"model": "lepidodendron:eoandromedastatic_1"},
       {"model": "lepidodendron:eoandromedastatic_2"},
       {"model": "lepidodendron:eoandromedastatic_3"}
+    ],
+  "facing=down": [
+      {"model": "lepidodendron:eoandromedastatic_1", "x": 180},
+      {"model": "lepidodendron:eoandromedastatic_2", "x": 180},
+      {"model": "lepidodendron:eoandromedastatic_3", "x": 180}
     ]
   }
 }

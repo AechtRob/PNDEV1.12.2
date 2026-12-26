@@ -101,7 +101,7 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			myriapodBuffer.calculateChainSwingBuffer(120, 16, 12.5F, this);
+			myriapodBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 16, 12.5F, this);
 		}
 	}
 

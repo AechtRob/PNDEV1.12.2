@@ -12,19 +12,70 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Eumetazoa$(br)>Vetulocystida$(br)>Vetulocystidae"
 		},
         {
-        "type": "multiblock",
-        "name": "V. catenata",
-        "enable_visualize": false,
-        "multiblock": {
-        "pattern": [
-        [ "1" ],
-        [ "0" ]
-        ],
-        "mapping": {
-        "1": "lepidodendron:vetulocystis",
-        "0": "minecraft:air"
-        }
-        }
+          "type": "lepidodendron:plant_variant",
+          "name": "V. catenata",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:vetulocystis"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:vetulocystis": 0
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "V. catenata",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:vetulocystis"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:vetulocystis": 1
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "V. catenata",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:vetulocystis"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:vetulocystis": 2
+          }
         },
         {	
 			"advancement": "lepidodendron:pf_adv_book_vetulocystis",
@@ -45,6 +96,10 @@
 			"advancement": "lepidodendron:pf_adv_book_vetulocystis",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/vetulocystis"
 		}
 	]
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Synchysidendron",
       "enable_visualize": false,
       "multiblock": {
@@ -433,9 +433,155 @@
       }
     },
     {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Synchysidendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DDD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  C  ",
+            "  A  ",
+            "BA0AB",
+            "  A  ",
+            "  C  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:synchysidendron_log[facing=south]",
+          "A": "lepidodendron:synchysidendron_log[facing=south]",
+          "B": "lepidodendron:synchysidendron_log[facing=west]",
+          "C": "lepidodendron:synchysidendron_log[facing=up]",
+          "D": "lepidodendron:synchysidendron_leaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
       "advancement": "lepidodendron:pf_adv_book_synchysidendron",
       "type": "text",
       "text": "For general details on the Lepidodendrales Order, see $(l:plants/lepidodendron)Lepidodendron$(/l). Synchysidendron is sometimes regarded as a form of Diaphorodendron, or at least derived from it, although it has some distinctive leaf-scar characteristics. Like the majority of these plants it grew during the Carboniferous."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/synchysidendron"
     }
   ]
 }

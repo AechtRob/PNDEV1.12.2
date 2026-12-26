@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Paleogene (Eocene)$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Hymenaea protera",
       "enable_visualize": false,
       "multiblock": {
@@ -734,6 +734,10 @@
       "advancement": "lepidodendron:pf_adv_book_hymenaea",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/hymenaea"
     }
   ]
 }

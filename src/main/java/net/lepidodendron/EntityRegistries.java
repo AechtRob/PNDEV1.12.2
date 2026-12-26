@@ -1693,7 +1693,6 @@ public class EntityRegistries {
         registerEntity("prehistoric_flora_australovenator", EntityPrehistoricFloraAustralovenator.class, LepidodendronMod.ENTITY_AUSTRALOVENATOR, 156,-11322846,-6339560);
         registerEntity("prehistoric_flora_nedcolbertia", EntityPrehistoricFloraNedcolbertia.class, LepidodendronMod.ENTITY_NEDCOLBERTIA, 64,-12569291,-12234370);
         registerEntity("prehistoric_flora_shachemys", EntityPrehistoricFloraShachemys.class, LepidodendronMod.ENTITY_SHACHEMYS, 48,-15463418,-9683701);
-        registerEntity("prehistoric_flora_eosinopteryx", EntityPrehistoricFloraEosinopteryx.class, LepidodendronMod.ENTITY_EOSINOPTERYX, 48,-4414070,-9937840);
         registerEntity("prehistoric_flora_afrovenator", EntityPrehistoricFloraAfrovenator.class, LepidodendronMod.ENTITY_AFROVENATOR, 156,-14147040,-13090236);
         registerEntity("prehistoric_flora_xinjiangtitan", EntityPrehistoricFloraXinjiangtitan.class, LepidodendronMod.ENTITY_XINJIANGTITAN, 156,-8948877,-4607310);
         registerEntity("prehistoric_flora_teinolophos", EntityPrehistoricFloraTeinolophos.class, LepidodendronMod.ENTITY_TEINOLOPHOS, 48,-5473996,-10858428);

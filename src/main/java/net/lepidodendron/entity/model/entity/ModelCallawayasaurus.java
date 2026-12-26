@@ -8,6 +8,7 @@ import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.minecraft.client.model.ModelBox;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.util.math.MathHelper;
 
 public class ModelCallawayasaurus extends ModelBasePalaeopedia {
     private final AdvancedModelRenderer main;
@@ -1001,10 +1002,13 @@ public class ModelCallawayasaurus extends ModelBasePalaeopedia {
 
         //this.body.offsetY = 1.50F;
 
-        this.faceTarget(f3, f4, 5, neck);
-        this.faceTarget(f3, f4, 5, neck2);
-        this.faceTarget(f3, f4, 5, neck3);
-        this.faceTarget(f3, f4, 5, head);
+        float neckYaw = MathHelper.clamp(
+                MathHelper.wrapDegrees(f3), -90F, 90F);
+
+        this.faceTarget(neckYaw, f4, 2, neck);
+        this.faceTarget(neckYaw, f4, 2, neck2);
+        this.faceTarget(neckYaw, f4, 2, neck3);
+        this.faceTarget(neckYaw, f4, 2, head);
 
         AdvancedModelRenderer[] fishTail = {this.tail, this.tail2, this.tail3, this.tail4};
 

@@ -12,12 +12,22 @@
       "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dicksonia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["         ", "         ", "         ", "         ", "         ", "         ", "         ", "         ", "         "],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
           [
             "         ",
             "         ",
@@ -161,12 +171,19 @@
           "Q": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
           "R": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:dicksonia_log": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_dicksonia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dicksonia"
     }
   ]
 }

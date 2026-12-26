@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Tonian - Cryogenian - Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Porifera (?)"
 		},
 		{
-			"type": "multiblock",
-			"name": "O. antiqua",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:otavia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "O. antiqua",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:otavia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:otavia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "O. antiqua",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:otavia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:otavia": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_otavia",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_otavia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/otavia"
 		}
 	]
 }

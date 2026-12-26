@@ -1,106 +1,17 @@
 {
-	"name": "Silty Shore",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_cambrian.png",
-	"category": "lepidodendron:cambrian/cambrian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Cambrian Silty Shore$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cambrian_foreshore",
-			"imageid0": "lepidodendron:cambrian_foreshore",
-			"imageid1": "lepidodendron:cambrian_foreshore",
-			"imageid2": "lepidodendron:cambrian_foreshore",
-			"imageid3": "lepidodendron:cambrian_foreshore",
-			"imageid4": "lepidodendron:cambrian_foreshore",
-			"imageid5": "lepidodendron:cambrian_foreshore",
-			"imageid6": "lepidodendron:cambrian_foreshore",
-			"imageid7": "lepidodendron:cambrian_foreshore",
-			"imageid8": "lepidodendron:cambrian_foreshore",
-			"imageid9": "lepidodendron:cambrian_foreshore",
-			"imageid10": "lepidodendron:cambrian_foreshore",
-			"imageid11": "lepidodendron:cambrian_foreshore",
-			"imageid12": "lepidodendron:cambrian_foreshore",
-			"imageid13": "lepidodendron:cambrian_foreshore"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cambrian_foreshore",
-			"imageid0": "lepidodendron:cambrian_foreshore",
-			"imageid1": "lepidodendron:cambrian_foreshore",
-			"imageid2": "lepidodendron:cambrian_foreshore",
-			"imageid3": "lepidodendron:cambrian_foreshore",
-			"imageid4": "lepidodendron:cambrian_foreshore",
-			"imageid5": "lepidodendron:cambrian_foreshore",
-			"imageid6": "lepidodendron:cambrian_foreshore",
-			"imageid7": "lepidodendron:cambrian_foreshore",
-			"imageid8": "lepidodendron:cambrian_foreshore",
-			"imageid9": "lepidodendron:cambrian_foreshore",
-			"imageid10": "lepidodendron:cambrian_foreshore",
-			"imageid11": "lepidodendron:cambrian_foreshore",
-			"imageid12": "lepidodendron:cambrian_foreshore",
-			"imageid13": "lepidodendron:cambrian_foreshore",
-			"imageid14": "lepidodendron:cambrian_foreshore"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cambrian_foreshore",
-			"imageid0": "lepidodendron:cambrian_foreshore",
-			"imageid1": "lepidodendron:cambrian_foreshore",
-			"imageid2": "lepidodendron:cambrian_foreshore",
-			"imageid3": "lepidodendron:cambrian_foreshore",
-			"imageid4": "lepidodendron:cambrian_foreshore",
-			"imageid5": "lepidodendron:cambrian_foreshore",
-			"imageid6": "lepidodendron:cambrian_foreshore",
-			"imageid7": "lepidodendron:cambrian_foreshore",
-			"imageid8": "lepidodendron:cambrian_foreshore",
-			"imageid9": "lepidodendron:cambrian_foreshore",
-			"imageid10": "lepidodendron:cambrian_foreshore",
-			"imageid11": "lepidodendron:cambrian_foreshore",
-			"imageid12": "lepidodendron:cambrian_foreshore",
-			"imageid13": "lepidodendron:cambrian_foreshore",
-			"imageid14": "lepidodendron:cambrian_foreshore"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cambrian_foreshore",
-			"imageid0": "lepidodendron:cambrian_foreshore",
-			"imageid1": "lepidodendron:cambrian_foreshore",
-			"imageid2": "lepidodendron:cambrian_foreshore",
-			"imageid3": "lepidodendron:cambrian_foreshore",
-			"imageid4": "lepidodendron:cambrian_foreshore",
-			"imageid5": "lepidodendron:cambrian_foreshore",
-			"imageid6": "lepidodendron:cambrian_foreshore",
-			"imageid7": "lepidodendron:cambrian_foreshore",
-			"imageid8": "lepidodendron:cambrian_foreshore",
-			"imageid9": "lepidodendron:cambrian_foreshore",
-			"imageid10": "lepidodendron:cambrian_foreshore",
-			"imageid11": "lepidodendron:cambrian_foreshore",
-			"imageid12": "lepidodendron:cambrian_foreshore",
-			"imageid13": "lepidodendron:cambrian_foreshore",
-			"imageid14": "lepidodendron:cambrian_foreshore"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cambrian_foreshore",
-			"imageid0": "lepidodendron:cambrian_foreshore",
-			"imageid1": "lepidodendron:cambrian_foreshore",
-			"imageid2": "lepidodendron:cambrian_foreshore",
-			"imageid3": "lepidodendron:cambrian_foreshore",
-			"imageid4": "lepidodendron:cambrian_foreshore",
-			"imageid5": "lepidodendron:cambrian_foreshore",
-			"imageid6": "lepidodendron:cambrian_foreshore",
-			"imageid7": "lepidodendron:cambrian_foreshore",
-			"imageid8": "lepidodendron:cambrian_foreshore",
-			"imageid9": "lepidodendron:cambrian_foreshore",
-			"imageid10": "lepidodendron:cambrian_foreshore",
-			"imageid11": "lepidodendron:cambrian_foreshore",
-			"imageid12": "lepidodendron:cambrian_foreshore",
-			"imageid13": "lepidodendron:cambrian_foreshore",
-			"imageid14": "lepidodendron:cambrian_foreshore"
-		}
-	]
+  "name": "Silty Shore",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_cambrian.png",
+  "category": "lepidodendron:cambrian/cambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Cambrian Silty Shore$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cambrian_biomes/cambrian_foreshore",
+      "registry": "lepidodendron:cambrian_foreshore"
+    }
+  ]
 }

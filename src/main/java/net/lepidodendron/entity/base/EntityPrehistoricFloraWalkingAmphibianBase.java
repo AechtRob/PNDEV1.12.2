@@ -85,6 +85,11 @@ public abstract class EntityPrehistoricFloraWalkingAmphibianBase extends EntityP
         return (this.world.getBlockState(this.getPosition()).getMaterial() == Material.WATER) || this.isInsideOfMaterial(Material.WATER) || this.isInsideOfMaterial(Material.CORAL);
     }
 
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedWalkingAmphibian() <= 0;
+    }
+
     protected abstract float getAISpeedWalkingAmphibian();
 
     protected void initEntityAI() {}
@@ -140,7 +145,7 @@ public abstract class EntityPrehistoricFloraWalkingAmphibianBase extends EntityP
         if (this.isReallyInWater()) return;
         if (this.getAnimation() != null) {
             if (this.getAnimation() == NO_ANIMATION && !world.isRemote) {
-                this.setAnimation(ROAR_ANIMATION);
+                IdleAnimation.start(this, ROAR_ANIMATION);
                 SoundEvent soundevent = this.getAmbientSound();
 
                 if (soundevent != null)

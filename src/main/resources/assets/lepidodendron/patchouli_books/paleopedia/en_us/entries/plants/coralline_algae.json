@@ -12,25 +12,31 @@
       "text": "$(l)Temporal Range:$() [Ordovician - Silurian - Devonian - Carboniferous - Permian - ] Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over stone, dirt, clay or sand."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Coralline Algae",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
-            "1"
+            "   ",
+            " 1 ",
+            "   "
           ],
           [
-            "A"
+            "AAA",
+            "AAA",
+            "AAA"
           ],
           [
-            "0"
+            "   ",
+            " 0 ",
+            "   "
           ]
         ],
         "mapping": {
           "0": "minecraft:air",
           "1": "lepidodendron:coralline_algae",
-          "A": "minecraft:air"
+          "A": "minecraft:water[level=0]"
         }
       }
     },
@@ -38,6 +44,10 @@
       "advancement": "lepidodendron:pf_adv_book_coralline_algae",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/coralline_algae"
     }
   ]
 }

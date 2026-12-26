@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Ptilozamites",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:ptilozamites"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:ptilozamites": 3
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_ptilozamites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ptilozamites"
     }
   ]
 }

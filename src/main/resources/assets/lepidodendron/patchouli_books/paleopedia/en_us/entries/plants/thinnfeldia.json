@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Thinnfeldia",
       "enable_visualize": false,
       "multiblock": {
@@ -111,12 +111,20 @@
           "E": "lepidodendron:thinnfeldia_shoot_worldgen[facing=north]",
           "F": "lepidodendron:thinnfeldia_shoot_worldgen[facing=south]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:thinnfeldia_log": 2,
+        "lepidodendron:thinnfeldia_shoot_worldgen": 3
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_thinnfeldia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/thinnfeldia"
     }
   ]
 }

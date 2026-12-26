@@ -1,106 +1,17 @@
 {
-	"name": "Shallow Atlantic Ocean",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
-	"category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Early Cretaceous Shallow Atlantic Ocean$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid0": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid1": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid2": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid3": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid4": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid5": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid6": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid7": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid8": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid9": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid10": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid11": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid12": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid13": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid0": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid1": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid2": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid3": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid4": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid5": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid6": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid7": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid8": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid9": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid10": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid11": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid12": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid13": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid14": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid0": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid1": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid2": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid3": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid4": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid5": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid6": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid7": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid8": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid9": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid10": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid11": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid12": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid13": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid14": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid0": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid1": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid2": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid3": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid4": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid5": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid6": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid7": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid8": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid9": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid10": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid11": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid12": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid13": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid14": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid0": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid1": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid2": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid3": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid4": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid5": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid6": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid7": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid8": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid9": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid10": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid11": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid12": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid13": "lepidodendron:cretaceous_early_ocean_shore_atlantic",
-			"imageid14": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
-		}
-	]
+  "name": "Shallow Atlantic Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Early Cretaceous Shallow Atlantic Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic",
+      "registry": "lepidodendron:cretaceous_early_ocean_shore_atlantic"
+    }
+  ]
 }

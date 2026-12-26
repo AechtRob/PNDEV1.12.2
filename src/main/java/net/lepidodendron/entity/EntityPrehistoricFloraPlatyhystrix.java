@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -76,7 +78,7 @@ public class EntityPrehistoricFloraPlatyhystrix extends EntityPrehistoricFloraSw
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 5, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 5, 5F, this);
 		}
 	}
 
@@ -278,11 +280,11 @@ public class EntityPrehistoricFloraPlatyhystrix extends EntityPrehistoricFloraSw
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			int next = rand.nextInt(100);
 			if (next < 33) {
-				this.setAnimation(LICK_LEFT_ANIMATION);
+				IdleAnimation.start(this, LICK_LEFT_ANIMATION, mob -> mob.standCooldown = 1000);
 			} else if (next < 66) {
-				this.setAnimation(LICK_RIGHT_ANIMATION);
+				IdleAnimation.start(this, LICK_RIGHT_ANIMATION, mob -> mob.standCooldown = 1000);
 			} else {
-				this.setAnimation(LOOK_ANIMATION);
+				IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.standCooldown = 1000);
 
 			}
 			this.standCooldown = 1000;

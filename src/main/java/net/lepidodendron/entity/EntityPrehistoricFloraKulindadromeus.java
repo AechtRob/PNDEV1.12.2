@@ -196,7 +196,7 @@ public class EntityPrehistoricFloraKulindadromeus extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(60, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(60), 10, 5F, this);
 		}
 	}
 
@@ -370,39 +370,13 @@ public class EntityPrehistoricFloraKulindadromeus extends EntityPrehistoricFlora
 	}
 
 	@Override
+	protected float adultDrinkReach() {
+		return 1F;
+	}
+
+	@Override
 	public boolean isDrinking() {
-		boolean test = (this.getPFDrinking() <= 0
-				&& !world.isRemote
-				&& !this.getIsFast()
-				&& !this.getIsMoving()
-				&& this.DRINK_ANIMATION.getDuration() > 0
-				&& this.getAnimation() == NO_ANIMATION
-				&& !this.isReallyInWater()
-				&&
-				(this.world.getBlockState(this.getPosition().north().down()).getMaterial() == Material.WATER
-						|| this.world.getBlockState(this.getPosition().south().down()).getMaterial() == Material.WATER
-						|| this.world.getBlockState(this.getPosition().east().down()).getMaterial() == Material.WATER
-						|| this.world.getBlockState(this.getPosition().west().down()).getMaterial() == Material.WATER
-				)
-		);
-		if (test) {
-			//Which one is water?
-			EnumFacing facing = null;
-			if (this.world.getBlockState(this.getPosition().north().down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.NORTH;
-			} else if (this.world.getBlockState(this.getPosition().south().down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.SOUTH;
-			} else if (this.world.getBlockState(this.getPosition().east().down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.EAST;
-			} else if (this.world.getBlockState(this.getPosition().west().down()).getMaterial() == Material.WATER) {
-				facing = EnumFacing.WEST;
-			}
-			if (facing != null) {
-				this.setDrinkingFrom(this.getPosition().offset(facing));
-				this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-			}
-		}
-		return test;
+		return !getIsMoving() && aimAtWater();
 	}
 
 	@Override

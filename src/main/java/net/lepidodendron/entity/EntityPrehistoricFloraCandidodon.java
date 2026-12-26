@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -307,7 +309,7 @@ public class EntityPrehistoricFloraCandidodon extends EntityPrehistoricFloraDiic
 				(this.world.getBlockState(entityPos.down()).getMaterial() == Material.GRASS ||
 						this.world.getBlockState(entityPos.down()).getMaterial() == Material.SAND ||
 						this.world.getBlockState(entityPos.down()).getMaterial() == Material.GROUND)) {
-			this.setAnimation(STAND_ANIMATION);
+			IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 3000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.

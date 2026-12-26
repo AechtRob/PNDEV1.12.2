@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Near water$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dollyphyton",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_dollyphyton",
       "type": "text",
       "text": "Dollyphyton and Edwardsiphyton are somewhat contentious fossils found in the Douglas Lake Member of the Lenoir Limestone. The fossil impressions are not easy to interpret but Dollyphyton resembles mosses of the same group as modern Sphagnum."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dollyphyton"
     }
   ]
 }

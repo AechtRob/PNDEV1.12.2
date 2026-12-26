@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Cambrian - Permian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Orthida"
 		},
 		{
-			"type": "multiblock",
-			"name": "Orthida",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					["1"],
-					["0"]
-				],
-				"mapping": {
-					"1": "lepidodendron:brachiopod_orthid[facing=east]",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 5
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_orthid",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_orthid",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiopod_orthid"
 		}
 	]
 }

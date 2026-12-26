@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -48,7 +50,6 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 	public Animation PREEN_ANIMATION;
 	public Animation RELAX_ANIMATION;
 	private int standCooldown = 750 + getRNG().nextInt(751);
-	public Animation NOISE_ANIMATION;
 	public int ambientSoundTime;
 	public EntityPrehistoricFloraDeinonychus(World world) {
 		super(world);
@@ -58,7 +59,6 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 		maxHeight = 0.9F;
 		maxHealthAgeable = 20.0D;
 		STAND_ANIMATION = Animation.create(140);//alert
-		NOISE_ANIMATION = Animation.create(15);
 		PREEN_ANIMATION = Animation.create(140);
 		RELAX_ANIMATION = Animation.create(425);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -95,7 +95,7 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -126,7 +126,7 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getNoiseLength() {
-		return 40;
+		return 15;
 	} //Roar
 
 	@Override
@@ -302,9 +302,9 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 				//Random sound animations
 				if (this.getAnimation() == NO_ANIMATION) {
 					if(next > 7) {
-						this.setAnimation(NOISE_ANIMATION);
+						IdleAnimation.start(this, NOISE_ANIMATION);
 					} else {
-						this.setAnimation(ROAR_ANIMATION);
+						IdleAnimation.start(this, ROAR_ANIMATION);
 					}
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
@@ -317,11 +317,11 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 			int num = rand.nextInt(15);
 			System.out.println(num);
 			if(num >=0 && num < 5) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 1500);
 			} else if (num >= 5 && num < 10) {
-				this.setAnimation(PREEN_ANIMATION);
+				IdleAnimation.start(this, PREEN_ANIMATION, mob -> mob.standCooldown = 1500);
 			} else {
-				this.setAnimation(RELAX_ANIMATION);
+				IdleAnimation.startRest(this, RELAX_ANIMATION, mob -> mob.standCooldown = 1500);
 			}
 			this.standCooldown = 1500;
 		}

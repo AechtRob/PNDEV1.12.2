@@ -500,6 +500,7 @@ public class ModelEuropasaurus extends ModelBasePalaeopedia {
         }
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) { //The graze anim
             animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            this.Neck1.rotateAngleX -= ee.wadingDrinkPitch(partialTickTime);
         }
         else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The noise anim
             animNoise(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -89,7 +91,7 @@ public class EntityPrehistoricFloraAcrocanthosaurus extends EntityPrehistoricFlo
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -290,10 +292,10 @@ public class EntityPrehistoricFloraAcrocanthosaurus extends EntityPrehistoricFlo
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 			if (rand.nextInt(2) == 0) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 3000);
 			}
 			else {
-				this.setAnimation(RELAX_ANIMATION);
+				IdleAnimation.startRest(this, RELAX_ANIMATION, mob -> mob.standCooldown = 3000);
 			}
 			this.standCooldown = 3000;
 		}

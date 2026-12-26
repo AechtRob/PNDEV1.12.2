@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pietzschia",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:pietzschia"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:pietzschia": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_pietzschia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pietzschia"
     }
   ]
 }

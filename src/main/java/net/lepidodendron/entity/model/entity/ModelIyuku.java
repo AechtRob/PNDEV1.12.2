@@ -676,6 +676,9 @@ public class ModelIyuku extends ModelBasePalaeopedia {
         }
 
 
+        if (ee.getAnimation() == ee.GRAZE_ANIMATION) {
+            animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+        }
     }
     public void animGraze(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraIyuku entity = (EntityPrehistoricFloraIyuku) entitylivingbaseIn;

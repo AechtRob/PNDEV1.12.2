@@ -1,0 +1,49 @@
+{
+  "name": "Algae, Red Leafy",
+  "read_by_default": true,
+  "icon": "lepidodendron:red_leafy_algae",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_red",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_red",
+      "title": "Red Leafy Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician onwards$(br2)$(l)Habitat:$() under water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Red Leafy Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:red_leafy_algae"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:red_leafy_algae": 0
+      }
+    },
+    {
+      "type": "text",
+      "advancement": "lepidodendron:pf_adv_book_algae_red",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/red_leafy_algae"
+    }
+  ]
+}

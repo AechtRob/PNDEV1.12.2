@@ -48,10 +48,10 @@ public class EntityPrehistoricFloraCratochelone extends EntityPrehistoricFloraSw
 
 	public EntityPrehistoricFloraCratochelone(World world) {
 		super(world);
-		setSize(0.7F, 0.5F);
+		setSize(2.2F, 0.7F);
 		minWidth = 0.1F;
-		maxWidth = 0.7F;
-		maxHeight = 0.5F;
+		maxWidth = 2.2F;
+		maxHeight = 0.7F;
 		maxHealthAgeable = 50.0D;
 		EAT_ANIMATION = Animation.create(40);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -65,7 +65,7 @@ public class EntityPrehistoricFloraCratochelone extends EntityPrehistoricFloraSw
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 

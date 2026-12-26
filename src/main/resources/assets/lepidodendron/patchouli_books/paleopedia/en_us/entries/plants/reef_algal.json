@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Ordovician, Triassic$(br2)$(l)Habitat:$() Marine$(br2)$(l)Method of Obtaining:$() Silktouch Pickaxe"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Algal Reef",
       "enable_visualize": false,
       "multiblock": {
@@ -44,9 +44,12 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:algal_reef",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:algal_reef[facing=north,var=false,up=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:algal_reef": 0
       }
     },
     {
@@ -58,6 +61,10 @@
       "advancement": "lepidodendron:pf_adv_book_reef_algal",
       "type": "text",
       "text": "The earliest fossils with certain-knowledge date only from the Miocene, although there is a more general consensus that macroscopic brown algae existed by the Jurassic period. Meanwhile Red algae has records dating as far back as 1.6 billion years ago, although these early forms most likely didn't form great reefs."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/reef_algal"
     }
   ]
 }

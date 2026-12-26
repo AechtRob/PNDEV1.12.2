@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -61,7 +63,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 		maxHeight = 0.9F;
 		maxHealthAgeable = 25;
 		//STAND_ANIMATION = Animation.create(145);
-		NOISE_ANIMATION = Animation.create(20);
+		NOISE_ANIMATION = Animation.create(25);
 		LOOK_ANIMATION = Animation.create(70);
 
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -80,7 +82,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -332,7 +334,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 				//Random sound animations
 				if (this.getAnimation() == NO_ANIMATION) {
 
-					this.setAnimation(NOISE_ANIMATION);
+					IdleAnimation.start(this, NOISE_ANIMATION);
 
 					//System.err.println("Playing noise sound on remote: " + (world.isRemote));
 					this.playSound(soundevent, this.getSoundVolume(), this.getSoundPitch());
@@ -344,7 +346,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 			if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 					&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 				//if (next < 5) {
-					this.setAnimation(LOOK_ANIMATION);
+					IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.standCooldown = 2000);
 				//} else {
 					//this.setAnimation(SCRATCH_ANIMATION);
 				//}

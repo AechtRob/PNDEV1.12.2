@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraPlesiosaurus extends EntityPrehistoricFloraAg
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(20, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(20), 10, 5F, this);
 		}
 	}
 

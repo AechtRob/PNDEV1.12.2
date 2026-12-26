@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Graptolithina$(br)>Dendroidea$(br)>Dendrograptidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "D. rigidus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:dendrograptus",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. rigidus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dendrograptus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dendrograptus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. rigidus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dendrograptus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dendrograptus": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_dendrograptus",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_dendrograptus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/dendrograptus"
 		}
 	]
 }

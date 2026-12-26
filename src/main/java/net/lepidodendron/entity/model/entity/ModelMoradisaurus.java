@@ -2943,6 +2943,9 @@ public class ModelMoradisaurus extends ModelBasePalaeopedia {
             animRoar(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+        }
     }
 
     public void animate(IAnimatedEntity entity, float f, float f1, float f2, float f3, float f4, float f5) {

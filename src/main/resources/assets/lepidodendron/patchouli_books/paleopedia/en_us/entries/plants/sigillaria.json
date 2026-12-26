@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Devonian-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sigillaria",
       "enable_visualize": false,
       "multiblock": {
@@ -392,6 +392,9 @@
           "J": "lepidodendron:sigillaria_strobilus[facing=north]",
           "K": "lepidodendron:sigillaria_strobilus[facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:sigillaria_shoot_top": 0
       }
     },
     {
@@ -403,6 +406,10 @@
       "advancement": "lepidodendron:pf_adv_book_sigillaria",
       "type": "text",
       "text": "The shoots of the plant were not expanded out but remained in a bushy mop of long thin leaves at the top of the stems. The stems sometimes branched, leading to plants with more than one bottlebrush-like crown. Sigillaria grew in coal swamps but is also found in drier, floodplain-like or river-like environments."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sigillaria"
     }
   ]
 }

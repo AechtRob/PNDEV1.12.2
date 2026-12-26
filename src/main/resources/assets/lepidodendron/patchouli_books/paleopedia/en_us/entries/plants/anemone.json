@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,152 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "minecraft:air",
-          "1": "lepidodendron:anemone"
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 5
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 10
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 15
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 16
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:anemone",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anemone": 17
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_anemone",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/anemone"
     }
   ]
 }

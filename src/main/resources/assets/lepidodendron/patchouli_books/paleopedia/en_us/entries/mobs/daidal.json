@@ -43,19 +43,7 @@
 			"mob": "lepidodendron:prehistoric_flora_daidal"
 		},
 		{
-			"type": "lepidodendron:biomelocations1",
-			"mob": "lepidodendron:prehistoric_flora_daidal"
-		},
-		{
-			"type": "lepidodendron:biomelocations2",
-			"mob": "lepidodendron:prehistoric_flora_daidal"
-		},
-		{
-			"type": "lepidodendron:biomelocations3",
-			"mob": "lepidodendron:prehistoric_flora_daidal"
-		},
-		{
-			"type": "lepidodendron:biomelocations4",
+			"type": "lepidodendron:locations",
 			"mob": "lepidodendron:prehistoric_flora_daidal"
 		}
 	]

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Adoketophyton",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:adoketophyton_spore"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:adoketophyton_spore": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_adoketophyton",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/adoketophyton"
     }
   ]
 }

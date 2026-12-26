@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Medullosa",
       "enable_visualize": false,
       "multiblock": {
@@ -59,6 +59,10 @@
       "advancement": "lepidodendron:pf_adv_book_medullosales",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/medullosales"
     }
   ]
 }

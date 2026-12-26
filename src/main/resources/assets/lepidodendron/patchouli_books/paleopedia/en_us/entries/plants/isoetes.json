@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Isoetes",
       "enable_visualize": false,
       "multiblock": {
@@ -28,7 +28,7 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
+          "0": "minecraft:water[level=0]",
           "1": "lepidodendron:isoetes",
           "A": "minecraft:air"
         }
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_isoetes",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/isoetes"
     }
   ]
 }

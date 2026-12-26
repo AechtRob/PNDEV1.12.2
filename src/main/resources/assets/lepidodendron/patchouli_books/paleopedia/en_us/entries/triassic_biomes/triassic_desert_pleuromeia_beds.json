@@ -1,106 +1,17 @@
 {
-	"name": "Desert Pleuromeia Beds",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Desert Pleuromeia Beds$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid0": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid1": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid2": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid3": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid4": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid5": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid6": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid7": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid8": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid9": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid10": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid11": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid12": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid13": "lepidodendron:triassic_desert_pleuromeia_beds"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid0": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid1": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid2": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid3": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid4": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid5": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid6": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid7": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid8": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid9": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid10": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid11": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid12": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid13": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid14": "lepidodendron:triassic_desert_pleuromeia_beds"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid0": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid1": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid2": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid3": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid4": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid5": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid6": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid7": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid8": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid9": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid10": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid11": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid12": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid13": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid14": "lepidodendron:triassic_desert_pleuromeia_beds"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid0": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid1": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid2": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid3": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid4": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid5": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid6": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid7": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid8": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid9": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid10": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid11": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid12": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid13": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid14": "lepidodendron:triassic_desert_pleuromeia_beds"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid0": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid1": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid2": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid3": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid4": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid5": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid6": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid7": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid8": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid9": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid10": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid11": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid12": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid13": "lepidodendron:triassic_desert_pleuromeia_beds",
-			"imageid14": "lepidodendron:triassic_desert_pleuromeia_beds"
-		}
-	]
+  "name": "Desert Pleuromeia Beds",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Desert Pleuromeia Beds$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_desert_pleuromeia_beds",
+      "registry": "lepidodendron:triassic_desert_pleuromeia_beds"
+    }
+  ]
 }

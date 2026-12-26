@@ -1,106 +1,17 @@
 {
-	"name": "Estuary",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Estuary$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_estuary",
-			"imageid0": "lepidodendron:triassic_estuary",
-			"imageid1": "lepidodendron:triassic_estuary",
-			"imageid2": "lepidodendron:triassic_estuary",
-			"imageid3": "lepidodendron:triassic_estuary",
-			"imageid4": "lepidodendron:triassic_estuary",
-			"imageid5": "lepidodendron:triassic_estuary",
-			"imageid6": "lepidodendron:triassic_estuary",
-			"imageid7": "lepidodendron:triassic_estuary",
-			"imageid8": "lepidodendron:triassic_estuary",
-			"imageid9": "lepidodendron:triassic_estuary",
-			"imageid10": "lepidodendron:triassic_estuary",
-			"imageid11": "lepidodendron:triassic_estuary",
-			"imageid12": "lepidodendron:triassic_estuary",
-			"imageid13": "lepidodendron:triassic_estuary"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_estuary",
-			"imageid0": "lepidodendron:triassic_estuary",
-			"imageid1": "lepidodendron:triassic_estuary",
-			"imageid2": "lepidodendron:triassic_estuary",
-			"imageid3": "lepidodendron:triassic_estuary",
-			"imageid4": "lepidodendron:triassic_estuary",
-			"imageid5": "lepidodendron:triassic_estuary",
-			"imageid6": "lepidodendron:triassic_estuary",
-			"imageid7": "lepidodendron:triassic_estuary",
-			"imageid8": "lepidodendron:triassic_estuary",
-			"imageid9": "lepidodendron:triassic_estuary",
-			"imageid10": "lepidodendron:triassic_estuary",
-			"imageid11": "lepidodendron:triassic_estuary",
-			"imageid12": "lepidodendron:triassic_estuary",
-			"imageid13": "lepidodendron:triassic_estuary",
-			"imageid14": "lepidodendron:triassic_estuary"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_estuary",
-			"imageid0": "lepidodendron:triassic_estuary",
-			"imageid1": "lepidodendron:triassic_estuary",
-			"imageid2": "lepidodendron:triassic_estuary",
-			"imageid3": "lepidodendron:triassic_estuary",
-			"imageid4": "lepidodendron:triassic_estuary",
-			"imageid5": "lepidodendron:triassic_estuary",
-			"imageid6": "lepidodendron:triassic_estuary",
-			"imageid7": "lepidodendron:triassic_estuary",
-			"imageid8": "lepidodendron:triassic_estuary",
-			"imageid9": "lepidodendron:triassic_estuary",
-			"imageid10": "lepidodendron:triassic_estuary",
-			"imageid11": "lepidodendron:triassic_estuary",
-			"imageid12": "lepidodendron:triassic_estuary",
-			"imageid13": "lepidodendron:triassic_estuary",
-			"imageid14": "lepidodendron:triassic_estuary"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_estuary",
-			"imageid0": "lepidodendron:triassic_estuary",
-			"imageid1": "lepidodendron:triassic_estuary",
-			"imageid2": "lepidodendron:triassic_estuary",
-			"imageid3": "lepidodendron:triassic_estuary",
-			"imageid4": "lepidodendron:triassic_estuary",
-			"imageid5": "lepidodendron:triassic_estuary",
-			"imageid6": "lepidodendron:triassic_estuary",
-			"imageid7": "lepidodendron:triassic_estuary",
-			"imageid8": "lepidodendron:triassic_estuary",
-			"imageid9": "lepidodendron:triassic_estuary",
-			"imageid10": "lepidodendron:triassic_estuary",
-			"imageid11": "lepidodendron:triassic_estuary",
-			"imageid12": "lepidodendron:triassic_estuary",
-			"imageid13": "lepidodendron:triassic_estuary",
-			"imageid14": "lepidodendron:triassic_estuary"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_estuary",
-			"imageid0": "lepidodendron:triassic_estuary",
-			"imageid1": "lepidodendron:triassic_estuary",
-			"imageid2": "lepidodendron:triassic_estuary",
-			"imageid3": "lepidodendron:triassic_estuary",
-			"imageid4": "lepidodendron:triassic_estuary",
-			"imageid5": "lepidodendron:triassic_estuary",
-			"imageid6": "lepidodendron:triassic_estuary",
-			"imageid7": "lepidodendron:triassic_estuary",
-			"imageid8": "lepidodendron:triassic_estuary",
-			"imageid9": "lepidodendron:triassic_estuary",
-			"imageid10": "lepidodendron:triassic_estuary",
-			"imageid11": "lepidodendron:triassic_estuary",
-			"imageid12": "lepidodendron:triassic_estuary",
-			"imageid13": "lepidodendron:triassic_estuary",
-			"imageid14": "lepidodendron:triassic_estuary"
-		}
-	]
+  "name": "Estuary",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Estuary$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_estuary",
+      "registry": "lepidodendron:triassic_estuary"
+    }
+  ]
 }

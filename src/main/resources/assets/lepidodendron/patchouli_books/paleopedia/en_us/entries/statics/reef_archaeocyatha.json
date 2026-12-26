@@ -12,21 +12,472 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>$(o)Archaeocyatha"
 		},
 		{
-			"type": "multiblock",
-			"name": "Archaeocyatha",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "   ","   ","   " ],
-					[ "   "," 1 ","   " ],
-					[ "  1","11 "," 1 " ],
-					[ "   "," 0 ","   " ]
-				],
-				"mapping": {
-					"1": "lepidodendron:archaeocyatha",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 5
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 6
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 7
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 8
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 9
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 10
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 11
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Archaeocyatha",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "  1",
+		        "11 ",
+		        " 1 "
+		      ],
+		      [
+		        "   ",
+		        " 0 ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:archaeocyatha"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:archaeocyatha": 12
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_archaeocyatha",
@@ -37,6 +488,10 @@
 			"advancement": "lepidodendron:pf_adv_book_reef_archaeocyatha",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_archaeocyatha"
 		}
 	]
 }

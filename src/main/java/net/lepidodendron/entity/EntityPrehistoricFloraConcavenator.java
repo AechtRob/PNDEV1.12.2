@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -44,7 +46,6 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 	public int ambientSoundTime;
 	public Animation SCRATCH_ANIMATION;
 	private int standCooldown = 1500 + getRNG().nextInt(1501);
-	public static Animation NOISE_ANIMATION;
 
 	public EntityPrehistoricFloraConcavenator(World world) {
 		super(world);
@@ -57,7 +58,6 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		NOISE_ANIMATION = Animation.create(this.getNoiseLength());
 	}
 
 	public int getNoiseLength() {
@@ -68,7 +68,7 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -85,7 +85,7 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 		//Alert animation
 		if ((!this.world.isRemote) && this.getEatTarget() == null && this.getAttackTarget() == null && this.getRevengeTarget() == null
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
-			this.setAnimation(SCRATCH_ANIMATION);
+			IdleAnimation.startRest(this, SCRATCH_ANIMATION, mob -> mob.standCooldown = 3000);
 			this.standCooldown = 2000;
 		}
 		//forces animation to return to base pose by grabbing the last tick and setting it to that.
@@ -103,7 +103,7 @@ public class EntityPrehistoricFloraConcavenator extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION, NOISE_ANIMATION};
 	}
 
 	@Override

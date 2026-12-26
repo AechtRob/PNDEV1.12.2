@@ -1,106 +1,17 @@
 {
-	"name": "Ediacaran Shallow Reef",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Ediacaran Shallow Reef$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:ediacaran_shallow_reef",
-			"imageid0": "lepidodendron:ediacaran_shallow_reef",
-			"imageid1": "lepidodendron:ediacaran_shallow_reef",
-			"imageid2": "lepidodendron:ediacaran_shallow_reef",
-			"imageid3": "lepidodendron:ediacaran_shallow_reef",
-			"imageid4": "lepidodendron:ediacaran_shallow_reef",
-			"imageid5": "lepidodendron:ediacaran_shallow_reef",
-			"imageid6": "lepidodendron:ediacaran_shallow_reef",
-			"imageid7": "lepidodendron:ediacaran_shallow_reef",
-			"imageid8": "lepidodendron:ediacaran_shallow_reef",
-			"imageid9": "lepidodendron:ediacaran_shallow_reef",
-			"imageid10": "lepidodendron:ediacaran_shallow_reef",
-			"imageid11": "lepidodendron:ediacaran_shallow_reef",
-			"imageid12": "lepidodendron:ediacaran_shallow_reef",
-			"imageid13": "lepidodendron:ediacaran_shallow_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:ediacaran_shallow_reef",
-			"imageid0": "lepidodendron:ediacaran_shallow_reef",
-			"imageid1": "lepidodendron:ediacaran_shallow_reef",
-			"imageid2": "lepidodendron:ediacaran_shallow_reef",
-			"imageid3": "lepidodendron:ediacaran_shallow_reef",
-			"imageid4": "lepidodendron:ediacaran_shallow_reef",
-			"imageid5": "lepidodendron:ediacaran_shallow_reef",
-			"imageid6": "lepidodendron:ediacaran_shallow_reef",
-			"imageid7": "lepidodendron:ediacaran_shallow_reef",
-			"imageid8": "lepidodendron:ediacaran_shallow_reef",
-			"imageid9": "lepidodendron:ediacaran_shallow_reef",
-			"imageid10": "lepidodendron:ediacaran_shallow_reef",
-			"imageid11": "lepidodendron:ediacaran_shallow_reef",
-			"imageid12": "lepidodendron:ediacaran_shallow_reef",
-			"imageid13": "lepidodendron:ediacaran_shallow_reef",
-			"imageid14": "lepidodendron:ediacaran_shallow_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:ediacaran_shallow_reef",
-			"imageid0": "lepidodendron:ediacaran_shallow_reef",
-			"imageid1": "lepidodendron:ediacaran_shallow_reef",
-			"imageid2": "lepidodendron:ediacaran_shallow_reef",
-			"imageid3": "lepidodendron:ediacaran_shallow_reef",
-			"imageid4": "lepidodendron:ediacaran_shallow_reef",
-			"imageid5": "lepidodendron:ediacaran_shallow_reef",
-			"imageid6": "lepidodendron:ediacaran_shallow_reef",
-			"imageid7": "lepidodendron:ediacaran_shallow_reef",
-			"imageid8": "lepidodendron:ediacaran_shallow_reef",
-			"imageid9": "lepidodendron:ediacaran_shallow_reef",
-			"imageid10": "lepidodendron:ediacaran_shallow_reef",
-			"imageid11": "lepidodendron:ediacaran_shallow_reef",
-			"imageid12": "lepidodendron:ediacaran_shallow_reef",
-			"imageid13": "lepidodendron:ediacaran_shallow_reef",
-			"imageid14": "lepidodendron:ediacaran_shallow_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:ediacaran_shallow_reef",
-			"imageid0": "lepidodendron:ediacaran_shallow_reef",
-			"imageid1": "lepidodendron:ediacaran_shallow_reef",
-			"imageid2": "lepidodendron:ediacaran_shallow_reef",
-			"imageid3": "lepidodendron:ediacaran_shallow_reef",
-			"imageid4": "lepidodendron:ediacaran_shallow_reef",
-			"imageid5": "lepidodendron:ediacaran_shallow_reef",
-			"imageid6": "lepidodendron:ediacaran_shallow_reef",
-			"imageid7": "lepidodendron:ediacaran_shallow_reef",
-			"imageid8": "lepidodendron:ediacaran_shallow_reef",
-			"imageid9": "lepidodendron:ediacaran_shallow_reef",
-			"imageid10": "lepidodendron:ediacaran_shallow_reef",
-			"imageid11": "lepidodendron:ediacaran_shallow_reef",
-			"imageid12": "lepidodendron:ediacaran_shallow_reef",
-			"imageid13": "lepidodendron:ediacaran_shallow_reef",
-			"imageid14": "lepidodendron:ediacaran_shallow_reef"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:ediacaran_shallow_reef",
-			"imageid0": "lepidodendron:ediacaran_shallow_reef",
-			"imageid1": "lepidodendron:ediacaran_shallow_reef",
-			"imageid2": "lepidodendron:ediacaran_shallow_reef",
-			"imageid3": "lepidodendron:ediacaran_shallow_reef",
-			"imageid4": "lepidodendron:ediacaran_shallow_reef",
-			"imageid5": "lepidodendron:ediacaran_shallow_reef",
-			"imageid6": "lepidodendron:ediacaran_shallow_reef",
-			"imageid7": "lepidodendron:ediacaran_shallow_reef",
-			"imageid8": "lepidodendron:ediacaran_shallow_reef",
-			"imageid9": "lepidodendron:ediacaran_shallow_reef",
-			"imageid10": "lepidodendron:ediacaran_shallow_reef",
-			"imageid11": "lepidodendron:ediacaran_shallow_reef",
-			"imageid12": "lepidodendron:ediacaran_shallow_reef",
-			"imageid13": "lepidodendron:ediacaran_shallow_reef",
-			"imageid14": "lepidodendron:ediacaran_shallow_reef"
-		}
-	]
+  "name": "Ediacaran Shallow Reef",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Shallow Reef$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/ediacaran_shallow_reef",
+      "registry": "lepidodendron:ediacaran_shallow_reef"
+    }
+  ]
 }

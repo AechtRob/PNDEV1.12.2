@@ -1,106 +1,17 @@
 {
-	"name": "Cathay Lakes",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Cathay Lakes$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_china_lakes",
-			"imageid0": "lepidodendron:triassic_china_lakes",
-			"imageid1": "lepidodendron:triassic_china_lakes",
-			"imageid2": "lepidodendron:triassic_china_lakes",
-			"imageid3": "lepidodendron:triassic_china_lakes",
-			"imageid4": "lepidodendron:triassic_china_lakes",
-			"imageid5": "lepidodendron:triassic_china_lakes",
-			"imageid6": "lepidodendron:triassic_china_lakes",
-			"imageid7": "lepidodendron:triassic_china_lakes",
-			"imageid8": "lepidodendron:triassic_china_lakes",
-			"imageid9": "lepidodendron:triassic_china_lakes",
-			"imageid10": "lepidodendron:triassic_china_lakes",
-			"imageid11": "lepidodendron:triassic_china_lakes",
-			"imageid12": "lepidodendron:triassic_china_lakes",
-			"imageid13": "lepidodendron:triassic_china_lakes"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_china_lakes",
-			"imageid0": "lepidodendron:triassic_china_lakes",
-			"imageid1": "lepidodendron:triassic_china_lakes",
-			"imageid2": "lepidodendron:triassic_china_lakes",
-			"imageid3": "lepidodendron:triassic_china_lakes",
-			"imageid4": "lepidodendron:triassic_china_lakes",
-			"imageid5": "lepidodendron:triassic_china_lakes",
-			"imageid6": "lepidodendron:triassic_china_lakes",
-			"imageid7": "lepidodendron:triassic_china_lakes",
-			"imageid8": "lepidodendron:triassic_china_lakes",
-			"imageid9": "lepidodendron:triassic_china_lakes",
-			"imageid10": "lepidodendron:triassic_china_lakes",
-			"imageid11": "lepidodendron:triassic_china_lakes",
-			"imageid12": "lepidodendron:triassic_china_lakes",
-			"imageid13": "lepidodendron:triassic_china_lakes",
-			"imageid14": "lepidodendron:triassic_china_lakes"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_china_lakes",
-			"imageid0": "lepidodendron:triassic_china_lakes",
-			"imageid1": "lepidodendron:triassic_china_lakes",
-			"imageid2": "lepidodendron:triassic_china_lakes",
-			"imageid3": "lepidodendron:triassic_china_lakes",
-			"imageid4": "lepidodendron:triassic_china_lakes",
-			"imageid5": "lepidodendron:triassic_china_lakes",
-			"imageid6": "lepidodendron:triassic_china_lakes",
-			"imageid7": "lepidodendron:triassic_china_lakes",
-			"imageid8": "lepidodendron:triassic_china_lakes",
-			"imageid9": "lepidodendron:triassic_china_lakes",
-			"imageid10": "lepidodendron:triassic_china_lakes",
-			"imageid11": "lepidodendron:triassic_china_lakes",
-			"imageid12": "lepidodendron:triassic_china_lakes",
-			"imageid13": "lepidodendron:triassic_china_lakes",
-			"imageid14": "lepidodendron:triassic_china_lakes"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_china_lakes",
-			"imageid0": "lepidodendron:triassic_china_lakes",
-			"imageid1": "lepidodendron:triassic_china_lakes",
-			"imageid2": "lepidodendron:triassic_china_lakes",
-			"imageid3": "lepidodendron:triassic_china_lakes",
-			"imageid4": "lepidodendron:triassic_china_lakes",
-			"imageid5": "lepidodendron:triassic_china_lakes",
-			"imageid6": "lepidodendron:triassic_china_lakes",
-			"imageid7": "lepidodendron:triassic_china_lakes",
-			"imageid8": "lepidodendron:triassic_china_lakes",
-			"imageid9": "lepidodendron:triassic_china_lakes",
-			"imageid10": "lepidodendron:triassic_china_lakes",
-			"imageid11": "lepidodendron:triassic_china_lakes",
-			"imageid12": "lepidodendron:triassic_china_lakes",
-			"imageid13": "lepidodendron:triassic_china_lakes",
-			"imageid14": "lepidodendron:triassic_china_lakes"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_china_lakes",
-			"imageid0": "lepidodendron:triassic_china_lakes",
-			"imageid1": "lepidodendron:triassic_china_lakes",
-			"imageid2": "lepidodendron:triassic_china_lakes",
-			"imageid3": "lepidodendron:triassic_china_lakes",
-			"imageid4": "lepidodendron:triassic_china_lakes",
-			"imageid5": "lepidodendron:triassic_china_lakes",
-			"imageid6": "lepidodendron:triassic_china_lakes",
-			"imageid7": "lepidodendron:triassic_china_lakes",
-			"imageid8": "lepidodendron:triassic_china_lakes",
-			"imageid9": "lepidodendron:triassic_china_lakes",
-			"imageid10": "lepidodendron:triassic_china_lakes",
-			"imageid11": "lepidodendron:triassic_china_lakes",
-			"imageid12": "lepidodendron:triassic_china_lakes",
-			"imageid13": "lepidodendron:triassic_china_lakes",
-			"imageid14": "lepidodendron:triassic_china_lakes"
-		}
-	]
+  "name": "Cathay Lakes",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Cathay Lakes$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_cathay_lakes",
+      "registry": "lepidodendron:triassic_china_lakes"
+    }
+  ]
 }

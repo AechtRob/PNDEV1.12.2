@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Brown Stalky Algae",
       "enable_visualize": false,
       "multiblock": {
@@ -37,6 +37,10 @@
       "advancement": "lepidodendron:pf_adv_book_algae_brown",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/stalky_brown_algae"
     }
   ]
 }

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -209,7 +211,7 @@ public class EntityPrehistoricFloraPalaeocampa extends EntityPrehistoricFloraTri
 		//}
 
 		if (this.getLookTick() == 700 && this.currentAnimation == NO_ANIMATION) {
-			this.setAnimation(LOOK_ANIMATION);
+			IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.setLookTick(0));
 			this.setLookTick((int) Math.round(Math.random() * 700D));
 		}
 

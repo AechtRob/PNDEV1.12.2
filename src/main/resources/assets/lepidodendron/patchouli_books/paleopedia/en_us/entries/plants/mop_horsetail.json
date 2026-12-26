@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Mop Horsetail",
       "enable_visualize": false,
       "multiblock": {
@@ -29,15 +29,23 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:mop_horsetail_top[check_decay=false,decayable=false,var=8]",
-          "1": "lepidodendron:mop_horsetail[check_decay=false,decayable=false,var=8]"
+          "1": "lepidodendron:mop_horsetail[check_decay=false,decayable=false,var=3]",
+          "A": "lepidodendron:mop_horsetail_top[check_decay=false,decayable=false,var=3]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:mop_horsetail": 0,
+        "lepidodendron:mop_horsetail_top": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_mop_horsetail",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/mop_horsetail"
     }
   ]
 }

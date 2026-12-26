@@ -1,5 +1,5 @@
 {
-  "name": "Algae, Green",
+  "name": "Algae, Green Mat",
   "read_by_default": true,
   "icon": "lepidodendron:green_algae_mat",
   "category": "lepidodendron:plants",
@@ -7,12 +7,12 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_algae_green",
-      "title": "Green Algae",
+      "title": "Green Algae Mat",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Mesoproterozoic onwards$(br2)$(l)Habitat:$() Various, always with water: some under water, some next to water, some on water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Green Algae Mat",
       "enable_visualize": false,
       "multiblock": {
@@ -25,229 +25,8 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:green_algae_mat",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Branched Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_codium_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Chara Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            " "
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_chara_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Crusted Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_crusted_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Filamentous Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_filamentous_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Leafy Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_leafy_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Sprouting Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_sprouting_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Green Stemmed Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:green_stemmed_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Piled Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:piled_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Slimy Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:slimy_algae_land",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Stalked Algae",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:stalked_algae",
-          "0": "minecraft:air"
-        }
-      }
-    },
-    {
-      "type": "multiblock",
-      "name": "Seaweed",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "1"
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "1": "lepidodendron:seaweed",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:green_algae_mat"
         }
       }
     },
@@ -270,6 +49,10 @@
       "advancement": "lepidodendron:pf_adv_book_algae_green",
       "type": "text",
       "text": "Green algae are of particular interest in our mod, as it is thought that Chara-like green algae were the organisms which began to give rise to the earliest primitive plants during the late Cambrian or Ordovician."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/algae_green"
     }
   ]
 }

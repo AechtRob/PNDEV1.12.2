@@ -650,6 +650,7 @@ public class ModelShunosaurus extends ModelBasePalaeopedia {
         }
         else if (ee.getAnimation() == ee.DRINK_ANIMATION) {
             animDrink(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            this.neck1.rotateAngleX -= ee.wadingDrinkPitch(partialTickTime);
         }
         else if (ee.getAnimation() == ee.GRAZE_ANIMATION) {
             animGraze(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

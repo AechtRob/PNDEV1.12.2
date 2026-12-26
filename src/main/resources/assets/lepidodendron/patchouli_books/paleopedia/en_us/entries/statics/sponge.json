@@ -12,23 +12,82 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran) - Present$(br2)$(l)Habitat:$() Marine$(br2)>Animalia$(br)>$(o)Porifera"
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ " " ],
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:blue_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:blue_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:blue_sponge": 0
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:blue_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:blue_sponge": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:blue_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:blue_sponge": 2
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Porifera",
 			"enable_visualize": false,
 			"multiblock": {
@@ -43,22 +102,51 @@
 			}
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:orange_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:orange_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:orange_sponge": 0
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:orange_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:orange_sponge": 1
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Porifera",
 			"enable_visualize": false,
 			"multiblock": {
@@ -73,37 +161,95 @@
 			}
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:red_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:red_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:red_sponge": 0
+		  }
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:white_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:red_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:red_sponge": 1
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:white_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:white_sponge": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:white_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:white_sponge": 1
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Porifera",
 			"enable_visualize": false,
 			"multiblock": {
@@ -118,37 +264,95 @@
 			}
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:dark_pink_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dark_pink_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dark_pink_sponge": 0
+		  }
 		},
 		{
-			"type": "multiblock",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:dark_orange_sponge",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dark_pink_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dark_pink_sponge": 1
+		  }
 		},
 		{
-			"type": "multiblock",
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dark_orange_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dark_orange_sponge": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Porifera",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dark_orange_sponge"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dark_orange_sponge": 1
+		  }
+		},
+		{
+			"type": "lepidodendron:plant_variant",
 			"name": "Porifera",
 			"enable_visualize": false,
 			"multiblock": {
@@ -171,6 +375,10 @@
 			"advancement": "lepidodendron:pf_adv_book_sponge",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/sponge"
 		}
 	]
 }

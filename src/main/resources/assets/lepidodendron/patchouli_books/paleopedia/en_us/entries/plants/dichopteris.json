@@ -12,14 +12,44 @@
       "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dichopteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       ", "       ", "       "],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
           [
             "       ",
             " B  B  ",
@@ -169,12 +199,20 @@
           "A": "lepidodendron:dichopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
           "B": "lepidodendron:dichopteris_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:dichopteris_log": 2,
+        "lepidodendron:dichopteris_shoot_worldgen": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_dichopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dichopteris"
     }
   ]
 }

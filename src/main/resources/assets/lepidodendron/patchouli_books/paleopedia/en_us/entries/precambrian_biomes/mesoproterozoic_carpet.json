@@ -1,106 +1,17 @@
 {
-	"name": "Mesoproterozoic Carpet",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Mesoproterozoic Carpet$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:mesoproterozoic_carpet",
-			"imageid0": "lepidodendron:mesoproterozoic_carpet",
-			"imageid1": "lepidodendron:mesoproterozoic_carpet",
-			"imageid2": "lepidodendron:mesoproterozoic_carpet",
-			"imageid3": "lepidodendron:mesoproterozoic_carpet",
-			"imageid4": "lepidodendron:mesoproterozoic_carpet",
-			"imageid5": "lepidodendron:mesoproterozoic_carpet",
-			"imageid6": "lepidodendron:mesoproterozoic_carpet",
-			"imageid7": "lepidodendron:mesoproterozoic_carpet",
-			"imageid8": "lepidodendron:mesoproterozoic_carpet",
-			"imageid9": "lepidodendron:mesoproterozoic_carpet",
-			"imageid10": "lepidodendron:mesoproterozoic_carpet",
-			"imageid11": "lepidodendron:mesoproterozoic_carpet",
-			"imageid12": "lepidodendron:mesoproterozoic_carpet",
-			"imageid13": "lepidodendron:mesoproterozoic_carpet"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:mesoproterozoic_carpet",
-			"imageid0": "lepidodendron:mesoproterozoic_carpet",
-			"imageid1": "lepidodendron:mesoproterozoic_carpet",
-			"imageid2": "lepidodendron:mesoproterozoic_carpet",
-			"imageid3": "lepidodendron:mesoproterozoic_carpet",
-			"imageid4": "lepidodendron:mesoproterozoic_carpet",
-			"imageid5": "lepidodendron:mesoproterozoic_carpet",
-			"imageid6": "lepidodendron:mesoproterozoic_carpet",
-			"imageid7": "lepidodendron:mesoproterozoic_carpet",
-			"imageid8": "lepidodendron:mesoproterozoic_carpet",
-			"imageid9": "lepidodendron:mesoproterozoic_carpet",
-			"imageid10": "lepidodendron:mesoproterozoic_carpet",
-			"imageid11": "lepidodendron:mesoproterozoic_carpet",
-			"imageid12": "lepidodendron:mesoproterozoic_carpet",
-			"imageid13": "lepidodendron:mesoproterozoic_carpet",
-			"imageid14": "lepidodendron:mesoproterozoic_carpet"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:mesoproterozoic_carpet",
-			"imageid0": "lepidodendron:mesoproterozoic_carpet",
-			"imageid1": "lepidodendron:mesoproterozoic_carpet",
-			"imageid2": "lepidodendron:mesoproterozoic_carpet",
-			"imageid3": "lepidodendron:mesoproterozoic_carpet",
-			"imageid4": "lepidodendron:mesoproterozoic_carpet",
-			"imageid5": "lepidodendron:mesoproterozoic_carpet",
-			"imageid6": "lepidodendron:mesoproterozoic_carpet",
-			"imageid7": "lepidodendron:mesoproterozoic_carpet",
-			"imageid8": "lepidodendron:mesoproterozoic_carpet",
-			"imageid9": "lepidodendron:mesoproterozoic_carpet",
-			"imageid10": "lepidodendron:mesoproterozoic_carpet",
-			"imageid11": "lepidodendron:mesoproterozoic_carpet",
-			"imageid12": "lepidodendron:mesoproterozoic_carpet",
-			"imageid13": "lepidodendron:mesoproterozoic_carpet",
-			"imageid14": "lepidodendron:mesoproterozoic_carpet"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:mesoproterozoic_carpet",
-			"imageid0": "lepidodendron:mesoproterozoic_carpet",
-			"imageid1": "lepidodendron:mesoproterozoic_carpet",
-			"imageid2": "lepidodendron:mesoproterozoic_carpet",
-			"imageid3": "lepidodendron:mesoproterozoic_carpet",
-			"imageid4": "lepidodendron:mesoproterozoic_carpet",
-			"imageid5": "lepidodendron:mesoproterozoic_carpet",
-			"imageid6": "lepidodendron:mesoproterozoic_carpet",
-			"imageid7": "lepidodendron:mesoproterozoic_carpet",
-			"imageid8": "lepidodendron:mesoproterozoic_carpet",
-			"imageid9": "lepidodendron:mesoproterozoic_carpet",
-			"imageid10": "lepidodendron:mesoproterozoic_carpet",
-			"imageid11": "lepidodendron:mesoproterozoic_carpet",
-			"imageid12": "lepidodendron:mesoproterozoic_carpet",
-			"imageid13": "lepidodendron:mesoproterozoic_carpet",
-			"imageid14": "lepidodendron:mesoproterozoic_carpet"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:mesoproterozoic_carpet",
-			"imageid0": "lepidodendron:mesoproterozoic_carpet",
-			"imageid1": "lepidodendron:mesoproterozoic_carpet",
-			"imageid2": "lepidodendron:mesoproterozoic_carpet",
-			"imageid3": "lepidodendron:mesoproterozoic_carpet",
-			"imageid4": "lepidodendron:mesoproterozoic_carpet",
-			"imageid5": "lepidodendron:mesoproterozoic_carpet",
-			"imageid6": "lepidodendron:mesoproterozoic_carpet",
-			"imageid7": "lepidodendron:mesoproterozoic_carpet",
-			"imageid8": "lepidodendron:mesoproterozoic_carpet",
-			"imageid9": "lepidodendron:mesoproterozoic_carpet",
-			"imageid10": "lepidodendron:mesoproterozoic_carpet",
-			"imageid11": "lepidodendron:mesoproterozoic_carpet",
-			"imageid12": "lepidodendron:mesoproterozoic_carpet",
-			"imageid13": "lepidodendron:mesoproterozoic_carpet",
-			"imageid14": "lepidodendron:mesoproterozoic_carpet"
-		}
-	]
+  "name": "Mesoproterozoic Carpet",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Mesoproterozoic Carpet$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/mesoproterozoic_carpet",
+      "registry": "lepidodendron:mesoproterozoic_carpet"
+    }
+  ]
 }

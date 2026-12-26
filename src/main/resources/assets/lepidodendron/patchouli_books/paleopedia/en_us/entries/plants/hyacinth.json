@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Miocene (?) - Pliocene (?) - Pleistocene - present$(br2)$(l)Propagation:$() Flowers"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Muscari",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_hyacinth",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/hyacinth"
     }
   ]
 }

@@ -86,6 +86,11 @@ public abstract class EntityPrehistoricFloraAgeableFishBase extends EntityPrehis
         return false;
     }
 
+    @Override
+    protected boolean animationStopsTravel() {
+        return getAISpeedFish() <= 0;
+    }
+
     protected abstract float getAISpeedFish();
 
     public float getTravelSpeed() {

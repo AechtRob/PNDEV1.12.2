@@ -12,19 +12,136 @@
 			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Paterinata$(br)>Paterinida$(br)>Paterinidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "M. sculptilis",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:brachiopod_micromitra",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "M. sculptilis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_micromitra"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_micromitra": 5
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_micromitra",
@@ -35,6 +152,10 @@
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_micromitra",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiopod_micromitra"
 		}
 	]
 }

@@ -1,106 +1,17 @@
 {
-	"name": "Cryogenian Ice Ocean",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Cryogenian Ice Ocean$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:cryogenian_ocean",
-			"imageid0": "lepidodendron:cryogenian_ocean",
-			"imageid1": "lepidodendron:cryogenian_ocean",
-			"imageid2": "lepidodendron:cryogenian_ocean",
-			"imageid3": "lepidodendron:cryogenian_ocean",
-			"imageid4": "lepidodendron:cryogenian_ocean",
-			"imageid5": "lepidodendron:cryogenian_ocean",
-			"imageid6": "lepidodendron:cryogenian_ocean",
-			"imageid7": "lepidodendron:cryogenian_ocean",
-			"imageid8": "lepidodendron:cryogenian_ocean",
-			"imageid9": "lepidodendron:cryogenian_ocean",
-			"imageid10": "lepidodendron:cryogenian_ocean",
-			"imageid11": "lepidodendron:cryogenian_ocean",
-			"imageid12": "lepidodendron:cryogenian_ocean",
-			"imageid13": "lepidodendron:cryogenian_ocean"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:cryogenian_ocean",
-			"imageid0": "lepidodendron:cryogenian_ocean",
-			"imageid1": "lepidodendron:cryogenian_ocean",
-			"imageid2": "lepidodendron:cryogenian_ocean",
-			"imageid3": "lepidodendron:cryogenian_ocean",
-			"imageid4": "lepidodendron:cryogenian_ocean",
-			"imageid5": "lepidodendron:cryogenian_ocean",
-			"imageid6": "lepidodendron:cryogenian_ocean",
-			"imageid7": "lepidodendron:cryogenian_ocean",
-			"imageid8": "lepidodendron:cryogenian_ocean",
-			"imageid9": "lepidodendron:cryogenian_ocean",
-			"imageid10": "lepidodendron:cryogenian_ocean",
-			"imageid11": "lepidodendron:cryogenian_ocean",
-			"imageid12": "lepidodendron:cryogenian_ocean",
-			"imageid13": "lepidodendron:cryogenian_ocean",
-			"imageid14": "lepidodendron:cryogenian_ocean"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:cryogenian_ocean",
-			"imageid0": "lepidodendron:cryogenian_ocean",
-			"imageid1": "lepidodendron:cryogenian_ocean",
-			"imageid2": "lepidodendron:cryogenian_ocean",
-			"imageid3": "lepidodendron:cryogenian_ocean",
-			"imageid4": "lepidodendron:cryogenian_ocean",
-			"imageid5": "lepidodendron:cryogenian_ocean",
-			"imageid6": "lepidodendron:cryogenian_ocean",
-			"imageid7": "lepidodendron:cryogenian_ocean",
-			"imageid8": "lepidodendron:cryogenian_ocean",
-			"imageid9": "lepidodendron:cryogenian_ocean",
-			"imageid10": "lepidodendron:cryogenian_ocean",
-			"imageid11": "lepidodendron:cryogenian_ocean",
-			"imageid12": "lepidodendron:cryogenian_ocean",
-			"imageid13": "lepidodendron:cryogenian_ocean",
-			"imageid14": "lepidodendron:cryogenian_ocean"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:cryogenian_ocean",
-			"imageid0": "lepidodendron:cryogenian_ocean",
-			"imageid1": "lepidodendron:cryogenian_ocean",
-			"imageid2": "lepidodendron:cryogenian_ocean",
-			"imageid3": "lepidodendron:cryogenian_ocean",
-			"imageid4": "lepidodendron:cryogenian_ocean",
-			"imageid5": "lepidodendron:cryogenian_ocean",
-			"imageid6": "lepidodendron:cryogenian_ocean",
-			"imageid7": "lepidodendron:cryogenian_ocean",
-			"imageid8": "lepidodendron:cryogenian_ocean",
-			"imageid9": "lepidodendron:cryogenian_ocean",
-			"imageid10": "lepidodendron:cryogenian_ocean",
-			"imageid11": "lepidodendron:cryogenian_ocean",
-			"imageid12": "lepidodendron:cryogenian_ocean",
-			"imageid13": "lepidodendron:cryogenian_ocean",
-			"imageid14": "lepidodendron:cryogenian_ocean"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:cryogenian_ocean",
-			"imageid0": "lepidodendron:cryogenian_ocean",
-			"imageid1": "lepidodendron:cryogenian_ocean",
-			"imageid2": "lepidodendron:cryogenian_ocean",
-			"imageid3": "lepidodendron:cryogenian_ocean",
-			"imageid4": "lepidodendron:cryogenian_ocean",
-			"imageid5": "lepidodendron:cryogenian_ocean",
-			"imageid6": "lepidodendron:cryogenian_ocean",
-			"imageid7": "lepidodendron:cryogenian_ocean",
-			"imageid8": "lepidodendron:cryogenian_ocean",
-			"imageid9": "lepidodendron:cryogenian_ocean",
-			"imageid10": "lepidodendron:cryogenian_ocean",
-			"imageid11": "lepidodendron:cryogenian_ocean",
-			"imageid12": "lepidodendron:cryogenian_ocean",
-			"imageid13": "lepidodendron:cryogenian_ocean",
-			"imageid14": "lepidodendron:cryogenian_ocean"
-		}
-	]
+  "name": "Cryogenian Ice Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Cryogenian Ice Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/cryogenian_ocean",
+      "registry": "lepidodendron:cryogenian_ocean"
+    }
+  ]
 }

@@ -1,106 +1,17 @@
 {
-	"name": "Southern Moss Meadows",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_triassic.png",
-	"category": "lepidodendron:triassic/triassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Triassic Southern Moss Meadows$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:triassic_gondwanan_plain",
-			"imageid0": "lepidodendron:triassic_gondwanan_plain",
-			"imageid1": "lepidodendron:triassic_gondwanan_plain",
-			"imageid2": "lepidodendron:triassic_gondwanan_plain",
-			"imageid3": "lepidodendron:triassic_gondwanan_plain",
-			"imageid4": "lepidodendron:triassic_gondwanan_plain",
-			"imageid5": "lepidodendron:triassic_gondwanan_plain",
-			"imageid6": "lepidodendron:triassic_gondwanan_plain",
-			"imageid7": "lepidodendron:triassic_gondwanan_plain",
-			"imageid8": "lepidodendron:triassic_gondwanan_plain",
-			"imageid9": "lepidodendron:triassic_gondwanan_plain",
-			"imageid10": "lepidodendron:triassic_gondwanan_plain",
-			"imageid11": "lepidodendron:triassic_gondwanan_plain",
-			"imageid12": "lepidodendron:triassic_gondwanan_plain",
-			"imageid13": "lepidodendron:triassic_gondwanan_plain"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:triassic_gondwanan_plain",
-			"imageid0": "lepidodendron:triassic_gondwanan_plain",
-			"imageid1": "lepidodendron:triassic_gondwanan_plain",
-			"imageid2": "lepidodendron:triassic_gondwanan_plain",
-			"imageid3": "lepidodendron:triassic_gondwanan_plain",
-			"imageid4": "lepidodendron:triassic_gondwanan_plain",
-			"imageid5": "lepidodendron:triassic_gondwanan_plain",
-			"imageid6": "lepidodendron:triassic_gondwanan_plain",
-			"imageid7": "lepidodendron:triassic_gondwanan_plain",
-			"imageid8": "lepidodendron:triassic_gondwanan_plain",
-			"imageid9": "lepidodendron:triassic_gondwanan_plain",
-			"imageid10": "lepidodendron:triassic_gondwanan_plain",
-			"imageid11": "lepidodendron:triassic_gondwanan_plain",
-			"imageid12": "lepidodendron:triassic_gondwanan_plain",
-			"imageid13": "lepidodendron:triassic_gondwanan_plain",
-			"imageid14": "lepidodendron:triassic_gondwanan_plain"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:triassic_gondwanan_plain",
-			"imageid0": "lepidodendron:triassic_gondwanan_plain",
-			"imageid1": "lepidodendron:triassic_gondwanan_plain",
-			"imageid2": "lepidodendron:triassic_gondwanan_plain",
-			"imageid3": "lepidodendron:triassic_gondwanan_plain",
-			"imageid4": "lepidodendron:triassic_gondwanan_plain",
-			"imageid5": "lepidodendron:triassic_gondwanan_plain",
-			"imageid6": "lepidodendron:triassic_gondwanan_plain",
-			"imageid7": "lepidodendron:triassic_gondwanan_plain",
-			"imageid8": "lepidodendron:triassic_gondwanan_plain",
-			"imageid9": "lepidodendron:triassic_gondwanan_plain",
-			"imageid10": "lepidodendron:triassic_gondwanan_plain",
-			"imageid11": "lepidodendron:triassic_gondwanan_plain",
-			"imageid12": "lepidodendron:triassic_gondwanan_plain",
-			"imageid13": "lepidodendron:triassic_gondwanan_plain",
-			"imageid14": "lepidodendron:triassic_gondwanan_plain"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:triassic_gondwanan_plain",
-			"imageid0": "lepidodendron:triassic_gondwanan_plain",
-			"imageid1": "lepidodendron:triassic_gondwanan_plain",
-			"imageid2": "lepidodendron:triassic_gondwanan_plain",
-			"imageid3": "lepidodendron:triassic_gondwanan_plain",
-			"imageid4": "lepidodendron:triassic_gondwanan_plain",
-			"imageid5": "lepidodendron:triassic_gondwanan_plain",
-			"imageid6": "lepidodendron:triassic_gondwanan_plain",
-			"imageid7": "lepidodendron:triassic_gondwanan_plain",
-			"imageid8": "lepidodendron:triassic_gondwanan_plain",
-			"imageid9": "lepidodendron:triassic_gondwanan_plain",
-			"imageid10": "lepidodendron:triassic_gondwanan_plain",
-			"imageid11": "lepidodendron:triassic_gondwanan_plain",
-			"imageid12": "lepidodendron:triassic_gondwanan_plain",
-			"imageid13": "lepidodendron:triassic_gondwanan_plain",
-			"imageid14": "lepidodendron:triassic_gondwanan_plain"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:triassic_gondwanan_plain",
-			"imageid0": "lepidodendron:triassic_gondwanan_plain",
-			"imageid1": "lepidodendron:triassic_gondwanan_plain",
-			"imageid2": "lepidodendron:triassic_gondwanan_plain",
-			"imageid3": "lepidodendron:triassic_gondwanan_plain",
-			"imageid4": "lepidodendron:triassic_gondwanan_plain",
-			"imageid5": "lepidodendron:triassic_gondwanan_plain",
-			"imageid6": "lepidodendron:triassic_gondwanan_plain",
-			"imageid7": "lepidodendron:triassic_gondwanan_plain",
-			"imageid8": "lepidodendron:triassic_gondwanan_plain",
-			"imageid9": "lepidodendron:triassic_gondwanan_plain",
-			"imageid10": "lepidodendron:triassic_gondwanan_plain",
-			"imageid11": "lepidodendron:triassic_gondwanan_plain",
-			"imageid12": "lepidodendron:triassic_gondwanan_plain",
-			"imageid13": "lepidodendron:triassic_gondwanan_plain",
-			"imageid14": "lepidodendron:triassic_gondwanan_plain"
-		}
-	]
+  "name": "Southern Moss Meadows",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Southern Moss Meadows$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_gondwanan_plain",
+      "registry": "lepidodendron:triassic_gondwanan_plain"
+    }
+  ]
 }

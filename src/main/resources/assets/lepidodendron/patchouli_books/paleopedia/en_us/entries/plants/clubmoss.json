@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Clubmoss",
       "enable_visualize": false,
       "multiblock": {
@@ -28,12 +28,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:clubmoss"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:clubmoss": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_clubmoss",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/clubmoss"
     }
   ]
 }

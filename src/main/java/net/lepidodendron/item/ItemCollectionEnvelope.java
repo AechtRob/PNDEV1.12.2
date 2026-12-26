@@ -15,7 +15,6 @@ import net.minecraft.block.BlockVine;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelBakery;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
-import net.minecraft.entity.item.EntityItem;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.SoundEvents;
@@ -136,7 +135,6 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 		public EnumActionResult onItemUse(EntityPlayer player, World worldIn, BlockPos pos, EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ)
 		{
 			ItemStack itemstack = player.getHeldItem(hand);
-			IBlockState interactionState = worldIn.getBlockState(pos);
 
 			if (itemstack.hasTagCompound()) {
 				NBTTagCompound compound = itemstack.getTagCompound();
@@ -168,12 +166,10 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 								}
 							}
 							else if (plantBlock instanceof SeedSporeBushBase) {
-								if (((SeedSporeBushBase)plantBlock).canGive(interactionState)) {
-									SeedSporeBushBase blockPlant = (SeedSporeBushBase) plantBlock;
-									Item itemPlant = blockPlant.blockItem(); //The item used to place this block
-									if (itemPlant != null) {
-										doPlacer = true;
-									}
+								SeedSporeBushBase blockPlant = (SeedSporeBushBase) plantBlock;
+								Item itemPlant = blockPlant.blockItem(); //The item used to place this block
+								if (itemPlant != null) {
+									doPlacer = true;
 								}
 							}
 							else if (plantBlock instanceof SeedSporeLeavesBase) {
@@ -283,19 +279,17 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 								}
 							}
 							else if (doPlacer && plantBlock instanceof SeedSporeBushBase) {
-								if (((SeedSporeBushBase)plantBlock).canGive(interactionState)) {
-									SeedSporeBushBase blockPlant = (SeedSporeBushBase) plantBlock;
-									Item itemPlant = blockPlant.blockItem(); //The item used to place this block
-									if (itemPlant != null) {
-										EnumActionResult result = itemPlant.onItemUse(player, worldIn, pos, hand, facing, 0.5F, 0F, 0.5F);
-										ItemStack envelope = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
-										if (!player.isCreative() && willEmpty && result == EnumActionResult.SUCCESS) {
-											itemstack.shrink(1);
-											ItemHandlerHelper.giveItemToPlayer(player, envelope);
-										}
-										if (result == EnumActionResult.SUCCESS) {
-											return EnumActionResult.SUCCESS;
-										}
+								SeedSporeBushBase blockPlant = (SeedSporeBushBase) plantBlock;
+								Item itemPlant = blockPlant.blockItem(); //The item used to place this block
+								if (itemPlant != null) {
+									EnumActionResult result = itemPlant.onItemUse(player, worldIn, pos, hand, facing, 0.5F, 0F, 0.5F);
+									ItemStack envelope = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
+									if (!player.isCreative() && willEmpty && result == EnumActionResult.SUCCESS) {
+										itemstack.shrink(1);
+										ItemHandlerHelper.giveItemToPlayer(player, envelope);
+									}
+									if (result == EnumActionResult.SUCCESS) {
+										return EnumActionResult.SUCCESS;
 									}
 								}
 							}
@@ -368,7 +362,9 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 			if (collectSpores(itemstack, worldIn, pos, player, hand))
 			{
 				//Update it so that sporing things might stop sporing:
-				worldIn.scheduleUpdate(pos, worldIn.getBlockState(pos).getBlock(), 1);
+				if (!worldIn.isRemote) {
+					worldIn.scheduleUpdate(pos, worldIn.getBlockState(pos).getBlock(), 1);
+				}
 
 				return EnumActionResult.SUCCESS;
 			}
@@ -389,104 +385,105 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 			Block blockTarget = iblockstate.getBlock();
 			String nbtBlock = "";
 
-			if (!worldIn.isRemote) {
-				boolean collected = false;
-				EntityItem entityToSpawn = null;
-				int nbtOffsetY = 0;
-				ItemStack spores = null;
+			boolean collected = false;
+			int nbtOffsetY = 0;
 
-				if (blockTarget instanceof SeedSporeBushBase) {
-					if (((SeedSporeBushBase)blockTarget).canGive(iblockstate)) {
-						SeedSporeBushBase blockEnvelope = (SeedSporeBushBase) blockTarget;
-						nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-						nbtOffsetY = blockEnvelope.offsetY();
-						collected = true;
+			if (blockTarget instanceof SeedSporeBushBase) {
+				if (((SeedSporeBushBase)blockTarget).canGive(iblockstate)) {
+					SeedSporeBushBase blockEnvelope = (SeedSporeBushBase) blockTarget;
+					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+					nbtOffsetY = blockEnvelope.offsetY();
+					collected = true;
+				}
+			}
+			else if (blockTarget instanceof SeedSporeLeavesBase) {
+				SeedSporeLeavesBase blockEnvelope = (SeedSporeLeavesBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
+		 	else if (blockTarget instanceof SeedSporeReedBase) {
+				SeedSporeReedBase blockEnvelope = (SeedSporeReedBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
+			else if (blockTarget instanceof SeedSporeBlockBase) {
+				if (blockTarget == BlockLycopiaTop.block) {
+					if (iblockstate.getValue(BlockLycopiaTop.VAR) != 0 && iblockstate.getValue(BlockLycopiaTop.VAR) != 1) {
+						return false;
 					}
 				}
-				else if (blockTarget instanceof SeedSporeLeavesBase) {
-					SeedSporeLeavesBase blockEnvelope = (SeedSporeLeavesBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
-			 	else if (blockTarget instanceof SeedSporeReedBase) {
-					SeedSporeReedBase blockEnvelope = (SeedSporeReedBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
-				else if (blockTarget instanceof SeedSporeBlockBase) {
-					if (blockTarget == BlockLycopiaTop.block) {
-						if (iblockstate.getValue(BlockLycopiaTop.VAR) != 0 && iblockstate.getValue(BlockLycopiaTop.VAR) != 1) {
-							return false;
-						}
-					}
-					SeedSporeBlockBase blockEnvelope = (SeedSporeBlockBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
-				else if (blockTarget instanceof SeedSporeVineBase) {
-					SeedSporeVineBase blockEnvelope = (SeedSporeVineBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
-				else if (blockTarget instanceof SeedSporeLilyPadBase) {
-					SeedSporeLilyPadBase blockEnvelope = (SeedSporeLilyPadBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
-				else if (blockTarget instanceof SeedSporeFacingBlockBase) {
-					SeedSporeFacingBlockBase blockEnvelope = (SeedSporeFacingBlockBase) blockTarget;
-					nbtBlock = blockEnvelope.planted().getRegistryName().toString();
-					nbtOffsetY = blockEnvelope.offsetY();
-					collected = true;
-				}
+				SeedSporeBlockBase blockEnvelope = (SeedSporeBlockBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
+			else if (blockTarget instanceof SeedSporeVineBase) {
+				SeedSporeVineBase blockEnvelope = (SeedSporeVineBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
+			else if (blockTarget instanceof SeedSporeLilyPadBase) {
+				SeedSporeLilyPadBase blockEnvelope = (SeedSporeLilyPadBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
+			else if (blockTarget instanceof SeedSporeFacingBlockBase) {
+				SeedSporeFacingBlockBase blockEnvelope = (SeedSporeFacingBlockBase) blockTarget;
+				nbtBlock = blockEnvelope.planted().getRegistryName().toString();
+				nbtOffsetY = blockEnvelope.offsetY();
+				collected = true;
+			}
 
-				// Resolve the lower half's variant even when the upper half was clicked.
-				else if (blockTarget == Blocks.DOUBLE_PLANT && LepidodendronConfig.doPropagationVanilla) {
-					BlockDoublePlant.EnumPlantType type = iblockstate.getActualState(worldIn, target).getValue(BlockDoublePlant.VARIANT);
-					if (type == BlockDoublePlant.EnumPlantType.GRASS || type == BlockDoublePlant.EnumPlantType.FERN) {
-						nbtBlock = type == BlockDoublePlant.EnumPlantType.GRASS ? "large_grass" : "large_fern";
-						nbtOffsetY = 1;
-						collected = true;
-					}
-				}
-				else if (blockTarget == Blocks.TALLGRASS && LepidodendronConfig.doPropagationVanilla) {
-					BlockTallGrass.EnumType type = iblockstate.getValue(BlockTallGrass.TYPE);
-					if (type == BlockTallGrass.EnumType.GRASS || type == BlockTallGrass.EnumType.FERN) {
-						nbtBlock = type == BlockTallGrass.EnumType.GRASS ? "small_grass" : "small_fern";
-						nbtOffsetY = 1;
-						collected = true;
-					}
-				}
-				//Vanilla vines:
-				else if (blockTarget == Blocks.VINE && LepidodendronConfig.doPropagationVanilla) {
-					nbtBlock = "minecraft:vine";
-					nbtOffsetY = 0;
+			// Resolve the lower half's variant even when the upper half was clicked.
+			else if (blockTarget == Blocks.DOUBLE_PLANT && LepidodendronConfig.doPropagationVanilla) {
+				BlockDoublePlant.EnumPlantType type = iblockstate.getActualState(worldIn, target).getValue(BlockDoublePlant.VARIANT);
+				if (type == BlockDoublePlant.EnumPlantType.GRASS || type == BlockDoublePlant.EnumPlantType.FERN) {
+					nbtBlock = type == BlockDoublePlant.EnumPlantType.GRASS ? "large_grass" : "large_fern";
+					nbtOffsetY = 1;
 					collected = true;
 				}
+			}
+			else if (blockTarget == Blocks.TALLGRASS && LepidodendronConfig.doPropagationVanilla) {
+				BlockTallGrass.EnumType type = iblockstate.getValue(BlockTallGrass.TYPE);
+				if (type == BlockTallGrass.EnumType.GRASS || type == BlockTallGrass.EnumType.FERN) {
+					nbtBlock = type == BlockTallGrass.EnumType.GRASS ? "small_grass" : "small_fern";
+					nbtOffsetY = 1;
+					collected = true;
+				}
+			}
+			//Vanilla vines:
+			else if (blockTarget == Blocks.VINE && LepidodendronConfig.doPropagationVanilla) {
+				nbtBlock = "minecraft:vine";
+				nbtOffsetY = 0;
+				collected = true;
+			}
 
-				if (collected) {
-					stack.shrink(1);
-					spores = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
-					if (!spores.hasTagCompound()) {
-						spores.setTagCompound(new NBTTagCompound());
-					}
-					spores.getTagCompound().setString("plant", nbtBlock);
-					spores.getTagCompound().setInteger("offsetY", nbtOffsetY);
-					ItemHandlerHelper.giveItemToPlayer(player, spores);
-					if (blockTarget instanceof SeedSporeLilyPadBase) {
-						if (((SeedSporeLilyPadBase)blockTarget).decaysToState() != null)
-						{
-							worldIn.setBlockState(target, ((SeedSporeLilyPadBase)blockTarget).decaysToState(), 3);
-						}
-					}
-
+			if (collected) {
+				// Predict success for the normal hand swing before the plant changes.
+				if (worldIn.isRemote) {
 					return true;
 				}
+
+				stack.shrink(1);
+				ItemStack spores = new ItemStack(ItemCollectionEnvelope.block, (int) (1));
+				if (!spores.hasTagCompound()) {
+					spores.setTagCompound(new NBTTagCompound());
+				}
+				spores.getTagCompound().setString("plant", nbtBlock);
+				spores.getTagCompound().setInteger("offsetY", nbtOffsetY);
+				ItemHandlerHelper.giveItemToPlayer(player, spores);
+				if (blockTarget instanceof SeedSporeLilyPadBase) {
+					if (((SeedSporeLilyPadBase)blockTarget).decaysToState() != null)
+					{
+						worldIn.setBlockState(target, ((SeedSporeLilyPadBase)blockTarget).decaysToState(), 3);
+					}
+				}
+
+				return true;
 			}
 
 			return false;

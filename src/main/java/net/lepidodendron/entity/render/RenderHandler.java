@@ -10244,12 +10244,6 @@ public class RenderHandler {
                 return new RenderAfrovenator(manager);
             }
         });
-        RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraEosinopteryx.class, new IRenderFactory<EntityPrehistoricFloraEosinopteryx>() {
-            @Override
-            public Render<? super EntityPrehistoricFloraEosinopteryx> createRenderFor(RenderManager manager) {
-                return new RenderEosinopteryx(manager);
-            }
-        });
         RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraAustralovenator.class, new IRenderFactory<EntityPrehistoricFloraAustralovenator>() {
             @Override
             public Render<? super EntityPrehistoricFloraAustralovenator> createRenderFor(RenderManager manager) {

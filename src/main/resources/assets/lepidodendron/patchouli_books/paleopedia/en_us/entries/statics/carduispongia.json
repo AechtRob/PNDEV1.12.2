@@ -12,7 +12,7 @@
 			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Porifera$(br)>Calcarea$(br)>Reticulosa"
 		},
         {
-        "type": "multiblock",
+        "type": "lepidodendron:plant_variant",
         "name": "C. pedicula",
         "enable_visualize": false,
         "multiblock": {
@@ -35,6 +35,10 @@
 			"advancement": "lepidodendron:pf_adv_book_carduispongia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/carduispongia"
 		}
 	]
 }

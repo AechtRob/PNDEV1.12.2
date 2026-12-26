@@ -1,0 +1,47 @@
+{
+  "name": "Permian Biomes",
+  "category": "lepidodendron:permian/permian_biome",
+  "icon": "paleopedia:textures/category_icon/icon_permian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Permian",
+      "biomeIndex": {
+        "permian_biomes/permian_arid_hills": "pf_adv_biomes_permian_biome_permian_arid_hills",
+        "permian_biomes/permian_arid_lands": "pf_adv_biomes_permian_arid_lands_mixed",
+        "permian_biomes/permian_arid_lands_lush": "pf_adv_biomes_permian_arid_lands_lush_mixed",
+        "permian_biomes/permian_beach": "pf_adv_biomes_permian_beach_mixed",
+        "permian_biomes/permian_cold_glossopteris_beach": "pf_adv_biomes_permian_biome_permian_cold_glossopteris_beach",
+        "permian_biomes/permian_cold_glossopteris_forest_light": "pf_adv_biomes_permian_cold_glossopteris_forest_light_mixed",
+        "permian_biomes/permian_cold_glossopteris_forest_ocean": "pf_adv_biomes_permian_biome_permian_cold_glossopteris_forest_ocean",
+        "permian_biomes/permian_cold_glossopteris_swamp": "pf_adv_biomes_permian_cold_glossopteris_swamp_mixed",
+        "permian_biomes/permian_desert": "pf_adv_biomes_permian_desert_mixed",
+        "permian_biomes/permian_desert_edge": "pf_adv_biomes_permian_biome_permian_desert_edge",
+        "permian_biomes/permian_drumlin": "pf_adv_biomes_permian_biome_permian_drumlin",
+        "permian_biomes/permian_floodbasalt": "pf_adv_biomes_permian_floodbasalt_mixed",
+        "permian_biomes/permian_highlands": "pf_adv_biomes_permian_highlands_mixed",
+        "permian_biomes/permian_lowlands": "pf_adv_biomes_permian_lowlands_mixed",
+        "permian_biomes/permian_lowlands_floodplain": "pf_adv_biomes_permian_lowlands_floodplain_mixed",
+        "permian_biomes/permian_lowlands_floodplain_brake": "pf_adv_biomes_permian_lowlands_floodplain_brake_mixed",
+        "permian_biomes/permian_lowlands_forest": "pf_adv_biomes_permian_lowlands_forest_mixed",
+        "permian_biomes/permian_lowlands_forest_dense": "pf_adv_biomes_permian_biome_permian_lowlands_forest_dense",
+        "permian_biomes/permian_mountains": "pf_adv_biomes_permian_biome_permian_mountains",
+        "permian_biomes/permian_ocean": "pf_adv_biomes_permian_biome_permian_ocean",
+        "permian_biomes/permian_ocean_cliff": "pf_adv_biomes_permian_biome_permian_ocean_cliff",
+        "permian_biomes/permian_ocean_shore": "pf_adv_biomes_permian_biome_permian_ocean_shore",
+        "permian_biomes/permian_ocean_sponge_reef": "pf_adv_biomes_permian_biome_permian_ocean_sponge_reef",
+        "permian_biomes/permian_river": "pf_adv_biomes_permian_biome_permian_river",
+        "permian_biomes/permian_stony_depression": "pf_adv_biomes_permian_biome_permian_stony_depression",
+        "permian_biomes/permian_stony_plains": "pf_adv_biomes_permian_stony_plains_mixed",
+        "permian_biomes/permian_temperate_glossopteris": "pf_adv_biomes_permian_temperate_glossopteris_mixed",
+        "permian_biomes/permian_temperate_glossopteris_copse": "pf_adv_biomes_permian_biome_permian_temperate_glossopteris_copse",
+        "permian_biomes/permian_wetlands_fern_copse": "pf_adv_biomes_permian_wetlands_fern_copse_mixed",
+        "permian_biomes/permian_wetlands_hummocks": "pf_adv_biomes_permian_biome_permian_wetlands_hummocks",
+        "permian_biomes/permian_wetlands_unwooded": "pf_adv_biomes_permian_biome_permian_wetlands_unwooded",
+        "permian_biomes/permian_wetlands_unwooded_earthbanks": "pf_adv_biomes_permian_biome_permian_wetlands_unwooded_earthbanks",
+        "permian_biomes/permian_wooded_atoll": "pf_adv_biomes_permian_wooded_atoll_mixed"
+      }
+    }
+  ]
+}

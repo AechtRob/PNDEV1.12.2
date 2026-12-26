@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic-Eocene$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Seed-bearing plants without cubic leafblocks$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Zamites",
       "enable_visualize": false,
       "multiblock": {
@@ -76,6 +76,10 @@
           "D": "lepidodendron:zamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
           "E": "lepidodendron:zamites_leaves_worldgen[check_decay=true,decayable=true,facing=south]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:zamites_log": 2,
+        "lepidodendron:zamites_leaves_worldgen": 3
       }
     },
     {
@@ -97,6 +101,10 @@
       "advancement": "lepidodendron:pf_adv_book_zamites",
       "type": "text",
       "text": "the suggestion of floral structures to our plant.$(br2)Zamites leaves have the distinction of being known as fossils from after the end of the Cretaceous, and have been found in deposits dating from the Eocene."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/zamites"
     }
   ]
 }

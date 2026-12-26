@@ -1,106 +1,17 @@
 {
-	"name": "Beach",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_jurassic.png",
-	"category": "lepidodendron:jurassic/jurassic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Jurassic Beach$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:jurassic_beach",
-			"imageid0": "lepidodendron:jurassic_beach",
-			"imageid1": "lepidodendron:jurassic_beach",
-			"imageid2": "lepidodendron:jurassic_beach",
-			"imageid3": "lepidodendron:jurassic_beach",
-			"imageid4": "lepidodendron:jurassic_beach",
-			"imageid5": "lepidodendron:jurassic_beach",
-			"imageid6": "lepidodendron:jurassic_beach",
-			"imageid7": "lepidodendron:jurassic_beach",
-			"imageid8": "lepidodendron:jurassic_beach",
-			"imageid9": "lepidodendron:jurassic_beach",
-			"imageid10": "lepidodendron:jurassic_beach",
-			"imageid11": "lepidodendron:jurassic_beach",
-			"imageid12": "lepidodendron:jurassic_beach",
-			"imageid13": "lepidodendron:jurassic_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:jurassic_beach",
-			"imageid0": "lepidodendron:jurassic_beach",
-			"imageid1": "lepidodendron:jurassic_beach",
-			"imageid2": "lepidodendron:jurassic_beach",
-			"imageid3": "lepidodendron:jurassic_beach",
-			"imageid4": "lepidodendron:jurassic_beach",
-			"imageid5": "lepidodendron:jurassic_beach",
-			"imageid6": "lepidodendron:jurassic_beach",
-			"imageid7": "lepidodendron:jurassic_beach",
-			"imageid8": "lepidodendron:jurassic_beach",
-			"imageid9": "lepidodendron:jurassic_beach",
-			"imageid10": "lepidodendron:jurassic_beach",
-			"imageid11": "lepidodendron:jurassic_beach",
-			"imageid12": "lepidodendron:jurassic_beach",
-			"imageid13": "lepidodendron:jurassic_beach",
-			"imageid14": "lepidodendron:jurassic_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:jurassic_beach",
-			"imageid0": "lepidodendron:jurassic_beach",
-			"imageid1": "lepidodendron:jurassic_beach",
-			"imageid2": "lepidodendron:jurassic_beach",
-			"imageid3": "lepidodendron:jurassic_beach",
-			"imageid4": "lepidodendron:jurassic_beach",
-			"imageid5": "lepidodendron:jurassic_beach",
-			"imageid6": "lepidodendron:jurassic_beach",
-			"imageid7": "lepidodendron:jurassic_beach",
-			"imageid8": "lepidodendron:jurassic_beach",
-			"imageid9": "lepidodendron:jurassic_beach",
-			"imageid10": "lepidodendron:jurassic_beach",
-			"imageid11": "lepidodendron:jurassic_beach",
-			"imageid12": "lepidodendron:jurassic_beach",
-			"imageid13": "lepidodendron:jurassic_beach",
-			"imageid14": "lepidodendron:jurassic_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:jurassic_beach",
-			"imageid0": "lepidodendron:jurassic_beach",
-			"imageid1": "lepidodendron:jurassic_beach",
-			"imageid2": "lepidodendron:jurassic_beach",
-			"imageid3": "lepidodendron:jurassic_beach",
-			"imageid4": "lepidodendron:jurassic_beach",
-			"imageid5": "lepidodendron:jurassic_beach",
-			"imageid6": "lepidodendron:jurassic_beach",
-			"imageid7": "lepidodendron:jurassic_beach",
-			"imageid8": "lepidodendron:jurassic_beach",
-			"imageid9": "lepidodendron:jurassic_beach",
-			"imageid10": "lepidodendron:jurassic_beach",
-			"imageid11": "lepidodendron:jurassic_beach",
-			"imageid12": "lepidodendron:jurassic_beach",
-			"imageid13": "lepidodendron:jurassic_beach",
-			"imageid14": "lepidodendron:jurassic_beach"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:jurassic_beach",
-			"imageid0": "lepidodendron:jurassic_beach",
-			"imageid1": "lepidodendron:jurassic_beach",
-			"imageid2": "lepidodendron:jurassic_beach",
-			"imageid3": "lepidodendron:jurassic_beach",
-			"imageid4": "lepidodendron:jurassic_beach",
-			"imageid5": "lepidodendron:jurassic_beach",
-			"imageid6": "lepidodendron:jurassic_beach",
-			"imageid7": "lepidodendron:jurassic_beach",
-			"imageid8": "lepidodendron:jurassic_beach",
-			"imageid9": "lepidodendron:jurassic_beach",
-			"imageid10": "lepidodendron:jurassic_beach",
-			"imageid11": "lepidodendron:jurassic_beach",
-			"imageid12": "lepidodendron:jurassic_beach",
-			"imageid13": "lepidodendron:jurassic_beach",
-			"imageid14": "lepidodendron:jurassic_beach"
-		}
-	]
+  "name": "Beach",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Beach$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_beach",
+      "registry": "lepidodendron:jurassic_beach"
+    }
+  ]
 }

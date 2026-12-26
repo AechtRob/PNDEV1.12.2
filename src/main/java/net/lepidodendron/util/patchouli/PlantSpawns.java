@@ -272,6 +272,8 @@ public class PlantSpawns {
    public static String getPlantName(String plantStr) {
        String tmpName;
        if (plantStr.equalsIgnoreCase("lepidodendron:pachypteris")) {
+           // The unsuffixed legacy block is Weichselia. Pachypteris uses pachypteris_sapling.
+           plantStr = "weichselia";
            tmpName = I18n.translateToLocal("tile.pf_weichselia.name");
        }
        else {
@@ -279,12 +281,15 @@ public class PlantSpawns {
            if (plantStr.indexOf(":") >= 0) {
                plantStr = plantStr.substring(plantStr.indexOf(":") + 1);
            }
-           plantStr = nameOverrides(plantStr);
+           // Algae share advancement icons but each kind has its own entry.
+           String group = nameOverrides(plantStr);
+           if (!group.startsWith("algae_") && !group.equals("isopogon") && !group.equals("caytoniales")) plantStr = group;
 
+           if (plantStr.equals("matonia_large")) plantStr = "matonia";
            String endName = plantStr;
            boolean flag = false;
            //Simple translations here. First we try as a block:
-           tmpName = I18n.translateToLocal("icon.pf_" + plantStr + ".name");
+           tmpName = I18n.translateToLocal((plantStr.equals("caytoniales") ? "tile.pf_" : "icon.pf_") + plantStr + ".name");
            if (!tmpName.equalsIgnoreCase("icon.pf_" + plantStr + ".name")) {
                flag = true;
            }
@@ -301,7 +306,8 @@ public class PlantSpawns {
                }
            }
             if (!flag) {
-               return endName;
+               if ("tsuga".equals(plantStr)) tmpName = "Tsuga";
+               else return endName;
             }
         }
 
@@ -310,10 +316,19 @@ public class PlantSpawns {
    }
 
     public static String getHyperlink(String plantStr) {
+        switch (plantStr) {
+            case "acacia":
+            case "birch":
+            case "dark_oak":
+            case "jungle":
+            case "spruce":
+                return plantStr + "_sapling";
+        }
         if (plantStr.equalsIgnoreCase("grass") || plantStr.equalsIgnoreCase("fern")) {
             return "small_" + plantStr;
         }
-        if (plantStr.equalsIgnoreCase("seaweed")) {
+        if (plantStr.equalsIgnoreCase("red_algae_mat")) return "algae_red";
+        if (plantStr.equalsIgnoreCase("green_algae_mat")) {
             return "algae_green";
         }
 
@@ -374,9 +389,11 @@ public class PlantSpawns {
                 || string.equalsIgnoreCase("piled_algae")
                 || string.equalsIgnoreCase("stalked_algae")
                 || string.equalsIgnoreCase("green_chara_algae")
+                || string.equalsIgnoreCase("green_filamentous_algae")
                 || string.equalsIgnoreCase("green_filamentous_algae_item")
                 || string.equalsIgnoreCase("green_stemmed_algae")
                 || string.equalsIgnoreCase("green_sprouting_algae")
+                || string.equalsIgnoreCase("slimy_algae")
                 || string.equalsIgnoreCase("slimy_algae_item")) {
             string = "algae_green";
         }

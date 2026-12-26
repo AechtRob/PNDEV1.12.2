@@ -1,106 +1,17 @@
 {
-	"name": "Paleoproterozoic Regolith",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Paleoproterozoic Regolith$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:paleoproterozoic_regolith",
-			"imageid0": "lepidodendron:paleoproterozoic_regolith",
-			"imageid1": "lepidodendron:paleoproterozoic_regolith",
-			"imageid2": "lepidodendron:paleoproterozoic_regolith",
-			"imageid3": "lepidodendron:paleoproterozoic_regolith",
-			"imageid4": "lepidodendron:paleoproterozoic_regolith",
-			"imageid5": "lepidodendron:paleoproterozoic_regolith",
-			"imageid6": "lepidodendron:paleoproterozoic_regolith",
-			"imageid7": "lepidodendron:paleoproterozoic_regolith",
-			"imageid8": "lepidodendron:paleoproterozoic_regolith",
-			"imageid9": "lepidodendron:paleoproterozoic_regolith",
-			"imageid10": "lepidodendron:paleoproterozoic_regolith",
-			"imageid11": "lepidodendron:paleoproterozoic_regolith",
-			"imageid12": "lepidodendron:paleoproterozoic_regolith",
-			"imageid13": "lepidodendron:paleoproterozoic_regolith"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:paleoproterozoic_regolith",
-			"imageid0": "lepidodendron:paleoproterozoic_regolith",
-			"imageid1": "lepidodendron:paleoproterozoic_regolith",
-			"imageid2": "lepidodendron:paleoproterozoic_regolith",
-			"imageid3": "lepidodendron:paleoproterozoic_regolith",
-			"imageid4": "lepidodendron:paleoproterozoic_regolith",
-			"imageid5": "lepidodendron:paleoproterozoic_regolith",
-			"imageid6": "lepidodendron:paleoproterozoic_regolith",
-			"imageid7": "lepidodendron:paleoproterozoic_regolith",
-			"imageid8": "lepidodendron:paleoproterozoic_regolith",
-			"imageid9": "lepidodendron:paleoproterozoic_regolith",
-			"imageid10": "lepidodendron:paleoproterozoic_regolith",
-			"imageid11": "lepidodendron:paleoproterozoic_regolith",
-			"imageid12": "lepidodendron:paleoproterozoic_regolith",
-			"imageid13": "lepidodendron:paleoproterozoic_regolith",
-			"imageid14": "lepidodendron:paleoproterozoic_regolith"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:paleoproterozoic_regolith",
-			"imageid0": "lepidodendron:paleoproterozoic_regolith",
-			"imageid1": "lepidodendron:paleoproterozoic_regolith",
-			"imageid2": "lepidodendron:paleoproterozoic_regolith",
-			"imageid3": "lepidodendron:paleoproterozoic_regolith",
-			"imageid4": "lepidodendron:paleoproterozoic_regolith",
-			"imageid5": "lepidodendron:paleoproterozoic_regolith",
-			"imageid6": "lepidodendron:paleoproterozoic_regolith",
-			"imageid7": "lepidodendron:paleoproterozoic_regolith",
-			"imageid8": "lepidodendron:paleoproterozoic_regolith",
-			"imageid9": "lepidodendron:paleoproterozoic_regolith",
-			"imageid10": "lepidodendron:paleoproterozoic_regolith",
-			"imageid11": "lepidodendron:paleoproterozoic_regolith",
-			"imageid12": "lepidodendron:paleoproterozoic_regolith",
-			"imageid13": "lepidodendron:paleoproterozoic_regolith",
-			"imageid14": "lepidodendron:paleoproterozoic_regolith"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:paleoproterozoic_regolith",
-			"imageid0": "lepidodendron:paleoproterozoic_regolith",
-			"imageid1": "lepidodendron:paleoproterozoic_regolith",
-			"imageid2": "lepidodendron:paleoproterozoic_regolith",
-			"imageid3": "lepidodendron:paleoproterozoic_regolith",
-			"imageid4": "lepidodendron:paleoproterozoic_regolith",
-			"imageid5": "lepidodendron:paleoproterozoic_regolith",
-			"imageid6": "lepidodendron:paleoproterozoic_regolith",
-			"imageid7": "lepidodendron:paleoproterozoic_regolith",
-			"imageid8": "lepidodendron:paleoproterozoic_regolith",
-			"imageid9": "lepidodendron:paleoproterozoic_regolith",
-			"imageid10": "lepidodendron:paleoproterozoic_regolith",
-			"imageid11": "lepidodendron:paleoproterozoic_regolith",
-			"imageid12": "lepidodendron:paleoproterozoic_regolith",
-			"imageid13": "lepidodendron:paleoproterozoic_regolith",
-			"imageid14": "lepidodendron:paleoproterozoic_regolith"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:paleoproterozoic_regolith",
-			"imageid0": "lepidodendron:paleoproterozoic_regolith",
-			"imageid1": "lepidodendron:paleoproterozoic_regolith",
-			"imageid2": "lepidodendron:paleoproterozoic_regolith",
-			"imageid3": "lepidodendron:paleoproterozoic_regolith",
-			"imageid4": "lepidodendron:paleoproterozoic_regolith",
-			"imageid5": "lepidodendron:paleoproterozoic_regolith",
-			"imageid6": "lepidodendron:paleoproterozoic_regolith",
-			"imageid7": "lepidodendron:paleoproterozoic_regolith",
-			"imageid8": "lepidodendron:paleoproterozoic_regolith",
-			"imageid9": "lepidodendron:paleoproterozoic_regolith",
-			"imageid10": "lepidodendron:paleoproterozoic_regolith",
-			"imageid11": "lepidodendron:paleoproterozoic_regolith",
-			"imageid12": "lepidodendron:paleoproterozoic_regolith",
-			"imageid13": "lepidodendron:paleoproterozoic_regolith",
-			"imageid14": "lepidodendron:paleoproterozoic_regolith"
-		}
-	]
+  "name": "Paleoproterozoic Regolith",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Paleoproterozoic Regolith$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/paleoproterozoic_regolith",
+      "registry": "lepidodendron:paleoproterozoic_regolith"
+    }
+  ]
 }

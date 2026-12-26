@@ -12,13 +12,29 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Valmeyerodendron",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       "],
-          ["       ", "       ", "       ", "       ", "       ", "       ", "       "],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
           [
             "      B",
             "   B   ",
@@ -151,12 +167,19 @@
           "A": "lepidodendron:valmeyerodendron_log[down=false,east=false,north=false,shoot=true,south=false,up=false,west=false]",
           "B": "lepidodendron:valmeyerodendron_strobilus[facing=up]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:valmeyerodendron_strobilus": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_valmeyerodendron",
       "type": "text",
       "text": "For general details on the Lepidodendrales Order, see $(l:plants/lepidodendron)Lepidodendron$(/l). Valmeyerodendron was an early member of this Order, known in the early Carboniferous, not growing as tall as they would later, and with leaves not so long. It is thought to have had a somewhat shrubby growth."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/valmeyerodendron"
     }
   ]
 }

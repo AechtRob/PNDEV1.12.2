@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -142,7 +144,7 @@ public class EntityPrehistoricFloraPampaphoneus extends EntityPrehistoricFloraLa
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -317,10 +319,10 @@ public class EntityPrehistoricFloraPampaphoneus extends EntityPrehistoricFloraLa
 			int next = rand.nextInt(3);
 			switch (next) {
 				case 0: default:
-					this.setAnimation(SHAKE_ANIMATION);
+					IdleAnimation.start(this, SHAKE_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 				case 1:
-					this.setAnimation(SNIFF_ANIMATION);
+					IdleAnimation.start(this, SNIFF_ANIMATION, mob -> mob.standCooldown = 2000);
 					break;
 			}
 			this.standCooldown = 2000;

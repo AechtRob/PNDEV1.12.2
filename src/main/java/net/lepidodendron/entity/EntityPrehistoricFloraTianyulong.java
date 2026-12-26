@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -87,7 +89,7 @@ public class EntityPrehistoricFloraTianyulong extends EntityPrehistoricFloraLand
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 
 	}
@@ -205,10 +207,10 @@ public class EntityPrehistoricFloraTianyulong extends EntityPrehistoricFloraLand
 				&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 
 			if (rand.nextInt(2) == 0) {
-				this.setAnimation(STAND_ANIMATION);
+				IdleAnimation.start(this, STAND_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 			else {
-				this.setAnimation(DISPLAY_ANIMATION);
+				IdleAnimation.start(this, DISPLAY_ANIMATION, mob -> mob.standCooldown = 2000);
 			}
 
 			this.standCooldown = 2000;
@@ -222,7 +224,7 @@ public class EntityPrehistoricFloraTianyulong extends EntityPrehistoricFloraLand
 		if ((!this.world.isRemote) && this.getAnimation() == DISPLAY_ANIMATION
 				&& (this.getAnimationTick() == DISPLAY_ANIMATION.getDuration() - 1) || this.isReallyInWater()) {
 			this.standCooldown = 2000;
-			this.setAnimation(DISPLAY_ANIMATION);
+			IdleAnimation.start(this, DISPLAY_ANIMATION, mob -> mob.standCooldown = 2000);
 		}
 	}
 

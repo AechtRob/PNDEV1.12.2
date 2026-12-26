@@ -12,12 +12,14 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Calathospermum",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [" "],
+          [
+            " "
+          ],
           [
             "1"
           ],
@@ -33,12 +35,19 @@
           "1": "lepidodendron:calathospermum",
           "A": "minecraft:air"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:calathospermum": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_calathospermum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/calathospermum"
     }
   ]
 }

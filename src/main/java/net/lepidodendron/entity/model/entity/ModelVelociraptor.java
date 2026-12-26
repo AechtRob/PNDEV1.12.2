@@ -1097,7 +1097,7 @@ public class ModelVelociraptor extends ModelBasePalaeopedia {
         else if (ee.getAnimation() == ee.LAY_ANIMATION) {
             animLay(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
-        else if (ee.getAnimation() == ee.ROAR_ANIMATION) { //The display/roar
+        else if (ee.getAnimation() == ee.ROAR_ANIMATION || ee.getAnimation() == ee.NOISE_ANIMATION) { //The display/roar
             animRoar(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.GRAPPLE_ANIMATION) {

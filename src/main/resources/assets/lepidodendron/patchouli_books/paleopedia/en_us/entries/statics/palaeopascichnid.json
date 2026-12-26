@@ -12,19 +12,224 @@
 			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br)>Palaeopascichnid"
 		},
 		{
-			"type": "multiblock",
-			"name": "Palaeopascichnids",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:palaeopascichnid",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 5
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 6
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 7
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 8
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Palaeopascichnids",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:palaeopascichnid"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:palaeopascichnid": 9
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_palaeopascichnid",
@@ -35,6 +240,10 @@
 			"advancement": "lepidodendron:pf_adv_book_palaeopascichnid",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/palaeopascichnid"
 		}
 	]
 }

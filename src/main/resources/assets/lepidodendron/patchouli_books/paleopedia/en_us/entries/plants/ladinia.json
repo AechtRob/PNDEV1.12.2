@@ -12,8 +12,8 @@
       "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
-      "name": "Ladinia",
+      "type": "lepidodendron:plant_variant",
+      "name": "Ladinia (Male)",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -29,8 +29,34 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:ladinia_shoot_male_worldgen[check_decay=true,decayable=true]",
-          "1": "lepidodendron:ladinia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]"
+          "1": "lepidodendron:ladinia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:ladinia_shoot_male_worldgen[check_decay=true,decayable=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:ladinia_log": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Ladinia (Female)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:ladinia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:ladinia_shoot_female_worldgen[check_decay=true,decayable=true]"
         }
       }
     },
@@ -38,6 +64,10 @@
       "advancement": "lepidodendron:pf_adv_book_ladinia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ladinia"
     }
   ]
 }

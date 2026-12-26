@@ -12,20 +12,104 @@
 			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Habitat:$() Bay$(br2)>Porifera$(br)>Demospongia$(br)>Agelasida$(br)>Sebargasiidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "A. barroisi",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ " " ],
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:amblysiphonella",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. barroisi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:amblysiphonella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:amblysiphonella": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. barroisi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:amblysiphonella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:amblysiphonella": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. barroisi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:amblysiphonella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:amblysiphonella": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. barroisi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        " "
+		      ],
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:amblysiphonella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:amblysiphonella": 5
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_amblysiphonella",
@@ -36,6 +120,10 @@
 			"advancement": "lepidodendron:pf_adv_book_amblysiphonella",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/amblysiphonella"
 		}
 	]
 }

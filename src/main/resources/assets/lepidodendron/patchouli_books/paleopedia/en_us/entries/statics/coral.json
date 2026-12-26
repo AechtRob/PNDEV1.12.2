@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Triassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Bamboo Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Blue Crust Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -47,10 +47,79 @@
           "0": "minecraft:air",
           "1": "lepidodendron:coral_blue_crust"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_blue_crust": 0
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Crust Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_blue_crust"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_blue_crust": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Crust Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_blue_crust"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_blue_crust": 2
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Crust Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_blue_crust"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_blue_crust": 3
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
       "name": "Blue Staghorn Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -69,7 +138,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Brain Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -88,7 +157,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Carnation Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -107,7 +176,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Red Tree Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -126,7 +195,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Soft Fan Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -145,7 +214,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Blooming Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -161,10 +230,35 @@
           "0": "minecraft:air",
           "1": "lepidodendron:coral_stony_blooming"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_stony_blooming": 0
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
+      "name": "Blooming Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_blooming"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_stony_blooming": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
       "name": "Fractal Branching Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -183,7 +277,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Lumpy Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -202,7 +296,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Pipe Stack Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -221,7 +315,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Puffy Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -240,7 +334,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Rough Branching Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -259,12 +353,14 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Sparse Branching Stony Coral",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [" "],
+          [
+            " "
+          ],
           [
             "1"
           ],
@@ -276,10 +372,38 @@
           "0": "minecraft:air",
           "1": "lepidodendron:coral_stony_sparse_branching"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_stony_sparse_branching": 0
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
+      "name": "Sparse Branching Stony Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:coral_stony_sparse_branching"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:coral_stony_sparse_branching": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
       "name": "Tubular Stony Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -298,7 +422,7 @@
       }
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Tan Staghorn Coral",
       "enable_visualize": false,
       "multiblock": {
@@ -320,6 +444,10 @@
       "advancement": "lepidodendron:pf_adv_book_coral",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/coral"
     }
   ]
 }

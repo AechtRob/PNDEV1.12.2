@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Reeds",
       "enable_visualize": false,
       "multiblock": {
@@ -28,7 +28,7 @@
           ]
         ],
         "mapping": {
-          "0": "minecraft:air",
+          "0": "minecraft:water[level=0]",
           "1": "lepidodendron:reeds_water"
         }
       }
@@ -37,6 +37,10 @@
       "advancement": "lepidodendron:pf_adv_book_reeds",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/reeds"
     }
   ]
 }

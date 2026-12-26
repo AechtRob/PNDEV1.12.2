@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() [Permian - Triassic - ] Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Bushy Cycad",
       "enable_visualize": false,
       "multiblock": {
@@ -38,12 +38,20 @@
           "A": "lepidodendron:cycas_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
           "B": "lepidodendron:cycas_shoot_worldgen[check_decay=true,decayable=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:cycas_log": 2,
+        "lepidodendron:cycas_shoot_worldgen": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_cycas",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cycas"
     }
   ]
 }

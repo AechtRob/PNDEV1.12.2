@@ -1,0 +1,49 @@
+{
+  "name": "Algae, Green Seaweed",
+  "read_by_default": true,
+  "icon": "lepidodendron:seaweed",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_green",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_green",
+      "title": "Seaweed",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous onwards$(br2)$(l)Habitat:$() Various, always with water: some under water, some next to water, some on water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Seaweed",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:seaweed"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "advancement": "lepidodendron:pf_adv_book_algae_green",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/seaweed"
+    }
+  ]
+}

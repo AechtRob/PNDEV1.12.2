@@ -12,12 +12,22 @@
       "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Scolecopteris",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["         ", "         ", "         ", "         ", "         ", "         ", "         ", "         ", "         "],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
           [
             "         ",
             "         ",
@@ -183,12 +193,19 @@
           "Q": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
           "R": "lepidodendron:zygopteridaceae_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:zygopteridaceae_log": 2
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_zygopteridaceae",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/zygopteridaceae"
     }
   ]
 }

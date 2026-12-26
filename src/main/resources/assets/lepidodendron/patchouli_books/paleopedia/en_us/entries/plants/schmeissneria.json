@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Propagation:$() Seeds"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Schmeissneria",
       "enable_visualize": false,
       "multiblock": {
@@ -32,15 +32,23 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "A": "lepidodendron:schmeissneria_top[check_decay=false,decayable=false,var=2]",
-          "1": "lepidodendron:schmeissneria[check_decay=false,decayable=false,var=2]"
+          "1": "lepidodendron:schmeissneria[check_decay=false,decayable=false,var=1]",
+          "A": "lepidodendron:schmeissneria_top[check_decay=false,decayable=false,var=1]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:schmeissneria": 0,
+        "lepidodendron:schmeissneria_top": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_schmeissneria",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/schmeissneria"
     }
   ]
 }

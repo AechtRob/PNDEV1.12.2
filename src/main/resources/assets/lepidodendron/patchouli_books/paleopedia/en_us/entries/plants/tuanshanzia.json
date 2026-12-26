@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Palaeoproterozoic (Statherian) - Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() under water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Frondose Archaic Algae",
       "enable_visualize": false,
       "multiblock": {
@@ -28,9 +28,12 @@
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:tuanshanzia",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:tuanshanzia"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:tuanshanzia": 4
       }
     },
     {
@@ -42,6 +45,10 @@
       "advancement": "lepidodendron:pf_adv_book_tuanshanzia",
       "type": "text",
       "text": "before vanishing sometime during the Ediacaran."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tuanshanzia"
     }
   ]
 }

@@ -12,19 +12,202 @@
 			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Porifera)$(br)>Hexactinellida$(br)>Hexasterophora$(br)>Lychniscosida$(br)>Coeloptychidae"
 		},
         {
-        "type": "multiblock",
-        "name": "Coeloptychium sp.",
-        "enable_visualize": false,
-        "multiblock": {
-        "pattern": [
-        [ "1" ],
-        [ "0" ]
-        ],
-        "mapping": {
-        "1": "lepidodendron:coeloptychium",
-        "0": "minecraft:air"
-        }
-        }
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 0
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 1
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 2
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 3
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 4
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 5
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 6
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 7
+          }
+        },
+        {
+          "type": "lepidodendron:plant_variant",
+          "name": "Coeloptychium sp.",
+          "enable_visualize": false,
+          "multiblock": {
+            "pattern": [
+              [
+                "1"
+              ],
+              [
+                "0"
+              ]
+            ],
+            "mapping": {
+              "0": "minecraft:air",
+              "1": "lepidodendron:coeloptychium"
+            }
+          },
+          "modelSlots": {
+            "lepidodendron:coeloptychium": 8
+          }
         },
         {	
 			"advancement": "lepidodendron:pf_adv_book_coeloptychium",
@@ -40,6 +223,10 @@
 			"advancement": "lepidodendron:pf_adv_book_coeloptychium",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/coeloptychium"
 		}
 	]
 }

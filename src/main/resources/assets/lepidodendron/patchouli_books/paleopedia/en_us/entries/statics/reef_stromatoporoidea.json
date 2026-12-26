@@ -12,22 +12,259 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>$(o)Stromatoporoidea"
 		},
 		{
-			"type": "multiblock",
-			"name": "Stromatoporoidea",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "   ","   ","   ","   ","   " ],
-					[ "   ","   ","  1","   ","   " ],
-					[ "   "," 1 ","  1","   ","   " ],
-					[ "   "," 1 ","111"," 1 ","   " ],
-					[ "   ","   "," 0 ","   ","   " ]
-				],
-				"mapping": {
-					"1": "lepidodendron:stromatoporoidea_reef",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Stromatoporoidea",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:stromatoporoidea_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:stromatoporoidea_reef": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Stromatoporoidea",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:stromatoporoidea_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:stromatoporoidea_reef": 20
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Stromatoporoidea",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:stromatoporoidea_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:stromatoporoidea_reef": 30
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Stromatoporoidea",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:stromatoporoidea_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:stromatoporoidea_reef": 32
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Stromatoporoidea",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "  1",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 1 ",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:stromatoporoidea_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:stromatoporoidea_reef": 34
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_reef_stromatoporoidea",
@@ -43,6 +280,10 @@
 			"advancement": "lepidodendron:pf_adv_book_reef_stromatoporoidea",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_stromatoporoidea"
 		}
 	]
 }

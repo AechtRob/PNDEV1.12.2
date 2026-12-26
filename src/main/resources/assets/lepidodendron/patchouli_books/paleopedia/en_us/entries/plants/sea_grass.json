@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Seeds$(br2)$(l)Growth:$() Planted up to 10 blocks under water on sand. Spreads to adjacent blocks"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Seagrass",
       "enable_visualize": false,
       "multiblock": {
@@ -37,6 +37,10 @@
       "advancement": "lepidodendron:pf_adv_book_seagrass",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sea_grass"
     }
   ]
 }

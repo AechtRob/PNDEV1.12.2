@@ -234,7 +234,7 @@ public class EntityPrehistoricFloraEchinochimaera extends EntityPrehistoricFlora
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(40, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(40), 10, 5F, this);
 		}
 	}
 

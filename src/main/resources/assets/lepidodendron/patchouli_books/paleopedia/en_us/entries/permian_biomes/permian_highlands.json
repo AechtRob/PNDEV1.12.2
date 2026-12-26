@@ -1,106 +1,17 @@
 {
-	"name": "Highlands",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_permian.png",
-	"category": "lepidodendron:permian/permian_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Permian Highlands$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:permian_highlands",
-			"imageid0": "lepidodendron:permian_highlands",
-			"imageid1": "lepidodendron:permian_highlands",
-			"imageid2": "lepidodendron:permian_highlands",
-			"imageid3": "lepidodendron:permian_highlands",
-			"imageid4": "lepidodendron:permian_highlands",
-			"imageid5": "lepidodendron:permian_highlands",
-			"imageid6": "lepidodendron:permian_highlands",
-			"imageid7": "lepidodendron:permian_highlands",
-			"imageid8": "lepidodendron:permian_highlands",
-			"imageid9": "lepidodendron:permian_highlands",
-			"imageid10": "lepidodendron:permian_highlands",
-			"imageid11": "lepidodendron:permian_highlands",
-			"imageid12": "lepidodendron:permian_highlands",
-			"imageid13": "lepidodendron:permian_highlands"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:permian_highlands",
-			"imageid0": "lepidodendron:permian_highlands",
-			"imageid1": "lepidodendron:permian_highlands",
-			"imageid2": "lepidodendron:permian_highlands",
-			"imageid3": "lepidodendron:permian_highlands",
-			"imageid4": "lepidodendron:permian_highlands",
-			"imageid5": "lepidodendron:permian_highlands",
-			"imageid6": "lepidodendron:permian_highlands",
-			"imageid7": "lepidodendron:permian_highlands",
-			"imageid8": "lepidodendron:permian_highlands",
-			"imageid9": "lepidodendron:permian_highlands",
-			"imageid10": "lepidodendron:permian_highlands",
-			"imageid11": "lepidodendron:permian_highlands",
-			"imageid12": "lepidodendron:permian_highlands",
-			"imageid13": "lepidodendron:permian_highlands",
-			"imageid14": "lepidodendron:permian_highlands"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:permian_highlands",
-			"imageid0": "lepidodendron:permian_highlands",
-			"imageid1": "lepidodendron:permian_highlands",
-			"imageid2": "lepidodendron:permian_highlands",
-			"imageid3": "lepidodendron:permian_highlands",
-			"imageid4": "lepidodendron:permian_highlands",
-			"imageid5": "lepidodendron:permian_highlands",
-			"imageid6": "lepidodendron:permian_highlands",
-			"imageid7": "lepidodendron:permian_highlands",
-			"imageid8": "lepidodendron:permian_highlands",
-			"imageid9": "lepidodendron:permian_highlands",
-			"imageid10": "lepidodendron:permian_highlands",
-			"imageid11": "lepidodendron:permian_highlands",
-			"imageid12": "lepidodendron:permian_highlands",
-			"imageid13": "lepidodendron:permian_highlands",
-			"imageid14": "lepidodendron:permian_highlands"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:permian_highlands",
-			"imageid0": "lepidodendron:permian_highlands",
-			"imageid1": "lepidodendron:permian_highlands",
-			"imageid2": "lepidodendron:permian_highlands",
-			"imageid3": "lepidodendron:permian_highlands",
-			"imageid4": "lepidodendron:permian_highlands",
-			"imageid5": "lepidodendron:permian_highlands",
-			"imageid6": "lepidodendron:permian_highlands",
-			"imageid7": "lepidodendron:permian_highlands",
-			"imageid8": "lepidodendron:permian_highlands",
-			"imageid9": "lepidodendron:permian_highlands",
-			"imageid10": "lepidodendron:permian_highlands",
-			"imageid11": "lepidodendron:permian_highlands",
-			"imageid12": "lepidodendron:permian_highlands",
-			"imageid13": "lepidodendron:permian_highlands",
-			"imageid14": "lepidodendron:permian_highlands"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:permian_highlands",
-			"imageid0": "lepidodendron:permian_highlands",
-			"imageid1": "lepidodendron:permian_highlands",
-			"imageid2": "lepidodendron:permian_highlands",
-			"imageid3": "lepidodendron:permian_highlands",
-			"imageid4": "lepidodendron:permian_highlands",
-			"imageid5": "lepidodendron:permian_highlands",
-			"imageid6": "lepidodendron:permian_highlands",
-			"imageid7": "lepidodendron:permian_highlands",
-			"imageid8": "lepidodendron:permian_highlands",
-			"imageid9": "lepidodendron:permian_highlands",
-			"imageid10": "lepidodendron:permian_highlands",
-			"imageid11": "lepidodendron:permian_highlands",
-			"imageid12": "lepidodendron:permian_highlands",
-			"imageid13": "lepidodendron:permian_highlands",
-			"imageid14": "lepidodendron:permian_highlands"
-		}
-	]
+  "name": "Highlands",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_permian.png",
+  "category": "lepidodendron:permian/permian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Permian Highlands$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "permian_biomes/permian_highlands",
+      "registry": "lepidodendron:permian_highlands"
+    }
+  ]
 }

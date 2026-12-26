@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -215,7 +217,7 @@ public class EntityPrehistoricFloraPaucipodia extends EntityPrehistoricFloraTril
 		}
 
 		if (this.getLookTick() == 700 && this.currentAnimation == NO_ANIMATION) {
-			this.setAnimation(LOOK_ANIMATION);
+			IdleAnimation.start(this, LOOK_ANIMATION, mob -> mob.setLookTick(0));
 			this.setLookTick((int) Math.round(Math.random() * 700D));
 		}
 

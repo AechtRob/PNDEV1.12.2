@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinoidea"
 		},
 		{
-			"type": "multiblock",
-			"name": "A. crozonensis",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:crinoid_ancyrocrinus",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. crozonensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:crinoid_ancyrocrinus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:crinoid_ancyrocrinus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. crozonensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:crinoid_ancyrocrinus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:crinoid_ancyrocrinus": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_crinoid_ancyrocrinus",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_crinoid_ancyrocrinus",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_ancyrocrinus"
 		}
 	]
 }

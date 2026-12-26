@@ -1,106 +1,17 @@
 {
-	"name": "Barren Hills",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-	"category": "lepidodendron:precambrian_proterozoic_biome",
-	"pages": [
-		{
-			"type": "lepidodendron:headerlesstext",
-			"text": "$(l)Proterozoic Barren Hills$(br2)$()All mobile creatures that can be found here in the mod, in alphabetical order."
-		},
-		{
-			"type": "lepidodendron:biomespawns1",
-			"biome": "lepidodendron:proterozoic_hills",
-			"imageid0": "lepidodendron:proterozoic_hills",
-			"imageid1": "lepidodendron:proterozoic_hills",
-			"imageid2": "lepidodendron:proterozoic_hills",
-			"imageid3": "lepidodendron:proterozoic_hills",
-			"imageid4": "lepidodendron:proterozoic_hills",
-			"imageid5": "lepidodendron:proterozoic_hills",
-			"imageid6": "lepidodendron:proterozoic_hills",
-			"imageid7": "lepidodendron:proterozoic_hills",
-			"imageid8": "lepidodendron:proterozoic_hills",
-			"imageid9": "lepidodendron:proterozoic_hills",
-			"imageid10": "lepidodendron:proterozoic_hills",
-			"imageid11": "lepidodendron:proterozoic_hills",
-			"imageid12": "lepidodendron:proterozoic_hills",
-			"imageid13": "lepidodendron:proterozoic_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns2",
-			"biome": "lepidodendron:proterozoic_hills",
-			"imageid0": "lepidodendron:proterozoic_hills",
-			"imageid1": "lepidodendron:proterozoic_hills",
-			"imageid2": "lepidodendron:proterozoic_hills",
-			"imageid3": "lepidodendron:proterozoic_hills",
-			"imageid4": "lepidodendron:proterozoic_hills",
-			"imageid5": "lepidodendron:proterozoic_hills",
-			"imageid6": "lepidodendron:proterozoic_hills",
-			"imageid7": "lepidodendron:proterozoic_hills",
-			"imageid8": "lepidodendron:proterozoic_hills",
-			"imageid9": "lepidodendron:proterozoic_hills",
-			"imageid10": "lepidodendron:proterozoic_hills",
-			"imageid11": "lepidodendron:proterozoic_hills",
-			"imageid12": "lepidodendron:proterozoic_hills",
-			"imageid13": "lepidodendron:proterozoic_hills",
-			"imageid14": "lepidodendron:proterozoic_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns3",
-			"biome": "lepidodendron:proterozoic_hills",
-			"imageid0": "lepidodendron:proterozoic_hills",
-			"imageid1": "lepidodendron:proterozoic_hills",
-			"imageid2": "lepidodendron:proterozoic_hills",
-			"imageid3": "lepidodendron:proterozoic_hills",
-			"imageid4": "lepidodendron:proterozoic_hills",
-			"imageid5": "lepidodendron:proterozoic_hills",
-			"imageid6": "lepidodendron:proterozoic_hills",
-			"imageid7": "lepidodendron:proterozoic_hills",
-			"imageid8": "lepidodendron:proterozoic_hills",
-			"imageid9": "lepidodendron:proterozoic_hills",
-			"imageid10": "lepidodendron:proterozoic_hills",
-			"imageid11": "lepidodendron:proterozoic_hills",
-			"imageid12": "lepidodendron:proterozoic_hills",
-			"imageid13": "lepidodendron:proterozoic_hills",
-			"imageid14": "lepidodendron:proterozoic_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns4",
-			"biome": "lepidodendron:proterozoic_hills",
-			"imageid0": "lepidodendron:proterozoic_hills",
-			"imageid1": "lepidodendron:proterozoic_hills",
-			"imageid2": "lepidodendron:proterozoic_hills",
-			"imageid3": "lepidodendron:proterozoic_hills",
-			"imageid4": "lepidodendron:proterozoic_hills",
-			"imageid5": "lepidodendron:proterozoic_hills",
-			"imageid6": "lepidodendron:proterozoic_hills",
-			"imageid7": "lepidodendron:proterozoic_hills",
-			"imageid8": "lepidodendron:proterozoic_hills",
-			"imageid9": "lepidodendron:proterozoic_hills",
-			"imageid10": "lepidodendron:proterozoic_hills",
-			"imageid11": "lepidodendron:proterozoic_hills",
-			"imageid12": "lepidodendron:proterozoic_hills",
-			"imageid13": "lepidodendron:proterozoic_hills",
-			"imageid14": "lepidodendron:proterozoic_hills"
-		},
-		{
-			"type": "lepidodendron:biomespawns5",
-			"biome": "lepidodendron:proterozoic_hills",
-			"imageid0": "lepidodendron:proterozoic_hills",
-			"imageid1": "lepidodendron:proterozoic_hills",
-			"imageid2": "lepidodendron:proterozoic_hills",
-			"imageid3": "lepidodendron:proterozoic_hills",
-			"imageid4": "lepidodendron:proterozoic_hills",
-			"imageid5": "lepidodendron:proterozoic_hills",
-			"imageid6": "lepidodendron:proterozoic_hills",
-			"imageid7": "lepidodendron:proterozoic_hills",
-			"imageid8": "lepidodendron:proterozoic_hills",
-			"imageid9": "lepidodendron:proterozoic_hills",
-			"imageid10": "lepidodendron:proterozoic_hills",
-			"imageid11": "lepidodendron:proterozoic_hills",
-			"imageid12": "lepidodendron:proterozoic_hills",
-			"imageid13": "lepidodendron:proterozoic_hills",
-			"imageid14": "lepidodendron:proterozoic_hills"
-		}
-	]
+  "name": "Barren Hills",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Proterozoic Barren Hills$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/proterozoic_hills",
+      "registry": "lepidodendron:proterozoic_hills"
+    }
+  ]
 }

@@ -12,19 +12,48 @@
 			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
 		},
 		{
-			"type": "multiblock",
-			"name": "P. magnificus",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:cystoid_pseudocrinites",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "P. magnificus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_pseudocrinites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_pseudocrinites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "P. magnificus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_pseudocrinites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_pseudocrinites": 1
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
@@ -35,6 +64,10 @@
 			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/cystoid_pseudocrinites"
 		}
 	]
 }

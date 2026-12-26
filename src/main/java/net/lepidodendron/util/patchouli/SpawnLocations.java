@@ -10,6 +10,21 @@ import net.minecraftforge.fml.common.registry.ForgeRegistries;
 public class SpawnLocations {
 
     public static boolean spawnsHere(String mobID, String biomeID) {
+        Biome biome = ForgeRegistries.BIOMES.getValue(new ResourceLocation(biomeID));
+        return biome != null && spawnsHere(mobID, biomeID, EntityLists.mobString(biome));
+    }
+
+    static boolean matchesSpawn(String mob, String spawn) {
+        int split = mob.indexOf('@');
+        String id = split < 0 ? mob : mob.substring(0, split);
+        if (!spawn.startsWith(id) || spawn.length() <= id.length()) return false;
+        char separator = spawn.charAt(id.length());
+        if (separator != ':' && separator != '{') return false;
+        if (spawn.endsWith(":0:0:0")) return false;
+        return split < 0 || spawn.contains("PNType:\"" + mob.substring(split + 1) + "\"");
+    }
+
+    static boolean spawnsHere(String mobID, String biomeID, String[] possibleMobs) {
         // Riparian Wetlands and both Flooded Rift biomes are not ordinary creeks.
         if (biomeID.startsWith("lepidodendron:") && biomeID.contains("_creek_")
                 && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide")
@@ -17,8 +32,6 @@ public class SpawnLocations {
                 && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift")) {
             return false;
         }
-        Biome biome = ForgeRegistries.BIOMES.getValue(new ResourceLocation(biomeID));
-        String[] possibleMobs = EntityLists.mobString(biome);
         boolean spawns = false;
         String pnVariant = "";
         int i = mobID.indexOf("@");
@@ -30,19 +43,12 @@ public class SpawnLocations {
             mobID = "lepidodendron:prehistoric_flora_turboscinetes";
             //They school with this
         }
-        if (matchMob(mobID + ":", possibleMobs) || matchMob(mobID + "{", possibleMobs)
-            || (
-                    mobID.contains("lepidodendron:prehistoric_flora_roachoid_") && matchMob("lepidodendron:prehistoric_flora_roachoid_", possibleMobs)
-                )) {
-            if (pnVariant.equalsIgnoreCase("")) {
-                spawns = true;
-            }
-            else {
-                if (matchMob("PNType:\"" + pnVariant + "\"", possibleMobs)) {
-                    spawns = true;
-                }
-            }
+        String variantID = pnVariant.isEmpty() ? mobID : mobID + "@" + pnVariant;
+        for (String spawn : possibleMobs) {
+            if (matchesSpawn(variantID, spawn)) return true;
         }
+        if (mobID.contains("lepidodendron:prehistoric_flora_roachoid_")
+                && matchMob("lepidodendron:prehistoric_flora_roachoid_", possibleMobs)) return true;
         // Burrows generate as blocks, so mirror the Devonian Ocean entry in BiomeSpawns.
         if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_websteroprion")
                 && biomeID.equalsIgnoreCase("lepidodendron:devonian_ocean")) {
@@ -50,6 +56,7 @@ public class SpawnLocations {
         }
 
         if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_selkirkia")) {
+            Biome biome = ForgeRegistries.BIOMES.getValue(new ResourceLocation(biomeID));
             if (biome instanceof BiomeCambrian)
             {
                 BiomeCambrian biomeCambrian = (BiomeCambrian) biome;

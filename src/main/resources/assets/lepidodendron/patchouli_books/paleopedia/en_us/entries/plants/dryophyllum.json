@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Dryophyllum",
       "enable_visualize": false,
       "multiblock": {
@@ -262,6 +262,10 @@
       "advancement": "lepidodendron:pf_adv_book_dryophyllum",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dryophyllum"
     }
   ]
 }

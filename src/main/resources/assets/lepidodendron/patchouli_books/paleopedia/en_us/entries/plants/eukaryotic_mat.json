@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Palaeoproterozoic (Statherian) - Cambrian$(br2)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Eukaryotic Mat",
       "enable_visualize": false,
       "multiblock": {
@@ -34,6 +34,10 @@
       "advancement": "lepidodendron:pf_adv_book_eukaryotic_mat",
       "type": "text",
       "text": "Eukaryotic Mats represent clumped microbial eukaryote colonies that would otherwise not be represented as separate entities due to their minuscule size. The biota/lifeforms that are represented by this are the Volyn Biota, Protosterol biota, Longfengshania & Houjiashania."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eukaryotic_mat"
     }
   ]
 }

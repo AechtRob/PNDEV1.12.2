@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Xenocladia",
       "enable_visualize": false,
       "multiblock": {
@@ -56,12 +56,19 @@
           "F": "lepidodendron:xenocladia_stem_nw[facing=east,joined=true]",
           "G": "lepidodendron:xenocladia_stem_sw[facing=east,joined=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:xenocladia_stem": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_xenocladia",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/xenocladia"
     }
   ]
 }

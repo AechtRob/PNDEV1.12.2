@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Calamites",
       "enable_visualize": false,
       "multiblock": {
@@ -685,9 +685,296 @@
       }
     },
     {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  K  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  L  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HJF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  O  ",
+            " NJQ ",
+            "  M  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HJF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HJF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "  I  ",
+            "  D  ",
+            "HBJCF",
+            "  A  ",
+            "  G  "
+          ],
+          [
+            "  I  ",
+            "  D  ",
+            "HBJCF",
+            "  A  ",
+            "  G  "
+          ],
+          [
+            "  I  ",
+            "  D  ",
+            "HBPCF",
+            "  A  ",
+            "  G  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calamites_branch_noleaves[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:calamites_branch[down=false,east=false,facing=east,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:calamites_branch[down=false,east=false,facing=north,north=false,south=false,up=false,west=false]",
+          "C": "lepidodendron:calamites_branch[down=false,east=false,facing=south,north=false,south=false,up=false,west=false]",
+          "D": "lepidodendron:calamites_branch[down=false,east=false,facing=west,north=false,south=false,up=false,west=false]",
+          "F": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "G": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "H": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "I": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
+          "J": "lepidodendron:calamites_branch[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "K": "lepidodendron:calamites_shoot_top[check_decay=false,decayable=false]",
+          "L": "lepidodendron:calamites_shoot_worldgen[check_decay=true,decayable=true]",
+          "M": "lepidodendron:calamites_strobilus[facing=east]",
+          "N": "lepidodendron:calamites_strobilus[facing=north]",
+          "O": "lepidodendron:calamites_strobilus[facing=west]",
+          "P": "lepidodendron:calamites_branch_noleaves[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "Q": "lepidodendron:calamites_strobilus[facing=south]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  K  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  L  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HJF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  O  ",
+            " NJQ ",
+            "  M  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HJF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            " HPF ",
+            "  G  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  P  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:calamites_branch_noleaves[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "F": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "G": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "H": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "I": "lepidodendron:calamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
+          "J": "lepidodendron:calamites_branch[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "K": "lepidodendron:calamites_shoot_top[check_decay=false,decayable=false]",
+          "L": "lepidodendron:calamites_shoot_worldgen[check_decay=true,decayable=true]",
+          "M": "lepidodendron:calamites_strobilus[facing=east]",
+          "N": "lepidodendron:calamites_strobilus[facing=north]",
+          "O": "lepidodendron:calamites_strobilus[facing=west]",
+          "P": "lepidodendron:calamites_branch_noleaves[down=false,east=false,facing=up,north=false,south=false,up=false,west=false]",
+          "Q": "lepidodendron:calamites_strobilus[facing=south]"
+        }
+      }
+    },
+    {
       "advancement": "lepidodendron:pf_adv_book_calamites",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/calamites"
     }
   ]
 }

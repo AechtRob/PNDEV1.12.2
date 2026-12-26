@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Macroneuropteris",
       "enable_visualize": false,
       "multiblock": {
@@ -99,6 +99,10 @@
       "advancement": "lepidodendron:pf_adv_book_macroneuropteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/macroneuropteris"
     }
   ]
 }

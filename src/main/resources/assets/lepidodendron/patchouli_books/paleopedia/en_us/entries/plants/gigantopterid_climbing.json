@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Climbing Gigantopterid",
       "enable_visualize": false,
       "multiblock": {
@@ -109,12 +109,20 @@
           "L": "lepidodendron:gigantopterid_climbing_stem_nw[facing=west,joined=true]",
           "M": "lepidodendron:gigantopterid_climbing_stem_sw[facing=east,joined=true]"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:gigantopterid_climbing_stem": 3,
+        "lepidodendron:gigantopterid_climbing_shoot_worldgen": 1
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_gigantopterid_climbing",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/gigantopterid_climbing"
     }
   ]
 }

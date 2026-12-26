@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.minecraft.block.material.Material;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -119,14 +121,10 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 	}
 
 	@Override
-	public boolean isDrinking()
-	{
-		if (this.getAnimation() == this.TOBI_ANIMATION || this.getAnimation() == this.TOQUAD_ANIMATION) {
-			return false;
-		}
-		return super.isDrinking();
-
-	}
+	public boolean isDrinking() {
+        return aimAtGraze(DRINK_ANIMATION, 1.95F, 0.25F, -0.01F, 139, false,
+                Material.GROUND, Material.GRASS);
+    }
 
 	public void setScreaming(boolean screaming) {
 		this.screaming = screaming;
@@ -140,7 +138,7 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 	public void onUpdate() {
 		super.onUpdate();
 		if (world.isRemote && !this.isAIDisabled()) {
-			tailBuffer.calculateChainSwingBuffer(120, 10, 5F, this);
+			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 10, 5F, this);
 		}
 	}
 
@@ -158,7 +156,7 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 45;
 	}
 
 	@Override
@@ -377,17 +375,6 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 			}
 		}
 
-		if (this.getAnimation() == GRAZE_ANIMATION && !world.isRemote) {
-			if (LepidodendronConfig.doGrazeGrief && world.getGameRules().getBoolean("mobGriefing") && this.getWillHunt() && (!world.isRemote) && this.getAnimationTick() >= this.getAnimation().getDuration() * 0.75F) {
-				ItemStack item = world.getBlockState(this.getGrazingFrom()).getBlock().getPickBlock(world.getBlockState(this.getGrazingFrom()), null, world, this.getGrazingFrom(), null);
-				world.destroyBlock(this.getGrazingFrom(), true);
-				float itemHealth = 0.5F; //Default minimal nutrition
-				if (item.getItem() instanceof ItemFood) {
-					itemHealth = ((ItemFood) item.getItem()).getHealAmount(item);
-				}
-				this.setHealth(Math.min(this.getHealth() + itemHealth, (float) this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue()));
-			}
-		}
 
 		//Propagate alert from the roar signal:
 		if ((!this.world.isRemote) && this.getAnimation() == ROAR_ANIMATION && this.getWarnTarget() != null

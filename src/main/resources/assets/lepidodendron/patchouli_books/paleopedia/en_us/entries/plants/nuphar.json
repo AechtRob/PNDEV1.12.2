@@ -12,43 +12,53 @@
       "text": "$(l)Temporal Range:$() [Early Cretaceous (?) - ] Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Nuphar waterlily",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           [
             " A ",
-            "A A",
+            "AFA",
             " A "
           ],
           [
-            "   ",
-            "   ",
-            "   "
+            "WWW",
+            "WWW",
+            "WWW"
           ],
           [
-            " B ",
-            "B B",
-            " B "
+            "WBW",
+            "BBB",
+            "WBW"
           ],
           [
-            "   ",
-            " 0 ",
-            "   "
+            "WWW",
+            "W0W",
+            "WWW"
           ]
         ],
         "mapping": {
           "0": "lepidodendron:nuphar[level=0]",
           "A": "lepidodendron:nuphar_leaves",
-          "B": "lepidodendron:nuphar_stem[level=0]"
+          "B": "lepidodendron:nuphar_stem[level=0]",
+          "W": "minecraft:water[level=0]",
+          "F": "lepidodendron:nuphar_flower_worldgen[var=true]"
         }
-      }
+      },
+      "modelSlots": {
+        "lepidodendron:nuphar_leaves": 0
+      },
+      "previewLift": 0.0625
     },
     {
       "advancement": "lepidodendron:pf_adv_book_nuphar",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nuphar"
     }
   ]
 }

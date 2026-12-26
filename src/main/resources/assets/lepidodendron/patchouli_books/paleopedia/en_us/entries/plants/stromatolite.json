@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Archean onwards$(br2)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Silk touch"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Stromatolite",
       "enable_visualize": false,
       "multiblock": {
@@ -45,6 +45,10 @@
       "advancement": "lepidodendron:pf_adv_book_stromatolite",
       "type": "text",
       "text": "Stromatolites represent the oldest forms of 'visible' life from the Early Precambrian, with possible fossilised structures being found in the Archean, and are found in subsequent Eras, with modern examples rare to come by. The name derives from the Greek words 'strôma', to mean 'layer'; and 'líthos', to mean 'stone'."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/stromatolite"
     }
   ]
 }

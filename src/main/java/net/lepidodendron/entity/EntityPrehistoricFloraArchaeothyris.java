@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.IdleAnimation;
+
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
@@ -261,15 +263,15 @@ public class EntityPrehistoricFloraArchaeothyris extends EntityPrehistoricFloraL
 					&& !this.getIsMoving() && this.getAnimation() == NO_ANIMATION && standCooldown == 0) {
 				switch (next) {
 					case 0: default:
-						this.setAnimation(REST_ANIMATION);
+						IdleAnimation.startRest(this, REST_ANIMATION, mob -> mob.standCooldown = 2000);
 						break;
 
 					case 1:
-						this.setAnimation(SCRATCH_ANIMATION);
+						IdleAnimation.start(this, SCRATCH_ANIMATION, mob -> mob.standCooldown = 2000);
 						break;
 
 					case 2:
-						this.setAnimation(CALL_ANIMATION);
+						IdleAnimation.start(this, CALL_ANIMATION, mob -> mob.standCooldown = 2000);
 						SoundEvent soundevent = this.getCallSound();
 						if (soundevent != null)
 						{

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Paurodendron",
       "enable_visualize": false,
       "multiblock": {
@@ -31,12 +31,19 @@
           "0": "minecraft:air",
           "1": "lepidodendron:paurodendron"
         }
+      },
+      "modelSlots": {
+        "lepidodendron:paurodendron": 0
       }
     },
     {
       "advancement": "lepidodendron:pf_adv_book_paurodendron",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/paurodendron"
     }
   ]
 }

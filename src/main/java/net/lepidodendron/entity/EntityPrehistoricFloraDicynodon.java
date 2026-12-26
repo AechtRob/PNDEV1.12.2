@@ -102,7 +102,7 @@ public class EntityPrehistoricFloraDicynodon extends EntityPrehistoricFloraLandB
 
 	@Override
 	public int getRoarLength() {
-		return 25;
+		return 36;
 	}
 
 	public float getAISpeedLand() {

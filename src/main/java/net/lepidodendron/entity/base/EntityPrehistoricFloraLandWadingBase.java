@@ -19,6 +19,7 @@ import net.minecraft.init.MobEffects;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.pathfinding.PathNodeType;
 import net.minecraft.tileentity.TileEntity;
+import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ReportedException;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundCategory;
@@ -36,7 +37,7 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
     public ChainBuffer tailBuffer;
     private int jumpTicks;
     public Animation HURT_ANIMATION;
-    public static Animation NOISE_ANIMATION; //Ambient noises (roar is re-purposed for warning)
+    public final Animation NOISE_ANIMATION; //Ambient noises (roar is re-purposed for warning)
     public boolean canWarn = false;
 
     public EntityPrehistoricFloraLandWadingBase(World world) {
@@ -79,10 +80,10 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
         if (this.getAnimation() == NO_ANIMATION && (!this.getIsSneaking())) {
             if (!this.world.isRemote) {
                 if (this.canWarn) {
-                    this.setAnimation(EntityPrehistoricFloraLandCarnivoreBase.NOISE_ANIMATION);
+                    IdleAnimation.start(this, this.NOISE_ANIMATION);
                 }
                 else {
-                    this.setAnimation(ROAR_ANIMATION);
+                    IdleAnimation.start(this, ROAR_ANIMATION);
                 }
                 super.playLivingSound();
             }
@@ -244,6 +245,15 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
 
     @Override
     public void onEntityUpdate() {
+        if (!world.isRemote && getAdultFishingReach() > 0F && getAnimation() == DRINK_ANIMATION) {
+            BlockPos spot = getDrinkingFrom();
+            if (spot == null || !validFishingSpot(Functions.getEntityBlockPos(this).up(), spot, getFishingReach())) {
+                IdleAnimation.interrupt(this);
+                setAnimation(NO_ANIMATION);
+                setDrinkingFrom(null);
+                setIsDrinking(20);
+            }
+        }
         super.onEntityUpdate();
 
         if (this.getAnimation() == EAT_ANIMATION) {
@@ -257,6 +267,147 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
             this.faceEntity(this.getWarnTarget(), 10, 10);
         }
 
+    }
+
+    // Only species with a fishing animation opt in. Distance is in blocks from the body centre.
+    @Override
+    protected boolean wadingDrink() {
+        BlockPos feet = Functions.getEntityBlockPos(this);
+        return getAdultFishingReach() <= 0F && onGround
+                && world.getBlockState(feet).getMaterial() == Material.WATER
+                && world.getBlockState(feet.up()).getMaterial() != Material.WATER && !isSwimmingInWater();
+    }
+
+    // Measurements from the lowered pose at 50%, 75% and 100% render size.
+    protected float drinkAtSize(float half, float threeQuarters, float full) {
+        float scale = getAgeScale();
+        if (scale < 0.75F) return half + (threeQuarters - half) * (scale - 0.5F) * 4F;
+        return threeQuarters + (full - threeQuarters) * (scale - 0.75F) * 4F;
+    }
+
+    protected float wadingNeckDegrees() {
+        return 0F;
+    }
+
+    public float wadingDrinkPitch(float partialTick) {
+        BlockPos target = getDrinkingFrom();
+        if (target == null || target.getY() != Functions.getEntityBlockPos(this).getY() + 1) return 0F;
+        float tick = getAnimationTick() + partialTick;
+        float blend = MathHelper.clamp(Math.min(tick, DRINK_ANIMATION.getDuration() - tick) / 15F, 0F, 1F);
+        return (float) Math.toRadians(wadingNeckDegrees()) * blend;
+    }
+
+    protected float getAdultFishingReach() {
+        return 0;
+    }
+
+    private int getFishingReach() {
+        return Math.max(1, Math.round(getAdultFishingReach() * getAgeScale()));
+    }
+
+    @Nullable
+    private BlockPos pendingFishingSpot;
+    private int fishingAimTicks;
+
+    private boolean validFishingSpot(BlockPos origin, BlockPos spot, int reach) {
+        int dx = spot.getX() - origin.getX();
+        int dz = spot.getZ() - origin.getZ();
+        if (spot.getY() != origin.getY() || Math.abs(dx) + Math.abs(dz) != reach
+                || (dx != 0 && dz != 0) || world.getBlockState(spot.down()).getMaterial() != Material.WATER) {
+            return false;
+        }
+        EnumFacing direction = EnumFacing.getFacingFromVector(dx, 0, dz);
+        for (int step = 1; step <= reach; step++) {
+            BlockPos column = origin.offset(direction, step);
+            for (int height = 0; height < 3; height++) {
+                IBlockState state = world.getBlockState(column.up(height));
+                if (state.getBlock().causesSuffocation(state)) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    private float fishingYaw(BlockPos spot) {
+        Vec3d centre = Functions.getEntityCentre(this);
+        return (float) Math.toDegrees(MathHelper.atan2(spot.getZ() + 0.5D - centre.z,
+                spot.getX() + 0.5D - centre.x)) - 90F;
+    }
+
+    @Override
+    public boolean isDrinking() {
+        if (getAdultFishingReach() <= 0F) {
+            return super.isDrinking();
+        }
+        if (world.isRemote || getAnimation() != NO_ANIMATION || getPFDrinking() > 0
+                || !isPFAdult() || getIsFast() || hurtTime > 0 || getAttackTarget() != null
+                || !onGround || !isReallyInWater()
+                || DRINK_ANIMATION.getDuration() <= 0) {
+            pendingFishingSpot = null;
+            return false;
+        }
+        int reach = getFishingReach();
+        BlockPos origin = Functions.getEntityBlockPos(this).up();
+        if (PathNavigateGroundNoDeepWater.isTooDeep(world, origin.down())) {
+            pendingFishingSpot = null;
+            return false;
+        }
+        if (pendingFishingSpot == null) fishingAimTicks = 0;
+        if (pendingFishingSpot == null || !validFishingSpot(origin, pendingFishingSpot, reach)) {
+            pendingFishingSpot = null;
+            float smallestTurn = Float.MAX_VALUE;
+            for (EnumFacing direction : EnumFacing.Plane.HORIZONTAL) {
+                BlockPos candidate = origin.offset(direction, reach);
+                float turn = Math.abs(MathHelper.wrapDegrees(fishingYaw(candidate) - rotationYaw));
+                if (turn < smallestTurn && validFishingSpot(origin, candidate, reach)) {
+                    smallestTurn = turn;
+                    pendingFishingSpot = candidate;
+                }
+            }
+        }
+        if (pendingFishingSpot == null) {
+            return false;
+        }
+        // Stop voluntary movement while aiming. IdleAnimation allows residual momentum.
+        // Give up in a current rather than holding the mob in place indefinitely.
+        if (++fishingAimTicks > 40) {
+            pendingFishingSpot = null;
+            setIsDrinking(40);
+            return false;
+        }
+        getNavigator().clearPath();
+        float yaw = fishingYaw(pendingFishingSpot);
+        if (Math.abs(MathHelper.wrapDegrees(yaw - rotationYaw)) > 1F
+                || Math.abs(MathHelper.wrapDegrees(yaw - rotationYawHead)) > 1F
+                || Math.abs(MathHelper.wrapDegrees(yaw - renderYawOffset)) > 1F) {
+            return false;
+        }
+        setDrinkingFrom(pendingFishingSpot);
+        pendingFishingSpot = null;
+        return true;
+    }
+
+    @Override
+    public void onUpdate() {
+        float body = renderYawOffset;
+        float head = rotationYawHead;
+        float facing = rotationYaw;
+        super.onUpdate();
+        if (getAdultFishingReach() <= 0F) {
+            return;
+        }
+        // Apply after AI and body interpolation so neither can turn the fishing pose away.
+        if (getAnimation() == DRINK_ANIMATION && getDrinkingFrom() != null) {
+            float yaw = fishingYaw(getDrinkingFrom());
+            rotationYaw += MathHelper.wrapDegrees(yaw - rotationYaw);
+            rotationYawHead = renderYawOffset = rotationYaw;
+        } else if (pendingFishingSpot != null && getAnimation() == NO_ANIMATION) {
+            float yaw = fishingYaw(pendingFishingSpot);
+            rotationYaw = updateRotation(facing, yaw, 10F);
+            rotationYawHead = updateRotation(head, yaw, 10F);
+            renderYawOffset = updateRotation(body, yaw, 10F);
+        }
     }
 
     @Override
@@ -416,6 +567,12 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
         this.moveForward *= 0.98F;
         this.randomYawVelocity *= 0.9F;
         //this.updateElytra();
+        // Suppress voluntary movement only. Keep external pushes and knockback intact.
+        if (!world.isRemote && getAdultFishingReach() > 0F
+                && (pendingFishingSpot != null || getAnimation() == DRINK_ANIMATION)) {
+            this.moveStrafing = 0F;
+            this.moveForward = 0F;
+        }
         this.travel(this.moveStrafing, this.moveVertical, this.moveForward);
         this.world.profiler.endSection();
         this.world.profiler.startSection("push");

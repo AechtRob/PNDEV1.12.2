@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Monkey Puzzle Araucaria",
       "enable_visualize": false,
       "multiblock": {
@@ -1456,6 +1456,10 @@
       "advancement": "lepidodendron:pf_adv_book_monkey_puzzle_araucaria",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/monkey_puzzle_araucaria"
     }
   ]
 }

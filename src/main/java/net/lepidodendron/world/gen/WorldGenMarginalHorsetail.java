@@ -51,7 +51,9 @@ public class WorldGenMarginalHorsetail extends WorldGenerator
     }
 
     public boolean canReplaceThis(World worldIn, BlockPos blockpos) {
-        return worldIn.getBlockState(blockpos).getBlock().isReplaceable(worldIn, blockpos)
-                    || worldIn.getBlockState(blockpos).getMaterial() == Material.PLANTS;
+        IBlockState state = worldIn.getBlockState(blockpos);
+        // Water belongs below the emergent stems, never in either stem position.
+        return !state.getMaterial().isLiquid()
+                && (state.getBlock().isReplaceable(worldIn, blockpos) || state.getMaterial() == Material.PLANTS);
     }
 }

@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Spores"
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Jurassic Horsetail",
       "enable_visualize": false,
       "multiblock": {
@@ -38,6 +38,10 @@
       "advancement": "lepidodendron:pf_adv_book_jurassic_horsetail",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/jurassic_horsetail"
     }
   ]
 }

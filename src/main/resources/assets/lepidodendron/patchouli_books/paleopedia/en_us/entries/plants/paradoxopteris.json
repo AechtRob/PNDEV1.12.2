@@ -12,7 +12,7 @@
       "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
-      "type": "multiblock",
+      "type": "lepidodendron:plant_variant",
       "name": "Paradoxopteris",
       "enable_visualize": false,
       "multiblock": {
@@ -66,6 +66,11 @@
             "   ",
             " 0 ",
             "   "
+          ],
+          [
+            "   ",
+            " Z ",
+            "   "
           ]
         ],
         "mapping": {
@@ -75,7 +80,8 @@
           "C": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
           "D": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
           "E": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
-          "F": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=up]"
+          "F": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "Z": "minecraft:dirt"
         }
       }
     },
@@ -83,6 +89,10 @@
       "advancement": "lepidodendron:pf_adv_book_paradoxopteris",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/paradoxopteris"
     }
   ]
 }

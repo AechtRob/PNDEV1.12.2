@@ -513,6 +513,11 @@ public class ModelAetosauroides extends ModelBasePalaeopedia {
         }
 
 
+        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+            float tick = ee.getAnimationTick() + partialTickTime;
+            float weight = Math.min(1F, Math.min(tick, ee.DRINK_ANIMATION.getDuration() - tick) / 15F);
+            this.neck.rotateAngleX += 0.84F * Math.max(0F, weight);
+        }
     }
     public void animAttack(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraAetosauroides entity = (EntityPrehistoricFloraAetosauroides) entitylivingbaseIn;

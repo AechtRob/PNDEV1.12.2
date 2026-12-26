@@ -778,7 +778,7 @@ public class ModelPterodaustro extends ModelBasePalaeopedia {
         }
 
         if (ee.getAttachmentPos() == null ) {
-            if (ee.getIsMoving()) {
+            if (ee.isReallyFlying() || ee.getIsMoving()) {
                 animFly(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
             }
 

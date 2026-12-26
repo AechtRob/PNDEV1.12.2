@@ -252,7 +252,7 @@ public class EntityPrehistoricFloraRapaxavis extends EntityPrehistoricFloraLandC
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 50;
 	}
 
 	@Override

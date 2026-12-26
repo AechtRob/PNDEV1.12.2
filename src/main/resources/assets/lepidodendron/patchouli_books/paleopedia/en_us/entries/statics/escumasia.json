@@ -12,19 +12,92 @@
 			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Estuarine$(br2)>Cnidaria$(br)>$(o)incertae sedis"
 		},
 		{
-			"type": "multiblock",
-			"name": "E. roryi",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:escumasia",
-					"0": "minecraft:air"
-				}
-			}
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. roryi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:escumasia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:escumasia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. roryi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:escumasia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:escumasia": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. roryi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:escumasia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:escumasia": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "E. roryi",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:escumasia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:escumasia": 3
+		  }
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_escumasia",
@@ -35,6 +108,10 @@
 			"advancement": "lepidodendron:pf_adv_book_escumasia",
 			"type": "text",
 			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/escumasia"
 		}
 	]
 }
