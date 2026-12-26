@@ -17,18 +17,11 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "C"
-          ],
-          [
-            "A"
-          ],
-          [
-            "B"
-          ],
-          [
-            "0"
-          ]
+          ["C"],
+          ["A"],
+          ["B"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:palaeostachya_stem[check_decay=false,decayable=false]",

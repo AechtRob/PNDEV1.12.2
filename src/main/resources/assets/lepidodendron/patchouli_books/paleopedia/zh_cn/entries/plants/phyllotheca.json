@@ -17,36 +17,13 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WCW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WCW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["WWW","WWW","WWW"],
+          ["WWW","WCW","WWW"],
+          ["WWW","WCW","WWW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:phyllotheca_stem[level=0]",

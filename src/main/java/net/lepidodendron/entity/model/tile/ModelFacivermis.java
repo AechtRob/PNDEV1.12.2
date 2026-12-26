@@ -33,6 +33,10 @@ public class ModelFacivermis extends AdvancedModelBase {
     public float scaler;
 
     public ModelFacivermis() {
+        this(false);
+    }
+
+    public ModelFacivermis(boolean bookPreview) {
         this.textureWidth = 32;
         this.textureHeight = 32;
 
@@ -171,6 +175,15 @@ public class ModelFacivermis extends AdvancedModelBase {
         this.tube.cubeList.add(new ModelBox(tube, 20, 20, -1.5F, -26.0F, -1.5F, 3, 12, 0, 0.0F, false));
         this.tube.cubeList.add(new ModelBox(tube, 21, 20, -1.5F, -26.0F, 1.5F, 3, 12, 0, 0.0F, false));
         this.tube.cubeList.add(new ModelBox(tube, 20, 20, -1.5F, -14.0F, -1.5F, 3, 0, 3, 0.0F, false));
+
+        // The tube ends at -14. The next segment begins inside it at -15.5.
+        // Keep the parent pivots so the exposed worm retains its pose.
+        if (bookPreview) {
+            bodybase.cubeList.clear();
+            body.cubeList.clear();
+            body2.cubeList.clear();
+            body3.cubeList.clear();
+        }
 
         updateDefaultPose();
     }

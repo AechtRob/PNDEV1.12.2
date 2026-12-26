@@ -17,31 +17,14 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   ","   ","   "],
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["WWW","WWW","WWW"],
+          ["WWW","WWW","WWW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",
@@ -60,31 +43,14 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   ","   ","   "],
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["WWW","WWW","WWW"],
+          ["WWW","WWW","WWW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",
@@ -103,31 +69,14 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   ","   ","   "],
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["WWW","WWW","WWW"],
+          ["WWW","WWW","WWW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",

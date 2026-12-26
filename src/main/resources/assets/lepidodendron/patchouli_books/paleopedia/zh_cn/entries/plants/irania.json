@@ -17,21 +17,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "C"
-          ],
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            " "
-          ],
-          [
-            "0"
-          ]
+          ["C"],
+          ["B"],
+          ["A"],
+          [" "],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:irania_land[var=true]",
@@ -53,31 +44,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " C ",
-            "   "
-          ],
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "   ",
-            " 0 ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ]
+          ["   "," C ","   "],
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["   "," 0 ","   "],
+          ["WWW","WWW","WWW"],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:irania[var=false]",

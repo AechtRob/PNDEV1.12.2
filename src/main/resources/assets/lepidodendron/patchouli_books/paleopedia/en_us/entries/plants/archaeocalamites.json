@@ -17,36 +17,14 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " C ",
-            "   "
-          ],
-          [
-            "   ",
-            " B ",
-            "   "
-          ],
-          [
-            "   ",
-            " A ",
-            "   "
-          ],
-          [
-            "WWW",
-            "WDW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "WDW",
-            "WWW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   ","   ","   "],
+          ["   "," C ","   "],
+          ["   "," B ","   "],
+          ["   "," A ","   "],
+          ["WWW","WDW","WWW"],
+          ["WWW","WDW","WWW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:archaeocalamites_stem[level=0]",

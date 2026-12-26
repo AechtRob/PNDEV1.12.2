@@ -17,26 +17,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            " A ",
-            "AFA",
-            " A "
-          ],
-          [
-            "WWW",
-            "WWW",
-            "WWW"
-          ],
-          [
-            "WBW",
-            "BBB",
-            "WBW"
-          ],
-          [
-            "WWW",
-            "W0W",
-            "WWW"
-          ]
+          ["   ","   ","   "],
+          [" A ","AFA"," A "],
+          ["WWW","WWW","WWW"],
+          ["WBW","BBB","WBW"],
+          ["WWW","W0W","WWW"],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "0": "lepidodendron:nelumbo[level=0]",

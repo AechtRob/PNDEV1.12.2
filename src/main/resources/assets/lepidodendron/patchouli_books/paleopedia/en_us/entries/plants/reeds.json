@@ -17,15 +17,10 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            " "
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
+          [" "],
+          ["1"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "minecraft:water[level=0]",

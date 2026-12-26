@@ -17,34 +17,14 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "  ",
-            "  "
-          ],
-          [
-            "AC",
-            "  "
-          ],
-          [
-            "AB",
-            "  "
-          ],
-          [
-            "AB",
-            "  "
-          ],
-          [
-            "AE",
-            "G "
-          ],
-          [
-            "A ",
-            "D "
-          ],
-          [
-            "A0",
-            "F "
-          ]
+          ["  ","  "],
+          ["AC","  "],
+          ["AB","  "],
+          ["AB","  "],
+          ["AE","G "],
+          ["A ","D "],
+          ["A0","F "],
+          ["  ","  "]
         ],
         "mapping": {
           "0": "lepidodendron:xenocladia_stem_se[facing=south]",

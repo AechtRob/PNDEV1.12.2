@@ -17,21 +17,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            " "
-          ],
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            "A"
-          ],
-          [
-            "0"
-          ]
+          [" "],
+          ["B"],
+          ["A"],
+          ["A"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:protolepidodendropsis[section=1]",

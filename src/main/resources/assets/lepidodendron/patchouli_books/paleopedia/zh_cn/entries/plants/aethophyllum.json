@@ -17,24 +17,13 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "C "
-          ],
-          [
-            "B "
-          ],
-          [
-            "A "
-          ],
-          [
-            "A "
-          ],
-          [
-            "A "
-          ],
-          [
-            "0D"
-          ]
+          ["C "],
+          ["B "],
+          ["A "],
+          ["A "],
+          ["A "],
+          ["0D"],
+          ["  "]
         ],
         "mapping": {
           "0": "lepidodendron:aethophyllum[age=0]",

@@ -17,31 +17,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "   ",
-            " Z ",
-            "   "
-          ],
-          [
-            " PO",
-            "LJM",
-            " KN"
-          ],
-          [
-            "EIH",
-            "CAF",
-            "DBG"
-          ],
-          [
-            "   ",
-            " 1 ",
-            "   "
-          ],
-          [
-            "   ",
-            " 0 ",
-            "   "
-          ]
+          ["   "," Z ","   "],
+          [" PO","LJM"," KN"],
+          ["EIH","CAF","DBG"],
+          ["   "," 1 ","   "],
+          ["   "," 0 ","   "],
+          ["   ","   ","   "]
         ],
         "mapping": {
           "Z": "minecraft:air",

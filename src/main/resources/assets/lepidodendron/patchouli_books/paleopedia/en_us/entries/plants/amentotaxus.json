@@ -17,18 +17,11 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "C"
-          ],
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            "0"
-          ]
+          ["C"],
+          ["B"],
+          ["A"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:amentotaxus[check_decay=false,decayable=false]",
@@ -48,20 +41,19 @@
       "type": "lepidodendron:plant_variant",
       "name": "Amentotaxus (Berries)",
       "enable_visualize": false,
+      "modelSlots": {
+        "lepidodendron:amentotaxus_berries": 0,
+        "lepidodendron:amentotaxus2_berries": 0,
+        "lepidodendron:amentotaxus3_berries": 0,
+        "lepidodendron:amentotaxus4_berries": 0
+      },
       "multiblock": {
         "pattern": [
-          [
-            "C"
-          ],
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            "0"
-          ]
+          ["C"],
+          ["B"],
+          ["A"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:amentotaxus_berries[check_decay=false,decayable=false]",

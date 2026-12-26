@@ -20,6 +20,7 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
     private static final ResourceLocation TEXTURE_FACIVERMIS_BASE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/facivermis_base.png");
     private final ModelFacivermis modelFacivermis;
     private final ModelFacivermis modelFacivermisBase;
+    private final ModelFacivermis bookModel = new ModelFacivermis(true);
     public static final PropertyDirection FACING = BlockDirectional.FACING;
 
     public RenderFacivermis() {
@@ -67,7 +68,7 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         if (bookPreview) scaler = 1F;
 
         this.bindTexture(TEXTURE_FACIVERMIS);
-        ModelFacivermis modelFacivermis = this.modelFacivermis;
+        ModelFacivermis modelFacivermis = bookPreview ? bookModel : this.modelFacivermis;
         GlStateManager.enableRescaleNormal();
         GlStateManager.alphaFunc(516, 0.1f);
         GlStateManager.enableBlend();
@@ -91,7 +92,7 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         //GlStateManager.popMatrix();
 
         this.bindTexture(TEXTURE_FACIVERMIS_BASE);
-        ModelFacivermis modelFacivermisBase = this.modelFacivermisBase;
+        ModelFacivermis modelFacivermisBase = bookPreview ? bookModel : this.modelFacivermisBase;
         GlStateManager.enableRescaleNormal();
         GlStateManager.alphaFunc(516, 0.1f);
         GlStateManager.enableBlend();

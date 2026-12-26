@@ -17,21 +17,12 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "D"
-          ],
-          [
-            "C"
-          ],
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            "0"
-          ]
+          ["D"],
+          ["C"],
+          ["B"],
+          ["A"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:pseudovoltzia[check_decay=false,decayable=false]",

@@ -17,24 +17,13 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [
-            "C"
-          ],
-          [
-            "A"
-          ],
-          [
-            "A"
-          ],
-          [
-            "A"
-          ],
-          [
-            "B"
-          ],
-          [
-            "0"
-          ]
+          ["C"],
+          ["A"],
+          ["A"],
+          ["A"],
+          ["B"],
+          ["0"],
+          [" "]
         ],
         "mapping": {
           "0": "lepidodendron:omphalophloios_base",
