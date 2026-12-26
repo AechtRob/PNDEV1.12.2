@@ -283,13 +283,13 @@ public class ModelProtosuchus extends ModelBasePalaeopedia {
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
         this.main.offsetY = 0.2F;
-        this.main.offsetX = 0.42314F;
+        this.main.offsetX = 0.35F;
         this.main.offsetZ = 2.0F;
-        this.main.rotateAngleY = (float)Math.toRadians(230);
+        this.main.rotateAngleY = (float)Math.toRadians(120);
         this.main.rotateAngleX = (float)Math.toRadians(1);
         this.main.rotateAngleZ = (float)Math.toRadians(0);
         this.main.scaleChildren = true;
-        float scaler = 1.1F;
+        float scaler = 0.6F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -303,13 +303,46 @@ public class ModelProtosuchus extends ModelBasePalaeopedia {
     }
 
     public void renderStaticWall(float f) {
-        resetToDefaultPose();
-        // Centre the neck pivot on the plaque without rendering the torso.
-        this.body3.offsetY = -this.body3.rotationPointY * 0.01F;
-        this.body3.offsetZ = 0.003F - this.body3.rotationPointZ * 0.01F;
-        this.body3.offsetX = -this.body3.rotationPointX * 0.01F;
-        this.body3.render(0.01F);
-        this.body3.offsetX = this.body3.offsetY = this.body3.offsetZ = 0.0F;
+        this.setRotateAngle(backLeftLeg, 0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(backLeftLeg2, 0.9076F, 0.0F, 0.0F);
+        this.setRotateAngle(backLeftLeg3, 0.9599F, 0.0F, 0.0F);
+        this.setRotateAngle(backRightLeg, -0.5367F, -0.0717F, -0.1199F);
+        this.setRotateAngle(backRightLeg2, 0.4363F, 0.0F, 0.0F);
+        this.setRotateAngle(backRightLeg3, 0.2269F, 0.0F, 0.0F);
+        this.setRotateAngle(body, 0.0175F, 0.0F, 0.0F);
+        this.setRotateAngle(body2, 0.1222F, 0.0F, 0.0F);
+        this.setRotateAngle(body3, 0.0175F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r1, -0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r10, 0.0567F, 0.6109F, 0.0F);
+        this.setRotateAngle(cube_r11, -0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r12, -0.1482F, -0.6036F, 0.0685F);
+        this.setRotateAngle(cube_r13, -0.1482F, 0.6036F, -0.0685F);
+        this.setRotateAngle(cube_r2, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, 0.0916F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r4, 0.1789F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r5, 0.3665F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r6, 0.0654F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r7, -0.2127F, -0.5796F, 0.4742F);
+        this.setRotateAngle(cube_r8, -0.2127F, 0.5796F, -0.4742F);
+        this.setRotateAngle(cube_r9, 0.0567F, -0.6109F, 0.0F);
+        this.setRotateAngle(frontLeftLeg, -0.2793F, 0.0F, 0.0F);
+        this.setRotateAngle(frontLeftLeg2, -0.8552F, 0.0F, 0.0F);
+        this.setRotateAngle(frontLeftLeg3, 0.8727F, 0.0F, 0.0F);
+        this.setRotateAngle(frontRightLeg, 0.4347F, 0.0242F, -0.1375F);
+        this.setRotateAngle(frontRightLeg2, -0.2094F, 0.0F, 0.0F);
+        this.setRotateAngle(frontRightLeg3, 1.7628F, 0.0F, 0.0F);
+        this.setRotateAngle(head, 0.0262F, 0.0F, 0.0F);
+        this.setRotateAngle(jaw, 0.3142F, 0.0F, 0.0F);
+        this.setRotateAngle(main, -0.0349F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, -0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(tail2, -0.2618F, 0.0F, 0.0F);
+        this.setRotateAngle(tail3, 0.0436F, 0.0F, 0.0F);
+        this.setRotateAngle(tail4, 0.0087F, 0.0F, 0.0F);
+        this.main.offsetZ = -0.03F;
+        this.main.offsetY = -0.2F;
+        this.main.offsetX = -0.04F;
+        this.main.rotateAngleY = 1.5F;
+        this.main.render (0.01F);
         resetToDefaultPose();
     }
 

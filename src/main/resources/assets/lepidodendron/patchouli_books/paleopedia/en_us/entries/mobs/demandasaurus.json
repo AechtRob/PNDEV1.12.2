@@ -11,17 +11,17 @@
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Saurischia$(br)>Sauropoda$(br)>Rebbachisauridae"
 		},
-        	{
-            "type": "entity",
-            "name": "D. darwini",
-            "entity": "lepidodendron:prehistoric_flora_demandasaurus",
-            "rotate": false,
-            "default_rotation": 0
-       	},
+		{
+			"type": "entity",
+			"name": "D. darwini",
+			"entity": "lepidodendron:prehistoric_flora_demandasaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_demandasaurus",
 			"type": "text",
-			"text": "Demandasaurus is a sauropod from Castrillo de la Reina Formation, dating back to Early Cretaceous. Its name means 'Demanda lizard' with the Demanda being the mountain range it was found on. It was small for sauropod standards being about 10 metres long. It is the only rebbachisaurid known from spain and one of the few from europe over all."
+			"text": "Demandasaurus is a sauropod from Castrillo de la Reina Formation, dating back to Early Cretaceous. Its name means 'Demanda lizard' with the Demanda being the mountain range it was found on. It was small for sauropod standards being about 10 meters long. It is the only rebbachisaurid known from Spain and one of the few from Europe overall."
 		},
 		{
 			"type": "lepidodendron:diet",

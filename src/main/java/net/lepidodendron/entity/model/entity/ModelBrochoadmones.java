@@ -323,12 +323,55 @@ public class ModelBrochoadmones extends ModelBasePalaeopedia {
         this.resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {
-        this.setRotateAngle(main, 0.1F, 0.1F, 0.1F);
-        this.main.offsetX = -0.005F;
-        this.main.offsetZ = -0.03F;
-        this.main.offsetY = 0.2F;
+        this.setRotateAngle(cube_r1, -0.2618F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r10, 1.0036F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r11, 0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r12, 0.8639F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r13, -0.2269F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r14, 0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r15, -0.2618F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r16, -0.384F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r17, 0.6152F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r18, 0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r19, 0.8203F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.0592F, 0.7409F, 0.0399F);
+        this.setRotateAngle(cube_r20, 0.4014F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r21, 0.2269F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r22, 0.6021F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, 0.0592F, -0.7409F, -0.0399F);
+        this.setRotateAngle(cube_r4, 0.0436F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r5, 0.1745F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r6, -0.0436F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r7, 0.5672F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r8, 0.829F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r9, 0.6545F, 0.0F, 0.0F);
+        this.setRotateAngle(frontLeftFin, 0.0F, 0.6898F, 0.0F);
+        this.setRotateAngle(frontRightFin, 0.0F, -0.6898F, 0.0F);
+        this.setRotateAngle(jaw, 0.925F, 0.0F, 0.0F);
+        this.setRotateAngle(leftSpine, 0.4408F, 0.1964F, -0.3922F);
+        this.setRotateAngle(leftSpine2, 0.6527F, 0.2448F, -0.3649F);
+        this.setRotateAngle(leftSpine3, 0.8239F, 0.3297F, -0.2912F);
+        this.setRotateAngle(leftSpine4, 0.9581F, 0.3644F, -0.2455F);
+        this.setRotateAngle(leftSpine5, 1.0494F, 0.3843F, -0.2121F);
+        this.setRotateAngle(leftSpine6, 1.0494F, 0.3843F, -0.2121F);
+        this.setRotateAngle(leftSpine7, 0.8047F, 0.3093F, -0.4295F);
+        this.setRotateAngle(rightSpine, 0.4408F, -0.1964F, 0.3922F);
+        this.setRotateAngle(rightSpine2, 0.6527F, -0.2448F, 0.3649F);
+        this.setRotateAngle(rightSpine3, 0.8239F, -0.3297F, 0.2912F);
+        this.setRotateAngle(rightSpine4, 0.9581F, -0.3644F, 0.2455F);
+        this.setRotateAngle(rightSpine5, 1.0494F, -0.3843F, 0.2121F);
+        this.setRotateAngle(rightSpine6, 1.0494F, -0.3843F, 0.2121F);
+        this.setRotateAngle(rightSpine7, 0.8047F, -0.3093F, 0.4295F);
+        this.setRotateAngle(tail, 0.0F, -0.2094F, 0.0F);
+        this.setRotateAngle(tail2, 0.0899F, -0.2434F, -0.0217F);
+        this.main.offsetY = -0.04F;
         this.main.render(0.01F);
         this.resetToDefaultPose();
+    }
+    public void renderStaticSuspended(float f) {
+        this.main.offsetY = (-0.35F);
+        this.main.render(0.01F);
+        resetToDefaultPose();
     }
 
     @Override

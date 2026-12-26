@@ -362,19 +362,56 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
         this.main.render(f5);
     }
 
-    public void renderStaticWall(float f) {
-        resetToDefaultPose();
-        this.main.rotateAngleX = 1.5707963F;
-        this.main.offsetX = -0.0F;
-        this.main.offsetY = -0.1097298F;
-        this.main.offsetZ = -0.1587965F;
-        this.main.render(0.01F);
-        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 
     public void renderStaticFloor(float f) {
-
+        this.setRotateAngle(backLeftFin, 0.0F, 0.0F, 0.829F);
+        this.setRotateAngle(backRightFin, 0.0F, 0.0F, -0.829F);
+        this.setRotateAngle(body, -0.0349F, 0.1396F, 0.0F);
+        this.setRotateAngle(cube_r1, -0.0873F, -0.3054F, 0.0F);
+        this.setRotateAngle(cube_r10, -0.0867F, 0.2837F, 0.002F);
+        this.setRotateAngle(cube_r11, -0.4931F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r12, -0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r13, -0.6109F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r14, 0.3491F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r15, 0.2182F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r16, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r17, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r18, -0.0436F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r19, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.0436F, -0.3054F, 0.0F);
+        this.setRotateAngle(cube_r20, -0.5305F, -0.2079F, 0.0666F);
+        this.setRotateAngle(cube_r21, -0.5305F, 0.2079F, -0.0666F);
+        this.setRotateAngle(cube_r22, -0.2974F, -0.2411F, 0.0778F);
+        this.setRotateAngle(cube_r23, -0.2974F, 0.2411F, -0.0778F);
+        this.setRotateAngle(cube_r24, -0.2793F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r25, -0.0393F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r26, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r27, 0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r28, -0.0742F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r29, -0.2051F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, -0.0867F, -0.2837F, -0.002F);
+        this.setRotateAngle(cube_r30, -0.0305F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r31, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r32, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r33, 0.0829F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r34, -0.0611F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r35, 0.3316F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r36, 0.3752F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r37, 0.4189F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r4, -0.0873F, 0.3054F, 0.0F);
+        this.setRotateAngle(cube_r5, 0.0439F, -0.3229F, -0.0008F);
+        this.setRotateAngle(cube_r6, 0.0439F, 0.3229F, 0.0008F);
+        this.setRotateAngle(cube_r7, 0.0436F, 0.3054F, 0.0F);
+        this.setRotateAngle(cube_r8, -0.5027F, -0.2643F, -0.0124F);
+        this.setRotateAngle(cube_r9, -0.5027F, 0.2643F, 0.0124F);
+        this.setRotateAngle(frontLeftFin, 0.0F, -0.1047F, 0.4276F);
+        this.setRotateAngle(frontRightFin, -0.1571F, 0.1396F, -0.3054F);
+        this.setRotateAngle(jaw, 0.4014F, 0.0F, 0.0F);
+        this.setRotateAngle(main, -0.1571F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, -0.1047F, 0.1396F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1222F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.2094F, 0.0F);
+        this.setRotateAngle(tail4, 0.1396F, 0.0F, 0.0F);
         this.main.offsetZ = -0.0F;
         this.main.offsetY = -0.28F;
         this.main.render(0.01F);
@@ -382,10 +419,63 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
     }
 
     public void renderStaticSuspended(float f) {
+        this.main.offsetY = -0.09F;
+        this.main.render(0.01F);
+        resetToDefaultPose();
+    }
 
-        this.main.offsetZ = -0.1F;
-        this.main.offsetY = -0.05F;
-        this.main.offsetX = -0.03F;
+    public void renderStaticWall(float f) {
+        this.setRotateAngle(backLeftFin, 0.0F, 0.0F, 0.9861F);
+        this.setRotateAngle(backRightFin, 0.0F, 0.0F, -1.3526F);
+        this.setRotateAngle(body, 0.0F, 0.1222F, 0.0F);
+        this.setRotateAngle(cube_r1, -0.0873F, -0.3054F, 0.0F);
+        this.setRotateAngle(cube_r10, -0.0867F, 0.2837F, 0.002F);
+        this.setRotateAngle(cube_r11, -0.4931F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r12, -0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r13, -0.6109F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r14, 0.3491F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r15, 0.2182F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r16, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r17, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r18, -0.0436F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r19, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r2, 0.0436F, -0.3054F, 0.0F);
+        this.setRotateAngle(cube_r20, -0.5305F, -0.2079F, 0.0666F);
+        this.setRotateAngle(cube_r21, -0.5305F, 0.2079F, -0.0666F);
+        this.setRotateAngle(cube_r22, -0.2974F, -0.2411F, 0.0778F);
+        this.setRotateAngle(cube_r23, -0.2974F, 0.2411F, -0.0778F);
+        this.setRotateAngle(cube_r24, -0.2793F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r25, -0.0393F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r26, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r27, 0.1309F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r28, -0.0742F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r29, -0.2051F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r3, -0.0867F, -0.2837F, -0.002F);
+        this.setRotateAngle(cube_r30, -0.0305F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r31, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r32, 0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r33, 0.0829F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r34, -0.0611F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r35, 0.3316F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r36, 0.3752F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r37, 0.4189F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r4, -0.0873F, 0.3054F, 0.0F);
+        this.setRotateAngle(cube_r5, 0.0439F, -0.3229F, -0.0008F);
+        this.setRotateAngle(cube_r6, 0.0439F, 0.3229F, 0.0008F);
+        this.setRotateAngle(cube_r7, 0.0436F, 0.3054F, 0.0F);
+        this.setRotateAngle(cube_r8, -0.5027F, -0.2643F, -0.0124F);
+        this.setRotateAngle(cube_r9, -0.5027F, 0.2643F, 0.0124F);
+        this.setRotateAngle(frontLeftFin, 0.0F, 0.0F, 0.8814F);
+        this.setRotateAngle(frontRightFin, 0.0F, 0.0F, -1.3003F);
+        this.setRotateAngle(jaw, 0.2967F, 0.0F, 0.0F);
+        this.setRotateAngle(tail, 0.0F, 0.0873F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1047F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.1222F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, 0.3142F, 0.0F);
+        this.main.rotateAngleY = (1.5F);
+        this.main.offsetZ = (-0.135F);
+        this.main.offsetY = (-0.15F);
+        this.main.offsetX = (0.01F);
         this.main.render(0.01F);
         resetToDefaultPose();
     }
@@ -393,13 +483,13 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.475F;
-        this.main.offsetX = 0.1F;
-        this.main.rotateAngleY = (float)Math.toRadians(220);
+        this.main.offsetY = -0.5F;
+        this.main.offsetX = 0.35F;
+        this.main.rotateAngleY = (float)Math.toRadians(200);
         this.main.rotateAngleX = (float)Math.toRadians(8);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 0.7F;
+        float scaler = 0.6F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
 
@@ -578,7 +668,7 @@ public class ModelArchaeogracilidens extends ModelBasePalaeopedia {
         EntityPrehistoricFloraArchaeogracilidens ee = (EntityPrehistoricFloraArchaeogracilidens) e;
         ee.tailBuffer.applyChainSwingBuffer(fishTail);
 
-        if (isBeached(e)) {
+        if (!e.isInWater()) {
             //this.main.rotateAngleZ = (float) Math.toRadians(90);
             //this.main.offsetY = -0.2F;
            // this.bob(main, 0.5f, 2.5F, false, f2, 1);
