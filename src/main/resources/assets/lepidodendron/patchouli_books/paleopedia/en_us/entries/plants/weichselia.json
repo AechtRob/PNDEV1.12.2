@@ -15,7 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Weichselia",
       "enable_visualize": false,
-      "previewCentre": [1.5,4.158,1.5],
+      "previewCentre": [1.5,4.658,1.5],
       "multiblock": {
         "pattern": [
           [
@@ -26,6 +26,11 @@
           [
             "   ",
             " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
             "   "
           ],
           [
@@ -97,6 +102,11 @@
             "   "
           ],
           [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
             "WWW",
             "WWW",
             "WWW"
@@ -152,6 +162,11 @@
           [
             "   ",
             " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
             "   "
           ],
           [

@@ -1,7 +1,7 @@
 {
   "name": "Lichen",
   "read_by_default": true,
-  "icon": "lepidodendron:lichen",
+  "icon": "paleopedia:textures/items/lichen_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_lichen",
   "pages": [

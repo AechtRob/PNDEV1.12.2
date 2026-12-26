@@ -108,7 +108,8 @@ public class StaticSpawns {
         ObjectArrayList<PPEntry> staticListInterim = new ObjectArrayList<PPEntry>();
         if (staticsList.length >= 1) {
             for (String entry : staticsList) {
-                String staticName = getStaticName(entry);
+                String staticName = BiomeLifePage.groupedStaticLink(getIconPath(entry));
+                if (staticName == null) staticName = getStaticName(entry);
                 if (staticName != null) {
                     String nameSimple = staticName;
                     if (staticName.indexOf(")") >= 0) {
@@ -143,7 +144,7 @@ public class StaticSpawns {
             }
             if (from + 1 <= staticListInterim.size()) {
                 for (int i = from; i <= to; i++) {
-                    staticListFinal = staticListFinal + staticListInterim.get(i).getEntry() + "$(br)";
+                    staticListFinal = staticListFinal + BiomeLifePage.fitLifeLink(staticListInterim.get(i).getEntry()) + "$(br)";
                 }
             }
             if (staticListFinal.length() >= 1) {
@@ -365,15 +366,6 @@ public class StaticSpawns {
 
     public static String getHyperlink(String staticStr) {
         if ("bivalve_inoceramus_gigantocapulus".equals(staticStr)) return "gigantocapulus";
-        if (staticStr.equalsIgnoreCase("bivalve_cream")
-                || staticStr.equalsIgnoreCase("bivalve_dark")
-                || staticStr.equalsIgnoreCase("bivalve_green")
-                || staticStr.equalsIgnoreCase("bivalve_grey")
-                || staticStr.equalsIgnoreCase("bivalve_tall")
-                || staticStr.equalsIgnoreCase("bivalve_upright")
-                || staticStr.equalsIgnoreCase("bivalve_white")) {
-            staticStr = "bivalve";
-        }
         if (staticStr.contains("fenestella_giant")) {
             return "fenestella";
         }

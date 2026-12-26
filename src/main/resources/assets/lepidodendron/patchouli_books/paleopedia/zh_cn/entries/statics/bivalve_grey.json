@@ -1,0 +1,57 @@
+{
+  "name": "Bivalve, Gray",
+  "read_by_default": true,
+  "icon": "lepidodendron:bivalve_grey",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_bivalve_grey",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bivalve_grey",
+      "title": "灰色蛤",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician - Present$(br2)$(l)Habitat:$() Freshwater & Marine$(br2)>Mollusca$(br)>Conchifera$(br)>$(o)Bivalvia"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "灰色蛤",
+      "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [
+        0.5,
+        0.712,
+        0.5
+      ],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:bivalve_grey"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bivalve_grey": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bivalve_grey",
+      "type": "text",
+      "text": "Bivalves are marine and freshwater molluscs with compressed bodies protected by an outer shell which consists of two hinged parts. They have gills and the majority are filter feeders. Many bivalves will bury themselves into the sediment in order to protect from predators. Bivalves became important reef builders from the Ordovician onwards."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bivalve_grey",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Punch or Break to Pick Up"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/bivalve_grey"
+    }
+  ]
+}

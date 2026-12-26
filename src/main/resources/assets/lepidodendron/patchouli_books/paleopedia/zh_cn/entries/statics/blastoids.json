@@ -36,29 +36,6 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "蓝色海蕾",
-      "enable_visualize": false,
-      "previewCentre": [0.5,1.088,0.5],
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:blastoid_1[facing=up]"
-        }
-      },
-      "modelSlots": {
-        "lepidodendron:blastoid_1": 1
-      }
-    },
-    {
-      "type": "lepidodendron:plant_variant",
       "name": "绿色海蕾",
       "enable_visualize": false,
       "previewScale": 1.485,
@@ -83,30 +60,6 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "绿色海蕾",
-      "enable_visualize": false,
-      "previewScale": 1.441,
-      "previewCentre": [0.5,1.09,0.5],
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:blastoid_2[facing=up]"
-        }
-      },
-      "modelSlots": {
-        "lepidodendron:blastoid_2": 1
-      }
-    },
-    {
-      "type": "lepidodendron:plant_variant",
       "name": "黄色海蕾",
       "enable_visualize": false,
       "previewScale": 1.101,
@@ -127,30 +80,6 @@
       },
       "modelSlots": {
         "lepidodendron:blastoid_3": 0
-      }
-    },
-    {
-      "type": "lepidodendron:plant_variant",
-      "name": "黄色海蕾",
-      "enable_visualize": false,
-      "previewScale": 1.089,
-      "previewCentre": [0.5,1.084,0.5],
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:blastoid_3[facing=up]"
-        }
-      },
-      "modelSlots": {
-        "lepidodendron:blastoid_3": 1
       }
     },
     {

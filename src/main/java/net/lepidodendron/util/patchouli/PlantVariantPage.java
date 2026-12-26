@@ -7,6 +7,7 @@ import net.lepidodendron.entity.model.tile.ModelFlowerAristolochia;
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import net.minecraft.init.Blocks;
+import net.lepidodendron.block.BlockParadoxopterisLog;
 import net.lepidodendron.block.BlockWattiezaLog;
 import net.minecraft.block.material.Material;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
@@ -107,11 +108,13 @@ public class PlantVariantPage extends PageMultiblock {
             return;
         }
 
-        // Preserve the flared Wattieza base even when the book shows no soil beneath it.
-        if (state.getBlock() == BlockWattiezaLog.block) {
+        // Preserve the specified trunk bases even when the book shows no soil beneath it.
+        if (state.getBlock() == BlockWattiezaLog.block || state.getBlock() == BlockParadoxopterisLog.block) {
             IBlockAccess preview = structure;
             IBlockState trunk = preview.getBlockState(pos);
-            if (trunk.getBlock() == state.getBlock() && trunk.getValue(BlockWattiezaLog.BlockCustom.GROUND)) {
+            if (trunk.getBlock() == state.getBlock() && (trunk.getBlock() == BlockWattiezaLog.block
+                    ? trunk.getValue(BlockWattiezaLog.BlockCustom.GROUND)
+                    : trunk.getValue(BlockParadoxopterisLog.BlockCustom.ROOTS))) {
                 state = trunk;
                 slot = 0;
             }

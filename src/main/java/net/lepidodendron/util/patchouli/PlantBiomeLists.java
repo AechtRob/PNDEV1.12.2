@@ -211,7 +211,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/reef_algal", "plants/stalked_algae", "plants/stromatolite",
-                "plants/thrombolite", "statics/archaeoconularia", "statics/bivalve",
+                "plants/thrombolite", "statics/archaeoconularia", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -224,7 +224,7 @@ public class PlantBiomeLists {
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/aulacera", "statics/bivalve",
+                "plants/stromatolite", "statics/aulacera", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -238,7 +238,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/archaeoconularia", "statics/bivalve",
+                "plants/stalked_algae", "statics/archaeoconularia", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/brachiopod_orthid", "statics/brachiopod_spiriferid", "statics/brachiospongia",
                 "statics/choia", "statics/conulariid", "statics/cornulitida",
                 "statics/cystoid_aristocystites", "statics/cystoid_echinosphaerites", "statics/dendrograptus",
@@ -253,7 +253,7 @@ public class PlantBiomeLists {
         biome("ordovician_biomes/ordovician_bryozoan_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/red_tufted_algae", "plants/stromatolite",
-                "plants/thrombolite", "statics/archaeoconularia", "statics/bivalve",
+                "plants/thrombolite", "statics/archaeoconularia", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -274,7 +274,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "plants/thrombolite", "statics/bivalve",
+                "plants/stromatolite", "plants/thrombolite", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -292,7 +292,7 @@ public class PlantBiomeLists {
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/aulacera", "statics/bivalve",
+                "plants/stromatolite", "statics/aulacera", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -306,7 +306,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/archaeoconularia", "statics/bivalve", "statics/bivalve_agriopleura",
+                "statics/archaeoconularia", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/brachiopod_orthid",
@@ -320,7 +320,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/stromatolite", "statics/archaeoconularia",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_epidiceras",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
                 "statics/bivalve_texicaprina", "statics/blastoids", "statics/brachiopod_orthid",
@@ -335,7 +335,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/archaeoconularia", "statics/bivalve", "statics/bivalve_agriopleura",
+                "statics/archaeoconularia", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/blastoids",
@@ -352,7 +352,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/stromatolite", "statics/aulacera",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_epidiceras",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
                 "statics/bivalve_texicaprina", "statics/blastoids", "statics/brachiopod_orthid",
@@ -367,7 +367,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/stromatolite", "statics/archaeoconularia",
-                "statics/aulacera", "statics/bivalve", "statics/bivalve_agriopleura",
+                "statics/aulacera", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/brachiopod_orthid",
@@ -382,7 +382,7 @@ public class PlantBiomeLists {
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/aulacera", "statics/bivalve",
+                "plants/stromatolite", "statics/aulacera", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -400,7 +400,7 @@ public class PlantBiomeLists {
                 "plants/green_chara_algae", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/blastoids",
@@ -421,7 +421,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -445,7 +445,7 @@ public class PlantBiomeLists {
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/stromatolite", "plants/thrombolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_epidiceras",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
                 "statics/bivalve_texicaprina", "statics/brachiopod_orthid", "statics/brachiopod_spiriferid",
@@ -460,13 +460,12 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/ancient_moss", "plants/cooksonia",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_sprouting_algae",
                 "plants/nematophyta", "plants/piled_algae", "plants/prototaxites",
-                "plants/slimy_algae", "plants/stalked_algae", "plants/zosterophyllum",
-                "statics/bivalve");
+                "plants/slimy_algae", "plants/stalked_algae", "plants/zosterophyllum");
         biome("silurian_biomes/silurian_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -482,7 +481,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_texicaprina",
@@ -498,7 +497,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/blastoids",
@@ -514,7 +513,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_monopleura", "statics/bivalve_pinna",
                 "statics/bivalve_polyconites", "statics/bivalve_texicaprina", "statics/blastoids",
@@ -529,7 +528,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_epidiceras",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
                 "statics/bivalve_texicaprina", "statics/blastoids", "statics/brachiopod_orthid",
@@ -566,7 +565,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/cooksonia", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve",
+                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -647,7 +646,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -664,7 +663,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/slimy_algae", "plants/stalked_algae", "statics/bivalve",
+                "plants/slimy_algae", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -676,8 +675,7 @@ public class PlantBiomeLists {
                 "statics/gigantocapulus", "statics/sea_pen", "statics/seaanemone",
                 "statics/tentaculita");
         biome("devonian_biomes/devonian_ocean_dead_reef",
-                "plants/archaeopteris", "plants/piled_algae", "plants/stalked_algae",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "plants/archaeopteris", "plants/piled_algae", "plants/stalked_algae", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -691,7 +689,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve",
+                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -706,7 +704,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve",
+                "plants/red_tufted_algae", "plants/stalked_algae",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -722,7 +720,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/selaginella", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -738,7 +736,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -790,7 +788,7 @@ public class PlantBiomeLists {
                 "plants/algae_red", "plants/ancient_moss", "plants/cordaites",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_stemmed_algae", "plants/slimy_algae", "plants/stromatolite",
-                "statics/arborispongia", "statics/bivalve", "statics/bivalve_agriopleura",
+                "statics/arborispongia", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -803,7 +801,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -887,7 +885,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -904,7 +902,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/amblysiphonella", "statics/bivalve",
+                "plants/stalked_algae", "statics/amblysiphonella", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -922,7 +920,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -961,7 +959,7 @@ public class PlantBiomeLists {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenophyllales_1",
                 "plants/sphenopteris", "plants/stalked_algae", "plants/stauropteris",
                 "plants/synchysidendron", "plants/tmesipteris", "plants/valmeyerodendron",
-                "plants/water_horsetail", "statics/bivalve");
+                "plants/water_horsetail", "statics/bivalve_green");
         biome("carboniferous_biomes/carboniferous_swamp_burnt",
                 "plants/algae_green", "plants/archaeocalamites", "plants/cecropsis",
                 "plants/clubmoss", "plants/eremopteris", "plants/fern_epiphyte",
@@ -970,7 +968,7 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/reticulopteris", "plants/sigillaria", "plants/small_fern",
                 "plants/stalked_algae", "plants/stauropteris", "plants/tmesipteris",
-                "plants/water_horsetail", "statics/bivalve");
+                "plants/water_horsetail", "statics/bivalve_green");
         // Includes carboniferous_volcanic_tarns_crater, carboniferous_volcanic_tarns and carboniferous_volcanic_tarns_ash, as in BiomeSpawns.
         biome("carboniferous_biomes/carboniferous_volcanic_tarns_crater_water",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeocalamites",
@@ -979,7 +977,7 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/pitys", "plants/sanfordiacaulis", "plants/slimy_algae",
                 "plants/sphenophyllales_1", "plants/sphenophyllales_2", "plants/sphenopteris_seed",
-                "plants/stalked_algae", "plants/stauropteris", "statics/bivalve");
+                "plants/stalked_algae", "plants/stauropteris", "statics/bivalve_green");
     }
 
     private static void permian() {
@@ -1005,14 +1003,14 @@ public class PlantBiomeLists {
                 "plants/lepidopteris", "plants/neomariopteris", "plants/phyllotheca",
                 "plants/piled_algae", "plants/satpuraphyllum", "plants/schizoneura",
                 "plants/stalked_algae", "plants/surangephyllum", "plants/water_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("permian_biomes/permian_beach",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/cordaites", "plants/giant_horsetail", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/tmesipteris",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1027,8 +1025,7 @@ public class PlantBiomeLists {
                 "plants/glossopteris", "plants/green_chara_algae", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "plants/tmesipteris",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "plants/red_tufted_algae", "plants/stalked_algae", "plants/tmesipteris", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1054,7 +1051,7 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
                 "plants/neocalamites", "plants/paurodendron", "plants/phyllotheca",
                 "plants/piled_algae", "plants/rissikia", "plants/slimy_algae",
-                "plants/stalked_algae", "plants/wood_horsetail", "statics/bivalve");
+                "plants/stalked_algae", "plants/wood_horsetail", "statics/bivalve_green");
         biome("permian_biomes/permian_cold_glossopteris_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/cordaites",
                 "plants/giant_horsetail", "plants/glossopteris", "plants/green_chara_algae",
@@ -1155,7 +1152,7 @@ public class PlantBiomeLists {
                 "plants/giant_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/tmesipteris", "statics/bivalve",
+                "plants/stalked_algae", "plants/tmesipteris",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -1171,7 +1168,7 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/tmesipteris", "statics/amblysiphonella",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1189,7 +1186,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/tmesipteris",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1205,7 +1202,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/tmesipteris", "statics/amblysiphonella", "statics/bivalve",
+                "plants/tmesipteris", "statics/amblysiphonella", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -1224,7 +1221,7 @@ public class PlantBiomeLists {
                 "plants/lesleya", "plants/neocalamites", "plants/phyllotheca",
                 "plants/piled_algae", "plants/scolecopteris", "plants/skaaripteris",
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
-                "plants/water_horsetail", "statics/bivalve");
+                "plants/water_horsetail", "statics/bivalve_green");
         biome("permian_biomes/permian_stony_plains",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/bjuvia", "plants/brachyphyllum", "plants/dicranophyllum",
@@ -1246,7 +1243,7 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/schizoneura", "plants/scolecopteris",
                 "plants/small_fern", "plants/sphenophyllales_2", "plants/stalked_algae",
                 "plants/surangephyllum", "plants/tietea", "plants/wood_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("permian_biomes/permian_temperate_glossopteris_copse",
                 "plants/algae_green", "plants/ancient_moss", "plants/belemnopteris",
                 "plants/brasilodendron", "plants/clubmoss", "plants/cyclodendron",
@@ -1272,7 +1269,7 @@ public class PlantBiomeLists {
                 "plants/small_fern", "plants/sphenopteris", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/utrechtia",
                 "plants/wachtlerina", "plants/water_horsetail", "plants/zygopteridaceae",
-                "plants/zygopteris", "statics/bivalve");
+                "plants/zygopteris", "statics/bivalve_green");
         biome("permian_biomes/permian_wetlands_hummocks",
                 "plants/algae_green", "plants/ancient_moss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1313,7 +1310,7 @@ public class PlantBiomeLists {
                 "plants/quadrocladus", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/slimy_algae", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/ullmannia", "plants/wood_horsetail",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1329,7 +1326,7 @@ public class PlantBiomeLists {
     private static void triassic() {
         biome("triassic_biomes/triassic_beach",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1338,7 +1335,7 @@ public class PlantBiomeLists {
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/tentaculita");
         biome("triassic_biomes/triassic_beach_black",
-                "plants/reef_algal", "plants/stromatolite", "statics/bivalve",
+                "plants/reef_algal", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -1349,7 +1346,7 @@ public class PlantBiomeLists {
                 "statics/tentaculita");
         biome("triassic_biomes/triassic_beach_white",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1384,7 +1381,7 @@ public class PlantBiomeLists {
                 "plants/sphenobaiera", "plants/sphenopteris", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tmesipteris", "plants/todites",
                 "plants/tongchuanophyllum", "plants/voltzia", "plants/water_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("triassic_biomes/triassic_chinle_flats",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arboramosa",
                 "plants/brachyphyllum", "plants/cladophlebis", "plants/clathropteris",
@@ -1415,7 +1412,7 @@ public class PlantBiomeLists {
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris",
                 "plants/stalked_algae", "plants/thinnfeldia", "plants/tmesipteris",
                 "plants/todites", "plants/voltzia", "plants/water_horsetail",
-                "plants/yuccites", "statics/bivalve");
+                "plants/yuccites", "statics/bivalve_green");
         biome("triassic_biomes/triassic_desert_plateau",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -1463,7 +1460,7 @@ public class PlantBiomeLists {
                 "plants/podozamites", "plants/pterophyllum", "plants/slimy_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/telemachus", "plants/water_horsetail", "plants/wood_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("triassic_biomes/triassic_gondwanan_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/antarcticycas",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/dicroidium",
@@ -1561,7 +1558,7 @@ public class PlantBiomeLists {
                 "plants/scytophyllum", "plants/selaginella", "plants/sphenophyllales_2",
                 "plants/sphenopteris_fern", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/swamp_horsetail", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("triassic_biomes/triassic_karoo_swamp_copse",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/baiera", "plants/caytoniales", "plants/caytoniales_2", "plants/chiropteris",
@@ -1577,7 +1574,7 @@ public class PlantBiomeLists {
                 "plants/selaginella", "plants/sphenophyllales_2", "plants/sphenopteris_fern",
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/swamp_horsetail", "plants/telemachus", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("triassic_biomes/triassic_lossiemouth",
                 "plants/aethophyllum", "plants/algae_green", "plants/anomozamites",
                 "plants/arid_horsetail", "plants/baiera", "plants/bjuvia",
@@ -1604,8 +1601,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/lepidopteris", "plants/piled_algae",
                 "plants/pleuromeia", "plants/quadrocladus", "plants/stalked_algae");
         biome("triassic_biomes/triassic_ocean",
-                "plants/brachyphyllum", "plants/stromatolite", "plants/thrombolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "plants/brachyphyllum", "plants/stromatolite", "plants/thrombolite", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1618,7 +1614,7 @@ public class PlantBiomeLists {
                 "plants/cordaites", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -1633,7 +1629,7 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/reef_algal", "plants/selaginella", "plants/stalked_algae",
-                "plants/stromatolite", "plants/voltzia", "statics/bivalve",
+                "plants/stromatolite", "plants/voltzia",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -1645,7 +1641,7 @@ public class PlantBiomeLists {
                 "statics/sponge");
         biome("triassic_biomes/triassic_ocean_shore",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -1725,7 +1721,7 @@ public class PlantBiomeLists {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/todites", "plants/voltzia",
                 "plants/wachtleria", "plants/water_horsetail", "plants/wood_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("triassic_biomes/triassic_woodland",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/brachyphyllum", "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
@@ -1789,7 +1785,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -1802,8 +1798,7 @@ public class PlantBiomeLists {
                 "plants/brachyphyllum", "plants/furcifolium", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -2063,7 +2058,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/selaginella", "plants/stalked_algae", "statics/bivalve",
+                "plants/selaginella", "plants/stalked_algae",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -2125,7 +2120,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_white", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -2140,7 +2135,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -2152,8 +2147,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
+                "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_megalodon",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -2166,7 +2160,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_diceras",
                 "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_megalodon", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -2180,7 +2174,7 @@ public class PlantBiomeLists {
                 "plants/furcifolium", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
@@ -2291,7 +2285,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_savanna",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/bunya",
@@ -2301,7 +2295,7 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hoop_araucaria",
                 "plants/otozamites", "plants/pagiophyllum", "plants/piled_algae",
                 "plants/podocarp", "plants/sahnioxylon", "plants/stalked_algae",
-                "plants/stiff_cycad", "plants/zamites", "statics/bivalve");
+                "plants/stiff_cycad", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_savanna_hole",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/bunya",
@@ -2313,7 +2307,7 @@ public class PlantBiomeLists {
                 "plants/otozamites", "plants/pagiophyllum", "plants/piled_algae",
                 "plants/podocarp", "plants/sahnioxylon", "plants/slimy_algae",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/angiopteris",
                 "plants/birdsnest_fern", "plants/bolbitis", "plants/chloranthus",
@@ -2333,7 +2327,7 @@ public class PlantBiomeLists {
                 "plants/sphenobaiera", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tempskya", "plants/tmesipteris",
                 "plants/tussock_horsetail", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_swamp_open",
                 "plants/algae_green", "plants/ancient_moss", "plants/birdsnest_fern",
                 "plants/bolbitis", "plants/chloranthus", "plants/cinnamon_fern",
@@ -2351,14 +2345,14 @@ public class PlantBiomeLists {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tempskya", "plants/tmesipteris", "plants/tussock_horsetail",
-                "plants/water_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_valley",
                 "plants/algae_green", "plants/bristlecone", "plants/cinnamon_fern",
                 "plants/clubmoss", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/onychiopsis", "plants/pagiophyllum", "plants/piled_algae",
                 "plants/silver_treefern", "plants/small_fern", "plants/stalked_algae",
-                "plants/todea", "statics/bivalve");
+                "plants/todea", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_asia",
                 "plants/algae_green", "plants/ancient_moss", "plants/birdsnest_fern",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/ctenis",
@@ -2371,7 +2365,7 @@ public class PlantBiomeLists {
                 "plants/ptilophyllum", "plants/small_fern", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/todites",
                 "plants/water_clover", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/callianthus",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis", "plants/claytosmunda",
@@ -2383,7 +2377,7 @@ public class PlantBiomeLists {
                 "plants/podozamites", "plants/potamogeton", "plants/selaginella",
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenopteris_seed",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/taxodium",
-                "plants/tempskya", "plants/wood_horsetail", "statics/bivalve");
+                "plants/tempskya", "plants/wood_horsetail", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp_mound",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
@@ -2394,7 +2388,7 @@ public class PlantBiomeLists {
                 "plants/osmunda", "plants/piled_algae", "plants/rose_ancient",
                 "plants/selaginella", "plants/shrubby_cycad", "plants/small_fern",
                 "plants/stalked_algae", "plants/wood_horsetail", "plants/yew",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_asia_phyrgana",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/arid_pine", "plants/cycadeoidea", "plants/elatocladus",
@@ -2402,7 +2396,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/hirmeriella",
                 "plants/isoetes", "plants/sahnioxylon", "plants/sciadopitys",
                 "plants/tyrmia", "plants/umaltolepis", "plants/williamsonia",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_asia_yixian_foothills",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
@@ -2413,7 +2407,7 @@ public class PlantBiomeLists {
                 "plants/osmunda", "plants/piled_algae", "plants/redwood",
                 "plants/rose_ancient", "plants/selaginella", "plants/shrubby_cycad",
                 "plants/small_fern", "plants/stalked_algae", "plants/wood_horsetail",
-                "plants/yew", "statics/bivalve");
+                "plants/yew", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica",
                 "plants/algae_green", "plants/amborella", "plants/bunya",
                 "plants/burnished_treefern", "plants/clubmoss", "plants/columnaris",
@@ -2424,7 +2418,7 @@ public class PlantBiomeLists {
                 "plants/osmunda", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/selaginella", "plants/shrubby_cycad",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
-                "plants/wood_horsetail", "statics/bivalve");
+                "plants/wood_horsetail", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/leptopteris",
@@ -2444,7 +2438,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/hoop_araucaria", "plants/leptopteris",
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/small_fern", "plants/stalked_algae",
-                "plants/tmesipteris", "statics/bivalve");
+                "plants/tmesipteris", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock_winter",
                 "plants/algae_green", "plants/bunya", "plants/burnished_treefern",
                 "plants/elatocladus", "plants/fern_epiphyte", "plants/green_chara_algae",
@@ -2452,7 +2446,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/hoop_araucaria", "plants/leptopteris",
                 "plants/piled_algae", "plants/podocarp", "plants/pseudoctenis",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_winter",
                 "plants/algae_green", "plants/amborella", "plants/bunya",
                 "plants/burnished_treefern", "plants/columnaris", "plants/elatocladus",
@@ -2461,7 +2455,7 @@ public class PlantBiomeLists {
                 "plants/hoop_araucaria", "plants/leptopteris", "plants/mesodescolea",
                 "plants/piled_algae", "plants/podocarp", "plants/pseudoctenis",
                 "plants/shrubby_cycad", "plants/small_fern", "plants/stalked_algae",
-                "plants/tmesipteris", "plants/wood_horsetail", "statics/bivalve");
+                "plants/tmesipteris", "plants/wood_horsetail", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal",
                 "plants/pachypteris",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2474,7 +2468,7 @@ public class PlantBiomeLists {
                 "plants/red_tufted_algae", "plants/selaginella", "plants/small_fern",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tempskya",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal_cliffs",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2499,7 +2493,7 @@ public class PlantBiomeLists {
                 "plants/silver_treefern", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes",
                 "plants/algae_green", "plants/black_treefern", "plants/burnished_treefern",
                 "plants/clubmoss", "plants/drimys", "plants/fern_epiphyte",
@@ -2508,13 +2502,13 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/komlopteris", "plants/leptopteris",
                 "plants/palissya", "plants/piled_algae", "plants/shrubby_cycad",
                 "plants/silver_treefern", "plants/stalked_algae", "plants/ticoa",
-                "plants/tmesipteris", "statics/bivalve");
+                "plants/tmesipteris", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes_rim",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/leptopteris", "plants/pentoxylales",
                 "plants/piled_algae", "plants/podocarp", "plants/stalked_algae",
-                "plants/tmesipteris", "statics/bivalve");
+                "plants/tmesipteris", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_banded_desert",
                 "plants/algae_green", "plants/amentotaxus", "plants/araucarites",
                 "plants/arid_horsetail", "plants/baikalophyllum", "plants/cephalotaxus",
@@ -2528,26 +2522,26 @@ public class PlantBiomeLists {
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/thuja", "plants/todites", "plants/umaltolepis",
                 "plants/water_clover", "plants/water_horsetail", "plants/yew",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_barren_hills",
                 "plants/algae_green", "plants/bristlecone", "plants/cedar",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
-                "plants/stalked_algae", "statics/bivalve");
+                "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_beach_africa",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arlenea", "plants/baiera", "plants/brachyphyllum",
                 "plants/ephedra", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_pinna",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_asia",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_asia_craggy",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2555,7 +2549,7 @@ public class PlantBiomeLists {
                 "plants/ephedra", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/hirmeriella", "plants/piled_algae", "plants/red_leafy_algae",
-                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve",
+                "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_asia_marsh",
@@ -2564,7 +2558,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica",
                 "plants/pachypteris",
@@ -2574,7 +2568,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/hirmeriella", "plants/leptopteris",
                 "plants/piled_algae", "plants/podocarp", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/shrubby_cycad", "plants/stalked_algae",
-                "plants/tmesipteris", "statics/bivalve", "statics/bivalve_pinna",
+                "plants/tmesipteris", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_inland_sea",
                 "plants/pachypteris",
@@ -2584,7 +2578,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/leptopteris", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/small_fern",
-                "plants/stalked_algae", "plants/tmesipteris", "statics/bivalve",
+                "plants/stalked_algae", "plants/tmesipteris", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_inoceramus", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_muddy",
@@ -2595,7 +2589,7 @@ public class PlantBiomeLists {
                 "plants/hirmeriella", "plants/leptopteris", "plants/piled_algae",
                 "plants/podocarp", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
-                "plants/tmesipteris", "statics/bivalve", "statics/bivalve_pinna",
+                "plants/tmesipteris", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_europe_dry",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2604,7 +2598,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/pterophyllum",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_europe_ferny",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2612,7 +2606,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/paradoxopteris",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/small_fern", "plants/stalked_algae", "statics/bivalve",
+                "plants/small_fern", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_europe_swamp",
@@ -2622,7 +2616,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/paradoxopteris", "plants/piled_algae",
                 "plants/podozamites", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/taxodium",
-                "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_beach_namerica_cove",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
@@ -2630,7 +2624,7 @@ public class PlantBiomeLists {
                 "plants/grassy_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/sapindopsis", "plants/stalked_algae", "statics/bivalve",
+                "plants/sapindopsis", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_europe",
@@ -2646,7 +2640,7 @@ public class PlantBiomeLists {
                 "plants/podozamites", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenobaiera", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/taxodium", "plants/todea",
-                "plants/water_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_europe_field",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cladophlebis",
                 "plants/equisetites", "plants/equisetites_reed", "plants/frenelopsis",
@@ -2656,7 +2650,7 @@ public class PlantBiomeLists {
                 "plants/weichselia", "plants/paradoxopteris", "plants/piled_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tussock_horsetail", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_europe_field_copse",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cephalotaxus",
                 "plants/cladophlebis", "plants/dipteris", "plants/doratophyllum",
@@ -2666,7 +2660,7 @@ public class PlantBiomeLists {
                 "plants/isoetes", "plants/monkeypuzzle", "plants/weichselia",
                 "plants/paradoxopteris", "plants/piled_algae", "plants/rose_ancient",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
-                "plants/water_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_europe_maquis",
                 "plants/algae_green", "plants/arid_horsetail", "plants/cedar",
                 "plants/cycadeoidea", "plants/cycadopteris", "plants/czekanowskia",
@@ -2676,7 +2670,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/hermanophyton", "plants/monanthesia",
                 "plants/pagiophyllum", "plants/piled_algae", "plants/pterophyllum",
                 "plants/scrubby_pine", "plants/stalked_algae", "plants/yew",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_europe_swamp_lakes",
                 "plants/algae_green", "plants/bolbitis", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/clathropteris", "plants/claytosmunda",
@@ -2690,14 +2684,14 @@ public class PlantBiomeLists {
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/taxodium",
                 "plants/todea", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_inland_sea_australia",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/fern_epiphyte", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/leptopteris", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
-                "plants/thrombolite", "plants/tmesipteris", "statics/bivalve",
+                "plants/thrombolite", "plants/tmesipteris", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_actinoceramus", "statics/bivalve_inoceramus", "statics/bivalve_pinna",
                 "statics/coral", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge");
@@ -2710,13 +2704,13 @@ public class PlantBiomeLists {
                 "plants/nilssoniopteris", "plants/weichselia", "plants/paradoxopteris",
                 "plants/piled_algae", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/tempskya",
-                "plants/water_horsetail", "statics/bivalve");
+                "plants/water_horsetail", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_foothills",
                 "plants/algae_green", "plants/bristlecone", "plants/dayvaultia",
                 "plants/dioon", "plants/drewria", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/hermanophyton", "plants/piled_algae",
-                "plants/stalked_algae", "plants/stiff_cycad", "statics/bivalve");
+                "plants/stalked_algae", "plants/stiff_cycad", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/doyleales",
                 "plants/equisetites", "plants/fungi", "plants/grassy_horsetail",
@@ -2725,20 +2719,20 @@ public class PlantBiomeLists {
                 "plants/monkeypuzzle", "plants/nilssoniopteris", "plants/piled_algae",
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/thinnfeldia", "plants/water_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_lagoons",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/brachyphyllum", "plants/coralline_algae", "plants/doyleales",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "statics/bivalve", "statics/bivalve_pinna",
+                "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_mountains",
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
                 "plants/cedar", "plants/cinnamon_fern", "plants/clathropteris",
@@ -2747,7 +2741,7 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/osmunda", "plants/piled_algae", "plants/sapindopsis",
                 "plants/scrubby_pine", "plants/small_fern", "plants/stalked_algae",
-                "plants/todea", "plants/trochodendroides", "statics/bivalve");
+                "plants/todea", "plants/trochodendroides", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland_copse",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
                 "plants/burnished_treefern", "plants/cinnamon_fern", "plants/clathropteris",
@@ -2758,7 +2752,7 @@ public class PlantBiomeLists {
                 "plants/osmunda", "plants/piled_algae", "plants/redwood",
                 "plants/scrubby_pine", "plants/small_fern", "plants/stalked_algae",
                 "plants/tempskya", "plants/thuja", "plants/todea",
-                "plants/trochodendroides", "plants/wood_horsetail", "statics/bivalve");
+                "plants/trochodendroides", "plants/wood_horsetail", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_transition",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarites",
                 "plants/archaeanthus", "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
@@ -2768,14 +2762,14 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/ischnophyton",
                 "plants/monkeypuzzle", "plants/nilssoniopteris", "plants/piled_algae",
                 "plants/ptilophyllum", "plants/small_fern", "plants/stalked_algae",
-                "plants/zamites", "statics/bivalve");
+                "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_ocean",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/leafy_brown_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/stalky_brown_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_actinoceramus", "statics/bivalve_chama",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus", "statics/bivalve_chama",
                 "statics/bivalve_pinna", "statics/glass_sponge", "statics/sea_pen",
                 "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_ocean_crags",
@@ -2785,14 +2779,14 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/lichen", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/schizaea", "plants/small_fern",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_chama", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic",
                 "plants/algae_green", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/stalked_algae", "plants/stromatolite",
-                "statics/bivalve", "statics/bivalve_actinoceramus", "statics/bivalve_agriopleura",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_caprinula", "statics/bivalve_chama",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_monopleura", "statics/bivalve_pinna", "statics/bivalve_polyconites",
@@ -2804,7 +2798,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_actinoceramus",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_chama", "statics/bivalve_diceras", "statics/bivalve_epidiceras",
                 "statics/bivalve_inoceramus", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -2815,7 +2809,7 @@ public class PlantBiomeLists {
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_actinoceramus",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus",
                 "statics/bivalve_caprina", "statics/bivalve_chama", "statics/bivalve_pinna",
                 "statics/bivalve_requienia", "statics/coral", "statics/crinoid_nielsenicrinus",
                 "statics/reef_shelly", "statics/sea_pen", "statics/seaanemone",
@@ -2825,7 +2819,7 @@ public class PlantBiomeLists {
                 "plants/coralline_algae", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
+                "plants/stalked_algae", "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/bivalve_actinoceramus", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_chama", "statics/bivalve_diceras",
                 "statics/bivalve_epidiceras", "statics/bivalve_inoceramus", "statics/bivalve_monopleura",
@@ -2837,7 +2831,7 @@ public class PlantBiomeLists {
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_actinoceramus",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus",
                 "statics/bivalve_chama", "statics/bivalve_epidiceras", "statics/bivalve_inoceramus",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_requienia",
                 "statics/coeloptychium", "statics/coral", "statics/crinoid_apiocrinites",
@@ -2848,7 +2842,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_agriopleura",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_agriopleura",
                 "statics/bivalve_caprina", "statics/bivalve_chama", "statics/bivalve_inoceramus",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/coeloptychium",
                 "statics/coral", "statics/crinoid_apiocrinites", "statics/crinoid_hemicrinus",
@@ -2859,7 +2853,7 @@ public class PlantBiomeLists {
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
-                "plants/stromatolite", "statics/bivalve", "statics/bivalve_actinoceramus",
+                "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white", "statics/bivalve_actinoceramus",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_chama",
                 "statics/bivalve_diceras", "statics/bivalve_epidiceras", "statics/bivalve_homopleura",
                 "statics/bivalve_inoceramus", "statics/bivalve_monopleura", "statics/bivalve_pinna",
@@ -2878,7 +2872,7 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/podocarp", "plants/redwood",
                 "plants/rogersia", "plants/sapindopsis", "plants/scrubby_pine",
                 "plants/silver_treefern", "plants/small_fern", "plants/stalked_algae",
-                "plants/umaltolepis", "statics/bivalve");
+                "plants/umaltolepis", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica",
                 "plants/algae_green", "plants/arid_horsetail", "plants/arlenea",
                 "plants/baiera", "plants/chloranthus", "plants/cycadeoidea",
@@ -2886,7 +2880,7 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/hirmeriella", "plants/otozamites",
                 "plants/piled_algae", "plants/sahnioxylon", "plants/stalked_algae",
-                "plants/welwitschiophyllum", "statics/bivalve");
+                "plants/welwitschiophyllum", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_arid",
                 "plants/algae_green", "plants/arid_horsetail", "plants/arlenea",
                 "plants/brachyphyllum", "plants/cycadeoidea", "plants/elatocladus",
@@ -2896,7 +2890,7 @@ public class PlantBiomeLists {
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/pterophyllum", "plants/sahnioxylon",
                 "plants/santaniella", "plants/stalked_algae", "plants/welwitschiophyllum",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_arid_spikes",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/cycadeoidea", "plants/ephedra", "plants/ginkgo",
@@ -2904,7 +2898,7 @@ public class PlantBiomeLists {
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/pterophyllum", "plants/sahnioxylon",
-                "plants/stalked_algae", "statics/bivalve");
+                "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_flats",
                 "plants/algae_green", "plants/algae_red", "plants/arlenea",
                 "plants/baiera", "plants/brachyphyllum", "plants/coralline_algae",
@@ -2913,21 +2907,21 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/hirmeriella", "plants/monkey_puzzle_araucaria", "plants/paradoxopteris",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/slimy_algae", "plants/stalked_algae", "statics/bivalve");
+                "plants/slimy_algae", "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert",
                 "plants/algae_green", "plants/anomozamites", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/ephedra", "plants/frenelopsis",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/pterophyllum", "plants/sahnioxylon", "plants/stalked_algae",
-                "plants/zamites", "statics/bivalve");
+                "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert_spikes",
                 "plants/algae_green", "plants/anomozamites", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/ephedra", "plants/frenelopsis",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/pterophyllum", "plants/sahnioxylon", "plants/stalked_algae",
-                "plants/zamites", "statics/bivalve");
+                "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_shrubland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baikalophyllum", "plants/cinnamon_fern", "plants/cladophlebis",
@@ -2939,7 +2933,7 @@ public class PlantBiomeLists {
                 "plants/rehezamites", "plants/sahnioxylon", "plants/small_fern",
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/tyrmia",
                 "plants/water_horsetail", "plants/williamsonia", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_shrubland_oasis",
                 "plants/algae_green", "plants/ancient_moss", "plants/burnished_treefern",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
@@ -2948,7 +2942,7 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/piled_algae",
                 "plants/schizaea", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/tempskya", "plants/water_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/black_treefern",
@@ -2963,7 +2957,7 @@ public class PlantBiomeLists {
                 "plants/pseudoctenis", "plants/selaginella", "plants/slimy_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide_centre",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/black_treefern",
@@ -2977,7 +2971,7 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/podozamites", "plants/pseudoctenis",
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/tmesipteris",
-                "plants/water_horsetail", "plants/zamites", "statics/bivalve");
+                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_south_america_patagonia",
                 "plants/algae_green", "plants/araucarites", "plants/black_treefern",
                 "plants/brachyphyllum", "plants/chloranthus", "plants/cladophlebis",
@@ -2990,7 +2984,7 @@ public class PlantBiomeLists {
                 "plants/pseudoctenis", "plants/pterophyllum", "plants/ptilophyllum",
                 "plants/selaginella", "plants/shrubby_cycad", "plants/small_fern",
                 "plants/stalked_algae", "plants/ticoa", "plants/tmesipteris",
-                "plants/zamites", "statics/bivalve");
+                "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_yixian_highland",
                 "plants/algae_green", "plants/ancient_moss", "plants/araucarites",
                 "plants/arid_horsetail", "plants/baiera", "plants/baikalophyllum",
@@ -3001,7 +2995,7 @@ public class PlantBiomeLists {
                 "plants/isoetes", "plants/lichen", "plants/phoenicopsis",
                 "plants/piled_algae", "plants/podocarp", "plants/rehezamites",
                 "plants/scrubby_pine", "plants/sinoherba", "plants/sphenobaiera",
-                "plants/stalked_algae", "plants/umaltolepis", "statics/bivalve");
+                "plants/stalked_algae", "plants/umaltolepis", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_a",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/baiera", "plants/baikalophyllum", "plants/black_treefern",
@@ -3016,7 +3010,7 @@ public class PlantBiomeLists {
                 "plants/scrubby_pine", "plants/sinocarpus", "plants/sinoherba",
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tyrmia", "plants/water_horsetail", "plants/wood_horsetail",
-                "plants/yew", "statics/bivalve");
+                "plants/yew", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_b",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/baiera", "plants/brachyphyllum", "plants/buttercup",
@@ -3030,7 +3024,7 @@ public class PlantBiomeLists {
                 "plants/potamogeton", "plants/sinocarpus", "plants/sinoherba",
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tyrmia", "plants/umaltolepis", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/yew", "statics/bivalve");
+                "plants/wood_horsetail", "plants/yew", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_dead",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/buttercup", "plants/callianthus", "plants/cinnamon_fern",
@@ -3042,10 +3036,10 @@ public class PlantBiomeLists {
                 "plants/onychiopsis", "plants/osmunda", "plants/piled_algae",
                 "plants/potamogeton", "plants/sinocarpus", "plants/sinoherba",
                 "plants/small_fern", "plants/stalked_algae", "plants/water_horsetail",
-                "statics/bivalve");
+                "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_yixian_mountains",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/piled_algae", "plants/stalked_algae", "statics/bivalve");
+                "plants/piled_algae", "plants/stalked_algae", "statics/bivalve_green");
     }
 }

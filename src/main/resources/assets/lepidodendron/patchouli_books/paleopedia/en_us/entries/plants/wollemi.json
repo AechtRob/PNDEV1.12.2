@@ -1,5 +1,5 @@
 {
-  "name": "Wollemi",
+  "name": "Wollemia",
   "read_by_default": true,
   "icon": "lepidodendron:wollemi_sapling",
   "category": "lepidodendron:plants",
@@ -7,13 +7,13 @@
   "pages": [
     {
       "trigger": "lepidodendron:pf_adv_book_wollemi",
-      "title": "Wollemi Pine",
+      "title": "Wollemia",
       "type": "quest",
       "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Wollemi Pine",
+      "name": "Wollemia",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

@@ -45,20 +45,34 @@ public class BiomeLifePage implements IComponentProcessor {
     }
 
     // Use the same group-first entry names on the dimension and biome lists.
-    static String groupedPlantLink(String icon) {
+    static String groupedPlantLink(String icon, String fossil) {
         String id = icon.substring("paleopedia:textures/items/".length(), icon.length() - "_icon.png".length());
         if (id.indexOf(':') >= 0) return null;
+        // Both Caytoniales share an icon but have separate book entries.
+        if ("caytoniales".equals(id) && "lepidodendron:caytoniales_2".equals(fossil)) id = "caytoniales_2";
         String path = "plants/" + id;
         BookEntry plant = entry(path);
         if (plant == null) return null;
         String name = plant.getName();
-        if (!(name.startsWith("Algae, ") || name.startsWith("Fern, ") || name.startsWith("Treefern, ")
-                || name.startsWith("Horsetail, ") || name.startsWith("Cycad, ") || name.startsWith("Equisetites, "))) return null;
+        if (!(name.startsWith("Algae, ") || name.startsWith("Araucaria, ") || name.startsWith("Reef, ") || name.startsWith("Fern, ") || name.startsWith("Treefern, ")
+                || name.startsWith("Gigantopterid, ") || name.startsWith("Pine, ") || name.startsWith("Rose, ") || name.startsWith("Caytoniales, ")
+                || name.startsWith("Cypress, ") || name.startsWith("Sphenophyllales, ") || name.startsWith("Horsetail, ") || name.startsWith("Cycad, ") || name.startsWith("Equisetites, "))) return null;
         return "$(l:" + path + ")" + name + "$(/l)";
     }
 
-    static String fitPlantLink(String link) {
-        if (!link.startsWith("$(l:plants/")) return link;
+    static String groupedStaticLink(String icon) {
+        String id = icon.substring("paleopedia:textures/items/".length(), icon.length() - "_icon.png".length());
+        if (!(id.equals("coral") || id.startsWith("bivalve_") || id.startsWith("brachiopod_") || id.startsWith("reef_"))) return null;
+        String path = "statics/" + StaticSpawns.getHyperlink(id);
+        BookEntry target = entry(path);
+        if (target == null) return null;
+        String name = target.getName();
+        if (!(name.startsWith("Coral, ") || name.startsWith("Rudist, ") || name.startsWith("Bivalve, ") || name.startsWith("Brachiopod, ") || name.startsWith("Reef, "))) return null;
+        return "$(l:" + path + ")" + name + "$(/l)";
+    }
+
+    static String fitLifeLink(String link) {
+        if (!link.startsWith("$(l:plants/") && !link.startsWith("$(l:statics/")) return link;
         String path = link.substring(4, link.indexOf(')'));
         BookEntry target = entry(path);
         if (target == null || !link.equals("$(l:" + path + ")" + target.getName() + "$(/l)")) return link;

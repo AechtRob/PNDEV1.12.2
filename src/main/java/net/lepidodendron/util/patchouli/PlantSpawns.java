@@ -125,7 +125,7 @@ public class PlantSpawns {
             }
             if (from + 1 <= plantListInterim.size()) {
                 for (int i = from; i <= to; i++) {
-                    plantListFinal = plantListFinal + BiomeLifePage.fitPlantLink(plantListInterim.get(i).getEntry()) + "$(br)";
+                    plantListFinal = plantListFinal + BiomeLifePage.fitLifeLink(plantListInterim.get(i).getEntry()) + "$(br)";
                 }
             }
             if (plantListFinal.length() >= 1) {
@@ -152,7 +152,7 @@ public class PlantSpawns {
         ObjectArrayList<PPEntry> entries = new ObjectArrayList<>();
         for (String fossil : fossils) {
             String icon = getIconPath(fossil);
-            String link = bookList ? BiomeLifePage.groupedPlantLink(icon) : null;
+            String link = bookList ? BiomeLifePage.groupedPlantLink(icon, fossil) : null;
             if (link == null) link = getPlantName(fossil);
             if (link == null) continue;
             int end = link.indexOf(')');
