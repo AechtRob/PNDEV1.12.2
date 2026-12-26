@@ -21,6 +21,7 @@
 				"icon": "paleopedia:textures/items/callawayasaurus_icon.png",
 				"category": "lepidodendron:mobs",
 				"turnin": "lepidodendron:pf_adv_book_callawayasaurus",
+				"default_rotation": 0,
 				"pages": [
 					{
 						"trigger": "lepidodendron:pf_adv_book_callawayasaurus",
@@ -62,8 +63,6 @@
 					}
 				]
 			}
-
-				"default_rotation": 0
        	},
 		{
 			"advancement": "lepidodendron:pf_adv_book_callawayasaurus",
