@@ -1,0 +1,172 @@
+{
+  "name": "Apple",
+  "read_by_default": true,
+  "icon": "lepidodendron:apple_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_apple",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_apple",
+      "title": "Apple",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Apple",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "    AAA    ",
+            "   AAAAAA  ",
+            "   AAAAAAA ",
+            "   AAAAAA  ",
+            "    AAA    ",
+            "     AAA   ",
+            "      A    ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "  A AAAAAA ",
+            " AAAAAAAAAA",
+            " AAAAAAAAAA",
+            "  AAAAAAAAA",
+            "    AAAAAA ",
+            "    AAAAA  ",
+            "    AAAAA  ",
+            "     AAA   "
+          ],
+          [
+            "           ",
+            " AAA       ",
+            "AAAAA AAAA ",
+            "AAAAAAAAAAA",
+            "AAAAACAAAAA",
+            "AAAAAAAAAAA",
+            " AAAAAAAAA ",
+            "    AAAAA  ",
+            "    AAAAA  ",
+            "     AAA   "
+          ],
+          [
+            "           ",
+            " AAA AAAA  ",
+            "AAAAAAAAAA ",
+            "AAAAAAAAA  ",
+            "AAAAACAABA ",
+            "AAAAAAAAA  ",
+            " AAAAAAA   ",
+            "   AAADA   ",
+            "   AAAAA   ",
+            "    AAA    "
+          ],
+          [
+            "       AAA ",
+            "     AAAAAA",
+            "  A AAAAAAA",
+            " ABAAAAAAAA",
+            " ABAACBBAA ",
+            "  A ADAAA  ",
+            "   AAADA   ",
+            "   AAAAA   ",
+            "   AAAAA   ",
+            "    AAA    "
+          ],
+          [
+            "       AAA ",
+            "      AAAAA",
+            "     AAAAAA",
+            "   BAADAAAA",
+            "   BBCAAAA ",
+            "    AAAAA  ",
+            "     AAA   ",
+            "    AAA    ",
+            "     A     ",
+            "           "
+          ],
+          [
+            "           ",
+            "        A  ",
+            "       AAA ",
+            "      A A  ",
+            "     CAA   ",
+            "      A    ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:apple_log[facing=north]",
+          "A": "lepidodendron:apple_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:apple_log[facing=west]",
+          "C": "lepidodendron:apple_log[facing=north]",
+          "D": "lepidodendron:apple_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_apple",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/apple"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Antarcticarcinus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/antarcticarcinus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_antarcticarcinus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_antarcticarcinus",
+			"title": "Antarcticarcinus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Arthropoda$(br)>Euthycarcinoidea$(br)>Euthycarcinida"
+		},
+		{
+			"type": "entity",
+			"name": "A. pagoda",
+			"entity": "lepidodendron:prehistoric_flora_antarcticarcinus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_antarcticarcinus",
+			"type": "text",
+			"text": "Antarcticarcinus is a euthycarcinoid from the Carboniferous period. It is distinguished by a pair of spines extending from its carapace and it could probably traverse onto land for short periods of time."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_antarcticarcinus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_antarcticarcinus"
+		}
+	]
+}

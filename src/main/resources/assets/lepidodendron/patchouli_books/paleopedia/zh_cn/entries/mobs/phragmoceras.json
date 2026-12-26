@@ -1,0 +1,36 @@
+{
+	"name": "Phragmoceras",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/shell_phragmoceras.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phragmoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phragmoceras",
+			"title": "Phragmoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Discosorida$(br)>Phragmoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. broderipi",
+			"entity": "lepidodendron:prehistoric_flora_phragmoceras",
+			"rotate": false,
+			"scale": 1.227273,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phragmoceras",
+			"type": "text",
+			"text": "Phragmoceras is a genus of nautiloids from the Silurian period. It had a light bulb like shell that didn't look very circular but was also not straight. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phragmoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phragmoceras"
+		}
+	]
+}

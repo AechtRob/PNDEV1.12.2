@@ -1,0 +1,189 @@
+{
+  "name": "Dicksonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:dicksonia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dicksonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dicksonia",
+      "title": "Dicksonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dicksonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    Q    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    M    ",
+            "    I    ",
+            "    E    ",
+            "    R    ",
+            "KGCOAPDHL",
+            "    N    ",
+            "    B    ",
+            "    F    ",
+            "    J    "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dicksonia_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dicksonia_log[down=false,east=false,north=false,shoot=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=east]",
+          "C": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=north]",
+          "D": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=south]",
+          "E": "lepidodendron:dicksonia_leaves_2[check_decay=false,decayable=false,facing=west]",
+          "F": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=east]",
+          "G": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=north]",
+          "H": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=south]",
+          "I": "lepidodendron:dicksonia_leaves_3[check_decay=false,decayable=false,facing=west]",
+          "J": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=east]",
+          "K": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=north]",
+          "L": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=south]",
+          "M": "lepidodendron:dicksonia_leaves_4[check_decay=false,decayable=false,facing=west]",
+          "N": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "O": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "P": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "Q": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "R": "lepidodendron:dicksonia_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:dicksonia_log": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dicksonia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dicksonia"
+    }
+  ]
+}

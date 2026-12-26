@@ -1,0 +1,29 @@
+{
+  "name": "Horse",
+  "read_by_default": true,
+  "icon": "minecraft:saddle",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_horse",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_horse",
+      "title": "Horse",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Horse",
+      "entity": "minecraft:horse",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.74,
+      "offset": 0.27
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_horse",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

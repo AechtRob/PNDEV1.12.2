@@ -1,0 +1,36 @@
+{
+	"name": "Ostenocaris",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ostenocaris_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ostenocaris",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ostenocaris",
+			"title": "Ostenocaris",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Thylacocephala$(br)>Conchyliocarida$(br)>Ostenocarididae"
+		},
+		{
+			"type": "entity",
+			"name": "O. cypriformis",
+			"entity": "lepidodendron:prehistoric_flora_ostenocaris",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ostenocaris",
+			"type": "text",
+			"text": "Ostenocaris is large-sized thylacocephalan arthropod described from Moltrasio Formation, Lower Jurassic, Italy. It had extremely large eyes that are almost fused. Some speculated that used its huge eyes to dig and search for prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ostenocaris"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ostenocaris"
+		}
+	]
+}

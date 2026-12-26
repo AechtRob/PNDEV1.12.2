@@ -1,0 +1,35 @@
+{
+	"name": "Schoenesmahl",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/schoenesmahl_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_schoenesmahl",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_schoenesmahl",
+			"title": "Schoenesmahl",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Reptilia$(br)>Squamata$(br)>Ardeosauridae"
+		},
+        	{
+            "type": "entity",
+            "name": "S. dyspepsia",
+            "entity": "lepidodendron:prehistoric_flora_schoenesmahl",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_schoenesmahl",
+			"type": "text",
+			"text": "Schoenesmahl is a lizard from the Painten formation of Jurassic Germany. It is known from a dis-articulated skeleton, lacking several parts of the body, which was preserved inside the stomach of a Compsognathus, showing a unique predator-prey interaction. The dis-articulation of the skeleton implies that Compsognathus may have dismembered the lizard during consumption."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_schoenesmahl"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_schoenesmahl"
+		}
+	]
+}

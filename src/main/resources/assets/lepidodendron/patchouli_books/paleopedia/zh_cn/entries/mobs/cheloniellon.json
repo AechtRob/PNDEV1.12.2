@@ -1,0 +1,35 @@
+{
+	"name": "Cheloniellon",
+	"read_by_default": true,
+	"icon": "lepidodendron:cheloniellon_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cheloniellon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cheloniellon",
+			"title": "Cheloniellon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Artiopoda$(br)>Cheloniellida$(br)>Cheloniellidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. calmani",
+			"entity": "lepidodendron:prehistoric_flora_cheloniellon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cheloniellon",
+			"type": "text",
+			"text": "Cheloniellon was a small flat bodied arthropod from the Lower Devonian. It had an exoskeleton that comprised of 11 segments and had laterally expanded appendages underneath the exoskeleton segments. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cheloniellon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cheloniellon"
+		}
+	]
+}

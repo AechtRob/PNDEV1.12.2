@@ -1,0 +1,46 @@
+{
+	"name": "Argentinala",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/argentinala_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_argentinala",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_argentinala",
+			"title": "Argentinala",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Argentinoptera$(br)>Argentinalidae"
+		},
+		{
+            "type": "entity",
+            "name": "A. cristinae",
+            "entity": "lepidodendron:prehistoric_flora_argentinala",
+            "rotate": false,
+            "scale": 1.264706,
+            "default_rotation": 0
+       	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@argentinala",
+			"scale": "6.621",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.13",
+			"shiftY": "-69.6"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_argentinala",
+			"type": "text",
+			"text": "Argentinala is a mid-sized stem-odonatopteran with a wingspan of 9 cm known from an almost complete specimen from the Guandacol Formation. Originally it was considered as a specimen of wing taxon for Eugeropteron. It is characterised by having six wings, like Palaeodictyopterans and Erasipteroides."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_argentinala"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_argentinala"
+		}
+	]
+}

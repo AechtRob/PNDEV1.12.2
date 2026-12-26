@@ -1,0 +1,36 @@
+{
+	"name": "Ivoites",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ivoites_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ivoites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ivoites",
+			"title": "Ivoites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Mimosphinctidae"
+		},
+		{
+			"type": "entity",
+			"name": "I. hunsrueckianus",
+			"entity": "lepidodendron:prehistoric_flora_ivoites",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ivoites",
+			"type": "text",
+			"text": "Ivoites is ammonoid cephalopod known from Devonian Hunsrück Slate, Germany. Like Ordovician nautiloid Aphetoceras, it is characterised with a loosely coiled shell. This seems to indicate the evolution of bactritids with straight shells into ammonoids with coiled shells."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ivoites"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ivoites"
+		}
+	]
+}

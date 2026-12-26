@@ -1,0 +1,38 @@
+{
+	"name": "Batrachognathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/anurognathid_batrachognathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_anurognathid_batrachognathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_anurognathid_batrachognathus",
+			"title": "Batrachognathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Batrachognathinae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "B. volans",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@batrachognathus",
+			"scale": "2.0494",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-6.66",
+			"shiftY": "2.82"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_anurognathid_batrachognathus",
+			"type": "text",
+			"text": "Batrachognathus is a Jurassic anurognathid known from the Karabastau Formation of Kazakhstan. It had a slightly longer and less rounded skull compared to other anurognathids with a wingspan of up to 75 cm long. In 2021, phylogenetic analysis placed Batrachognathus as the sister taxon to Sinomacrops within its own subfamily, Batrachognathinae, in contrast to the 2006 study which placed it as sister to Jeholopterus."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@batrachognathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@batrachognathus"
+		}
+	]
+}

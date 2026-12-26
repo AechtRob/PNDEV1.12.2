@@ -1,0 +1,36 @@
+{
+	"name": "Afrocascudo",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/afrocascudo_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_afrocascudo",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_afrocascudo",
+			"title": "Afrocascudo",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Neopterygii$(br)>$(o)incertae sedis"
+		},
+        	{
+            "type": "entity",
+            "name": "A. saharaensis",
+            "entity": "lepidodendron:prehistoric_flora_afrocascudo",
+            "rotate": false,
+            "scale": 1.5,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_afrocascudo",
+			"type": "text",
+			"text": "Afrocascudo is a ray finned fish from Kemkem Formation of Morocco, dating back to the Late Cretaceous. Its name is mix of 'Afro' meaning africa and 'Cascudo' a portuguese term for some armoured catfishes. It was a relatively small fish being 7.4 centimetres long. The order Afrocascudo belongs to is highly debated, with it thought to be either a catfish or a lepisosteiform (a group whose only extant members are gar)."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_afrocascudo"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_afrocascudo"
+		}
+	]
+}

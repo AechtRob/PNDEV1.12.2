@@ -1,0 +1,37 @@
+{
+	"name": "Eosaurichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eosaurichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eosaurichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eosaurichthys",
+			"title": "Eosaurichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian - Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Saurichthyiformes$(br)>Saurichthyidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. chaoi",
+			"entity": "lepidodendron:prehistoric_flora_eosaurichthys",
+			"rotate": false,
+			"offset": -0.28437,
+			"scale": 2.025,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eosaurichthys",
+			"type": "text",
+			"text": "Eosaurichthys is a potentially dubious genus of actinopterygian fish. Similar to the larger Saurichthys, Eosaurichthys is a long and slender predatory fish, characterised by a long snout full of conical teeth, a powerful body ending in a lunate tail and the caudal positioning of dorsal and anal fins to improve speed and stability in water. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eosaurichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eosaurichthys"
+		}
+	]
+}

@@ -1,0 +1,41 @@
+{
+	"name": "Gerrothorax",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gerrothorax_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gerrothorax",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gerrothorax",
+			"title": "Gerrothorax",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Stereospondyli$(br)>Plagiosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "G. pulcherrimus",
+			"entity": "lepidodendron:prehistoric_flora_gerrothorax",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gerrothorax",
+			"type": "text",
+			"text": "Gerrothorax is a genus of Triassic temnospondyl. Reaching about a metre, this animal is characterised by a very flat body. It had gills and was completely aquatic, and is thought to have been able to adapt to environments such as lakes, ponds and rivers, as well as slightly saltier environments. Its mouth can be opened up to about 50 degrees, and it was an ambush hunter."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gerrothorax",
+			"type": "text",
+			"text": "This genus is known only from one species, and despite its strange morphology, it survived for 35 million years."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gerrothorax"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gerrothorax"
+		}
+	]
+}
+

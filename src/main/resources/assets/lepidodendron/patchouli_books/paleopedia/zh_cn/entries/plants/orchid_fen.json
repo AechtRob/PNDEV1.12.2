@@ -1,0 +1,76 @@
+{
+  "name": "Orchid, Fen",
+  "read_by_default": true,
+  "icon": "lepidodendron:orchid_fen",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orchid_fen",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orchid_fen",
+      "title": "Fen Orchid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Pleistocene [- present]$(br2)$(l)Propagation:$() Flowers and collection envelope"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fen Orchid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orchid_fen[seeds=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_fen": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fen Orchid (seed pods)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orchid_fen[seeds=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_fen": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orchid_fen",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/orchid_fen"
+    }
+  ]
+}

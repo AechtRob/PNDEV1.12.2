@@ -1,0 +1,35 @@
+{
+	"name": "Lungmenshanaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:lungmenshanaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lungmenshanaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lungmenshanaspis",
+			"title": "Lungmenshanaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Galeaspida$(br)>Polybranchiaspidida$(br)>Huananaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. kiangyouensis",
+			"entity": "lepidodendron:prehistoric_flora_lungmenshanaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lungmenshanaspis",
+			"type": "text",
+			"text": "Lungmenshanaspis is a galeaspid jawless fish from the Devonian. It, like other galeaspids, had peculiar openings on the top of its head and Lungmenshanaspis also had 2 long spines coming out from either side of its head and a long rod extending from the tip of its head outward giving it an appearance similar to a sword."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lungmenshanaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lungmenshanaspis"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Amphibamus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/amphibamus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_amphibamus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_amphibamus",
+			"title": "Amphibamus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Temnospondyli$(br)>Amphibamidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. grandiceps",
+			"entity": "lepidodendron:prehistoric_flora_amphibamus",
+			"rotate": false,
+			"scale": 1.102564,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_amphibamus",
+			"type": "text",
+			"text": "Amphibamus is a Carboniferous temnospondyl that was about 20 cm long. It had a flat head and body and may have spent most of its time in the water, though it could go onto land."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_amphibamus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_amphibamus"
+		}
+	]
+}

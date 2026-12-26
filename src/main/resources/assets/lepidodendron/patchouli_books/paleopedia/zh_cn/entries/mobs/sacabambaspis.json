@@ -1,0 +1,36 @@
+{
+	"name": "Sacabambaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:sacabambaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_sacabambaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_sacabambaspis",
+			"title": "Sacabambaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Sacabambaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. janvieri",
+			"entity": "lepidodendron:prehistoric_flora_sacabambaspis",
+			"rotate": false,
+			"scale": 1.148936,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_sacabambaspis",
+			"type": "text",
+			"text": "Sacabambaspis is a jawless fish from the Ordovician period. It lived in shallow waters and was about 25 cm long. Its head shield was made of 2 plates that met at its sides. Its eyes were close to the tip of the head and the rest of the body was covered in strap like scales behind the head shield"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_sacabambaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_sacabambaspis"
+		}
+	]
+}

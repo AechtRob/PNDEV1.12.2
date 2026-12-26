@@ -1,0 +1,36 @@
+{
+	"name": "Hylonomus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hylonomus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hylonomus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hylonomus",
+			"title": "Hylonomus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Reptilia$(br)>Romeriida"
+		},
+		{
+			"type": "entity",
+			"name": "H. lyelli",
+			"entity": "lepidodendron:prehistoric_flora_hylonomus",
+			"rotate": false,
+			"scale": 1.869565,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hylonomus",
+			"type": "text",
+			"text": "Hylonomus was a small reptilian animal from the upper Carboniferous period. Its fossils have been found in moss stumps supposing that these animals may have taken shelter in the logs, gotten trapped, and died as a result."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hylonomus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hylonomus"
+		}
+	]
+}

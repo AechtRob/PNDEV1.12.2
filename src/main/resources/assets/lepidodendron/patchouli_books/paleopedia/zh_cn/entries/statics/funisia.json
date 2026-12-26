@@ -1,0 +1,49 @@
+{
+	"name": "Funisia",
+	"read_by_default": true,
+	"icon": "lepidodendron:funisia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_funisia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_funisia",
+			"title": "Funisia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Porifera (?)$()$(br)>Olgunidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "F. dorothea",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:funisia",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_funisia",
+			"type": "text",
+			"text": "Funisia dorothea comes from the upper Ediacaran, with fossils found in the Rawnsley Quartzite, Australia. It is the largest olgunid, growing up to 30 cm in height. It superficially resembles and upright worm, although the similarities end there, as it bears a small holdfast at its base, and has been postured to have affinities to sponges. It is also currently the oldest known animal to sexually reproduce, although could still reproduce via budding."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_funisia",
+			"type": "text",
+			"text": "The generic name derives directly from the Latin word 'Funisia', to mean 'rope'. The specific name derives from the Latinised forename of Dorothy Droser, mother to Mary L. Droser, one of the palaeontologists that studied the first specimens of Funisia."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_funisia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/funisia"
+		}
+	]
+}

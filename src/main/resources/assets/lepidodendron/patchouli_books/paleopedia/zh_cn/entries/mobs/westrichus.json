@@ -1,0 +1,36 @@
+{
+	"name": "Westrichus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/westrichus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_westrichus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_westrichus",
+			"title": "Westrichus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Acanthodii$(br)>Acanthodiiformes$(br)>Acanthodidae"
+		},
+        	{
+            "type": "entity",
+            "name": "W. kraetschmeri",
+            "entity": "lepidodendron:prehistoric_flora_westrichus",
+            "rotate": false,
+            "scale": 1.148936,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_westrichus",
+			"type": "text",
+			"text": "Westrichus is an acanthodian known from the Permian period. It grew to about 75 cm long and sported a more robust and short body. It is only known from a few specimens."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_westrichus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_westrichus"
+		}
+	]
+}

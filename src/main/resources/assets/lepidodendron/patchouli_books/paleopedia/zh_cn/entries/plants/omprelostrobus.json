@@ -1,0 +1,56 @@
+{
+  "name": "Omprelostrobus",
+  "read_by_default": true,
+  "icon": "lepidodendron:omprelostrobus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_omprelostrobus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_omprelostrobus",
+      "title": "Omprelostrobus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Omprelostrobus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "T"
+          ],
+          [
+            "S"
+          ],
+          [
+            "S"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:omprelostrobus[age=0,bottom=true,stage=0]",
+          "T": "lepidodendron:omprelostrobus[age=0,bottom=false,stage=3]",
+          "S": "lepidodendron:omprelostrobus[age=0,bottom=false,stage=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:omprelostrobus": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_omprelostrobus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/omprelostrobus"
+    }
+  ]
+}

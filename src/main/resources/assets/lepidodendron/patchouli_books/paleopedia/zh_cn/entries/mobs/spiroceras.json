@@ -1,0 +1,35 @@
+{
+	"name": "Spiroceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_spiroceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_spiroceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_spiroceras",
+			"title": "Spiroceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonitida$(br)>Spiroceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. orbignyi",
+			"entity": "lepidodendron:prehistoric_flora_spiroceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_spiroceras",
+			"type": "text",
+			"text": "Spiroceras is an extinct genus of ammonite cephalopods from the Middle Jurassic Period. They sported a long, thin, uncoiled shell, giving them a unique appearance."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_spiroceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_spiroceras"
+		}
+	]
+}

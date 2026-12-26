@@ -1,0 +1,36 @@
+{
+	"name": "Commentrya",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/commentrya_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_commentrya",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_commentrya",
+			"title": "Commentrya",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes$(br)>Commentryidae"
+		},
+        	{
+            "type": "entity",
+            "name": "C. traquairi",
+            "entity": "lepidodendron:prehistoric_flora_commentrya",
+            "rotate": false,
+            "scale": 1.173913,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_commentrya",
+			"type": "text",
+			"text": "Commentrya comes from the upper Carboniferous, with fossils being found in the Commentry Shales, France . It is a small commentryaid, growing up to 20 cm in length. It is unique for having the placement of its dorsal fin change between the juvenile and adult stages. The generic name derives from the place name 'Commentry', where it was found."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_commentrya"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_commentrya"
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Tetraxylopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:tetraxylopteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tetraxylopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tetraxylopteris",
+      "title": "Tetraxylopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian - Late Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Tetraxylopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "S"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tetraxylopteris[check_decay=false,decayable=false]",
+          "A": "lepidodendron:tetraxylopteris_top[check_decay=false,decayable=false]",
+          "S": "lepidodendron:tetraxylopteris_spore"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tetraxylopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tetraxylopteris"
+    }
+  ]
+}

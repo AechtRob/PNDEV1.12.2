@@ -1,0 +1,35 @@
+{
+	"name": "Janassa",
+	"read_by_default": true,
+	"icon": "lepidodendron:janassa_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_janassa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_janassa",
+			"title": "Janassa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Petalodontiformes$(br)>Janassidae"
+		},
+		{
+			"type": "entity",
+			"name": "J. bituminosa",
+			"entity": "lepidodendron:prehistoric_flora_janassa",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_janassa",
+			"type": "text",
+			"text": "Janassa is a superficially skate looking holocephalian from the Carboniferous. It was likely a benthic feeder and its teeth shape suggests that it crushed and ate shellfish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_janassa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_janassa"
+		}
+	]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Orchid, Bee",
+  "read_by_default": true,
+  "icon": "lepidodendron:orchid_bee",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_orchid_bee",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_orchid_bee",
+      "title": "Bee Orchid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Pleistocene - present$(br2)$(l)Propagation:$() Flowers and collection envelope"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bee Orchid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orchid_bee[seeds=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_bee": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bee Orchid (seed pods)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orchid_bee[seeds=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orchid_bee": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_orchid_bee",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/orchid_bee"
+    }
+  ]
+}

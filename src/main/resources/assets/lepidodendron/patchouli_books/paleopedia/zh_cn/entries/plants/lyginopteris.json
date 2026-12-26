@@ -1,0 +1,131 @@
+{
+  "name": "Lyginopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:lyginopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lyginopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lyginopteris",
+      "title": "Lyginopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lyginopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "A  ",
+            "J  ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "A  ",
+            "C  ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "A  ",
+            "C  ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "AG ",
+            "E  ",
+            "B  "
+          ],
+          [
+            "   ",
+            "   ",
+            "AMI",
+            "N  ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "AG ",
+            "E  ",
+            "B  "
+          ],
+          [
+            "   ",
+            "H  ",
+            "AF ",
+            "   ",
+            "   "
+          ],
+          [
+            "K  ",
+            "D  ",
+            "AO ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "H  ",
+            "AF ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "L  ",
+            "A  ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "D  ",
+            "A0 ",
+            "   ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lyginopteris_stem_sw[facing=south,joined=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=east,vine=false]",
+          "C": "lepidodendron:lyginopteris_stem[facing=east,topshoot=false]",
+          "D": "lepidodendron:lyginopteris_stem_ne[facing=west]",
+          "E": "lepidodendron:lyginopteris_stem_nw[facing=east,joined=true]",
+          "F": "lepidodendron:lyginopteris_stem_nw[facing=south,joined=true]",
+          "G": "lepidodendron:lyginopteris_stem_se[facing=south]",
+          "H": "lepidodendron:lyginopteris_stem_se[facing=west]",
+          "I": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=south,vine=false]",
+          "J": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=up,vine=false]",
+          "K": "lepidodendron:lyginopteris_shoot_worldgen[check_decay=true,decayable=true,facing=west,vine=false]",
+          "L": "lepidodendron:lyginopteris_stem[facing=west,topshoot=false]",
+          "M": "lepidodendron:lyginopteris_stem_ne[facing=south]",
+          "N": "lepidodendron:lyginopteris_stem_sw[facing=east,joined=true]",
+          "O": "lepidodendron:lyginopteris_stem_sw[facing=south,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lyginopteris_stem": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lyginopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lyginopteris"
+    }
+  ]
+}

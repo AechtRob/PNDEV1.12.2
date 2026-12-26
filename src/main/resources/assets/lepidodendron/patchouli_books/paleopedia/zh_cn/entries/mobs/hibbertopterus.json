@@ -1,0 +1,35 @@
+{
+	"name": "Hibbertopterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hibbertopterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hibbertopterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hibbertopterus",
+			"title": "Hibbertopterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
+		},
+		{
+			"type": "entity",
+			"name": "H. scouleri",
+			"entity": "lepidodendron:prehistoric_flora_hibbertopterus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hibbertopterus",
+			"type": "text",
+			"text": "Hibbertopterus is the largest stylonurid eurypterid which could have also moved onto land for brief periods of time, likely in search of more food options. Because its pincers were weak, it is suggested that Hibbertopterus was only able to prey on animals smaller than itself, probably by sweeping up animals it detected when it passes over them."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hibbertopterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hibbertopterus"
+		}
+	]
+}

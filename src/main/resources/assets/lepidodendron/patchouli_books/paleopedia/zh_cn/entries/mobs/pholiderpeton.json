@@ -1,0 +1,35 @@
+{
+	"name": "Pholiderpeton",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pholiderpeton_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pholiderpeton",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pholiderpeton",
+			"title": "Pholiderpeton",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Embolomeri$(br)>Eogyrinidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. scutigerum",
+			"entity": "lepidodendron:prehistoric_flora_pholiderpeton",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pholiderpeton",
+			"type": "text",
+			"text": "Pholiderpeton is an embolomere amphibian from the upper Carboniferous period. P. scutigerum grew up to 2 metres in length, whilst P. attheyi, grew to even larger than this, totalling at 4 metres, making Pholiderpeton possibly the largest eogyrinid known. They were carnivorous and would have hunted the estuarine fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pholiderpeton"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pholiderpeton"
+		}
+	]
+}

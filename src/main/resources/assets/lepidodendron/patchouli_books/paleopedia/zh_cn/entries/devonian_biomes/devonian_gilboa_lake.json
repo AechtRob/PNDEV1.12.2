@@ -1,0 +1,17 @@
+{
+  "name": "Red Lake",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Devonian Red Lake$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "devonian_biomes/devonian_gilboa_lake",
+      "registry": "lepidodendron:devonian_gilboa_lake"
+    }
+  ]
+}

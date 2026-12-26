@@ -1,0 +1,74 @@
+{
+  "name": "Tylerianthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:tylerianthus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tylerianthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tylerianthus",
+      "title": "Tylerianthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Tylerianthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tylerianthus[flowers=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:tylerianthus": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Tylerianthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tylerianthus[flowers=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:tylerianthus": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tylerianthus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tylerianthus"
+    }
+  ]
+}

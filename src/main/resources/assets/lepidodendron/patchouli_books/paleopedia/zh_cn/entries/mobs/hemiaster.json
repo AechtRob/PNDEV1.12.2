@@ -1,0 +1,36 @@
+{
+	"name": "Hemiaster",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hemiaster_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hemiaster",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hemiaster",
+			"title": "Hemiaster",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cretaceous - Neogene (Miocene)$(br2)>Echinodermata$(br)>Echinoidea$(br)>Spatangoida$(br)>Hemiasteridae"
+		},
+        	{
+            "type": "entity",
+            "name": "H. bufo",
+            "entity": "lepidodendron:prehistoric_flora_hemiaster",
+            "rotate": false,
+            "scale": 1.62,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hemiaster",
+			"type": "text",
+			"text": "Hemiaster hails from the Cretaceous into the Lower Neogene (Miocene), with fossils found in formations across Southern USA, Mexico, Europe and South Africa. They are small, heart-shaped urchins, growing up to around 3 cm in overall length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hemiaster"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hemiaster"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+		"name": "Paleoctenophora",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeoctenophora_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeoctenophora",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeoctenophora",
+			"title": "Paleoctenophora",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Ctenophora$(br)>Tentaculata$(br)>Cydippida"
+		},
+		{
+			"type": "entity",
+			"name": "P. brasseli",
+			"entity": "lepidodendron:prehistoric_flora_palaeoctenophora",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeoctenophora",
+			"type": "text",
+			"text": "Paleoctenophora is a fossil ctenophore, found in the Hunsruck Slate of Devonian Germany. It is poorly preserved although parts of its comb rows are preserved. It is assumed to have looked like modern sea gooseberries, given the two long tentacles it possessed. Its specimen was too delicate to prepare and information was gathered through radiography."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeoctenophora"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeoctenophora"
+		}
+	]
+}

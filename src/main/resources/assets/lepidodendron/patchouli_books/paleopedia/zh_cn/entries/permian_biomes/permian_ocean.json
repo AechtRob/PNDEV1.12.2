@@ -1,0 +1,17 @@
+{
+  "name": "Deep Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_permian.png",
+  "category": "lepidodendron:permian/permian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Permian Deep Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "permian_biomes/permian_ocean",
+      "registry": "lepidodendron:permian_ocean"
+    }
+  ]
+}

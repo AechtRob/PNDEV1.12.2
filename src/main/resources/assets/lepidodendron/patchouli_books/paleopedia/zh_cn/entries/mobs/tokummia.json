@@ -1,0 +1,35 @@
+{
+	"name": "Tokummia",
+	"read_by_default": true,
+	"icon": "lepidodendron:tokummia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tokummia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tokummia",
+			"title": "Tokummia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Hymenocarina$(br)>Protocarididae"
+		},
+		{
+			"type": "entity",
+			"name": "T. katalepsis",
+			"entity": "lepidodendron:prehistoric_flora_tokummia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tokummia",
+			"type": "text",
+			"text": "Tokummia is a hymenocarid arthropod from the Burgess Shale which had a shell covering its body and the front of the animal had mandibles with pincers which it used to grab soft bodied prey. It was a bottom feeder and was able to walk on the seafloor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tokummia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tokummia"
+		}
+	]
+}

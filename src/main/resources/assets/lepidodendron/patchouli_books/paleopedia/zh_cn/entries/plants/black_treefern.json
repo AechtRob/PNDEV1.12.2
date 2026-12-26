@@ -1,0 +1,133 @@
+{
+  "name": "Treefern, Black",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/black_treefern_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_black_treefern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_black_treefern",
+      "title": "Black Treefern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Black Treefern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["     ", "     ", "     ", "     ", "     "],
+          [
+            "  K  ",
+            "     ",
+            "I C J",
+            "     ",
+            "  H  "
+          ],
+          [
+            "  G  ",
+            "     ",
+            "E B F",
+            "     ",
+            "  D  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  L  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:black_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:black_treefern_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:black_treefern_shoot_02[check_decay=true,decayable=true]",
+          "C": "lepidodendron:black_treefern_shoot_03[check_decay=true,decayable=true]",
+          "D": "lepidodendron:black_treefern_shoot_side_02[facing=east]",
+          "E": "lepidodendron:black_treefern_shoot_side_02[facing=north]",
+          "F": "lepidodendron:black_treefern_shoot_side_02[facing=south]",
+          "G": "lepidodendron:black_treefern_shoot_side_02[facing=west]",
+          "H": "lepidodendron:black_treefern_shoot_side_03[facing=east]",
+          "I": "lepidodendron:black_treefern_shoot_side_03[facing=north]",
+          "J": "lepidodendron:black_treefern_shoot_side_03[facing=south]",
+          "K": "lepidodendron:black_treefern_shoot_side_03[facing=west]",
+          "L": "lepidodendron:black_treefern_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_black_treefern",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/black_treefern"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Bushizheia",
+	"read_by_default": true,
+	"icon": "lepidodendron:bushizheia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_bushizheia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bushizheia",
+			"title": "Bushizheia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Euarthropoda$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "B. yangi",
+			"entity": "lepidodendron:prehistoric_flora_bushizheia",
+			"rotate": false,
+			"scale": 1.109589,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bushizheia",
+			"type": "text",
+			"text": "Bushizheia is a euarthropod species from the Cambrian period from the Chengjiang Lagerstatte. It had a segmented body and 2 long appendages at the head, probably used for grasping prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_bushizheia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_bushizheia"
+		}
+	]
+}

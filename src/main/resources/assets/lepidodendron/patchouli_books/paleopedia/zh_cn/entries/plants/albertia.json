@@ -1,0 +1,184 @@
+{
+  "name": "Albertia",
+  "read_by_default": true,
+  "icon": "lepidodendron:albertia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_albertia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_albertia",
+      "title": "Albertia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Albertia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "   A   ",
+            " AABAA ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " AADAA ",
+            "AACBCAA",
+            " AADAA ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "   A   ",
+            " AABAA ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " AADAA ",
+            "AACBCAA",
+            " AADAA ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            " AABAA ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            " AAAAA ",
+            "AACBCAA",
+            " AAAAA ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            "  ADA  ",
+            "   B   ",
+            "  ADA  ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   B   ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            "  ADA  ",
+            " AABAA ",
+            "  ADA  ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            " AA AA ",
+            "AACBCAA",
+            " AA AA ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            " AAB   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            " AAA   ",
+            "AACBAA ",
+            " AAA   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            "  ADAA ",
+            "   BCAA",
+            "  ADAA ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:albertia_log[facing=north]",
+          "A": "lepidodendron:albertia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:albertia_log[facing=north]",
+          "C": "lepidodendron:albertia_log[facing=east]",
+          "D": "lepidodendron:albertia_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_albertia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/albertia"
+    }
+  ]
+}

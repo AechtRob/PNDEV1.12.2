@@ -1,0 +1,35 @@
+{
+	"name": "Pederpes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pederpes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pederpes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pederpes",
+			"title": "Pederpes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Stegocephalia$(br)>Whatcheeriidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. finneyae",
+			"entity": "lepidodendron:prehistoric_flora_pederpes",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pederpes",
+			"type": "text",
+			"text": "Pederpes was a basal Carboniferous tetrapod that lived a semiaquatic lifestyle. It was an average sized early tetrapod and it would have been able to sustain itself quite some time on land, though would have hunted in the water."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pederpes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pederpes"
+		}
+	]
+}

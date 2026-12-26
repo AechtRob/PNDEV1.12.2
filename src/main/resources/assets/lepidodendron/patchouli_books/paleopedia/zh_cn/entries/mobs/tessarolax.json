@@ -1,0 +1,36 @@
+{
+	"name": "Tessarolax",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tessarolax_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tessarolax",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tessarolax",
+			"title": "Tessarolax",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous - Paleogene (Paleocene)$(br2)>Mollusca$(br)>Gastropoda$(br)>Aporrhaidae"
+		},
+        	{
+            "type": "entity",
+            "name": "T. distorta",
+            "entity": "lepidodendron:prehistoric_flora_tessarolax",
+            "rotate": false,
+            "scale": 1.227273,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tessarolax",
+			"type": "text",
+			"text": "Tessarolax lived from the Early Cretaceous into the Paleocene, the first epoch of the Paleogene, with fossils being found across the globe. It is a small aporrhaid, growing to 12 cm in length. It has a rather strange shell, with four long and curved canaliculate."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tessarolax"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tessarolax"
+		}
+	]
+}

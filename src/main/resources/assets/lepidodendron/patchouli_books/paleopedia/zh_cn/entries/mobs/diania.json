@@ -1,0 +1,36 @@
+{
+	"name": "Diania",
+	"read_by_default": true,
+	"icon": "lepidodendron:diania_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_diania",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_diania",
+			"title": "Diania",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ecdysozoa$(br)>Panarthropoda$(br)>Lobopodia"
+		},
+		{
+			"type": "entity",
+			"name": "D. cactiformis",
+			"entity": "lepidodendron:prehistoric_flora_diania",
+			"rotate": false,
+			"scale": 1.072848,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_diania",
+			"type": "text",
+			"text": "Diania was a lobopodian animal that, due to its spiny form, looked like a walking cactus. It had a worm-like body and robust legs, all covered in spines. Diania may have been a benthic scavenger, which walked the sea floor in search of food. Its spines were probably for protection against predators"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_diania"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_diania"
+		}
+	]
+}

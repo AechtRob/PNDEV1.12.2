@@ -1,0 +1,36 @@
+{
+	"name": "Wingertshellicus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/wingertshellicus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_wingertshellicus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_wingertshellicus",
+			"title": "Wingertshellicus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "W. backesi",
+			"entity": "lepidodendron:prehistoric_flora_wingertshellicus",
+			"rotate": false,
+			"scale": 1.031847,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_wingertshellicus",
+			"type": "text",
+			"text": "Wingertshellicus is a worm-like arthropod known from Devonian Hunsrück Slate, Germany. A characteristic feature of this arthropod is that of the several appendages, only three pairs are noticeably elongated. Researchers have speculated that this is an arthropod related to insects. However, later studies found that these appendages actually grew on the head, ruling out relation with insects."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_wingertshellicus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_wingertshellicus"
+		}
+	]
+}

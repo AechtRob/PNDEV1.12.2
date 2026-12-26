@@ -1,0 +1,41 @@
+{
+	"name": "Microdictyon",
+	"read_by_default": true,
+	"icon": "lepidodendron:microdictyon_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_microdictyon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_microdictyon",
+			"title": "Microdictyon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ecdysozoa$(br)>Panarthropoda$(br)>Lobopodia$(br)>Eoconchariidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. effusum",
+			"entity": "lepidodendron:prehistoric_flora_microdictyon",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_microdictyon",
+			"type": "text",
+			"text": "Microdictyon was an armoured lopobodian placed within Eoconchariidae. It had 10 pairs of sclerites on the sides matched with a pair of tentacle like feet and its body was tube shaped. Although it was described in 1986, the only known material at the time were the sclerites, and it took until 1995 for soft-bodied material to be found in the Chengjiang Lagerstätte in Cental China, with more being found in 1999 at the Kaili Formation in Southwest China."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_microdictyon",
+			"type": "text",
+			"text": "The generic name derives from the Greek words 'mikrós', to mean 'small'; and 'díktuon', to mean 'net'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_microdictyon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_microdictyon"
+		}
+	]
+}

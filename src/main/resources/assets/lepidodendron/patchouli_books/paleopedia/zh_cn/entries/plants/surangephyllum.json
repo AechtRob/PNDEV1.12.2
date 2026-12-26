@@ -1,0 +1,51 @@
+{
+  "name": "Surangephyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:surangephyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_surangephyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_surangephyllum",
+      "title": "Surangephyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Surangephyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:surangephyllum[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:surangephyllum_top[check_decay=false,decayable=false,var=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:surangephyllum": 0,
+        "lepidodendron:surangephyllum_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_surangephyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/surangephyllum"
+    }
+  ]
+}

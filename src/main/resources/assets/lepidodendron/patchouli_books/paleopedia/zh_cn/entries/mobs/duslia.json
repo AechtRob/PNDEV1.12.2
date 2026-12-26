@@ -1,0 +1,41 @@
+{
+	"name": "Duslia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/duslia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_duslia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_duslia",
+			"title": "Duslia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Artiopoda$(br)>Vicissicaudata$(br)>Cheloniellida"
+		},
+		{
+			"type": "entity",
+			"name": "D. insignis",
+			"entity": "lepidodendron:prehistoric_flora_duslia",
+			"rotate": false,
+			"scale": 1.140845,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_duslia",
+			"type": "text",
+			"text": "Duslia is a creature from the Ordovician of the Czech Republic and Morocco. Being one of the few examples of a non-trilobite member of the artiopods, Duslia itself is fairly enigmatic, though currently being placed within cheloniellida. It was fairly large, of a circular-shape, soft bodied, comprised of several body-segments, and was completely blind, lacking any eyes."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_duslia",
+			"type": "text",
+			"text": "The only fossil evidence of potential sensory structures being preserved are hair-like protrusions that run alongside the outer edges of the body and segments, which may have been sensory (or perhaps defensive) organs, giving the creature a somewhat frilly look."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_duslia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_duslia"
+		}
+	]
+}

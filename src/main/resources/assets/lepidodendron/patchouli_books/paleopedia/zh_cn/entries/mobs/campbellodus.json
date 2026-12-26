@@ -1,0 +1,36 @@
+{
+	"name": "Campbellodus",
+	"read_by_default": true,
+	"icon": "lepidodendron:campbellodus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_campbellodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_campbellodus",
+			"title": "Campbellodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Ptychodontida$(br)>Ptychodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. decipiens",
+			"entity": "lepidodendron:prehistoric_flora_campbellodus",
+			"rotate": false,
+			"scale": 1.157143,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_campbellodus",
+			"type": "text",
+			"text": "Campbellodus had short spinal plates and a high dorsal spine, it also had a long tail. They did not have as much armour as other placoderms but their teeth were still made of bony plates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_campbellodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_campbellodus"
+		}
+	]
+}

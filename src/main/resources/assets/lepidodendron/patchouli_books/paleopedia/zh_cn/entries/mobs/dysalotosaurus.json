@@ -1,0 +1,47 @@
+{
+	"name": "Dysalotosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dysalotosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dysalotosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dysalotosaurus",
+			"title": "Dysalotosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Dryosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "D. lettowvorbecki",
+			"entity": "lepidodendron:prehistoric_flora_dysalotosaurus",
+			"rotate": false,
+			"offset": -0.040625,
+			"scale": 1.146667,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dysalotosaurus",
+			"type": "text",
+			"text": "Dysalotosaurus is a genus of dryomorph iguanodontian from the Upper Jurassic of Africa. This 2.5 m long animal would've prowled what is today the Tendaguru formation in large groups, making full use of its long and powerful legs to traverse its environment at full speed. The proportion of the bones in the leg and long and robust tail suggest it was a fast and efficient runner;"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dysalotosaurus",
+			"type": "text",
+			"text": "Studies of its anatomy indicate the animal would've held its head forward while not feeding. It lived in arid, sparsely forested environments but, unlike Dryosaurus, this animal was smaller and more specialised for running. Dysalotosaurus is known from thousands of bones and fragments from what was probably a mass death event; "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dysalotosaurus",
+			"type": "text",
+			"text": "Of incredible interest were signs of palaeopathologies in some of its bones, making it among the oldest known evidence of viral infections in the fossil record. Thanks to the wealth of fossil material of the animal, we can estimate that it lived for around 20 years and reached sexual maturity at 10; it was also Omnivorous for the first part of their lives before switching to full herbivory in adulthood."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dysalotosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dysalotosaurus"
+		}
+	]
+}

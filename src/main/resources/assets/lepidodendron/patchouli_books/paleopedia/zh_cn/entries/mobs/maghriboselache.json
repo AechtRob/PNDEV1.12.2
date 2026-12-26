@@ -1,0 +1,53 @@
+{
+	"name": "Maghriboselache",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/maghriboselache_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_maghriboselache",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_maghriboselache",
+			"title": "Maghriboselache",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian $(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Cladoselachiformes$(br)>Cladoselachidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. mohamezanei",
+			"entity": "lepidodendron:prehistoric_flora_maghriboselache{PNType:\"male\",AgeTicks:96000}",
+			"label": "Male",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "M. mohamezanei",
+			"entity": "lepidodendron:prehistoric_flora_maghriboselache{PNType:\"female\",AgeTicks:96000}",
+			"label": "Female",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_maghriboselache",
+			"type": "text",
+			"text": "Maghriboselache mohamezanei comes from the Upper Devonian, with fossils found in the Thylacocephalan Layer Formation, Morocco. It is a small cladoselachid shark, growing up to 2.7 cm in length. Maghriboselache is most well known for being the first cladoselachid to have 3 dimensionally preserved skulls, from the jaws, braincase and endocranium."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_maghriboselache",
+			"type": "text",
+			"text": "The generic name derives from the Arabic word 'al Maghrib', to mean 'Morocco'; and the Greek word 'selachos', to mean 'cartilaginous fish'. The specific name derives from the full name of Moha Mezane, a French geologist and fossil hunter who discovered the first fossils of Maghriboselache."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_maghriboselache"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_maghriboselache"
+		}
+	]
+}

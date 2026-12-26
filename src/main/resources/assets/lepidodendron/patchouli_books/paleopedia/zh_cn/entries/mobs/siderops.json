@@ -1,0 +1,35 @@
+{
+	"name": "Siderops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/siderops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_siderops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_siderops",
+			"title": "Siderops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Stereospondyli$(br)>Chigutisauridae"
+		},
+		{
+			"type": "entity",
+			"name": "S. kehli",
+			"entity": "lepidodendron:prehistoric_flora_siderops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_siderops",
+			"type": "text",
+			"text": "Siderops is a chigutisaurid temnospondyl from the Lower Jurassic Evergreen Formation in Australia. Although most temnospondyls went extinct in the Upper Triassic, Siderops was one of the late-surviving members, being found in the Lower Jurassic, and remains are pretty complete. With length over 2.6 m, it was probably massive predator that hunted prey with its large fangs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_siderops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_siderops"
+		}
+	]
+}

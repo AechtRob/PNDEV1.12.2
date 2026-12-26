@@ -1,0 +1,83 @@
+{
+  "name": "Ankyropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:ankyropteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_ankyropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ankyropteris",
+      "title": "Ankyropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Ankyropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " AB",
+            "   "
+          ],
+          [
+            "   ",
+            " AB",
+            "   "
+          ],
+          [
+            "   ",
+            " AE",
+            " G "
+          ],
+          [
+            "   ",
+            "HA ",
+            " C "
+          ],
+          [
+            " I ",
+            "DA ",
+            "   "
+          ],
+          [
+            " F ",
+            " A0",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:ankyropteris_stem_sw[facing=south,joined=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:ankyropteris_stem[facing=south]",
+          "C": "lepidodendron:ankyropteris_stem_ne[facing=east]",
+          "D": "lepidodendron:ankyropteris_stem_ne[facing=north]",
+          "E": "lepidodendron:ankyropteris_stem_ne[facing=south]",
+          "F": "lepidodendron:ankyropteris_stem_ne[facing=west]",
+          "G": "lepidodendron:ankyropteris_stem_sw[facing=east,joined=true]",
+          "H": "lepidodendron:ankyropteris_stem_sw[facing=north,joined=true]",
+          "I": "lepidodendron:ankyropteris_stem_sw[facing=west,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:ankyropteris_stem": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ankyropteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/ankyropteris"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Chiropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:chiropteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_chiropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_chiropteris",
+      "title": "Chiropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Chiropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:chiropteris"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:chiropteris": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_chiropteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/chiropteris"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+		"name": "Alopecognathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pristerognathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pristerognathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pristerognathus",
+			"title": "Alopecognathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Therocephalia$(br)>Scylacosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "A. angusticeps",
+			"entity": "lepidodendron:prehistoric_flora_pristerognathus",
+			"rotate": false,
+			"scale": 1.117241,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pristerognathus",
+			"type": "text",
+			"text": "Alopecognathus is a Permian therocephalian synapsid from South Africa. Alopecognathus means \"Fox Jaw\" in Greek due to the similarities in the shape of the jaws in both animals; the species name angusticep  means 'Narrow-headed.' Its remains have been found in the Lycosuchus - Eunotosaurus Subzone, which deposited after the Capitanian mass extinction, around ~260 Mya."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pristerognathus",
+			"type": "text",
+			"text": "This species has had a long and complicated taxonomic history; first discovered by Robert Broom in 1915, Alopecognathus was one of many taxa that the author and his colleges named based on minor differences in anatomy, prompting many authors such as Kammerer in 2023 to go over their findings and reassigning certain specimens of Glanosuchus, Cynariognathus, and Pristerognathus to Alopecognathus"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pristerognathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pristerognathus"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"name": "Liassopsychops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kalligrammatid_liassopsychops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalligrammatid_liassopsychops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalligrammatid_liassopsychops",
+			"title": "Liassopsychops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Prohemerobiidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. curvatus",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@liassopsychops",
+			"scale": "2.2135",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.2",
+			"shiftY": "11.25"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_liassopsychops",
+			"type": "text",
+			"text": "Liassopsychops is a genus of kalligrammatid lacewing known multiple sites in Jurassic. L. curvatus from Lower Jurassic of Germany is especially the oldest record of kalligrammatid ever known, but it already had large eyespot on forewings."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@liassopsychops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@liassopsychops"
+		}
+	]
+}

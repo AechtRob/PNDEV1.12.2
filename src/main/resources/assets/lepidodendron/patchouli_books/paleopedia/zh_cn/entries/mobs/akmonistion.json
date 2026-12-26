@@ -1,0 +1,35 @@
+{
+	"name": "Akmonistion",
+	"read_by_default": true,
+	"icon": "lepidodendron:akmonistion_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_akmonistion",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_akmonistion",
+			"title": "Akmonistion",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Symmoriiformes$(br)>Symmoriidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. zangerli",
+			"entity": "lepidodendron:prehistoric_flora_akmonistion",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_akmonistion",
+			"type": "text",
+			"text": "Akmonistion is a holocephalian from the lower Carboniferous. It is distinguished by an unusual enlarged formation of the dorsal fin with an unknown function. Its first dorsal fin looked like an anvil, which is the namesake of the genus. Said generic name derives from the Ancient Greek words 'akmon', to mean 'anvil'; and 'istion', to mean 'sail.'"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_akmonistion"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_akmonistion"
+		}
+	]
+}

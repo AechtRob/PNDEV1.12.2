@@ -1,0 +1,36 @@
+{
+	"name": "Batofasciculus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/batofasciculus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_batofasciculus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_batofasciculus",
+			"title": "Batofasciculus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ctenophora$(br)>Scleroctenophora"
+		},
+		{
+			"type": "entity",
+			"name": "B. ramificans",
+			"entity": "lepidodendron:prehistoric_flora_batofasciculus",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_batofasciculus",
+			"type": "text",
+			"text": "Batofasciculus is an extinct comb jelly from the Cambrian period. It reached about 5 centimetres in diameter and it probably just floated around, eating micro organisms, as most ctenophores do."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_batofasciculus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_batofasciculus"
+		}
+	]
+}

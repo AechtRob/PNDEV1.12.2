@@ -1,0 +1,36 @@
+{
+	"name": "Elephantoceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_elephantoceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_elephantoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_elephantoceras",
+			"title": "Elephantoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Goniatitida$(br)>Pseudohaloritidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. spinonodosum",
+			"entity": "lepidodendron:prehistoric_flora_elephantoceras",
+			"rotate": false,
+			"scale": 1.132867,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_elephantoceras",
+			"type": "text",
+			"text": "Elephantoceras is an ammonite from the middle Permian of China. Elephantoceras is characterised by tusk like horns growing from its shell that curled upwards and forwards, making its shell look somewhat like an elephant's head."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_elephantoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_elephantoceras"
+		}
+	]
+}

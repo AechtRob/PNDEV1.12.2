@@ -1,0 +1,47 @@
+{
+	"name": "Meganeura",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/meganeura_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_meganeura",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_meganeura",
+			"title": "Meganeura",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Meganisoptera$(br)>Meganeuridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. monyi",
+			"entity": "lepidodendron:prehistoric_flora_meganeura",
+			"rotate": false,
+			"offset": -0.028125,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_meganeura_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_meganeura",
+			"type": "text",
+			"text": "Meganeura is a carnivorous giant extinct 'griffinfly' from the Upper Carboniferous period. It had a wingspan ranging up to just under a metre long. It may have grown to such large proportions due to high oxygen levels and a lack of predators in its time. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_meganeura"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_meganeura"
+		}
+	]
+}

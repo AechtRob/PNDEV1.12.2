@@ -1,0 +1,38 @@
+{
+	"name": "Clydagnathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_clydagnathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_clydagnathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_clydagnathus",
+			"title": "Clydagnathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Cavusgnathidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. windsorensis",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clydagnathus",
+			"scale": "1.8725",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.2",
+			"shiftY": "23.11"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_clydagnathus",
+			"type": "text",
+			"text": "Clydagnathus is one of the few conodonts which have been preserved with its body shape, which demonstrated a similar body plan to Promissum. Clydagnathus is known from India and Morocco."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clydagnathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clydagnathus"
+		}
+	]
+}

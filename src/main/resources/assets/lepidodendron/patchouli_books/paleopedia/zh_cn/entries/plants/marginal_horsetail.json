@@ -1,0 +1,90 @@
+{
+  "name": "Horsetail, Lush",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/marginal_horsetail_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_marginal_horsetail",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_marginal_horsetail",
+      "title": "Lush Horsetail",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lush Horsetail",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "3"
+          ],
+          [
+            "2"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:marginal_horsetail_land[var=5]",
+          "2": "lepidodendron:marginal_horsetail_land_middle[check_decay=false,decayable=false,var=5]",
+          "3": "lepidodendron:marginal_horsetail_land_top[check_decay=false,decayable=false,var=5]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:marginal_horsetail_land": 0,
+        "lepidodendron:marginal_horsetail_land_middle": 0,
+        "lepidodendron:marginal_horsetail_land_top": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lush Horsetail (Water)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " 2 ",
+            "   "
+          ],
+          [
+            "   ",
+            " 1 ",
+            "   "
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:marginal_horsetail_water[var=0]",
+          "2": "lepidodendron:marginal_horsetail_water_top[var=0]",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:marginal_horsetail_water": 0,
+        "lepidodendron:marginal_horsetail_water_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_marginal_horsetail",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/marginal_horsetail"
+    }
+  ]
+}

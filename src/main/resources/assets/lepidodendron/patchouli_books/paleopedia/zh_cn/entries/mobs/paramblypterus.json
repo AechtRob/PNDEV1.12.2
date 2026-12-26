@@ -1,0 +1,36 @@
+{
+	"name": "Paramblypterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/paramblypterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_paramblypterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_paramblypterus",
+			"title": "Paramblypterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Actinopterygii"
+		},
+		{
+			"type": "entity",
+			"name": "P. decorus",
+			"entity": "lepidodendron:prehistoric_flora_paramblypterus",
+			"rotate": false,
+			"scale": 1.182482,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_paramblypterus",
+			"type": "text",
+			"text": "Paramblypterus is from Carboniferous and Permian formations in Russia, Czechia, UK, France and Spain. It is a small fish, being about 15cm long. It was probably carnivorous based on its dentition. It has a long slender body with small fins. Some fossils of it have been found at a small Czech town called Boskovice, which has ruins of an old Medieval castle that possibly dates to the 1300s or earlier."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_paramblypterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_paramblypterus"
+		}
+	]
+}

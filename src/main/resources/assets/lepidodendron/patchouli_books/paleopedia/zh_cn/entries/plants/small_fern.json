@@ -1,0 +1,69 @@
+{
+  "name": "Fern",
+  "read_by_default": true,
+  "icon": "minecraft:tallgrass:2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_fern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_fern",
+      "title": "Fern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Collect with shears. Bone meal grows a fern into a large fern."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:tallgrass[type=fern]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Large Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:double_plant[facing=north,half=lower,variant=double_fern]",
+          "A": "minecraft:double_plant[facing=north,half=upper,variant=sunflower]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_fern",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/small_fern"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Gyracanthides",
+	"read_by_default": true,
+	"icon": "lepidodendron:gyracanthides_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gyracanthides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gyracanthides",
+			"title": "Gyracanthides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Chordata$(br)>Acanthodii$(br)>Gyracanthidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. murrayi",
+			"entity": "lepidodendron:prehistoric_flora_gyracanthides",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gyracanthides",
+			"type": "text",
+			"text": "Gyracanthides is an acanthodian with a long pectoral spine. It was dorsoventrally flat and had a laterally compressed caudal fin. Its scales were thin and slightly concave and it had a pair of spines on its fins."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gyracanthides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gyracanthides"
+		}
+	]
+}

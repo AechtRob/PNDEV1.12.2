@@ -1,0 +1,62 @@
+{
+  "name": "Fern, Birdsnest",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/birdsnest_fern_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_birdsnest_fern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_birdsnest_fern",
+      "title": "Birdsnest Fern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Birdsnest Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:birdsnest_fern[facing=up]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bird's Nest Fern (Side)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:birdsnest_fern[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_birdsnest_fern",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/birdsnest_fern"
+    }
+  ]
+}

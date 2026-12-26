@@ -1,0 +1,40 @@
+{
+	"name": "Mastodonsaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/mastodonsaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_mastodonsaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_mastodonsaurus",
+			"title": "Mastodonsaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Capitosauria$(br)>Mastodonsauridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. jaegeri",
+			"entity": "lepidodendron:prehistoric_flora_mastodonsaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_mastodonsaurus",
+			"type": "text",
+			"text": "Mastodonsaurus was a genus of temnospondyl found across Europe. This amphibian, being one of the largest ever, was a bottom-dwelling ambush predator, using its large head to swallow up anything it could, including fish, other temnospondyls, and rarely even archosaurs that strayed too close to the water’s edge."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_mastodonsaurus",
+			"type": "text",
+			"text": "Mass grave sites of this animal have been found, created when the ponds or swamps this animal lived in dried up, making the heavy, aquatic amphibians dehydrate and crush themselves under their own weight."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_mastodonsaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_mastodonsaurus"
+		}
+	]
+}

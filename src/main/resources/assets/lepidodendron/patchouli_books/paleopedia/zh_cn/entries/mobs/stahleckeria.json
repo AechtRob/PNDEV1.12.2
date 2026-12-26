@@ -1,0 +1,35 @@
+{
+	"name": "Stahleckeria",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/stahleckeria_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_stahleckeria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_stahleckeria",
+			"title": "Stahleckeria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Anomodontia$(br)>Dicynodontia$(br)>Stahleckeriidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. potens",
+			"entity": "lepidodendron:prehistoric_flora_stahleckeria",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_stahleckeria",
+			"type": "text",
+			"text": "Stahleckeria is a rotund and hefty stahleckeriid dicynodont, growing to lengths of about three metres. Its fossils are known from the Santa Maria Formation in Brazil. In 2012, Stahleckeria fossils were discovered in the Omingonde Formation in Namibia. This is one of many pieces of evidence which show that South America and Africa were once one continuous landmass. It has been suggested that stahleckeriids may have congregated in herds."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_stahleckeria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_stahleckeria"
+		}
+	]
+}

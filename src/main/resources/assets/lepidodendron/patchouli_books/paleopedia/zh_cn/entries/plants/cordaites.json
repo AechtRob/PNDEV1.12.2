@@ -1,0 +1,431 @@
+{
+  "name": "Cordaites, Wetland",
+  "read_by_default": true,
+  "icon": "lepidodendron:cordaites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cordaites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cordaites",
+      "title": "Wetland Cordaites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Wetland Cordaites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "       A ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "       A ",
+            "    A AAA",
+            "       A ",
+            "         ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A  A ",
+            " A AAAAAA",
+            "    A  A ",
+            "    A    ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            " A  A    ",
+            "AAAAAA B ",
+            " A  A    ",
+            "    A    ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            " A       ",
+            "AAA B B  ",
+            " A       ",
+            "         ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            " B  BD   ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "  B B    ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "   DB    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    BA   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "     A   ",
+            "    BDA  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C    ",
+            "    C    ",
+            "    BDD  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "   D   B ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "  0 E   B",
+            "         ",
+            "    C    ",
+            "   C C   ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cordaites_log[facing=north]",
+          "A": "lepidodendron:cordaites_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cordaites_log[facing=north]",
+          "C": "lepidodendron:cordaites_log[facing=up]",
+          "D": "lepidodendron:cordaites_log[facing=east]",
+          "E": "AIR"
+        },
+        "offset": [
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cordaites",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cordaites"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Plectodiscus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/plectodiscus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_plectodiscus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_plectodiscus",
+			"title": "Plectodiscus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Cnidaria$(br)>Hydrozoa$(br)>Anthoathecata$(br)>Porpitidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. berlinensis",
+			"entity": "lepidodendron:prehistoric_flora_plectodiscus",
+			"rotate": false,
+			"scale": 1.486239,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_plectodiscus",
+			"type": "text",
+			"text": "Plectodiscus is hydrozoan known from the Devonian Hunsrück Slate, Germany. It had a sail like structure on its circular body, and a large number of tentacles were growing on the bottom. It looked similar to the extant by-the-wind-sailor, and it is thought that it had a similar ecology."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_plectodiscus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_plectodiscus"
+		}
+	]
+}

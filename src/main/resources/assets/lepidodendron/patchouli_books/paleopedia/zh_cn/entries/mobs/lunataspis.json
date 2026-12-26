@@ -1,0 +1,36 @@
+{
+	"name": "Lunataspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:lunataspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lunataspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lunataspis",
+			"title": "Lunataspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Xiphosura$(br)>Xiphosurida"
+		},
+		{
+			"type": "entity",
+			"name": "L. aurora",
+			"entity": "lepidodendron:prehistoric_flora_lunataspis",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lunataspis",
+			"type": "text",
+			"text": "Lunataspis is the oldest known xiphosuran and it bore resemblance to horseshoe crabs, suggesting they may have lived in a way similar to modern horseshoe crabs. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lunataspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lunataspis"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Hungioides",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hungioides_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hungioides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hungioides",
+			"title": "Hungioides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Hungaiidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. bohemicus",
+			"entity": "lepidodendron:prehistoric_flora_hungioides",
+			"rotate": false,
+			"scale": 1.045161,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hungioides",
+			"type": "text",
+			"text": "Hungioides is the current largest Trilobite, surpassing Isotelus in size. It lived during the Ordovician period. H. bohemicus was discovered in Portugal and reached just under a metre long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hungioides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hungioides"
+		}
+	]
+}

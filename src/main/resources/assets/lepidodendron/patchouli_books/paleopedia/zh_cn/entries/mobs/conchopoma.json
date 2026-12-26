@@ -1,0 +1,37 @@
+{
+	"name": "Conchopoma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conchopoma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_conchopoma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_conchopoma",
+			"title": "Conchopoma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Dipnoi"
+		},
+        	{
+            "type": "entity",
+            "name": "C. gadiforme",
+            "entity": "lepidodendron:prehistoric_flora_conchopoma",
+            "rotate": false,
+            "scale": 1.102041,
+            "offset": -0.009375,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conchopoma",
+			"type": "text",
+			"text": "Conchopoma is a lungfish which lived during the Carboniferous and Permian periods. Its fossils have been found in North America. Conchopoma had a large round body which is different from modern and mesozoic lungfish, which generally had longer and thinner bodies."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conchopoma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conchopoma"
+		}
+	]
+}

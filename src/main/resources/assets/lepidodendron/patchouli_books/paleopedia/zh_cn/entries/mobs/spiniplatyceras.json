@@ -1,0 +1,36 @@
+{
+	"name": "Spiniplatyceras",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/spiniplatyceras_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_spiniplatyceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_spiniplatyceras",
+			"title": "Spiniplatyceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Mollusca$(br)>Gastropoda$(br)>Platyceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. dumosum",
+			"entity": "lepidodendron:prehistoric_flora_spiniplatyceras",
+			"rotate": false,
+			"scale": 1.306452,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_spiniplatyceras",
+			"type": "text",
+			"text": "Spiniplatyceras is a genus of spined platycerid marine snails from the Devonian. From a distance, it may look like a sea urchin with its many long spikes on its shell."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_spiniplatyceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_spiniplatyceras"
+		}
+	]
+}

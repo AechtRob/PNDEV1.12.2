@@ -1,0 +1,35 @@
+{
+	"name": "Eurynotus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eurynotus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eurynotus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eurynotus",
+			"title": "Eurynotus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes$(br)>Platysomidae"
+		},
+        	{
+            "type": "entity",
+            "name": "E. tenuiceps",
+            "entity": "lepidodendron:prehistoric_flora_eurynotus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eurynotus",
+			"type": "text",
+			"text": "Eurynotus tenuiceps comes from the lower Carboniferous, with fossils found in the Wardie Shales, Scotland (United Kingdom). It is a small platysomid, growing up to 10 cm in the length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eurynotus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eurynotus"
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Drepanophycus",
+  "read_by_default": true,
+  "icon": "lepidodendron:drepanophycus_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_drepanophycus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_drepanophycus",
+      "title": "Drepanophycus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Drepanophycus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:drepanophycus_water"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_drepanophycus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/drepanophycus"
+    }
+  ]
+}

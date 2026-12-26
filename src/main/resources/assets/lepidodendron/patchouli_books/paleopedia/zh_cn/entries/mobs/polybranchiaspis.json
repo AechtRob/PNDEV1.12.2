@@ -1,0 +1,35 @@
+{
+	"name": "Polybranchiaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/polybranchiaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_polybranchiaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_polybranchiaspis",
+			"title": "Polybranchiaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Galeaspida$(br)>Polybranchiaspidiformes$(br)>Polybranchiaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "P. miandiancunensis",
+			"entity": "lepidodendron:prehistoric_flora_polybranchiaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_polybranchiaspis",
+			"type": "text",
+			"text": "Polybranchiaspis was a genus of agnathan (jawless fish) that lived during the late Silurian to Lower Devonian (427 - 411 million years ago). Its remains have been found in China, specifically at the Kuanti Formation and at the Cuifengshan Assemblage in Qujing."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_polybranchiaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_polybranchiaspis"
+		}
+	]
+}

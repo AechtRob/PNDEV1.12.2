@@ -1,0 +1,35 @@
+{
+	"name": "Tapinocephalus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tapinocephalus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tapinocephalus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tapinocephalus",
+			"title": "Tapinocephalus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Dinocephalia$(br)>Tapinocephalidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. atherstonei",
+			"entity": "lepidodendron:prehistoric_flora_tapinocephalus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tapinocephalus",
+			"type": "text",
+			"text": "Tapinocephalus was a large herbivorous dinocephalian that lived during the middle Permian. It had a massive bony skull roof and a short snout. It may have engaged in headbutting with each other for mates or for territory. It could grow up to over 3 metres in length and they had strong robust bodies and limbs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tapinocephalus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tapinocephalus"
+		}
+	]
+}

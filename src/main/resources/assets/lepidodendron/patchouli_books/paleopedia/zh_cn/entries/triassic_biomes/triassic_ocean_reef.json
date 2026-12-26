@@ -1,0 +1,17 @@
+{
+  "name": "Reefs",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Reefs$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_ocean_reef",
+      "registry": "lepidodendron:triassic_ocean_reef"
+    }
+  ]
+}

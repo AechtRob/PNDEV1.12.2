@@ -1,0 +1,36 @@
+{
+	"name": "Pomatrum",
+	"read_by_default": true,
+	"icon": "lepidodendron:pomatrum_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pomatrum",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pomatrum",
+			"title": "Pomatrum",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Vetulicolia$(br)>Vetulicolida$(br)>Vetulicolata$(br)>Didazoonidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. ventralis",
+			"entity": "lepidodendron:prehistoric_flora_pomatrum",
+			"rotate": false,
+			"scale": 1.306452,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pomatrum",
+			"type": "text",
+			"text": "Pomatrum is a vetulicolian, an enigmatic animal from the lower Cambrian which had a tube shaped body and a tail. They also had every gill slits on the side of its body and a mouth at the end of the body, with no eyes."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pomatrum"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pomatrum"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Rubidgea",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rubidgea_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rubidgea",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rubidgea",
+			"title": "Rubidgea",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Gorgonopsia$(br)>Gorgonopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "R. atrox",
+			"entity": "lepidodendron:prehistoric_flora_rubidgea",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rubidgea",
+			"type": "text",
+			"text": "Rubidgea is a gorgonopsid from the Permian period whose fossils have been found in Tanzania and South Africa. It was a large bodied gorgonopsid that could grow up to 3.4 metres long and had thick sabre-like canines and are characterised by a robust build. Rubidgea was a fierce predator and would have roamed the wooded areas of its environment in search for prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rubidgea"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rubidgea"
+		}
+	]
+}
+

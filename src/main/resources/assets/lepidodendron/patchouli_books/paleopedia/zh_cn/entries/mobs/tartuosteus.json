@@ -1,0 +1,35 @@
+{
+	"name": "Tartuosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tartuosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tartuosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tartuosteus",
+			"title": "Tartuosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Heterostraci$(br)>Psammosteida$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "T. giganteus",
+			"entity": "lepidodendron:prehistoric_flora_tartuosteus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tartuosteus",
+			"type": "text",
+			"text": "Tartuosteus is a 2 metre long herbivorous agnathan. They may have used their unique body shape to move more swiftly around the oceans. They may have also used their head to rustle up algae and sediment to get food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tartuosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tartuosteus"
+		}
+	]
+}

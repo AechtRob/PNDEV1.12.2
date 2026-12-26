@@ -1,0 +1,284 @@
+{
+	"name": "Reef, Sponge",
+	"read_by_default": true,
+	"icon": "lepidodendron:sponge_reef",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_reef_sponge",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_reef_sponge",
+			"title": "Sponge Reef",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian, Permian - Present$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Sponge",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "  1",
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:sponge_reef": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Sponge",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "  1",
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:sponge_reef": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Sponge",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "  1",
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:sponge_reef": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Sponge",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "  1",
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:sponge_reef": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Sponge",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "  1",
+		        "   ",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        " 11",
+		        "111",
+		        " 1 ",
+		        "   "
+		      ],
+		      [
+		        "   ",
+		        "   ",
+		        " 0 ",
+		        "   ",
+		        "   "
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:sponge_reef"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:sponge_reef": 4
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_reef_sponge",
+			"type": "text",
+			"text": "Sponges, also known as Porifera, are possibly amongst the oldest known macroscopic animals still around today, with suggestions of their origins dating as far back as the Tonian period. In the mod, sponge reefs occur in Devonian lagoons and reappear from the Permian onwards."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_reef_sponge",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Silktouch Pickaxe"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/reef_sponge"
+		}
+	]
+}

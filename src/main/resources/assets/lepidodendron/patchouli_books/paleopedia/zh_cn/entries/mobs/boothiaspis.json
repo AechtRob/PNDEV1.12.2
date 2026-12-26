@@ -1,0 +1,35 @@
+{
+	"name": "Boothiaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/boothiaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_boothiaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_boothiaspis",
+			"title": "Boothiaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Cyathaspidiformes$(br)>Cyathaspidida$(br)>Ctenaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. ovata",
+			"entity": "lepidodendron:prehistoric_flora_boothiaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_boothiaspis",
+			"type": "text",
+			"text": "Boothiaspis is an agnathan from the Silurian Period. They are flat and wide jawless fish that had little knobs on the top of its headshield. It was quite small, reaching only about 30cm in length. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_boothiaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_boothiaspis"
+		}
+	]
+}

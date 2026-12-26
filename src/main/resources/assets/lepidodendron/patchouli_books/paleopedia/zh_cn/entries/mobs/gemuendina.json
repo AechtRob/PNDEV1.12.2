@@ -1,0 +1,36 @@
+{
+	"name": "Gemuendina",
+	"read_by_default": true,
+	"icon": "lepidodendron:gemuendina_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gemuendina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gemuendina",
+			"title": "Gemuendina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Rhenanida$(br)>Asterosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. stuertzi",
+			"entity": "lepidodendron:prehistoric_flora_gemuendina",
+			"rotate": false,
+			"scale": 1.421053,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gemuendina",
+			"type": "text",
+			"text": "Despite its looks, Gemuendina was a placoderm and not a ray. Like rays, it had wing like pectoral fins, and had a flat body. It had an upward facing mouth which meant it probably suctioned prey that swam overhead instead of sifting through the sediment like modern rays. Size range includes anywhere from 30 to 100 centimetres in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gemuendina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gemuendina"
+		}
+	]
+}

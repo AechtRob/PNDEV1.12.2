@@ -1,0 +1,47 @@
+{
+  "name": "Psilophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:psilophyton",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_psilophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_psilophyton",
+      "title": "Psilophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Devonian to Middle Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity, but cannot be right next to water, and spreads to surrounding sand and dirt"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Psilophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "2"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:psilophyton_stem",
+          "2": "lepidodendron:psilophyton_spore"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_psilophyton",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/psilophyton"
+    }
+  ]
+}

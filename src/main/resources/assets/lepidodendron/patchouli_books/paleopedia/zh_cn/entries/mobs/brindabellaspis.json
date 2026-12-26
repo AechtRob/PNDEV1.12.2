@@ -1,0 +1,36 @@
+{
+	"name": "Brindabellaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/brindabellaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_brindabellaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_brindabellaspis",
+			"title": "Brindabellaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Brindabellaspida"
+		},
+		{
+			"type": "entity",
+			"name": "B. stensioi",
+			"entity": "lepidodendron:prehistoric_flora_brindabellaspis",
+			"rotate": false,
+			"scale": 2.131579,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brindabellaspis",
+			"type": "text",
+			"text": "Brindabellaspis is a basal placoderm from the Lower Devonian Taemas-Wee Jasper Reef in Australia. It was a slender fish characterised by a shovel like snout with which it may have used to disrupt the sediment when searching for food. It is now thought to be one of the closest fish to the first placoderms because of similarities between its brain and those of agnathans."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_brindabellaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_brindabellaspis"
+		}
+	]
+}

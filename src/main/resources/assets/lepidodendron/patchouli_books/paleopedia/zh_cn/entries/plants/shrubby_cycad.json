@@ -1,0 +1,50 @@
+{
+  "name": "Cycad, Shrubby",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/shrubby_cycad_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_shrubby_cycad",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_shrubby_cycad",
+      "title": "Shrubby Cycad",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit/Cone$(br2)$(l)Growth:$() Based on Restrepophyllum and Chigua/Zamia cycads"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Shrubby Cycad",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "A": "lepidodendron:shrubby_cycad_top[check_decay=false,decayable=false]",
+          "1": "lepidodendron:shrubby_cycad[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_shrubby_cycad",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/shrubby_cycad"
+    }
+  ]
+}

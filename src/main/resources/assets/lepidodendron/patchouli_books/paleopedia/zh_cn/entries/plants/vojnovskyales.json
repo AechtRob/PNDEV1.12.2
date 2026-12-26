@@ -1,0 +1,49 @@
+{
+  "name": "Vojnovskyales",
+  "read_by_default": true,
+  "icon": "lepidodendron:vojnovskyales",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_vojnovskyales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_vojnovskyales",
+      "title": "Vojnovskyales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Vojnovskyales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:vojnovskyales[check_decay=false,decayable=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:vojnovskyales": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_vojnovskyales",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/vojnovskyales"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+	"name": "Damselfly",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/damselfly_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_damselfly",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_damselfly",
+			"title": "Damselfly",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Odonata$(br)>Zygoptera"
+		},
+		{
+            "type": "entity",
+            "name": "Damselfly sp.",
+            "entity": "lepidodendron:prehistoric_flora_damselfly",
+            "rotate": false,
+            "scale": 1.116883,
+            "default_rotation": 0
+       	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_aquaticnymph@damselfly",
+			"scale": "7.3421",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.99",
+			"shiftY": "-69.96"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_damselfly",
+			"type": "text",
+			"text": "Damselflies are order of flying insects commonly compared to dragonflies. Like Dragonflies, Damselfies are earliest known from the Jurassic period. They can be distinguished from Dragonflies by their smaller and slimmer bodies as well as the way they hold their wings. Unlike Dragonflies that hold their wings out to the side, Damselflies hold their wings in a vertical position when perched."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_damselfly"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_damselfly"
+		}
+	]
+}

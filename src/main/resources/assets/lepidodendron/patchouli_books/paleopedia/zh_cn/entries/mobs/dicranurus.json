@@ -1,0 +1,36 @@
+{
+	"name": "Dicranurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dicranurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dicranurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dicranurus",
+			"title": "Dicranurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Odontopleurida$(br)>Odontopleuridae"
+		},
+		{
+			"type": "entity",
+			"name": "D. elegans",
+			"entity": "lepidodendron:prehistoric_flora_dicranurus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dicranurus",
+			"type": "text",
+			"text": "Dicranurus is a Devonian trilobite known mainly from Morocco. It had long spines that protruded from its head and body, some of which were longer than the length of the body itself.  It also had a pair of large curled horns at the top of its head, and probably used these spines to defend itself from predators such as placoderms."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dicranurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dicranurus"
+		}
+	]
+}

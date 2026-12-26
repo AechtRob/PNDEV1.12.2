@@ -1,0 +1,25 @@
+{
+  "name": "Seymouria",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/blank_icon.png",
+  "category": "lepidodendron:_",
+  "pages": [
+    {
+      "type": "text",
+      "title": "Seymouria",
+      "text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Seymouriamorpha$(br)>Seymouriidae"
+    },
+    {
+      "type": "image",
+      "images": [
+        "paleopedia:textures/blank_page.png"
+      ],
+      "title": "S. baylorensis",
+      "text": ""
+    },
+    {
+      "type": "text",
+      "text": "Seymouria is a semi aquatic Permian amphibian that was also well adapted for terrestrial life. They had a short head and a short tail and represent a transitional period between amphibian and reptile. They lived in environments that would have fluctuated between wet and dry seasons and so they may have went through metamorphosis very early in life."
+    }
+  ]
+}

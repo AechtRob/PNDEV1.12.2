@@ -1,0 +1,36 @@
+{
+	"name": "Metoposaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/metoposaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_metoposaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_metoposaurus",
+			"title": "Metoposaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Stereospondyli$(br)>Metoposauridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. krasiejowensis",
+			"entity": "lepidodendron:prehistoric_flora_metoposaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_metoposaurus",
+			"type": "text",
+			"text": "Metoposaurus is Triassic temnospondyl averaging length about 2 m. Characterised by a flattened skull, it was a common predator in Triassic freshwaters. Some previously described species were moved to genera like Anachisma, and Metoposaurus itself includes only contains three species. It likely went underground during dry season. M. krasiejowensis had five fingers on its front leg, which is unique for temnospondyls."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_metoposaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_metoposaurus"
+		}
+	]
+}
+

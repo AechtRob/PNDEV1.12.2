@@ -1,0 +1,36 @@
+{
+	"name": "Cowralepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cowralepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cowralepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cowralepis",
+			"title": "Cowralepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Phyllolepididae"
+		},
+		{
+			"type": "entity",
+			"name": "C. mclachlani",
+			"entity": "lepidodendron:prehistoric_flora_cowralepis",
+			"rotate": false,
+			"scale": 1.246154,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cowralepis",
+			"type": "text",
+			"text": "Cowralepis is a genus of phyllolepid placoderm from the Devonian. Like other phyllolepids, Cowralepis was incredibly flat, and likely an ambush predator like modern flatfish or wobbegongs. Several fossils of Cowralepis, including juveniles, have been found."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cowralepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cowralepis"
+		}
+	]
+}

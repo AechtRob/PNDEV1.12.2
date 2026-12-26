@@ -1,0 +1,35 @@
+{
+	"name": "Mesosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/mesosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_mesosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_mesosaurus",
+			"title": "Mesosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Parareptilia$(br)>Mesosauria$(br)>Mesosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. tenuidens",
+			"entity": "lepidodendron:prehistoric_flora_mesosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_mesosaurus",
+			"type": "text",
+			"text": "Mesosaurus is a semi aquatic reptile from the Permian period. It was a small animal, with a paddle like tail and having elongated teeth, used for catching and eating fish. It is one of the first reptiles known to have returned to the water."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_mesosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_mesosaurus"
+		}
+	]
+}

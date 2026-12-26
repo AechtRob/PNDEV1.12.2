@@ -1,0 +1,20 @@
+{
+  "name": "Villagers",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:emerald",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Villagers",
+      "text": "The inhabitants of Minecraft villages."
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "Villagers",
+      "mob0": "villager",
+      "trigger0": "lepidodendron:pf_adv_book_villager"
+    }
+  ]
+}

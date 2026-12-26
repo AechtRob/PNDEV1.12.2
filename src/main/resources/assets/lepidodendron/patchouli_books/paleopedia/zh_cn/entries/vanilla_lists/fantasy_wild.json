@@ -1,0 +1,32 @@
+{
+  "name": "Wild Animals",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:feather",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Wild Animals",
+      "text": "Animals found in the wild, including those you can tame."
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "Wild Animals",
+      "mob0": "bat",
+      "trigger0": "lepidodendron:pf_adv_book_bat",
+      "mob1": "ocelot",
+      "trigger1": "lepidodendron:pf_adv_book_ocelot",
+      "mob2": "parrot",
+      "trigger2": "lepidodendron:pf_adv_book_parrot",
+      "mob3": "polar_bear",
+      "trigger3": "lepidodendron:pf_adv_book_polar_bear",
+      "mob4": "rabbit",
+      "trigger4": "lepidodendron:pf_adv_book_rabbit",
+      "mob5": "squid",
+      "trigger5": "lepidodendron:pf_adv_book_squid",
+      "mob6": "wolf",
+      "trigger6": "lepidodendron:pf_adv_book_wolf"
+    }
+  ]
+}

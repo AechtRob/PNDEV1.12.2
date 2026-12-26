@@ -1,0 +1,49 @@
+{
+  "name": "Paurodendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:paurodendron",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_paurodendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_paurodendron",
+      "title": "Paurodendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Paurodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:paurodendron"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:paurodendron": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_paurodendron",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/paurodendron"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Limnoscelis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/limnoscelis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_limnoscelis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_limnoscelis",
+			"title": "Limnoscelis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Reptiliomorpha$(br)>Diadectomorpha$(br)>Limnoscelidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. paludis",
+			"entity": "lepidodendron:prehistoric_flora_limnoscelis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_limnoscelis",
+			"type": "text",
+			"text": "Limnoscelis is a tetrapod from the upper Carboniferous that was semi aquatic. It had both amphibian and reptilian features. It may have used the water to look for food, such as fish and to hide from predators."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_limnoscelis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_limnoscelis"
+		}
+	]
+}

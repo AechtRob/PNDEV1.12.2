@@ -1,0 +1,44 @@
+{
+	"name": "Arborispongia",
+	"read_by_default": true,
+	"icon": "lepidodendron:arborispongia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_arborispongia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_arborispongia",
+			"title": "Arborispongia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Bay$(br2)>Porifera$(br)>Demospongia$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "A. delicatula",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:arborispongia",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arborispongia",
+			"type": "text",
+			"text": "Arborispongia comes from the lower Carboniferous, with fossils found the in Bear Gulch Limestone, Montana (USA). It is a branching tree-like demosponge, growing up to around 20 cm in size. It is amongst the most common sponges found within the Bear Gulch, so much so it became the foundation for reef-like ecosystems around the area."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arborispongia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/arborispongia"
+		}
+	]
+}

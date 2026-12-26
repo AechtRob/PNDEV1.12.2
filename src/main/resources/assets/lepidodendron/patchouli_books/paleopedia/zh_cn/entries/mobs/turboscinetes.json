@@ -1,0 +1,36 @@
+{
+	"name": "Turboscinetes",
+	"read_by_default": true,
+	"icon": "lepidodendron:turboscinetes_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_turboscinetes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_turboscinetes",
+			"title": "Turboscinetes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Pycnodontiformes$(br)>Pycnodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. egertoni",
+			"entity": "lepidodendron:prehistoric_flora_turboscinetes",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_turboscinetes",
+			"type": "text",
+			"text": "Turboscinetes egertoni is a species of European pycnodont that grew up to roughly 15 cm in length. Much smaller than other close relatives of it, this flattened disk-shaped fish surely would've made for a pretty sight in the seas it called its home."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_turboscinetes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_turboscinetes"
+		}
+	]
+}

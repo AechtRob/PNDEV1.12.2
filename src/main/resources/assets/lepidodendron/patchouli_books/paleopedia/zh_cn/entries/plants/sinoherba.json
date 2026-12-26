@@ -1,0 +1,49 @@
+{
+  "name": "Sinoherba",
+  "read_by_default": true,
+  "icon": "lepidodendron:sinoherba",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sinoherba",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sinoherba",
+      "title": "Sinoherba",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sinoherba",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sinoherba"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sinoherba": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sinoherba",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sinoherba"
+    }
+  ]
+}

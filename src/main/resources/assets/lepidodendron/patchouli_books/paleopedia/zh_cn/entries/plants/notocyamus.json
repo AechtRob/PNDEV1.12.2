@@ -1,0 +1,76 @@
+{
+  "name": "Notocyamus",
+  "read_by_default": true,
+  "icon": "lepidodendron:notocyamus_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_notocyamus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_notocyamus",
+      "title": "Notocyamus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Notocyamus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "A"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:notocyamus[flowers=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:notocyamus": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Notocyamus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "A"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:notocyamus[flowers=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:notocyamus": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_notocyamus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/notocyamus"
+    }
+  ]
+}

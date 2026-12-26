@@ -1,0 +1,397 @@
+{
+  "name": "Scarburgia",
+  "read_by_default": true,
+  "icon": "lepidodendron:scarburgia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_scarburgia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_scarburgia",
+      "title": "Scarburgia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Scarburgia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "   A     ",
+            "  AEB    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "    A    ",
+            " CACBAC  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AD    ",
+            "    DA   ",
+            " C ADAC  ",
+            " EEEBEEE ",
+            " C CDACC ",
+            "   AD    ",
+            "    DA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    B    ",
+            "    A    ",
+            " CCABABC ",
+            "      A  ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   ADA   ",
+            "   ADA   ",
+            "  CADAAC ",
+            "CEEEBEEEC",
+            "  CADAAC ",
+            "    DA   ",
+            "   AD    ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  C A    ",
+            " CBCBABA ",
+            "  C A A  ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  A A    ",
+            " ABABABA ",
+            "  A A A  ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "    DA   ",
+            "    DC   ",
+            "  AADA A ",
+            "AEEEBEEEA",
+            "  AADA A ",
+            "   ADA   ",
+            "   ADA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "         ",
+            "  A A    ",
+            " ABABAC  ",
+            "    A    ",
+            "         ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  AAA    ",
+            "  FFBA   ",
+            "  ACDC   ",
+            "    D    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  A      ",
+            " ABAB    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  A AA   ",
+            " AFFBFF  ",
+            "  AC A   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "  A      ",
+            " ABABA   ",
+            "  A A    ",
+            "   ABA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "  FFBA   ",
+            "   ADA   ",
+            "    D    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "    B    ",
+            "    A    ",
+            "   AB    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    D    ",
+            "   CDC   ",
+            "   ABA   ",
+            "   AD    ",
+            "    D    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:podocarp_log[facing=north]",
+          "A": "lepidodendron:scarburgia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:podocarp_log[facing=north]",
+          "C": "lepidodendron:scarburgia_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "D": "lepidodendron:podocarp_log[facing=up]",
+          "E": "lepidodendron:podocarp_log[facing=west]",
+          "F": "lepidodendron:podocarp_log[facing=east]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:scarburgia_leaves_berries": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_scarburgia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/scarburgia"
+    }
+  ]
+}

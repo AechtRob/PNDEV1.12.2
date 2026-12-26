@@ -1,0 +1,38 @@
+{
+	"name": "Ithigramma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kalligrammatid_ithigramma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalligrammatid_ithigramma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalligrammatid_ithigramma",
+			"title": "Ithigramma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "I. multinervia",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@ithigramma",
+			"scale": "2.3559",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "7.19",
+			"shiftY": "8.8"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_ithigramma",
+			"type": "text",
+			"text": "Ithigramma is a genus of kalligrammatid lacewing described from Yixian Formation, Early Cretaceous of Liaoning, China. It had simple dark spots on each wings, unlike other kalligrammatids that had complex eyespots."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@ithigramma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@ithigramma"
+		}
+	]
+}

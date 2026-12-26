@@ -1,0 +1,53 @@
+{
+  "name": "Bjuvia",
+  "read_by_default": true,
+  "icon": "lepidodendron:bjuvia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bjuvia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bjuvia",
+      "title": "Bjuvia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bjuvia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:bjuvia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:bjuvia_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:bjuvia_shoot_cone[check_decay=true,decayable=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bjuvia_log": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bjuvia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/bjuvia"
+    }
+  ]
+}

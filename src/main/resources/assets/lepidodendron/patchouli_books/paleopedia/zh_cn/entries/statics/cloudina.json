@@ -1,0 +1,78 @@
+{
+	"name": "Cloudina",
+	"read_by_default": true,
+	"icon": "lepidodendron:cloudina",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_cloudina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cloudina",
+			"title": "Cloudina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran) - [Cambrian]$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$()$(br)>Cloudinidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cloudina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cloudina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cloudina": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cloudina sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cloudina"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cloudina": 8
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cloudina",
+			"type": "text",
+			"text": "Cloudina hails from the late Ediacaran into the Lower-most Cambrian, with fossils found across the globe on almost every major continent. Whilst small, it is amongst one of the larger tubular forms in the Ediacaran, growing up to 15 cm in height. The morphology of their tubes consisted of little vases stacked on top of one another, and whilst the composition of the tubes remains unknown, it is possibly made from high-magnesium calcite. As for its mode of life,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cloudina",
+			"type": "text",
+			"text": "most suggest that it remained embedded in microbial mats, always growing new cones to avoid being engulfed, although it must be noted no specimens to date have been found in mats, leaving their mode of life a mystery."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cloudina",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/cloudina"
+		}
+	]
+}

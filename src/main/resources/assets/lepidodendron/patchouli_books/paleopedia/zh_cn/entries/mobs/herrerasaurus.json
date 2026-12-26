@@ -1,0 +1,55 @@
+{
+	"name": "Herrerasaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/herrerasaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_herrerasaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_herrerasaurus",
+			"title": "Herrerasaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Herrerasauridae"
+		},
+		{
+			"type": "entity",
+			"name": "H. ischigualastensis",
+			"entity": "lepidodendron:prehistoric_flora_herrerasaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_herrerasaurus",
+			"type": "text",
+			"text": "Herrerasaurus ischigualastensis is a species of primitive theropod dinosaur or non-dinosaur dinosaurimorph from the Upper Triassic of Argentina.  Around 3-4 m long, this carnivorous animal represented a medium sized predator in his habitat, hunting a variety of animals among them the slow and cumbersome Rhynchosaurs."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_herrerasaurus",
+			"type": "text",
+			"text": "Herrerasaurus is known from several partial skeletons from the Ischigualasto formation, its remains discovered alongside other dinosaurian fauna like the small Eoraptor lunensis and potentially one of the first ornithischians, Pisanosaurus mertii."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_herrerasaurus",
+			"type": "text",
+			"text": "Originally described in 1963 by Osvaldo Reig, Herrerasaurus remained a mystery for many years, with its uncertain classification only being clarified further in 1988, when a more complete skull revealed the animal to have been potentially an early saurischian, a hypothesis several researchers subscribed to since then."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_herrerasaurus",
+			"type": "text",
+			"text": "Due to its unclear status and recent research in archosaurian integumentary coverings, it’s not certain if the animal could’ve had primitive filamentous covering or if it was naked, as such the way we represented this animal offers a potential view of a hypothetical state of development,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_herrerasaurus",
+			"type": "text",
+			"text": "where early dinosaurimorphs could’ve had body covering, however this may be subject to change as our knowledge on these incredible animals develops further."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_herrerasaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_herrerasaurus"
+		}
+	]
+}

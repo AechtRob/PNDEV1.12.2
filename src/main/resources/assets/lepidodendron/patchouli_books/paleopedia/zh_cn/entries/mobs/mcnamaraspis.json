@@ -1,0 +1,35 @@
+{
+	"name": "Mcnamaraspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/mcnamaraspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_mcnamaraspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_mcnamaraspis",
+			"title": "Mcnamaraspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Incisoscutoidea"
+		},
+		{
+			"type": "entity",
+			"name": "M. kaprios",
+			"entity": "lepidodendron:prehistoric_flora_mcnamaraspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_mcnamaraspis",
+			"type": "text",
+			"text": "Mcnamaraspis is a small placoderm from the Gogo Formation of Australia. It was similar in size and shape to Coccosteus another placoderm fish. It had razor sharp teeth plates which shows that it was an active predator."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_mcnamaraspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_mcnamaraspis"
+		}
+	]
+}

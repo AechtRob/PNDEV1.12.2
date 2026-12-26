@@ -1,0 +1,36 @@
+{
+	"name": "Panderodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/panderodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_panderodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_panderodus",
+			"title": "Panderodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Chordata$(br)>Conodonta$(br)>Conodontophorida$(br)>Distacodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. denticulatus",
+			"entity": "lepidodendron:prehistoric_flora_panderodus",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_panderodus",
+			"type": "text",
+			"text": "Panderodus is a conodont that originated in the Ordovician and died out in the Upper Devonian. Due to the discovery of rare conodont body fossils, it was revealed that Panderodus had a thicker body compared to the more slender bodies of other conodonts. They were also macrophagous predators, meaning they attacked larger prey and studies have shown that they were venomous."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_panderodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_panderodus"
+		}
+	]
+}

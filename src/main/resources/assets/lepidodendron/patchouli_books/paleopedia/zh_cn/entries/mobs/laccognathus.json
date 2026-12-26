@@ -1,0 +1,36 @@
+{
+	"name": "Laccognathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/laccognathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_laccognathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_laccognathus",
+			"title": "Laccognathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Porolepiformes$(br)>Holoptychiidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. panderi",
+			"entity": "lepidodendron:prehistoric_flora_laccognathus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_laccognathus",
+			"type": "text",
+			"text": "Laccognathus was a lobe finned fish with short dorsoventrally flattened heads. Large areas of its skin was stretched out over solid plates of bone, and the bone was composed of dense fibres that meant that exchange of oxygen through the skin was not likely by Laccognathus. It is suggested that Laccognathus could have moved onto land for short periods of time to traverse different bodies of water."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_laccognathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_laccognathus"
+		}
+	]
+}

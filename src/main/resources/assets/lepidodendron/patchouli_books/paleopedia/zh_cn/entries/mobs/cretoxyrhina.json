@@ -1,0 +1,40 @@
+{
+	"name": "Cretoxyrhina",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cretoxyrhina_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cretoxyrhina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cretoxyrhina",
+			"title": "Cretoxyrhina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Lamniformes"
+		},
+        	{
+            "type": "entity",
+            "name": "C. mantelli",
+            "entity": "lepidodendron:prehistoric_flora_cretoxyrhina",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cretoxyrhina",
+			"type": "text",
+			"text": "Cretoxyrhina comes from the Cretaceous, with fossils found in formations across the globe, making it a cosmopolitan species. They are large lamniforme sharks, growing up to around 10 m in overall length, making it amongst the largest sharks from the Cretaceous, and after some research, was also possibly the fastest."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cretoxyrhina",
+			"type": "text",
+			"text": "The generic name derives from the word 'Cretaceous', shortened to 'Creto'; and the genus name 'Oxyrhina'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cretoxyrhina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cretoxyrhina"
+		}
+	]
+}

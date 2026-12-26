@@ -1,0 +1,35 @@
+{
+	"name": "Astraspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/astraspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_astraspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_astraspis",
+			"title": "Astraspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Pteraspidiformes"
+		},
+		{
+			"type": "entity",
+			"name": "A. desiderata",
+			"entity": "lepidodendron:prehistoric_flora_astraspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_astraspis",
+			"type": "text",
+			"text": "Astraspis is an Ordovician agnathan with unique scutes all over its head shield. It was more of a flat agnathan and it had a short tail. It got its name from the bony plates that covered its headshield."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_astraspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_astraspis"
+		}
+	]
+}

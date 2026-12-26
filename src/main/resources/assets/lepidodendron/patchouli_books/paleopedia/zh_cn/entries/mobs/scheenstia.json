@@ -1,0 +1,36 @@
+{
+	"name": "Scheenstia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/scheenstia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_scheenstia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_scheenstia",
+			"title": "Scheenstia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Ginglymodi$(br)>Lepisosteiformes$(br)>Lepidotidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. maxima",
+			"entity": "lepidodendron:prehistoric_flora_scheenstia",
+			"rotate": false,
+			"scale": 1.165468,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_scheenstia",
+			"type": "text",
+			"text": "Scheenstia is an extinct genus of large, neopterygian ray-finned fish from the Upper Jurassic to the Early Cretaceous Period. The teeth of this genus were replaced synchronously, meaning they do a full 180 rotation during development, something not seen in any other vertebrates. The closest living relatives of Scheenstia are the Gars."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_scheenstia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_scheenstia"
+		}
+	]
+}

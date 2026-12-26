@@ -1,0 +1,50 @@
+{
+  "name": "Cecropsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:cecropsis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cecropsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cecropsis",
+      "title": "Cecropsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cecropsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:cecropsis",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:cecropsis": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cecropsis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cecropsis"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Ophiacodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ophiacodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ophiacodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ophiacodon",
+			"title": "Ophiacodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Synapsida$(br)>Ophiacodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. mirus",
+			"entity": "lepidodendron:prehistoric_flora_ophiacodon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ophiacodon",
+			"type": "text",
+			"text": "Ophiacodon was a medium sized predatory synapsid that lived in the Carboniferous and Permian. They were terrestrial animals and their jaws were adapted for eating smaller prey and fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ophiacodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ophiacodon"
+		}
+	]
+}

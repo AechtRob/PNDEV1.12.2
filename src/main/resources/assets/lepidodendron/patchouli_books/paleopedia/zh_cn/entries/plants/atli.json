@@ -1,0 +1,117 @@
+{
+  "name": "Atli",
+  "read_by_default": true,
+  "icon": "lepidodendron:atli_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_atli",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_atli",
+      "title": "Atli",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Atli",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "  E",
+            "   "
+          ],
+          [
+            " E ",
+            "EAF",
+            " E "
+          ],
+          [
+            " D ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "CAK",
+            " B "
+          ],
+          [
+            " D ",
+            "CA ",
+            " B "
+          ],
+          [
+            " D ",
+            "CAL",
+            " H "
+          ],
+          [
+            " G ",
+            "CAF",
+            " E "
+          ],
+          [
+            " E ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "CAF",
+            " B "
+          ],
+          [
+            " D ",
+            "JAI",
+            " B "
+          ],
+          [
+            " G ",
+            " AM",
+            " B "
+          ],
+          [
+            "   ",
+            " A0",
+            " H "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:atli_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:atli_stem[east=true,facing=east,north=true,south=true,topshoot=false,west=true]",
+          "C": "lepidodendron:atli_stem[east=true,facing=north,north=true,south=true,topshoot=false,west=true]",
+          "D": "lepidodendron:atli_stem[east=true,facing=west,north=true,south=true,topshoot=false,west=true]",
+          "E": "lepidodendron:atli_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "F": "lepidodendron:atli_stem[east=true,facing=south,north=true,south=true,topshoot=false,west=true]",
+          "G": "lepidodendron:atli_stem_ne[facing=west]",
+          "H": "lepidodendron:atli_stem_nw[facing=east,joined=true]",
+          "I": "lepidodendron:atli_stem_ne[facing=south]",
+          "J": "lepidodendron:atli_stem_nw[facing=north,joined=true]",
+          "K": "lepidodendron:atli_stem_nw[facing=south,joined=true]",
+          "L": "lepidodendron:atli_stem_se[facing=south]",
+          "M": "lepidodendron:atli_stem_sw[facing=south,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:atli_stem": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_atli",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/atli"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+	"name": "Rhamphodopsis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rhamphodopsis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rhamphodopsis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rhamphodopsis",
+			"title": "Rhamphodopsis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Ptyctodontida$(br)>Ptyctodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "R. thrieplandi",
+			"entity": "lepidodendron:prehistoric_flora_rhamphodopsis",
+			"rotate": false,
+			"scale": 1.058824,
+			"offset": -0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rhamphodopsis",
+			"type": "text",
+			"text": "Rhamphodopsis is a genus of small ptychodont placoderm from Scotland. Unlike other placoderms, who had thick cranial armour, Rhamphodopsis, alongside its relatives Campbellodus and Materpiscis had highly reduced cranial armour. The reason for this loss of armour is unknown. "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rhamphodopsis",
+			"type": "text",
+			"text": " Two species of Rhamphodopsis have been described. R. thrieplandi, who was much smaller and had shorter spikes, and R. trispinatus, which was much more robust and larger than its contemporary."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rhamphodopsis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rhamphodopsis"
+		}
+	]
+}

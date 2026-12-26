@@ -1,0 +1,37 @@
+{
+	"name": "Ediacaria",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ediacaria_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ediacaria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ediacaria",
+			"title": "Ediacaria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran) - Cambrian$(br2)>Cnidaria$(br)>Scyphozoa"
+		},
+		{
+			"type": "entity",
+			"name": "E. flindersi",
+			"entity": "lepidodendron:prehistoric_flora_ediacaria",
+			"rotate": false,
+			"scale": 1.408696,
+			"offset": 0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ediacaria",
+			"type": "text",
+			"text": "Ediacaria is discoid fossil from the Ediaracan to Cambrian periods. It is interpreted to have been an ancient cnidarian, and they are known from specimens discovered in Ireland and Australia. It has also been suggested to be some sort of microbial colony."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ediacaria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ediacaria"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Clevosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/clevosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_clevosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_clevosaurus",
+			"title": "Clevosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)>Chordata$(br)>Reptilia$(br)>Rhynochocephalia$(br)>Clevosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. hudsoni",
+			"entity": "lepidodendron:prehistoric_flora_clevosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_clevosaurus",
+			"type": "text",
+			"text": "Clevosaurus was a genus of rhyncocephalian reptile that lived during the Upper Triassic to Lower Jurassic. It ranged across most of Pangaea, with fossils having been found on every continent except Australia and Antarctica. Clevosaurus is thought to have been an insectivore, with a bite pressure strong enough to feed on even hard-shelled insects such as beetles."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_clevosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_clevosaurus"
+		}
+	]
+}

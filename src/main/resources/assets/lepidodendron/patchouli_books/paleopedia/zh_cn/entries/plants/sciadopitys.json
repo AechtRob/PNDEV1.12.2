@@ -1,0 +1,249 @@
+{
+  "name": "Sciadopitys",
+  "read_by_default": true,
+  "icon": "lepidodendron:sciadopitys_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sciadopitys",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sciadopitys",
+      "title": "Sciadopitys",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sciadopitys",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAA   ",
+            "   AAA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AABAAA ",
+            "  AAAAA  ",
+            "   AA    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAABAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAABAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAABAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAABAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAABAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAACAAAA",
+            "AAADBDAAA",
+            "AAAACAAAA",
+            " AAAAAA  ",
+            "  AAAAA  ",
+            "   AAA   "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "    AA   "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAACAAA ",
+            " AAACAAAA",
+            "AADDBDDAA",
+            "AAAACAAAA",
+            " AAACAAA ",
+            "  AAAAA  ",
+            "   AAA   "
+          ],
+          [
+            "  A AAA  ",
+            " AAAAAAA ",
+            " AAAAAAAA",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAAA",
+            "AAAAAAAA ",
+            " AAAAAAA ",
+            "  A AAA  "
+          ],
+          [
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAACAAAA",
+            "AAAACAAAA",
+            "AADDBDDAA",
+            "AAAACAAAA",
+            "AAAACAAAA",
+            " AAAAAAA ",
+            "  AA  A  "
+          ],
+          [
+            "  AAA A  ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAAA",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            "  AAAA   "
+          ],
+          [
+            "         ",
+            "  AAAAA  ",
+            " AAAC AA ",
+            " AAACAAA ",
+            " ADDBDDA ",
+            " AAACA A ",
+            " AAACAAA ",
+            "  AAAAA  ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sciadopitys_log[facing=north]",
+          "A": "lepidodendron:sciadopitys_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:sciadopitys_log[facing=north]",
+          "C": "lepidodendron:sciadopitys_log[facing=up]",
+          "D": "lepidodendron:sciadopitys_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sciadopitys",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sciadopitys"
+    }
+  ]
+}

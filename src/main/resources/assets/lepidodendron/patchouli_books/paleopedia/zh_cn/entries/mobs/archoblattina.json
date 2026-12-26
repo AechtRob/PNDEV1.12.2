@@ -1,0 +1,46 @@
+{
+	"name": "Progonoblattina",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/archoblattina_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_archoblattina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_archoblattina",
+			"title": "Progonoblattina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Blattodea$(br)>Archimylacridae"
+		},
+		{
+			"type": "entity",
+			"name": "P. helvetica",
+			"entity": "lepidodendron:prehistoric_flora_archoblattina",
+			"rotate": false,
+			"scale": 1.2,
+			"default_rotation": 0
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_archoblattina_nymph",
+			"scale": "4.4747",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.75",
+			"shiftY": "12.78"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_archoblattina",
+			"type": "text",
+			"text": "Progonoblattina is a prehistoric roach from the Carboniferous. It had a flattened body with heavily veined wings and they probably laid their eggs into moss, soil or other crevices."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_archoblattina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_archoblattina"
+		}
+	]
+}

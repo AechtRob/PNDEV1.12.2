@@ -1,0 +1,46 @@
+{
+  "name": "Wachtleria",
+  "read_by_default": true,
+  "icon": "lepidodendron:wachtleria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_wachtleria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_wachtleria",
+      "title": "Wachtleria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Wachtleria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:wachtleria"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_wachtleria",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/wachtleria"
+    }
+  ]
+}

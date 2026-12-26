@@ -1,0 +1,36 @@
+{
+	"name": "Paracestracion",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/paracestracion_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_paracestracion",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_paracestracion",
+			"title": "Paracestracion",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Heterodontiformes$(br)>Heterodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. falcifer",
+			"entity": "lepidodendron:prehistoric_flora_paracestracion",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_paracestracion",
+			"type": "text",
+			"text": "Paracestracion is a Jurassic and Early Cretaceous horned shark found in european digsites. The type species, P. falcifer, was named by Johann Andreas Wagner in 1857. This animal was small and resembled modern horned sharks, so much so that they were once classified as an extinct species of Heterodontus."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_paracestracion"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_paracestracion"
+		}
+	]
+}

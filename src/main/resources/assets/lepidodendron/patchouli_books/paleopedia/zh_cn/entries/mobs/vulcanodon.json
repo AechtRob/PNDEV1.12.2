@@ -1,0 +1,35 @@
+{
+	"name": "Vulcanodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/vulcanodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_vulcanodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_vulcanodon",
+			"title": "Vulcanodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Saurishcia$(br)>Sauropoda$(br)>Vulcanodontidae"
+		},
+        	{
+            "type": "entity",
+            "name": "V. karibaensis",
+            "entity": "lepidodendron:prehistoric_flora_vulcanodon",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vulcanodon",
+			"type": "text",
+			"text": "Vulcanodon is a genus of sauropod that existed during the Lower Jurassic, from the Forest Sandstone Formation of southern Africa. Being one of the earliest and basal-most sauropods, it provides important information on early evolution of the group. Its name roughly translates to volcanic tooth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_vulcanodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_vulcanodon"
+		}
+	]
+}

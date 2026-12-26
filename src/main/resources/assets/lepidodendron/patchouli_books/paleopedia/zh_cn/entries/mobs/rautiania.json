@@ -1,0 +1,35 @@
+{
+	"name": "Rautiania",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rautiania_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rautiania",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rautiania",
+			"title": "Rautiania",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Reptilia$(br)>Weigeltisauridae"
+		},
+		{
+			"type": "entity",
+			"name": "R. alexandri",
+			"entity": "lepidodendron:prehistoric_flora_rautiania",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rautiania",
+			"type": "text",
+			"text": "Rautiania was a gliding reptile from the Permian period. Its fossils have been found in Russia and they were largely adapted for life in the canopies of forests."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rautiania"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rautiania"
+		}
+	]
+}

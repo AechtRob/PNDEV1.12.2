@@ -1,0 +1,43 @@
+{
+	"name": "Austroprosboloides",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeontinid_austroprosboloides_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeontinid_austroprosboloides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeontinid_austroprosboloides",
+			"title": "Austroprosboloides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. vandijki",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@austroprosboloides",
+			"scale": "8.1491",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "11.94",
+			"shiftY": "5.12"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeontinid_austroprosboloides",
+			"type": "text",
+			"text": "Coming from the Late Permian of South Africa, Austroprosboloides vandijki was a rather large and primitive species of cicada, closely related to the larger and more well-known palaeontinids of the Mesozoic period. It was discovered in deposits of the Estcourt Formation, corresponding to the Daptocephalus Assemblage Zone."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeontinid_austroprosboloides",
+			"type": "text",
+			"text": "Contrarily to the more derived Late Mesozoic palaeontinids, Austroprosboloides and its relatives had more limited flight capabilities, with smaller forewings and larger hindwings."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@austroprosboloides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@austroprosboloides"
+		}
+	]
+}

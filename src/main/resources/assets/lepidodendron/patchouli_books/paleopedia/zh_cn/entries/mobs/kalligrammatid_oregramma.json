@@ -1,0 +1,38 @@
+{
+	"name": "Oregramma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kalligrammatid_oregramma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalligrammatid_oregramma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalligrammatid_oregramma",
+			"title": "Oregramma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "O. illecebrosa",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma",
+			"scale": "2.2767",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "3.55",
+			"shiftY": "10.78"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_oregramma",
+			"type": "text",
+			"text": "Oregramma is a genus of kalligrammatid lacewing described from Yixian Formation, Early Cretaceous of Liaoning, China. O. illecebrosa is one of the best preserved kalligrammatid, showing its colour pattern on wings."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@oregramma"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Gemmactena",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gemmactena_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gemmactena",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gemmactena",
+			"title": "Gemmactena",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ctenophora$(br)>Scleroctenophora"
+		},
+		{
+			"type": "entity",
+			"name": "G. actinala",
+			"entity": "lepidodendron:prehistoric_flora_gemmactena",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gemmactena",
+			"type": "text",
+			"text": "Gemmactena is an ancient comb jelly from the Cambrian period. It lived in a manner similar to modern comb jellies. They are predators, with their diet likely consisting of microscopic organisms."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gemmactena"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gemmactena"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Goodradigbeeon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/goodradigbeeon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_goodradigbeeon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_goodradigbeeon",
+			"title": "Goodradigbeeon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Buchanosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. australianum",
+			"entity": "lepidodendron:prehistoric_flora_goodradigbeeon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_goodradigbeeon",
+			"type": "text",
+			"text": "Goodradigbeeon is a buchanosteid arthrodiran placoderm described from the Devonian strata in Australia. Like other members in family, it had a flat skull, and it was probably a benthic fish, waiting for prey to swim by."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_goodradigbeeon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_goodradigbeeon"
+		}
+	]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Phasmatocycas",
+  "read_by_default": true,
+  "icon": "lepidodendron:phasmatocycas_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_phasmatocycas",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_phasmatocycas",
+      "title": "Phasmatocycas",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Phasmatocycas",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:phasmatocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:phasmatocycas_log[attachment=false,down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:phasmatocycas_shoot_cone[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_phasmatocycas",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/phasmatocycas"
+    }
+  ]
+}

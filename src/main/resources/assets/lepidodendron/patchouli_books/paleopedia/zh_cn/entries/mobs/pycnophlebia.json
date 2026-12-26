@@ -1,0 +1,48 @@
+{
+	"name": "Pycnophlebia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pycnophlebia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pycnophlebia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pycnophlebia",
+			"title": "Pycnophlebia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Orthoptera$(br)>Hagloidea$(br)>Prophalangopsidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "P. deichmuelleri",
+			"entity": "lepidodendron:prehistoric_flora_pycnophlebia{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.514019",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "P. deichmuelleri",
+			"entity": "lepidodendron:prehistoric_flora_pycnophlebia{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.514019",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pycnophlebia",
+			"type": "text",
+			"text": "Pycnophlebia is a genus of hagloid orthopteran known from multiple formations in Jurassic, mainly in Germany. Some species from Solnhofen Limestone had wing length over 10 cm."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pycnophlebia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pycnophlebia"
+		}
+	]
+}

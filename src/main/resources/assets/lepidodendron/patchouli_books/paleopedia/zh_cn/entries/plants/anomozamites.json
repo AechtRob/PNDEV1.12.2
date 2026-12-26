@@ -1,0 +1,149 @@
+{
+  "name": "Anomozamites",
+  "read_by_default": true,
+  "icon": "lepidodendron:anomozamites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_anomozamites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_anomozamites",
+      "title": "Anomozamites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Anomozamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "     B ",
+            "B      ",
+            "       ",
+            "  B  B ",
+            "    B  ",
+            "      B"
+          ],
+          [
+            "     A ",
+            "A      ",
+            "       ",
+            "  A CA ",
+            "    A C",
+            "      A"
+          ],
+          [
+            "     A ",
+            "AA     ",
+            "     A ",
+            "  A AA ",
+            "    A A",
+            "      A"
+          ],
+          [
+            "     A ",
+            " AA  A ",
+            "     A ",
+            "  AAA  ",
+            "     AA",
+            "       "
+          ],
+          [
+            "       ",
+            "  AA A ",
+            "       ",
+            "   A A ",
+            "     A ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A0A ",
+            "       ",
+            "  DAAA ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "    A  ",
+            "    A  ",
+            "    A  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "    E  ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "    A  ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:anomozamites_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:anomozamites_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:anomozamites_shoot_worldgen[check_decay=true,decayable=true]",
+          "C": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "D": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "E": "lepidodendron:anomozamites_leaves_worldgen[check_decay=true,decayable=true,facing=west]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:anomozamites_log": 0,
+        "lepidodendron:anomozamites_leaves_worldgen": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_anomozamites",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/anomozamites"
+    }
+  ]
+}

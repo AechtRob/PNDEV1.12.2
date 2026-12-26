@@ -1,0 +1,38 @@
+{
+	"name": "Aetheogramma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lacewing_aetheogramma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lacewing_aetheogramma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lacewing_aetheogramma",
+			"title": "Aetheogramma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Myrmeleontiformia$(br)>Aetheogrammatidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. bistriatum",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@aetheogramma",
+			"scale": "3.2419",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "1.08",
+			"shiftY": "12.5"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lacewing_aetheogramma",
+			"type": "text",
+			"text": "Aetheogramma is genus of lacewing from Yixian Formation, Early Cretaceous of Liaoning, China. It is known from two species, and belongs to its own family called Aetheogrammatidae. It had a long proboscis like that of other Kalligrammatids."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@aetheogramma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@aetheogramma"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"name": "Misikella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_misikella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_misikella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_misikella",
+			"title": "Misikella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Gladigondolellidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. posthernsteini",
+			"mob": "lepidodendron:prehistoric_flora_conodont@misikella",
+			"scale": "2.6678",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.24",
+			"shiftY": "22.92"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_misikella",
+			"type": "text",
+			"text": "Misikella is a genus of conodont that lived during the Triassic, and it is possibly one of the latest living conodonts, surviving into the Jurassic."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@misikella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@misikella"
+		}
+	]
+}

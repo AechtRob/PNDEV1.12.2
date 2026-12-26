@@ -1,0 +1,35 @@
+{
+	"name": "Murex",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/murex_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_murex",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_murex",
+			"title": "Murex",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous - Present$(br2)>Mollusca$(br)>Gastropoda$(br)>Neogastropoda$(br)>Muricidae"
+		},
+		{
+			"type": "entity",
+			"name": "Murex sp.",
+			"entity": "lepidodendron:prehistoric_flora_murex",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_murex",
+			"type": "text",
+			"text": "Murex is a very unique looking extant genus of sea snails. They can be traced back to the Cretaceous period. Murex belongs to a predatory family of snails called Muricidae or rock snails. Rock snails are particularly known for their showy shells and Murex is no exception. Murex can have long shells with numerous spines and colourful inner surfaces."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_murex"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_murex"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Harpagodes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/harpagodes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_harpagodes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_harpagodes",
+			"title": "Harpagodes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Late Cretaceous$(br2)>Mollusca$(br)>Gastropoda$(br)>Caenogastropoda$(br)>Harpagodidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. pelagi",
+			"entity": "lepidodendron:prehistoric_flora_harpagodes",
+			"rotate": false,
+			"scale": 1.148936,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_harpagodes",
+			"type": "text",
+			"text": "Harpagodes is an unusual and spiky sea snail that has been found in Jurassic to Cretaceous rocks across Europe, the Middle East, Africa, Mesoamerica, and South America. It is immediately recognizable from its long whorl-like digitations. These finger-like digitations are an iconic feature of Aporrhaidae which gives them the name \"pelican's foot snails.\" However, Harpagodes has much longer spines."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_harpagodes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_harpagodes"
+		}
+	]
+}

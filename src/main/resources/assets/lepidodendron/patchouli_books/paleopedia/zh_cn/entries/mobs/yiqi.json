@@ -1,0 +1,41 @@
+{
+	"name": "Yi",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/yiqi_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yiqi",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yiqi",
+			"title": "Yi",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Scansoriopterygidae"
+		},
+		{
+            "type": "entity",
+            "name": "Y. qi",
+            "entity": "lepidodendron:prehistoric_flora_yiqi",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yiqi",
+			"type": "text",
+			"text": "Yi is a scansoriopterygid dinosaur from the Upper Jurassic Tiaojishan Formation of China. Yi is thought to be a small tree dwelling animal, suggested from the presence of an elongated third finger which, like other closely related dinosaurs, indicates that this animal was likely to have a gliding membrane. And what makes it very unique among dinosaurs is the presence of a long, bony strut attached to the animal's wrist. "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yiqi",
+			"type": "text",
+			"text": "No other dinosaurs have this kind of modified wrist bone, and it is possible this resulted in a wing appearance similar to those of bats. Only one species and specimen of Yi has ever been described, Yi qi, which was discovered by a farmer, Wang Jianrong, who then sold the fossil to a museum where a group lead by Xu Xing posted the initial study of this animal and named it. Yi is also unique for having shortest possible generic name of any dinosaur."
+		},
+
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yiqi"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yiqi"
+		}
+	]
+}

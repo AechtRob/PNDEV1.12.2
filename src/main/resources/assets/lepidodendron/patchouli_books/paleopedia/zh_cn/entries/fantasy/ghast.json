@@ -1,0 +1,29 @@
+{
+  "name": "Ghast",
+  "read_by_default": true,
+  "icon": "minecraft:ghast_tear",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_ghast",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ghast",
+      "title": "Ghast",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Ghast",
+      "entity": "minecraft:ghast",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.54,
+      "offset": -1.66
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ghast",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

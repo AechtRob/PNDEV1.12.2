@@ -1,0 +1,95 @@
+{
+	"name": "Conomedusites",
+	"read_by_default": true,
+	"icon": "lepidodendron:conomedusites",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_conomedusites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_conomedusites",
+			"title": "Conomedusites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis (Cnidaria ?)"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lobatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conomedusites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conomedusites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lobatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conomedusites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conomedusites": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lobatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conomedusites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conomedusites": 2
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conomedusites",
+			"type": "text",
+			"text": "Conomedusites lobatus was an Ediacaran organism with 4-lateral symmetry thought to be a stem cnidarian, the group which now contain jellyfish. Its main body took a somewhat squat cone shaped. Its fossils are found in colonies, and was thought to be attached to surfaces with the main body possessing some buoyancy to keep it upright. It was likely a filter feeder."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conomedusites",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/conomedusites"
+		}
+	]
+}

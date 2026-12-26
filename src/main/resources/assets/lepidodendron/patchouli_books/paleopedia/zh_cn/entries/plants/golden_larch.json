@@ -1,0 +1,650 @@
+{
+  "name": "Golden Larch",
+  "read_by_default": true,
+  "icon": "lepidodendron:golden_larch_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_golden_larch",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_golden_larch",
+      "title": "Golden Larch",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Golden Larch",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            "   AAA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABA   ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AAAA   ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AACAA  ",
+            "  ADBDA  ",
+            "  AACAA  ",
+            "   A A   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "   AAAA  ",
+            "   AA    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "   ABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            "  AABA   ",
+            "  AAAAA  ",
+            "   AA    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AACAA  ",
+            "  ADBDAA ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   A A   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "    AA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAA   ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AACAA  ",
+            " AADBDAA ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAA  ",
+            "   AAA   ",
+            "   A     ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "    AA   ",
+            "  AACAA  ",
+            " AAACAAA ",
+            "AADDBDDA ",
+            " AAACAA  ",
+            "  AACAA  ",
+            "    AA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAAA ",
+            "   AAA   ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AA    ",
+            "  AACAA  ",
+            " AAACAAA ",
+            "AADDBDDAA",
+            " AAACAA  ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "   A A   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAAA ",
+            "   AAA   ",
+            "   A A   ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C    ",
+            "   ACA   ",
+            "  DDBDD  ",
+            "    CA   ",
+            "    C    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:golden_larch_log[facing=north]",
+          "A": "lepidodendron:golden_larch_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:golden_larch_log[facing=north]",
+          "C": "lepidodendron:golden_larch_log[facing=up]",
+          "D": "lepidodendron:golden_larch_log[facing=west]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Golden Larch Autumnal",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            "   AAA   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABA   ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AAAA   ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AACAA  ",
+            "  ADBDA  ",
+            "  AACAA  ",
+            "   A A   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "   AAAA  ",
+            "   AA    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "   ABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            "  AABA   ",
+            "  AAAAA  ",
+            "   AA    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AACAA  ",
+            "  ADBDAA ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   A A   ",
+            "  AAAAA  ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "    AA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AAAA   ",
+            "  AABAA  ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   AAA   ",
+            "  AACAA  ",
+            " AADBDAA ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAA  ",
+            "   AAA   ",
+            "   A     ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "    AA   ",
+            "  AACAA  ",
+            " AAACAAA ",
+            "AADDBDDA ",
+            " AAACAA  ",
+            "  AACAA  ",
+            "    AA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "   AAA   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAAA ",
+            "   AAA   ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AA    ",
+            "  AACAA  ",
+            " AAACAAA ",
+            "AADDBDDAA",
+            " AAACAA  ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "   A A   ",
+            "   AAA   ",
+            " AAAAAAA ",
+            " AAABAAA ",
+            " AAAAAAA ",
+            "   AAA   ",
+            "   A A   ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C    ",
+            "   ACA   ",
+            "  DDBDD  ",
+            "    CA   ",
+            "    C    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:golden_larch_log[facing=north]",
+          "A": "lepidodendron:golden_larch_leaves_autumn[check_decay=true,decayable=true]",
+          "B": "lepidodendron:golden_larch_log[facing=north]",
+          "C": "lepidodendron:golden_larch_log[facing=up]",
+          "D": "lepidodendron:golden_larch_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_golden_larch",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/golden_larch"
+    }
+  ]
+}

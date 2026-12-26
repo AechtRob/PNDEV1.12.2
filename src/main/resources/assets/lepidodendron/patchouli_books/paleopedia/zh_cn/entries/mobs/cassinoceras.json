@@ -1,0 +1,36 @@
+{
+	"name": "Cassinoceras",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cassinoceras_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cassinoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cassinoceras",
+			"title": "Cassinoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Bisonocerida$(br)>Piloceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. explanator",
+			"entity": "lepidodendron:prehistoric_flora_cassinoceras",
+			"rotate": false,
+			"scale": 1.109589,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cassinoceras",
+			"type": "text",
+			"text": "Cassinoceras is a nautiloid from the Ordovician period whose fossils have been found in North America. They had a short, laterally compressed shell, which was loosely triangular in shape. These nautiloids could grow up to 30 cm in length and would have been free swimmers, preying on smaller invertebrates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cassinoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cassinoceras"
+		}
+	]
+}

@@ -1,0 +1,250 @@
+{
+  "name": "Saurauia",
+  "read_by_default": true,
+  "icon": "lepidodendron:saurauia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_saurauia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_saurauia",
+      "title": "Saurauia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Saurauia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "    A      ",
+            "   AAA     ",
+            "    A      ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "   AAA     ",
+            "  AAAAAA   ",
+            "  AAAAAAA  ",
+            "  AAAAAA   ",
+            "   AAA     ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "    A      ",
+            "   AAAAAA  ",
+            "  AAAAAAAA ",
+            "  AABAAAAA ",
+            "  AAAAAAAA ",
+            "   AAAAAA  ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "   AAA     ",
+            "  AAAAA    ",
+            "  AAAAAAA  ",
+            "  AAAAAAAA ",
+            "   ABAAAAA ",
+            "    AAAAAA ",
+            "    A AAA  ",
+            "   AAA     ",
+            "    A      ",
+            "           "
+          ],
+          [
+            "           ",
+            "   AAA     ",
+            "  AAAAA    ",
+            "  AAAAA A  ",
+            "  AAAAAAAA ",
+            "   ABAAEA  ",
+            "   AAA A   ",
+            "  AAAAA    ",
+            "  AAAAA    ",
+            "  AAAAA    ",
+            "   AAA     "
+          ],
+          [
+            "           ",
+            "    A      ",
+            "   AAA AAA ",
+            "   ADAAAAAA",
+            "    D AAAAA",
+            "    BEEAAAA",
+            "   AAA AAA ",
+            "  AAAAA    ",
+            "  AAAAA    ",
+            "  AAAAA    ",
+            "   AAA     "
+          ],
+          [
+            "   AAA     ",
+            "  AAAAA    ",
+            "  AAAAAAAA ",
+            " AAAAAAAAAA",
+            "  AAAAAAAAA",
+            "    B AAAAA",
+            "       AAA ",
+            "    A      ",
+            "   ADA     ",
+            "    A      ",
+            "           "
+          ],
+          [
+            "   AAA     ",
+            " AAAAAA    ",
+            "AAAAAAA    ",
+            "AAAAAAA A  ",
+            "AAAAAA EEA ",
+            " AAAB   A  ",
+            "    D      ",
+            "    D      ",
+            "   CBC     ",
+            "    C      ",
+            "           "
+          ],
+          [
+            "           ",
+            " AAAA      ",
+            "AAAADA     ",
+            "AAAAA      ",
+            "AAAAA      ",
+            " CAABEE    ",
+            "    D      ",
+            "    D      ",
+            "    C      ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "    C      ",
+            "  ACBC     ",
+            " AAAD      ",
+            " CA D      ",
+            "CBC B      ",
+            " C         ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "    B      ",
+            "           ",
+            "           ",
+            " CFFB      ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "    D      ",
+            "    D      ",
+            "    B      ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "    B      ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "    0      ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:saurauia_log[facing=north]",
+          "A": "lepidodendron:saurauia_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:saurauia_log[facing=north]",
+          "C": "lepidodendron:saurauia_leaves[check_decay=true,decayable=true]",
+          "D": "lepidodendron:saurauia_log[facing=up]",
+          "E": "lepidodendron:saurauia_log[facing=west]",
+          "F": "lepidodendron:saurauia_log[facing=east]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_saurauia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/saurauia"
+    }
+  ]
+}

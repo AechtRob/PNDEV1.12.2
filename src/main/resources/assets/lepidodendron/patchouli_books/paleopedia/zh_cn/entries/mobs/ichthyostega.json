@@ -1,0 +1,35 @@
+{
+	"name": "Ichthyostega",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ichthyostega_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ichthyostega",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ichthyostega",
+			"title": "Ichthyostega",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Stegocephalia$(br)>Ichthyostegidae"
+		},
+		{
+			"type": "entity",
+			"name": "I. stensioei",
+			"entity": "lepidodendron:prehistoric_flora_ichthyostega",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ichthyostega",
+			"type": "text",
+			"text": "Ichthyostega was one of the first tetrapods in the fossil record. It possessed lungs and limbs to help it navigate through the shallow waters. Ichthyostega had a fish like spinal structure though its appearance resembled a salamander. On land, it likely dragged itself around similar to the movements of a mudskipper on land."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ichthyostega"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ichthyostega"
+		}
+	]
+}

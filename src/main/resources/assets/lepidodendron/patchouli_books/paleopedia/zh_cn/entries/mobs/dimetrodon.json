@@ -1,0 +1,36 @@
+{
+	"name": "Dimetrodon giganhomogenes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dimetrodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dimetrodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dimetrodon",
+			"title": "Dimetrodon giganhomogenes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. giganhomogenes",
+			"entity": "lepidodendron:prehistoric_flora_dimetrodon",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dimetrodon",
+			"type": "text",
+			"text": "Dimetrodon is a famous sphenacodont from the Permian period. It had a distinctive large sail and one of the most well known apex predators in its environment, feeding on fish and tetrapods. They also would have competed with the smaller Ctenospondylus for food. Its sail was formed from elongated neural spines from its vertebrae."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dimetrodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dimetrodon"
+		}
+	]
+}

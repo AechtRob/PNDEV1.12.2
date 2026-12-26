@@ -1,0 +1,35 @@
+{
+	"name": "Poraspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:poraspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_poraspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_poraspis",
+			"title": "Poraspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Cyathaspidiformes$(br)>Cyathaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. sericea",
+			"entity": "lepidodendron:prehistoric_flora_poraspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_poraspis",
+			"type": "text",
+			"text": "Poraspis is a heterostracan jawless fish that lived during the Silurian to Devonian periods. Poraspis was more torpedo shaped and had spines lining its top and bottom sides."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_poraspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_poraspis"
+		}
+	]
+}

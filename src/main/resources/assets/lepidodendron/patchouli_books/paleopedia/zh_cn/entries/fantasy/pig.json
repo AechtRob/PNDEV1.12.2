@@ -1,0 +1,28 @@
+{
+  "name": "Pig",
+  "read_by_default": true,
+  "icon": "minecraft:porkchop",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_pig",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pig",
+      "title": "Pig",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Pig",
+      "entity": "minecraft:pig",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.81
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pig",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Xenocladia",
+  "read_by_default": true,
+  "icon": "lepidodendron:xenocladia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_xenocladia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_xenocladia",
+      "title": "Xenocladia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Xenocladia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  ",
+            "  "
+          ],
+          [
+            "AC",
+            "  "
+          ],
+          [
+            "AB",
+            "  "
+          ],
+          [
+            "AB",
+            "  "
+          ],
+          [
+            "AE",
+            "G "
+          ],
+          [
+            "A ",
+            "D "
+          ],
+          [
+            "A0",
+            "F "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:xenocladia_stem_se[facing=south]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:xenocladia_stem[facing=south,topshoot=false]",
+          "C": "lepidodendron:xenocladia_shoot_worldgen[check_decay=true,decayable=true,facing=up]",
+          "D": "lepidodendron:xenocladia_stem[facing=east,topshoot=false]",
+          "E": "lepidodendron:xenocladia_stem_ne[facing=south]",
+          "F": "lepidodendron:xenocladia_stem_nw[facing=east,joined=true]",
+          "G": "lepidodendron:xenocladia_stem_sw[facing=east,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:xenocladia_stem": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_xenocladia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/xenocladia"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Zenaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/zenaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_zenaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_zenaspis",
+			"title": "Zenaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Osteostraci$(br)>Cornuata$(br)>Zenaspidida$(br)>Zenaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "Z. podolica",
+			"entity": "lepidodendron:prehistoric_flora_zenaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_zenaspis",
+			"type": "text",
+			"text": "Zenaspis is a Devonian agnathan fish, similar to Cephalaspis, from shallow waters. It is known from fossilised head-shields and was quite small, no more than half a metre in most estimates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_zenaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_zenaspis"
+		}
+	]
+}

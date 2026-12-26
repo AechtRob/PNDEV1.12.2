@@ -1,0 +1,36 @@
+{
+	"name": "Phantaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:phantaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phantaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phantaspis",
+			"title": "Phantaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobita$(br)>Ptychopariida"
+		},
+		{
+			"type": "entity",
+			"name": "P. auritus",
+			"entity": "lepidodendron:prehistoric_flora_phantaspis",
+			"rotate": false,
+			"scale": 1.102564,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phantaspis",
+			"type": "text",
+			"text": "Phantaspis is a Cambrian trilobite which had a specialised cephalon that resembled a plow. Its cephalon likely helped it to disrupt the sediment in order to bring out prey for it to feed on."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phantaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phantaspis"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Tetragraptus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tetragraptus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tetragraptus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tetragraptus",
+			"title": "Tetragraptus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Hemichordata$(br)>Pterobranchia$(br)>Graptoloidea$(br)>Dichograptidae"
+		},
+		{
+			"type": "entity",
+			"name": "Tetragraptus sp.",
+			"entity": "lepidodendron:prehistoric_flora_tetragraptus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tetragraptus",
+			"type": "text",
+			"text": "Tetragraptus was a genus of graptolites from the Ordovician period. It was a colonial animal and likely floated around the oceans in life."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tetragraptus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tetragraptus"
+		}
+	]
+}

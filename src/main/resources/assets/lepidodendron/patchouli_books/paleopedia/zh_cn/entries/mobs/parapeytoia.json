@@ -1,0 +1,35 @@
+{
+	"name": "Parapeytoia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/parapeytoia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_parapeytoia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_parapeytoia",
+			"title": "Parapeytoia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Megacheira$(br)>Jianfengiidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. yunnanensis",
+			"entity": "lepidodendron:prehistoric_flora_parapeytoia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_parapeytoia",
+			"type": "text",
+			"text": "Parapeytoia is a megacheiran arthropod from the Cambrian period. It is known from preserved frontal appendages and its body comprised of many smaller appendages and it possessed 8 body segments. It was likely to have been a benthic feeder."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_parapeytoia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_parapeytoia"
+		}
+	]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Isopogon, Pink",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/isopogon_pink_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_isopogon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_isopogon",
+      "title": "Pink Isopogon",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pink Isopogon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "A"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:isopogon_pink[flowers=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:isopogon_pink": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pink Isopogon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "A"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:isopogon_pink[flowers=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:isopogon_pink": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_isopogon",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/isopogon_pink"
+    }
+  ]
+}

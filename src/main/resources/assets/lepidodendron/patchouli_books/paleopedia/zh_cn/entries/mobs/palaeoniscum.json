@@ -1,0 +1,51 @@
+{
+	"name": "Palaeoniscum",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeoniscum_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeoniscum",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeoniscum",
+			"title": "Palaeoniscum",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes$(br)>Palaeoniscidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. freieslebeni",
+			"entity": "lepidodendron:prehistoric_flora_palaeoniscum",
+			"rotate": false,
+			"scale": 1.862069,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeoniscum",
+			"type": "text",
+			"text": "Palaeoniscum is a genus of Palaeonisciform fish from the Permian of at least Europe and North America, with potential specimens from elsewhere. Only around 30 cm long, this fish was covered in heavy Ganoid scales, much like other primitive Ray finned fishes of its time, but unlike them, Palaeoniscum had a strong tail and long fins, which implied it being a fast and agile hunter, in spite of the heavy scaling which usually worked against this type of adaptation."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeoniscum",
+			"type": "text",
+			"text": "The animal also possessed an early substitute for a swim bladder in the presence of internal air sacs connected to the digestive tract, which gave the animal better buoyancy in the water. The head was short and sported some very large eyes, while the mouth was armed with small conical teeth, able to be replaced when consumed, like modern day sharks. First described in 1818 by French Zoologist Henri Marie Ducrotay de Blainville, the animal is an overabundant"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeoniscum",
+			"type": "text",
+			"text": "find in many sites where it can be found. Although the genus has many species named under it, the validity of many of these is doubtful at best, as most animals classified under its order are only really considered so thanks to their body shape, which was particularly popular among fishes since the Devonian but also after the extinction of this group, making their placement less than solid. Many animals once thought to have been part of this genus"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeoniscum",
+			"type": "text",
+			"text": "have been reclassified today and, while many others remain, the animal is considered a wastebasket taxon and its order paraphyletic. Interestingly enough, although the correct name for the animal is Palaeoniscum, several authors since its description started referring to it using the incorrectly spelled Palaeoniscus instead, error that has been transcribed from paper to paper over the years by several people, seemingly going unnoticed for quite a long time."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeoniscum"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeoniscum"
+		}
+	]
+}

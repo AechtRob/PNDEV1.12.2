@@ -1,0 +1,36 @@
+{
+	"name": "Cobelodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cobelodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cobelodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cobelodus",
+			"title": "Cobelodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Symmoriiformes$(br)>Symmoriidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. aculeata",
+			"entity": "lepidodendron:prehistoric_flora_cobelodus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cobelodus",
+			"type": "text",
+			"text": "Cobelodus is a holocephalian shark from the upper Carboniferous to Lower Permian. It grew up to 2 metres long and had a bulbous head with large round eyes situated near the nose. It had a large dorsal fin positioned much further back on its body near its pelvic fins and it was thought to have lived in estuarine environments."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cobelodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cobelodus"
+		}
+	]
+}

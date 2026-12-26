@@ -1,0 +1,41 @@
+{
+	"name": "Cephalonega",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cephalonega_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cephalonega",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cephalonega",
+			"title": "Cephalonega",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)>Proarticulata$(br)>Cephalozoa"
+		},
+		{
+			"type": "entity",
+			"name": "C. stepanovi",
+			"entity": "lepidodendron:prehistoric_flora_cephalonega",
+			"rotate": false,
+			"scale": 1.396552,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cephalonega",
+			"type": "text",
+			"text": "Cephalonega stepanovi comes from the late Ediacaran, with fossils found from the White Sea, Russia. It has a strange morphology for a proarticulata, with its isomers clumped up on top of an undivided part of the body, with two tail-like features coming out of the rear-most isomers."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cephalonega",
+			"type": "text",
+			"text": "The generic name derives from the original genus name 'Ongea', named after the region its was found in 'Onega Peninsula'. The specific name derives from the surname of A.V. Stepanov, whom it was named in honour of after he discovered the site in which Cephalonega would be found."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cephalonega"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cephalonega"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Kerygmachela",
+	"read_by_default": true,
+	"icon": "lepidodendron:kerygmachela_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kerygmachela",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kerygmachela",
+			"title": "Kerygmachela",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Dinocaridida$(br)>Kerygmachelidae"
+		},
+		{
+			"type": "entity",
+			"name": "K. kierkegaardi",
+			"entity": "lepidodendron:prehistoric_flora_kerygmachela",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kerygmachela",
+			"type": "text",
+			"text": "Kerygmachela is a gilled lobopodian from northern Greenland. Its appendages were shaped like a grappler and it probably ate very small prey given that its mouth was relatively small."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kerygmachela"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kerygmachela"
+		}
+	]
+}

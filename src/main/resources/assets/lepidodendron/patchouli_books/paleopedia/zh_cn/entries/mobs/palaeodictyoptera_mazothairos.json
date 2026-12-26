@@ -1,0 +1,53 @@
+{
+	"name": "Mazothairos",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeodictyoptera_mazothairos_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeodictyoptera_mazothairos",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeodictyoptera_mazothairos",
+			"title": "Mazothairos",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeodictyoptera$(br)>Homoiopteridae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "M. enormis",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@mazothairos",
+			"scale": "0.7205",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-19.12",
+			"shiftY": "17.1"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@mazothairos",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_mazothairos",
+			"type": "text",
+			"text": "Mazothairos is a Palaeodictyopteran from the Pennsylvanian Epoch of the Carboniferous. It was discovered in the Mazon Creek fossil beds Illinois. Although it is only known from one very fragmentary fossil, it's estimated to have a 56 centimetre wingspan. This would've put alongside with Meganeura and Meganeuropsis as one of the largest flying insects ever."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_mazothairos",
+			"type": "text",
+			"text": "Due to the fragmentary nature of the holotype specimen, much of what is assumed for Mazothairos comes from general knowledge of Palaeodictyopterans. This includes much of the anatomy as based on the incomplete fossil, it is uncertain the extent that the distinctive prothoracic winglets were present in Mazothairos."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@mazothairos"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@mazothairos"
+		}
+	]
+}

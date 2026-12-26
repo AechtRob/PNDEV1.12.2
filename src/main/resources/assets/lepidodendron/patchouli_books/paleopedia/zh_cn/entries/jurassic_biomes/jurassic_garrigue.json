@@ -1,0 +1,17 @@
+{
+  "name": "Garrigue",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Garrigue$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_garrigue",
+      "registry": "lepidodendron:jurassic_garrigue"
+    }
+  ]
+}

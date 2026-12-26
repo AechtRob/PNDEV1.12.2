@@ -1,0 +1,35 @@
+{
+	"name": "Ericixerxes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ericixerxes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ericixerxes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ericixerxes",
+			"title": "Ericixerxes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Euthycarcinoidea"
+		},
+		{
+			"type": "entity",
+			"name": "E. potii",
+			"entity": "lepidodendron:prehistoric_flora_ericixerxes",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ericixerxes",
+			"type": "text",
+			"text": "Ericixerxes is a euthycarcinoid from the Devonian period. It lived a mainly marine lifestyle though sometimes it would come onto land similar to its relative, Kalbarria."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ericixerxes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ericixerxes"
+		}
+	]
+}

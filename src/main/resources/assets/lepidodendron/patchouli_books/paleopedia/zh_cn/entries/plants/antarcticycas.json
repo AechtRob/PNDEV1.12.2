@@ -1,0 +1,53 @@
+{
+  "name": "Antarcticycas",
+  "read_by_default": true,
+  "icon": "lepidodendron:antarcticycas",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_antarcticycas",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_antarcticycas",
+      "title": "Antarcticycas",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Antarcticycas",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:antarcticycas[check_decay=false,decayable=false]",
+          "A": "minecraft:air"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_antarcticycas",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/antarcticycas"
+    }
+  ]
+}

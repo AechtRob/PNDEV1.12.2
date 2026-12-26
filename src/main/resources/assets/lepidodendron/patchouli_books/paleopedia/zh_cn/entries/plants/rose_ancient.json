@@ -1,0 +1,46 @@
+{
+  "name": "Rose, Ancient",
+  "read_by_default": true,
+  "icon": "lepidodendron:rose_ancient",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_rose_ancient",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_rose_ancient",
+      "title": "Ancient Rose",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous (?)$(br2)$(l)Propagation:$() Clowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Ancient Rose",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:rose_ancient"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_rose_ancient",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rose_ancient"
+    }
+  ]
+}

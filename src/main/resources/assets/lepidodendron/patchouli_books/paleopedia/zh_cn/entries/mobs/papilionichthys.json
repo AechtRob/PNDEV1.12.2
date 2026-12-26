@@ -1,0 +1,36 @@
+{
+	"name": "Papilionichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/papilionichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_papilionichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_papilionichthys",
+			"title": "Papilionichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Iniopterygia$(br)>Iniopterygidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. stahlae",
+			"entity": "lepidodendron:prehistoric_flora_papilionichthys",
+			"rotate": false,
+			"scale": 1.109589,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_papilionichthys",
+			"type": "text",
+			"text": "Papilionichthys, the \"Butterfly fish\" of the Carboniferous! This small animal was described alongside the larger Rainerichthys and is an iniopterygid from the Carboniferous (they didn't exist in other periods). This is the smallest among the members of the group in the mod."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_papilionichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_papilionichthys"
+		}
+	]
+}

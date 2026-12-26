@@ -1,0 +1,17 @@
+{
+  "name": "Earthbanks",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_permian.png",
+  "category": "lepidodendron:permian/permian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Permian Earthbanks$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "permian_biomes/permian_wetlands_unwooded_earthbanks",
+      "registry": "lepidodendron:permian_wetlands_unwooded_earthbanks"
+    }
+  ]
+}

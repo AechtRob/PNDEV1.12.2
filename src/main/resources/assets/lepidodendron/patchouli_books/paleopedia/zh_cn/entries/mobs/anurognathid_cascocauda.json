@@ -1,0 +1,38 @@
+{
+	"name": "Cascocauda",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/anurognathid_cascocauda_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_anurognathid_cascocauda",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_anurognathid_cascocauda",
+			"title": "Cascocauda",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Pterosauria$(br)>Pterodactyliformes$(br)>Anurognathidae$(br)>Batrachognathinae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. rong",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@cascocauda",
+			"scale": "2.5064",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-0.82",
+			"shiftY": "-2.45"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_anurognathid_cascocauda",
+			"type": "text",
+			"text": "Cascocauda is a Jurassic anurognathid from the Tiaojishan Formation of China. It was a small anurognathid, with a wingspan of 43 cm long in the holotype specimen. Its name means ancient tail, with the species name, \"rong\" referring to the chinese word for \"fluffy\"."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@cascocauda"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_anurognathid@cascocauda"
+		}
+	]
+}

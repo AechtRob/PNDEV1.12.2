@@ -1,0 +1,35 @@
+{
+	"name": "Tanaocrossus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tanaocrossus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tanaocrossus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tanaocrossus",
+			"title": "Tanaocrossus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Scanilepiformes"
+		},
+        	{
+            "type": "entity",
+            "name": "T. kalliokoskii",
+            "entity": "lepidodendron:prehistoric_flora_tanaocrossus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tanaocrossus",
+			"type": "text",
+			"text": "Tanaocrossus is a fossil fish known from the Triassic Passaic Formation. It was a small fish, measuring around 20 cm in length, and it had a long dorsal fin running across the length of its body. It bore physical similarities to Beishanichthys, both having long slender bodies with a single elongated dorsal fin and short tails."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tanaocrossus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tanaocrossus"
+		}
+	]
+}

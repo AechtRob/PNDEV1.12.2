@@ -1,0 +1,63 @@
+{
+  "name": "Lepidosigillaria",
+  "read_by_default": true,
+  "icon": "lepidodendron:lepidosigillaria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lepidosigillaria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lepidosigillaria",
+      "title": "Lepidosigillaria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lepidosigillaria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:lepidosigillaria[age=0,bottom=true,stage=0]",
+          "A": "lepidodendron:lepidosigillaria[age=0,bottom=false,stage=0]",
+          "B": "lepidodendron:lepidosigillaria[age=1,bottom=false,stage=0]",
+          "C": "lepidodendron:lepidosigillaria_shoot[age=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lepidosigillaria_shoot": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidosigillaria",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lepidosigillaria"
+    }
+  ]
+}

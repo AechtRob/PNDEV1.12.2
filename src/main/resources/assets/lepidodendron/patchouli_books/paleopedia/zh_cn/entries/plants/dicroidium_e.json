@@ -1,0 +1,56 @@
+{
+  "name": "Dicroidium elongatum",
+  "read_by_default": true,
+  "icon": "lepidodendron:dicroidium_e",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dicroidium_e",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dicroidium_e",
+      "title": "Dicroidium elongatum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dicroidium elongatum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:dicroidium_e[check_decay=false,decayable=false,var=0]",
+          "A": "lepidodendron:dicroidium_e_centre[check_decay=false,decayable=false,var=0]",
+          "B": "lepidodendron:dicroidium_e_top[check_decay=false,decayable=false,var=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:dicroidium_e": 0,
+        "lepidodendron:dicroidium_e_centre": 0,
+        "lepidodendron:dicroidium_e_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dicroidium_e",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dicroidium_e"
+    }
+  ]
+}

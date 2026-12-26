@@ -1,0 +1,35 @@
+{
+	"name": "Proterogyrinus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/proterogyrinus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_proterogyrinus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_proterogyrinus",
+			"title": "Proterogyrinus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetropodomorpha$(br)>Embolomeri$(br)>Proterogyrinidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. scheelei",
+			"entity": "lepidodendron:prehistoric_flora_proterogyrinus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_proterogyrinus",
+			"type": "text",
+			"text": "Proterogyrinus is an embolomere amphibian from the middle Carboniferous period. It was capable of coming onto land and hunt, however it was more adapted for the water and would have spent more time in water than out."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_proterogyrinus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_proterogyrinus"
+		}
+	]
+}

@@ -1,0 +1,73 @@
+{
+	"name": "Pseudocrinites",
+	"read_by_default": true,
+	"icon": "lepidodendron:cystoid_pseudocrinites",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
+			"title": "Pseudocrinites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "P. magnificus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_pseudocrinites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_pseudocrinites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "P. magnificus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cystoid_pseudocrinites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cystoid_pseudocrinites": 1
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
+			"type": "text",
+			"text": "Pseudocrinites is a cystoid from the Silurian which may have lived attached to the sides of reefs and rocks bent upwards. It had a large bulb with many small tentacles lining the sides of the bulb."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/cystoid_pseudocrinites"
+		}
+	]
+}

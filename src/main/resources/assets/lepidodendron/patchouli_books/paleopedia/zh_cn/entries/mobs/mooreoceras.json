@@ -1,0 +1,35 @@
+{
+	"name": "Mooreoceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_mooreoceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_mooreoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_mooreoceras",
+			"title": "Mooreoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Pseudorthocerida$(br)>Pseudorthoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. sibumasuense",
+			"entity": "lepidodendron:prehistoric_flora_mooreoceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_mooreoceras",
+			"type": "text",
+			"text": "Mooreoceras is a fast moving, carnivorous orthocone that lived from the Carboniferous to Permian periods. It hunted by grabbing prey with its tentacles. It lived in an environment that was a more cool temperate zone rather than a tropical sea. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_mooreoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_mooreoceras"
+		}
+	]
+}

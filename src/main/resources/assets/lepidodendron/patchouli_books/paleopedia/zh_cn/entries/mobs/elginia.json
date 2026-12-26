@@ -1,0 +1,35 @@
+{
+	"name": "Elginia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/elginia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_elginia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_elginia",
+			"title": "Elginia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Parareptilia$(br)>Procolophonomorpha$(br)>Pareiasauria$(br)>Elginiidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. mirabilis",
+			"entity": "lepidodendron:prehistoric_flora_elginia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_elginia",
+			"type": "text",
+			"text": "Elginia is a small pareiasaurid from the upper Permian period. It had many horns on its head and two longer horns at the top of its head. Elginia could grow up to a metre in length and it used its horns likely as a sort of defence against predators."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_elginia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_elginia"
+		}
+	]
+}

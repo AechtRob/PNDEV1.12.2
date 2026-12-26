@@ -1,0 +1,40 @@
+{
+	"name": "Utatsusaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/utatsusaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_utatsusaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_utatsusaurus",
+			"title": "Utatsusaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Sauropsida$(br)>Ichthyopterygia$(br)>Utatsusauridae"
+		},
+		{
+			"type": "entity",
+			"name": "U. hataii",
+			"entity": "lepidodendron:prehistoric_flora_utatsusaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_utatsusaurus",
+			"type": "text",
+			"text": "Utatsusaurus is a genus of ichthyopterygian described from the Lower Triassic strata in Miyagi Prefecture in Japan. Additional materials are also described from British Colombia in Canada. It is one of the earliest ichthyopterygian ever known. It had relatively thin snout and small teeth. Having many cylindrical presacral vertebrae suggest it may swam like eel. It is coexisted to other fauna like ammonites,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_utatsusaurus",
+			"type": "text",
+			"text": "thylacocephalans and the earliest belemnites, with that importance that fossil site (Osawa Formation) is considered as natural monument in Japan."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_utatsusaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_utatsusaurus"
+		}
+	]
+}

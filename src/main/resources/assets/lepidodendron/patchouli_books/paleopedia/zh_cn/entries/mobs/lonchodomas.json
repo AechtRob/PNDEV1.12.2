@@ -1,0 +1,35 @@
+{
+	"name": "Lonchodomas",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lonchodomas_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lonchodomas",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lonchodomas",
+			"title": "Lonchodomas",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Raphiophoridae"
+		},
+		{
+			"type": "entity",
+			"name": "L. rostrata",
+			"entity": "lepidodendron:prehistoric_flora_lonchodomas",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lonchodomas",
+			"type": "text",
+			"text": "Lonchodomas are Ordovician trilobites from various parts of the world. They are similar to Ampyx but larger and with a diamond shaped glabella. Like all raphiophorid trilobites, Lonchodomas is blind, completely lacking eyes. Along with Ampyx, there seems to appear Lonchodomas with straight genal spines and more curved and wide genal spines. It seems to depend on individual."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lonchodomas"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lonchodomas"
+		}
+	]
+}

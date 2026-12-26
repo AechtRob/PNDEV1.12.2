@@ -1,0 +1,49 @@
+{
+  "name": "Stauropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:stauropteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_stauropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_stauropteris",
+      "title": "Stauropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Stauropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:stauropteris"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:stauropteris": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_stauropteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/stauropteris"
+    }
+  ]
+}

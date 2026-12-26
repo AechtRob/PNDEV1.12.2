@@ -1,0 +1,41 @@
+{
+	"name": "Celtedens",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/celtedens_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_celtedens",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_celtedens",
+			"title": "Celtedens",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Amphibia$(br)>Allocaudata$(br)>Albanerpetontidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. megacephalus",
+			"entity": "lepidodendron:prehistoric_flora_celtedens",
+			"rotate": false,
+			"scale": 1.125,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_celtedens",
+			"type": "text",
+			"text": "Celtedens is an amphibian that belongs to the extinct family of Albanerpetontidae. Although they look like salamanders, abanerpetonids have differing characteristics such as scales and ballistic tongues. They may have also breathed through their skin. Their biology suggests that they would sit still and wait for prey, striking when the opportunity arises. Albanerpetontids actually existed right up until the Pleistocene before they went extinct."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_celtedens",
+			"type": "text",
+			"text": "Celtedens itself is mainly known from the Early Cretaceous of Europe, but unnamed remains are also known from the Upper Jurassic."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_celtedens"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_celtedens"
+		}
+	]
+}

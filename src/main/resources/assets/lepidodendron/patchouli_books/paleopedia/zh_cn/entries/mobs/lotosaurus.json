@@ -1,0 +1,35 @@
+{
+	"name": "Lotosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lotosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lotosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lotosaurus",
+			"title": "Lotosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauria$(br)>Pseudosuchia$(br)>Paracrocodylomorpha$(br)>Poposauroidea$(br)>Lotosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "L. adentus",
+			"entity": "lepidodendron:prehistoric_flora_lotosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lotosaurus",
+			"type": "text",
+			"text": "Lotosaurus adentus was a species of poposauroid archosaur that lived during the Middle Triassic in what is now China's Hunan Province. Like some other poposauroids, this toothless herbivore sported elongated vertebral processes along its back that formed a sort of \"sail\" or \"hump\". Lotosaurus fossils have been found together in mass bone beds where multiple individuals died at around the same time, seemingly as a result of drought."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lotosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lotosaurus"
+		}
+	]
+}

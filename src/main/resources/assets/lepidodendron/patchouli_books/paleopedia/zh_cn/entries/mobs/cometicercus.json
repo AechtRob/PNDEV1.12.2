@@ -1,0 +1,35 @@
+{
+	"name": "Cometicercus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cometicercus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cometicercus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cometicercus",
+			"title": "Cometicercus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Thelodonti$(br)>Furcacaudiformes$(br)>Furcacaudidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. talimaaae",
+			"entity": "lepidodendron:prehistoric_flora_cometicercus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cometicercus",
+			"type": "text",
+			"text": "Cometicercus is a genus of Devonian furcacaudiform thelodont, described from Mackenzie Mountains where other genera of furcacaudiform fish are known from. Known from only one specimen that preserved body lacking the head and tail tip, it was a relatively small-sized furcacaudiform. Cometicercus’ tail was much longer than those of other furcacaudids, which is where it gets its name, meaning “Comet Tail”."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cometicercus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cometicercus"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Platyhystrix",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/platyhystrix_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_platyhystrix",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_platyhystrix",
+			"title": "Platyhystrix",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Dissorophidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. rugosus",
+			"entity": "lepidodendron:prehistoric_flora_platyhystrix",
+			"rotate": false,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_platyhystrix",
+			"type": "text",
+			"text": "Platyhystrix is a sailed amphibian from the lower Permian period. It resembled Edaphosaurus and Dimetrodon but was actually not related at all and was a semi aquatic amphibian. It would have been prey to larger temnospondyls such as Eryops and these animals had short sturdy legs and reached a metre in length. The sail was possibly used for thermal regulation and it also had thick hard plates on its back."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_platyhystrix"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_platyhystrix"
+		}
+	]
+}

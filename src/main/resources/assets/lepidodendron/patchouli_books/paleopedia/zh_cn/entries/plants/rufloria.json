@@ -1,0 +1,76 @@
+{
+  "name": "Rufloria",
+  "read_by_default": true,
+  "icon": "lepidodendron:rufloria_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_rufloria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_rufloria",
+      "title": "Rufloria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Rufloria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "B"
+          ],
+          [
+            "D"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:rufloria_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:rufloria_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:rufloria_shoot_centre[check_decay=false,decayable=false]",
+          "C": "lepidodendron:rufloria_shoot_top[check_decay=false,decayable=false]",
+          "D": "lepidodendron:rufloria_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_rufloria",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rufloria"
+    }
+  ]
+}

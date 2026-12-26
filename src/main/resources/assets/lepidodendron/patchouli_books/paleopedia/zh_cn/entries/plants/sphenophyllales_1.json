@@ -1,0 +1,52 @@
+{
+  "name": "Sphenophyllales, Scrambling",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenophyllales_1",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenophyllales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenophyllales",
+      "title": "Scrambling Sphenophyllales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Propagation:$() spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Scrambling Sphenophyllales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sphenophyllales_1"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sphenophyllales_1": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenophyllales",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sphenophyllales_1"
+    }
+  ]
+}

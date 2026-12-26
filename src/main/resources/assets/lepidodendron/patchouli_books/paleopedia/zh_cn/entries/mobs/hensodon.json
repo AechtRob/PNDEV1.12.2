@@ -1,0 +1,48 @@
+{
+	"name": "Hensodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hensodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hensodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hensodon",
+			"title": "Hensodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Pycnodontiformes$(br)>Coccodontidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. spinosus",
+			"entity": "lepidodendron:prehistoric_flora_hensodon{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.372881",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. spinosus",
+			"entity": "lepidodendron:prehistoric_flora_hensodon{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.372881",
+			"shiftX": "-3.75",
+			"shiftY": "-6",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hensodon",
+			"type": "text",
+			"text": "Hensodon is a genus of pycnodont from the Late Cretaceous Sannine Formation of Lebanon. It is sexually dimorphic with the male having horns similar to a ceratopsian while the females horns are more similar to that of a rhino."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hensodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hensodon"
+		}
+	]
+}

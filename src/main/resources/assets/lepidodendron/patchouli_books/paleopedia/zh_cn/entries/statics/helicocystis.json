@@ -1,0 +1,73 @@
+{
+	"name": "Helicocystis",
+	"read_by_default": true,
+	"icon": "lepidodendron:helicocystis",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_helicocystis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_helicocystis",
+			"title": "Helicocystis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Echinodermata$(br2)$(l)Habitat:$() Marine$(br)>Helicocystitidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "H. moroccoensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:helicocystis"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:helicocystis": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "H. moroccoensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:helicocystis"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:helicocystis": 1
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_helicocystis",
+			"type": "text",
+			"text": "Helicocystis is an echinoderm from the Cambrian period. It had a stalk which spiraled around creating a somewhat conical or triangular shape. It lived a sessile lifestyle attached to the seafloor."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_helicocystis",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/helicocystis"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Cow",
+  "read_by_default": true,
+  "icon": "minecraft:milk_bucket",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_cow",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cow",
+      "title": "Cow",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Cow",
+      "entity": "minecraft:cow",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.92,
+      "offset": 0.08
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cow",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

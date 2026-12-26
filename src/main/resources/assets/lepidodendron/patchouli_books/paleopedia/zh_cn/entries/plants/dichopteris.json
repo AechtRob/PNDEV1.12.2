@@ -1,0 +1,218 @@
+{
+  "name": "Dichopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:dichopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dichopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dichopteris",
+      "title": "Dichopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dichopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            " B  B  ",
+            "     B ",
+            " B  B  ",
+            "   B   ",
+            "B      ",
+            "     B ",
+            "B      ",
+            " B     "
+          ],
+          [
+            "       ",
+            " A  A  ",
+            "    BA ",
+            " A BAB ",
+            "   A   ",
+            "A    B ",
+            "B B  A ",
+            "A      ",
+            " A     "
+          ],
+          [
+            "    BA ",
+            " ABAA  ",
+            " A BAA ",
+            " A AAA ",
+            "   A B ",
+            "A    A ",
+            "ABA  A ",
+            "A  B   ",
+            " A     "
+          ],
+          [
+            "   BAA ",
+            "  AA   ",
+            " A AA  ",
+            "  AA A ",
+            "     A ",
+            "     AB",
+            "AAAB B ",
+            "  BA   ",
+            " AA    "
+          ],
+          [
+            "   AA  ",
+            "  A    ",
+            " AAA   ",
+            "  A    ",
+            "   A A ",
+            "      A",
+            " ABA A ",
+            "  AA   ",
+            "  A    "
+          ],
+          [
+            "   A   ",
+            "   A   ",
+            "  ABA  ",
+            "       ",
+            "   A A ",
+            "  B BAA",
+            " AAA A ",
+            "  AB   ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            "   B   ",
+            "   A   ",
+            "  ABAA ",
+            "  A    ",
+            "   A   ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "  AAA  ",
+            "   B   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   0   ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "AIR",
+          "A": "lepidodendron:dichopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dichopteris_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:dichopteris_log": 2,
+        "lepidodendron:dichopteris_shoot_worldgen": 2
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dichopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dichopteris"
+    }
+  ]
+}

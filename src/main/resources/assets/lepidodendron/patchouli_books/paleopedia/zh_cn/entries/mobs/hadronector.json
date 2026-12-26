@@ -1,0 +1,35 @@
+{
+	"name": "Hadronector",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hadronector_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hadronector",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hadronector",
+			"title": "Hadronector",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Actinistia$(br)>Hadronectoridae"
+		},
+		{
+			"type": "entity",
+			"name": "H. donbairdi",
+			"entity": "lepidodendron:prehistoric_flora_hadronector",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hadronector",
+			"type": "text",
+			"text": "Hadronector is a Carboniferous coelacanth from the Bear Gulch Limestone of Montana. It had a very pudgy body shape in contrast to its more slender and longer coelacanth relatives. Its family included a host of weirdly shaped coelacanths, including Allenypterus, all with a pudgy body and smaller fins."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hadronector"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hadronector"
+		}
+	]
+}

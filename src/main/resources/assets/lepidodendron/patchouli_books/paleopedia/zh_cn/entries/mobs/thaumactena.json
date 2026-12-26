@@ -1,0 +1,36 @@
+{
+	"name": "Thaumactena",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/thaumactena_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_thaumactena",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_thaumactena",
+			"title": "Thaumactena",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ctenophora$(br)>Scleroctenophora"
+		},
+		{
+			"type": "entity",
+			"name": "T. ensis",
+			"entity": "lepidodendron:prehistoric_flora_thaumactena",
+			"rotate": false,
+			"scale": 1.146667,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_thaumactena",
+			"type": "text",
+			"text": "Thaumactena is a long phallic shaped ctenophore in the class Scleroctenophora. These animals are stem comb jellies, which are distinguished by the presence of an internal skeleton. Thaumactena had an elongated internal skeleton which was lined with spines. All Scleroctenophores are known only from the Early Cambrian of the Maotianshan Shales."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_thaumactena"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_thaumactena"
+		}
+	]
+}

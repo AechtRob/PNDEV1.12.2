@@ -1,0 +1,48 @@
+{
+	"name": "Archaboilus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/archaboilus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_archaboilus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_archaboilus",
+			"title": "Archaboilus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Orthoptera$(br)>Tettigoniidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "A. musicus",
+			"entity": "lepidodendron:prehistoric_flora_archaboilus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.421053",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "A. musicus",
+			"entity": "lepidodendron:prehistoric_flora_archaboilus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.421053",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_archaboilus",
+			"type": "text",
+			"text": "Archaboilus is a genus of hagloid orthopteran known from Jurassic Eurasia. Fossilised wing of A. musicus from Jiulongshan Formation, Middle Jurassic of Inner Mongolia, China, was examined and its sounds have been reconstructed."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_archaboilus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_archaboilus"
+		}
+	]
+}

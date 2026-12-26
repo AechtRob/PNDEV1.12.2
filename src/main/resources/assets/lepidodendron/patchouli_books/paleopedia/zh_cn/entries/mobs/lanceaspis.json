@@ -1,0 +1,35 @@
+{
+	"name": "Lanceaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lanceaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lanceaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lanceaspis",
+			"title": "Lanceaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Acastidae$(br)>Asteropyginae"
+		},
+		{
+			"type": "entity",
+			"name": "L. hammondi",
+			"entity": "lepidodendron:prehistoric_flora_lanceaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lanceaspis",
+			"type": "text",
+			"text": "Lanceaspis is a Moroccan trilobite. True to its name, it had a long protrusion at the end of its head making it look like its nose was a lance."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lanceaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lanceaspis"
+		}
+	]
+}

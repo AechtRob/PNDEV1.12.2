@@ -1,0 +1,36 @@
+{
+	"name": "Harpes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/harpes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_harpes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_harpes",
+			"title": "Harpes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Harpetida$(br)>Harpetidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. macrocephallus",
+			"entity": "lepidodendron:prehistoric_flora_harpes",
+			"rotate": false,
+			"scale": 1.117241,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_harpes",
+			"type": "text",
+			"text": "Harpes is a Devonian trilobite known from various places across the world but primarily Morocco. It notably had reduced eyes and a semicircular shaped cephalon. The Harpetid brim had numerous small pores. The fringes of the brim are steeply inclined as it reaches the end of the body. Harpes also lacks a rostral plate and has a short sub-triangular pygidium"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_harpes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_harpes"
+		}
+	]
+}

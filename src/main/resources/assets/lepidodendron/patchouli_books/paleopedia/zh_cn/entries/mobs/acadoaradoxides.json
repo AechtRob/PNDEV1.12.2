@@ -1,0 +1,36 @@
+{
+	"name": "Acadoparadoxides",
+	"read_by_default": true,
+	"icon": "lepidodendron:acadoaradoxides_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_acadoaradoxides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_acadoaradoxides",
+			"title": "Acadoparadoxides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropod$(br)>Trilobita$(br)>Redlichiida$(br)>Paradoxididae"
+		},
+		{
+			"type": "entity",
+			"name": "A. nobilis",
+			"entity": "lepidodendron:prehistoric_flora_acadoaradoxides",
+			"rotate": false,
+			"scale": 1.191176,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_acadoaradoxides",
+			"type": "text",
+			"text": "Acadoparadoxides is a redlichiid trilobite, closely related to the more well known Paradoxides. They are fast moving epifaunal carnivores living on the ocean floor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_acadoaradoxides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_acadoaradoxides"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Mesodescolea",
+  "read_by_default": true,
+  "icon": "lepidodendron:mesodescolea",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_mesodescolea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_mesodescolea",
+      "title": "Mesodescolea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Mesodescolea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:mesodescolea[check_decay=false,decayable=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:mesodescolea": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_mesodescolea",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/mesodescolea"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+	"name": "Entelognathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/entelognathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_entelognathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_entelognathus",
+			"title": "Entelognathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Placodermi$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "E. primordialis",
+			"entity": "lepidodendron:prehistoric_flora_entelognathus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_entelognathus",
+			"type": "text",
+			"text": "Entelognathus is a genus of early placoderm from the Yunnan province of China during the upper Silurian. The specimens of the animal were exceptionally well preserved, being the tridimensional head and jaw, revealing that the placoderm had a premaxillary, maxillary, and dentary bone, not unlike those of other bony fish. "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_entelognathus",
+			"type": "text",
+			"text": "The tridimensionality of the fossils also revealed a strange characteristic quirk of the animal. Its eyes were fixed forward and angled downwards, giving the fish a dopey expression. It is unclear why it was like this, but it is hypothesised that the animal ate burying animals, like brachiopods, invertebrates, or small agnathan fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_entelognathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_entelognathus"
+		}
+	]
+}

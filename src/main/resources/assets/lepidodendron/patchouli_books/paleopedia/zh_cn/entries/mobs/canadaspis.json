@@ -1,0 +1,36 @@
+{
+	"name": "Canadaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:canadaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_canadaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_canadaspis",
+			"title": "Canadaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Hymenocarina$(br)>Canadaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "C. perfecta",
+			"entity": "lepidodendron:prehistoric_flora_canadaspis",
+			"rotate": false,
+			"scale": 1.528302,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_canadaspis",
+			"type": "text",
+			"text": "Canadaspis is a hymenocarid which lived during the Cambrian period. It had a carapace covering the legs which it may have used to stir up sediment in order to get at the microbes that it would feed on."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_canadaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_canadaspis"
+		}
+	]
+}

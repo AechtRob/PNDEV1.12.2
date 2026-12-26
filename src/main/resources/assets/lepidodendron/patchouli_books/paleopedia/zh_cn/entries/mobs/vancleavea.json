@@ -1,0 +1,45 @@
+{
+	"name": "Vancleavea",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/vancleavea_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_vancleavea",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_vancleavea",
+			"title": "Vancleavea",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauromorpha$(br)>Archosauriformes$(br)>Proterochampsia$(br)>Doswelliidae"
+		},
+		{
+			"type": "entity",
+			"name": "V. campi",
+			"entity": "lepidodendron:prehistoric_flora_vancleavea",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vancleavea",
+			"type": "text",
+			"text": "Vancleavea campi is a species of archosauriform reptile from the Upper Triassic of North America. First described in 1995 on several fragmentary remains, it is now perhaps most known from more complete and articulated specimens, some of which preserving the thick osteoderm plating they had in life, as is the case with the famous specimen GR 138, a 1.2 m long almost complete animal."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vancleavea",
+			"type": "text",
+			"text": "This reptile, however, could potentially become larger, with some estimates making it as large as 3.8 m in length, based on remains from other larger specimens like MCCDM 1745. Vancleavea was also particular in the absence of several fenestrae in the skull, holes used by animals to make their heads lighter, and usually seen in other archosauriforms."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vancleavea",
+			"type": "text",
+			"text": "The osteoderms of the tail were unusual as they grew vertically forming a single tail-like fluke, trait rarely seen in reptiles and archosaurs as usually such structures are created by the lengthening of the neural spines instead of the osteoderms themselves. The nostrils pointed upwards, a feature useful for an animal living a submerged lifestyle, while the hip bone was strangely similar in shape to that of Drepanosaurs, a group of animals unrelated to it."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_vancleavea"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_vancleavea"
+		}
+	]
+}

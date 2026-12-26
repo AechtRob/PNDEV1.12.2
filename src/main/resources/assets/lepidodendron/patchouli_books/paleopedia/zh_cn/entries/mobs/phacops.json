@@ -1,0 +1,36 @@
+{
+	"name": "Phacops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phacops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phacops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phacops",
+			"title": "Phacops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Phacopidae"
+		},
+        	{
+            "type": "entity",
+            "name": "P. latifrons",
+            "entity": "lepidodendron:prehistoric_flora_phacops",
+            "rotate": false,
+            "scale": 1.218045,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phacops",
+			"type": "text",
+			"text": "Phacops is a common and widespread genus of trilobites that lived all over the world during the Ordovician, Silurian, and Devonian periods. They were round animals with large eyes and probably fed on detritus. Many Phacops fossils are found rolled up, likely a biological defence mechanism. Some specimens of Phacops are thought to have been able to camouflage in different environments, due to irregular black spots found across the body."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phacops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phacops"
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Desmiophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:desmiophyllum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_desmiophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_desmiophyllum",
+      "title": "Desmiophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Desmiophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            " AAA ",
+            "     "
+          ],
+          [
+            " AAA ",
+            "ABABA",
+            " AAC "
+          ],
+          [
+            " ACA ",
+            "ADBDC",
+            " AAA "
+          ],
+          [
+            "     ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  0  ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:czekanowskia_log[facing=north]",
+          "A": "lepidodendron:desmiophyllum_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:czekanowskia_log[facing=north]",
+          "C": "lepidodendron:desmiophyllum_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "D": "lepidodendron:czekanowskia_log[facing=east]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:desmiophyllum_leaves_berries": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_desmiophyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/desmiophyllum"
+    }
+  ]
+}

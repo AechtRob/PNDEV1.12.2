@@ -1,0 +1,17 @@
+{
+  "name": "Hilly Wastes",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_ordovician.png",
+  "category": "lepidodendron:ordovician/ordovician_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ordovician Hilly Wastes$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "ordovician_biomes/ordovician_hills",
+      "registry": "lepidodendron:ordovician_hills"
+    }
+  ]
+}

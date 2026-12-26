@@ -1,0 +1,35 @@
+{
+	"name": "Omnidens",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/omnidens_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_omnidens",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_omnidens",
+			"title": "Omnidens",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ecdysozoa$(br)>Panarthropoda"
+		},
+		{
+			"type": "entity",
+			"name": "O. amplus",
+			"entity": "lepidodendron:prehistoric_flora_omnidens",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_omnidens",
+			"type": "text",
+			"text": "Omnidens is a large arthropod like animal that would have resembled a gilled lobopodian. It is only known from mouth parts but is speculated to have grown up to 1.5 metres in length and probably resembled Pambdelurion in life."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_omnidens"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_omnidens"
+		}
+	]
+}

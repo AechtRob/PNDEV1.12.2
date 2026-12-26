@@ -1,0 +1,36 @@
+{
+	"name": "Apankura",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/apankura_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_apankura",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_apankura",
+			"title": "Apankura",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Euthycarcinoidea"
+		},
+        	{
+            "type": "entity",
+            "name": "A. machu",
+            "entity": "lepidodendron:prehistoric_flora_apankura",
+            "rotate": false,
+            "scale": 1.094595,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_apankura",
+			"type": "text",
+			"text": "Apankura is a genus of euthycarcinoid from the Cambrian, Santa Rosita Formation of Argentina. At one point Apankura was the only Cambrian euthycarcinoid, however Mosineia and Micyomerus are likely older. Apankura directly derives from the Quechua words meaning 'crab', whilst the specific name machu means 'grandfather'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_apankura"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_apankura"
+		}
+	]
+}

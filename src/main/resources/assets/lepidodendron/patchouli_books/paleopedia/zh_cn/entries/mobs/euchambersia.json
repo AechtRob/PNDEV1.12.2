@@ -1,0 +1,35 @@
+{
+	"name": "Euchambersia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/euchambersia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_euchambersia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_euchambersia",
+			"title": "Euchambersia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Therocephalia$(br)>Akidnognathidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. mirabilis",
+			"entity": "lepidodendron:prehistoric_flora_euchambersia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_euchambersia",
+			"type": "text",
+			"text": "Euchambersia is a carnivorous therapsid from the Permian period. It has been proposed that Euchambersia may have the means to produce and deliver venom with its bite. It may have used the venom to help it in injuring and immobilising prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_euchambersia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_euchambersia"
+		}
+	]
+}

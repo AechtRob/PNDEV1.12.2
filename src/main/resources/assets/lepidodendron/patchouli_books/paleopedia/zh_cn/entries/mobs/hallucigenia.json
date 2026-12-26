@@ -1,0 +1,36 @@
+{
+	"name": "Hallucigenia",
+	"read_by_default": true,
+	"icon": "lepidodendron:hallucigenia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hallucigenia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hallucigenia",
+			"title": "Hallucigenia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ecdysozoa$(br)>Panarthropoda$(br)>Hallucishaniids$(br)>Hallucigeniidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. sparsa",
+			"entity": "lepidodendron:prehistoric_flora_hallucigenia",
+			"rotate": false,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hallucigenia",
+			"type": "text",
+			"text": "Hallucigenia was a Cambrian lobopod known from articulated fossils in the Burgess Shale. They have long spines along the upper portion of their body and the underside of its body was lined with tentacles, used for walking on the sea floor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hallucigenia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hallucigenia"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Yanornis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/yanornis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yanornis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yanornis",
+			"title": "Yanornis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Reptilia$(br)>Theropoda$(br)>Avialae$(br)>Songlingornithidae"
+		},
+        	{
+            "type": "entity",
+            "name": "Y. martini",
+            "entity": "lepidodendron:prehistoric_flora_yanornis",
+            "rotate": false,
+            "scale": 1.265625,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yanornis",
+			"type": "text",
+			"text": "Yanornis is a bird discovered from Jiufotang Formation and Yixian Formation with both formations housing different species dating back to the Early Cretaceous. Its name means 'yan bird' as a reference to the Yan feudal fiefdom, one of the many Chinese dynasties. It was a little longer than 30 centimetres long, being around the size of modern pigeons. From stomach contents we know that these birds were piscivores, feeding on fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yanornis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yanornis"
+		}
+	]
+}

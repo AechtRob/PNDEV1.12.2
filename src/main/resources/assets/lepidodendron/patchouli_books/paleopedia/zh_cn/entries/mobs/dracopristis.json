@@ -1,0 +1,35 @@
+{
+	"name": "Dracopristis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dracopristis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dracopristis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dracopristis",
+			"title": "Dracopristis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Euselachii$(br)>Ctenacanthiformes"
+		},
+		{
+			"type": "entity",
+			"name": "D. hoffmanorum",
+			"entity": "lepidodendron:prehistoric_flora_dracopristis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dracopristis",
+			"type": "text",
+			"text": "Dracopristis is a ctenacanthiform shark from the Carboniferous period. Its name means Dragon Shark. It had 12 rows of short teeth and it had spines on its dorsal fins. It was around 2 metres long and it likely hunted small fish and crustaceans, being an ambush hunter."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dracopristis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dracopristis"
+		}
+	]
+}

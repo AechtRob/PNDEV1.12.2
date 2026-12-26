@@ -1,0 +1,36 @@
+{
+	"name": "Praearcturus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/praearcturus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_praearcturus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_praearcturus",
+			"title": "Praearcturus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Arachnida$(br)>Scorpiones$(br)>Praearcturidae"
+		},
+        	{
+            "type": "entity",
+            "name": "P. gigas",
+            "entity": "lepidodendron:prehistoric_flora_praearcturus",
+            "rotate": false,
+            "scale": 1.038462,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_praearcturus",
+			"type": "text",
+			"text": "Praearcturus is a fossil scorpion known from the Devonian of England. The animal is exceptionally large for a scorpion, growing up to 1 metre in length. It is usually interpreted as a mostly aquatic animal, which could come onto land, but would have extreme difficulty in moving around."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_praearcturus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_praearcturus"
+		}
+	]
+}

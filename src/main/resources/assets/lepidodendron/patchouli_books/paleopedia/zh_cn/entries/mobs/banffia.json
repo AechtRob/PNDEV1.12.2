@@ -1,0 +1,36 @@
+{
+	"name": "Banffia",
+	"read_by_default": true,
+	"icon": "lepidodendron:banffia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_banffia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_banffia",
+			"title": "Banffia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Vetulicolia$(br)>Heteromorphida$(br)>Banffiata$(br)>Banffidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. constricta",
+			"entity": "lepidodendron:prehistoric_flora_banffia",
+			"rotate": false,
+			"scale": 1.194444,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_banffia",
+			"type": "text",
+			"text": "Banffia is a possible vetulicolian from the middle Cambrian. Its body was twisted in a clockwise spiral and, like most of its other possible kin, it was probably a blind filter feeder. Banffia has the most 'unstable' classification, as experts cannot agree on where it should be placed, with suggestions ranging from Arthropoda, to Tunicata. Currently, it is tentatively assigned to the clade Vetulicolia, but within its own family."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_banffia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_banffia"
+		}
+	]
+}

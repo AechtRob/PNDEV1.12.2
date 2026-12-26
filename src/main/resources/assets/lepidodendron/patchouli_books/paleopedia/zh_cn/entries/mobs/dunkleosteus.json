@@ -1,0 +1,35 @@
+{
+	"name": "Dunkleosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dunkleosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dunkleosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dunkleosteus",
+			"title": "Dunkleosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Dunkleosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. terrelli",
+			"entity": "lepidodendron:prehistoric_flora_dunkleosteus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dunkleosteus",
+			"type": "text",
+			"text": "Dunkleosteus is a famous placoderm fish and was among the largest to have ever lived, growing to roughly 6 metres. Dunkleosteus had a four bar linkage mechanism for jaw opening which incorporates the skull and the shield. It was suggested that it preyed on armoured animals such as ammonites or other placoderms because its teeth plates were strong enough to easily crush armour."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dunkleosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dunkleosteus"
+		}
+	]
+}

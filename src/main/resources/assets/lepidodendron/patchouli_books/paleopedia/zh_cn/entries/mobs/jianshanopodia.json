@@ -1,0 +1,35 @@
+{
+	"name": "Jianshanopodia",
+	"read_by_default": true,
+	"icon": "lepidodendron:jianshanopodia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jianshanopodia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jianshanopodia",
+			"title": "Jianshanopodia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Ecdysozoa$(br)>Panarthropoda$(br)>Xenusia$(br)>Siberiida$(br)>Siberiidae"
+		},
+		{
+			"type": "entity",
+			"name": "J. decora",
+			"entity": "lepidodendron:prehistoric_flora_jianshanopodia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jianshanopodia",
+			"type": "text",
+			"text": "Jianshanopodia is a cambrian lobopodian with frontal grasping appendages and many pairs of spiny legs. It likely crawled along the sea floor in search of food, but it could have swum as well when needed."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jianshanopodia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jianshanopodia"
+		}
+	]
+}

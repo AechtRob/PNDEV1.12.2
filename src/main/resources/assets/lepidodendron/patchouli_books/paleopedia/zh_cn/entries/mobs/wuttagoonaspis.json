@@ -1,0 +1,36 @@
+{
+	"name": "Wuttagoonaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/wuttagoonaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_wuttagoonaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_wuttagoonaspis",
+			"title": "Wuttagoonaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Wuttagoonaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "W. fletcheri",
+			"entity": "lepidodendron:prehistoric_flora_wuttagoonaspis",
+			"rotate": false,
+			"scale": 1.102041,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_wuttagoonaspis",
+			"type": "text",
+			"text": "Wuttagoonaspis is arthrodiran known from Devonian Georgina Basin of central Australia. It is large placoderm with skull length about 21 cm, it had a pair of short spines on its armour. It probably had a benthic ecology, living in lacustrine environment."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_wuttagoonaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_wuttagoonaspis"
+		}
+	]
+}

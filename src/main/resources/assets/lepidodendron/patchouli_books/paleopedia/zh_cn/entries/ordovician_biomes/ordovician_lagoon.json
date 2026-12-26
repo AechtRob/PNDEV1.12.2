@@ -1,0 +1,17 @@
+{
+  "name": "Lagoons",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_ordovician.png",
+  "category": "lepidodendron:ordovician/ordovician_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ordovician Lagoons$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "ordovician_biomes/ordovician_lagoon",
+      "registry": "lepidodendron:ordovician_lagoon"
+    }
+  ]
+}

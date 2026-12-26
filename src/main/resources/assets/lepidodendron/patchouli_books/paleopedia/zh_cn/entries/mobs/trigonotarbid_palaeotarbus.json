@@ -1,0 +1,37 @@
+{
+	"name": "Palaeotarbus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/trigonotarbid_palaeotarbus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_trigonotarbid_palaeotarbus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_trigonotarbid_palaeotarbus",
+			"title": "Palaeotarbus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>Trigonotarbida"
+		},
+		{
+			"type": "entity",
+			"name": "P. jerami",
+			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_palaeotarbus",
+			"rotate": false,
+			"offset": -0.028125,
+			"scale": 1.327869,
+			"default_rotation": -6
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_palaeotarbus",
+			"type": "text",
+			"text": "Palaeotarbus was an early trigonotarbid from the Silurian period. It likely had limited visual acuity and probably ate smaller animals. Its build is similar to other trigonotarbids, with an appearance resembling a tick."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_trigonotarbid_palaeotarbus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_trigonotarbid_palaeotarbus"
+		}
+	]
+}

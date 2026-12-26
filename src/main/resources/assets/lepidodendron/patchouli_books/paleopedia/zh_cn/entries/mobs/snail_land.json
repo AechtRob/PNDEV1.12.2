@@ -1,0 +1,35 @@
+{
+	"name": "Land Snail",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/snail_land_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_snail_land",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_snail_land",
+			"title": "Land Snail",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Present$(br2)>Mollusca$(br)>Gastropoda$(br)>Heterobranchia"
+		},
+		{
+			"type": "entity",
+			"name": "Generic Land Snail",
+			"entity": "lepidodendron:prehistoric_flora_snail_land",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_snail_land",
+			"type": "text",
+			"text": "Some snails lived on land and didn't spend any time at all in the water where they originated. These are such snails, which are common all over the place and all over the world."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_snail_land"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_snail_land"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Sauroctonus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/sauroctonus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_sauroctonus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_sauroctonus",
+			"title": "Sauroctonus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Gorgonopsia$(br)>Gorgonopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. progressus",
+			"entity": "lepidodendron:prehistoric_flora_sauroctonus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_sauroctonus",
+			"type": "text",
+			"text": "Sauroctonus is a genus of gorgonopsid from the upper Permian. They had a pair of canines on both the upper and lower jaws and the lower jaw formed a kind of chin. Sauroctonus was not as specialised as other gorgonopsids like Rubidgea and Inostrancevia, and they also had very mammalian features despite not being an ancestor to mammals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_sauroctonus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_sauroctonus"
+		}
+	]
+}

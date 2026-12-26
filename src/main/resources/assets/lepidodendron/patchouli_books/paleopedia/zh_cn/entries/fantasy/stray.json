@@ -1,0 +1,27 @@
+{
+  "name": "Stray",
+  "read_by_default": true,
+  "icon": "minecraft:arrow",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_stray",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_stray",
+      "title": "Stray",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Stray",
+      "entity": "minecraft:stray",
+      "rotate": false,
+      "default_rotation": -30
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_stray",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

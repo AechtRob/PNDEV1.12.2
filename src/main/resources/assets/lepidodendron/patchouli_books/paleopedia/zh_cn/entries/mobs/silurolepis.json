@@ -1,0 +1,36 @@
+{
+	"name": "Silurolepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/silurolepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_silurolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_silurolepis",
+			"title": "Silurolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Placodermi$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "S. platydorsalis",
+			"entity": "lepidodendron:prehistoric_flora_silurolepis",
+			"rotate": false,
+			"offset": -0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_silurolepis",
+			"type": "text",
+			"text": "Silurolepis is primitive placoderm from the Silurian period. Known only from its head shield, it was originally reconstructed like antiarch placoderms. However, a recent study shows that the head shield was anteroposteriorly reversed compared to the original description."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_silurolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_silurolepis"
+		}
+	]
+}

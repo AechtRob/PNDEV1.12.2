@@ -1,0 +1,117 @@
+{
+	"name": "Chama",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bivalve_chama_icon.png",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_bivalve_chama",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bivalve_chama",
+			"title": "Chama",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous - Present$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Venerida$(br)>Chamidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. lazarus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_chama"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_chama": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_chama",
+			"type": "text",
+			"text": "Chama, most commonly known as 'Jewel Boxes', is a genus of mollusk bivalve hailing from the Cretaceous into the Present, with both extant and extinct forms being found right across the globe. Growing up to 14 cm in length, their most striking feature are their leaf-like spines growing on the outside of each shell."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_chama",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_chama"
+		}
+	]
+}

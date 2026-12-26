@@ -1,0 +1,36 @@
+{
+	"name": "Ottoia",
+	"read_by_default": true,
+	"icon": "lepidodendron:ottoia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ottoia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ottoia",
+			"title": "Ottoia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>$(o)Priapulida (?)$()$(br)>Ottoidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. prolifica",
+			"entity": "lepidodendron:prehistoric_flora_ottoia",
+			"rotate": false,
+			"scale": 1.723404,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ottoia",
+			"type": "text",
+			"text": "Ottoia was a worm like animal from the upper Cambrian which would have lived in burrows on the sea floor. It hunted prey with its proboscis and it may have also scavenged on dead organisms on the sea floor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ottoia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ottoia"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Purple Striped Jelly",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/jellyfish5_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jellyfish5",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jellyfish5",
+			"title": "Purple Striped Jelly",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Pleistocene - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Semaeostomeae$(br)>Pelagiidae$(br)>$(o)Pelagia"
+		},
+		{
+			"type": "entity",
+			"name": "P. noctiluca",
+			"entity": "lepidodendron:prehistoric_flora_jellyfish5",
+			"rotate": false,
+			"offset": 0.2625,
+			"scale": 1.472727,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jellyfish5",
+			"type": "text",
+			"text": "The Purple striped jellyfish is a purple coloured jellyfish that is found worldwide in tropical and temperate seas. They are bioluminescent and can produce light that is visible to humans during nighttime and in low light areas. Its sting can cause painful rashes for 1-2 weeks but is not fatal."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish5"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish5"
+		}
+	]
+}

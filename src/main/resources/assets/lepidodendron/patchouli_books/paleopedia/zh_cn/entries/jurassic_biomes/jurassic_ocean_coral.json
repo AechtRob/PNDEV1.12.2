@@ -1,0 +1,17 @@
+{
+  "name": "Coral Nursery",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Coral Nursery$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_ocean_coral",
+      "registry": "lepidodendron:jurassic_ocean_coral"
+    }
+  ]
+}

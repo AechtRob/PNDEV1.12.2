@@ -1,0 +1,27 @@
+{
+  "name": "Chicken",
+  "read_by_default": true,
+  "icon": "minecraft:feather",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_chicken",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_chicken",
+      "title": "Chicken",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Chicken",
+      "entity": "minecraft:chicken",
+      "rotate": false,
+      "default_rotation": -30
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_chicken",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

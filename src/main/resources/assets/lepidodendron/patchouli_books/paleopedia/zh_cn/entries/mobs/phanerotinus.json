@@ -1,0 +1,35 @@
+{
+	"name": "Phanerotinus",
+	"read_by_default": true,
+	"icon": "lepidodendron:phanerotinus_item",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phanerotinus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phanerotinus",
+			"title": "Phanerotinus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Mollusca$(br)>Gastropoda$(br)>Euomphalina$(br)>Euomphalidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. cristatus",
+			"entity": "lepidodendron:prehistoric_flora_phanerotinus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phanerotinus",
+			"type": "text",
+			"text": "Phanerotinus was a Devonian to Carboniferous aquatic gastropod. It had a long shell which was coiled at the end. In life, it probably did not move much, being a suspension feeder."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phanerotinus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phanerotinus"
+		}
+	]
+}

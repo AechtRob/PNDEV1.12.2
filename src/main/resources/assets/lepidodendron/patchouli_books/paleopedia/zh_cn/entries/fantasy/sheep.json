@@ -1,0 +1,29 @@
+{
+  "name": "Sheep",
+  "read_by_default": true,
+  "icon": "minecraft:wool",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_sheep",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sheep",
+      "title": "Sheep",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Sheep",
+      "entity": "minecraft:sheep",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.93,
+      "offset": 0.07
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sheep",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

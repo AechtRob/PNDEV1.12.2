@@ -1,0 +1,46 @@
+{
+	"name": "Aphnelepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/aphnelepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_aphnelepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_aphnelepis",
+			"title": "Aphnelepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Archaeomaenidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. australis",
+			"entity": "lepidodendron:prehistoric_flora_aphnelepis",
+			"rotate": false,
+			"scale": 1.306452,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_aphnelepis",
+			"type": "text",
+			"text": "Aphnelepis australis is a species of actinopterygian fish from the Jurassic of Australia. They are small fish, being only around 10 cm long, and have a long and thin body with a laterally flattened head, elongated jaws and a characteristic concave shape of the dorsal fin, which starts tall and quickly recedes as it moves along the body length."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_aphnelepis",
+			"type": "text",
+			"text": "The dorsal fin, aside from the characteristic shape, was obliquely opposed to the anal fin, while the pectoral fins were particularly thin; the caudal fin in the genus was slightly forked with relatively large lobes. The scales in this species were particularly large and deep, especially once compared with other members of the Archaeomaenidae, a shape of the scales that places Aphnelepis "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_aphnelepis",
+			"type": "text",
+			"text": "close to other relatives like Aetheolepis. Aphnelepis was first described by English Palaeontologist Sir Arthur Smith Woodward in 1895 based on numerous remains that were found in the Talbragar deposits of New South Wales; the fish was originally identified as an archaic Semionotid and only in a second time redescribed as an Archaeomaenid, position it still holds to this day."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_aphnelepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_aphnelepis"
+		}
+	]
+}

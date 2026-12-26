@@ -1,0 +1,46 @@
+{
+	"name": "Holocrinus",
+	"read_by_default": true,
+	"icon": "lepidodendron:crinoid_holocrinus",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_crinoid_holocrinus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_crinoid_holocrinus",
+			"title": "Holocrinus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Encrinida"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "H. beyrichi",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "1" ],
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:crinoid_holocrinus",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_holocrinus",
+			"type": "text",
+			"text": "Holocrinus is an encrinid crinoid which lived a sessile life on the sea floor. It was a suspension feeder, and at the end of its stalk there were several thin arms used for catching small prey."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_holocrinus",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_holocrinus"
+		}
+	]
+}

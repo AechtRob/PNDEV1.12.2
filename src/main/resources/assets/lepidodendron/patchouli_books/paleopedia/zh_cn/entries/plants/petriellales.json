@@ -1,0 +1,49 @@
+{
+  "name": "Petriellales",
+  "read_by_default": true,
+  "icon": "lepidodendron:petriellales",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_petriellales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_petriellales",
+      "title": "Petriellales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Petriellales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:petriellales"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:petriellales": 6
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_petriellales",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/petriellales"
+    }
+  ]
+}

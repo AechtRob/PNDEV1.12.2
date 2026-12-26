@@ -1,0 +1,36 @@
+{
+	"name": "Eglonaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:eglonaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eglonaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eglonaspis",
+			"title": "Eglonaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Heterostraci$(br)>Amphiaspidida$(br)>Eglonaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "E. rostrata",
+			"entity": "lepidodendron:prehistoric_flora_eglonaspis",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eglonaspis",
+			"type": "text",
+			"text": "Eglonaspis is a blind amphiaspid from the Devonian. Its fossils were found in Siberia near the Taymyr Peninsula, which was a hypersaline lagoon during the Devonian. It was a benthic feeder that may have spent most of its time buried in the sediment."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eglonaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eglonaspis"
+		}
+	]
+}

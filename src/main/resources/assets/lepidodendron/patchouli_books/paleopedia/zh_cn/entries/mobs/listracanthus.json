@@ -1,0 +1,35 @@
+{
+	"name": "Listracanthus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/listracanthus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_listracanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_listracanthus",
+			"title": "Listracanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Triassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>$(o)incertae sedis$()$(br)>Listracanthidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. hystrix",
+			"entity": "lepidodendron:prehistoric_flora_listracanthus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_listracanthus",
+			"type": "text",
+			"text": "Listracanthus is a chondrichthyan with uncertain affinities and it is primarily known from their many denticles that line the top of its body. It has a long, slender, snake like body and a whip like tail and it was an active hunter. It was covered in unusual, long, almost bristle-like scales which are found as fossils in their own right."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_listracanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_listracanthus"
+		}
+	]
+}

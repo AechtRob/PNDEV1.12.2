@@ -1,0 +1,29 @@
+{
+  "name": "Elder Guardian",
+  "read_by_default": true,
+  "icon": "minecraft:sponge",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_elder_guardian",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_elder_guardian",
+      "title": "Elder Guardian",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Elder Guardian",
+      "entity": "minecraft:elder_guardian",
+      "rotate": false,
+      "default_rotation": 10,
+      "scale": 0.69,
+      "offset": 0.18
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_elder_guardian",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

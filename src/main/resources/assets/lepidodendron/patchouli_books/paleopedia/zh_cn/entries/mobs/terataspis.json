@@ -1,0 +1,35 @@
+{
+	"name": "Terataspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:terataspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_terataspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_terataspis",
+			"title": "Terataspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Lichida$(br)>Lichidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. grandis",
+			"entity": "lepidodendron:prehistoric_flora_terataspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_terataspis",
+			"type": "text",
+			"text": "Terataspis was a large trilobite that lived in shallow seas. It was very spiny, with its entire body covered in spines and tubercles of varying sizes. Its thorax comprised of around 11 segments. Terataspis was probably a detritivore that preyed on small burrowing animals like worms."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_terataspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_terataspis"
+		}
+	]
+}

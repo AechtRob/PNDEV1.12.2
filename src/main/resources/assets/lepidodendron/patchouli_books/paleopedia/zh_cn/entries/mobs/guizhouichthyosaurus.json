@@ -1,0 +1,40 @@
+{
+	"name": "Guizhouichthyosaurus",
+	"read_by_default": true,
+	"icon": "lepidodendron:guizhouichthyosaurus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_guizhouichthyosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_guizhouichthyosaurus",
+			"title": "Guizhouichthyosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Ichthyosauria"
+		},
+		{
+			"type": "entity",
+			"name": "G. tangae",
+			"entity": "lepidodendron:prehistoric_flora_guizhouichthyosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_guizhouichthyosaurus",
+			"type": "text",
+			"text": "Guizhouichthyosaurus tangae comes from the Triassic, with fossils found in the Xiaowa and Zhuganpo Formations, South China. It is a large ichthyosaur, growing up to 7 m in length, with undescribed specimens reportedly attaining larger sizes. Its snout is notably long and powerful, being able to consume large marine reptiles, with one fossil specimen containing the remains of a thalattosaur in the stomach region, solidifying it as an apex predator."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_guizhouichthyosaurus",
+			"type": "text",
+			"text": "Guizhouicthyosaurus is also notable in that it shows that icthyosaurs not only managed to attain large sizes very early on, but were also incredibly efficient swimmers, even in the early stages of their evolution, despite Guizhouicthyosaurus using a less-efficient eel-like motion."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_guizhouichthyosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_guizhouichthyosaurus"
+		}
+	]
+}

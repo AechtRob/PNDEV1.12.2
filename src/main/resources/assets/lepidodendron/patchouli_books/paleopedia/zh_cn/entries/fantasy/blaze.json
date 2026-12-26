@@ -1,0 +1,29 @@
+{
+  "name": "Blaze",
+  "read_by_default": true,
+  "icon": "minecraft:blaze_rod",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_blaze",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_blaze",
+      "title": "Blaze",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Blaze",
+      "entity": "minecraft:blaze",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 1.12,
+      "offset": 0.11
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_blaze",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

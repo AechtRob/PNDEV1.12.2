@@ -1,0 +1,35 @@
+{
+	"name": "Amplectobelua",
+	"read_by_default": true,
+	"icon": "lepidodendron:amplectobelua_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_amplectobelua",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_amplectobelua",
+			"title": "Amplectobelua",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Dinocaridida$(br)>Radiodonta$(br)>Amplectobeluidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. symbrachiata",
+			"entity": "lepidodendron:prehistoric_flora_amplectobelua",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_amplectobelua",
+			"type": "text",
+			"text": "Amplectobelua, meaning 'embracing beast,' is a Cambrian radiodont. It was a free swimming predator that probably preyed on the abundant trilobites which were found all over the world. Amplectobelua had a gnathobase like structure, being able to rotate and shred prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_amplectobelua"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_amplectobelua"
+		}
+	]
+}

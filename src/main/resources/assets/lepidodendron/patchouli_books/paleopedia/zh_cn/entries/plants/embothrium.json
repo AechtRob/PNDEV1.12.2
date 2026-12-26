@@ -1,0 +1,174 @@
+{
+  "name": "Embothrium",
+  "read_by_default": true,
+  "icon": "lepidodendron:embothrium_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_embothrium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_embothrium",
+      "title": "Embothrium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Embothrium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["         ", "         ", "         ", "         ", "         ", "         ", "         ", "         "],
+          [
+            "         ",
+            "         ",
+            "    F    ",
+            "   FF    ",
+            "    F    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "   FF    ",
+            "   FADF  ",
+            "  EAADF  ",
+            "   BA    ",
+            "    BF   ",
+            "         ",
+            "         "
+          ],
+          [
+            "   CC    ",
+            "  EAAAD  ",
+            " EAAAAAD ",
+            "  AAAAAD ",
+            "  AAAAAD ",
+            "   AAA   ",
+            "     B   ",
+            "         "
+          ],
+          [
+            "   CCC   ",
+            "  CAAA   ",
+            "  AAAAA  ",
+            "  AAAAAD ",
+            " EAAAAAD ",
+            "  BAAABF ",
+            "   B FF  ",
+            "         "
+          ],
+          [
+            "   C C   ",
+            "  FAAAD  ",
+            " EAAAAAC ",
+            " EAAAAAA ",
+            "  BAAAAA ",
+            "  FAAAAA ",
+            "   BAAAB ",
+            "     BB  "
+          ],
+          [
+            "  CC     ",
+            " EAADCC  ",
+            "EAAAAAA  ",
+            "EAAAAAAAD",
+            " FAAAAAA ",
+            "  AAABAA ",
+            "  B AAAD ",
+            "     BB  "
+          ],
+          [
+            "  CCC    ",
+            " CAAAD   ",
+            "EAAAAAD  ",
+            "EADAAAA  ",
+            "EAAAAAA  ",
+            " BAAAAA  ",
+            "   BAAB  ",
+            "    B    "
+          ],
+          [
+            "   C C   ",
+            "   AAAD  ",
+            " EAAAAF  ",
+            " EAAAAAD ",
+            " EAAAAAD ",
+            " EAAAAAD ",
+            "  BAAAB  ",
+            "   B B   "
+          ],
+          [
+            "    CC   ",
+            "  EAAAC  ",
+            "  EAAAA  ",
+            "  CAAAA  ",
+            " EAAAAAD ",
+            "  BAAAB  ",
+            "   BBB   ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    AD   ",
+            "    GAD  ",
+            "   EA    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    G    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    G    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:embothrium_log[facing=north]",
+          "A": "lepidodendron:embothrium_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:embothrium_flower[facing=east]",
+          "C": "lepidodendron:embothrium_flower[facing=west]",
+          "D": "lepidodendron:embothrium_flower[facing=south]",
+          "E": "lepidodendron:embothrium_flower[facing=north]",
+          "F": "lepidodendron:embothrium_flower[facing=up]",
+          "G": "lepidodendron:embothrium_log[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_embothrium",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/embothrium"
+    }
+  ]
+}

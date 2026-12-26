@@ -1,0 +1,50 @@
+{
+  "name": "Nataligma",
+  "read_by_default": true,
+  "icon": "lepidodendron:nataligma",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nataligma",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nataligma",
+      "title": "Nataligma",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Nataligma",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:nataligma[age=0,base=false,lower=false]",
+          "A": "lepidodendron:nataligma_top[age=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:nataligma": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nataligma",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nataligma"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Macroneuropteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:macroneuropteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_macroneuropteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_macroneuropteris",
+      "title": "Macroneuropteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Macroneuropteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     B     ",
+            "    BBB    ",
+            "     B     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "    A A    ",
+            "    A A    ",
+            "           ",
+            " AA     AA ",
+            "     B     ",
+            " AA     AA ",
+            "           ",
+            "    A A    ",
+            "    A A    ",
+            "           "
+          ],
+          [
+            "    A A    ",
+            "           ",
+            "           ",
+            "    BBB    ",
+            "A  B B B  A",
+            "   BBCBB   ",
+            "A  B B B  A",
+            "    BBB    ",
+            "           ",
+            "           ",
+            "    A A    "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     G     ",
+            "    ECF    ",
+            "     D     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     C     ",
+            "    C0C    ",
+            "     C     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:macroneuropteris_log[facing=north]",
+          "A": "lepidodendron:macroneuropteris_leaves_1[check_decay=true,decayable=false]",
+          "B": "lepidodendron:macroneuropteris_leaves[check_decay=true,decayable=true]",
+          "C": "lepidodendron:macroneuropteris_log[facing=north]",
+          "D": "lepidodendron:macroneuropteris_shoot[facing=east]",
+          "E": "lepidodendron:macroneuropteris_shoot[facing=north]",
+          "F": "lepidodendron:macroneuropteris_shoot[facing=south]",
+          "G": "lepidodendron:macroneuropteris_shoot[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_macroneuropteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/macroneuropteris"
+    }
+  ]
+}

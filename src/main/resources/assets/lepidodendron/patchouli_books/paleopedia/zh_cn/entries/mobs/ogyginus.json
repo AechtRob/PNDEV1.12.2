@@ -1,0 +1,36 @@
+{
+	"name": "Ogyginus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ogyginus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ogyginus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ogyginus",
+			"title": "Ogyginus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Asaphidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. corndensis",
+			"entity": "lepidodendron:prehistoric_flora_ogyginus",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ogyginus",
+			"type": "text",
+			"text": "Ogyginus is an Ordivician trilobite most commonly found in Wales. The medium sized type species, O. corndensis, inhabited the freezing sub-glacial oceans of the Ordovician. However, the species O. forteyi which comes from the Valongo Formation, Portugal, is known to grow up to lengths of 72 cm. Ogyginus therefore is among the largest trilobites and also lived in close proximity with other massive trilobites like Hungioides, Isotelus, and Uralichas."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ogyginus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ogyginus"
+		}
+	]
+}

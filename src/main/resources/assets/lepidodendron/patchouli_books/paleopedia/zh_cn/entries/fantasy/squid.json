@@ -1,0 +1,29 @@
+{
+  "name": "Squid",
+  "read_by_default": true,
+  "icon": "minecraft:dye",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_squid",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_squid",
+      "title": "Squid",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Squid",
+      "entity": "minecraft:squid",
+      "rotate": false,
+      "default_rotation": -19,
+      "scale": 0.51,
+      "offset": -0.72
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_squid",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

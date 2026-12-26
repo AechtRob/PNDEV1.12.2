@@ -1,0 +1,48 @@
+{
+	"name": "Shringasaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/shringasaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_shringasaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_shringasaurus",
+			"title": "Shringasaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauromorpha$(br)>Crocopoda$(br)>Allokotosauria$(br)>Azendohsauridae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. indicus",
+			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. indicus",
+			"entity": "lepidodendron:prehistoric_flora_shringasaurus{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1",
+			"shiftX": "-1",
+			"shiftY": "-5.75",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_shringasaurus",
+			"type": "text",
+			"text": "Shringasaurus indicus is a species of archosaurimorphs reptile from the Middle Triassic of India. Known only from one mass burial site in what is now the Denwa Formation, the remains of a group of these animals, mostly fragmentary, are all we have of this unusual herbivorous animal.The various bones and skulls in particular, allowed us to observe potential sexual dimorphism and ontogeny in the shape and size of the set of horns sitting atop the eyes of these peculiar animals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_shringasaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_shringasaurus"
+		}
+	]
+}

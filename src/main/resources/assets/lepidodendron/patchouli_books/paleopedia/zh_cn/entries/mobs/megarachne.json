@@ -1,0 +1,36 @@
+{
+	"name": "Megarachne",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/megarachne_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_megarachne",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_megarachne",
+			"title": "Megarachne",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Mycteropoidea$(br)>Mycteroptidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. servinei",
+			"entity": "lepidodendron:prehistoric_flora_megarachne",
+			"rotate": false,
+			"scale": 1.117241,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_megarachne",
+			"type": "text",
+			"text": "Megarachne, once thought to be a giant spider, is actually a eurypterid or sea scorpion from the Upper Carboniferous period. It was relatively large and was a freshwater predator, hunting and preying on small invertebrates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_megarachne"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_megarachne"
+		}
+	]
+}

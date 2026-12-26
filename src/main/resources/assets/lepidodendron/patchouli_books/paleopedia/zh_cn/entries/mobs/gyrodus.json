@@ -1,0 +1,35 @@
+{
+	"name": "Gyrodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gyrodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gyrodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gyrodus",
+			"title": "Gyrodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Pycnodontiformes$(br)>Pycnodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. circularis",
+			"entity": "lepidodendron:prehistoric_flora_gyrodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gyrodus",
+			"type": "text",
+			"text": "Gyrodus was a genus of pycnodontid fish that lived from the Jurassic to the Early Cretaceous. G. circularis was a species within the Gyrodus genus that lived during the Upper Jurassic in what is now southern Germany. At nearly 2 metres (6 feet) long, G. circularis was the largest known species within its genus, as well as one of the largest known pycnodontids overall."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gyrodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gyrodus"
+		}
+	]
+}

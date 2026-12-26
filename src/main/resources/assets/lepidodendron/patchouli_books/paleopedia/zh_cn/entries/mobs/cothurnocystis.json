@@ -1,0 +1,37 @@
+{
+	"name": "Cothurnocystis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cothurnocystis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cothurnocystis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cothurnocystis",
+			"title": "Cothurnocystis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Echinodermata$(br)>Stylophora$(br)>Cornuta$(br)>Cothurnocystidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. elizae",
+			"entity": "lepidodendron:prehistoric_flora_cothurnocystis",
+			"rotate": false,
+			"scale": 1.338843,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cothurnocystis",
+			"type": "text",
+			"text": "Cothurnocystis is a stylophorine echinoderm from the Ordovician period. Its shape is very weird, and it did not resemble any modern echinoderm species. It had a flattened body and a small tail. On its body was a small opening and these animals lacked any sort of symmetry."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cothurnocystis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cothurnocystis"
+		}
+	]
+}
+

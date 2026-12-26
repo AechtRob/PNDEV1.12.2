@@ -1,0 +1,36 @@
+{
+	"name": "Uarbryichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/uarbryichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_uarbryichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_uarbryichthys",
+			"title": "Uarbryichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Ginglymodi$(br)>Macrosemiiformes"
+		},
+		{
+			"type": "entity",
+			"name": "U. latus",
+			"entity": "lepidodendron:prehistoric_flora_uarbryichthys",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_uarbryichthys",
+			"type": "text",
+			"text": "Uarbryichthys is macrosemiid actinopterygian fish from Talbragar River Bed in New South Wales, Australia. With a length up to 26.5 cm, it is characterised by a fusiform body shape and large dorsal fin."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_uarbryichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_uarbryichthys"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Morrolepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/morrolepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_morrolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_morrolepis",
+			"title": "Morrolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Coccolepididae"
+		},
+		{
+			"type": "entity",
+			"name": "M. schaefferi",
+			"entity": "lepidodendron:prehistoric_flora_morrolepis",
+			"rotate": false,
+			"scale": 1.227273,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_morrolepis",
+			"type": "text",
+			"text": "Morrolepis was a small fish that lived in the Jurassic and very Early Cretaceous. The type specimen was found in the famous Morrison Formation is about 20cm long. Other remains thought to be Coccolepis have been found in Cretaceous rocks in England and Jurassic rocks in Kazahkstan."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_morrolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_morrolepis"
+		}
+	]
+}

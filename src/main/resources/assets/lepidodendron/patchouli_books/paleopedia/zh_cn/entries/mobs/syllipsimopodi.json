@@ -1,0 +1,35 @@
+{
+	"name": "Gordoniconus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/syllipsimopodi_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_syllipsimopodi",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_syllipsimopodi",
+			"title": "Gordoniconus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Mollusca$(br)>Cephalopoda$(br)>Coleoidea"
+		},
+		{
+			"type": "entity",
+			"name": "G. beargulchensis",
+			"entity": "lepidodendron:prehistoric_flora_syllipsimopodi",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_syllipsimopodi",
+			"type": "text",
+			"text": "Gordoniconus is an early cephalopod from the Carboniferous period. It was a coleoid, meaning that it was closely related to cuttlefish and octopi. They had 10 arms, with 2 of them being much longer than the others."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_syllipsimopodi"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_syllipsimopodi"
+		}
+	]
+}

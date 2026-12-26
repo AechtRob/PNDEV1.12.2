@@ -1,0 +1,41 @@
+{
+	"name": "Daedalichthys",
+	"read_by_default": true,
+	"icon": "lepidodendron:daedalichthys_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_daedalichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_daedalichthys",
+			"title": "Daedalichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes"
+		},
+		{
+			"type": "entity",
+			"name": "D. higginsi",
+			"entity": "lepidodendron:prehistoric_flora_daedalichthys",
+			"rotate": false,
+			"scale": 1.296,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_daedalichthys",
+			"type": "text",
+			"text": "Daedalichthys higginsi is a species palaeonisciform bony fish from the Lower Triassic of South Africa. Originally described in 1931, this rather obscure African bony fish had a bullet shaped head with small hook-like teeth adorning the sides of his mouth and tubercles ornamenting the skull, feature usually seen in modern day fish in males as display structures."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_daedalichthys",
+			"type": "text",
+			"text": "It was of particular remark in how similar it appeared to be with later redfieldiid fishes from the Upper Triassic of North America, illustrating how little the group varied in the million years to come after it. This discovery, seemingly unremarkable to us, allowed for a series of easily identifiable characters to be discovered, ones we now use to more easily pinpoint this animal group without much doubt in its classification."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_daedalichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_daedalichthys"
+		}
+	]
+}

@@ -1,0 +1,45 @@
+{
+	"name": "Bothriolepis",
+	"read_by_default": true,
+	"icon": "lepidodendron:bothriolepis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_bothriolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bothriolepis",
+			"title": "Bothriolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Antiarchi$(br)>Bothriolepididae"
+		},
+		{
+			"type": "entity",
+			"name": "B. rex",
+			"entity": "lepidodendron:prehistoric_flora_bothriolepis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bothriolepis",
+			"type": "text",
+			"text": "Bothriolepis was a genus of widespread antiarch placoderm from the Devonian. The animal was found all across the globe and inhabited both freshwater and saltwater. The genus was comprised of 60 species, averaging around 30 centimetres in length. However, Bothriolepis rex was much larger, reaching estimated lengths of 170 centimetres! "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bothriolepis",
+			"type": "text",
+			"text": "Bothriolepis was a bottom feeder, using its heavy body and ventrally located mouth to sift through sediment and eat anything edible it could find. The nostrils of this fish were located up around the eyes, allowing it to breathe and not inhale sediment as it ate."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bothriolepis",
+			"type": "text",
+			"text": "The pectoral fins of the were modified into large spike-like protrusions, but the use of these spikes aren’t known, and its hypothesised that they could have been used to disturb sediment or lift the animal off the ground. Specimens of this animal have been found preserving soft tissue, showing the gills, digestive system, and even rudimentary lungs, suggesting that Bothriolepis could breathe air!"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_bothriolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_bothriolepis"
+		}
+	]
+}

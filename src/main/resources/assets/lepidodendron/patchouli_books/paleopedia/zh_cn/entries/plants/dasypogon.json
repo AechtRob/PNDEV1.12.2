@@ -1,0 +1,53 @@
+{
+  "name": "Dasypogon",
+  "read_by_default": true,
+  "icon": "lepidodendron:dasypogon_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dasypogon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dasypogon",
+      "title": "Dasypogon",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dasypogon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dasypogon_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:dasypogon_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:dasypogon_shoot_flower"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dasypogon",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dasypogon"
+    }
+  ]
+}

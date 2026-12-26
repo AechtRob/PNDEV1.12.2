@@ -1,0 +1,38 @@
+{
+	"name": "Eoarthropleura",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/myriapod_eoarthropleura_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_myriapod_eoarthropleura",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_myriapod_eoarthropleura",
+			"title": "Eoarthropleura",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Diplopoda$(br)>Eoarthropleurida$(br)>Eoarthropleuridae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "E. devonica",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@eoarthropleura",
+			"scale": "3.4584",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-6.91",
+			"shiftY": "9.15"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_myriapod_eoarthropleura",
+			"type": "text",
+			"text": "Eoarthropleura is a genus of millipede like arthropods. Fossils are mainly of cuticle fragments and it is the oldest known terrestrial animal in North America. It probably lived similar to modern day millipedes."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@eoarthropleura"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_myriapod@eoarthropleura"
+		}
+	]
+}

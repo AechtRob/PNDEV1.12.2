@@ -1,0 +1,117 @@
+{
+	"name": "Cornulitida",
+	"read_by_default": true,
+	"icon": "lepidodendron:cornulitida",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_cornulitida",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cornulitida",
+			"title": "Cornulitida",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Carboniferous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis$()$(br)>Tentaculita$(br)>$(o)Cornulitida"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cornulitida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cornulitida"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cornulitida": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cornulitida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cornulitida"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cornulitida": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cornulitida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cornulitida"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cornulitida": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Cornulitida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:cornulitida"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:cornulitida": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cornulitida",
+			"type": "text",
+			"text": "Cornulitids (part of the wider Tentaculita group) were encrusting organisms of uncertain relationships found from the Ordovician until the Carboniferous. The Cornulitid class formed horn-shaped exoskeletons."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cornulitida",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/cornulitida"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Orodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/orodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_orodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_orodus",
+			"title": "Orodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Orodontida$(br)>Orodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. micropterygius",
+			"entity": "lepidodendron:prehistoric_flora_orodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_orodus",
+			"type": "text",
+			"text": "Orodus is a weirdly shaped cartilaginous fish that lived from the upper Carboniferous to lower Permian. It was quite large for cartilaginous fish of its time."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_orodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_orodus"
+		}
+	]
+}

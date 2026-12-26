@@ -1,0 +1,35 @@
+{
+	"name": "Brachytrachelopan",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/brachytrachelopan_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_brachytrachelopan",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_brachytrachelopan",
+			"title": "Brachytrachelopan",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Sauropoda$(br)>Diplodocoidea$(br)>Dicraeosauridae"
+		},
+        	{
+            "type": "entity",
+            "name": "B. mesai",
+            "entity": "lepidodendron:prehistoric_flora_brachytrachelopan",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachytrachelopan",
+			"type": "text",
+			"text": "Brachytrachelopan is a genus of dicraeosaurid sauropod that is known from the Jurassic of Argentina. This creature's short neck was approximately forty percent shorter than those of other dicraeosaurids and the shortest neck of any known sauropod. It has been theorised that the shorter necks of Brachytrachelopan and other dicraeosaurids evolved as adaptations to low browsing and specialised diets."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_brachytrachelopan"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_brachytrachelopan"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Ellipsocephalus",
+	"read_by_default": true,
+	"icon": "lepidodendron:ellipsocephalus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ellipsocephalus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ellipsocephalus",
+			"title": "Ellipsocephalus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobita$(br)>Ptychopariida$(br)>Ellipsocephalidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. hoffi",
+			"entity": "lepidodendron:prehistoric_flora_ellipsocephalus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ellipsocephalus",
+			"type": "text",
+			"text": "Ellipsocephalus had an oval shape, and had 12 thoracic segments. It was a blind trilobite and it probably inhabited poorly lit benthic environments in the ancient Cambrian seas."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ellipsocephalus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ellipsocephalus"
+		}
+	]
+}

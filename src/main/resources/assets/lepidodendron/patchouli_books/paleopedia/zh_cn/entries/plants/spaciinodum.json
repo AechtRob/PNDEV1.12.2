@@ -1,0 +1,49 @@
+{
+  "name": "Spaciinodum",
+  "read_by_default": true,
+  "icon": "lepidodendron:spaciinodum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_spaciinodum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_spaciinodum",
+      "title": "Spaciinodum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Spaciinodum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:spaciinodum"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:spaciinodum": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_spaciinodum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/spaciinodum"
+    }
+  ]
+}

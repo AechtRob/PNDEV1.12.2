@@ -1,0 +1,36 @@
+{
+	"name": "Maclurina",
+	"read_by_default": true,
+	"icon": "lepidodendron:maclurina_item",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_maclurina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_maclurina",
+			"title": "Maclurina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Gastropoda$(br)>Macluritoidea"
+		},
+		{
+			"type": "entity",
+			"name": "M. manitobensis",
+			"entity": "lepidodendron:prehistoric_flora_maclurina",
+			"rotate": false,
+			"scale": 2.0,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_maclurina",
+			"type": "text",
+			"text": "Maclurina is a relatively large Ordovician gastropod. The base of its shell is generally flat and the upper side is concave. Maclurina likely would have behaved like modern sea snails in life."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_maclurina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_maclurina"
+		}
+	]
+}

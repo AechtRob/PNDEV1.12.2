@@ -1,0 +1,36 @@
+{
+	"name": "Squatinactis",
+	"read_by_default": true,
+	"icon": "lepidodendron:squatinactis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_squatinactis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_squatinactis",
+			"title": "Squatinactis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Squatinactiformes$(br)>Squatinactidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. caudispinatus",
+			"entity": "lepidodendron:prehistoric_flora_squatinactis",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_squatinactis",
+			"type": "text",
+			"text": "Squatinactis is a cartilaginous fish from the Bear Gulch formation in the Carboniferous period. It had long wing like fins that resembled angel sharks and a long thin tail."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_squatinactis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_squatinactis"
+		}
+	]
+}

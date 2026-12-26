@@ -1,0 +1,48 @@
+{
+	"name": "Falcatus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/falcatus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_falcatus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_falcatus",
+			"title": "Falcatus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Symmoriiformes$(br)>Falcatidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. falcatus",
+			"entity": "lepidodendron:prehistoric_flora_falcatus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.396552",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. falcatus",
+			"entity": "lepidodendron:prehistoric_flora_falcatus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.396552",
+			"shiftX": "0",
+			"shiftY": "-11",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_falcatus",
+			"type": "text",
+			"text": "Falcatus is a symmoriid fish from the Carboniferous. Easily recognizable due to its quite clear sexual dimorphism, the males of the species possessed a hook-shaped spine growing from the top of the head, absent in the other gender. Originally described in 1883 based on the spines alone, it was only in 1985, more than a century later, that fossils of the actual complete animal were described, some of which showing the characteristic spine described so long ago."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_falcatus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_falcatus"
+		}
+	]
+}

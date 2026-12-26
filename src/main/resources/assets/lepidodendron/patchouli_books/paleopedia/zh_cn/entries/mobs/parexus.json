@@ -1,0 +1,36 @@
+{
+	"name": "Parexus",
+	"read_by_default": true,
+	"icon": "lepidodendron:parexus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_parexus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_parexus",
+			"title": "Parexus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Acanthodii$(br)>Climatiiformes$(br)>Climatiidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. recurvus",
+			"entity": "lepidodendron:prehistoric_flora_parexus",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_parexus",
+			"type": "text",
+			"text": "Parexus is an acanthodian fish that has spines on each of its fins.$(br)Parexus had a large anterior dorsal fin spine. As it was quite small, it was probably preyed upon by larger predatory fish like the placoderms of its time."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_parexus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_parexus"
+		}
+	]
+}

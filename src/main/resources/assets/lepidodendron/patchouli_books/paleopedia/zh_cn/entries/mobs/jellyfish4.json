@@ -1,0 +1,36 @@
+{
+	"name": "Barrel Jelly",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/jellyfish4_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jellyfish4",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jellyfish4",
+			"title": "Barrel Jelly",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Paleogene (Oligocene) - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Rhizostomeae$(br)>Rhizostomatidae$(br)>$(o)Rhizostoma"
+		},
+		{
+			"type": "entity",
+			"name": "R. pulmo",
+			"entity": "lepidodendron:prehistoric_flora_jellyfish4",
+			"rotate": false,
+			"scale": 1.157143,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jellyfish4",
+			"type": "text",
+			"text": "Jellyfish in modern forms have existed since at least the Cambrian period, and in very similar forms before even then. This exact species is a modern species but entirely similar to what has existed since ancient times. The barrel jellyfish is a jellyfish commonly found in the northeast Atlantic, Black Sea, Mediterranean Sea, and Sea of Azov. It is moderately venomous bout not as much as other jellyfish species. It does not pose a serious threat to humans."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish4"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish4"
+		}
+	]
+}

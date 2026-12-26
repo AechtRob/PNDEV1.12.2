@@ -1,0 +1,37 @@
+{
+	"name": "Phorcynis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phorcynis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phorcynis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phorcynis",
+			"title": "Phorcynis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Selachii$(br)>Orectolobiformes"
+		},
+		{
+			"type": "entity",
+			"name": "P. catulina",
+			"entity": "lepidodendron:prehistoric_flora_phorcynis",
+			"rotate": false,
+			"scale": 1.6875,
+			"offset": -0.00625,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phorcynis",
+			"type": "text",
+			"text": "Phorcynis catulina is an orectolobiform of Upper Jurassic. Phorcynis was originally described from the Kimmeridgian of Cerin, France and later described in the Konservat Lagerstätten of southern Germany. This ancient carpet shark has teeth that are asymmetrical similar to those of Orectolobus.  Orectolobiformes like Phorcynis were relatively rare in the late Jurassic of Europe."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phorcynis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phorcynis"
+		}
+	]
+}

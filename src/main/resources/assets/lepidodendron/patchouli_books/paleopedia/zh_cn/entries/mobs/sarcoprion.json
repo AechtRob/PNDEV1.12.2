@@ -1,0 +1,48 @@
+{
+	"name": "Sarcoprion",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/sarcoprion_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_sarcoprion",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_sarcoprion",
+			"title": "Sarcoprion",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Eugeneodontida$(br)>Helicoprionidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. edax",
+			"entity": "lepidodendron:prehistoric_flora_sarcoprion{PNType:\"male\",AgeTicks:84000}",
+			"label": "Male",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "S. edax",
+			"entity": "lepidodendron:prehistoric_flora_sarcoprion{PNType:\"female\",AgeTicks:84000}",
+			"label": "Female",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "-8",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_sarcoprion",
+			"type": "text",
+			"text": "Sarcoprion is a holocephalian cartilaginous fish known from the Permian of Greenland. It is known from its tooth whorl as well as parts of its jaw and snout. The animal may have measured up to 6 m in length, and probably had an elongated snout, based on the remains known. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_sarcoprion"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_sarcoprion"
+		}
+	]
+}

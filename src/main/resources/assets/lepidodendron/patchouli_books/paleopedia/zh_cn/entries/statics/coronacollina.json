@@ -1,0 +1,49 @@
+{
+	"name": "Coronacollina",
+	"read_by_default": true,
+	"icon": "lepidodendron:coronacollina",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_coronacollina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_coronacollina",
+			"title": "Coronacollina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "C. acula",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:coronacollina",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coronacollina",
+			"type": "text",
+			"text": "Coronacollina acula comes from the late Ediacaran, with fossils found from the Flinders Ranges, South Australia. It is a strange, tri-radial cup-like lifeform with 4 spicules radiating from the centre. With this morphology, it has stumped all palaeontologist on what its true taxonomic position should be."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coronacollina",
+			"type": "text",
+			"text": "The generic name derives from the Latin words 'corona', to mean 'rim', and 'collis', to mean 'hill'. The specific name derives from the Latin word 'acula', to mean 'needle'."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coronacollina",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/coronacollina"
+		}
+	]
+}

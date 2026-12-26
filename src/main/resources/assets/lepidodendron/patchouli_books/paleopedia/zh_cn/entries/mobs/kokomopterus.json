@@ -1,0 +1,36 @@
+{
+	"name": "Kokomopterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kokomopterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kokomopterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kokomopterus",
+			"title": "Kokomopterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Kokomopteroidea$(br)>Kokomopteridae"
+		},
+		{
+			"type": "entity",
+			"name": "K. longicaudatus",
+			"entity": "lepidodendron:prehistoric_flora_kokomopterus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kokomopterus",
+			"type": "text",
+			"text": "Kokomopterus is a eurypterid from Indiana, named for the city of Kokomo. Like stylonurids, it lacked the paddle shaped appendages and instead had pointed appendages, better suited for walking than swimming. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kokomopterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kokomopterus"
+		}
+	]
+}

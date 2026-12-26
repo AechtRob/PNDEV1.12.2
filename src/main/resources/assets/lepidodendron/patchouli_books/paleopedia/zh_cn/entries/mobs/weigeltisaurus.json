@@ -1,0 +1,35 @@
+{
+	"name": "Weigeltisaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/weigeltisaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_weigeltisaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_weigeltisaurus",
+			"title": "Weigeltisaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Reptilia$(br)>Weigeltisauridae"
+		},
+		{
+			"type": "entity",
+			"name": "W. jaekeli",
+			"entity": "lepidodendron:prehistoric_flora_weigeltisaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_weigeltisaurus",
+			"type": "text",
+			"text": "Weigeltisaurus is a genus of gliding reptile from the Permian period. Like its relatives, it had bones protruding from the sides of its body which it used to glide from tree to tree."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_weigeltisaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_weigeltisaurus"
+		}
+	]
+}

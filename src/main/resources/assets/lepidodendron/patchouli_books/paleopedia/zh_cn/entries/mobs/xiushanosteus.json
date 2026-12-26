@@ -1,0 +1,41 @@
+{
+"name": "Xiushanosteus",
+"read_by_default": true,
+"icon": "paleopedia:textures/items/xiushanosteus_icon.png",
+"category": "lepidodendron:mobs",
+"turnin": "lepidodendron:pf_adv_book_xiushanosteus",
+"pages": [
+{
+"trigger": "lepidodendron:pf_adv_book_xiushanosteus",
+"title": "Xiushanosteus",
+"type": "quest",
+"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Placodermi$(br)>$(o)incertae sedis"
+},
+        {
+            "type": "entity",
+            "name": "X. mirabilis",
+            "entity": "lepidodendron:prehistoric_flora_xiushanosteus",
+            "rotate": false,
+            "scale": 2.131579,
+            "default_rotation": 0
+       },
+{
+"advancement": "lepidodendron:pf_adv_book_xiushanosteus",
+"type": "text",
+"text": "Xiushanosteus is a genus of placoderm from the Silurian Huixingshao Formation of China. It is one of the earliest known jawed vertebrates, being roughly 435 million years old. Xiushanosteus grew to roughly 3 cm in length and body was covered in small diamond shaped scales or scutes."
+},
+  {
+    "advancement": "lepidodendron:pf_adv_book_xiushanosteus",
+    "type": "text",
+    "text": "Its generic name derives from the place name 'Xiushan County', where its fossils were found; and the Greek word 'osteus', to mean 'bone. The specific name derives directly from the Latin word 'mirabilis', to mean 'miracle'."
+  },
+{
+"type": "lepidodendron:diet",
+"mob": "lepidodendron:prehistoric_flora_xiushanosteus"
+},
+        {
+          "type": "lepidodendron:locations",
+          "mob": "lepidodendron:prehistoric_flora_xiushanosteus"
+        }
+]
+}

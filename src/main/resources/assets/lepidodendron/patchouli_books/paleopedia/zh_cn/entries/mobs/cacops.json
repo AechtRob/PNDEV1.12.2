@@ -1,0 +1,35 @@
+{
+	"name": "Cacops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cacops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cacops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cacops",
+			"title": "Cacops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Dissorophidae$(br)>Eucacopinae"
+		},
+		{
+			"type": "entity",
+			"name": "C. aspidephorus",
+			"entity": "lepidodendron:prehistoric_flora_cacops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cacops",
+			"type": "text",
+			"text": "Cacops is a plump looking temnospondyl from the middle Permian period. It had a large head and body with a short tail and no neck. Its arms and legs were also very short given the body proportions. It had fewer but larger teeth that covered most of the insides of its mouth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cacops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cacops"
+		}
+	]
+}

@@ -1,0 +1,271 @@
+{
+  "name": "Podozamites",
+  "read_by_default": true,
+  "icon": "lepidodendron:podozamites_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_podozamites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_podozamites",
+      "title": "Podozamites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Podozamites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "     A   ",
+            "    AAA  ",
+            "     A   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    AAA  ",
+            "    ABA  ",
+            "    AAA  ",
+            "     A   ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "      A  ",
+            "    ABAA ",
+            "    ACA  ",
+            "    AAA  ",
+            "         ",
+            "         "
+          ],
+          [
+            "     A   ",
+            "    AAA  ",
+            "    AAA  ",
+            "     AAA ",
+            "     BDA ",
+            "     AAA ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    AAA  ",
+            "    ACA  ",
+            "    ACA  ",
+            "    ACA  ",
+            "   AAB   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "   AAA   ",
+            "   ADB   ",
+            "   AAA   ",
+            "    AAA  ",
+            "    AAA  ",
+            "     A   "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "       A ",
+            "     BAAA",
+            "    ACAA ",
+            "    ACA  ",
+            "    ACA  ",
+            "    AAA  "
+          ],
+          [
+            "     A   ",
+            "    AAA  ",
+            "     A   ",
+            "      AAA",
+            "     BDDA",
+            "      AAA",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    AAA  ",
+            "    ACA  ",
+            "    ACA  ",
+            " A   C   ",
+            "AAA  B   ",
+            " A       ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "AAA      ",
+            "ADDDDB   ",
+            "AAA      ",
+            "     A   ",
+            "    AAA  ",
+            "     A   "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "     C   ",
+            "    ACA  ",
+            "    ACA  ",
+            "    AAA  "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "     B   ",
+            "    BBB  ",
+            "     B   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    BBB  ",
+            "    B0B  ",
+            "    BBB  ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:podozamites_log[facing=north]",
+          "A": "lepidodendron:podozamites_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:podozamites_log[facing=north]",
+          "C": "lepidodendron:podozamites_log[facing=up]",
+          "D": "lepidodendron:podozamites_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_podozamites",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/podozamites"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Compass Jelly",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/jellyfish2_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jellyfish2",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jellyfish2",
+			"title": "Compass Jelly",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Paleogene (Oligocene) - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Semaeostomeae$(br)>Pelagiidae$(br)>$(o)Chrysaora"
+		},
+		{
+			"type": "entity",
+			"name": "C. hysoscella",
+			"entity": "lepidodendron:prehistoric_flora_jellyfish2",
+			"rotate": false,
+			"scale": 1.157143,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jellyfish2",
+			"type": "text",
+			"text": "Jellyfish in modern forms have existed since at least the Cambrian period, and in very similar forms before even then. This exact species is a modern species but entirely similar to what has existed since ancient times. The compass jelly is a coastal jellyfish that generally lives in temperate regions of the northeastern Atlantic Ocean. It has radial symmetry and brown markings shaped like V's on it bell. They generally feed on marine invertebrates and plankton."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish2"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish2"
+		}
+	]
+}

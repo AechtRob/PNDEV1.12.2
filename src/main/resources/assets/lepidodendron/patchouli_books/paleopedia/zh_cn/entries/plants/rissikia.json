@@ -1,0 +1,285 @@
+{
+  "name": "Rissikia",
+  "read_by_default": true,
+  "icon": "lepidodendron:rissikia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_rissikia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_rissikia",
+      "title": "Rissikia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Rissikia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "   C   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "  CAB  ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "  C    ",
+            "  FA   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   C   ",
+            "  CACB ",
+            "   C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "     B ",
+            "  BABAB",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   CB  ",
+            "BABADD ",
+            " BCEC  ",
+            "   E   ",
+            "       "
+          ],
+          [
+            "  BA   ",
+            " B B B ",
+            " A ABAB",
+            " B C   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   E   ",
+            "  BE C ",
+            " DDADD ",
+            "  BB   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "   B   ",
+            "   ABAB",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "   E   ",
+            "   EC  ",
+            "  BADD ",
+            "   B   ",
+            "   B   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "   B   ",
+            "  BA   ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "   B   ",
+            "  BA   ",
+            "   B   "
+          ],
+          [
+            "       ",
+            "   B   ",
+            "   A   ",
+            "   E   ",
+            "   E   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "   B   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:podocarp_log[facing=north]",
+          "A": "lepidodendron:podocarp_log[facing=north]",
+          "B": "lepidodendron:rissikia_leaves[check_decay=true,decayable=true]",
+          "C": "lepidodendron:rissikia_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "D": "lepidodendron:podocarp_log[facing=east]",
+          "E": "lepidodendron:podocarp_log[facing=up]",
+          "F": "lepidodendron:podocarp_log[facing=west]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:rissikia_leaves_berries": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_rissikia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/rissikia"
+    }
+  ]
+}

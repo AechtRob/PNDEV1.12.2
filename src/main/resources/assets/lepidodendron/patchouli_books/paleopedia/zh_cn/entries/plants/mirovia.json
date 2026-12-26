@@ -1,0 +1,260 @@
+{
+  "name": "Mirovia",
+  "read_by_default": true,
+  "icon": "lepidodendron:mirovia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_mirovia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_mirovia",
+      "title": "Mirovia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Mirovia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAABAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAABAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            " AAABAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAACAAA ",
+            " AADBDAAA",
+            " AAACAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAABAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "         "
+          ],
+          [
+            "   AA    ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAACAAAA",
+            "AAADBDAAA",
+            "AAAACAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   "
+          ],
+          [
+            "    AA   ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "   AAA   "
+          ],
+          [
+            "   AAA   ",
+            "  AAAAA  ",
+            " AAACAAA ",
+            "AAAACAAAA",
+            "AADDBDDAA",
+            "AAAACAAAA",
+            " AAACAAA ",
+            "  AAAAA  ",
+            "    AA   "
+          ],
+          [
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAAA",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            "  AAAAA  "
+          ],
+          [
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAACAAAA",
+            " AAACAAAA",
+            "AADDBDDAA",
+            "AAAACAAAA",
+            "AAAACAAAA",
+            " AAAAAAA ",
+            "  AAAAA  "
+          ],
+          [
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            "AAAAAAAAA",
+            "AAAABAAAA",
+            "AAAAAAAA ",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            "    AAA  "
+          ],
+          [
+            "         ",
+            "   AAAA  ",
+            " AAACAAA ",
+            " AAACAAA ",
+            " ADDBDDA ",
+            " AAACAAA ",
+            "  AACA A ",
+            "  A AAA  ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:mirovia_log[facing=north]",
+          "A": "lepidodendron:mirovia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:mirovia_log[facing=north]",
+          "C": "lepidodendron:mirovia_log[facing=up]",
+          "D": "lepidodendron:mirovia_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_mirovia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/mirovia"
+    }
+  ]
+}

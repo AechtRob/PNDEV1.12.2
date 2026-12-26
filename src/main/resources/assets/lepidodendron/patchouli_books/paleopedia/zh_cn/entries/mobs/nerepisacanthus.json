@@ -1,0 +1,36 @@
+{
+	"name": "Nerepisacanthus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/nerepisacanthus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_nerepisacanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_nerepisacanthus",
+			"title": "Nerepisacanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Acanthodii$(br)>Ischnacanthiformes$(br)>Acritolepidae"
+		},
+		{
+			"type": "entity",
+			"name": "N. denisoni",
+			"entity": "lepidodendron:prehistoric_flora_nerepisacanthus",
+			"rotate": false,
+			"scale": 1.557692,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_nerepisacanthus",
+			"type": "text",
+			"text": "Nerepisacanthus is an acanthodian from the Silurian period. Most Silurian acanthodian fossils are known from isolated spines, scales or jaws, however, Nerepisacanthus is known from a well-preserved complete specimen. Known from two formations from Canada, it probably lived in freshwater to brackish water."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_nerepisacanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_nerepisacanthus"
+		}
+	]
+}

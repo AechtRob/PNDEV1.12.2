@@ -1,0 +1,54 @@
+{
+  "name": "Psygmophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:psygmophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_psygmophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_psygmophyllum",
+      "title": "Psygmophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Psygmophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:psygmophyllum[check_decay=false,decayable=false,var=1]",
+          "A": "lepidodendron:psygmophyllum_top[check_decay=false,decayable=false,var=1]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:psygmophyllum": 0,
+        "lepidodendron:psygmophyllum_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_psygmophyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/psygmophyllum"
+    }
+  ]
+}

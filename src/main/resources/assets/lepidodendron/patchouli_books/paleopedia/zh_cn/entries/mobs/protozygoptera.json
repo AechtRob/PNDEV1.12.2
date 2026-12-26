@@ -1,0 +1,45 @@
+{
+	"name": "Protozygoptera",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/protozygoptera_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_protozygoptera",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_protozygoptera",
+			"title": "Protozygoptera",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeoptera$(br)>Odonatoptera$(br)>$(o)Protozygoptera"
+		},
+		{
+			"type": "entity",
+			"name": "Protozygoptera",
+			"entity": "lepidodendron:prehistoric_flora_protozygoptera",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_protozygoptera_nymph",
+			"scale": "4.8106",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-3.94",
+			"shiftY": "40.98"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_protozygoptera",
+			"type": "text",
+			"text": "Protozygoptera is a suborder of the Odonatoptera order. They are medium sized prehistoric winged insects which looked like dragonflies and were related to them. They were predatory insects but would have had to compete with the larger griffinflies of their time."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_protozygoptera"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_protozygoptera"
+		}
+	]
+}

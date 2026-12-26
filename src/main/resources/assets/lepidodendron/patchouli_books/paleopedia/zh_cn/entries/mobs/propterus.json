@@ -1,0 +1,41 @@
+{
+	"name": "Propterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/propterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_propterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_propterus",
+			"title": "Propterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Macrosemiiformes$(br)>Macrosemiidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. microstomus",
+			"entity": "lepidodendron:prehistoric_flora_propterus",
+			"rotate": false,
+			"scale": 1.486239,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_propterus",
+			"type": "text",
+			"text": "Propterus was an Upper Jurassic fish that lived in the waters of the Solnhofen archipelago. It was described in 1834 by Louis Agassiz from the Altmühltal Formation of Germany, informally known as the Solnhofen Limestone. It was a macrosemiiform, one among several of that phenotypically diverse group found there. As such, it was a member of the clade Ginglymodi,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_propterus",
+			"type": "text",
+			"text": "which today consists of only gars. It was a fairly small fish around 15 centimetres in length, most notable for the presence of a large, pointed dorsal fin present on some species in the genus. The environment that these fish lived in consisted of open marine environments and shallow lagoons. It has been suggested that the macrosemiiforms had morphology adapted for slow, precise movements useful for navigating in complex environments such as reefs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_propterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_propterus"
+		}
+	]
+}

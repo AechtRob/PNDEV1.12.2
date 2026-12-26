@@ -1,0 +1,42 @@
+{
+	"name": "Campylocephalus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/campylocephalus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_campylocephalus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_campylocephalus",
+			"title": "Campylocephalus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonurina$(br)>Hibbertopteridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. oculatus",
+			"entity": "lepidodendron:prehistoric_flora_campylocephalus",
+			"rotate": false,
+			"offset": -0.28437,
+			"scale": 1.820225,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_campylocephalus",
+			"type": "text",
+			"text": "The species represented here, Campylocephalus oculatus, lived during the Permian. It was a large hibbertopterid, growing up to 40 cm in length. Sporting the classic large, domal carapace that hibbertopterids are known for, Campylocephalus was also amongst the last known surviving eurypterids, lasting until just before the Permian–Triassic extinction event."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_campylocephalus",
+			"type": "text",
+			"text": "The generic name derives from the Greek words 'kampýlos', to mean 'curved'; and 'kephalē', to mean 'head'. Our particular species (C. oculatus) we decided to model upon is only known from the Permian, so only spawns there in the mod."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_campylocephalus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_campylocephalus"
+		}
+	]
+}

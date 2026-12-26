@@ -1,0 +1,17 @@
+{
+  "name": "Asia Drooping Marsh",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Early Cretaceous Asia Drooping Marsh$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp",
+      "registry": "lepidodendron:cretaceous_early_asia_drooping_swamp"
+    }
+  ]
+}

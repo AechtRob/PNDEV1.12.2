@@ -1,0 +1,36 @@
+{
+	"name": "Rhadinacanthus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rhadinacanthus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rhadinacanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rhadinacanthus",
+			"title": "Rhadinacanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Acanthodii$(br)>Diplacanthiformes$(br)>Diplacanthidae"
+		},
+		{
+			"type": "entity",
+			"name": "R. longispinus",
+			"entity": "lepidodendron:prehistoric_flora_rhadinacanthus",
+			"rotate": false,
+			"scale": 1.372881,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rhadinacanthus",
+			"type": "text",
+			"text": "Rhadinacanthus is a genus of diplacanthiform acanthodian from the Devonian. It had a relatively deep and short body and lived in freshwater environments. Some specimens were once classified as Diplacanthus"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rhadinacanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rhadinacanthus"
+		}
+	]
+}

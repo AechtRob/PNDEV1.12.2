@@ -1,0 +1,36 @@
+{
+	"name": "Traquairius",
+	"read_by_default": true,
+	"icon": "lepidodendron:traquairius_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_traquairius",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_traquairius",
+			"title": "Traquairius",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Menaspiformes$(br)>Traquairiidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. agkistrocephalus",
+			"entity": "lepidodendron:prehistoric_flora_traquairius",
+			"rotate": false,
+			"scale": 1.246154,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_traquairius",
+			"type": "text",
+			"text": "Traquairius was a weirdly shaped menaspid holocephalian fish from the Bear Gulch of the Carboniferous. It was up to 30 cm long and it had lionfish like protrusions on its head and body."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_traquairius"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_traquairius"
+		}
+	]
+}

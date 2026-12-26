@@ -1,0 +1,41 @@
+{
+	"name": "Slimonia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/slimonia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_slimonia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_slimonia",
+			"title": "Slimonia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Pterygotioidea$(br)>Slimonidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. acuminata",
+			"entity": "lepidodendron:prehistoric_flora_slimonia",
+			"rotate": false,
+			"scale": 1.140845,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_slimonia",
+			"type": "text",
+			"text": "Slimonia is a pterygotioid eurypterid from the Silurian of South America and Europe. Slimonia has an unusual square-shaped head with small compound eyes on the frontal corners. Its chelicerae are small and its body is long and bulges at the front. Slimonia also possesses a more derived flattened telson that terminated in a long needle, and it was once assumed that Slimonia stabbed prey with its telson."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_slimonia",
+			"type": "text",
+			"text": "However, later studies have suggested that the body was not very flexible and that the serrations on the telson were attachment points for setae that would've aided Slimonia with steering."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_slimonia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_slimonia"
+		}
+	]
+}

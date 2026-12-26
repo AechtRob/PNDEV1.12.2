@@ -1,0 +1,36 @@
+{
+	"name": "Prothysanostoma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/prothysanostoma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_prothysanostoma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_prothysanostoma",
+			"title": "Prothysanostoma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Rhizostomatida"
+		},
+		{
+			"type": "entity",
+			"name": "P. eleanorae",
+			"entity": "lepidodendron:prehistoric_flora_prothysanostoma",
+			"rotate": false,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_prothysanostoma",
+			"type": "text",
+			"text": "Prothysanostoma is a Carboniferous jellyfish which was discovered in Ireland. It had a circular head and looked pretty similar to modern jellyfish. From specimens preserved from the side, we know that it had extremely long tentacles, relative to the head. It also had roughly 8 nodes spread evenly around the discoid head."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_prothysanostoma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_prothysanostoma"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Eryon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eryon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eryon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eryon",
+			"title": "Eryon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Crustacea$(br)>Malacostraca$(br)>Decapoda$(br)>Eryonidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. cuvieri",
+			"entity": "lepidodendron:prehistoric_flora_eryon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eryon",
+			"type": "text",
+			"text": "Eryon is one of the most common crustaceans from the Jurassic, known from formations such as the Solnhofen. It was relatively related to modern polychelid. With its flat body, it was probably a benthic feeder, using long pincers to obtain foods."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eryon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eryon"
+		}
+	]
+}

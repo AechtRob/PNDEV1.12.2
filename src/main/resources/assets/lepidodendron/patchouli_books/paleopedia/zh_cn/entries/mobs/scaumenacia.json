@@ -1,0 +1,37 @@
+{
+	"name": "Scaumenacia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/scaumenacia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_scaumenacia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_scaumenacia",
+			"title": "Scaumenacia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Dipnoi$(br)>Phaneropleuridae"
+		},
+		{
+			"type": "entity",
+			"name": "S. curta",
+			"entity": "lepidodendron:prehistoric_flora_scaumenacia",
+			"rotate": false,
+			"scale": 1.031847,
+			"offset": 0.00625,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_scaumenacia",
+			"type": "text",
+			"text": "Scaumenacia is a Devonian lungfish that had a weirdly shaped body. It was probably less adapted to being out of water than its more recent lungfish relatives like Ceratodus, so it would not have been able to do much out of water."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_scaumenacia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_scaumenacia"
+		}
+	]
+}

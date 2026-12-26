@@ -1,0 +1,36 @@
+{
+	"name": "Perisphinctes",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_perisphinctes",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ammonite_perisphinctes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ammonite_perisphinctes",
+			"title": "Perisphinctes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonitida$(br)>Perisphinctidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. variocostatus",
+			"entity": "lepidodendron:prehistoric_flora_ammonite_perisphinctes",
+			"rotate": false,
+			"scale": 1.384615,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ammonite_perisphinctes",
+			"type": "text",
+			"text": "Perisphinctes is an extinct genus of ammonite cephalopod, which lived during the Middle to Upper Jurassic. The shells of this genus have been found across the world, from Antarctica, the United Kingdom, Russia, Japan and Ethiopia to name a few. Due to this wide distribution, they are commonly used as index fossils."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_perisphinctes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_perisphinctes"
+		}
+	]
+}

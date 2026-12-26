@@ -1,0 +1,36 @@
+{
+	"name": "Pulmonoscorpius",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/scorpion_pulmonoscorpius_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_scorpion_pulmonoscorpius",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_scorpion_pulmonoscorpius",
+			"title": "Pulmonoscorpius",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>Scorpiones$(br)>Centromachidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. kirktonensis",
+			"entity": "lepidodendron:prehistoric_flora_scorpion_pulmonoscorpius",
+			"rotate": false,
+			"offset": -0.0125,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_scorpion_pulmonoscorpius",
+			"type": "text",
+			"text": "Pulmonoscorpius is an extinct large scorpion from the middle Carboniferous period. Pulmonoscorpius could grow up to 70 cm, and had a body plan similar to extant scorpions and is thought to have preyed on smaller arthropods. Its generic name derives from the Latin word 'pulmonis', meaning 'lung'; and the Greek word 'skorpios', to mean 'scorpion'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_scorpion_pulmonoscorpius"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_scorpion_pulmonoscorpius"
+		}
+	]
+}

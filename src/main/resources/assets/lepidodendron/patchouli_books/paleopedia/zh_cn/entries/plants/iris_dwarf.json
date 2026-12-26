@@ -1,0 +1,43 @@
+{
+  "name": "Iris, Dwarf",
+  "read_by_default": true,
+  "icon": "lepidodendron:iris_dwarf",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_iris_dwarf",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_iris_dwarf",
+      "title": "Dwarf Iris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Oligocene (?) - Miocene (?) - Pliocene (?) - Pleistocene - present$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dwarf Iris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:iris_dwarf"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_iris_dwarf",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/iris_dwarf"
+    }
+  ]
+}

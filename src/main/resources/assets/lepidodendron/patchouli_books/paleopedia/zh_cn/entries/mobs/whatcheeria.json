@@ -1,0 +1,36 @@
+{
+	"name": "Whatcheeria",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/whatcheeria_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_whatcheeria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_whatcheeria",
+			"title": "Whatcheeria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Elpistostegalia$(br)>Stegocephalia$(br)>Whatcheeriidae"
+		},
+		{
+			"type": "entity",
+			"name": "W. deltae",
+			"entity": "lepidodendron:prehistoric_flora_whatcheeria",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_whatcheeria",
+			"type": "text",
+			"text": "Whatcheeria was a genus of early tetrapod that was related to Pederpes from the Lower Carboniferous of Iowa (USA). They were adapted to both land and aquatic life and they would have been able to swim and hunt in the water. They were fairly large, growing up to 2 m in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_whatcheeria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_whatcheeria"
+		}
+	]
+}
+

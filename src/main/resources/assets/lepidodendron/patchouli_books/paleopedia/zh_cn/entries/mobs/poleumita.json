@@ -1,0 +1,37 @@
+{
+	"name": "Poleumita",
+	"read_by_default": true,
+	"icon": "lepidodendron:poleumita_item",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_poleumita",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_poleumita",
+			"title": "Poleumita",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Mollusca$(br)>Gastropoda$(br)>Euomphalidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. discors",
+			"entity": "lepidodendron:prehistoric_flora_poleumita",
+			"rotate": false,
+			"scale": 1.296,
+			"offset": -0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_poleumita",
+			"type": "text",
+			"text": "Poleumita is a medium sized a sea snail, and is known to have lived during the Silurian period. It likely fed and moved in ways similar to today's sea snails."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_poleumita"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_poleumita"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Attercopus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/attercopus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_attercopus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_attercopus",
+			"title": "Attercopus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>Uraraneida"
+		},
+		{
+			"type": "entity",
+			"name": "A. fimbriunguis",
+			"entity": "lepidodendron:prehistoric_flora_attercopus",
+			"rotate": false,
+			"offset": 0.05,
+			"scale": 1.396552,
+			"default_rotation": -14
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_attercopus",
+			"type": "text",
+			"text": "Originally thought to be a trigonotarbid, Attercopus was later redescribed as the most primitive genus of a true spider. Attercopus did not have spinnerets, however, it still would have produced silk from spigots located across the abdomen. It also had a segmented tail."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_attercopus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_attercopus"
+		}
+	]
+}

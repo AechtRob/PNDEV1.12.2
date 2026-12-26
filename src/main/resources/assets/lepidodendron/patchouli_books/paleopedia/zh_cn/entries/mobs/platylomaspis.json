@@ -1,0 +1,35 @@
+{
+	"name": "Platylomaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:platylomaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_platylomaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_platylomaspis",
+			"title": "Platylomaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Galeaspida$(br)>Polybranchiaspidiformes$(br)>Gumuaspidida"
+		},
+		{
+			"type": "entity",
+			"name": "P. serratus",
+			"entity": "lepidodendron:prehistoric_flora_platylomaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_platylomaspis",
+			"type": "text",
+			"text": "Platylomaspis is a galeaspid jawless fish with a weird looking head shield. Its head shield was spade shaped, and it had the opening on the top of its head like other galeaspids."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_platylomaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_platylomaspis"
+		}
+	]
+}

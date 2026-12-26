@@ -1,0 +1,52 @@
+{
+	"name": "Meganeurites",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/meganeurites_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_meganeurites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_meganeurites",
+			"title": "Meganeurites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Meganisoptera$(br)>Meganeuridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. gracilipes",
+			"entity": "lepidodendron:prehistoric_flora_meganeurites",
+			"rotate": false,
+			"scale": 1.038462,
+			"offset": 0.00625,
+			"default_rotation": 0
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_meganeurites_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_meganeurites",
+			"type": "text",
+			"text": "Meganeurites is a griffinfly from the Carboniferous of France. The head of Meganeura has not been found, and previous reconstructions had to speculate based off the poorly preserved head of Erasipteroides. There was a fossil of Meganeulura that supposedly preserved the head but it was likely forged. However, this would change when a paper published in 2018 about Meganeurites gave the first look into the head morphology of griffinflies."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_meganeurites",
+			"type": "text",
+			"text": "It would turn out that griffinflies had large connected eyes and anatomy similar to that of dragonflies. They possessed three ocelli in the middle of the head in an angular arrangement which functioned as horizon detectors helping the griffinflies balance their bodies during flight. Importantly, the head preserves robust mandibles with sharp teeth that solidified the idea that griffinflies would have been hawking predators."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_meganeurites"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_meganeurites"
+		}
+	]
+}

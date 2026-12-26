@@ -1,0 +1,36 @@
+{
+	"name": "Goniatites",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_goniatites",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ammonite_goniatites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ammonite_goniatites",
+			"title": "Goniatites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Permian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Goniatitida$(br)>Goniatitidae"
+		},
+		{
+			"type": "entity",
+			"name": "Goniatites sp.",
+			"entity": "lepidodendron:prehistoric_flora_ammonite_goniatites",
+			"rotate": false,
+			"scale": 1.542857,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ammonite_goniatites",
+			"type": "text",
+			"text": "Goniatites is a small ammonite which looked quite similar to more well known mesozoic ammonites. It had a wavy shell patterning like some other ammonites. Gonitites lived mainly in shallow oceans rather than open oceans, though some were found in open ocean sediments."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_goniatites"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_goniatites"
+		}
+	]
+}

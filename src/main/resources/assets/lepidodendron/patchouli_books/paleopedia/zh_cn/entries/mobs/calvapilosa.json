@@ -1,0 +1,36 @@
+{
+	"name": "Calvapilosa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/calvapilosa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_calvapilosa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_calvapilosa",
+			"title": "Calvapilosa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Siphogonuchitidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. kroegeri",
+			"entity": "lepidodendron:prehistoric_flora_calvapilosa",
+			"rotate": false,
+			"scale": 1.246377,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_calvapilosa",
+			"type": "text",
+			"text": "Calvapilosa is a slug like mollusc from the Ordovician period. It had a body with many little spines on it and a large shell over its head but not covering the rest of its body. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_calvapilosa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_calvapilosa"
+		}
+	]
+}

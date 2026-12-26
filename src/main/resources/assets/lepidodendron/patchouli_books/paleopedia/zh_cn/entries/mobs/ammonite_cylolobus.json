@@ -1,0 +1,36 @@
+{
+	"name": "Cyclolobus",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_cylolobus",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ammonite_cylolobus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ammonite_cylolobus",
+			"title": "Cyclolobus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidea$(br)>Goniatitida$(br)>Cyclolobidae"
+		},
+		{
+			"type": "entity",
+			"name": "Cyclolobus sp.",
+			"entity": "lepidodendron:prehistoric_flora_ammonite_cylolobus",
+			"rotate": false,
+			"scale": 1.670103,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ammonite_cylolobus",
+			"type": "text",
+			"text": "Cyclolobus is a smooth ammonoid that lived during the upper Permian. It had sharp narrow projections inside of its shell."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_cylolobus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_cylolobus"
+		}
+	]
+}

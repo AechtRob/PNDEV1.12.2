@@ -1,0 +1,35 @@
+{
+	"name": "Profallotaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/profallotaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_profallotaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_profallotaspis",
+			"title": "Profallotaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobita$(br)>Redlichiida"
+		},
+		{
+			"type": "entity",
+			"name": "P. jakutensis",
+			"entity": "lepidodendron:prehistoric_flora_profallotaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_profallotaspis",
+			"type": "text",
+			"text": "Profallotaspis is a large trilobite known from only the cephalon, reconstructed using its close relative, Fallotaspis. It probably lived on the ocean floor, eating other small body animals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_profallotaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_profallotaspis"
+		}
+	]
+}

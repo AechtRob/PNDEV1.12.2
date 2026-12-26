@@ -1,0 +1,43 @@
+{
+  "name": "Fern, Epiphytic",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/fern_epiphyte_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_fern_epiphyte",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_fern_epiphyte",
+      "title": "Epiphytic Fern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Epiphytic Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:fern_epiphyte[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_fern_epiphyte",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/fern_epiphyte"
+    }
+  ]
+}

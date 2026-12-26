@@ -1,0 +1,51 @@
+{
+	"name": "Tianyulong",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tianyulong_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tianyulong",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tianyulong",
+			"title": "Tianyulong",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Heterodontosauridae"
+		},
+		{
+            "type": "entity",
+            "name": "T. confuciusi",
+            "entity": "lepidodendron:prehistoric_flora_tianyulong",
+            "rotate": false,
+            "scale": 1.038462,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tianyulong",
+			"type": "text",
+			"text": "Tianyulong is a genus of heterodontosaurid ornithischian from the Upper Jurassic of China. The holotype was roughly 70 cm long, however due to it not being fully grown, it's very probable this animal could grow larger than this. Originally dated to the Early Cretaceous, the animal for a while was considered to be from the Jehol Group, statement subsequently corrected when the correct origin of the holotype was pinpointed to the Upper Jurassic of the Tiaojishan"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tianyulong",
+			"type": "text",
+			"text": "Formation, from which the current, and more correct, datation originated. Compared to other Heterodontosaurids, Tianyulong's proportions were quite unique; It had a large head attached to a short neck, a long tail, long legs and quite short forelimbs, unusual in other members of the group. Tianyulong's discovery was quite remarkable as its remains preserved traces of long filamentous integument, similar to that seen in theropods; these filaments were not branched,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tianyulong",
+			"type": "text",
+			"text": "were very long at times, and appeared quite rigid. Although for this representation we chose to portray integument spreading onto the face, it is actually unknown if any such integument reached that far. Although two specimens have been described, there are more yet to be analysed, one of which known from a remarkably complete body and a ridiculously long tail, the so called Beijing specimen; Not only does this one preserve a complete specimen of the animal, but the"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tianyulong",
+			"type": "text",
+			"text": "fossil also preserve what seem to be feathers running down from the chest all the way down to the tip of the tail. Before Tianyulong's discovery, heterodontosaurians were a group restricted to the Lower Jurassic of South Africa. Tianyulong was thus vital in understanding the extent of heterodontosaurids in the Jurassic and to bring further evidence potentially suggesting feathering wasn't a derived trait of theropods as much as a basal trait in Dinosauria as a whole."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tianyulong"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tianyulong"
+		}
+	]
+}

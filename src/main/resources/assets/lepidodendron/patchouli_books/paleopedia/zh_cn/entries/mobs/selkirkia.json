@@ -1,0 +1,42 @@
+{
+	"name": "Selkirkia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/selkirkia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_selkirkia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_selkirkia",
+			"title": "Selkirkia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian - Devonian$(br2)>$(o)Priapulida (?)$(br)>Archaeopriapulida$(br)>Selkirkiidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. columbia",
+			"entity": "lepidodendron:prehistoric_flora_selkirkia",
+			"rotate": false,
+			"offset": -0.325,
+			"scale": 1.911111,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_selkirkia",
+			"type": "text",
+			"text": "Selkirkia hails from the middle Cambrian into the Lower Devonian, with fossils found in the Burgess Shale, Canada, Puncoviscana Formation, Argentina, Fezouata Formation, Morocco, and the La Roche Formation, Belgium. It is a tubed archaeopriapulidan, usually found buried in the sand, with its proboscis coming out of the opening of the tube in order to feed, and grew up to 6 cm in length."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_selkirkia",
+			"type": "text",
+			"text": "The generic name derives from the place name 'Selkirk Mountains', near to where the fossils were found."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_selkirkia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_selkirkia"
+		}
+	]
+}

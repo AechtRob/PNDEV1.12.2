@@ -1,0 +1,36 @@
+{
+	"name": "Diplacanthus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/diplacanthus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_diplacanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_diplacanthus",
+			"title": "Diplacanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Acanthodii$(br)>Diplacanthiformes$(br)>Diplacanthidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. crassisimus",
+			"entity": "lepidodendron:prehistoric_flora_diplacanthus",
+			"rotate": false,
+			"scale": 1.572816,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_diplacanthus",
+			"type": "text",
+			"text": "Diplacanthus crassisimus is freshwater to brackish acanthodian known from Europe and North America between Middle and Late Devonian. In 2025 D. acus was split into the new genus Angelacanthus."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_diplacanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_diplacanthus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Coelurosauravus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/coelurosauravus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_coelurosauravus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_coelurosauravus",
+			"title": "Coelurosauravus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Reptilia$(br)>Weigeltisauridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. elivensis",
+			"entity": "lepidodendron:prehistoric_flora_coelurosauravus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coelurosauravus",
+			"type": "text",
+			"text": "Coelurosauravus is a famous gliding reptile from the Permian period. It had rod like ossifications that projected outwards from the body which were not extensions of the ribs but instead newly developed bones and there was skin that connected these bones to form a sort of wing on either side of its body, in between its arms and legs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_coelurosauravus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_coelurosauravus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Inostrancevia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/inostrancevia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_inostrancevia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_inostrancevia",
+			"title": "Inostrancevia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Gorgonopsia$(br)>Gorgonopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "I. alexandri",
+			"entity": "lepidodendron:prehistoric_flora_inostrancevia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_inostrancevia",
+			"type": "text",
+			"text": "Inostrancevia is a large gorgonopsid from the upper Permian. It was an apex predator with sabre-tooth-like canines and it could grow up to 3m in length. Its fossils have been found in the Arkhangelsk Oblast of Russia."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_inostrancevia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_inostrancevia"
+		}
+	]
+}

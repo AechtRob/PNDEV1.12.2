@@ -1,0 +1,95 @@
+{
+	"name": "Corumbella",
+	"read_by_default": true,
+	"icon": "lepidodendron:corumbella",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_corumbella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_corumbella",
+			"title": "Corumbella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Corumbellidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "C. werneri",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:corumbella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:corumbella": 8
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_corumbella",
+			"type": "text",
+			"text": "Corumbella comes from the Upper-most Ediacaran, with fossils found in the Mato Grosso Do Sul, Brazil, and White Mountains, California (USA). They are small tubular forms, growing up to 3 cm in height. The segments of their shells were made up of right-angled plates, which formed thick polygonal rings, hailing the advent of skeletogenesis, and the beginning of the arms race between predator and prey."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_corumbella",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/corumbella"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Myxineidus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/myxineidus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_myxineidus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_myxineidus",
+			"title": "Myxineidus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Agnatha$(br)>Cyclostomi$(br)>Myxini"
+		},
+        	{
+            "type": "entity",
+            "name": "M. gononorum",
+            "entity": "lepidodendron:prehistoric_flora_myxineidus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_myxineidus",
+			"type": "text",
+			"text": "Myxineidus was a jawless fish discovered in Montceau-les Mines of France, dating back to Carboniferous. Its name means 'hagfish like'. It was a rather small animal, being about 5 centimetres long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_myxineidus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_myxineidus"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Wiwaxia",
+	"read_by_default": true,
+	"icon": "lepidodendron:wiwaxia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_wiwaxia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_wiwaxia",
+			"title": "Wiwaxia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>$(o)Mollusca (?)$()$(br)>Wiwaxiidae"
+		},
+		{
+			"type": "entity",
+			"name": "W. corrugata",
+			"entity": "lepidodendron:prehistoric_flora_wiwaxia",
+			"rotate": false,
+			"scale": 1.421053,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_wiwaxia",
+			"type": "text",
+			"text": "Wiwaxia is a Cambrian animal of uncertain placement that looked like a tiny slug like animal with several pairs of spines on its back. It was bilaterally symmetrical and had an elliptical body."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_wiwaxia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_wiwaxia"
+		}
+	]
+}

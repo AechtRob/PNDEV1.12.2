@@ -1,0 +1,41 @@
+{
+	"name": "Kalbarria",
+	"read_by_default": true,
+	"icon": "lepidodendron:kalbarria_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalbarria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalbarria",
+			"title": "Kalbarria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)>Arthropoda$(br)>Euthycarcinoidea$(br)>Euthycarcinida$(br)>Kottixerxidae"
+		},
+		{
+			"type": "entity",
+			"name": "K. brimmellae",
+			"entity": "lepidodendron:prehistoric_flora_kalbarria",
+			"rotate": false,
+			"scale": 1.2,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalbarria",
+			"type": "text",
+			"text": "Kalbarria is a euthycarcinoid arthropod from the Tumblagooda Sandstone, believed to be on the boundary of the Ordovician - Silurian. The fossils are primarily trackways formed in sandstone, although there are indications of the body impressions as well, but not enough to know much about the body in detail. There are several other trackways known from this formation of this or other similar arthropods."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalbarria",
+			"type": "text",
+			"text": "Unfortunately, it has not been studied much in recent years due to uncertainties in the study of sandstone and the state of fossil preservation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalbarria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalbarria"
+		}
+	]
+}

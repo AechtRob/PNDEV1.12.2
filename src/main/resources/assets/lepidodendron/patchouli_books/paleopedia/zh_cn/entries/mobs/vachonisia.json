@@ -1,0 +1,36 @@
+{
+	"name": "Vachonisia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/vachonisia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_vachonisia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_vachonisia",
+			"title": "Vachonisia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Marrellomorpha$(br)>Acercostraca$(br)>Vachonisiidae"
+		},
+		{
+			"type": "entity",
+			"name": "V. rogeri",
+			"entity": "lepidodendron:prehistoric_flora_vachonisia",
+			"rotate": false,
+			"scale": 1.8,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vachonisia",
+			"type": "text",
+			"text": "Vachonisia is around 7 cm long marrellomorph from Devonian Hunsrück Slate, Germany. It carries a roughly trapezoidal 'shield', which seems to have been rounded in juveniles. Alongside with Mimetaster, it was likely a bottom-feeder, but the shield shape shows that it is able to swim relatively well."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_vachonisia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_vachonisia"
+		}
+	]
+}

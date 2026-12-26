@@ -1,0 +1,36 @@
+{
+	"name": "Dorypterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dorypterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dorypterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dorypterus",
+			"title": "Dorypterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes$(br)>Dorypteridae"
+		},
+		{
+			"type": "entity",
+			"name": "D. hoffmanni",
+			"entity": "lepidodendron:prehistoric_flora_dorypterus",
+			"rotate": false,
+			"scale": 1.125,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dorypterus",
+			"type": "text",
+			"text": "Dorypterus was a Permian ray finned fish which had a really long dorsal fin and a small circular body. It was related to Bobasatrania and is characterised by the disproportional size of its dorsal fin compared to its other fins."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dorypterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dorypterus"
+		}
+	]
+}

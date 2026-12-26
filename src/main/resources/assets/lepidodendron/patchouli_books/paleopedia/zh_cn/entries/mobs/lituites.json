@@ -1,0 +1,36 @@
+{
+	"name": "Lituites",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lituites_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lituites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lituites",
+			"title": "Lituites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Tarphycerida$(br)>Lituitidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. littuus",
+			"entity": "lepidodendron:prehistoric_flora_lituites",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lituites",
+			"type": "text",
+			"text": "Lituites is a nautiloid from the Middle Ordovician period that possessed a straight shell with a coil at the end of it. Its shell was coiled in early growth stages but later becomes uncoiled."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lituites"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lituites"
+		}
+	]
+}

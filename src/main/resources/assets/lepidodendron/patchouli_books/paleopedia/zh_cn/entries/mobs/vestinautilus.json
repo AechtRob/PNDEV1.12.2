@@ -1,0 +1,36 @@
+{
+	"name": "Vestinautilus",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_vestinautilus",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_vestinautilus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_vestinautilus",
+			"title": "Vestinautilus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Cephalopoda$(br)>Nautiloidea$(br)>Nautilida$(br)>Trigonoceratoidea"
+		},
+		{
+			"type": "entity",
+			"name": "V. cariniferous",
+			"entity": "lepidodendron:prehistoric_flora_vestinautilus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vestinautilus",
+			"type": "text",
+			"text": "Vestinautilus is an early nautiloid from the Carboniferous period. It had an opening in the middle of its coiled shell which gave its shell a ring shape."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_vestinautilus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_vestinautilus"
+		}
+	]
+}

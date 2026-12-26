@@ -1,0 +1,17 @@
+{
+  "name": "Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_devonian.png",
+  "category": "lepidodendron:devonian/devonian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Devonian Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "devonian_biomes/devonian_ocean_deep",
+      "registry": "lepidodendron:devonian_ocean_deep"
+    }
+  ]
+}

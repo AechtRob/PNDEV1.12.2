@@ -1,0 +1,29 @@
+{
+  "name": "Cave Spider",
+  "read_by_default": true,
+  "icon": "minecraft:fermented_spider_eye",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_cave_spider",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cave_spider",
+      "title": "Cave Spider",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Cave Spider",
+      "entity": "minecraft:cave_spider",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.7,
+      "offset": -0.21
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cave_spider",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

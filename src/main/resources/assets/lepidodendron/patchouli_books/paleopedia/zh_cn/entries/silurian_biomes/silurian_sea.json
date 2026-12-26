@@ -1,0 +1,17 @@
+{
+  "name": "Rocky Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Silurian Rocky Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "silurian_biomes/silurian_sea",
+      "registry": "lepidodendron:silurian_sea"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Thrinaxodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/thrinaxodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_thrinaxodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_thrinaxodon",
+			"title": "Thrinaxodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Cynodontia$(br)>Thrinaxodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. liorhinus",
+			"entity": "lepidodendron:prehistoric_flora_thrinaxodon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_thrinaxodon",
+			"type": "text",
+			"text": "Thrinaxodon is a cynodont that lived just after the P-T mass extinction event. Its survival was likely due to its burrowing habit. It displayed a sprawling posture and it was medium sized, possibly covered in hair and was carnivorous. There is also a famous specimen discovered in a burrow together with a Broomistega."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_thrinaxodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_thrinaxodon"
+		}
+	]
+}

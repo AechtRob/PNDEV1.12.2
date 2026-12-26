@@ -1,0 +1,54 @@
+{
+  "name": "Algae, Frondose Archaic",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/tuanshanzia_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tuanshanzia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tuanshanzia",
+      "title": "Frondose Archaic Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Palaeoproterozoic (Statherian) - Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() under water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Frondose Archaic Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tuanshanzia"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:tuanshanzia": 4
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tuanshanzia",
+      "type": "text",
+      "text": "Frondose Archaic Algae is a genericised version of various broadly tongue-shaped red algae fossils found across the Precambrian, representing forms like the 30 cm tall Tuanshanzia, to the micrometric Rafatazmia, and possible thallophytes from the Ediacaran. This of course means that the Frondose Archaic Algae is the oldest form of Algae that we represent, first appearing near the end of the Palaeoproterozoic."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tuanshanzia",
+      "type": "text",
+      "text": "before vanishing sometime during the Ediacaran."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tuanshanzia"
+    }
+  ]
+}

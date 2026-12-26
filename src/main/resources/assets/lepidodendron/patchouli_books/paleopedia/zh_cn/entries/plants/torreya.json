@@ -1,0 +1,223 @@
+{
+  "name": "Torreya",
+  "read_by_default": true,
+  "icon": "lepidodendron:torreya_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_torreya",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_torreya",
+      "title": "Torreya",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Torreya",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     A     ",
+            "    AEA    ",
+            "     A     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     A     ",
+            "    BAA    ",
+            "   BAAAA   ",
+            "  ABAEAAB  ",
+            "   AAAAA   ",
+            "    AAB    ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "    ABA    ",
+            "  ABAEAAB  ",
+            "    AAB    ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "     A     ",
+            "    BAA    ",
+            "  AAADAAB  ",
+            "  AAADAAA  ",
+            " AAAADAABA ",
+            "AACCCECCCBA",
+            " AAABDBAAA ",
+            "  AAADABA  ",
+            "  AABDAAA  ",
+            "    AAA    ",
+            "     A     "
+          ],
+          [
+            "           ",
+            "           ",
+            "     A     ",
+            "    AAA    ",
+            "   BBABA   ",
+            "  BAAEBAB  ",
+            "   AABAA   ",
+            "    AAA    ",
+            "     B     ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     B     ",
+            "     A     ",
+            "    BBA    ",
+            "  ABAEABA  ",
+            "    AAA    ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "     A     ",
+            "    AAA    ",
+            "  ABADABA  ",
+            "  BAADAAA  ",
+            " AABADAAAA ",
+            "BACCCECCCAA",
+            " AAAADABBA ",
+            "  AAADAAB  ",
+            "  BBADBAA  ",
+            "    ABA    ",
+            "     A     "
+          ],
+          [
+            "           ",
+            "           ",
+            "     B     ",
+            "    AAA    ",
+            "   AAABA   ",
+            "  ABBEAAA  ",
+            "   AAAAA   ",
+            "    AAB    ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "     A     ",
+            "     A     ",
+            "    AAA    ",
+            "  AAAEABA  ",
+            "    BAB    ",
+            "     A     ",
+            "     A     ",
+            "           ",
+            "           "
+          ],
+          [
+            "     A     ",
+            "    AAA    ",
+            "  AAADABA  ",
+            "  BBADAAA  ",
+            " BBAADABBA ",
+            "ABCCCECCCAA",
+            " AAAADABAB ",
+            "  AAADAAA  ",
+            "  AAADBBA  ",
+            "    AAA    ",
+            "     A     "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     D     ",
+            "    CEC    ",
+            "     D     ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ],
+          [
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "     0     ",
+            "           ",
+            "           ",
+            "           ",
+            "           ",
+            "           "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:torreya_log[facing=north]",
+          "A": "lepidodendron:torreya_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:torreya_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "C": "lepidodendron:torreya_log[facing=east]",
+          "D": "lepidodendron:torreya_log[facing=up]",
+          "E": "lepidodendron:torreya_log[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_torreya",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/torreya"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Tuojiangosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tuojiangosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tuojiangosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tuojiangosaurus",
+			"title": "Tuojiangosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Thyreophora$(br)>Stegosauria"
+		},
+		{
+			"type": "entity",
+			"name": "T. multispinus",
+			"entity": "lepidodendron:prehistoric_flora_tuojiangosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tuojiangosaurus",
+			"type": "text",
+			"text": "Known from the Shaxiaomao Formation in China, this animal was large, coming in at around 6.5 metres. This animal was a basal stegosaur, as seen by its parascapular spines, a feature lost in derived stegosaurs such as Stegosaurus and Dacentrurus. The limbs of Tuojiangosaurus, in comparison to other Stegosaurians, are rather short. In the Stegosaurian dense ecosystem of Shaxiaomao, Tuojiangosaurus would've specialised in low-lying ground vegetation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tuojiangosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tuojiangosaurus"
+		}
+	]
+}

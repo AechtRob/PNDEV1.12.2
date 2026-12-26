@@ -1,0 +1,49 @@
+{
+	"name": "Charnia",
+	"read_by_default": true,
+	"icon": "lepidodendron:charnia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_charnia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_charnia",
+			"title": "Charnia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Deep Marine$(br2)>Petalonamae$(br)>Rangeomorpha$(br)>Charniidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "C. masoni",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:charnia",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_charnia",
+			"type": "text",
+			"text": "Charnia Masoni comes from the late Ediacaran, with fossils found from the Charnwood Forest, UK; Flinders Ranges, South Australia and White Sea, Russia. It is a leaf-like petalonamid lifeform, and can be found in from deep to shallow waters, growing up to 66 cm in height, and possibly partook in filter feeding from the surrounding water."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_charnia",
+			"type": "text",
+			"text": "Charnia claims the title of being the first universally accepted indisputable lifeform from Precambrian strata, as well as being the most recognisable to the general public. The generic names derives from the place 'Charnwood Forest', where it was found. The specific name derives from the surname of Roger Mason, a school boy who found the first fossil."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_charnia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/charnia"
+		}
+	]
+}

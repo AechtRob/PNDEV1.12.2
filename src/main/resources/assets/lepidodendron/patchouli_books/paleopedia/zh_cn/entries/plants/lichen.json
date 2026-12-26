@@ -1,0 +1,376 @@
+{
+  "name": "Lichen",
+  "read_by_default": true,
+  "icon": "lepidodendron:lichen",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lichen",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lichen",
+      "title": "Lichen",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Devonian - ] Carboniferous - Permian [ - Triassic - Jurassic - ] Early Cretaceous - Present$(br2)$(l)Habitat:$() Terrestrial$(br2)>Fungi$(br)>Lichenised fungi"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 2
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 3
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 4
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 5
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 6
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 7
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 8
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 9
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 10
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 11
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 12
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 13
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 14
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lichen",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lichen[down=true,east=false,facing=up,north=false,south=false,up=false,west=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lichen": 15
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lichen",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lichen"
+    }
+  ]
+}

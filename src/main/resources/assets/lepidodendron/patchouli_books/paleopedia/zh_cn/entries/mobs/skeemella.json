@@ -1,0 +1,36 @@
+{
+	"name": "Skeemella",
+	"read_by_default": true,
+	"icon": "lepidodendron:skeemella_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_skeemella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_skeemella",
+			"title": "Skeemella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Vetulicolia$(br)>Banffozoa$(br)>Banffidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. clavula",
+			"entity": "lepidodendron:prehistoric_flora_skeemella",
+			"rotate": false,
+			"scale": 1.157143,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_skeemella",
+			"type": "text",
+			"text": "Skeemella is a genus of vetulicolian, and although Skeemella currently resides as a vetulicolian and shares traits with them, it simultaneously possesses traits of both chordates and arthropods, such as the arthropod-like segmentation on its tail. This suggests several things, such as Skeemella either not being a vetulicolian, vetulicolians in general not being chordates, or possibly a simple case of convergent evolution."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_skeemella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_skeemella"
+		}
+	]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Fig",
+  "read_by_default": true,
+  "icon": "lepidodendron:fig_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_fig",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_fig",
+      "title": "Fig",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene  - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fig",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    A     ",
+            "   AAA    ",
+            "    A     ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    A     ",
+            "   AAA    ",
+            "  AAAAA   ",
+            "   AAA    ",
+            "    A     ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "    A     ",
+            "  AAAAA   ",
+            "  AAAAAA  ",
+            " AAABAAAA ",
+            "  AAAAAA  ",
+            "  AAAAA   ",
+            "    A     ",
+            "          "
+          ],
+          [
+            "          ",
+            "    A     ",
+            "  AAAAA   ",
+            " AAAAAAA  ",
+            " AAADAAAA ",
+            "AAACBCABAA",
+            " AAADAAAA ",
+            " AAAAAAA  ",
+            "  AAAAA   ",
+            "    A     "
+          ],
+          [
+            "    A     ",
+            "   AAA    ",
+            "  AABAA   ",
+            "   AAA    ",
+            "    A     ",
+            "    B  C  ",
+            "          ",
+            "    A     ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "    D     ",
+            "          ",
+            "          ",
+            "  A B C   ",
+            "    A     ",
+            "   ABA    ",
+            "    A     ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    D     ",
+            "  A       ",
+            " ABABC    ",
+            "  A D     ",
+            "    D     ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    D     ",
+            "  CCB     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    0     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:fig_log[facing=north]",
+          "A": "lepidodendron:fig_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:fig_log[facing=north]",
+          "C": "lepidodendron:fig_log[facing=east]",
+          "D": "lepidodendron:fig_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_fig",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/fig"
+    }
+  ]
+}

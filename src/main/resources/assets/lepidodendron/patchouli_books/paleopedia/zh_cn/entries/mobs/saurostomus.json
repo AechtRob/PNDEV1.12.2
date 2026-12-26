@@ -1,0 +1,36 @@
+{
+	"name": "Saurostomus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/saurostomus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_saurostomus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_saurostomus",
+			"title": "Saurostomus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Pachycormiformes"
+		},
+		{
+			"type": "entity",
+			"name": "S. esocinus",
+			"entity": "lepidodendron:prehistoric_flora_saurostomus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_saurostomus",
+			"type": "text",
+			"text": "Saurostomus is an extinct genus of osteichthyes or bony fish, living during the Lower Jurassic of Europe. It was a medium sized pachycormid fish that likely hunted by chasing its prey down."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_saurostomus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_saurostomus"
+		}
+	]
+}

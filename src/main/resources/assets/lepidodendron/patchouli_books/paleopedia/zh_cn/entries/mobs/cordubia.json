@@ -1,0 +1,35 @@
+{
+	"name": "Cordubia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cordubia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cordubia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cordubia",
+			"title": "Cordubia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Cnidaria$(br)>Medusae"
+		},
+		{
+			"type": "entity",
+			"name": "C. gigantea",
+			"entity": "lepidodendron:prehistoric_flora_cordubia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cordubia",
+			"type": "text",
+			"text": "Cordubia is a large cnidarian from the Cambrian of Spain. Like other medusae, it had a circular shape, which measured up to 88 cm in diameter. It is the largest Cambrian fossil jellyfish known to date. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cordubia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cordubia"
+		}
+	]
+}

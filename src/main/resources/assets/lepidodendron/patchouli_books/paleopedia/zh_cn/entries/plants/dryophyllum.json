@@ -1,0 +1,271 @@
+{
+  "name": "Dryophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:dryophyllum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_dryophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_dryophyllum",
+      "title": "Dryophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dryophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    A     ",
+            "   AAA    ",
+            "    A     ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "   AAA    ",
+            "  AAAAA   ",
+            "  AAAAA   ",
+            "  AAAAA   ",
+            "   AAA    ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "      A   ",
+            "   AAAAA  ",
+            "  AABAA   ",
+            "  AAAAA   ",
+            "  AAAAA   ",
+            "   AAA    ",
+            "          "
+          ],
+          [
+            "          ",
+            "     AAA  ",
+            "    AAAAA ",
+            "    AAAAA ",
+            "    BAAAA ",
+            "   ACAAA  ",
+            "    AAAA  ",
+            "      A   ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "      A   ",
+            "     ADA  ",
+            "  A BAAA  ",
+            " AAAAAAAA ",
+            "  A AAAAA ",
+            "    AAAAA ",
+            "     AAA  "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            " AAA C    ",
+            "AAAAB  A  ",
+            "AAAAA AAA ",
+            "AAAAAACA  ",
+            " AAA  A   ",
+            "          "
+          ],
+          [
+            "          ",
+            "     A    ",
+            "    AAA   ",
+            "     AAAA ",
+            "  A BDAAAA",
+            " ADA CAAAA",
+            "  A  AAAAA",
+            "      AAA ",
+            "          "
+          ],
+          [
+            "    AAA   ",
+            "   AAAAA  ",
+            "   AAAAA  ",
+            "   AAAAA  ",
+            "    BAAA  ",
+            "  AC CADA ",
+            " AAA   A  ",
+            "  A       ",
+            "          "
+          ],
+          [
+            "          ",
+            "     A    ",
+            "    ACA   ",
+            "     A    ",
+            " AADB A   ",
+            "AAAAAADA  ",
+            "AAAAA A   ",
+            "AAAAA     ",
+            " AAA      "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "     CAA  ",
+            "    BDAAA ",
+            "  A AAAAA ",
+            " AAAAAAAA ",
+            "  A  AAA  ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    C     ",
+            "    BAA   ",
+            "   AAAAA  ",
+            "   AAAAA  ",
+            "   AAAAA  ",
+            "    AAA   "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "     A    ",
+            "    AAA   ",
+            "     A    ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    B     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "    0     ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:dryophyllum_log[facing=north]",
+          "A": "lepidodendron:dryophyllum_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:dryophyllum_log[facing=north]",
+          "C": "lepidodendron:dryophyllum_log[facing=up]",
+          "D": "lepidodendron:dryophyllum_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_dryophyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/dryophyllum"
+    }
+  ]
+}

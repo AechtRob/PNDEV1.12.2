@@ -1,0 +1,36 @@
+{
+	"name": "Fadenia gigas",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/fadenia_carboniferous_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_fadenia_carboniferous",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_fadenia_carboniferous",
+			"title": "Fadenia gigas",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Eugeneodontida$(br)>Caseodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "F. gigas",
+			"entity": "lepidodendron:prehistoric_flora_fadenia_carboniferous",
+			"rotate": false,
+			"offset": 0.629062,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_fadenia_carboniferous",
+			"type": "text",
+			"text": "Fadenia gigas is a species of Fadenia which lived during the Carboniferous period. It grew up to 6 metres long and it had a tooth whorl similar to other caseodonts. It mainly inhabited marine environments and probably actively hunted."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_fadenia_carboniferous"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_fadenia_carboniferous"
+		}
+	]
+}

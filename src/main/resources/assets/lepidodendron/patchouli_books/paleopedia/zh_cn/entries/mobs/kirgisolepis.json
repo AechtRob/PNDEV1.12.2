@@ -1,0 +1,36 @@
+{
+	"name": "Kirgisolepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kirgisolepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kirgisolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kirgisolepis",
+			"title": "Kirgisolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Antiarchi$(br)>Bothriolepiformes$(br)>Dianolepididae"
+		},
+        	{
+            "type": "entity",
+            "name": "K. karabaltaensis",
+            "entity": "lepidodendron:prehistoric_flora_kirgisolepis",
+            "rotate": false,
+            "scale": 1.653061,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kirgisolepis",
+			"type": "text",
+			"text": "Kirgisolepis is a placoderm from Taldybulak Formation of Kyrgyzstan. Its name means 'Kyrgz Scale'. Its head armour was about 5 centimetres long, making the whole animal rather small."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kirgisolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kirgisolepis"
+		}
+	]
+}

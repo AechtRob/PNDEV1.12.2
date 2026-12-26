@@ -1,0 +1,36 @@
+{
+	"name": "Stenokranio",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/stenokranio_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_stenokranio",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_stenokranio",
+			"title": "Stenokranio",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - [Permian]$(br2)>Chordata$(br)>Temnospondyli$(br)>Eryopidae"
+		},
+        	{
+            "type": "entity",
+            "name": "S. boldi",
+            "entity": "lepidodendron:prehistoric_flora_stenokranio",
+            "rotate": false,
+            "scale": 1.34375,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_stenokranio",
+			"type": "text",
+			"text": "Stenokranio is a temnospondyl known from the Remigiusberg Formation, which is dated to the Carboniferous - Permian boundary. It is known from a few specimens and it had a proportionally narrow skull. Stenokranio lacks lateral line grooves on the skull, which implies that the animal was relatively terrestrial."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_stenokranio"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_stenokranio"
+		}
+	]
+}

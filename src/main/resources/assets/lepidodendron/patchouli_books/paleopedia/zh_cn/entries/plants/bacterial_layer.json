@@ -1,0 +1,46 @@
+{
+  "name": "Microbial Mats",
+  "read_by_default": true,
+  "icon": "lepidodendron:bacterial_layer",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bacterial_layer",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bacterial_layer",
+      "title": "Microbial Mat",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Archean - Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Aquatic"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Microbial Mat",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:bacterial_layer"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bacterial_layer": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bacterial_layer",
+      "type": "text",
+      "text": "Dense mats of cyanobacteria covered large areas of the ocean floor throughout the Precambrian. They were responsible for the buildup of oxygen at the beginning of the Palaeoproterozoic, and later on served as the base of the food chain in the Ediacaran period. They largely disappeared in the early Cambrian as a result of burrowing animals, but can still occasionally be found even in the modern world."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/bacterial_layer"
+    }
+  ]
+}

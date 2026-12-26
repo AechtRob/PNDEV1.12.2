@@ -1,0 +1,35 @@
+{
+	"name": "Cyamodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/cyamodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cyamodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cyamodus",
+			"title": "Cyamodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Sauropterygia$(br)>Placodontia$(br)>Cyamodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. rostratus",
+			"entity": "lepidodendron:prehistoric_flora_cyamodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cyamodus",
+			"type": "text",
+			"text": "Cyamodus was a genus of placodont that lived during the Middle Triassic in what is now Germany. Inhabiting marine shallows, Cyamodus and most other placodonts had strong jaws with teeth specialised for crushing shellfish. Like several other placodonts, it had a flat, turtle-like shell that protected it from larger marine reptiles."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cyamodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cyamodus"
+		}
+	]
+}

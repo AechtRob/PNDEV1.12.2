@@ -1,0 +1,199 @@
+{
+  "name": "Odontopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:odontopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_odontopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_odontopteris",
+      "title": "Odontopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Odontopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  AN ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AH ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AH ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            "  ACF",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  G  ",
+            "  B  ",
+            "  AE ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AJ ",
+            "  K  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            " SA  ",
+            "  O  ",
+            "  L  "
+          ],
+          [
+            "     ",
+            "  T  ",
+            "MPA  ",
+            "     ",
+            "     "
+          ],
+          [
+            "  G  ",
+            "  B  ",
+            "  AE ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AJ ",
+            "  K  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AR ",
+            "  Q  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            "  ACF",
+            "     ",
+            "     "
+          ],
+          [
+            "  G  ",
+            "  B  ",
+            "  AE ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AHF",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            "  AC ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            "  AE ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            "  AC ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  I  ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  B  ",
+            "  A0 ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:odontopteris_stem_sw[facing=south,joined=true]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:odontopteris_stem_ne[facing=west]",
+          "C": "lepidodendron:odontopteris_stem_nw[facing=south,joined=true]",
+          "D": "lepidodendron:odontopteris_stem_se[facing=west]",
+          "E": "lepidodendron:odontopteris_stem_sw[facing=south,joined=true]",
+          "F": "lepidodendron:odontopteris_shoot_worldgen[check_decay=true,decayable=true,facing=south,vine=false]",
+          "G": "lepidodendron:odontopteris_shoot_worldgen[check_decay=true,decayable=true,facing=west,vine=false]",
+          "H": "lepidodendron:odontopteris_stem[facing=south,topshoot=false]",
+          "I": "lepidodendron:odontopteris_stem[facing=west,topshoot=false]",
+          "J": "lepidodendron:odontopteris_stem_ne[facing=south]",
+          "K": "lepidodendron:odontopteris_stem_sw[facing=east,joined=true]",
+          "L": "lepidodendron:odontopteris_shoot_worldgen[check_decay=true,decayable=true,facing=east,vine=false]",
+          "M": "lepidodendron:odontopteris_shoot_worldgen[check_decay=true,decayable=true,facing=north,vine=false]",
+          "N": "lepidodendron:odontopteris_shoot_worldgen[check_decay=true,decayable=true,facing=up,vine=false]",
+          "O": "lepidodendron:odontopteris_stem_ne[facing=east]",
+          "P": "lepidodendron:odontopteris_stem_ne[facing=north]",
+          "Q": "lepidodendron:odontopteris_stem_nw[facing=east,joined=true]",
+          "R": "lepidodendron:odontopteris_stem_se[facing=south]",
+          "S": "lepidodendron:odontopteris_stem_sw[facing=north,joined=true]",
+          "T": "lepidodendron:odontopteris_stem_sw[facing=west,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:odontopteris_stem": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_odontopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/odontopteris"
+    }
+  ]
+}

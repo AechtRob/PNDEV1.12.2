@@ -1,0 +1,156 @@
+{
+  "name": "Pandan",
+  "read_by_default": true,
+  "icon": "lepidodendron:pandan_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pandan",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pandan",
+      "title": "Pandan",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pandan",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["     ", "     ", "     ", "     ", "     ", "     ", "     "],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            " B  B",
+            "     ",
+            " B B ",
+            "     ",
+            " B  B",
+            "     ",
+            "B B  "
+          ],
+          [
+            " A  A",
+            "     ",
+            " A A ",
+            "     ",
+            " AB A",
+            "     ",
+            "A A  "
+          ],
+          [
+            " A AA",
+            " A BA",
+            " A A ",
+            "     ",
+            " AABA",
+            "     ",
+            "AAA  "
+          ],
+          [
+            "   A ",
+            " A AA",
+            "   A ",
+            "   B ",
+            "  AAA",
+            " A   ",
+            " A   "
+          ],
+          [
+            "     ",
+            " ABA ",
+            "     ",
+            "   A ",
+            " A A ",
+            " A   ",
+            "     "
+          ],
+          [
+            "     ",
+            " AAA ",
+            "     ",
+            " ABA ",
+            " A   ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            "  B  ",
+            " AAA ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            "  0  ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pandan_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:pandan_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:pandan_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pandan",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pandan"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+	"name": "Brachiospongia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/brachiospongia_icon.png",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_brachiospongia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_brachiospongia",
+			"title": "Brachiospongia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Deep Marine$(br2)>Porifera$(br)>Hexactinellida$(br)>Lyssacinosa$(br)>Brachiospongiidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "B. digitata",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:brachiospongia",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachiospongia",
+			"type": "text",
+			"text": "Brachiospongia digitata comes from the Upper Ordovician, with fossils being found in the Bigby Limestone, Kentucky (USA), and the Cat Head Member, Canada. It is a small sponge, growing up to 30 cm in length. It is a rather distinctive sponge, which is comprised of a cup-like structure in its centre, and six to twelve finger-like extensions coming off."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachiospongia",
+			"type": "text",
+			"text": "The generic name derives from the Latin words 'brachio', to mean 'branched'; and 'spongia', to mean 'sponge'. The specific name derives directly from the Latin word 'digitata', to mean 'having fingers'."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachiospongia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiospongia"
+		}
+	]
+}

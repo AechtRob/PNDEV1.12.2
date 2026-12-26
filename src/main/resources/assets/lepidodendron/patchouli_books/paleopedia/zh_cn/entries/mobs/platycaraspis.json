@@ -1,0 +1,36 @@
+{
+	"name": "Microphymaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:platycaraspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_platycaraspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_platycaraspis",
+			"title": "Microphymaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Galeaspida$(br)>Dayongaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. tianshanensis",
+			"entity": "lepidodendron:prehistoric_flora_platycaraspis",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_platycaraspis",
+			"type": "text",
+			"text": "Microphymaspis was a jawless fish from the Silurian with a very unique headshield. Like other galeaspids, which all had weird looking headshields, Microphymaspis also had a hole on the top of its head, which was not its actual mouth. It probably was an active swimmer, and searched for food on the seafloor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_platycaraspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_platycaraspis"
+		}
+	]
+}

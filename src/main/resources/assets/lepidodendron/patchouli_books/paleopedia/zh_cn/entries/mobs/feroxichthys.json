@@ -1,0 +1,45 @@
+{
+	"name": "Feroxichthys",
+	"read_by_default": true,
+	"icon": "lepidodendron:feroxichthys_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_feroxichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_feroxichthys",
+			"title": "Feroxichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Neopterygii$(br)>Colobodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "F. panzhouensis",
+			"entity": "lepidodendron:prehistoric_flora_feroxichthys",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_feroxichthys",
+			"type": "text",
+			"text": "Feroxichthys is a genus of colobodontid actinopterygian from the Middle Triassic of China. 30-40 cm in length, Feroxichthys had a blunt head and a fusiform body ending in a short heterocercal tail that began developing right after the end of the pelvic fins."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_feroxichthys",
+			"type": "text",
+			"text": "Most characteristic of all in the fish are the peg shaped teeth, much longer and robust than in other members of its family. Of the recognised species, F. panzhouensis is particularly recognizable from the longer teeth and the peculiar hunchback-like shape of the first half of the body."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_feroxichthys",
+			"type": "text",
+			"text": "The animal lived in a shallow sea in coastal waters, its teeth suggesting a durophagous diet based on hard-to-chew foods, kept in place by the peg-like teeth as the deeper dentition made easy work of its prey. A second species lived along rockier shores but had a comparable diet. The species is of recent description, being first published in 2020."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_feroxichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_feroxichthys"
+		}
+	]
+}

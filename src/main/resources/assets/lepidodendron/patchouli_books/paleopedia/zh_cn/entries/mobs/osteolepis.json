@@ -1,0 +1,36 @@
+{
+	"name": "Osteolepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/osteolepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_osteolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_osteolepis",
+			"title": "Osteolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Osteolepidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. macrolepidotus",
+			"entity": "lepidodendron:prehistoric_flora_osteolepis",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_osteolepis",
+			"type": "text",
+			"text": "Osteolepis is a lobe finned fish from the Devonian period with fossils found in northern Scotland. It was really small and was covered with large square scales."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_osteolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_osteolepis"
+		}
+	]
+}

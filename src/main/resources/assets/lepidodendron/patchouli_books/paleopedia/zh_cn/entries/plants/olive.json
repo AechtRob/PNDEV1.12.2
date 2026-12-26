@@ -1,0 +1,176 @@
+{
+  "name": "Olive",
+  "read_by_default": true,
+  "icon": "lepidodendron:olive_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_olive",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_olive",
+      "title": "Olive",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Olive",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "    BAAAA    ",
+            "    ABBAA    ",
+            "   BAAAABA   ",
+            "    ABAAA    ",
+            "    ABAAA    ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "      A      ",
+            "    ABABA    ",
+            "   AAAAAAA   ",
+            "   AAAAABA   ",
+            "  AAAACAABA  ",
+            "   AAAAABA   ",
+            "   BBAAAAA   ",
+            "    AAAAA    ",
+            "      A      ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "      A      ",
+            "   BABAABA   ",
+            "  AAAABBBAB  ",
+            "  AABBBABBB  ",
+            "  AABAEBAAA  ",
+            " AAAADCDBAAA ",
+            "  BAAAEAAAB  ",
+            "  BAAAABAAA  ",
+            "  AAAAAABAA  ",
+            "   ABAAAAA   ",
+            "      A      ",
+            "             "
+          ],
+          [
+            "      B      ",
+            "   BAAAAAA   ",
+            "  AEBABEAAA  ",
+            " AADEAEDAAAA ",
+            " ADEDCDABBAA ",
+            " ABEABEAAEDA ",
+            "ABACADCDEDABA",
+            " AAEAAEBCABA ",
+            " ADEAAAAEDAB ",
+            " AADDCDDBEDA ",
+            "  AEAAAEAAA  ",
+            "   ABAAAAA   ",
+            "      A      "
+          ],
+          [
+            "      A      ",
+            "   BABBAAA   ",
+            "  AAAAAAAAA  ",
+            " AAABEAAABAA ",
+            " AAABEAAAAAA ",
+            " ABAAEEBAAAB ",
+            "AADDDCCDABBAA",
+            " BAAACCDDDAA ",
+            " BAAAEAAABAA ",
+            " AAAAEBABAAA ",
+            "  ABAEAAAAA  ",
+            "   ABAABBA   ",
+            "      A      "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "     CC      ",
+            "     CC      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "     CC      ",
+            "     CC      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "     CC      ",
+            "     CC      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "     C       ",
+            "     C0C     ",
+            "    CCC      ",
+            "      C      ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:olive_log[facing=north]",
+          "A": "lepidodendron:olive_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:olive_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "C": "lepidodendron:olive_log[facing=north]",
+          "D": "lepidodendron:olive_log[facing=east]",
+          "E": "lepidodendron:olive_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_olive",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/olive"
+    }
+  ]
+}

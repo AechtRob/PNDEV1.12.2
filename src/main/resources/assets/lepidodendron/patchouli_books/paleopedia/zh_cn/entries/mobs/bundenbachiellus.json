@@ -1,0 +1,35 @@
+{
+	"name": "Bundenbachiellus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bundenbachiellus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_bundenbachiellus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bundenbachiellus",
+			"title": "Bundenbachiellus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Enaliktidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. giganteus",
+			"entity": "lepidodendron:prehistoric_flora_bundenbachiellus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bundenbachiellus",
+			"type": "text",
+			"text": "Bundenbachiellus is an over 20 cm long arthropod known from Devonian Hunsrück Slate, Germany. This animal is known from two specimens, large specimen which lacks anterior part, and a smaller complete specimen once named \"Eschenbachiellus\". It lacked eyes, and probably used its whip-like appendages as antennae."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_bundenbachiellus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_bundenbachiellus"
+		}
+	]
+}

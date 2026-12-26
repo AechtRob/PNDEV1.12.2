@@ -1,0 +1,36 @@
+{
+  "name": "Williamsaspis",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/williamsaspis_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_williamsaspis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_williamsaspis",
+      "title": "Williamsaspis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira"
+    },
+    {
+      "type": "entity",
+      "name": "W. bedfordi",
+      "entity": "lepidodendron:prehistoric_flora_williamsaspis",
+      "rotate": false,
+      "scale": 1.173913,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_williamsaspis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_williamsaspis"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "mob": "lepidodendron:prehistoric_flora_williamsaspis"
+    }
+  ]
+}

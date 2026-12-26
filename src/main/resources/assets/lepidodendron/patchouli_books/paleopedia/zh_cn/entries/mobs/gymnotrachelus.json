@@ -1,0 +1,36 @@
+{
+	"name": "Gymnotrachelus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gymnotrachelus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gymnotrachelus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gymnotrachelus",
+			"title": "Gymnotrachelus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Selenosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. hydei",
+			"entity": "lepidodendron:prehistoric_flora_gymnotrachelus",
+			"rotate": false,
+			"scale": 1.306452,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gymnotrachelus",
+			"type": "text",
+			"text": "Gymnotrachelus is selenosteid arthrodire placoderm known from Cleveland Shale, which is famous for Dunkleosteus and Cladoselache. It was a rather slender shaped pelagic placoderm, and probably had an ecology close to the barracuda."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gymnotrachelus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gymnotrachelus"
+		}
+	]
+}

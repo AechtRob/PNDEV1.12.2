@@ -1,0 +1,37 @@
+{
+  "name": "Yiminaspis",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/yiminaspis_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_yiminaspis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_yiminaspis",
+      "title": "Yiminaspis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira"
+    },
+    {
+      "type": "entity",
+      "name": "Y. shenme",
+      "entity": "lepidodendron:prehistoric_flora_yiminaspis",
+      "rotate": false,
+      "offset": -0.36875,
+      "scale": 1.522124,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_yiminaspis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_yiminaspis"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "mob": "lepidodendron:prehistoric_flora_yiminaspis"
+    }
+  ]
+}

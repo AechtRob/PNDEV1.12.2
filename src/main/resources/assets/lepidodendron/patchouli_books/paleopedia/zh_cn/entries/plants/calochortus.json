@@ -1,0 +1,244 @@
+{
+  "name": "Calochortus",
+  "read_by_default": true,
+  "icon": "lepidodendron:calochortus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_calochortus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_calochortus",
+      "title": "Calochortus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene (Miocene) (?) - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 2
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 3
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 4
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 5
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 6
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 7
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 8
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Calochortus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:calochortus"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:calochortus": 9
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_calochortus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/calochortus"
+    }
+  ]
+}

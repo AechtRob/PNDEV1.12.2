@@ -1,0 +1,354 @@
+{
+  "name": "Leptophloeum",
+  "read_by_default": true,
+  "icon": "lepidodendron:leptophloeum_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_leptophloeum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_leptophloeum",
+      "title": "Leptophloeum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Leptophloeum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " A    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " A    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            " A    ",
+            "AAA   ",
+            " A    ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            " A    ",
+            "ABA   ",
+            " A    ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            " A    ",
+            "ABA   ",
+            " A    ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "AAA   ",
+            " A    ",
+            " A    "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            " A    ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   A  ",
+            " BCAAA",
+            "   A  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B A  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            " A    ",
+            " A    ",
+            "AAA   ",
+            " D    ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            " A    ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " B    ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "      ",
+            " 0    ",
+            "      ",
+            "      ",
+            "      "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:leptophloeum_log[facing=north]",
+          "A": "lepidodendron:leptophloeum_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:leptophloeum_log[facing=north]",
+          "C": "lepidodendron:leptophloeum_log[facing=east]",
+          "D": "lepidodendron:leptophloeum_log[facing=up]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Leptophloeum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            " B ",
+            "BBB",
+            " B "
+          ],
+          [
+            " B ",
+            "BAB",
+            " B "
+          ],
+          [
+            " B ",
+            "BAB",
+            " B "
+          ],
+          [
+            " B ",
+            "BAB",
+            " B "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:leptophloeum_log[facing=north]",
+          "A": "lepidodendron:leptophloeum_log[facing=north]",
+          "B": "lepidodendron:leptophloeum_leaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_leptophloeum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/leptophloeum"
+    }
+  ]
+}

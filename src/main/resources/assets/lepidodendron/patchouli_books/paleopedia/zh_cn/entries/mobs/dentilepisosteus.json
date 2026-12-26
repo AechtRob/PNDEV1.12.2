@@ -1,0 +1,36 @@
+{
+	"name": "Dentilepisosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dentilepisosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dentilepisosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dentilepisosteus",
+			"title": "Dentilepisosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Ginglymodi$(br)>Lepisosteiformes$(br)>Lepisosteoidea$(br)>Obaichthyidae"
+		},
+        	{
+            "type": "entity",
+            "name": "D. laevis",
+            "entity": "lepidodendron:prehistoric_flora_dentilepisosteus",
+            "rotate": false,
+            "scale": 1.327869,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dentilepisosteus",
+			"type": "text",
+			"text": "Dentilepisosteus comes from the Early Cretaceous, with fossils found in the Codo, Santana, and Crato Formations, Brazil, and the Kem Kem Beds, Morocco. It is a small obaichthyid fish, growing up to 40 cm in size. The generic name derives from the Latin word 'dent', to mean 'tooth'; and the genus name 'lepisosteus', an extant gar."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dentilepisosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dentilepisosteus"
+		}
+	]
+}

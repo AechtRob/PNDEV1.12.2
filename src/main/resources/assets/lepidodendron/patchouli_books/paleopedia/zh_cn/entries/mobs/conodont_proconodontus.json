@@ -1,0 +1,38 @@
+{
+	"name": "Proconodontus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_proconodontus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_proconodontus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_proconodontus",
+			"title": "Proconodontus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Chordata$(br)>Conodonta$(br)>Proconodontida$(br)>Proconodontidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. serratus",
+			"mob": "lepidodendron:prehistoric_flora_conodont@proconodontus",
+			"scale": "4.9144",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-19.86",
+			"shiftY": "18.67"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_proconodontus",
+			"type": "text",
+			"text": "Proconodontus is a genus of conodont from the Cambrian. Study of its teeth structure gave the results that conodont teeth and vertebrate teeth have evolved independently and convergently."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@proconodontus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@proconodontus"
+		}
+	]
+}

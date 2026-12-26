@@ -1,0 +1,35 @@
+{
+	"name": "Megalograptus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/megalograptus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_megalograptus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_megalograptus",
+			"title": "Megalograptus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Carcinosomatoidea$(br)>Megalograptidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. ohioensis",
+			"entity": "lepidodendron:prehistoric_flora_megalograptus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_megalograptus",
+			"type": "text",
+			"text": "Megalograptus is a famous sea scorpion from the Upper Ordovician period. Some specimens were so well preserved, life colourations could be inferred from them. Those colours were inferred to be a dark brown and black on its tail and pincers and a lighter body colouration. They also had a trident like tail and their arms had a multitude of spines on them."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_megalograptus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_megalograptus"
+		}
+	]
+}

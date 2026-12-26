@@ -1,0 +1,95 @@
+{
+	"name": "Xianguangia",
+	"read_by_default": true,
+	"icon": "lepidodendron:xianguangia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_xianguangia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_xianguangia",
+			"title": "Xianguangia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "X. sinica",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:xianguangia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:xianguangia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "X. sinica",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:xianguangia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:xianguangia": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "X. sinica",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:xianguangia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:xianguangia": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_xianguangia",
+			"type": "text",
+			"text": "Xianguangia is a soft-bodied sea anemone looking animal from the Chengjiang Biota. It had a cylindrical body with a whorl of around 16 tentacles around the oral disc. The tentacles were feather like pinnules which meant it was probably adapted to a filter feeding lifestyle. It likely lived attached to the sea floor."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_xianguangia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/xianguangia"
+		}
+	]
+}

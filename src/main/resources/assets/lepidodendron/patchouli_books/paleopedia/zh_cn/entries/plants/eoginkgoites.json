@@ -1,0 +1,47 @@
+{
+  "name": "Eoginkgoites",
+  "read_by_default": true,
+  "icon": "lepidodendron:eoginkgoites",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_eoginkgoites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_eoginkgoites",
+      "title": "Eoginkgoites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Eoginkgoites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "A": "lepidodendron:eoginkgoites_top[check_decay=false,decayable=false]",
+          "1": "lepidodendron:eoginkgoites[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eoginkgoites",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eoginkgoites"
+    }
+  ]
+}

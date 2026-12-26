@@ -1,0 +1,36 @@
+{
+	"name": "Pseudodiscophyllum",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pseudodiscophyllum_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pseudodiscophyllum",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pseudodiscophyllum",
+			"title": "Pseudodiscophyllum",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Cnidaria$(br)>Hydrozoa$(br)>Porpitoidea"
+		},
+		{
+			"type": "entity",
+			"name": "P. windermerensis",
+			"entity": "lepidodendron:prehistoric_flora_pseudodiscophyllum",
+			"rotate": false,
+			"scale": 1.542857,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pseudodiscophyllum",
+			"type": "text",
+			"text": "Pseudodiscophyllum is a Silurian porpitoid hydrozoan from England. It was formerly thought to have been an eldoniid, however, it was later reassigned to hydrozoa, which are a group of free floating cnidarians. It had an internal float, and would have likely floated at the water's surface, with its tentacles dangling below it, catching food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pseudodiscophyllum"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pseudodiscophyllum"
+		}
+	]
+}

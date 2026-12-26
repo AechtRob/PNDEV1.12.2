@@ -1,0 +1,35 @@
+{
+	"name": "Dapedium",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dapedium_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dapedium",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dapedium",
+			"title": "Dapedium",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Dapediiformes$(br)>Dapediidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. politum",
+			"entity": "lepidodendron:prehistoric_flora_dapedium",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dapedium",
+			"type": "text",
+			"text": "Dapedium is a bony fish native to the Upper Triassic - Lower Jurassic periods. This laterally flattened fish was covered by ganoid scales and possessed a short and robust tail, made to allow the animal to suddenly change direction while swimming. Its teeth were adapted to chew hard foods like shells and corals and the jaw was specifically adapted to allow extroflection, allowing the animal to open the mouth wide and swallow larger foods."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dapedium"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dapedium"
+		}
+	]
+}

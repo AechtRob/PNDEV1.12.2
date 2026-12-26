@@ -1,0 +1,36 @@
+{
+	"name": "Oxyosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/oxyosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_oxyosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_oxyosteus",
+			"title": "Oxyosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Brachydeiridae"
+		},
+		{
+			"type": "entity",
+			"name": "O. rostratus",
+			"entity": "lepidodendron:prehistoric_flora_oxyosteus",
+			"rotate": false,
+			"scale": 1.031847,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_oxyosteus",
+			"type": "text",
+			"text": "Oxyosteus is a genus of Devonian placoderm from Europe. It had an elongated snout, O. rostratus had a curved snout while O. magnus had thin, spine-like snout. Its body width is extremely compressed compared to other placoderms."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_oxyosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_oxyosteus"
+		}
+	]
+}

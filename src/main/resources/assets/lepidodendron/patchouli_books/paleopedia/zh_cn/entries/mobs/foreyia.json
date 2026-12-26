@@ -1,0 +1,36 @@
+{
+	"name": "Foreyia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/foreyia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_foreyia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_foreyia",
+			"title": "Foreyia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Sarcopterygii$(br)>Actinistia$(br)>Coelacanthiformes$(br)>Latimeriidae"
+		},
+		{
+			"type": "entity",
+			"name": "F. maxkuhni",
+			"entity": "lepidodendron:prehistoric_flora_foreyia",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_foreyia",
+			"type": "text",
+			"text": "Foreyia was a bizarre coelacanth that lived during the Middle Triassic. It is named after coelacanth researcher Peter L. Forey, and Max Kuhn who prepared many fossils from the region of Switzerland where this Foreyia was discovered. Despite being in the same family as the modern coelacanth (Latimeriidae), Foreyia's anatomy was rather unusual by comparison: Its head was proportionately enormous, its upper jaw was beak-like, and it had an underbite."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_foreyia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_foreyia"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Medusina",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/medusina_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_medusina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_medusina",
+			"title": "Medusina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Cnidaria"
+		},
+		{
+			"type": "entity",
+			"name": "M. atava",
+			"entity": "lepidodendron:prehistoric_flora_medusina",
+			"rotate": false,
+			"scale": 3.374471,
+			"offset": -0.108521,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_medusina",
+			"type": "text",
+			"text": "Medusina atava is a Permian jellyfish. It was found in France, from freshwater deposits, making it exceptionally unique. Many other discoid fossils have been attributed to Medusina, though most are dubious. Medusina atava fossils were extremely small, never reaching larger than 5 cm in diameter."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_medusina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_medusina"
+		}
+	]
+}

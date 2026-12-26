@@ -1,0 +1,73 @@
+{
+  "name": "Small Matonia",
+  "read_by_default": true,
+  "icon": "lepidodendron:matonia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_matonia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_matonia",
+      "title": "Small Matonia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Small Matonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:matonia[facing=north]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:matonia": 1
+      },
+      "previewLift": -0.36
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Large Matonia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:matonia_large[facing=north]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:matonia_large": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_matonia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/matonia"
+    }
+  ]
+}

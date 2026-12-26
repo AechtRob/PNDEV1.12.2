@@ -1,0 +1,35 @@
+{
+	"name": "Diictodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/diictodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_diictodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_diictodon",
+			"title": "Diictodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Anomodontia$(br)>Dicynodontia$(br)>Pylaecephalidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. feliceps",
+			"entity": "lepidodendron:prehistoric_flora_diictodon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_diictodon",
+			"type": "text",
+			"text": "Diictodon is a dicynodont from the upper Permian. These animals were burrowers and had tusks in their mouths that they would use to help dig out burrows and eat plants. They could grow up to half a metre long and their burrows were found to be spiral shaped."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_diictodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_diictodon"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Schugurocaris",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/schugurocaris_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_schugurocaris",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_schugurocaris",
+			"title": "Schugurocaris",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropda$(br)>Crustacea$(br)>Malacostraca$(br)>Phyllocarida$(br)>Ceratiocarididae"
+		},
+		{
+			"type": "entity",
+			"name": "S. wami",
+			"entity": "lepidodendron:prehistoric_flora_schugurocaris",
+			"rotate": false,
+			"scale": 1.2,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_schugurocaris",
+			"type": "text",
+			"text": "Schugurocaris is a phyllocarid crustacean known from the Devonian. The species known from the Gogo Formation had a relatively thin and long body, and long tail spine shows it reached nearly 40 cm. It was one of the most common phyllocarids in the Gogo Formation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_schugurocaris"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_schugurocaris"
+		}
+	]
+}

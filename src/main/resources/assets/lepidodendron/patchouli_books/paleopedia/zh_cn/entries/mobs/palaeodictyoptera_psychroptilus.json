@@ -1,0 +1,48 @@
+{
+	"name": "Psychroptilus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeodictyoptera_psychroptilus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeodictyoptera_psychroptilus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeodictyoptera_psychroptilus",
+			"title": "Psychroptilus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Palaeodictyoptera$(br)>Psychroptilidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "P. burrettae",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@psychroptilus",
+			"scale": "3.5024",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-3.32",
+			"shiftY": "13.1"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera_nymph@psychroptilus",
+			"scale": "9.9014",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.97",
+			"shiftY": "-69.21"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeodictyoptera_psychroptilus",
+			"type": "text",
+			"text": "Psychroptilus is from the Wynard Formation in Northwest Tasmania. Being in the South Pole, Australia was mostly covered by glaciers and the rocks from the time contain dropstones and scrap marks from the glaciers. Psychroptilus was a Palaeodictyopteran, and a small one with a 5cm wingspan. It was from the end of the Carboniferous when most of the glaciers were disappearing."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@psychroptilus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeodictyoptera@psychroptilus"
+		}
+	]
+}

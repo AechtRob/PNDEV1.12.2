@@ -1,0 +1,29 @@
+{
+  "name": "Ocelot",
+  "read_by_default": true,
+  "icon": "minecraft:fish",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_ocelot",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_ocelot",
+      "title": "Ocelot",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Ocelot",
+      "entity": "minecraft:ocelot",
+      "rotate": false,
+      "default_rotation": -26,
+      "scale": 0.83,
+      "offset": -0.12
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_ocelot",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

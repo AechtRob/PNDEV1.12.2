@@ -1,0 +1,36 @@
+{
+	"name": "Pricyclopyge",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pricyclopyge_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pricyclopyge",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pricyclopyge",
+			"title": "Pricyclopyge",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Cyclopygidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. prisca",
+			"entity": "lepidodendron:prehistoric_flora_pricyclopyge",
+			"rotate": false,
+			"scale": 1.653061,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pricyclopyge",
+			"type": "text",
+			"text": "Pricyclopyge is a very interesting cyclopygid due to the presence of two small disks on its third thoracic segment which are thought to have been bioluminescent in life. Pricyclopyge was a mesopelagic swimmer based on the huge eyes. Pricyclopyge has been found in China, the Czech Republic, France, and the United Kingdom.  "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pricyclopyge"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pricyclopyge"
+		}
+	]
+}

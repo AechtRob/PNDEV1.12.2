@@ -1,0 +1,17 @@
+{
+  "name": "Ediacaran Stromatolite Pavement",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Stromatolite Pavement$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/ediacaran_stromatolite_pavement",
+      "registry": "lepidodendron:ediacaran_stromatolite_pavement"
+    }
+  ]
+}

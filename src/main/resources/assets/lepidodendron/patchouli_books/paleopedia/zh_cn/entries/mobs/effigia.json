@@ -1,0 +1,35 @@
+{
+	"name": "Effigia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/effigia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_effigia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_effigia",
+			"title": "Effigia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauria$(br)>Pseudosuchia$(br)>Suchia$(br)>Poposauroidea$(br)>Shuvosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "E. okeeffeae",
+			"entity": "lepidodendron:prehistoric_flora_effigia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_effigia",
+			"type": "text",
+			"text": "Effigia okeeffeae was a species of shuvosaurid archosaur that lived during the Upper Triassic in what is now New Mexico. This lightly built, toothless biped superficially resembled the much later ornithomimid dinosaurs, though this is a case of convergent evolution. It is thought to have fed by nipping and shearing vegetation using its sharp beak."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_effigia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_effigia"
+		}
+	]
+}

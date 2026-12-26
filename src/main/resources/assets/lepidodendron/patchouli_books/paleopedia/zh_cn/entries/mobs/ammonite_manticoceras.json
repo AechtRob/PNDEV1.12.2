@@ -1,0 +1,36 @@
+{
+	"name": "Manticoceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_manticoceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ammonite_manticoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ammonite_manticoceras",
+			"title": "Manticoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Mollusca$(br)>Cephalopodea$(br)>Ammonoidea$(br)>Ammonitida$(br)>Gephuroceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "Manticoceras sp.",
+			"entity": "lepidodendron:prehistoric_flora_ammonite_manticoceras",
+			"rotate": false,
+			"scale": 1.109589,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ammonite_manticoceras",
+			"type": "text",
+			"text": "Manticoceras is a gephuroceratid ammonite which are fast moving nektonic carnivores. They were quite small, comparable to Goniatites. Manticoceras lived throughout the Devonian period in marine environments."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_manticoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_manticoceras"
+		}
+	]
+}

@@ -1,0 +1,41 @@
+{
+	"name": "Quaestio",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/quaestio_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_quaestio",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_quaestio",
+			"title": "Quaestio",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "Q. simpsonorum",
+			"entity": "lepidodendron:prehistoric_flora_quaestio",
+			"rotate": false,
+			"scale": 1.186207,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_quaestio",
+			"type": "text",
+			"text": "Quaestio simpsonorum comes from the late Ediacaran, with fossils from the Flinders Ranges, Australia. It is a circular lifeform with a main ridge in the shape of a question mark (?), that was able to move around in order to get food, and could grow up to 8 cm in diameter. It is the first known lifeform from the Ediacaran to have an asymmetrical body plan."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_quaestio",
+			"type": "text",
+			"text": "The generic name derives directly from the Latin word 'quaestio', to mean 'question'. The specific name derives from the Latinised surname of Ant Simpson and Mary Lou, in honour of their contributions to the research and conservation of Ediacaran fossil materials."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_quaestio"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_quaestio"
+		}
+	]
+}

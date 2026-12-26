@@ -1,0 +1,347 @@
+{
+  "name": "Alethopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:alethopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_alethopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_alethopteris",
+      "title": "Alethopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Alethopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    T    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    C    ",
+            "    C    ",
+            "    C    ",
+            " CCCSCCC ",
+            "    C    ",
+            "    C    ",
+            "    C    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "    C    ",
+            "    C    ",
+            "A CCBCC A",
+            "    C    ",
+            "    C    ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "    C    ",
+            "   CCC   ",
+            "A CCBCC A",
+            "   CCC   ",
+            "    C    ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "A A B A A",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "  A A A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "  A B A  ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "   BBB   ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "    0    ",
+            "  BBDBB  ",
+            "    B    ",
+            "    B    ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:alethopteris_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:alethopteris_leaves_1[check_decay=true,decayable=false]",
+          "B": "lepidodendron:alethopteris_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "C": "lepidodendron:alethopteris_leaves[check_decay=true,decayable=true]",
+          "D": "minecraft:air",
+          "T": "lepidodendron:alethopteris_strobilus_top",
+          "S": "lepidodendron:alethopteris_strobilus_bottom"
+        },
+        "offset": [
+          1,
+          0,
+          0
+        ]
+      },
+      "modelSlots": {
+        "lepidodendron:alethopteris_log": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_alethopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/alethopteris"
+    }
+  ]
+}

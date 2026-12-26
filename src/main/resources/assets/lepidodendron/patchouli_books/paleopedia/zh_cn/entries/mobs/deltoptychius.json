@@ -1,0 +1,35 @@
+{
+	"name": "Deltoptychius",
+	"read_by_default": true,
+	"icon": "lepidodendron:deltoptychius_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_deltoptychius",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_deltoptychius",
+			"title": "Deltoptychius",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Chimaeriformes$(br)>Deltoptychiidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. gibberuius",
+			"entity": "lepidodendron:prehistoric_flora_deltoptychius",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_deltoptychius",
+			"type": "text",
+			"text": "Deltoptychius is a cartilaginous fish from the Carboniferous. It had a similar appearance to modern day chimaeras, having a long whip like tail and large pectoral fins which it used to glide through the water. It may have lived in deeper water environments due to its large eyes and it probably hunted shellfish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_deltoptychius"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_deltoptychius"
+		}
+	]
+}

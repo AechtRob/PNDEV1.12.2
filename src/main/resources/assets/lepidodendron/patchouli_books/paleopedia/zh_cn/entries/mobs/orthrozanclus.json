@@ -1,0 +1,36 @@
+{
+	"name": "Orthrozanclus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/orthrozanclus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_orthrozanclus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_orthrozanclus",
+			"title": "Orthrozanclus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Mollusca$(br2)>Halkieriidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. reburrus",
+			"entity": "lepidodendron:prehistoric_flora_orthrozanclus",
+			"rotate": false,
+			"scale": 1.125,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_orthrozanclus",
+			"type": "text",
+			"text": "O. reburrus is a species of Orthrozanclus with wild spines along its body. Compared to the Chengjiang version, O. elongata, whose spines were more orderly and similar length, O. reburrus' spines had long spines and a slim body that tapered towards the rear and was convex on the top."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_orthrozanclus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_orthrozanclus"
+		}
+	]
+}

@@ -1,0 +1,48 @@
+{
+	"name": "Orestiacanthus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/orestiacanthus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_orestiacanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_orestiacanthus",
+			"title": "Orestiacanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Symmoriiformes$(br)>Symmoriidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "O. fergusi",
+			"entity": "lepidodendron:prehistoric_flora_orestiacanthus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "O. fergusi",
+			"entity": "lepidodendron:prehistoric_flora_orestiacanthus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "-12.5",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_orestiacanthus",
+			"type": "text",
+			"text": "Orestiacanthus is a stethacanthid shark known from Carboniferous North America of Bear Gulch. It grew to around 30 cm in length, and had a dorsal ornament that looked a little closer to Falcatus, not forming the full anvil like in Stethacanthus, but also not as elongated as in Falcatus."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_orestiacanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_orestiacanthus"
+		}
+	]
+}

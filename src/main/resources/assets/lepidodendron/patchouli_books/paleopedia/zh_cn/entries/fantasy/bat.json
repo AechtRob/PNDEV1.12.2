@@ -1,0 +1,29 @@
+{
+  "name": "Bat",
+  "read_by_default": true,
+  "icon": "minecraft:leather",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_bat",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bat",
+      "title": "Bat",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Bat",
+      "entity": "minecraft:bat{BatFlags:0b}",
+      "rotate": false,
+      "default_rotation": 0,
+      "scale": 1.27,
+      "offset": 0.05
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bat",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

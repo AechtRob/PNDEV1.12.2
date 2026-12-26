@@ -1,0 +1,36 @@
+{
+	"name": "Phlegethontia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phlegethontia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phlegethontia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phlegethontia",
+			"title": "Phlegethontia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Aistopoda$(br)>Phlegethontiidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. linearis",
+			"entity": "lepidodendron:prehistoric_flora_phlegethontia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phlegethontia",
+			"type": "text",
+			"text": "Phlegethontia is an aistopod from the Carboniferous and Permian periods. It looked like a snake but was actually an early stegocephalian, closer to amphibians than reptiles. They were likely semiaquatic animals that hunted fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phlegethontia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phlegethontia"
+		}
+	]
+}
+

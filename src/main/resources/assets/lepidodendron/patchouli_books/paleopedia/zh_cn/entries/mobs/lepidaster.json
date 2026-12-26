@@ -1,0 +1,36 @@
+{
+	"name": "Lepidaster",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lepidaster_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lepidaster",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lepidaster",
+			"title": "Lepidaster",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Echinodermata$(br)>Asteroidea$(br)>Lepidasteridae"
+		},
+		{
+			"type": "entity",
+			"name": "L. grayi",
+			"entity": "lepidodendron:prehistoric_flora_lepidaster",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lepidaster",
+			"type": "text",
+			"text": "Lepidaster is a Silurian echinoderm. It had many arms and looked similar to modern multi armed starfish. It is known from the Wenlock Formation of England. The discovery of Lepidaster revealed that Silurian starfish may have filled a similar range of trophic guilds as modern starfish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lepidaster"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lepidaster"
+		}
+	]
+}

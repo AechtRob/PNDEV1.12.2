@@ -1,0 +1,35 @@
+{
+	"name": "Gerarus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gerarus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gerarus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gerarus",
+			"title": "Gerarus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Archaeorthoptera$(br)>Geraridae"
+		},
+		{
+			"type": "entity",
+			"name": "G. collaris",
+			"entity": "lepidodendron:prehistoric_flora_gerarus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gerarus",
+			"type": "text",
+			"text": "Gerarus is one of the most abundant Carboniferous insects. They had a wingspan of up to 10cm and had sharp spines on its thorax."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gerarus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gerarus"
+		}
+	]
+}

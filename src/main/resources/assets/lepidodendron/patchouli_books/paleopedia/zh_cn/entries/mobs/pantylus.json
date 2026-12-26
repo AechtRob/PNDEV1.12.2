@@ -1,0 +1,35 @@
+{
+	"name": "Pantylus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pantylus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pantylus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pantylus",
+			"title": "Pantylus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Microsauria$(br)>Tetrapoda$(br)>Recumbirostra$(br)>Pantylidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. cordatus",
+			"entity": "lepidodendron:prehistoric_flora_pantylus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pantylus",
+			"type": "text",
+			"text": "Pantylus is a Permian small amphibian that had a short body and a short tail, resembling a small frog. Their limbs were also very short and this animal would have been mostly terrestrial, preying on small invertebrates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pantylus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pantylus"
+		}
+	]
+}

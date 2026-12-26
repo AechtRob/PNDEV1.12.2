@@ -1,0 +1,36 @@
+{
+	"name": "Bunostegos",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bunostegos_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_bunostegos",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bunostegos",
+			"title": "Bunostegos",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Parareptilia$(br)>Procolophonomorpha$(br)>Pareiasauridae"
+		},
+		{
+			"type": "entity",
+			"name": "B. akokanensis",
+			"entity": "lepidodendron:prehistoric_flora_bunostegos",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bunostegos",
+			"type": "text",
+			"text": "Bunostegos is a medium sized pareiasaur reptile that lived in the upper Permian. It had distinctive knobs at the top of its head and a sort of frill on its head. They lived in the desert in the centre of pangaea and they were plant eaters."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_bunostegos"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_bunostegos"
+		}
+	]
+}

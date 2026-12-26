@@ -1,0 +1,59 @@
+{
+	"name": "Primocandelabrum",
+	"read_by_default": true,
+	"icon": "lepidodendron:primocandelabrum_1",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_primocandelabrum",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_primocandelabrum",
+			"title": "Primocandelabrum",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Deep Marine$(br2)>Petalonamae$(br)>Rangeomorpha"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "P. hiemaloranum",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:primocandelabrum_1",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "P. hiemaloranum",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:primocandelabrum_2",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_primocandelabrum",
+			"type": "text",
+			"text": "Primocandelabrum comes from the late Ediacaran, with fossils found in Newfoundland, Canada. They were small, feather-duster petalonamid lifeforms, growing up to 35 cm in height. The generic name derives from the Latin word 'Primus', to mean 'first'; and the word 'candelabrum', due to their morphology."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_primocandelabrum",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/primocandelabrum"
+		}
+	]
+}

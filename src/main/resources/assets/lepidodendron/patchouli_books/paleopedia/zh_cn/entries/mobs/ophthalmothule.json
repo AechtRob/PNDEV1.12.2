@@ -1,0 +1,35 @@
+{
+	"name": "Ophthalmothule",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ophthalmothule_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ophthalmothule",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ophthalmothule",
+			"title": "Ophthalmothule",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Reptilia$(br)>Sauropterygia$(br)>Plesiosauria$(br)>Cryptoclididae"
+		},
+		{
+			"type": "entity",
+			"name": "O. cryostea",
+			"entity": "lepidodendron:prehistoric_flora_ophthalmothule",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ophthalmothule",
+			"type": "text",
+			"text": "Ophthalmothule was found on the island of Spitsbergen in Norway. It was about 5 metres long and lived about 145 million years ago at the end of the Jurassic. It had large eye sockets which means it probably hunted in deep water or at night."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ophthalmothule"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ophthalmothule"
+		}
+	]
+}

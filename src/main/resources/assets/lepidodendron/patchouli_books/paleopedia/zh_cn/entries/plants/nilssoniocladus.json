@@ -1,0 +1,135 @@
+{
+  "name": "Nilssoniocladus",
+  "read_by_default": true,
+  "icon": "lepidodendron:nilssoniocladus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nilssoniocladus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nilssoniocladus",
+      "title": "Nilssoniocladus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Nilssoniocladus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "AF ",
+            "   ",
+            "   "
+          ],
+          [
+            "AC ",
+            "   ",
+            "   "
+          ],
+          [
+            "ACE",
+            "   ",
+            "   "
+          ],
+          [
+            "AC ",
+            "   ",
+            "   "
+          ],
+          [
+            "AC ",
+            "   ",
+            "   "
+          ],
+          [
+            "AG ",
+            "J  ",
+            "   "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "   "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "D  "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "D  "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "   "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "D  "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "D  "
+          ],
+          [
+            "A  ",
+            "B  ",
+            "   "
+          ],
+          [
+            "AI ",
+            "H  ",
+            "   "
+          ],
+          [
+            "AC ",
+            "   ",
+            "   "
+          ],
+          [
+            "AC ",
+            "   ",
+            "   "
+          ],
+          [
+            "A0 ",
+            "   ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:nilssoniocladus_stem[facing=south,topshoot=false]",
+          "A": "minecraft:log[axis=y,variant=oak]",
+          "B": "lepidodendron:nilssoniocladus_stem[facing=east,topshoot=false]",
+          "C": "lepidodendron:nilssoniocladus_stem[facing=south,topshoot=false]",
+          "D": "lepidodendron:nilssoniocladus_shoot_worldgen[check_decay=true,decayable=true,facing=east,vine=false]",
+          "E": "lepidodendron:nilssoniocladus_shoot_worldgen[check_decay=true,decayable=true,facing=south,vine=false]",
+          "F": "lepidodendron:nilssoniocladus_shoot_worldgen[check_decay=true,decayable=true,facing=up,vine=false]",
+          "G": "lepidodendron:nilssoniocladus_stem_ne[facing=south]",
+          "H": "lepidodendron:nilssoniocladus_stem_nw[facing=east,joined=true]",
+          "I": "lepidodendron:nilssoniocladus_stem_se[facing=south]",
+          "J": "lepidodendron:nilssoniocladus_stem_sw[facing=east,joined=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:nilssoniocladus_stem": 0,
+        "lepidodendron:nilssoniocladus_shoot_worldgen": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nilssoniocladus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nilssoniocladus"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Enoploura",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/enoploura_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_enoploura",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_enoploura",
+			"title": "Enoploura",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Echinodermata$(br)>Stylophora$(br)>Mitrata$(br)>Anomalocystitidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. popei",
+			"entity": "lepidodendron:prehistoric_flora_enoploura",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_enoploura",
+			"type": "text",
+			"text": "Enoploura is an enigmatic echinoderm from the Ordovician period. It had a thin tail and a flattened body with little fins at the point where the body meets the tail. The way it moves in life is still debated."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_enoploura"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_enoploura"
+		}
+	]
+}

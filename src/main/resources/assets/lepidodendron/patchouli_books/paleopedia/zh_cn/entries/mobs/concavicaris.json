@@ -1,0 +1,36 @@
+{
+	"name": "Concavicaris",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/concavicaris_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_concavicaris",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_concavicaris",
+			"title": "Concavicaris",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)>Arthropoda$(br)>Thylacocephala$(br)>Concavicarida"
+		},
+		{
+			"type": "entity",
+			"name": "C. submarinus",
+			"entity": "lepidodendron:prehistoric_flora_concavicaris",
+			"rotate": false,
+			"scale": 1.285714,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_concavicaris",
+			"type": "text",
+			"text": "Concavicaris is thylacocephalan from the Devonian to Carboniferous. Multiple famous fossil sites such as Cleveland Shale and Gogo Formation have record of this genus. Some specimens are known from the gut of Cladoselache, showing it probably had an important role in the foodchain."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_concavicaris"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_concavicaris"
+		}
+	]
+}

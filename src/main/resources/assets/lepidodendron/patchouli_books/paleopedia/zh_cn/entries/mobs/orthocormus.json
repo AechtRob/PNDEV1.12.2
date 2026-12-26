@@ -1,0 +1,35 @@
+{
+	"name": "Orthocormus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/orthocormus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_orthocormus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_orthocormus",
+			"title": "Orthocormus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Pachycormiformes$(br)>Pachycormidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. cornutus",
+			"entity": "lepidodendron:prehistoric_flora_orthocormus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_orthocormus",
+			"type": "text",
+			"text": "Orthocormus is a pachycormid fish from the Jurassic period. It was a medium sized fast pursuit predator. Its slim body shape and elongated tail help it swim faster when chasing down prey. Three species of Orthocormus are described, the largest of which, O. cornutus, is just over a metre long. Fossils have been found all over Europe, including the famous Solnhofen Limestone."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_orthocormus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_orthocormus"
+		}
+	]
+}

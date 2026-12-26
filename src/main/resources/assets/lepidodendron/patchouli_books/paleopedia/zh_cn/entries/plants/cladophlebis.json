@@ -1,0 +1,47 @@
+{
+  "name": "Cladophlebis",
+  "read_by_default": true,
+  "icon": "lepidodendron:cladophlebis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cladophlebis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cladophlebis",
+      "title": "Cladophlebis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cladophlebis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:cladophlebis",
+          "A": "minecraft:air"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cladophlebis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cladophlebis"
+    }
+  ]
+}

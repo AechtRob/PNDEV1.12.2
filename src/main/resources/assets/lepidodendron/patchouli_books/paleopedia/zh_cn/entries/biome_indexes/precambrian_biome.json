@@ -1,0 +1,39 @@
+{
+  "name": "Precambrian Biomes",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Precambrian",
+      "biomeIndex": {
+        "precambrian_biomes/archean_caustic": "pf_adv_biomes_precambrian_biome_archean_caustic",
+        "precambrian_biomes/archean_shallow_sea": "pf_adv_biomes_precambrian_biome_archean_shallow_sea",
+        "precambrian_biomes/archean_tide_pools": "pf_adv_biomes_precambrian_archean_beach_mixed",
+        "precambrian_biomes/archean_trench": "pf_adv_biomes_precambrian_biome_archean_trench",
+        "precambrian_biomes/archean_windswept": "pf_adv_biomes_precambrian_biome_archean_windswept",
+        "precambrian_biomes/cryogenian_desert": "pf_adv_biomes_precambrian_biome_cryogenian_desert",
+        "precambrian_biomes/cryogenian_ocean": "pf_adv_biomes_cryogenian_beach_mixed",
+        "precambrian_biomes/ediacaran_extreme_hills": "pf_adv_biomes_precambrian_biome_ediacaran_extreme_hills",
+        "precambrian_biomes/ediacaran_frondose_forest": "pf_adv_biomes_precambrian_biome_ediacaran_frondose_forest",
+        "precambrian_biomes/ediacaran_shallow_reef": "pf_adv_biomes_precambrian_biome_ediacaran_shallow_reef",
+        "precambrian_biomes/ediacaran_sparse_sea": "pf_adv_biomes_precambrian_biome_ediacaran_sparse_sea",
+        "precambrian_biomes/ediacaran_stromatolite_pavement": "pf_adv_biomes_precambrian_biome_ediacaran_stromatolite_pavement",
+        "precambrian_biomes/ediacaran_trench": "pf_adv_biomes_precambrian_biome_ediacaran_trench",
+        "precambrian_biomes/hadean_craters": "pf_adv_biomes_precambrian_biome_hadean_craters",
+        "precambrian_biomes/hadean_lava": "pf_adv_biomes_precambrian_biome_hadean_lava",
+        "precambrian_biomes/hadean_smelts": "pf_adv_biomes_hadean_smelts_mixed",
+        "precambrian_biomes/mesoproterozoic_carpet": "pf_adv_biomes_mesoproterozoic_beach_mixed",
+        "precambrian_biomes/neoproterozoic_plains": "pf_adv_biomes_precambrian_biome_neoproterozoic_plains",
+        "precambrian_biomes/paleoproterozoic_regolith": "pf_adv_biomes_precambrian_biome_paleoproterozoic_regolith",
+        "precambrian_biomes/paleoproterozoic_shallows": "pf_adv_biomes_paleoproterozoic_beach_mixed",
+        "precambrian_biomes/precambrian_biome": "pf_adv_biomes_precambrian_biome_hadean_volcanic",
+        "precambrian_biomes/precambrian_sea": "pf_adv_biomes_precambrian_sea_mixed",
+        "precambrian_biomes/proterozoic_hills": "pf_adv_biomes_precambrian_biome_proterozoic_hills",
+        "precambrian_biomes/proterozoic_rift": "pf_adv_biomes_precambrian_biome_proterozoic_rift",
+        "precambrian_biomes/tonian_sea": "pf_adv_biomes_precambrian_biome_tonian_sea"
+      }
+    }
+  ]
+}

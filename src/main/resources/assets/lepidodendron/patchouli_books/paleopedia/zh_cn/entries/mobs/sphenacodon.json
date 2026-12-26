@@ -1,0 +1,35 @@
+{
+	"name": "Sphenacodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/sphenacodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_sphenacodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_sphenacodon",
+			"title": "Sphenacodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. ferox",
+			"entity": "lepidodendron:prehistoric_flora_sphenacodon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_sphenacodon",
+			"type": "text",
+			"text": "Sphenacodon is a large upper Carboniferous to lower Permian synapsid. It could grow up to 4 m in length, and had a lower sail on its back than the more famous Dimetrodon, and it was probably the apex predator in its region. It died out shortly before the Middle Permian."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_sphenacodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_sphenacodon"
+		}
+	]
+}

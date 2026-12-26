@@ -1,0 +1,80 @@
+{
+  "name": "Sphenopteris Fern",
+  "read_by_default": true,
+  "icon": "lepidodendron:sphenopteris_fern",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sphenopteris_fern",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sphenopteris_fern",
+      "title": "Sphenopteris Fern",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sphenopteris Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sphenopteris_fern"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sphenopteris_fern": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sphenopteris Fern",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sphenopteris_fern"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sphenopteris_fern": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sphenopteris_fern",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sphenopteris_fern"
+    }
+  ]
+}

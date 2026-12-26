@@ -1,0 +1,42 @@
+{
+	"name": "Trimerus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/trimerus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_trimerus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_trimerus",
+			"title": "Trimerus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Homalonotidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. dekayi",
+			"entity": "lepidodendron:prehistoric_flora_trimerus",
+			"rotate": false,
+			"scale": 1.514019,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_trimerus",
+			"type": "text",
+			"text": "Trimerus hails from the Silurian into the Lower Devonian, with fossils found across the globe. It was a small trilobite, growing up to 20 cm in length, although this makes it the largest trilobite in North America. It had triangular cephalon and pygidium, with a thorax made up of 13 segments. The shape of its cephalon suggests a burrowing lifestyle, and was covered in many pores, which may have house small little hair-like structures in life, which would have allowed"
+		},
+
+		{
+			"advancement": "lepidodendron:pf_adv_book_trimerus",
+			"type": "text",
+			"text": "it to sense which parts of its body where under sediment."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_trimerus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_trimerus"
+		}
+	]
+}

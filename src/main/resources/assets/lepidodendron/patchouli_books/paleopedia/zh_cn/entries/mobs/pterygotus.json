@@ -1,0 +1,35 @@
+{
+	"name": "Pterygotus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pterygotus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pterygotus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pterygotus",
+			"title": "Pterygotus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Pterygotioidea$(br)>Pterygotidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. anglicus",
+			"entity": "lepidodendron:prehistoric_flora_pterygotus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pterygotus",
+			"type": "text",
+			"text": "Pterygotus was a giant predatory eurypterid, it possessed appendages in the shape of a paddle, so it probably swam around, hunting for prey. It had enlarged cheliceral claws that would have allowed it to grasp prey, and it had visual acuity similar to modern predatory arthropods. Its tail also exhibited the adaptations of a swimmer, like shrimp. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pterygotus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pterygotus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Saivodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/saivodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_saivodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_saivodus",
+			"title": "Saivodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Ctenacanthiformes"
+		},
+		{
+			"type": "entity",
+			"name": "S. striatus",
+			"entity": "lepidodendron:prehistoric_flora_saivodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_saivodus",
+			"type": "text",
+			"text": "Saivodus is a giant prehistoric ctenacanth shark that lurked among the Carboniferous oceans. It was probably an apex predator that hunted near the surface of the waters."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_saivodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_saivodus"
+		}
+	]
+}

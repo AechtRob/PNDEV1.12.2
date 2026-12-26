@@ -1,0 +1,35 @@
+{
+	"name": "Metaspriggina",
+	"read_by_default": true,
+	"icon": "lepidodendron:metaspriggina_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_metaspriggina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_metaspriggina",
+			"title": "Metaspriggina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Chordata$(br)>Metaspriggiidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. walcotti",
+			"entity": "lepidodendron:prehistoric_flora_metaspriggina",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_metaspriggina",
+			"type": "text",
+			"text": "Metaspriggina is an early chordate that bore similarities to Pikaia and Haikouichthys. It is one of the earliest vertebrates, and it possessed two upward facing eyes and lacked fins. They were probably filter feeders, swimming above the sea floor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_metaspriggina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_metaspriggina"
+		}
+	]
+}

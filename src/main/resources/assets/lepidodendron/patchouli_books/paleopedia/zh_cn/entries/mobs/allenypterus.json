@@ -1,0 +1,35 @@
+{
+	"name": "Allenypterus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/allenypterus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_allenypterus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_allenypterus",
+			"title": "Allenypterus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Actinistia$(br)>Hadronectoridae"
+		},
+		{
+			"type": "entity",
+			"name": "A. montanus",
+			"entity": "lepidodendron:prehistoric_flora_allenypterus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_allenypterus",
+			"type": "text",
+			"text": "Allenypterus is a lobe finned fish from the Bear Gulch Limestone. It had a rain drop shaped body and lived in shallow freshwater environments."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_allenypterus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_allenypterus"
+		}
+	]
+}

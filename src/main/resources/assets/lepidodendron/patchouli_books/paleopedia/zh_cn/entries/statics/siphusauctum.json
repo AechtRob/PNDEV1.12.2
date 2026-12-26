@@ -1,0 +1,117 @@
+{
+	"name": "Siphusauctum",
+	"read_by_default": true,
+	"icon": "lepidodendron:siphusauctum",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_siphusauctum",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_siphusauctum",
+			"title": "Siphusauctum",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Ctenophora$(br)>Siphusauctidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. gregarium",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:siphusauctum"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:siphusauctum": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. gregarium",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:siphusauctum"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:siphusauctum": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. gregarium",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:siphusauctum"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:siphusauctum": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "S. gregarium",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:siphusauctum"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:siphusauctum": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_siphusauctum",
+			"type": "text",
+			"text": "Siphusauctum is a stalked filter feeding animal from the Middle Cambrian. It had a tulip shaped body, the calyx, which it pumped water and filtered out organic contents to be digested."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_siphusauctum",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/siphusauctum"
+		}
+	]
+}

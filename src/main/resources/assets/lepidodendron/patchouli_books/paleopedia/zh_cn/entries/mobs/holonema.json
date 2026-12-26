@@ -1,0 +1,36 @@
+{
+	"name": "Holonema",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/holonema_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_holonema",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_holonema",
+			"title": "Holonema",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Holonematidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. westolli",
+			"entity": "lepidodendron:prehistoric_flora_holonema",
+			"rotate": false,
+			"offset": 0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_holonema",
+			"type": "text",
+			"text": "Holonema is a medium sized placoderm from the Devonian period. H. westolli in particular was found wholly preserved in the Gogo Formation of Australia. They had a massive head shield and wing-like pectoral fins and were likely to be benthic feeders with a specialised snout."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_holonema"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_holonema"
+		}
+	]
+}

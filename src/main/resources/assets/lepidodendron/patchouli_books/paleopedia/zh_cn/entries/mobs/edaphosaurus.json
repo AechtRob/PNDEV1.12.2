@@ -1,0 +1,36 @@
+{
+	"name": "Edaphosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/edaphosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_edaphosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_edaphosaurus",
+			"title": "Edaphosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacomorpha$(br)>Edaphosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "E. cruciger",
+			"entity": "lepidodendron:prehistoric_flora_edaphosaurus",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_edaphosaurus",
+			"type": "text",
+			"text": "Edaphosaurus was a large herbivorous animal which lived in the lower-most Permian period. It had a large sail with many knobs on each spine and was preyed upon by the famous Dimetrodon. Edaphosaurs also existed in the late Carboniferous period, but in this mod are represented there by Remigiomontanus, a smaller sister-species."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_edaphosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_edaphosaurus"
+		}
+	]
+}

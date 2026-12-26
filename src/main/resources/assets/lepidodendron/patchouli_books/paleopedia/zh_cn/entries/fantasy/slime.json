@@ -1,0 +1,29 @@
+{
+  "name": "Slime",
+  "read_by_default": true,
+  "icon": "minecraft:slime_ball",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_slime",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_slime",
+      "title": "Slime",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Slime",
+      "entity": "minecraft:slime",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 2.25,
+      "offset": -0.595
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_slime",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

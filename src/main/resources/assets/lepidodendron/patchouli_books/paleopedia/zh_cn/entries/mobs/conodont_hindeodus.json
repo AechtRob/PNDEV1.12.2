@@ -1,0 +1,38 @@
+{
+	"name": "Hindeodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_hindeodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hindeodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hindeodus",
+			"title": "Hindeodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Triassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Anchignathodontidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "H. cristulus",
+			"mob": "lepidodendron:prehistoric_flora_conodont@hindeodus",
+			"scale": "2.2865",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.41",
+			"shiftY": "23.07"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hindeodus",
+			"type": "text",
+			"text": "Hindeodus is a genus of conodont lived from the Carboniferous to Lower-most Triassic. It is a well-studied conodont that is known from mostly complete teeth rows."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@hindeodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@hindeodus"
+		}
+	]
+}

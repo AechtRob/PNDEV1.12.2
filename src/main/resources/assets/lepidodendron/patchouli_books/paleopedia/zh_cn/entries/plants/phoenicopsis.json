@@ -1,0 +1,131 @@
+{
+  "name": "Phoenicopsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:phoenicopsis_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_phoenicopsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_phoenicopsis",
+      "title": "Phoenicopsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Phoenicopsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["         ", "         ", "         ", "         ", "         "],
+          ["         ", "         ", "         ", "         ", "         "],
+          [
+            "         ",
+            "         ",
+            "  A   A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "  A   A  ",
+            " ABA ABA ",
+            "  A   A  ",
+            "         "
+          ],
+          [
+            "  A   A  ",
+            " AAA AAA ",
+            "AA BAABAA",
+            " AAA AAA ",
+            "  A   A  "
+          ],
+          [
+            "  A   A  ",
+            "  A   A  ",
+            "AA BAB AA",
+            "  A   A  ",
+            "  A   A  "
+          ],
+          [
+            "  A   A  ",
+            "         ",
+            "A   B   A",
+            "         ",
+            "  A   A  "
+          ],
+          [
+            "  A   A  ",
+            "         ",
+            "A   B   A",
+            "         ",
+            "  A   A  "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:phoenicopsis_log[facing=north]",
+          "A": "lepidodendron:phoenicopsis_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:phoenicopsis_log[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_phoenicopsis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/phoenicopsis"
+    }
+  ]
+}

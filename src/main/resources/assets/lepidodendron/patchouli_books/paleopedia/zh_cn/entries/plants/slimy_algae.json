@@ -1,0 +1,46 @@
+{
+  "name": "Algae, Green Slimy",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/slimy_algae_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_green",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_green",
+      "title": "Slimy Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Silurian - Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Slimy Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:slimy_algae_land"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:slimy_algae_land": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_algae_green",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/slimy_algae"
+    }
+  ]
+}

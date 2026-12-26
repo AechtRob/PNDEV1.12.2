@@ -1,0 +1,35 @@
+{
+	"name": "Carolowilhelmina",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/carolowilhelmina_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_carolowilhelmina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_carolowilhelmina",
+			"title": "Carolowilhelmina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "C. geognostica",
+			"entity": "lepidodendron:prehistoric_flora_carolowilhelmina",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_carolowilhelmina",
+			"type": "text",
+			"text": "Carolowilhelmina is an arthrodire placoderm of the Middle Devonian. It was a long snouted pelagic fish. The environment it lived it may have been filled with algae."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_carolowilhelmina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_carolowilhelmina"
+		}
+	]
+}

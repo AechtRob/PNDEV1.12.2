@@ -1,0 +1,35 @@
+{
+	"name": "Menaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:menaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_menaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_menaspis",
+			"title": "Menaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Chimaeriformes$(br)>Menaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. armata",
+			"entity": "lepidodendron:prehistoric_flora_menaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_menaspis",
+			"type": "text",
+			"text": "Menaspis was a cartilaginous holocephalian fish that lived during the Upper Permian in what is now Germany. This small shallow-water marine fish was instantly recognizable by the three pairs of bizarre protrusions on its face."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_menaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_menaspis"
+		}
+	]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Cycadopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:cycadopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cycadopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cycadopteris",
+      "title": "Cycadopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Triassic - ] Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cycadopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            " B     ",
+            "    B B",
+            "       ",
+            "B B    ",
+            "     B "
+          ],
+          [
+            " A     ",
+            " B  ABA",
+            "   0   ",
+            "A A    ",
+            "     A "
+          ],
+          [
+            " A     ",
+            " A  AAA",
+            " B   B ",
+            "AAA  A ",
+            "     A "
+          ],
+          [
+            "       ",
+            " A   A ",
+            " A   A ",
+            " A   A ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            " AABAA ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "  AAA  ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "AIR",
+          "A": "lepidodendron:cycadopteris_log[down=false,east=false,leaves=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:cycadopteris_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:cycadopteris_log": 2,
+        "lepidodendron:cycadopteris_shoot_worldgen": 2
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cycadopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cycadopteris"
+    }
+  ]
+}

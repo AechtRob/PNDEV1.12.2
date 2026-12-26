@@ -1,0 +1,47 @@
+{
+	"name": "Saurichthys (freshwater)",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/saurichthys_freshwater_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_saurichthys_freshwater",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_saurichthys_freshwater",
+			"title": "Saurichthys (freshwater)",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Saurichthyiformes$(br)>Saurichthyidae"
+		},
+		{
+			"type": "entity",
+			"name": "Saurichthys sp.",
+			"entity": "lepidodendron:prehistoric_flora_saurichthys_freshwater",
+			"rotate": false,
+			"offset": -0.2875,
+			"scale": 2.025,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_saurichthys_freshwater",
+			"type": "text",
+			"text": "Saurichthys is a genus of actinopterygian fish once widespread in most of the world during the Triassic.  The genus includes around 40 species from both saltwater and freshwater sediments.  Its long and powerful body and the long slender head, made up of light bones and full of conical teeth, made Saurichthys a particularly hydrodynamic predator, characteristics that allowed it to become one of the most successful marine predators of its time."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_saurichthys_freshwater",
+			"type": "text",
+			"text": "The anal and dorsal fins were moved towards the end of the body to make full use of the propulsion created by the tail while the skin was left bare of scales if not for a few spots along the back. The shape of the body, reminiscent of that of modern day pikes, lead to the hypothesis that this animal must’ve been an ambush predator able of quick bursts of speed, a particularly puzzling issue as animals like those usually require specific environments to survive,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_saurichthys_freshwater",
+			"type": "text",
+			"text": "making their range more specific rather than general, in full opposition to the almost cosmopolitan range of Saurichthys.  Saurichthys is among the earliest known cases of viviparity in actinopterygian fishes, with specimens from Monte San Giorgio (famous Triassic fossil locality from Switzerland and Italy) preserving pregnant females and their unborn embryos."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_saurichthys_freshwater"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_saurichthys_freshwater"
+		}
+	]
+}

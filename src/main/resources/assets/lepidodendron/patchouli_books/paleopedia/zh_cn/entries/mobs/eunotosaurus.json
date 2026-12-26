@@ -1,0 +1,36 @@
+{
+	"name": "Eunotosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eunotosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eunotosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eunotosaurus",
+			"title": "Eunotosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Reptiliomorpha$(br)>Sauropsida"
+		},
+		{
+			"type": "entity",
+			"name": "E. africanus",
+			"entity": "lepidodendron:prehistoric_flora_eunotosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eunotosaurus",
+			"type": "text",
+			"text": "Eunotosaurus is a Permian reptile that could possibly have been related to turtles or parareptiles. It had wide and flat ribs which looked like a primitive turtle shell however, it is possible that these turtle like features evolved separately and it may not have been a primitive turtle relative at all."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eunotosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eunotosaurus"
+		}
+	]
+}
+

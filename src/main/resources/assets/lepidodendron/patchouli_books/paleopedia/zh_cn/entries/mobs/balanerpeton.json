@@ -1,0 +1,35 @@
+{
+	"name": "Balanerpeton",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/balanerpeton_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_balanerpeton",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_balanerpeton",
+			"title": "Balanerpeton",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Temnospondyli$(br)>Dendrerpetontidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. woodi",
+			"entity": "lepidodendron:prehistoric_flora_balanerpeton",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_balanerpeton",
+			"type": "text",
+			"text": "Balanerpeton is a half metre long amphibian from the lower Carboniferous. It may have been capable of hearing high frequency sounds and it would have respired by gulping air instead of expanding its chest to take in air."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_balanerpeton"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_balanerpeton"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Retifacies",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/retifacies_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_retifacies",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_retifacies",
+			"title": "Retifacies",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Artiopoda$(br)>Trilobitomorpha"
+		},
+		{
+			"type": "entity",
+			"name": "R. abnormalis",
+			"entity": "lepidodendron:prehistoric_flora_retifacies",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_retifacies",
+			"type": "text",
+			"text": "Retifacies was a large shelled arthropod with a short cephalic shield and a segmented body. It had biramous appendages which helped it swim as well as a long segmented tail."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_retifacies"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_retifacies"
+		}
+	]
+}

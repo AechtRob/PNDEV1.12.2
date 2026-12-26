@@ -1,0 +1,36 @@
+{
+	"name": "Doryaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/doryaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_doryaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_doryaspis",
+			"title": "Doryaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Heterostraci$(br)>Pteraspidiformes$(br)>Protopteraspididae"
+		},
+		{
+			"type": "entity",
+			"name": "D. nathorsti",
+			"entity": "lepidodendron:prehistoric_flora_doryaspis",
+			"rotate": false,
+			"scale": 1.173913,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_doryaspis",
+			"type": "text",
+			"text": "Doryaspis is a primitive jawless fish which had canteen shaped body armour and branchial plates which extended out and curved downward in a triangular shape. Its name comes from the Greek 'doru' meaning spear and 'aspis' meaning shield, because of the way it looked, having what looks like a spear, extending out from above its mouth. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_doryaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_doryaspis"
+		}
+	]
+}

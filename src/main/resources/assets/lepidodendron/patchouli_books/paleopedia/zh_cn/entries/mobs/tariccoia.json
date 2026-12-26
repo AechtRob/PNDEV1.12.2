@@ -1,0 +1,36 @@
+{
+	"name": "Tariccoia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tariccoia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tariccoia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tariccoia",
+			"title": "Tariccoia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Nektaspida$(br)>Liwiidae"
+		},
+        	{
+            "type": "entity",
+            "name": "T. arrusensis",
+            "entity": "lepidodendron:prehistoric_flora_tariccoia",
+            "rotate": false,
+            "scale": 1.139073,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tariccoia",
+			"type": "text",
+			"text": "Tariccoia comes from the Ordovician, with fossils found in the Monte Argentu Formation, Sardinia, Italy, and the Fezouata Formation, Morocco. It is a small, elongated liwiid and grew up to 6 cm in length. Unlike other liwiids, which have short rounded pygidiums, Tariccoia has a more elongated pointed one, which also bears a more pronounced mid-ridge. The generic name derives from the Latinised surname of M. Taricco, a palaeontologist from Sardinia, Italy."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tariccoia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tariccoia"
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Bellendena",
+  "read_by_default": true,
+  "icon": "lepidodendron:bellendena",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_bellendena",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_bellendena",
+      "title": "Bellendena",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Produces envelopaable seeds on a flowering and fruiting cycle"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bellendena",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:bellendena[flowers=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bellendena": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bellendena (Flowers)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:bellendena[flowers=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:bellendena": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Bellendena (Seeds)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:bellendena_seeds",
+          "A": "minecraft:air"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_bellendena",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/bellendena"
+    }
+  ]
+}

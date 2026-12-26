@@ -1,0 +1,35 @@
+{
+	"name": "Desmatosuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/desmatosuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_desmatosuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_desmatosuchus",
+			"title": "Desmatosuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauria$(br)>Pseudosuchia$(br)>Aetosauria$(br)>Stagonolepididae"
+		},
+		{
+			"type": "entity",
+			"name": "D. spurensis",
+			"entity": "lepidodendron:prehistoric_flora_desmatosuchus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_desmatosuchus",
+			"type": "text",
+			"text": "Desmatosuchus was a genus of aetosaurian archosaur that lived during the Upper Triassic. Fossils of this widespread and abundant animal have been found across the USA, in the Dockum Formation, Chinle Formation, and Post quarry. This heavily armoured herbivore had a shovel-like nose not unlike a pig's, that it may have used to dig up soft vegetation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_desmatosuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_desmatosuchus"
+		}
+	]
+}

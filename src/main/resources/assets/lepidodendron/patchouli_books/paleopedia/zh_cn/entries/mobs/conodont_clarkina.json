@@ -1,0 +1,38 @@
+{
+	"name": "Clarkina",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_clarkina_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_clarkina",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_clarkina",
+			"title": "Clarkina",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian - Triassic$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Gondolellidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Clarkina sp.",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clarkina",
+			"scale": "2.4694",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-29.4",
+			"shiftY": "23.75"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_clarkina",
+			"type": "text",
+			"text": "Clarkina is a genus of conodont known from the Permian to Lower-most Triassic. Some fossils from Japan preserved head materials including in situ teeth rows and eye soft tissues."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clarkina"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@clarkina"
+		}
+	]
+}

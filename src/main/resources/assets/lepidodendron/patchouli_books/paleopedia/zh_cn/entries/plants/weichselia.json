@@ -1,0 +1,153 @@
+{
+  "name": "Weichselia",
+  "read_by_default": true,
+  "icon": "lepidodendron:pachypteris",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_weichselia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_weichselia",
+      "title": "Weichselia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted under water"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Weichselia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pachypteris[deep=true,level=0]",
+          "A": "lepidodendron:pachypteris_stem",
+          "B": "lepidodendron:pachypteris_top",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:pachypteris_top": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Weichselia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pachypteris[deep=true,level=0]",
+          "A": "lepidodendron:pachypteris_stem",
+          "B": "lepidodendron:pachypteris_top",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:pachypteris_top": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Weichselia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pachypteris[deep=true,level=0]",
+          "A": "lepidodendron:pachypteris_stem",
+          "B": "lepidodendron:pachypteris_top",
+          "W": "minecraft:water[level=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:pachypteris_top": 2
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_weichselia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/weichselia"
+    }
+  ]
+}

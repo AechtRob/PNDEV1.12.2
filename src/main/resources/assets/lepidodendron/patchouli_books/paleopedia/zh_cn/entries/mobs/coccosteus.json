@@ -1,0 +1,35 @@
+{
+	"name": "Coccosteus",
+	"read_by_default": true,
+	"icon": "lepidodendron:coccosteus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_coccosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_coccosteus",
+			"title": "Coccosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Coccosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. cuspidatus",
+			"entity": "lepidodendron:prehistoric_flora_coccosteus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coccosteus",
+			"type": "text",
+			"text": "Coccosteus' name comes from the Greek 'kokkos' meaning berry and 'osteon' meaning bone. It was about 24 centimetres in length, and some subspecies may have been freshwater species. Coccosteus had an internal joint between its neck and skull which allowed the mouth to open wider, possibly allowing it to eat larger prey"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_coccosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_coccosteus"
+		}
+	]
+}

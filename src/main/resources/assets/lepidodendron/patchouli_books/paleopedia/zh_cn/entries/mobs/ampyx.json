@@ -1,0 +1,35 @@
+{
+	"name": "Ampyx",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ampyx_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ampyx",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ampyx",
+			"title": "Ampyx",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Raphiophoridae"
+		},
+		{
+			"type": "entity",
+			"name": "A. priscus",
+			"entity": "lepidodendron:prehistoric_flora_ampyx",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ampyx",
+			"type": "text",
+			"text": "Ampyx are trident shaped Ordovician to Silurian trilobites with elongated glabellar and genal spines. Ampyx are interesting due to the discovery of linear fossil clusters with adult individuals all facing the same direction which possibly suggests collective migratory behaviour. Ampyx have been found across the world."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ampyx"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ampyx"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Fadenia sp.",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/fadenia_permotriassic_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_fadenia_permotriassic",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_fadenia_permotriassic",
+			"title": "Fadenia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian - Triassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Eugeneodontida$(br)>Caseodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "F. crenulata",
+			"entity": "lepidodendron:prehistoric_flora_fadenia_permotriassic",
+			"rotate": false,
+			"offset": -0.15625,
+			"scale": 2.131579,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_fadenia_permotriassic",
+			"type": "text",
+			"text": "These Fadenia are species of Caseodonts which lived during the Permian to Triassic periods. They were much smaller than their Carboniferous relative and they only grew to about 1.6-2 metres long, and had a tooth whorl similar to other caseodonts. They mainly inhabited marine environments and probably actively hunted."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_fadenia_permotriassic"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_fadenia_permotriassic"
+		}
+	]
+}

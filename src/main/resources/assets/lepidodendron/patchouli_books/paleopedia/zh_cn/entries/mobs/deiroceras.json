@@ -1,0 +1,36 @@
+{
+	"name": "Deiroceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_deiroceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_deiroceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_deiroceras",
+			"title": "Deiroceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Mollusuca$(br)>Cephalopoda$(br)>Actinocerida$(br)>Ormoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. hollardi",
+			"entity": "lepidodendron:prehistoric_flora_deiroceras",
+			"rotate": false,
+			"offset": 0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_deiroceras",
+			"type": "text",
+			"text": "Deiroceras is a genus of orthocone from the Ordovician to Devonian periods. It was relatively large and looked similar to other orthocones of the time like Orthoceras. It likely hunted prey by waiting in the reefs and pouncing when prey swam by."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_deiroceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_deiroceras"
+		}
+	]
+}

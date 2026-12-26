@@ -1,0 +1,40 @@
+{
+	"name": "Austrolimulus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/austrolimulus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_austrolimulus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_austrolimulus",
+			"title": "Austrolimulus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Chelicerata$(br)>Xiphosura$(br)>Austrolimulidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. fletcheri",
+			"entity": "lepidodendron:prehistoric_flora_austrolimulus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_austrolimulus",
+			"type": "text",
+			"text": "Austrolimulus was Triassic xiphosuran, within family Austrolimulidae, which is related to modern horseshoe crabs (Limulidae). Known from Australia as the name suggests, it is known from freshwater environment unlike modern horseshoe crabs. It had carapace with really long, \"pickaxe-like\" spines, which make the animal about 18 cm wide. It was even called like \"the strangest and most extreme xiphosurid morphologies\"."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_austrolimulus",
+			"type": "text",
+			"text": "These spines probably provided effective motion within fluvial environment."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_austrolimulus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_austrolimulus"
+		}
+	]
+}

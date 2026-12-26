@@ -1,0 +1,56 @@
+{
+  "name": "Sublepidodendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:sublepidodendron",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sublepidodendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sublepidodendron",
+      "title": "Sublepidodendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sublepidodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "T"
+          ],
+          [
+            "S"
+          ],
+          [
+            "S"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sublepidodendron[age=0,bottom=true,stage=0]",
+          "T": "lepidodendron:sublepidodendron[age=0,bottom=false,stage=3]",
+          "S": "lepidodendron:sublepidodendron[age=0,bottom=false,stage=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sublepidodendron": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sublepidodendron",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sublepidodendron"
+    }
+  ]
+}

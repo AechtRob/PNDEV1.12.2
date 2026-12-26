@@ -1,0 +1,40 @@
+{
+	"name": "Lonchidion",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lonchidion_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lonchidion",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lonchidion",
+			"title": "Lonchidion",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic - Late Cretaceous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Hybodontiformes$(br)>Lonchidiidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. selachas",
+			"entity": "lepidodendron:prehistoric_flora_lonchidion",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lonchidion",
+			"type": "text",
+			"text": "Lonchidion was genus of hybodont shark that lived throughout the Mesozoic, from the Triassic to the Cretaceous. Mostly known from teeth and fin spines, it was probably a small hybodont, with some estimates suggesting it could grow up to 25 centimetres in length. Most of the fossil records are known from strata thought to have been deposited in freshwater environments. Lonchidon is not only one of the longest surviving hybodonts,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lonchidion",
+			"type": "text",
+			"text": "it is also the last surviving hybodont, going extinct near the end of the Cretaceous period. Fossils are also known from Hell Creek, which is famous for Tyrannosaurus and Triceratops."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lonchidion"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lonchidion"
+		}
+	]
+}

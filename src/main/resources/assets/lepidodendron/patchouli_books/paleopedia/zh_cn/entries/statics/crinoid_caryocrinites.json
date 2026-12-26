@@ -1,0 +1,45 @@
+{
+	"name": "Caryocrinites",
+	"read_by_default": true,
+	"icon": "lepidodendron:crinoid_caryocrinites",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_crinoid_caryocrinites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_crinoid_caryocrinites",
+			"title": "Caryocrinites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Blastozoa$(br)>Eocrinoidea$(br)>Rhombifera$(br)>Caryocrinitidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "C. ornatus",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:crinoid_caryocrinites",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_caryocrinites",
+			"type": "text",
+			"text": "Caryocrinites is a crinoid looking blastoid that grew relatively tall. It had a bulb on the end of its stalk with arms extending from it. It probably lived a life similar to other crinoids and blastoids."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_caryocrinites",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_caryocrinites"
+		}
+	]
+}

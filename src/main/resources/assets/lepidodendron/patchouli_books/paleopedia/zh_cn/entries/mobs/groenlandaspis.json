@@ -1,0 +1,36 @@
+{
+	"name": "Groenlandaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/groenlandaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_groenlandaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_groenlandaspis",
+			"title": "Groenlandaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Groenlandaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "G. howittensis",
+			"entity": "lepidodendron:prehistoric_flora_groenlandaspis",
+			"rotate": false,
+			"scale": 1.372881,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_groenlandaspis",
+			"type": "text",
+			"text": "Groenlandaspis is a rare example of a fossil that gives us insight into the colouration of the animal when it lived. Because of this, we know that Groenlandaspis was rusty red on the top with a countershade of white. In life, it probably was a benthic feeder, swimming along the seafloor."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_groenlandaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_groenlandaspis"
+		}
+	]
+}

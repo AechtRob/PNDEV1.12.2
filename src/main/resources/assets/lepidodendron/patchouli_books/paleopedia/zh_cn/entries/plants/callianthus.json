@@ -1,0 +1,47 @@
+{
+  "name": "Callianthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:callianthus_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_callianthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_callianthus",
+      "title": "Callianthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed at water surface of one-block deep water, over dirt, clay or sand; spreads if there is light."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Callianthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:callianthus",
+          "A": "minecraft:water[level=0]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_callianthus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/callianthus"
+    }
+  ]
+}

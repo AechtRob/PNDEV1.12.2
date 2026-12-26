@@ -1,0 +1,35 @@
+{
+	"name": "Lochmanolenellus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lochmanolenellus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lochmanolenellus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lochmanolenellus",
+			"title": "Lochmanolenellus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobita$(br)>Redlichiida$(br)>Biceratopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. subquadratus",
+			"entity": "lepidodendron:prehistoric_flora_lochmanolenellus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lochmanolenellus",
+			"type": "text",
+			"text": "Lochmanolenellus was a Cambrian bottom dwelling trilobite which had a pentangular cephalon and lived by scourging the sea floor for food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lochmanolenellus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lochmanolenellus"
+		}
+	]
+}

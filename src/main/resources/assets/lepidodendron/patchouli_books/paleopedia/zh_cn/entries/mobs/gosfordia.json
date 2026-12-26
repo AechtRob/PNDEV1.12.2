@@ -1,0 +1,36 @@
+{
+	"name": "Gosfordia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gosfordia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gosfordia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gosfordia",
+			"title": "Gosfordia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Sarcopterygii$(br)>Dipnoi"
+		},
+        	{
+            "type": "entity",
+            "name": "G. truncata",
+            "entity": "lepidodendron:prehistoric_flora_gosfordia",
+            "rotate": false,
+            "offset": 0.009375,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gosfordia",
+			"type": "text",
+			"text": "Gosfordia is a lungfish known from the Triassic period of Australia. It is characterised by a large broad body, with a large caudal fin. This animal grew to around half a metre long and lived in freshwater environments."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gosfordia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gosfordia"
+		}
+	]
+}

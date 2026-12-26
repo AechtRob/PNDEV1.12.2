@@ -1,0 +1,47 @@
+{
+	"name": "Erasipteroides",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/erasipteroides_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_erasipteroides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_erasipteroides",
+			"title": "Erasipteroides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Insecta$(br)>Erasipteridae"
+		},
+		{
+            "type": "entity",
+            "name": "E. valentini",
+            "entity": "lepidodendron:prehistoric_flora_erasipteroides",
+            "rotate": false,
+            "scale": 1.396552,
+            "offset": -0.009375,
+            "default_rotation": 0
+       	},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_erasipteroides_nymph",
+			"scale": "3.7806",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-7.75",
+			"shiftY": "16.76"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_erasipteroides",
+			"type": "text",
+			"text": "Erasipteroides is a griffinfly known from the Hagen-Vorhalle locality of the upper Carboniferous. It is known from a partial fossil, which preserved most of the body, head, and wings. It was a small griffinfly, much smaller than Meganeura, growing up to 30 cm in wingspan."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_erasipteroides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_erasipteroides"
+		}
+	]
+}

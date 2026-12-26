@@ -1,0 +1,35 @@
+{
+	"name": "Claudiosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/claudiosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_claudiosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_claudiosaurus",
+			"title": "Claudiosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Reptilia$(br)>Eosuchia$(br)>Claudiosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. germaini",
+			"entity": "lepidodendron:prehistoric_flora_claudiosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_claudiosaurus",
+			"type": "text",
+			"text": "Claudiosaurus is a diapsid reptile from the Permian period. It had a longer body and tail and grew up to 60 cm in length. They were also adapted for aquatic life and probably spent most of their time in the water, coming onto land sometimes only to lay its eggs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_claudiosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_claudiosaurus"
+		}
+	]
+}

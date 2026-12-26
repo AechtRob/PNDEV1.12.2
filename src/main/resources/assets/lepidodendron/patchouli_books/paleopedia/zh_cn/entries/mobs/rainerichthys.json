@@ -1,0 +1,36 @@
+{
+	"name": "Rainerichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rainerichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rainerichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rainerichthys",
+			"title": "Rainerichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Iniopterygia$(br)>Iniopterygidae"
+		},
+		{
+			"type": "entity",
+			"name": "R. zangerli",
+			"entity": "lepidodendron:prehistoric_flora_rainerichthys",
+			"rotate": false,
+			"scale": 1.094595,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rainerichthys",
+			"type": "text",
+			"text": "Rainerichthys, is a Carboniferous iniopterygian fish that had a specialised bottom jaw whorl. Like its other iniopterygian cousins, it looked superficially like flying fish, though it would not have \"flown\" out of the water. This entire group is limited to the carboniferous."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rainerichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rainerichthys"
+		}
+	]
+}

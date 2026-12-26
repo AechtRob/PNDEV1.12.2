@@ -1,0 +1,40 @@
+{
+	"name": "Triopus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/triopus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_triopus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_triopus",
+			"title": "Triopus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Artiopoda$(br)>Vicissicaudata$(br)>Cheloniellida"
+		},
+        	{
+            "type": "entity",
+            "name": "T. draboviensis",
+            "entity": "lepidodendron:prehistoric_flora_triopus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_triopus",
+			"type": "text",
+			"text": "Triopus draboviensis comes from the Ordovician, with fossils found in the Letná Formation, Czech Republic, and the Fezouata Formation, Morocco. It is a small globular cheloniellid, growing up to 4 - 6 cm in length. Triopus is unique from other cheloniellids in that its body is a lot more domed. It was also the first cheloniellid to be described and named all the way back in 1872, although due to the incompleteness of the original fossil,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_triopus",
+			"type": "text",
+			"text": "it took until 1998 for it to be placed in the cheloniellid order, which was further supported when more complete fossil material was found in 2006."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_triopus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_triopus"
+		}
+	]
+}

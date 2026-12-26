@@ -1,0 +1,35 @@
+{
+	"name": "Kootenayscolex",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kootenayscolex_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kootenayscolex",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kootenayscolex",
+			"title": "Kootenayscolex",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Annelida"
+		},
+		{
+			"type": "entity",
+			"name": "K. barbarensis",
+			"entity": "lepidodendron:prehistoric_flora_kootenayscolex",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kootenayscolex",
+			"type": "text",
+			"text": "Kootenayscolex was discovered in the Cambrian Burgess Shale in 2018. It is thought to have been an annelid worm, which lived in the sea. It has many bristles along its sides, probably to aid movement. They grew up to around 3cm long, and are thought to have sifted the sediments on the sea floor, filtering them for food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kootenayscolex"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kootenayscolex"
+		}
+	]
+}

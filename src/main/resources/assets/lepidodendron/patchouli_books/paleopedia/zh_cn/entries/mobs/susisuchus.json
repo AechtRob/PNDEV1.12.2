@@ -1,0 +1,36 @@
+{
+  "name": "Susisuchus",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/susisuchus_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_susisuchus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_susisuchus",
+      "title": "Susisuchus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Crocodylomorpha$(br)>Crocodyliformes$(br)>Susisuchidae"
+    },
+    {
+      "type": "entity",
+      "name": "Susisuchus sp.",
+      "entity": "lepidodendron:prehistoric_flora_susisuchus",
+      "rotate": false,
+      "scale": 0.933333,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_susisuchus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_susisuchus"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "mob": "lepidodendron:prehistoric_flora_susisuchus"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+	"name": "Ichthyosarcolites",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bivalve_ichthyosarcolites_icon.png",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
+			"title": "Ichthyosarcolites",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Ichthyosarcolitidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "I. triangularis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_ichthyosarcolites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_ichthyosarcolites": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "I. triangularis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_ichthyosarcolites"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_ichthyosarcolites": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
+			"type": "text",
+			"text": "Ichthyosarcolites is a genus of mollusk rudist that lived during the Late Cretaceous, with fossils being found across Eurasia and part of Africa. Ichthyosarcolites is part of an informal group known as 'recumbents', meaning that they lay flat on top of the substrate."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_ichthyosarcolites",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_ichthyosarcolites"
+		}
+	]
+}

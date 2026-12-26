@@ -1,0 +1,36 @@
+{
+	"name": "Eusthenopteron",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eusthenopteron_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eusthenopteron",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eusthenopteron",
+			"title": "Eusthenopteron",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tristichopteridae"
+		},
+		{
+			"type": "entity",
+			"name": "E. foordi",
+			"entity": "lepidodendron:prehistoric_flora_eusthenopteron",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eusthenopteron",
+			"type": "text",
+			"text": "Eusthenopteron is an ancient lobe finned fish and while it is wildly associated with the transition to tetrapods, the animal was strictly aquatic. However, Eusthenopteron shared many features with the early tetrapods such as having internal nostrils and teeth with infolded enamel."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eusthenopteron"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eusthenopteron"
+		}
+	]
+}

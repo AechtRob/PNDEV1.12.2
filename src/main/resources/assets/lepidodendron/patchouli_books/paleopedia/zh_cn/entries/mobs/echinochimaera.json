@@ -1,0 +1,48 @@
+{
+	"name": "Echinochimaera",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/echinochimaera_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_echinochimaera",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_echinochimaera",
+			"title": "Echinochimaera",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Chimaeriformes$(br)>Echinochimaeridae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "E. meltoni",
+			"entity": "lepidodendron:prehistoric_flora_echinochimaera{PNType:\"male\",AgeTicks:48000}",
+			"label": "Male",
+			"scale": "1",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "E. meltoni",
+			"entity": "lepidodendron:prehistoric_flora_echinochimaera{PNType:\"female\",AgeTicks:48000}",
+			"label": "Female",
+			"scale": "1",
+			"shiftX": "5.5",
+			"shiftY": "-13.5",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_echinochimaera",
+			"type": "text",
+			"text": "Echinochimaera is a Carboniferous holocephalian with fossils known from Beach Gulch Montana. Its name means prickly chimaera, referencing the spines that lined its body and tail. The genus shows a high amount of sexual dimorphism with males looking wildly different from females. The males were more spiny and larger than the female specimens."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_echinochimaera"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_echinochimaera"
+		}
+	]
+}

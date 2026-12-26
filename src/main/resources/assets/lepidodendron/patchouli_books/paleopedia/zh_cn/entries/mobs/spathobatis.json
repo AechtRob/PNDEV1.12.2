@@ -1,0 +1,35 @@
+{
+	"name": "Spathobatis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/spathobatis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_spathobatis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_spathobatis",
+			"title": "Spathobatis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Rhinopristiformes$(br)>$(o)Rhinobatidae (?)"
+		},
+		{
+			"type": "entity",
+			"name": "S. bugesiacus",
+			"entity": "lepidodendron:prehistoric_flora_spathobatis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_spathobatis",
+			"type": "text",
+			"text": "Spathobatis is a batoid from the Middle Jurassic of Germany. It had a body shape similar to guitarfish, although its classification among the rhinobatids is questionable. It was highly specialised for seafloor life, with a mouth on the bottom of its body and eyes on top. Its flattened teeth were specialised for eating shellfish and it also had a longer nose that could be used for probing the seafloor for food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_spathobatis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_spathobatis"
+		}
+	]
+}

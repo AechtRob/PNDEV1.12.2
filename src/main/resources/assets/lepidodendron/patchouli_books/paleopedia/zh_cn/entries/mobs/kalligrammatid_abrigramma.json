@@ -1,0 +1,38 @@
+{
+	"name": "Abrigramma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kalligrammatid_abrigramma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalligrammatid_abrigramma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalligrammatid_abrigramma",
+			"title": "Abrigramma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "A. calophleba",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@abrigramma",
+			"scale": "2.4232",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "6.39",
+			"shiftY": "9.88"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_abrigramma",
+			"type": "text",
+			"text": "Abrigramma is a genus of kalligrammatid lacewing described from Yixian Formation, Early Cretaceous of Liaoning, China. It had large forewings that can completely hide smaller hindwings. Simple dark eyespots may be present in wings although it is hard to identify."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@abrigramma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@abrigramma"
+		}
+	]
+}

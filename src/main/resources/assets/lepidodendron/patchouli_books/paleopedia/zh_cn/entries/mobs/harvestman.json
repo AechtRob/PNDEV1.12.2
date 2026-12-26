@@ -1,0 +1,35 @@
+{
+	"name": "Harvestman",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/harvestman_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_harvestman",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_harvestman",
+			"title": "Harvestman",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian - Present$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>$(o)Opiliones"
+		},
+		{
+			"type": "entity",
+			"name": "Opiliones",
+			"entity": "lepidodendron:prehistoric_flora_harvestman",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_harvestman",
+			"type": "text",
+			"text": "Harvestmen are arachnids characterised by a small elliptical body and eight long legs, that extend from its fused body. They have a single pair of eyes in the middle of the cephalothorax. They are non venomous carnivorous animals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_harvestman"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_harvestman"
+		}
+	]
+}

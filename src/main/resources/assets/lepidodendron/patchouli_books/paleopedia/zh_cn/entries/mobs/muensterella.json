@@ -1,0 +1,35 @@
+{
+	"name": "Muensterella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/muensterella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_muensterella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_muensterella",
+			"title": "Muensterella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Mollusca$(br)>Cephalopoda$(br)>Octopoda$(br)>Muensterellidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. scutellaris",
+			"entity": "lepidodendron:prehistoric_flora_muensterella",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_muensterella",
+			"type": "text",
+			"text": "Muensterella is genus of cephalopod from the Jurassic. It belongs to group included within octopod, so it is related to the octopus. According to rare soft tissue preservation, despite its classification, it had the appearance of a cuttlefish. Its ecology is thought to be an ambush predator like cuttlefish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_muensterella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_muensterella"
+		}
+	]
+}

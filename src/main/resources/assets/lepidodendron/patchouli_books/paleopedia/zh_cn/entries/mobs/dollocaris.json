@@ -1,0 +1,40 @@
+{
+	"name": "Dollocaris",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dollocaris_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dollocaris",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dollocaris",
+			"title": "Dollocaris",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Crustacea$(br)>Thylacocephala$(br)>Concavidarida$(br)>Dollocarididae"
+		},
+		{
+			"type": "entity",
+			"name": "D. ingens",
+			"entity": "lepidodendron:prehistoric_flora_dollocaris",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dollocaris",
+			"type": "text",
+			"text": "Dollocaris is a thylacocephalan arthropod from the Jurassic. The larger species, D. ingens from La Voulte exceeds 30 cm, making it one of the largest members of the group. It is characterised by large eyes with around 18,000 lenses on each,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dollocaris",
+			"type": "text",
+			"text": " and 3 pairs of raptorial appendages, meaning it was an active predator. Some researchers had examined eye function and resulted that eyes worked in illuminated environment. However, La Voulte is still considered as dim-light environment according to other fossil findings, so it is possible that was still able to move to deeper area, or just ported from shallower environment."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dollocaris"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dollocaris"
+		}
+	]
+}

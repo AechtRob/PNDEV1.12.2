@@ -1,0 +1,35 @@
+{
+	"name": "Gonioceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_gonioceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gonioceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gonioceras",
+			"title": "Gonioceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Actinocerida$(br)>Gonioceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. anceps",
+			"entity": "lepidodendron:prehistoric_flora_gonioceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gonioceras",
+			"type": "text",
+			"text": "Gonioceras is a nautiloid with a broad, low shell, flattened ventrally and convexly rounded. The flattened shell suggests that Gonioceras may have been a benthic organism. It may have slowly swam around near the seafloor in search of food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gonioceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gonioceras"
+		}
+	]
+}

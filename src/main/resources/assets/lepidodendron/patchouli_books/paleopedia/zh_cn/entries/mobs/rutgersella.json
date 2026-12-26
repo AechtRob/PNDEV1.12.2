@@ -1,0 +1,41 @@
+{
+	"name": "Rutgersella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rutgersella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rutgersella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rutgersella",
+			"title": "Rutgersella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "R. truexi",
+			"entity": "lepidodendron:prehistoric_flora_rutgersella",
+			"rotate": false,
+			"scale": 1.265625,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rutgersella",
+			"type": "text",
+			"text": "Rutgersella is a problematic fossil which comes from the upper Silurian Period, Pennsylvania. The reasoning for its problematic position in the Silurian is that it resembles the Proarticulata, like Dickinsonia, a phylum which went extinct at the end of the Ediacaran Period, some 95 Mya. This suggests it may be a very late surviving proarticulate, not only giving credence to the idea that the biota of the Ediacaran didn't all go extinct at once near the end of the"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rutgersella",
+			"type": "text",
+			"text": "Ediacaran period as many scientists used to believe, but would also be an example of what is known as an 'extinction debt', or as its more commonly known as, 'dead clade walking', where the original habitat the species evolved in has long since been destroyed by many changes, but the species, genus, or in this case phylum, lingers on in an ever shrinking pocket of safety."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rutgersella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rutgersella"
+		}
+	]
+}

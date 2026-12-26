@@ -1,0 +1,37 @@
+{
+	"name": "Marmolatella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/marmolatella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_marmolatella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_marmolatella",
+			"title": "Marmolatella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Jurassic$(br2)>Mollusca$(br)>Gastropoda$(br)>Cycloneritida$(br)>Delphinulopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "Marmolatella sp.",
+			"entity": "lepidodendron:prehistoric_flora_marmolatella",
+			"rotate": false,
+			"scale": 1.396552,
+			"offset": -0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_marmolatella",
+			"type": "text",
+			"text": "Marmolatella is a medium-sized sea snail known from the Americas, Europe, and Asia. Its temporal range extends from at least the Carboniferous to the Jurassic. However, there is also a chance that Marmolatella could've stretched back farther to the Devonian."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_marmolatella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_marmolatella"
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+  "components": [
+    {
+      "type": "custom",
+      "class": "net.lepidodendron.util.patchouli.DragonPreview",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

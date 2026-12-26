@@ -1,0 +1,37 @@
+{
+	"name": "Eophrynus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/trigonotarbid_eophrynus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_trigonotarbid_eophrynus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_trigonotarbid_eophrynus",
+			"title": "Eophrynus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>Trigonotarida$(br)>Eophrynidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. prestvicii",
+			"entity": "lepidodendron:prehistoric_flora_trigonotarbid_eophrynus",
+			"rotate": false,
+			"scale": 1.231245,
+			"offset": 0.005594,
+			"default_rotation": 15
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_trigonotarbid_eophrynus",
+			"type": "text",
+			"text": "Eophrynus is a Carboniferous trigonotarbid, whose name means 'dawn whip spider'. It was small, but standard sized trigonotarbid, growing up to 2.5 cm in length. Eophrynus were similar to modern spiders but could not produce silk and their abdomen was made up of small plates and spikes."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_trigonotarbid_eophrynus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_trigonotarbid_eophrynus"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Gantarostrataspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gantarostrataspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gantarostrataspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gantarostrataspis",
+			"title": "Gantarostrataspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Galeaspida$(br)>Huananaspidiformes$(br)>Gantarostrataspididae"
+		},
+		{
+			"type": "entity",
+			"name": "G. geni",
+			"entity": "lepidodendron:prehistoric_flora_gantarostrataspis",
+			"rotate": false,
+			"scale": 1.132867,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gantarostrataspis",
+			"type": "text",
+			"text": "Gantarostrataspis is a medium sized galeaspid jawless fish. It had a weirdly shaped head armour with a long protrusion at the end of its head which it may have used to sift through the sand."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gantarostrataspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gantarostrataspis"
+		}
+	]
+}

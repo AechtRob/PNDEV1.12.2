@@ -1,0 +1,44 @@
+{
+	"name": "Gigantocapulus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bivalve_inoceramus_gigantocapulus_icon.png",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
+			"title": "Gigantocapulus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Gastropoda$(br)>Gigantocapulidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "G. giganteus",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:bivalve_inoceramus_gigantocapulus",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
+			"type": "text",
+			"text": "Gigantocapulus was a large Late Cretaceous limpet gastropod from what is modern day Japan and New Zealand. Gigantocapulus lived a sedentary filter-feeding life, living off a parasitic relationship with Inoceramid clams. Gigantocapulus could grow at least 20 cm in length, though some were able to grow as large as 40 cm. Increased planktic growth from the Upper Jurassic onwards allowed for filter feeding bivalves and gastropods to reach massive sizes."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/gigantocapulus"
+		}
+	]
+}

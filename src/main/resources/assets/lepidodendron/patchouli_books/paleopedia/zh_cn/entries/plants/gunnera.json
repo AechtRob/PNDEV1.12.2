@@ -1,0 +1,75 @@
+{
+  "name": "Gunnera",
+  "read_by_default": true,
+  "icon": "lepidodendron:gunnera_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_gunnera",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_gunnera",
+      "title": "Gunnera",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Gunnera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " D ",
+            " D ",
+            " D ",
+            "   ",
+            " D ",
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            " F ",
+            "ACB",
+            "ACB",
+            "ACB",
+            "ACB",
+            "ACB",
+            "ACB",
+            "ACB",
+            " E "
+          ],
+          [
+            "   ",
+            "   ",
+            "   ",
+            "   ",
+            " 0 ",
+            "   ",
+            "   ",
+            "   ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "A": "lepidodendron:gunnera_leaves[facing=north]",
+          "B": "lepidodendron:gunnera_leaves[facing=south]",
+          "C": "lepidodendron:gunnera_shoot_flower[east=true,north=true,south=true,up=true,west=true]",
+          "D": "lepidodendron:gunnera_leaves[facing=up]",
+          "E": "lepidodendron:gunnera_leaves[facing=east]",
+          "F": "lepidodendron:gunnera_leaves[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_gunnera",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/gunnera"
+    }
+  ]
+}

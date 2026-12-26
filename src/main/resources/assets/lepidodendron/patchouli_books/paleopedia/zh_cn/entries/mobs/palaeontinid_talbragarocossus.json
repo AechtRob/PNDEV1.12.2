@@ -1,0 +1,38 @@
+{
+	"name": "Talbragarocossus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeontinid_talbragarocossus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeontinid_talbragarocossus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeontinid_talbragarocossus",
+			"title": "Talbragarocossus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Palaeontinidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "T. jurassicus",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@talbragarocossus",
+			"scale": "4.3649",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "7.5",
+			"shiftY": "5.91"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeontinid_talbragarocossus",
+			"type": "text",
+			"text": ""
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@talbragarocossus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@talbragarocossus"
+		}
+	]
+}

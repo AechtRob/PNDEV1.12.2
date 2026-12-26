@@ -1,0 +1,35 @@
+{
+	"name": "Alacaris",
+	"read_by_default": true,
+	"icon": "lepidodendron:alacaris_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_alacaris",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_alacaris",
+			"title": "Alacaris",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Fuxianhuiida$(br)>Chengjiangocarididae"
+		},
+		{
+			"type": "entity",
+			"name": "A. mirabilis",
+			"entity": "lepidodendron:prehistoric_flora_alacaris",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_alacaris",
+			"type": "text",
+			"text": "Alacaris is a fuxianhuiid arthropod from the Cambrian. They reached 12 cm in length and its front limbs were used for feeding, using the rhythmic movement of the legs to bring food towards the mouth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_alacaris"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_alacaris"
+		}
+	]
+}

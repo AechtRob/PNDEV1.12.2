@@ -1,0 +1,35 @@
+{
+	"name": "Basiloceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_basiloceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_basiloceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_basiloceras",
+			"title": "Basiloceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Oncoceratida$(br)>Acleistoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. goliath",
+			"entity": "lepidodendron:prehistoric_flora_basiloceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_basiloceras",
+			"type": "text",
+			"text": "Basiloceras is an orthocone cephalopod from the Devonian period. It had a much shorter shell than other orthocones and it would have moved around in an upright stance, like other orthocones. (The larger orthocones could not be in an upright stance for this mod due to minecraft's limitations, but they could've in real life.)"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_basiloceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_basiloceras"
+		}
+	]
+}

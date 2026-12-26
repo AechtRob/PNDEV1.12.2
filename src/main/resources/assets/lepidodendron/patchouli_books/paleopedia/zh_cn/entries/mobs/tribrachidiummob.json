@@ -1,0 +1,41 @@
+{
+	"name": "Tribrachidium",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tribrachidiummob_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tribrachidiummob",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tribrachidiummob",
+			"title": "Tribrachidium",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)>Trilobozoa$(br)>Tribrachididae"
+		},
+		{
+			"type": "entity",
+			"name": "T. heraldicum",
+			"entity": "lepidodendron:prehistoric_flora_tribrachidiummob",
+			"rotate": false,
+			"scale": 1.34375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tribrachidiummob",
+			"type": "text",
+			"text": "Tribrachidium heraldicum comes from the late Ediacaran, with fossils found in the Flinders Ranges, South Australia; Dniester River, Ukraine; Sonia Formation, India, and the White Sea, Russia. It is a small, rounded lifeform, growing up to 4 cm in diameter. It is noted for its 3 large lobe structures, giving it a rare tri-radial symmetry, something not seen in modern phyla."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tribrachidiummob",
+			"type": "text",
+			"text": "The generic name derives from the Greek word 'tria', to mean 'three'; the Latin word 'brachium', to mean 'arm'; and the diminutive suffix of 'idium'. The specific name derives from the well known heraldic triskelion design, due to the similarities in the design and appearance of Tribrachidium from above."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tribrachidiummob"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tribrachidiummob"
+		}
+	]
+}

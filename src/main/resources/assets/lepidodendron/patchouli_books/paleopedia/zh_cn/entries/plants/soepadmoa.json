@@ -1,0 +1,136 @@
+{
+  "name": "Soepadmoa",
+  "read_by_default": true,
+  "icon": "lepidodendron:soepadmoa_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_soepadmoa",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_soepadmoa",
+      "title": "Soepadmoa",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Soepadmoa",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AAAAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "AAAAAAAAA",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "    A    "
+          ],
+          [
+            "    A    ",
+            "  AAAAA  ",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "AAAA0AAAA",
+            " AAAAAAA ",
+            " AAAAAAA ",
+            "  AAAAA  ",
+            "    A    "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:soepadmoa_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:soepadmoa_leaves[check_decay=false,decayable=false]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_soepadmoa",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/soepadmoa"
+    }
+  ]
+}

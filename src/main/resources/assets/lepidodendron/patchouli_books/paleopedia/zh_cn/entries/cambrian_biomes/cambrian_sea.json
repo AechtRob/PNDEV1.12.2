@@ -1,0 +1,17 @@
+{
+  "name": "Ocean",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_cambrian.png",
+  "category": "lepidodendron:cambrian/cambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Cambrian Ocean$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cambrian_biomes/cambrian_sea",
+      "registry": "lepidodendron:cambrian_sea"
+    }
+  ]
+}

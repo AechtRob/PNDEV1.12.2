@@ -1,0 +1,35 @@
+{
+	"name": "Uralichas",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/uralichas_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_uralichas",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_uralichas",
+			"title": "Uralichas",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Lichida$(br)>Lichidae"
+		},
+		{
+			"type": "entity",
+			"name": "U. hispanicus",
+			"entity": "lepidodendron:prehistoric_flora_uralichas",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_uralichas",
+			"type": "text",
+			"text": "Uralichas is a large Ordovician trilobite from the Iberian peninsula and Morocco. It is well distinguished to other large trilobites for its elongated telson and its odd cephalon shape. Uralichas fossils suggest that they could've grown as large as 66 cm in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_uralichas"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_uralichas"
+		}
+	]
+}

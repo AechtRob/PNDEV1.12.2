@@ -1,0 +1,36 @@
+{
+	"name": "Onychodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/onychodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_onychodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_onychodus",
+			"title": "Onychodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Onychodontida$(br)>Onychodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. sigmoides",
+			"entity": "lepidodendron:prehistoric_flora_onychodus",
+			"rotate": false,
+			"scale": 1.08,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_onychodus",
+			"type": "text",
+			"text": "Onychodus is a sarcopterygian predatory fish. Its bottom jaw had razor sharp, tusk-like teeth of which some jutted outwards. It is believed to have been an ambush predator, hiding among the Devonian reefs and lunging at passing prey. Its posterior dorsal fin was very powerful, allowing for quick capture of prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_onychodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_onychodus"
+		}
+	]
+}

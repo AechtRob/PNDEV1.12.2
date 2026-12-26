@@ -1,0 +1,36 @@
+{
+	"name": "Shaihuludia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/shaihuludia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_shaihuludia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_shaihuludia",
+			"title": "Shaihuludia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Annelida$(br)>Polychaeta"
+		},
+		{
+			"type": "entity",
+			"name": "S. shurikeni",
+			"entity": "lepidodendron:prehistoric_flora_shaihuludia",
+			"rotate": false,
+			"scale": 1.572816,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_shaihuludia",
+			"type": "text",
+			"text": "Shaihuludia was discovered as recently as 2023 and was named after the giant sandworms in the novel \"Dune\". It was found in the Cambrian Langston Formation's Spence Shale, in modern Idaho. It was an annelid worm, which grew to around 8 cm long, which is quite long for similar animals from this time. It seems to be related to other annelids with bristles along their lengths, but in the case of Shaihuludia the bristles were developed into extraordinary blade-like plates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_shaihuludia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_shaihuludia"
+		}
+	]
+}

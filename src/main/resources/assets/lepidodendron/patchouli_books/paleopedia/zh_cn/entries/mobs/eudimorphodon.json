@@ -1,0 +1,35 @@
+{
+	"name": "Eudimorphodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eudimorphodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eudimorphodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eudimorphodon",
+			"title": "Eudimorphodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Pterosauria$(br)>Eudimorphodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. ranzii",
+			"entity": "lepidodendron:prehistoric_flora_eudimorphodon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eudimorphodon",
+			"type": "text",
+			"text": "One of the oldest known pterosaurs, Eudimorphodon ranzii lived during the Upper Triassic in what is now Italy. Several skeletons of this animal have been found, including those of juveniles. Its name, meaning \"true two shapes of teeth\", refers to the different types of teeth in its mouth. Some of its teeth were perfectly suited to catch fish (and fish remains found in their stomach lend support to this), while other teeth are better for chewing hard-shelled insects."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eudimorphodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eudimorphodon"
+		}
+	]
+}

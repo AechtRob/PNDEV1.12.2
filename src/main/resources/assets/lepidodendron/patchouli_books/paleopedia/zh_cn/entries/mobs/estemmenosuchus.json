@@ -1,0 +1,35 @@
+{
+	"name": "Estemmenosuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/estemmenosuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_estemmenosuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_estemmenosuchus",
+			"title": "Estemmenosuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Dinocephalia$(br)>Estemmenosuchidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. uralensis",
+			"entity": "lepidodendron:prehistoric_flora_estemmenosuchus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_estemmenosuchus",
+			"type": "text",
+			"text": "Estemmenosuchus, whose name meant 'crowned crocodile' was a Permian dinocephalian. It had many horn like structures on its head which it may have used as a display to other Estemmenosuchus. They could grow to 3m in length and they were herbivorous, similar to modern hippos."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_estemmenosuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_estemmenosuchus"
+		}
+	]
+}

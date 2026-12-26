@@ -1,0 +1,37 @@
+{
+	"name": "Muhichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/muhichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_muhichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_muhichthys",
+			"title": "Muhichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Ctenosquamata$(br)>Acanthomorpha"
+		},
+        	{
+            "type": "entity",
+            "name": "M. cordobai",
+            "entity": "lepidodendron:prehistoric_flora_muhichthys",
+            "rotate": false,
+            "offset": -0.2875,
+            "scale": 1.883721,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_muhichthys",
+			"type": "text",
+			"text": "Muhichthys was a ray-finned fish discovered in the Muhi Quarry in Mexico. In Prehistoric Nature, it appears in both the Early and Late Cretaceous. It is named after the quarry it was found in alongside the Greek word for 'fish'. The holotype was about 8 centimetres long, making them rather small. The holotype of the species is a complete specimen giving us a good look at its skeleton."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_muhichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_muhichthys"
+		}
+	]
+}

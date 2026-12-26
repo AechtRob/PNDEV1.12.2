@@ -1,0 +1,50 @@
+{
+  "name": "Scytophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:scytophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_scytophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_scytophyllum",
+      "title": "Scytophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Scytophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:scytophyllum[check_decay=false,decayable=false]",
+          "A": "lepidodendron:scytophyllum_top[check_decay=false,decayable=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:scytophyllum_top": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_scytophyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/scytophyllum"
+    }
+  ]
+}

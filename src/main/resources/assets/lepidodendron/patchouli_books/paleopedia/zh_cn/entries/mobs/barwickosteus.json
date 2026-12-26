@@ -1,0 +1,36 @@
+{
+	"name": "Barwickosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/barwickosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_barwickosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_barwickosteus",
+			"title": "Barwickosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira"
+		},
+		{
+			"type": "entity",
+			"name": "Barwickosteus sp.",
+			"entity": "lepidodendron:prehistoric_flora_barwickosteus",
+			"rotate": false,
+			"scale": 1.182482,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_barwickosteus",
+			"type": "text",
+			"text": "Barwickosteus was a placoderm discovered in the Aztec Siltstone of Antarctica, dating back to the Devonian. Its name is a reference to 'Richard Essex Barwick' a member of the original Victoria University Antarctic Expeditions and the Greek word for Bone. Its head armour is estimated to have been 4 centimetres long, though a few specimens that are about 6 centimetres could also be attributed to this species."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_barwickosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_barwickosteus"
+		}
+	]
+}

@@ -1,0 +1,100 @@
+{
+	"name": "Namapoikia",
+	"read_by_default": true,
+	"icon": "lepidodendron:namapoikia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_namapoikia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_namapoikia",
+			"title": "Namapoikia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Porifera (?)"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. rietoogensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namapoikia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namapoikia": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. rietoogensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namapoikia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namapoikia": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. rietoogensis",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namapoikia"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namapoikia": 2
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_namapoikia",
+			"type": "text",
+			"text": "Namapoikia rietoogensis comes from the upper Ediacaran, with fossils found from the Zaris Formation, Namibia. It is a large organism, getting up to 1 m at its widest. It is unique in possibly being the earliest calcareous organism, growing in spurts inside fissures of thrombolites. Alongside this, is general morphology has seen it tentatively assigned to the sponges in multiple studies, but other have noted a possible affinity with coralomorphs, a simple microbial"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_namapoikia",
+			"type": "text",
+			"text": "colony, akin to that of a thrombolite. Despite these multiple other interpretations, the sponge affinity still prevails"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_namapoikia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/namapoikia"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Botrychiopsis",
+  "read_by_default": true,
+  "icon": "lepidodendron:botrychiopsis",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_botrychiopsis",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_botrychiopsis",
+      "title": "Botrychiopsis",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous [ - Permian]$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Botrychiopsis",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:botrychiopsis",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:botrychiopsis": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_botrychiopsis",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/botrychiopsis"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "傀儡",
+  "category": "lepidodendron:fantasy",
+  "icon": "minecraft:pumpkin",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "傀儡",
+      "text": "傀儡是一种人造生物，可以通过将方块按照一定的模式组合起来而获得生命。"
+    },
+    {
+      "type": "lepidodendron:vanilla_list",
+      "title": "傀儡",
+      "mob0": "guano_golem",
+      "trigger0": "lepidodendron:pf_adv_book_guano_golem",
+      "mob1": "villager_golem",
+      "trigger1": "lepidodendron:pf_adv_book_iron_golem",
+      "mob2": "snowman",
+      "trigger2": "lepidodendron:pf_adv_book_snow_golem",
+      "mob3": "wither",
+      "trigger3": "lepidodendron:pf_adv_book_wither"
+    }
+  ]
+}

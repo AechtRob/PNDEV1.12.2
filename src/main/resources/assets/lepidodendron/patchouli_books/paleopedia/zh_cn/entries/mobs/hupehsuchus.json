@@ -1,0 +1,35 @@
+{
+	"name": "Hupehsuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hupehsuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hupehsuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hupehsuchus",
+			"title": "Hupehsuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Hupehsuchia$(br)>Hupehsuchidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. nanchangensis",
+			"entity": "lepidodendron:prehistoric_flora_hupehsuchus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hupehsuchus",
+			"type": "text",
+			"text": "Hupehsuchus is a hupehsuchid from Hubei Province, China that lived in the Lower Triassic. It had finely ordered osteoderms, polydactylus flippers, and a whale-like throat pouched speculated to be used to filter feed. Although this marine reptile resembles some strange ichthyosaur, it was only vaguely related to them. Its and Nanchangosaurus' unusual anatomy has warranted the construction of unique order of Hupesuchia."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hupehsuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hupehsuchus"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Hermanophyton",
+  "read_by_default": true,
+  "icon": "lepidodendron:hermanophyton",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hermanophyton",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hermanophyton",
+      "title": "Hermanophyton",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Hermanophyton",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:hermanophyton[check_decay=false,decayable=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:hermanophyton": 3
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hermanophyton",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/hermanophyton"
+    }
+  ]
+}

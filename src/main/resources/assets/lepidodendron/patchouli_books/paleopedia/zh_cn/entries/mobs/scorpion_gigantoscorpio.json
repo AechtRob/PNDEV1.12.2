@@ -1,0 +1,37 @@
+{
+	"name": "Gigantoscorpio",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/scorpion_gigantoscorpio_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_scorpion_gigantoscorpio",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_scorpion_gigantoscorpio",
+			"title": "Gigantoscorpio",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Chelicerata$(br)>Arachnida$(br)>Scorpiones$(br)>Gigantoscorpionidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. willsi",
+			"entity": "lepidodendron:prehistoric_flora_scorpion_gigantoscorpio",
+			"rotate": false,
+			"offset": -0.190625,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_scorpion_gigantoscorpio",
+			"type": "text",
+			"text": "Gigantoscorpio is a scorpion from the lower Carboniferous Glencartholm Volcanic Beds Formation of Scotland (United Kingdom). It is thought to have grown up to 24 cm long, with some estimates going up to 44 cm, and it possesses many of the same features as modern day scorpions such as the claws and the tail stinger."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_scorpion_gigantoscorpio"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_scorpion_gigantoscorpio"
+		}
+	]
+}

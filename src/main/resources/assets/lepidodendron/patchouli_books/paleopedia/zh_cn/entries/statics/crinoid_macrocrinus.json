@@ -1,0 +1,46 @@
+{
+	"name": "Macrocrinus",
+	"read_by_default": true,
+	"icon": "lepidodendron:crinoid_macrocrinus",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_crinoid_macrocrinus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_crinoid_macrocrinus",
+			"title": "Macrocrinus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Monobathrida$(br)>Batocrinidae"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "M. konincki",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "1" ],
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:crinoid_macrocrinus",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_macrocrinus",
+			"type": "text",
+			"text": "Macrocrinus is a batocrinid crinoid that comes from the lower Carboniferous, with fossils found in the Borden Formation/Group, USA."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crinoid_macrocrinus",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/crinoid_macrocrinus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Gorgonops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gorgonops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gorgonops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gorgonops",
+			"title": "Gorgonops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Gorgonopsia$(br)>Gorgonopsidae"
+		},
+		{
+			"type": "entity",
+			"name": "G. torvus",
+			"entity": "lepidodendron:prehistoric_flora_gorgonops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gorgonops",
+			"type": "text",
+			"text": "Gorgonops is a Permian gorgonopsid. Its fossils were found in South Africa and it was a medium sized animal. It had sabre-like front teeth and it had legs which supported the body from below, giving it more effective locomotion and increasing its speed, helping it chase down prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gorgonops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gorgonops"
+		}
+	]
+}

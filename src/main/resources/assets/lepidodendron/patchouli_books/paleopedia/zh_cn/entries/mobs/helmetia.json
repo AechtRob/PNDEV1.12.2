@@ -1,0 +1,36 @@
+{
+	"name": "Helmetia",
+	"read_by_default": true,
+	"icon": "lepidodendron:helmetia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_helmetia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_helmetia",
+			"title": "Helmetia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobitomorpha$(br)>Conciliterga"
+		},
+		{
+			"type": "entity",
+			"name": "H. expansa",
+			"entity": "lepidodendron:prehistoric_flora_helmetia",
+			"rotate": false,
+			"scale": 1.35,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_helmetia",
+			"type": "text",
+			"text": "Helmetia was a Cambrian trilobitomorph that possessed a large flat carapace that covered its entire body and head. Its fossils are incredibly rare and poorly known. Its carapace was separated into many segments each ending with angled spike. Because of this, it was inferred to have been a slow swimmer."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_helmetia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_helmetia"
+		}
+	]
+}

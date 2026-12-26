@@ -1,0 +1,36 @@
+{
+	"name": "Henodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/henodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_henodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_henodus",
+			"title": "Henodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Sauropterygia$(br)>Placodontia$(br)>Henodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. chelyops",
+			"entity": "lepidodendron:prehistoric_flora_henodus",
+			"rotate": false,
+			"scale": 1.072848,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_henodus",
+			"type": "text",
+			"text": "Henodus chelyops was a placodont reptile that lived during the Upper Triassic in what is now southern Germany. It is the only placodont so far discovered in non-marine deposits, suggesting it lived in brackish or freshwater lagoons. Specialised baleen-like denticles in the animal's mouth suggest it fed by scraping off and filtering algae from the mud."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_henodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_henodus"
+		}
+	]
+}

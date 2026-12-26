@@ -1,0 +1,36 @@
+{
+	"name": "Phlebolepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phlebolepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phlebolepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phlebolepis",
+			"title": "Phlebolepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Agnatha$(br)>Thelodonti$(br)>Phlebolepidiformes$(br)>Phlebolepididae"
+		},
+		{
+			"type": "entity",
+			"name": "P. elegans",
+			"entity": "lepidodendron:prehistoric_flora_phlebolepis",
+			"rotate": false,
+			"scale": 1.194444,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phlebolepis",
+			"type": "text",
+			"text": "Phlebolepis was a small, jawless thelodont that lived during the upper Silurian. Its remains have been found across much of northern Europe as well as in Russia, with particularly whole specimens having been found in Estonia."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phlebolepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phlebolepis"
+		}
+	]
+}

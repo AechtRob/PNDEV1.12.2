@@ -1,0 +1,35 @@
+{
+	"name": "Elrathia",
+	"read_by_default": true,
+	"icon": "lepidodendron:elrathia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_elrathia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_elrathia",
+			"title": "Elrathia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Trilobita$(br)>Ptychopariida$(br)>Alokistocaridae"
+		},
+		{
+			"type": "entity",
+			"name": "E. kingii",
+			"entity": "lepidodendron:prehistoric_flora_elrathia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_elrathia",
+			"type": "text",
+			"text": "Elrathia was a trilobite that likely occupied the exaerobic zone of the deep waters. It probably foraged for food in the benthic environments using its antenna."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_elrathia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_elrathia"
+		}
+	]
+}

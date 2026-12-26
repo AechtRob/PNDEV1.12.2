@@ -1,0 +1,863 @@
+{
+  "name": "Lepidodendron",
+  "read_by_default": true,
+  "icon": "lepidodendron:sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lepidodendron",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lepidodendron",
+      "title": "Lepidodendron",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous-Permian$(br2)$(l)Propagation:$() $(l:basics/collecting_plants)Spore-bearing plants$(/l)$(br2)$(l)Growth:$() Grows from a sapling which can be planted on all dirt-like blocks."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lepidodendron",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      A      ",
+            "     ABA     ",
+            "      A      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      A      ",
+            "     ADA     ",
+            "    AEBEA    ",
+            "     ADA     ",
+            "      A      ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "    A   A    ",
+            "      A      ",
+            "     ABA     ",
+            "      A      ",
+            "    A   A    ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "   AAA AAA   ",
+            "   ABAAABA   ",
+            "   AABABAA   ",
+            "    AABAA    ",
+            "   AABABAA   ",
+            "   ABAAABA   ",
+            "   AAA AAA   ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "      A      ",
+            "     AAA     ",
+            "   AAADAAA   ",
+            "  A  ADA  A  ",
+            "  A   D   A  ",
+            " AAA ADA AAA ",
+            "AAEEEEBEEEEAA",
+            " AAA ADA AAA ",
+            "  A   D   A  ",
+            "  A  ADA  A  ",
+            "   AAADAAA   ",
+            "     AAA     ",
+            "      A      "
+          ],
+          [
+            "      A      ",
+            "     C C     ",
+            "   A     A   ",
+            "  A   A   A  ",
+            "             ",
+            " C         C ",
+            "A  A  B  A  A",
+            "             ",
+            "             ",
+            "  A   A   A  ",
+            "   A     A   ",
+            "     C       ",
+            "      A      "
+          ],
+          [
+            "      C      ",
+            "             ",
+            "         C   ",
+            "          C  ",
+            "             ",
+            "             ",
+            "C     B     C",
+            "             ",
+            "             ",
+            "  C          ",
+            "         C   ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      B      ",
+            "     BBB     ",
+            "      B      ",
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ],
+          [
+            "             ",
+            "             ",
+            "             ",
+            "             ",
+            "      D      ",
+            "      B      ",
+            "    EB0BE    ",
+            "      B      ",
+            "      D      ",
+            "             ",
+            "             ",
+            "             ",
+            "             "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:woodenlog[facing=south]",
+          "A": "lepidodendron:treeleaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:woodenlog[facing=south]",
+          "C": "lepidodendron:lepidodendron_strobilus[facing=down]",
+          "D": "lepidodendron:woodenlog[facing=up]",
+          "E": "lepidodendron:woodenlog[facing=west]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidodendron 1",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  D  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  D  ",
+            " DAD ",
+            "  D  ",
+            "     "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            "  D  ",
+            " DDD ",
+            " DAD ",
+            " DDD ",
+            "  D  "
+          ],
+          [
+            " DDD ",
+            "DDDDD",
+            "DDADD",
+            "DDDDD",
+            " DDD "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AAA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "  C  ",
+            "  A  ",
+            "BA0AB",
+            "  A  ",
+            "  C  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:woodenlog[facing=south]",
+          "A": "lepidodendron:woodenlog[facing=south]",
+          "B": "lepidodendron:woodenlog[facing=west]",
+          "C": "lepidodendron:woodenlog[facing=up]",
+          "D": "lepidodendron:treeleaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Young Lepidodendron 2",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            " D ",
+            "DAD",
+            " D "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            " C ",
+            "B0B",
+            " C "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:woodenlog[facing=south]",
+          "A": "lepidodendron:woodenlog[facing=south]",
+          "B": "lepidodendron:woodenlog[facing=west]",
+          "C": "lepidodendron:woodenlog[facing=up]",
+          "D": "lepidodendron:treeleaves[check_decay=true,decayable=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidodendron",
+      "type": "text",
+      "text": "Lepidodendron is the namesake for the Order of arborescent (tree-like) lycopsids which flourished in the Carboniferous period. They were related to modern Isoetes as well as more distantly to club mosses. Lepidodendron itself is well-known in the fossil record, and the name refers to the fossil stems and leaves as well as being applied to the whole-plant itself. The plants grew very tall, up to 50 m, with bases over 1 m wide, and formed a thick trunk-like stem covered"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidodendron",
+      "type": "text",
+      "text": "in the spiralled pattern of discarded leaf-bases, leading to them sometimes being called \"scale trees\". The various types of Lepidodendrale are often distinguished by these leaf-scar patterns. This outermost layers of leaf-bases became hard, somewhat like some pine bark, and the stems became somewhat woody with age to support their great size, but were not formed mostly of wood, with the centres of them being more like a hard pith and the trees were probably reasonably"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidodendron",
+      "type": "text",
+      "text": "flexible. The plant grew initially without expanding its crown, which only expanded at maturity into a network of branching smaller shoots and leaves upon the tips of which were produced the spore-bearing strobili. These strobili were similar to long, thin pine cones in shape and texture, up to over 50 cm in length (the fossils of these are known as \"Lepidostrobus\"). These trees did not form extensive roots, but had massive underground stem-like attachments"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidodendron",
+      "type": "text",
+      "text": "to hold them in place, called \"Stigmaria\", with root-like filaments on them. The leaves of these trees (\"Lepidophylloides\" or \"Cyperites\" depending on the preservation or shape)were long and thin with one central vein, and only present on young shoots. They formed a major part of the flora of the lush coal swamps of the Carboniferous, going extinct in most locations towards the end of the Carboniferous but clinging on in the relict coal swamps of Cathaysia"
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lepidodendron",
+      "type": "text",
+      "text": "during the Permian and going extinct finally by the end of the Permian. We do not know how fast these plants grew or if they died after setting spores. The dense burying of these trees in often-anoxic swamp conditions, and a comparative lack of fungi and bacteria capable of breaking their woody tissue down, led to the greatest period of coal-formation on earth."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lepidodendron"
+    }
+  ]
+}

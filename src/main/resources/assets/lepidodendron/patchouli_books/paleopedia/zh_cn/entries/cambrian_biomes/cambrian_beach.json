@@ -1,0 +1,17 @@
+{
+  "name": "Gravels",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_cambrian.png",
+  "category": "lepidodendron:cambrian/cambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Cambrian Gravels$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cambrian_biomes/cambrian_beach",
+      "registry": "lepidodendron:cambrian_beach"
+    }
+  ]
+}

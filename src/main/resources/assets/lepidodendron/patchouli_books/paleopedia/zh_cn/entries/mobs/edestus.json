@@ -1,0 +1,35 @@
+{
+	"name": "Edestus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/edestus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_edestus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_edestus",
+			"title": "Edestus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Eugeneodontida$(br)>Edestidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. heinrichi",
+			"entity": "lepidodendron:prehistoric_flora_edestus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_edestus",
+			"type": "text",
+			"text": "Edestus is a large eugeneodont from the Carboniferous period. It is characterised by its unique tooth whorls, and only a single whorl appeared in the midline of each jaw. Its tooth whorls were likely adapted to allow it to more easily slice up prey, which would get stuck in its mouth, making them easier to cut up and eat."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_edestus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_edestus"
+		}
+	]
+}

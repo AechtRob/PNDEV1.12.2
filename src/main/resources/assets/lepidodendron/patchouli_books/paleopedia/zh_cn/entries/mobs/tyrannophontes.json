@@ -1,0 +1,37 @@
+{
+	"name": "Tyrannophontes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tyrannophontes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tyrannophontes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tyrannophontes",
+			"title": "Tyrannophontes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Malacostraca$(br)>Stomatopoda"
+		},
+		{
+			"type": "entity",
+			"name": "T. theridion",
+			"entity": "lepidodendron:prehistoric_flora_tyrannophontes",
+			"rotate": false,
+			"offset": -0.015625,
+			"scale": 1.045161,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tyrannophontes",
+			"type": "text",
+			"text": "Tyrannophontes is an early shrimp from the Carboniferous Mazon Creek fossil beds, Illinois (USA). It is a small mantis shrimp, growing up to 13.5 cm in length. It is suggested to be a benthopelagic predator, meaning it would have swum just above the seafloor during hunts, and pulling its prey up to it using the standard raptorial appendages that mantis shrimp have."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tyrannophontes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tyrannophontes"
+		}
+	]
+}

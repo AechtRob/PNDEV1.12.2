@@ -1,0 +1,36 @@
+{
+	"name": "Torpedaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/torpedaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_torpedaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_torpedaspis",
+			"title": "Torpedaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha(br)>Heterostraci(br)>Cyathaspidiformes$(br)>Torpedaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "T. elongata",
+			"entity": "lepidodendron:prehistoric_flora_torpedaspis",
+			"rotate": false,
+			"scale": 1.472727,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_torpedaspis",
+			"type": "text",
+			"text": "Torpedaspis is a genus of jawless fish from the Silurian period. They had a distinct torpedo like body, hence their naming. They were most likely to be bottom dwelling animals and these fish could grow up around 30cm in length"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_torpedaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_torpedaspis"
+		}
+	]
+}

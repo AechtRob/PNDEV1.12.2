@@ -1,0 +1,35 @@
+{
+	"name": "Casineria",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/casineria_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_casineria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_casineria",
+			"title": "Casineria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>$(o)Amniota (?)"
+		},
+		{
+			"type": "entity",
+			"name": "C. kiddi",
+			"entity": "lepidodendron:prehistoric_flora_casineria",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_casineria",
+			"type": "text",
+			"text": "Casineria is a small tetrapod from the Carboniferous period, it was seen as a transitional fossil between amphibian and reptile. Its small size would have given it an advantage in hunting invertebrates."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_casineria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_casineria"
+		}
+	]
+}

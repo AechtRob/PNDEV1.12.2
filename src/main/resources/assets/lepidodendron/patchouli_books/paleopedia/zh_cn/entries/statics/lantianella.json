@@ -1,0 +1,73 @@
+{
+	"name": "Lantianella",
+	"read_by_default": true,
+	"icon": "lepidodendron:lantianella",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_lantianella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lantianella",
+			"title": "Lantianella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (early Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Cnidarian (?)"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Lantianella sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:lantianella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:lantianella": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Lantianella sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:lantianella"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:lantianella": 1
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lantianella",
+			"type": "text",
+			"text": "Lantianella comes from the early Ediacaran, with fossils found from Lantian Formation, South China. It is a cone-shaped lifeform, and could grow up to around 5.5 cm in height, and possibly partook in filter feeding from the surrounding water. The generic name derives from the place name 'Lantian', near to were the fossils were found."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lantianella",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/lantianella"
+		}
+	]
+}

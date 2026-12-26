@@ -1,0 +1,41 @@
+{
+	"name": "Proterosuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/proterosuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_proterosuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_proterosuchus",
+			"title": "Proterosuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauriformes$(br)>Proterosuchidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. fergusi",
+			"entity": "lepidodendron:prehistoric_flora_proterosuchus",
+			"rotate": false,
+			"scale": 1.095541,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_proterosuchus",
+			"type": "text",
+			"text": "Proterosuchus fergusi was described by Robert Broom in 1903, and its name means \"Fergus' First Crocodile\". It lived during the Lower Triassic period in what is today South Africa. It was one of the earliest members of the crocodylomorphs known, although it is unclear whether it lived terrestrially or semi-aquatically like modern crocodiles."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_proterosuchus",
+			"type": "text",
+			"text": "Although it seems adapted for some aspects of semi-aquatic hunting, it appears to have lived in an arid environment and is thought to have fed on a generalist carnivorous diet, including land creatures and fish. It grew up to 3.5 or 4m long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_proterosuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_proterosuchus"
+		}
+	]
+}

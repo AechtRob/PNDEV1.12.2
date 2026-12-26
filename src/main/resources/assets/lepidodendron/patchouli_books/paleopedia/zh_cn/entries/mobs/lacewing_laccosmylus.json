@@ -1,0 +1,38 @@
+{
+	"name": "Laccosmylus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/lacewing_laccosmylus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lacewing_laccosmylus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lacewing_laccosmylus",
+			"title": "Laccosmylus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Saucrosmylidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "L. latizonus",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@laccosmylus",
+			"scale": "3.3231",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.38",
+			"shiftY": "12.12"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lacewing_laccosmylus",
+			"type": "text",
+			"text": "Laccosmylus is a genus of lacewing from Jiulongshan Formation, Middle Jurassic of Inner Mongolia, China. The three species in this genus are only known from wings, characterised by an undulant outer margin."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@laccosmylus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lacewing@laccosmylus"
+		}
+	]
+}

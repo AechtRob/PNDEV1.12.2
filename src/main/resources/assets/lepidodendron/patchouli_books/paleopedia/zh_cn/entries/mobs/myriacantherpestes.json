@@ -1,0 +1,35 @@
+{
+	"name": "Myriacantherpestes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/myriacantherpestes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_myriacantherpestes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_myriacantherpestes",
+			"title": "Myriacantherpestes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Arthropoda$(br)>Diplopoda$(br)>Euphoberiida$(br)>Euphoberiidae"
+		},
+		{
+			"type": "entity",
+			"name": "M. ferox",
+			"entity": "lepidodendron:prehistoric_flora_myriacantherpestes",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_myriacantherpestes",
+			"type": "text",
+			"text": "Myriacantherpestes was a 30 cm (or just under 1 foot) long euphoberiid millipede that lived during the Carboniferous. It was characterised by having numerous spines growing from its body segments. Due to its strange appearance, a species in this group was originally mistaken as cycad seed! In its relative Euphoberia, aggregation behaviour is known, so - admittedly speculatively - juvenile Myriacantherpestes might also have gathered together in groups"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_myriacantherpestes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_myriacantherpestes"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Dvinia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/dvinia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_dvinia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dvinia",
+			"title": "Dvinia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Cynodontia$(br)>Dviniidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. prima",
+			"entity": "lepidodendron:prehistoric_flora_dvinia",
+			"rotate": false,
+			"scale": 1.396552,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dvinia",
+			"type": "text",
+			"text": "Dvinia is a cynodont found on the northern Dvina River in Russia which lived during the Upper Permian. It was a small omnivore and had a set of small incisors in its mouth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_dvinia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_dvinia"
+		}
+	]
+}

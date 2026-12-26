@@ -1,0 +1,95 @@
+{
+	"name": "Namacalathus",
+	"read_by_default": true,
+	"icon": "lepidodendron:namacalathus",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_namacalathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_namacalathus",
+			"title": "Namacalathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. hermanastes",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namacalathus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namacalathus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. hermanastes",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namacalathus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namacalathus": 4
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "N. hermanastes",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:namacalathus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:namacalathus": 8
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_namacalathus",
+			"type": "text",
+			"text": "Namacalathus is a problematic metazoan animal from the Ediacaran. It may have been an ancestor to brachiopods and worms and it may have also lived alongside Cloudina."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_namacalathus",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/namacalathus"
+		}
+	]
+}

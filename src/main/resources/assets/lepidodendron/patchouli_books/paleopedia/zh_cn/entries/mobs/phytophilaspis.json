@@ -1,0 +1,40 @@
+{
+	"name": "Phytophilaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phytophilaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phytophilaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phytophilaspis",
+			"title": "Phytophilaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Artiopoda$(br)>Trilobitomorpha$(br)>Xandarellida"
+		},
+		{
+			"type": "entity",
+			"name": "P. pergamena",
+			"entity": "lepidodendron:prehistoric_flora_phytophilaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phytophilaspis",
+			"type": "text",
+			"text": "Phytophilaspis pergamena comes from the lower Cambrian, with fossils found in the Sinsk Formation, Russia. It is a small xandarellid trilobitomorph, growing up to 14 cm in length. Whilst Phytophilaspis has many features in common with trilobites, it has many features that set it apart from trilobites, from the notable reduced thorax, which itself is fused with the cephalon and the astonishingly large pygidium. It would have live in shallow marine areas,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phytophilaspis",
+			"type": "text",
+			"text": "which is further supported by it being found alongside algal remains, which itself may have fed on. The generic name derives from the Greek words 'phyton', to mean 'plant'; 'phileo', to mean 'love'; and 'aspis', to mean 'shield'. The specific name derives directly from the Latin word 'perqamena', to mean 'parchment'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phytophilaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phytophilaspis"
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Jerseyanthus",
+  "read_by_default": true,
+  "icon": "lepidodendron:jerseyanthus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_jerseyanthus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_jerseyanthus",
+      "title": "Jerseyanthus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Jerseyanthus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "  B  ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            "     ",
+            " BA  ",
+            "     "
+          ],
+          [
+            "  B  ",
+            " BA  ",
+            " ABAB",
+            " AAA ",
+            "     "
+          ],
+          [
+            "  A  ",
+            " AAA ",
+            "AA0AA",
+            " AAA ",
+            "  A  "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:jerseyanthus_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:jerseyanthus_leaves[check_decay=false,decayable=false]",
+          "B": "lepidodendron:jerseyanthus_flower[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_jerseyanthus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/jerseyanthus"
+    }
+  ]
+}

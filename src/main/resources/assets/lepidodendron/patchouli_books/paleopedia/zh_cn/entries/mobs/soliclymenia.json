@@ -1,0 +1,36 @@
+{
+	"name": "Soliclymenia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/soliclymenia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_soliclymenia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_soliclymenia",
+			"title": "Soliclymenia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonoidia$(br)>Clymeniidia$(br)>Glatziellidae"
+		},
+        	{
+            "type": "entity",
+            "name": "S. paradoxa",
+            "entity": "lepidodendron:prehistoric_flora_soliclymenia",
+            "rotate": false,
+            "scale": 1.636364,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_soliclymenia",
+			"type": "text",
+			"text": "Soliclymenia is a Devonian ammonite discovered by Schindewolf in 1937. It is known from multiple species however the one represented in the mod, S. paradoxa, is most recognizable for the triangular coiling of its shell."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_soliclymenia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_soliclymenia"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Asaphus",
+	"read_by_default": true,
+	"icon": "lepidodendron:asaphus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_asaphus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_asaphus",
+			"title": "Asaphus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Trilobita$(br)>Asaphida$(br)>Asaphidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. expansus",
+			"entity": "lepidodendron:prehistoric_flora_asaphus",
+			"rotate": false,
+			"scale": 1.327869,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_asaphus",
+			"type": "text",
+			"text": "Asaphus' headshield and tailshield are semicircular and without a border and are roughly the same size. It had small protruding eyes raised on a stalk. Its name comes from the Greek asaphes(indistinct)."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_asaphus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_asaphus"
+		}
+	]
+}

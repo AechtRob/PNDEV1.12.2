@@ -1,0 +1,17 @@
+{
+  "name": "Polar Lakes",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_carboniferous.png",
+  "category": "lepidodendron:carboniferous/carboniferous_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Carboniferous Polar Lakes$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "carboniferous_biomes/carboniferous_polar_lakes",
+      "registry": "lepidodendron:carboniferous_polar_lakes"
+    }
+  ]
+}

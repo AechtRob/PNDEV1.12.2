@@ -1,0 +1,43 @@
+{
+  "name": "Hornwort",
+  "read_by_default": true,
+  "icon": "lepidodendron:montsechia_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_montsechia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_montsechia",
+      "title": "Hornwort",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Placed at water surface of water 1 block deep; spreads if there is light."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Hornwort",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:montsechia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_montsechia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/montsechia"
+    }
+  ]
+}

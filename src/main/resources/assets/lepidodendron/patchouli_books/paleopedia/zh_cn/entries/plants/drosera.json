@@ -1,0 +1,72 @@
+{
+  "name": "Drosera",
+  "read_by_default": true,
+  "icon": "lepidodendron:drosera_small",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_drosera",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_drosera",
+      "title": "Drosera",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [- present]$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Small Drosera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:drosera_small"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:drosera_small": 2
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Large Drosera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:drosera_large",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:drosera_large": 2
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_drosera",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/drosera"
+    }
+  ]
+}

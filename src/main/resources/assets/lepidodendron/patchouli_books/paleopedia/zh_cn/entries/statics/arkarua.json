@@ -1,0 +1,100 @@
+{
+	"name": "Arkarua",
+	"read_by_default": true,
+	"icon": "lepidodendron:arkarua",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_arkarua",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_arkarua",
+			"title": "Arkarua",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Animalia$(br)>$(o)Echinodermata (?)"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. adami",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:arkarua"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:arkarua": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. adami",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:arkarua"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:arkarua": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "A. adami",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:arkarua"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:arkarua": 2
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arkarua",
+			"type": "text",
+			"text": "Arkarua comes from the upper Ediacaran, with fossils found in the Flinders Ranges, South Australia. It is a small disk-like organism, growing up to 1 cm in diameter. The overall appearance of Arkarua, from the pentamerous symmetry to the flat/buttoned shaped, some have tentatively placed it into the phylum Echinodermata, with some further placing it into the class Edrioasteroidea. Although it is missing one of the key defining features of echinoderms, their skeleton,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arkarua",
+			"type": "text",
+			"text": "making the placement into Echniodoermata problematic. The generic name derives from the Latinised name of 'Arkaroo', a giant snake from the Dreaming of the local Aboriginal Australians."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arkarua",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/arkarua"
+		}
+	]
+}

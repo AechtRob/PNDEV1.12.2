@@ -1,0 +1,36 @@
+{
+	"name": "Varialepis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/varialepis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_varialepis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_varialepis",
+			"title": "Varialepis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Actinopterygii$(br)>Palaeonisciformes$(br)>Varialepididae"
+		},
+		{
+			"type": "entity",
+			"name": "V. orientalis",
+			"entity": "lepidodendron:prehistoric_flora_varialepis",
+			"rotate": false,
+			"scale": 1.255814,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_varialepis",
+			"type": "text",
+			"text": "Varialepis was a genus of small freshwater palaeoniscid fish from the Permian period. It was a carnivorous animal and would feed on smaller fish. Varialepis had large eyes and a short body and may have swum in groups."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_varialepis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_varialepis"
+		}
+	]
+}

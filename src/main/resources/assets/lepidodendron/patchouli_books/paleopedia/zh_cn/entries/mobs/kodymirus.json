@@ -1,0 +1,36 @@
+{
+	"name": "Kodymirus",
+	"read_by_default": true,
+	"icon": "lepidodendron:kodymirus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kodymirus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kodymirus",
+			"title": "Kodymirus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Artiopoda$(br)>Vicissicaudata"
+		},
+		{
+			"type": "entity",
+			"name": "K. vagans",
+			"entity": "lepidodendron:prehistoric_flora_kodymirus",
+			"rotate": false,
+			"offset": -0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kodymirus",
+			"type": "text",
+			"text": "Kodymirus is an early artiopod which bears resemblance to eurypterids, with fossils found in the Paseky Shale, Czech Republic. It could grow up to 8 cm in length, and tended to live in brackish waters, possibly making it the earliest known arthropod predator to live within an intertidal zone."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kodymirus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kodymirus"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Helianthaster",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/helianthaster_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_helianthaster",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_helianthaster",
+			"title": "Helianthaster",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Echinodermata$(br)>Asteroidea$(br)>Hemizonida$(br)>Helianthasteridae"
+		},
+		{
+			"type": "entity",
+			"name": "H. rhenanus",
+			"entity": "lepidodendron:prehistoric_flora_helianthaster",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_helianthaster",
+			"type": "text",
+			"text": "Helianthaster is a genus of prehistoric starfish from the Devonian period. It is reminiscent of the modern crown of thorns starfish, which had many more arms than the more common 5 armed starfish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_helianthaster"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_helianthaster"
+		}
+	]
+}

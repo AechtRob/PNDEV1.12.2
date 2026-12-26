@@ -1,0 +1,37 @@
+{
+	"name": "Pacific Sea Nettle",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/jellyfish3_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jellyfish3",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jellyfish3",
+			"title": "Pacific Sea Nettle",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous - Present$(br2)>Cnidaria$(br)>Scyphozoa$(br)>Semaeostomeae$(br)>Pelagiidae$(br)>$(o)Chrysaora"
+		},
+		{
+			"type": "entity",
+			"name": "C. fuscescens",
+			"entity": "lepidodendron:prehistoric_flora_jellyfish3",
+			"rotate": false,
+			"offset": -0.05,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jellyfish3",
+			"type": "text",
+			"text": "Jellyfish in modern forms have existed since at least the Cambrian period, and in very similar forms before even then. In Prehistoric Nature, the modern Pacific sea nettle represents similar jellyfish from the Late Cretaceous onwards. The Pacific sea nettle is a jellyfish which lived mainly along the west coast of North America, in the Pacific Ocean. They are carnivorous and catch prey with their tentacles which they then transport to their mouth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish3"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jellyfish3"
+		}
+	]
+}

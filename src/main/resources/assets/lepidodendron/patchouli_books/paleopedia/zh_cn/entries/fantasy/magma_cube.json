@@ -1,0 +1,29 @@
+{
+  "name": "Magma Cube",
+  "read_by_default": true,
+  "icon": "minecraft:magma_cream",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_magma_cube",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_magma_cube",
+      "title": "Magma Cube",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Magma Cube",
+      "entity": "minecraft:magma_cube",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 2.25,
+      "offset": -0.595
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_magma_cube",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

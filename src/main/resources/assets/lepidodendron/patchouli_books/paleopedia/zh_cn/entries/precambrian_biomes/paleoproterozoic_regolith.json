@@ -1,0 +1,17 @@
+{
+  "name": "Paleoproterozoic Regolith",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Paleoproterozoic Regolith$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/paleoproterozoic_regolith",
+      "registry": "lepidodendron:paleoproterozoic_regolith"
+    }
+  ]
+}

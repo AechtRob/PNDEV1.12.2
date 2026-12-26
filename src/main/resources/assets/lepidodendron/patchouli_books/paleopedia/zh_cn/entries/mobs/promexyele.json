@@ -1,0 +1,35 @@
+{
+	"name": "Promexyele",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/promexyele_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_promexyele",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_promexyele",
+			"title": "Promexyele",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Iniopterygia$(br)>Iniopterygidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. peyeri",
+			"entity": "lepidodendron:prehistoric_flora_promexyele",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_promexyele",
+			"type": "text",
+			"text": "Promexyele is an iniopterygid fish from the Carboniferous. This bizarre looking fish is easily recognised by the hard, spike covered front section of its dorsally placed pectoral fins and the rows of diagonal inward facing teeth in its mouth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_promexyele"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_promexyele"
+		}
+	]
+}

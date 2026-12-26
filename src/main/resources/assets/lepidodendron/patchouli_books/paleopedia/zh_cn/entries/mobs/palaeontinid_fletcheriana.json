@@ -1,0 +1,43 @@
+{
+	"name": "Fletcheriana",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/palaeontinid_fletcheriana_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",
+			"title": "Fletcheriana",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Hemiptera$(br)>Cicadomorpha$(br)>Palaeontinoidea$(br)>Dunstaniidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "F. triassica",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@fletcheriana",
+			"scale": "2.7796",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "4.88",
+			"shiftY": "8.16"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",
+			"type": "text",
+			"text": "Fletcheriana triassica was an early species of fairly large cicada, discovered in Middle Triassic deposits belonging to the Hawkesbury Sandstone, a geologic formation exposed in the suburbs of Sydney, Australia."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_palaeontinid_fletcheriana",
+			"type": "text",
+			"text": "Initially thought to have been a rather conservative early cicada, noted for its similarities with modern members of this group, Fletcheriana is now understood as the closest relative to the more famous palaeontinids, a group of Jurassic and Cretaceous cicadas known for their large size and their elongated moth-like forewings."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@fletcheriana"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_palaeontinid@fletcheriana"
+		}
+	]
+}

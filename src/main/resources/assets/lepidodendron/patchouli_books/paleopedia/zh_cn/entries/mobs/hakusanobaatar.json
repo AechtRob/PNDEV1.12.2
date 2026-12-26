@@ -1,0 +1,36 @@
+{
+	"name": "Hakusanobaatar",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/hakusanobaatar_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hakusanobaatar",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hakusanobaatar",
+			"title": "Hakusanobaatar",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Mammalia$(br)>Multituberculata$(br)>Eobaataridae"
+		},
+        	{
+            "type": "entity",
+            "name": "H. matsuoi",
+            "entity": "lepidodendron:prehistoric_flora_hakusanobaatar",
+            "rotate": false,
+            "scale": 1.264706,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hakusanobaatar",
+			"type": "text",
+			"text": "Hakusanobaatar matsuoi is a species of multituberculate from the Kuwajima formation in Japan. The fossils of this animal, comprising the best preserved eobaatarid upper dentition and fragments from the lower jaw, were found in Hakusan City, referenced in the name. Its species name honours Dr. Hidekuni Matsuo, someone who contributed largely to the studies of Kuwajima."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hakusanobaatar"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hakusanobaatar"
+		}
+	]
+}

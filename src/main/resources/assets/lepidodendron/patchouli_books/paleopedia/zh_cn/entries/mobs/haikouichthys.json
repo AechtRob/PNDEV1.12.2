@@ -1,0 +1,41 @@
+{
+	"name": "Haikouichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/haikouichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_haikouichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_haikouichthys",
+			"title": "Haikouichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Chordata$(br)>Agnatha$(br)>Myllokunmingiida$(br)>Myllokunmingiidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. ercaicunensis",
+			"entity": "lepidodendron:prehistoric_flora_haikouichthys",
+			"rotate": false,
+			"scale": 1.246154,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haikouichthys",
+			"type": "text",
+			"text": "Haikouichthys ercaicunensis comes from the middle Cambrian, with fossils found in the Qiongzhusi Formation, China. It is a small myllokunmingiid, growing up to 2.5 cm in length. Over 500 specimens are known, which has given palaeontologists a good look at its anatomy, for example it was amongst the earliest chordates with a defined skull, with it being postured as a basal stem-craniate. It is also suggested that it may have had the same brain divisions as modern"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haikouichthys",
+			"type": "text",
+			"text": "vertrebrates. The generic name derives from the place name 'Haikou', near to where the fossils were found; and the Greek word 'ichthys', to mean 'fish'. The specific name derives from the place name of 'Ercaicun', again near to where the fossils were found; and the Latin word 'ensis', to mean 'belonging to'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_haikouichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_haikouichthys"
+		}
+	]
+}

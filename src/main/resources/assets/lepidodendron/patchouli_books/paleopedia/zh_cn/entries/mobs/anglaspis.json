@@ -1,0 +1,36 @@
+{
+	"name": "Anglaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/anglaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_anglaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_anglaspis",
+			"title": "Anglaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Chordata$(br)>Pteraspidomorpha$(br)>Cyanthaspidiformes$(br)>Cyathaspidida$(br)>Ariaspidae"
+		},
+        	{
+            "type": "entity",
+            "name": "A. macculloughi",
+            "entity": "lepidodendron:prehistoric_flora_anglaspis",
+            "rotate": false,
+            "scale": 1.34375,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_anglaspis",
+			"type": "text",
+			"text": "Anglaspis is a genus of cyathaspidiform heterostracan agnathan that is known from the upper Silurian to Lower Devonian of Europe. Like other members of Cyathaspidiformes, Anglaspis had dorsal and ventral plates covering its fore body as well as gill pouches, and nasal openings that were on the roof of the oral cavity."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_anglaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_anglaspis"
+		}
+	]
+}

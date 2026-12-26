@@ -1,0 +1,35 @@
+{
+	"name": "Eosimops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eosimops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eosimops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eosimops",
+			"title": "Eosimops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Anomodontia$(br)>Dicynodontia$(br)>Pylaecephalidae"
+		},
+		{
+			"type": "entity",
+			"name": "E. newtoni",
+			"entity": "lepidodendron:prehistoric_flora_eosimops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eosimops",
+			"type": "text",
+			"text": "Eosimops is a dicynodont related to Diictodon from the middle Permian period. Like Diictodon, it was a burrower and it was also a small mammal like animal with tusks. It would have lived with animals like Eunotosaurus in life."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eosimops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eosimops"
+		}
+	]
+}

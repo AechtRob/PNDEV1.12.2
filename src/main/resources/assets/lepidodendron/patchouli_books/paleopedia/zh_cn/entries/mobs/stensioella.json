@@ -1,0 +1,36 @@
+{
+	"name": "Stensioella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/stensioella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_stensioella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_stensioella",
+			"title": "Stensioella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Stensioellida$(br)>Stensioellidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. heintzi",
+			"entity": "lepidodendron:prehistoric_flora_stensioella",
+			"rotate": false,
+			"scale": 1.472727,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_stensioella",
+			"type": "text",
+			"text": "Stensioella is a fish of uncertain placement. It is debated whether or not the animal was a placoderm and it had some resemblances to later holocephalians. They had wing like fins and were likely bottom dwelling fish."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_stensioella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_stensioella"
+		}
+	]
+}

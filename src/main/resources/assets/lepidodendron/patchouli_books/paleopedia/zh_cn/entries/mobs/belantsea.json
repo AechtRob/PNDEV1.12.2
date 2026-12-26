@@ -1,0 +1,36 @@
+{
+	"name": "Belantsea",
+	"read_by_default": true,
+	"icon": "lepidodendron:belantsea_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_belantsea",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_belantsea",
+			"title": "Belantsea",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Petalodontiformes$(br)>Belantseidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. montana",
+			"entity": "lepidodendron:prehistoric_flora_belantsea",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_belantsea",
+			"type": "text",
+			"text": "Belantsea is a petalodontid cartilaginous fish from the Carboniferous. It had a leaf shaped body and triangular teeth which it used to eat bryozoans, sponges and crinoids. It was likely a slow swimmer but could have great manoeuvrability."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_belantsea"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_belantsea"
+		}
+	]
+}

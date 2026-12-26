@@ -1,0 +1,337 @@
+{
+  "name": "Walchia",
+  "read_by_default": true,
+  "icon": "lepidodendron:walchia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_walchia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_walchia",
+      "title": "Walchia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Walchia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  ADA  ",
+            " ACBCA ",
+            "  ADA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "       ",
+            " A B A ",
+            "       ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            " AABAA ",
+            "  AAA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  ADA  ",
+            " A D A ",
+            "ACCBCCA",
+            " A D A ",
+            "  ADA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "       ",
+            "       ",
+            "A  B  A",
+            "       ",
+            "       ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "  AAA  ",
+            " AABAA ",
+            "  AAA  ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  ADA  ",
+            " A D A ",
+            "ACCBCCA",
+            " A D A ",
+            "  ADA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "       ",
+            "       ",
+            "A  B  A",
+            "       ",
+            "       ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:walchia_log[facing=north]",
+          "A": "lepidodendron:walchia_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:walchia_log[facing=north]",
+          "C": "lepidodendron:walchia_log[facing=east]",
+          "D": "lepidodendron:walchia_log[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_walchia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/walchia"
+    }
+  ]
+}

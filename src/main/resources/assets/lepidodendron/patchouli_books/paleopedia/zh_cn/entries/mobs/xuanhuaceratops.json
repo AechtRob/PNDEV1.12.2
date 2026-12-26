@@ -1,0 +1,35 @@
+{
+	"name": "Xuanhuaceratops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/xuanhuaceratops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_xuanhuaceratops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_xuanhuaceratops",
+			"title": "Xuanhuaceratops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Ceratopsia$(br)>Chaoyangsauridae"
+		},
+		{
+			"type": "entity",
+			"name": "X. niei",
+			"entity": "lepidodendron:prehistoric_flora_xuanhuaceratops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_xuanhuaceratops",
+			"type": "text",
+			"text": "Xuanhuaceratops is a basal ceratopsian described from the Houcheng Formation, Hebei, China. It is only known from a fragmentary skull and some postcranial material. Its name was originally invalidly described in 1985, but validated in 2006."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_xuanhuaceratops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_xuanhuaceratops"
+		}
+	]
+}

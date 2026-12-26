@@ -1,0 +1,36 @@
+{
+	"name": "Jeholotriton",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/jeholotriton_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_jeholotriton",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_jeholotriton",
+			"title": "Jeholotriton",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Amphibia$(br)>Urodela$(br)>Cryptobranchoidea"
+		},
+		{
+			"type": "entity",
+			"name": "J. paradoxus",
+			"entity": "lepidodendron:prehistoric_flora_jeholotriton",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_jeholotriton",
+			"type": "text",
+			"text": "Jeholotriton is a genus of primitive salamander thought to be from the Middle/Upper Jurassic Period.  It comes from the Daohugou Beds in the Inner Mongolia region of China. The Genus was named \"Jehol-\" after the Jehol Biota Lower Cretaceous ecosystem, however it was later discovered that the Daogugou Beds represents fossils from the Middle/Upper Jurassic."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_jeholotriton"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_jeholotriton"
+		}
+	]
+}

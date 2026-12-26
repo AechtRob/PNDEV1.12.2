@@ -1,0 +1,95 @@
+{
+	"name": "Tentaculita",
+	"read_by_default": true,
+	"icon": "lepidodendron:tentaculita",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_tentaculita",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tentaculita",
+			"title": "Tentaculita",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>$(o)incertae sedis$(br)>Tentaculita"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Tentaculita",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:tentaculita"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:tentaculita": 2
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tentaculita",
+			"type": "text",
+			"text": "Tentaculita were encrusting organisms of uncertain relationships found from the Ordovician until the mid-Jurassic. There were many different types during the times when this order lived, but generally they were small creatures inhabiting thin tube-like exoskeletons."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tentaculita",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/tentaculita"
+		}
+	]
+}

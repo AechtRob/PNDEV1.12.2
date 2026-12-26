@@ -1,0 +1,42 @@
+{
+	"name": "Nimbia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/nimbia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_nimbia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_nimbia",
+			"title": "Nimbia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Cryogenian - Ediacaran) - Cambrian$(br2)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "N. occlusa",
+			"entity": "lepidodendron:prehistoric_flora_nimbia",
+			"rotate": false,
+			"scale": 5.481203,
+			"offset": -0.316667,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_nimbia",
+			"type": "text",
+			"text": "Nimbia occlusa hails from the Cryogenian into the lower-most Cambrian, with fossils found in the Blueflower Formation, Canada; White Sea, Russia; White Mountains, USA; Kurgan Formaion, Kazakhstan, and the Booley Bay Formation, Ireland. It is a small discoid organism, growing up to 6 cm in diameter. They have a thick outer margin, with a noticeable dimple in the middle of some fossil material. Like most discoid forms, they are considered to be cnidarians, although"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_nimbia",
+			"type": "text",
+			"text": "some consider them to be made from microbial colonies. Due to their widespread occurrences across the northern hemisphere and large range of time, it has been speculated that Nimbia may consist of more than a single species, the only one being N. occlusa."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_nimbia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_nimbia"
+		}
+	]
+}

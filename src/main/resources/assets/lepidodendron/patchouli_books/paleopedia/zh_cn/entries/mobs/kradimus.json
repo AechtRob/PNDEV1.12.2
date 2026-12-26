@@ -1,0 +1,36 @@
+{
+	"name": "Kradimus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kradimus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kradimus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kradimus",
+			"title": "Kradimus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei$(br)>Crossognathiformes"
+		},
+		{
+			"type": "entity",
+			"name": "K. asflaensis",
+			"entity": "lepidodendron:prehistoric_flora_kradimus",
+			"rotate": false,
+			"scale": 1.165468,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kradimus",
+			"type": "text",
+			"text": "Kradimus was a ray finned fish discovered in Akrabou Formation of Morocco dating back to the Late Cretaceous. Its name means 'three knife', named after its three blade-like fins. It was a small fish about 29 centimetres long. It is known from a perfectly preserved slab."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kradimus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kradimus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Semionotus",
+	"read_by_default": true,
+	"icon": "lepidodendron:semionotus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_semionotus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_semionotus",
+			"title": "Semionotus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic - Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Semionotiformes$(br)>Semionotidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. bergeri",
+			"entity": "lepidodendron:prehistoric_flora_semionotus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_semionotus",
+			"type": "text",
+			"text": "Semionotus was a ray finned fish that lived from the Upper Triassic to Lower Jurassic. It has been found throughout the Northern Pangaea and many of its fossils have been found together suggesting they were quite common. It is a staple fish in many aquatic environments and they would have been prey to other larger fish and reptiles. The generic name derives from the Greeks words 'semion,' to mean 'mark'; and 'notos,' to mean 'back'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_semionotus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_semionotus"
+		}
+	]
+}

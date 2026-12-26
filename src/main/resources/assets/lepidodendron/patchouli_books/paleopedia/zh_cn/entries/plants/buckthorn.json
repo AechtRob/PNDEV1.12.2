@@ -1,0 +1,54 @@
+{
+  "name": "Buckthorn",
+  "read_by_default": true,
+  "icon": "lepidodendron:buckthorn",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_buckthorn",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_buckthorn",
+      "title": "Buckthorn",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruits"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Buckthorn",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:buckthorn_berries[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:buckthorn2_berries[check_decay=false,decayable=false,var=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:buckthorn_berries": 0,
+        "lepidodendron:buckthorn2_berries": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_buckthorn",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/buckthorn"
+    }
+  ]
+}

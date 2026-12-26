@@ -1,0 +1,112 @@
+{
+  "name": "Protea, Pink",
+  "read_by_default": true,
+  "icon": "lepidodendron:protea_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_protea",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_protea",
+      "title": "Pink Protea",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pink Protea",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["     ", "     ", "     ", "     ", "     ", "     ", "     "],
+          [
+            "   B ",
+            "     ",
+            "   B ",
+            "B    ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "   A ",
+            " B   ",
+            "   A ",
+            "A  B ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "   AB",
+            " A A ",
+            "  BA ",
+            "AA A ",
+            "     ",
+            "     ",
+            "    B"
+          ],
+          [
+            "    A",
+            " AAA ",
+            "  A  ",
+            " AAAB",
+            "     ",
+            "  B  ",
+            "    A"
+          ],
+          [
+            "    A",
+            "  A A",
+            "  A  ",
+            "  A A",
+            "     ",
+            "  A A",
+            "    A"
+          ],
+          [
+            "     ",
+            "    A",
+            "  A A",
+            "    A",
+            "  A A",
+            "  A A",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AAA",
+            "     ",
+            "  AAA",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "   A ",
+            "   0 ",
+            "   A ",
+            "     ",
+            "     "
+          ],
+          ["     ", "     ", "     ", "     ", "     ", "     ", "     "]
+        ],
+        "mapping": {
+          "0": "lepidodendron:protea_leaves[check_decay=false,decayable=false]",
+          "A": "lepidodendron:protea_leaves[check_decay=false,decayable=false]",
+          "B": "lepidodendron:protea_flower[facing=up]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_protea",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/protea"
+    }
+  ]
+}

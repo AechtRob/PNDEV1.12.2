@@ -1,0 +1,36 @@
+{
+	"name": "Hemicyclaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:hemicyclaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hemicyclaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hemicyclaspis",
+			"title": "Hemicyclaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Osteostraci$(br)>Atelaspidiformes$(br)>Ateleaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "H. murchisoni",
+			"entity": "lepidodendron:prehistoric_flora_hemicyclaspis",
+			"rotate": false,
+			"scale": 1.653061,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hemicyclaspis",
+			"type": "text",
+			"text": "Hemicyclaspis, like the closely related Cephalaspis was probably a bottom feeder, using its shovel shaped head to dig up prey as it foraged the ocean floor for food. It was likely a better swimmer than its relatives because it had a more hydrodynamic head shield"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hemicyclaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hemicyclaspis"
+		}
+	]
+}

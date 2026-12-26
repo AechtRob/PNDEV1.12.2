@@ -1,0 +1,127 @@
+{
+	"name": "Conulariids",
+	"read_by_default": true,
+	"icon": "lepidodendron:conulariid_brown",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_conulariid",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_conulariid",
+			"title": "Conulariids",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Precambrian (Ediacaran ?) - Triassic$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Cnidaria$(br)>Conulatae$(br)>Conulariida"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Conulariida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conulariid_brown"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conulariid_brown": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Conulariida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conulariid_brown"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conulariid_brown": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Conulariida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conulariid_magenta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conulariid_magenta": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Conulariida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:conulariid_magenta"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:conulariid_magenta": 1
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conulariid",
+			"type": "text",
+			"text": "Conulariids are a group of Palaeozoic and Triassic cnidarians that are commonly found all over the world. They possess a conical shell which would have surrounded their soft bodies. These organisms were also likely sessile feeders.$(br2)In the mod, conulariids spawn only from the Cambrian onwards. You can find their possible relative $(l:statics/vendoconularia)Vendoconularia$(/l) in the Precambrian dimension."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conulariid",
+			"type": "text",
+			"text": "They are generally extremely small, measuring up to only a few centimetres in the length of their shell. Conulariids, like conodonts and ammonites, are also commonly used as index fossils due to their fossils being really common."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conulariid",
+			"type": "text",
+			"text": "They are generally believed to have used their tentacles to ensnare prey, and as they grew older, conulariids may have become recumbent, or tipped over."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_conulariid",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/conulariid"
+		}
+	]
+}

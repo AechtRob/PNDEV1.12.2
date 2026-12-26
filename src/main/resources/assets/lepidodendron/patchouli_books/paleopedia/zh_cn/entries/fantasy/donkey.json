@@ -1,0 +1,29 @@
+{
+  "name": "Donkey",
+  "read_by_default": true,
+  "icon": "minecraft:chest",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_donkey",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_donkey",
+      "title": "Donkey",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Donkey",
+      "entity": "minecraft:donkey",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.81,
+      "offset": 0.19
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_donkey",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

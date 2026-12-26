@@ -1,0 +1,36 @@
+{
+	"name": "Blourugia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/blourugia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_blourugia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_blourugia",
+			"title": "Blourugia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Actinopterygii$(br)>Actinopteri"
+		},
+		{
+			"type": "entity",
+			"name": "B. seeleyi",
+			"entity": "lepidodendron:prehistoric_flora_blourugia",
+			"rotate": false,
+			"scale": 1.058824,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_blourugia",
+			"type": "text",
+			"text": "Blourugia is a Permian freshwater ray finned fish that is related to Palaeoniscum and Platysomus. It is named after the farm where it was first discovered and it has a somewhat deep bodied shape. It was around 20 cm in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_blourugia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_blourugia"
+		}
+	]
+}

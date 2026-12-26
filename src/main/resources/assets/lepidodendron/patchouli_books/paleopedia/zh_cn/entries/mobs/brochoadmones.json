@@ -1,0 +1,36 @@
+{
+	"name": "Brochoadmones",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/brochoadmones_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_brochoadmones",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_brochoadmones",
+			"title": "Brochoadmones",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Acanthodii$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "B. milesi",
+			"entity": "lepidodendron:prehistoric_flora_brochoadmones",
+			"rotate": false,
+			"scale": 1.094595,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brochoadmones",
+			"type": "text",
+			"text": "Brochoadmones is an acanthodian with an uncertain placement within the class. It had a raised black with a small head and many tiny paired fins, each with spines."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_brochoadmones"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_brochoadmones"
+		}
+	]
+}

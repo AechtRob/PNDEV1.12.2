@@ -1,0 +1,36 @@
+{
+	"name": "Lyrarapax",
+	"read_by_default": true,
+	"icon": "lepidodendron:lyrarapax_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_lyrarapax",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lyrarapax",
+			"title": "Lyrarapax",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Dinocaridida$(br)>Radiodonta$(br)>Amplectobeluidae"
+		},
+		{
+			"type": "entity",
+			"name": "L. unguispinus",
+			"entity": "lepidodendron:prehistoric_flora_lyrarapax",
+			"rotate": false,
+			"scale": 1.227273,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lyrarapax",
+			"type": "text",
+			"text": "Lyrarapax is a small radiodont from the lower Cambrian which hunted using its small frontal appendages. These frontal appendages had a similar function to the front antennae of velvet worms."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_lyrarapax"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_lyrarapax"
+		}
+	]
+}

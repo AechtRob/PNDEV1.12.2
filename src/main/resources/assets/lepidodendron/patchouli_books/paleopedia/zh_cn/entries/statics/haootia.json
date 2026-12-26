@@ -1,0 +1,49 @@
+{
+	"name": "Haootia",
+	"read_by_default": true,
+	"icon": "lepidodendron:haootia",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_haootia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_haootia",
+			"title": "Haootia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$()  Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Deep Marine$(br2)>Cnidaria$(br)>Staurozoa"
+		},
+		{
+			"type": "lepidodendron:plant_variant",
+			"name": "H. quadriformis",
+			"enable_visualize": false,
+			"multiblock": {
+				"pattern": [
+					[ "1" ],
+					[ "0" ]
+				],
+				"mapping": {
+					"1": "lepidodendron:haootia",
+					"0": "minecraft:air"
+				}
+			}
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haootia",
+			"type": "text",
+			"text": "Haootia quadriformis comes from the late Ediacaran, with fossils found from Newfoundland, Canada. It is a small staurozoan, and could grow up to 6 cm in height, and possibly partook in filter feeding from the surrounding water, or eating any other fauna that were small enough to consume if the need arose."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haootia",
+			"type": "text",
+			"text": "The generic name derives from the Beothuk word 'Haoot', to mean 'demon'. Its specific name derives from the Latin words 'quadri', to mean 'fourfold'; and 'formis', to mean 'form'."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haootia",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/haootia"
+		}
+	]
+}

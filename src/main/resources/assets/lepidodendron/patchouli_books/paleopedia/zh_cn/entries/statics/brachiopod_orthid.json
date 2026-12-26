@@ -1,0 +1,117 @@
+{
+	"name": "Orthid Brachiopod",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/orthid_icon.png",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_brachiopod_orthid",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_brachiopod_orthid",
+			"title": "Orthid Brachiopod",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian - Permian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Orthida"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 3
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Orthida",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:brachiopod_orthid": 5
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachiopod_orthid",
+			"type": "text",
+			"text": "Orthids are a group of brachiopods that first appeared in the Cambrian and went extinct in the Permian. They lived mostly in shallow oceans and their shells are often confused with that of other molluscs like small clams. These brachiopods came in punctate and impunctate forms, that both survived through the end Devonian extinction although with numbers heavily reduced. "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_brachiopod_orthid",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/brachiopod_orthid"
+		}
+	]
+}

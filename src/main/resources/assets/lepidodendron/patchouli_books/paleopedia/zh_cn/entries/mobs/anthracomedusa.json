@@ -1,0 +1,36 @@
+{
+	"name": "Anthracomedusa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/anthracomedusa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_anthracomedusa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_anthracomedusa",
+			"title": "Anthracomedusa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Cnidaria$(br)>Cubozoa$(br)>Carybdeida"
+		},
+		{
+			"type": "entity",
+			"name": "A. turnbulli",
+			"entity": "lepidodendron:prehistoric_flora_anthracomedusa",
+			"rotate": false,
+			"scale": 1.218045,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_anthracomedusa",
+			"type": "text",
+			"text": "Anthracomedusa is a Carboniferous jellyfish which looked like a plastic bag. It was slender in overall shape, due to its long tentacles."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_anthracomedusa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_anthracomedusa"
+		}
+	]
+}

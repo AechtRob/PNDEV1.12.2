@@ -1,0 +1,35 @@
+{
+	"name": "Crotalocephalus",
+	"read_by_default": true,
+	"icon": "lepidodendron:crotalocephalus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_crotalocephalus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_crotalocephalus",
+			"title": "Crotalocephalus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Cheiruridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. struszi",
+			"entity": "lepidodendron:prehistoric_flora_crotalocephalus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_crotalocephalus",
+			"type": "text",
+			"text": "Crotalocephalus is a trilobite from the Silurian to Devonian periods. It is characterised by a longer and slender looking body compared to other traditionally oval shaped trilobites. Crotalocephalus was probably a bottom feeder."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_crotalocephalus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_crotalocephalus"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"name": "Iowagnathus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/conodont_iowagnathus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_iowagnathus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_iowagnathus",
+			"title": "Iowagnathus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Chordata$(br)>Conodonta$(br)>Ozarkodinida$(br)>Iowagnathidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "I. grandis",
+			"mob": "lepidodendron:prehistoric_flora_conodont@iowagnathus",
+			"scale": "0.9499",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "-32.72",
+			"shiftY": "25.09"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_iowagnathus",
+			"type": "text",
+			"text": "Iowagnathus is a genus of conodont described from the Middle Ordovician Winneshiek Shale of Iowa. It was one of the largest known conodonts, described from well-preserved teeth fossils, estimated at over 50 cm long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_conodont@iowagnathus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_conodont@iowagnathus"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Yonghesuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/yonghesuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yonghesuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yonghesuchus",
+			"title": "Yonghesuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2))>Chordata$(br)>Reptilia$(br)>Pseudosuchia$(br)>Gracilisuchidae"
+		},
+        	{
+            "type": "entity",
+            "name": "Y. sangbiensis",
+            "entity": "lepidodendron:prehistoric_flora_yonghesuchus",
+            "rotate": false,
+            "scale": 2.534183,
+			"offset": -0.44688,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yonghesuchus",
+			"type": "text",
+			"text": "Yonghesuchus is a pseudosuchian discovered in Tongchuan Formation in Shanxi, China dating back to the Triassic. Its name means 'Yonghe crocodile' with the Yonghe being the county it was discovered in. It had a 15 centimetre long skull, making it a rather small animal."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yonghesuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yonghesuchus"
+		}
+	]
+}

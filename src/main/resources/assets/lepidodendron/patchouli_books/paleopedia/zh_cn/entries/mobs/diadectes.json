@@ -1,0 +1,35 @@
+{
+	"name": "Diadectes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/diadectes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_diadectes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_diadectes",
+			"title": "Diadectes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Diadectomorpha$(br)>Diadectidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. sideropelicus",
+			"entity": "lepidodendron:prehistoric_flora_diadectes",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_diadectes",
+			"type": "text",
+			"text": "Diadectes was a large synapsid that lived during the Permian period. It was one of the first herbivorous tetrapods and was a fully terrestrial animal. It could reach lengths of just over 2 metres and they had eight peg like front teeth that would be used to tear out vegetation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_diadectes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_diadectes"
+		}
+	]
+}

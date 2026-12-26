@@ -1,0 +1,17 @@
+{
+  "name": "Crater Fields",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Hadean Crater Fields$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/hadean_craters",
+      "registry": "lepidodendron:hadean_craters"
+    }
+  ]
+}

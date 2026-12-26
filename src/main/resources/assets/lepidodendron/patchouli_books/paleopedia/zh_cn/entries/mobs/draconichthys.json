@@ -1,0 +1,40 @@
+{
+	"name": "Draconichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/draconichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_draconichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_draconichthys",
+			"title": "Draconichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Selenosteidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. elegans",
+			"entity": "lepidodendron:prehistoric_flora_draconichthys",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_draconichthys",
+			"type": "text",
+			"text": "Draconichthys elegans was a species of arthrodire placoderm that lived during the Upper Devonian (some 383 - 372 million years ago) in what is now the Anti-Atlas Mountains of Morocco. During this time, this part of the world was a shallow, algae-rich sea. Draconichthys could be distinguished from its "
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_draconichthys",
+			"type": "text",
+			"text": "closest relatives by its large, pronged gnathal plates (i.e. the bony plates placoderms had instead of true teeth). The sharp, tooth-like appearance of these prongs suggests that this animal was a predator, that used them to hold captured prey still and prevent it from wriggling free."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_draconichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_draconichthys"
+		}
+	]
+}

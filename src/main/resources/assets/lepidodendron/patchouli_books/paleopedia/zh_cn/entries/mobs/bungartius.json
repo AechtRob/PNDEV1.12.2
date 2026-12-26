@@ -1,0 +1,35 @@
+{
+	"name": "Bungartius",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/bungartius_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_bungartius",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_bungartius",
+			"title": "Bungartius",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Bungartiidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. perissus",
+			"entity": "lepidodendron:prehistoric_flora_bungartius",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_bungartius",
+			"type": "text",
+			"text": "Bungartius is relatively large-sized placoderm known from Devonian Cleveland Shale, same locality that have famous Dunkleosteus and Cladoselache. It is characterised by having scissor-like shaped plate which used as tooth. Using that, it was probably able to crush not only common prey like fish, but also hard-shelled animals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_bungartius"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_bungartius"
+		}
+	]
+}

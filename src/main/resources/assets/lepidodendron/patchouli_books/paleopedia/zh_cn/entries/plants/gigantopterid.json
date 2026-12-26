@@ -1,0 +1,56 @@
+{
+  "name": "Gigantopterid, Shrubby",
+  "read_by_default": true,
+  "icon": "lepidodendron:gigantopterid_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_gigantopterid",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_gigantopterid",
+      "title": "Shrubby Gigantopterid",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Shrubby Gigantopterid",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "A": "lepidodendron:gigantopterid_log[attachment=false,down=false,east=false,north=false,roots=true,south=false,up=false,west=false]",
+          "B": "lepidodendron:gigantopterid_shoot_worldgen[check_decay=true,decayable=true,stem=true,top=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:gigantopterid_shoot_worldgen": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_gigantopterid",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/gigantopterid"
+    }
+  ]
+}

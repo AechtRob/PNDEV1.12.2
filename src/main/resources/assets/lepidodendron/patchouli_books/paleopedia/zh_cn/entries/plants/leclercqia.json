@@ -1,0 +1,43 @@
+{
+  "name": "Leclercqia",
+  "read_by_default": true,
+  "icon": "lepidodendron:leclercqia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_leclercqia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_leclercqia",
+      "title": "Leclercqia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Middle Devonian$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Leclercqia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:leclercqia"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_leclercqia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/leclercqia"
+    }
+  ]
+}

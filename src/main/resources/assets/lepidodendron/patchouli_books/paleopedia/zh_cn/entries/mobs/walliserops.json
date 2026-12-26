@@ -1,0 +1,35 @@
+{
+	"name": "Walliserops",
+	"read_by_default": true,
+	"icon": "lepidodendron:walliserops_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_walliserops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_walliserops",
+			"title": "Walliserops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Phacopida$(br)>Acastidae"
+		},
+		{
+			"type": "entity",
+			"name": "W. trifurcatus",
+			"entity": "lepidodendron:prehistoric_flora_walliserops",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_walliserops",
+			"type": "text",
+			"text": "Walliserops is a trilobite that has a trident like protrusion at the tip of the head. The purpose of the trident is poorly understood, though they may have served a function similar to the horns of modern beetles like rhinoceros beetles. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_walliserops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_walliserops"
+		}
+	]
+}

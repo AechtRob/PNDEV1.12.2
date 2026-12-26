@@ -1,0 +1,35 @@
+{
+	"name": "Temperoceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_temperoceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_temperoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_temperoceras",
+			"title": "Temperoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician - Devonian$(br2)>Mollusca$(br)>Nautiloidea$(br)>Orthocerida$(br)>Geisonoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. ludense",
+			"entity": "lepidodendron:prehistoric_flora_temperoceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_temperoceras",
+			"type": "text",
+			"text": "Temperoceras was an orthoconic nautiloid from Afroeurasia during the Ordovician to Devonian periods. Its shell had a tubular siphuncle and was much thinner than other larger orthocones. It probably lived like other orthocones, as an ambush hunter."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_temperoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_temperoceras"
+		}
+	]
+}

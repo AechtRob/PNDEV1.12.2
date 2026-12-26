@@ -1,0 +1,35 @@
+{
+	"name": "Pagea",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pagea_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pagea",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pagea",
+			"title": "Pagea",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Arthropoda$(br)>Chelicerata$(br)>Eurypterida$(br)>Stylonuroidea$(br)>Stylonuridae"
+		},
+		{
+			"type": "entity",
+			"name": "P. sturrocki",
+			"entity": "lepidodendron:prehistoric_flora_pagea",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pagea",
+			"type": "text",
+			"text": "Pagea is a stylonurid eurypterid, that lived throughout the Devonian period. It was quite large and the third and fourth prosomal appendages had double rows of flat spines. The eyes were located closer to the centre of its head carapace. As it was a stylonurine, it likely moved across the ocean floor with its pointed legs in search of food."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pagea"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pagea"
+		}
+	]
+}

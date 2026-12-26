@@ -1,0 +1,40 @@
+{
+	"name": "Megalosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/megalosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_megalosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_megalosaurus",
+			"title": "Megalosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Megalosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "M. bucklandii",
+			"entity": "lepidodendron:prehistoric_flora_megalosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_megalosaurus",
+			"type": "text",
+			"text": "Megalosaurus is a British theropod from the Jurassic. Particularly famous for being among the first dinosaurs to have ever been named, this medium-large Theropod in fact was first named in the late 1820s! Megalosaurus, as one of the founding fathers of Dinosauria, passed through its fair share of changes during the years, from a giant 20 m long lizard (from which the name \"Great Lizard\" comes from), to a 9 metre long sprawling quadrupedal"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_megalosaurus",
+			"type": "text",
+			"text": "beast to what we are used to see today. To this day no complete specimen has ever been found and even putting together all known bones of it we still wouldn't be able to create a full skeleton of one!"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_megalosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_megalosaurus"
+		}
+	]
+}

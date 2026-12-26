@@ -1,0 +1,48 @@
+{
+	"name": "Clathrotitan",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/titanoptera_clatrotitan_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_titanoptera_clatrotitan",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_titanoptera_clatrotitan",
+			"title": "Clathrotitan",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Arthropoda$(br)>Insecta$(br)>Titanoptera$(br)>Mesotitanidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "C. andersoni",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan",
+			"scale": "3.1029",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "4.98",
+			"shiftY": "11.21"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "Nymph",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera_nymph@clatrotitan",
+			"scale": "1.4683",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "10.45",
+			"shiftY": "12.45"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_titanoptera_clatrotitan",
+			"type": "text",
+			"text": "Clathrotitan was a genus of titanopteran insect that lived during the Middle Triassic in what is now Australia. The type species, C. andersoni, is known from an exquisitely preserved forewing that measured 13.8 cm (5.4 inches) long. The wing is so well preserved that its striped patterns are clearly visible."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_titanoptera@clatrotitan"
+		}
+	]
+}

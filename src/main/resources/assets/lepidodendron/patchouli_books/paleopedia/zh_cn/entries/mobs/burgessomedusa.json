@@ -1,0 +1,37 @@
+{
+	"name": "Burgessomedusa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/burgessomedusa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_burgessomedusa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_burgessomedusa",
+			"title": "Burgessomedusa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Cnidaria$(br)>Medusozoa"
+		},
+		{
+			"type": "entity",
+			"name": "B. phasmiformis",
+			"entity": "lepidodendron:prehistoric_flora_burgessomedusa",
+			"rotate": false,
+			"offset": -0.021875,
+			"scale": 1.862069,
+			"default_rotation": 2
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_burgessomedusa",
+			"type": "text",
+			"text": "Burgessomedusa is a free swimming cnidarian from the Cambrian Burgess Shale of Canada. It had a bell like body, with about 90 small tentacles. Specimens reached about as large as 20 cm and was probably an active predator. It is considered to be the oldest unambiguous free swimming cnidarian. It was unlikely to have swum using jet propulsion."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_burgessomedusa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_burgessomedusa"
+		}
+	]
+}

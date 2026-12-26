@@ -1,0 +1,35 @@
+{
+	"name": "Aphetoceras",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/shell_aphetoceras.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_aphetoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_aphetoceras",
+			"title": "Aphetoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Tarphycerida$(br)>Estonioceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. americanum",
+			"entity": "lepidodendron:prehistoric_flora_aphetoceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_aphetoceras",
+			"type": "text",
+			"text": "Aphetoceras had a loosely coiled shell, representing early stages of the nautiloid shell as it began to curl inward. The chambers of Aphetoceras were empty. It probably lived similar to some other nautiloids and ammonites, slowly swimming around and eating smaller prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_aphetoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_aphetoceras"
+		}
+	]
+}

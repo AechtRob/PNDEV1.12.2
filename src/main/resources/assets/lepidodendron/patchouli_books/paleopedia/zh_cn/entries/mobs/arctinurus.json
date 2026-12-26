@@ -1,0 +1,35 @@
+{
+	"name": "Arctinurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/arctinurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_arctinurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_arctinurus",
+			"title": "Arctinurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Arthropoda$(br)>Trilobita$(br)>Lichida$(br)>Lichidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. boltoni",
+			"entity": "lepidodendron:prehistoric_flora_arctinurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_arctinurus",
+			"type": "text",
+			"text": "Arctinurus is a rather large Silurian trilobite from Europe and North America. It reached lengths up to 30 cm and lived within semi-tropical waters. The pygidia is sectioned into leaf shaped portions which end in a spine. Many complete specimens of Arctinurus can be found in the Rochester Shale, New York, USA."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_arctinurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_arctinurus"
+		}
+	]
+}

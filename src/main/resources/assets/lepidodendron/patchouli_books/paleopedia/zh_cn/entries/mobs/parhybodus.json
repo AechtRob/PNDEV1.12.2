@@ -1,0 +1,35 @@
+{
+	"name": "Parhybodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/parhybodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_parhybodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_parhybodus",
+			"title": "Parhybodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Hybodontiformes"
+		},
+		{
+			"type": "entity",
+			"name": "P. plicatilis",
+			"entity": "lepidodendron:prehistoric_flora_parhybodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_parhybodus",
+			"type": "text",
+			"text": "Parhybodus is a genus that is sometimes given to hybodont shark species Hybodus plicatilis and Hybodus longiconus. Many records of \"Hybodus\" are known from Triassic, however since the genus Hybodus is a wastebasket taxon, it is not clear whether actual Hybodus lived in the Triassic. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_parhybodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_parhybodus"
+		}
+	]
+}

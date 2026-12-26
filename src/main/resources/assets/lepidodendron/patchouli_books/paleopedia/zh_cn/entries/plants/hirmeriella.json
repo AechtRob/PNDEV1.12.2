@@ -1,0 +1,449 @@
+{
+  "name": "Hirmeriella",
+  "read_by_default": true,
+  "icon": "lepidodendron:hirmeriella_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_hirmeriella",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_hirmeriella",
+      "title": "Hirmeriella",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Hirmeriella",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "         ",
+            "    A    ",
+            " A AAA A ",
+            "    A    ",
+            "         ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "  B A B  ",
+            "   AAA   ",
+            " BAA AAB ",
+            "   AAA   ",
+            "  B A B  ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "         ",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "B AA AA B",
+            "  AAAAA  ",
+            "  AAAAA  ",
+            "         ",
+            "    B    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "    D    ",
+            " AA    A ",
+            "AAEAAAEAA",
+            " AA   AA ",
+            "   ADA   ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "    D    ",
+            " AAEAEAA ",
+            "    D    ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "  B A B  ",
+            "   AAA   ",
+            " BAA AAB ",
+            "   AAA   ",
+            "  B A B  ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "         ",
+            "  AAA A  ",
+            "  A AAA  ",
+            "B AA AA B",
+            "   AAAA  ",
+            "  AAAAA  ",
+            "         ",
+            "    B    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "    DA   ",
+            "  A      ",
+            "AAEAAAEAA",
+            "  A A A  ",
+            "   ADA   ",
+            "    AA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "    D    ",
+            " AAFCFAA ",
+            "    D    ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "  B A B  ",
+            "   AAA   ",
+            " AAACAAA ",
+            "   AAA   ",
+            "  B A B  ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    B    ",
+            "    B    ",
+            "  BAAAB  ",
+            "  AADAA  ",
+            "BBAACFABB",
+            "   ADAA  ",
+            "  BAAAB  ",
+            "    B    ",
+            "    B    "
+          ],
+          [
+            "    B    ",
+            "   A A   ",
+            "  AADAA  ",
+            " AAADAAA ",
+            "B EFCFE B",
+            " AAADAAA ",
+            "  AADAA  ",
+            "   A A   ",
+            "    B    "
+          ],
+          [
+            "    A    ",
+            "   AAA   ",
+            "    DA   ",
+            " AA D AA ",
+            "AAEECEEAA",
+            "  A D AA ",
+            "    DA   ",
+            "   AAA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    DA   ",
+            "  AFCFA  ",
+            "    D    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "   FCA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   FCF   ",
+            "   AD    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    C    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:hirmeriella_log[facing=north]",
+          "A": "lepidodendron:hirmeriella_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:hirmeriella_leaves_1[check_decay=true,decayable=false]",
+          "C": "lepidodendron:hirmeriella_log[facing=north]",
+          "D": "lepidodendron:hirmeriella_log[facing=up]",
+          "E": "lepidodendron:hirmeriella_log[facing=west]",
+          "F": "lepidodendron:hirmeriella_log[facing=east]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_hirmeriella",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/hirmeriella"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Synophalos",
+	"read_by_default": true,
+	"icon": "lepidodendron:synophalos_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_synophalos",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_synophalos",
+			"title": "Synophalos",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Malacostraca$(br)>Hymenocarina$(br)>Waptiidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. xynos",
+			"entity": "lepidodendron:prehistoric_flora_synophalos",
+			"rotate": false,
+			"scale": 1.829787,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_synophalos",
+			"type": "text",
+			"text": "Synophalos was a shrimp like animal from the Cambrian that was found in mass amounts all linked together, giving it the nickname 'chain shrimp.' It was discovered in the Chengjiang Lagerstatte in Yunnan, China."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_synophalos"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_synophalos"
+		}
+	]
+}

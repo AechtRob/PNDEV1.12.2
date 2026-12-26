@@ -1,0 +1,49 @@
+{
+  "name": "Algae, Green Chara",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/green_chara_algae_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_algae_green",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_algae_green",
+      "title": "Green Chara Algae",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Silurian onwards$(br2)$(l)Habitat:$() Various, always with water: some under water, some next to water, some on water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Green Chara Algae",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:green_chara_algae"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:green_chara_algae": 0
+      }
+    },
+    {
+      "type": "text",
+      "advancement": "lepidodendron:pf_adv_book_algae_green",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/green_chara_algae"
+    }
+  ]
+}

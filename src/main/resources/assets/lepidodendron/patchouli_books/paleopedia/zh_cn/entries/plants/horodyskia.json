@@ -1,0 +1,72 @@
+{
+  "name": "Horodyskia",
+  "read_by_default": true,
+  "icon": "lepidodendron:horodyskia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_horodyskia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_horodyskia",
+      "title": "Horodyskia",
+      "type": "quest",
+      "text": "Temporal Range:$() Mesoproterozoic (Calymmian) - Neoproterozoic (Tonian)$(br)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Horodyskia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:horodyskia"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:horodyskia": 0
+      },
+      "previewScale": 2.65,
+      "previewCentre": [
+        0.436,
+        0,
+        0.308
+      ]
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Horodyskia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:horodyskia"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:horodyskia": 2
+      },
+      "previewScale": 1.32,
+      "previewCentre": [
+        0.546,
+        0,
+        0.5
+      ]
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_horodyskia",
+      "type": "text",
+      "text": "Horodyskia is an enigmatic fossil from the Mesoproterozoic Era that resembles a string of pearls. It has been interpreted as a fungus or possibly a very early animal. Horodyskia fossils have been found in Austraila, China, and in North America."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/horodyskia"
+    }
+  ]
+}

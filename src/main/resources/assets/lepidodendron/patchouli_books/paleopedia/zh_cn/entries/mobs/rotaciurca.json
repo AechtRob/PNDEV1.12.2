@@ -1,0 +1,35 @@
+{
+	"name": "Rotaciurca",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/rotaciurca_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_rotaciurca",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_rotaciurca",
+			"title": "Rotaciurca",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Hemichordata$(br)>Pterobranchia$(br)>Cephalodiscida"
+		},
+		{
+			"type": "entity",
+			"name": "R. superbus",
+			"entity": "lepidodendron:prehistoric_flora_rotaciurca",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_rotaciurca",
+			"type": "text",
+			"text": "Rotaciurca is a cephalodiscid pterobranch known from the Bertie Group of the Silurian period. It is interpreted as a planktonic filter feeder, and its conical float would have acted as a floatation device. All other known cephalodiscids are sessile but Rotaciurca is the only known planktonic member, with graptolites being the only other planktonic hemichordates. The whole organism was about 4 cm in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_rotaciurca"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_rotaciurca"
+		}
+	]
+}

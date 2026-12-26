@@ -1,0 +1,36 @@
+{
+	"name": "Coelacanthus",
+	"read_by_default": true,
+	"icon": "lepidodendron:coelacanthus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_coelacanthus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_coelacanthus",
+			"title": "Coelacanthus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Sarcopterygii$(br)>Actinistia$(br)>Coelacanthiformes$(br)>Coelacanthidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. granulatus",
+			"entity": "lepidodendron:prehistoric_flora_coelacanthus",
+			"rotate": false,
+			"scale": 1.157143,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_coelacanthus",
+			"type": "text",
+			"text": "Coelacanthus is a coelacanth from the Permian period. It was likely an open water predator and it had superficially similar features to the modern Latimeria coelacanth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_coelacanthus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_coelacanthus"
+		}
+	]
+}

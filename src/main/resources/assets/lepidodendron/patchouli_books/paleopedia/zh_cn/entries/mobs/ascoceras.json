@@ -1,0 +1,34 @@
+{
+	"name": "Ascoceras",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ascoceras_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ascoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ascoceras",
+			"title": "Ascoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Orthoceratoidea$(br)>Ascocerida"
+		},
+		{
+			"type": "image",
+			"images": ["paleopedia:textures/ascoceras.png"],
+			"title": "A. croneisi",
+			"text": ""
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ascoceras",
+			"type": "text",
+			"text": "Ascoceras is a unique orthoceratoid cephalopod from the Ordivician to Silurian. It is most known for its ontogeny. Juvenile Ascoceras sport a long and circular shell that sheds apart as the creature grows. For this reason, the juvenile shell is known as a deciduous conch. A fully mature ascoceroid conch consists of dorsal chambers. Ascoceras are found across Europe and North America."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ascoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ascoceras"
+		}
+	]
+}

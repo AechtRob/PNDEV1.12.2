@@ -1,0 +1,36 @@
+{
+	"name": "Placodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/placodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_placodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_placodus",
+			"title": "Placodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Sauropterygia$(br)>Placodontia$(br)>Placodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. gigas",
+			"entity": "lepidodendron:prehistoric_flora_placodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_placodus",
+			"type": "text",
+			"text": "Placodus (meaning \"flat tooth\") was a genus of placodont marine reptile that lived during the Middle Triassic. Remains of this animal have been found in Germany, France, Poland, and China. The strong jaws and teeth (including chisel-like incisors) of this shallow-water animal suggest that it ate hard-shelled food, such as bivalves."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_placodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_placodus"
+		}	
+	]
+}
+

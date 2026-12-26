@@ -1,0 +1,43 @@
+{
+  "name": "Azolla",
+  "read_by_default": true,
+  "icon": "lepidodendron:azolla_item",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_azolla",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_azolla",
+      "title": "Azolla",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of water 1 block deep; spreads if there is light."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Azolla",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:water[level=0]",
+          "1": "lepidodendron:azolla"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_azolla",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/azolla"
+    }
+  ]
+}

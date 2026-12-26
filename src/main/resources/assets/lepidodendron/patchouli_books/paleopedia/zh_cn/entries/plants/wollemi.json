@@ -1,0 +1,381 @@
+{
+  "name": "Wollemi",
+  "read_by_default": true,
+  "icon": "lepidodendron:wollemi_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_wollemi",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_wollemi",
+      "title": "Wollemi Pine",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Wollemi Pine",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            " AA B AA ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            " AA B AA ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            " AA B AA ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            " AA B AA ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "  AABAA  ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         ",
+            " AA B AA ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABA   ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "    A    ",
+            "   ACA   ",
+            " AADBDAA ",
+            "   ACA   ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "    A    ",
+            "         ",
+            "    A    ",
+            "AA ABA AA",
+            "    A    ",
+            "         ",
+            "    A    ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    AA   ",
+            "  AABAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   AAA   ",
+            "  AACAA  ",
+            " AADBDAA ",
+            "  AACAA  ",
+            "   AAA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "    A    ",
+            "         ",
+            "         ",
+            "AA  B  AA",
+            "         ",
+            "         ",
+            "    A    ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:wollemi_log[facing=north]",
+          "A": "lepidodendron:wollemi_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:wollemi_log[facing=north]",
+          "C": "lepidodendron:wollemi_log[facing=up]",
+          "D": "lepidodendron:wollemi_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_wollemi",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/wollemi"
+    }
+  ]
+}

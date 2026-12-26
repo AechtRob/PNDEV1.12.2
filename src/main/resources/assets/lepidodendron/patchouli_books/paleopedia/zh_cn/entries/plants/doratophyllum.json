@@ -1,0 +1,55 @@
+{
+  "name": "Doratophyllum",
+  "read_by_default": true,
+  "icon": "lepidodendron:doratophyllum",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_doratophyllum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_doratophyllum",
+      "title": "Doratophyllum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Permian - ] Triassic - Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Doratophyllum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "R"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:doratophyllum[check_decay=false,decayable=false,var=true]",
+          "R": "minecraft:air",
+          "A": "lepidodendron:doratophyllum_top[check_decay=true,decayable=true,var=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:doratophyllum": 0,
+        "lepidodendron:doratophyllum_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_doratophyllum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/doratophyllum"
+    }
+  ]
+}

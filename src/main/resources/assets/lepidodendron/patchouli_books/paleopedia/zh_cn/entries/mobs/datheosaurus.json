@@ -1,0 +1,35 @@
+{
+	"name": "Datheosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/datheosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_datheosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_datheosaurus",
+			"title": "Datheosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Synapsida$(br)>Caseasauria$(br)>Caseidae"
+		},
+		{
+			"type": "entity",
+			"name": "D. macrourus",
+			"entity": "lepidodendron:prehistoric_flora_datheosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_datheosaurus",
+			"type": "text",
+			"text": "Datheosaurus is a caseid from the Carboniferous period. It was related to the larger, wider, Cotylorhynchus of the Carboniferous. It had a long whip like tail and they were herbivorous animals."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_datheosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_datheosaurus"
+		}
+	]
+}

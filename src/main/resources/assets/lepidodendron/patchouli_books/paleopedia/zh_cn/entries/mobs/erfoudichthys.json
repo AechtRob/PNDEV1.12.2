@@ -1,0 +1,36 @@
+{
+	"name": "Erfoudichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/erfoudichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_erfoudichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_erfoudichthys",
+			"title": "Erfoudichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Teleostei"
+		},
+        	{
+            "type": "entity",
+            "name": "GE. rosae",
+            "entity": "lepidodendron:prehistoric_flora_erfoudichthys",
+            "rotate": false,
+            "scale": 1.031847,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_erfoudichthys",
+			"type": "text",
+			"text": "Erfoudichthys was a ray finned fish discovered in the Kemkem Formation of Morocco, dating back to the Late Cretaceous. Its name is a reference to a nearby city 'Erfoud' and 'ichthys' meaning fish. It was a small fish, being slightly bigger than 12 centimetres."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_erfoudichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_erfoudichthys"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Haldanodon",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/haldanodon_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_haldanodon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_haldanodon",
+			"title": "Haldanodon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Cynodontia$(br)>Mammaliaformes$(br)>Docodonta$(br)>Docodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "H. exspectatus",
+			"entity": "lepidodendron:prehistoric_flora_haldanodon",
+			"rotate": false,
+			"scale": 1.165468,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_haldanodon",
+			"type": "text",
+			"text": "Haldanodon was a docodont, a mammaliaform clade that existed from the Jurassic to Cretaceous. Its fossils have been found in Portugal and has some of the most complete skull remains of the clade, which has helped with working out docodonts fit taxonomically."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_haldanodon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_haldanodon"
+		}
+	]
+}

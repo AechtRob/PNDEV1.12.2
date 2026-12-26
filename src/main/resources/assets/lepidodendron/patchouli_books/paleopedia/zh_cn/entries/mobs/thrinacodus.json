@@ -1,0 +1,35 @@
+{
+	"name": "Thrinacodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/thrinacodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_thrinacodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_thrinacodus",
+			"title": "Thrinacodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Elasmobranchii$(br)>Phoebodontiformes$(br)>Phoebodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. gracia",
+			"entity": "lepidodendron:prehistoric_flora_thrinacodus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_thrinacodus",
+			"type": "text",
+			"text": "Thrinacodus gracia is a species of elongated basal shark related to modern day frilled sharks. Being from the Carboniferous, this makes Thrinacodus one of the earliest known appearances of Frilled Sharks, alongside Phoebodus"
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_thrinacodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_thrinacodus"
+		}
+	]
+}

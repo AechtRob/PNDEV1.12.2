@@ -1,0 +1,35 @@
+{
+	"name": "Ainiktozoon",
+	"read_by_default": true,
+	"icon": "lepidodendron:ainiktozoon_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ainiktozoon",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ainiktozoon",
+			"title": "Ainiktozoon",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Arthropoda$(br)>Thylacocephala$(br)>Concavicarida"
+		},
+		{
+			"type": "entity",
+			"name": "A. elegans",
+			"entity": "lepidodendron:prehistoric_flora_ainiktozoon",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ainiktozoon",
+			"type": "text",
+			"text": "Ainiktozoon was an early thylacocephalan that lived during the Silurian period. It resembled a shrimp with a large head carapace that stuck outwards. Its name comes from the Greek words 'ainiktos', to mean 'enigmatic'; and 'zoon', to mean 'animal'. The specific name derives from the Latinised place name of 'Logan Reservoir', near to where the first fossils were found."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ainiktozoon"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ainiktozoon"
+		}
+	]
+}

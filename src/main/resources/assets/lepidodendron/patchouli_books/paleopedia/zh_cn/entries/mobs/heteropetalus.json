@@ -1,0 +1,48 @@
+{
+	"name": "Heteropetalus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/heteropetalus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_heteropetalus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_heteropetalus",
+			"title": "Heteropetalus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Holocephali$(br)>Debeeriidae"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. elegantulus",
+			"entity": "lepidodendron:prehistoric_flora_heteropetalus{PNType:\"male\"}",
+			"label": "Male",
+			"scale": "1.072848",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "H. elegantulus",
+			"entity": "lepidodendron:prehistoric_flora_heteropetalus{PNType:\"female\"}",
+			"label": "Female",
+			"scale": "1.072848",
+			"shiftX": "0",
+			"shiftY": "-8.5",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_heteropetalus",
+			"type": "text",
+			"text": "Heteropetalus is a debeerid cartilaginous fish which is known from the Bear Gulch Limestone of the Carboniferous. Like many other Bear Gulch chondricthyans, it displays sexual dimorphism, with the males being generally larger and possessing larger dorsal spines and dorsal fins. They had teeth that seemed to have been adapted for crushing shells."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_heteropetalus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_heteropetalus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Caviramus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/caviramus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_caviramus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_caviramus",
+			"title": "Caviramus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Pterosauria$(br)>Caviramidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. schesaplanensis",
+			"entity": "lepidodendron:prehistoric_flora_caviramus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_caviramus",
+			"type": "text",
+			"text": "Caviramus schesaplanensis was a basal pterosaur native to what is now the Swiss Alps. It was easily identifiable by the tall, thin bony crest on its head, and unusual teeth that may have allowed it to chew. Its diet is thought to have been either generalist or maybe even herbivorous."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_caviramus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_caviramus"
+		}
+	]
+}

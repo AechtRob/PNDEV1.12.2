@@ -1,0 +1,35 @@
+{
+	"name": "Tanycolagreus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/tanycolagreus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_tanycolagreus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_tanycolagreus",
+			"title": "Tanycolagreus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Theropoda$(br)>$(o)Tyrannosauroidea (?)"
+		},
+		{
+			"type": "entity",
+			"name": "T. topwilsoni",
+			"entity": "lepidodendron:prehistoric_flora_tanycolagreus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_tanycolagreus",
+			"type": "text",
+			"text": "Tanycolagreus is an Upper Jurassic theropod found in North America. Described in 2005 by Kenneth Carpenter. It measures in at around 3.3 metres long and has been estimated at 120 kg. This theropod is one of the largest coelurosaurs that have been found in the Morrison formation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_tanycolagreus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_tanycolagreus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Odontogriphus",
+	"read_by_default": true,
+	"icon": "lepidodendron:odontogriphus_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_odontogriphus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_odontogriphus",
+			"title": "Odontogriphus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Lophotrochozoa$(br)>Odontogriphidae"
+		},
+		{
+			"type": "entity",
+			"name": "O. omalus",
+			"entity": "lepidodendron:prehistoric_flora_odontogriphus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_odontogriphus",
+			"type": "text",
+			"text": "Odontogriphus was a slug like animal from the middle Cambrian which was bilaterally symmetric. It had a single muscular foot and a shell on its back."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_odontogriphus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_odontogriphus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Elasmodectes",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/elasmodectes_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_elasmodectes",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_elasmodectes",
+			"title": "Elasmodectes",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Late Cretaceous$(br2)>Chordata$(br)>Chondrichthyes$(br)>Chimaeriformes$(br)>Chimaeridae"
+		},
+		{
+			"type": "entity",
+			"name": "E. avitus",
+			"entity": "lepidodendron:prehistoric_flora_elasmodectes",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_elasmodectes",
+			"type": "text",
+			"text": "Elasmodectes is a Chimaera known from both the Upper Jurassic and Early Cretaceous. It had a torpedo like body shape and a single long dorsal spine. This animal was pretty small, reaching lengths around 30 centimetres."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_elasmodectes"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_elasmodectes"
+		}
+	]
+}

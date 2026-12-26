@@ -1,0 +1,73 @@
+{
+	"name": "Lithiotis",
+	"read_by_default": true,
+	"icon": "lepidodendron:bivalve_lithiotis",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_lithiotis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_lithiotis",
+			"title": "Lithiotis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Pteriida$(br)>Pterioidea$(br)>Plicatostylidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Lithiotis sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_lithiotis"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_lithiotis": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "Lithiotis sp.",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:bivalve_lithiotis"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:bivalve_lithiotis": 1
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lithiotis",
+			"type": "text",
+			"text": "Lithiotis is a long plicatostylid bivalve that grew in groups, giving it a crystal or rock spikes appearance. Individually, they are reminiscent of modern razor shells. They are infaunal bottom dwellers."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_lithiotis",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Punch/Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/bivalve_lithiotis"
+		}
+	]
+}

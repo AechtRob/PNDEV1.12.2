@@ -1,0 +1,51 @@
+{
+  "name": "Lycopia",
+  "read_by_default": true,
+  "icon": "lepidodendron:lycopia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lycopia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lycopia",
+      "title": "Lycopia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Spores"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lycopia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:lycopia[check_decay=false,decayable=false,var=0]",
+          "A": "lepidodendron:lycopia_top[check_decay=false,decayable=false,var=0]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:lycopia": 0,
+        "lepidodendron:lycopia_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lycopia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lycopia"
+    }
+  ]
+}

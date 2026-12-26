@@ -1,0 +1,49 @@
+{
+  "name": "Palaeoaster",
+  "read_by_default": true,
+  "icon": "lepidodendron:palaeoaster",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_palaeoaster",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_palaeoaster",
+      "title": "Palaeoaster",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Palaeoaster",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:palaeoaster"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:palaeoaster": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_palaeoaster",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/palaeoaster"
+    }
+  ]
+}

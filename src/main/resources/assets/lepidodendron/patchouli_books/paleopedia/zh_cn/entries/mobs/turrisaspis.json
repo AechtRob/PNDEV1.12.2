@@ -1,0 +1,36 @@
+{
+	"name": "Turrisaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/turrisaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_turrisaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_turrisaspis",
+			"title": "Turrisaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Groenlandaspidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. elektor",
+			"entity": "lepidodendron:prehistoric_flora_turrisaspis",
+			"rotate": false,
+			"scale": 1.255814,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_turrisaspis",
+			"type": "text",
+			"text": "Turrisaspis is a placoderm with a head shield that had a single sharp spine at the top of its head, with ridges along the spine. It is known from fragments from the Upper Devonian of Pennsylvania."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_turrisaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_turrisaspis"
+		}
+	]
+}

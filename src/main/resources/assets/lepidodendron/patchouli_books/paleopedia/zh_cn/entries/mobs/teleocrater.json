@@ -1,0 +1,40 @@
+{
+	"name": "Teleocrater",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/teleocrater_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_teleocrater",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_teleocrater",
+			"title": "Teleocrater",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Archosauria$(br)>Avemetatarsalia$(br)>Aphanosauria"
+		},
+		{
+			"type": "entity",
+			"name": "T. rhadinus",
+			"entity": "lepidodendron:prehistoric_flora_teleocrater",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_teleocrater",
+			"type": "text",
+			"text": "Teleocrater is a Triassic aphanosaurian archosaur. With a total length of about 2 m, Teleocrater is characterised by its long neck. Contrary to what is thought from its small sauropod-like appearance, Teleocrater is carnivorous animal with sharp teeth. Aphanosauria is important in considering the evolution of dinosaurs and pterosaurs."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_teleocrater",
+			"type": "text",
+			"text": "Aphanosauria is the only avemetatarsalian known to have branched from a common ancestor of Ornithodira, a group that includes dinosaurs (including birds) and pterosaurs. Unlike most ornithodirans, Teleocrater is not good at running, given its hind leg anatomy."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_teleocrater"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_teleocrater"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Smilosuchus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/smilosuchus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_smilosuchus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_smilosuchus",
+			"title": "Smilosuchus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Archosauromorpha(br)>Phytosauria$(br)>Parasuchidae"
+		},
+		{
+			"type": "entity",
+			"name": "S. gregorii",
+			"entity": "lepidodendron:prehistoric_flora_smilosuchus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_smilosuchus",
+			"type": "text",
+			"text": "Smilosuchus was a genus of phytosaur that lived during the Upper Triassic in what is now North America. Like other phytosaurs, this massive predator led a semi-aquatic lifestyle very similar to that of a modern crocodile (a classic case of convergent evolution). The jaws of Smilosuchus had two distinct types of teeth: Enlarged tusks at the front of the mouth for impaling prey, and more bladelike teeth further back in the mouth for slicing flesh."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_smilosuchus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_smilosuchus"
+		}
+	]
+}

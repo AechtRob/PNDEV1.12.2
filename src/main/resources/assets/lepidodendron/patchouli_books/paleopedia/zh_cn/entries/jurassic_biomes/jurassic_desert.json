@@ -1,0 +1,17 @@
+{
+  "name": "Desert",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_jurassic.png",
+  "category": "lepidodendron:jurassic/jurassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Jurassic Desert$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section. Many creatures spawn only within the gulleys found in the desert."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "jurassic_biomes/jurassic_desert",
+      "registry": "lepidodendron:jurassic_desert"
+    }
+  ]
+}

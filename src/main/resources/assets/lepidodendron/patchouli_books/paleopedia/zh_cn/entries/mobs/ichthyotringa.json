@@ -1,0 +1,36 @@
+{
+	"name": "Ichthyotringa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ichthyotringa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ichthyotringa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ichthyotringa",
+			"title": "Ichthyotringa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)>Chordata$(br)>Actinopterygii$(br)>Alepisauriformes"
+		},
+        	{
+            "type": "entity",
+            "name": "I. tenuirostris",
+            "entity": "lepidodendron:prehistoric_flora_ichthyotringa",
+            "rotate": false,
+            "scale": 1.131579,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ichthyotringa",
+			"type": "text",
+			"text": "Ichthyotringa comes from the Cretaceous, with fossils being found in the Muhi Quarry, Mexico. It is a small alepisauriforme, growing up to 7 cm in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ichthyotringa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ichthyotringa"
+		}
+	]
+}

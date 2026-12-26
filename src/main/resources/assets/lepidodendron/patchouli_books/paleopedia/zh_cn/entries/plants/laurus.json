@@ -1,0 +1,147 @@
+{
+  "name": "Laurus",
+  "read_by_default": true,
+  "icon": "lepidodendron:laurus_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_laurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_laurus",
+      "title": "Laurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Laurus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     A    ",
+            "    AAA   ",
+            "     A    ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "    AAA   ",
+            "   AAAAA  ",
+            "  AAAAAA  ",
+            "   AAAAA  ",
+            "    AAA   ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "  AAA     ",
+            " AAAAA A  ",
+            " AAAABAAA ",
+            " AAAAA A  ",
+            "  AAA     ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "      AAA ",
+            "   A AAAAA",
+            "  ACABAAAA",
+            "   AAAAAAA",
+            "   AAAAAA ",
+            "    A     ",
+            "          "
+          ],
+          [
+            "          ",
+            "  A       ",
+            " AAA      ",
+            "  A       ",
+            "       A  ",
+            "   ACBACA ",
+            "  AAAAAA  ",
+            "  AAAAA   ",
+            "  AAAAA   ",
+            "   AAA    "
+          ],
+          [
+            " AAA      ",
+            "AAAAA     ",
+            "AAAAA     ",
+            "AAAAA     ",
+            " AAA      ",
+            "     BC   ",
+            "    A     ",
+            "   AAA    ",
+            "    A     ",
+            "          "
+          ],
+          [
+            "          ",
+            "  A       ",
+            " AAA      ",
+            "  A       ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     B    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ],
+          [
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "          ",
+            "     0    ",
+            "          ",
+            "          ",
+            "          ",
+            "          "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:laurus_log[facing=north]",
+          "A": "lepidodendron:laurus_leaves[check_decay=false,decayable=true]",
+          "B": "lepidodendron:laurus_log[facing=north]",
+          "C": "lepidodendron:laurus_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_laurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/laurus"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Prototaxites",
+  "read_by_default": true,
+  "icon": "lepidodendron:prototaxites",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_prototaxites",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_prototaxites",
+      "title": "Prototaxites",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding mycelium, sand, rock and dirt, eventually putting up fruiting bodies."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Prototaxites",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            " N   ",
+            "WAE  ",
+            " S   ",
+            "     ",
+            "     "
+          ],
+          [
+            " N   ",
+            "WA   ",
+            " S   ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "   B ",
+            "     "
+          ],
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "   B ",
+            "     "
+          ],
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "   B ",
+            "     "
+          ],
+          [
+            "     ",
+            " A   ",
+            "     ",
+            "   B ",
+            "     "
+          ],
+          [
+            " MMM ",
+            "MMMMM",
+            "MM0MM",
+            "MMMMM",
+            " MMM "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:prototaxites",
+          "M": "lepidodendron:prototaxites",
+          "A": "lepidodendron:prototaxites_stem[spores=true]",
+          "B": "lepidodendron:prototaxites_stem[spores=false]",
+          "E": "lepidodendron:prototaxites_strobilus[facing=east]",
+          "S": "lepidodendron:prototaxites_strobilus[facing=south]",
+          "W": "lepidodendron:prototaxites_strobilus[facing=west]",
+          "N": "lepidodendron:prototaxites_strobilus[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_prototaxites",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/prototaxites"
+    }
+  ]
+}

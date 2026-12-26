@@ -1,0 +1,48 @@
+{
+	"name": "Scorpionfly",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/scorpionfly_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_scorpionfly",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_scorpionfly",
+			"title": "Scorpionfly",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Arthropoda$(br)>Insecta$(br)>Antliophora$(br)>Mecoptera"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "Scorpionfly sp.",
+			"entity": "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.588235",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "Scorpionfly sp.",
+			"entity": "lepidodendron:prehistoric_flora_scorpionfly{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.588235",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_scorpionfly",
+			"type": "text",
+			"text": "Scorpionflies are an order of Insects that have existed for millions of years, and are reliably known from as far back as the Jurassic period. They get their name from the enlarged genitals that males have, raised over the body which look similar to the stingers of scorpions."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_scorpionfly"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_scorpionfly"
+		}
+	]
+}

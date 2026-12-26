@@ -1,0 +1,98 @@
+{
+  "name": "Paradoxopteris",
+  "read_by_default": true,
+  "icon": "lepidodendron:paradoxopteris_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_paradoxopteris",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_paradoxopteris",
+      "title": "Paradoxopteris",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Paradoxopteris",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " B ",
+            "DFE",
+            " C "
+          ],
+          [
+            " B ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ],
+          [
+            "   ",
+            " Z ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:paradoxopteris_log[down=true,east=false,north=false,roots=true,roots_below=false,shoot=false,south=false,up=true,water=true,west=false]",
+          "A": "lepidodendron:paradoxopteris_log[down=false,east=false,north=false,roots=true,roots_below=true,shoot=false,south=false,up=false,water=true,west=false]",
+          "B": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=west]",
+          "C": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=east]",
+          "D": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=north]",
+          "E": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=south]",
+          "F": "lepidodendron:paradoxopteris_leaves_worldgen[check_decay=true,decayable=true,facing=up]",
+          "Z": "minecraft:dirt"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_paradoxopteris",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/paradoxopteris"
+    }
+  ]
+}

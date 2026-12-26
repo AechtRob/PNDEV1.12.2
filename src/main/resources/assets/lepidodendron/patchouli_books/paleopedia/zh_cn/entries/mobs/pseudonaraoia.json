@@ -1,0 +1,40 @@
+{
+	"name": "Pseudonaraoia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/pseudonaraoia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_pseudonaraoia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_pseudonaraoia",
+			"title": "Pseudonaraoia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Arthropoda$(br)>Nektaspida$(br)>Naraoiidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. hammanni",
+			"entity": "lepidodendron:prehistoric_flora_pseudonaraoia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pseudonaraoia",
+			"type": "text",
+			"text": "Pseudonaraoia hammanni comes from the Middle Ordovician, with fossils found in the Maotianshan Shales, China. It is a small naraoiid, growing up to 1.75 cm in length. They had flat semi-circular cephalons that bore no compound eyes on the top, and an elongated pygidium, both of which bore spines."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_pseudonaraoia",
+			"type": "text",
+			"text": "The generic names derive from the Latin word 'pseudes', to mean 'false'; and the Latinised place name of 'Narao', a group of small lakes in Canada, near to where some of the first fossils of naraoiids were found. The specific name derives from the Latinised surname of Dr. Wolfgang Hammann, a German palaeontologist who studied both trilobites and naraoiids."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_pseudonaraoia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_pseudonaraoia"
+		}
+	]
+}

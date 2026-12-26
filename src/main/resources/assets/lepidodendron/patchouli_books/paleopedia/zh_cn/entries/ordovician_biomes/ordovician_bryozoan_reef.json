@@ -1,0 +1,17 @@
+{
+  "name": "Bryozoan Reef",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_ordovician.png",
+  "category": "lepidodendron:ordovician/ordovician_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ordovician Bryozoan Reef$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "ordovician_biomes/ordovician_bryozoan_reef",
+      "registry": "lepidodendron:ordovician_bryozoan_reef"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Conospermum",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/conospermum_icon.png",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_conospermum",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_conospermum",
+      "title": "Conospermum",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Conospermum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:conospermum[flowers=false]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:conospermum": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Conospermum",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:conospermum[flowers=true]",
+          "A": "minecraft:air"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:conospermum": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_conospermum",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/conospermum"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Acanthostomatops",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/acanthostomatops_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_acanthostomatops",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_acanthostomatops",
+			"title": "Acanthostomatops",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Amphibia$(br)>Temnospondyli$(br)>Zatrachydidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. vorax",
+			"entity": "lepidodendron:prehistoric_flora_acanthostomatops",
+			"rotate": false,
+			"scale": 1.34375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_acanthostomatops",
+			"type": "text",
+			"text": "This zatracheidid temnospondyl amphibian lived during the lower Permian, in what is now the Döhlen Basin of Germany. Over 30 specimens have been discovered, giving palaeontologists a good record of how the animal changed as it aged. Of note is that adults had a complex bony apparatus that may have supported the tongue."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_acanthostomatops"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_acanthostomatops"
+		}
+	]
+}

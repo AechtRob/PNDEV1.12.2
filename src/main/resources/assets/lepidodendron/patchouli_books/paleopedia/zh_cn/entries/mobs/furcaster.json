@@ -1,0 +1,35 @@
+{
+	"name": "Furcaster",
+	"read_by_default": true,
+	"icon": "lepidodendron:furcaster_item",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_furcaster",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_furcaster",
+			"title": "Furcaster",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Enchinodermata$(br)>Ophiuroidea$(br)>Oegophiurida$(br)>Protasteridae"
+		},
+		{
+			"type": "entity",
+			"name": "F. palaeozoicus",
+			"entity": "lepidodendron:prehistoric_flora_furcaster",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_furcaster",
+			"type": "text",
+			"text": "Furcaster is an ancient brittle star that is known from the Hunsrück Slate lagerstatte. It behaved like modern brittle stars. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_furcaster"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_furcaster"
+		}
+	]
+}

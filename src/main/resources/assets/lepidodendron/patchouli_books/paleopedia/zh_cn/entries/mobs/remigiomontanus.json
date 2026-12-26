@@ -1,0 +1,37 @@
+{
+	"name": "Remigiomontanus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/remigiomontanus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_remigiomontanus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_remigiomontanus",
+			"title": "Remigiomontanus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Synapsida$(br)>Edaphosauridae"
+		},
+		{
+			"type": "entity",
+			"name": "R. robustus",
+			"entity": "lepidodendron:prehistoric_flora_remigiomontanus",
+			"rotate": false,
+			"offset": -0.39687,
+			"scale": 1.285714,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_remigiomontanus",
+			"type": "text",
+			"text": "Remigiomontanus is a small edaphosaurid that lived during the Carboniferous. It is a European edaphosaur and the specimen discovered was moderately well preserved, though lacking a skull."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_remigiomontanus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_remigiomontanus"
+		}
+	]
+}

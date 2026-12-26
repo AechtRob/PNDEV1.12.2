@@ -1,0 +1,17 @@
+{
+  "name": "Ediacaran Shallow Reef",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "category": "lepidodendron:precambrian/precambrian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Ediacaran Shallow Reef$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "precambrian_biomes/ediacaran_shallow_reef",
+      "registry": "lepidodendron:ediacaran_shallow_reef"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Buttercup",
+  "read_by_default": true,
+  "icon": "lepidodendron:buttercup",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_buttercup",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_buttercup",
+      "title": "Buttercup",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Buttercup",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:buttercup"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:buttercup": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_buttercup",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/buttercup"
+    }
+  ]
+}

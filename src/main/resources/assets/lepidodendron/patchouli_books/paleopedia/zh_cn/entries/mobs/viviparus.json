@@ -1,0 +1,36 @@
+{
+	"name": "Viviparus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/viviparus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_viviparus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_viviparus",
+			"title": "Viviparus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)>Mollusca$(br)>Gastropoda$(br)>Architaenioglossa$(br)>Viviparidae"
+		},
+		{
+			"type": "entity",
+			"name": "V. fluviorum",
+			"entity": "lepidodendron:prehistoric_flora_viviparus",
+			"rotate": false,
+			"scale": 1.396552,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_viviparus",
+			"type": "text",
+			"text": "Viviparus is a common freshwater snail found in modern waters and in prehistoric waters too. Viviparus are found throughout the world and date back as far as the Jurassic. Viviparus feed on organic microdebris in the water, sucking them up using its siphon. Viviparus are unique among gastropods for their ovoviviparity, being able to give live birth. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_viviparus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_viviparus"
+		}
+	]
+}

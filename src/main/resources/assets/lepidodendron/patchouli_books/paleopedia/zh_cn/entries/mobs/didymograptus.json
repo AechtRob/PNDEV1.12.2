@@ -1,0 +1,35 @@
+{
+	"name": "Didymograptus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/didymograptus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_didymograptus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_didymograptus",
+			"title": "Didymograptus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Ordovician$(br2)>Hemichordata$(br)>Graptolithinia"
+		},
+		{
+			"type": "entity",
+			"name": "Didymograptus sp.",
+			"entity": "lepidodendron:prehistoric_flora_didymograptus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_didymograptus",
+			"type": "text",
+			"text": "Didymograptus is a species of graptolite with for rows of cups. They have been found in many countries all over the world. Didymograptus lived by floating around the sea and eating micro organisms that passed."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_didymograptus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_didymograptus"
+		}
+	]
+}

@@ -1,0 +1,46 @@
+{
+	"name": "Yilingia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/yilingia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yilingia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yilingia",
+			"title": "Yilingia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)>Animalia$(br)>Bilateria$(br)>$(o)incertae sedis"
+		},
+		{
+			"type": "entity",
+			"name": "Y. spiciformis",
+			"entity": "lepidodendron:prehistoric_flora_yilingia",
+			"rotate": false,
+			"scale": 1.148936,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yilingia",
+			"type": "text",
+			"text": "Yilingia spiciformis comes from the late Ediacaran, with fossils found in the Dengying Formation, China. It is a small, worm-like organism, growing up to 27 cm in length. When it was discovered in 2019, it was a rare example of an Ediacaran organism that bears many similarities to later Cambrian organisms, like a definitive segmented bilateral body instead of the distinctive glide reflection of most Ediacaran organisms. And whilst it wasn't the first, or earliest motile"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yilingia",
+			"type": "text",
+			"text": "lifeform found, being beaten by the likes of Dickinsonia, Kimberella and Uncus, it was the first definitive bilaterian animal found to be capable of moving on its own, after a specimen was found at the end of one of its traces it had left behind. Whilst Dickinsonia has been found next to feeding traces since 2011, showing its movement, it is not a true bilateral lifeform, unlike Yilingia. Yilingia held the title of earliest motile (true) animal until the discovery of"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yilingia",
+			"type": "text",
+			"text": "Uncus in 2024, which was found in the earlier rocks of the Flinders Ranges in South Australia, although it will still hold the title of the first motile (true) animal found. The generic name derives from the Latinised place name of 'Yiling', a city near to where the fossils were found. The generic name derives from the Latin words 'spīca', to mean 'spike'; and 'formis', to mean 'form'."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yilingia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yilingia"
+		}
+	]
+}

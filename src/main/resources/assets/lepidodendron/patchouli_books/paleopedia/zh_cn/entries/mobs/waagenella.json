@@ -1,0 +1,41 @@
+{
+	"name": "Waagenella",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/waagenella_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_waagenella",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_waagenella",
+			"title": "Waagenella",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)>Mollusca$(br)>Gastropoda$(br)>Bellerophontida$(br)>Bellerophontidae"
+		},
+		{
+            "type": "entity",
+            "name": "W. jonesianus",
+            "entity": "lepidodendron:prehistoric_flora_waagenella",
+            "rotate": false,
+            "scale": 1.588235,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_waagenella",
+			"type": "text",
+			"text": "Waagenella jonesianus is a substantially large species of bellerophontida, a group commonly accepted to represent an order of primitive sea snails. First discovered in 1863 by Belgian palaeontologist Laurent-Guillaume de Koninck. It is notably found from India and Akasaka Limestone of Japan. Waagenella jonesianus has had a very messy history of taxonomic classification. It is occasionally and was initially classed within the genus of Bellerophon, a wastebasket grouping."
+		},
+		{
+		        "advancement": "lepidodendron:pf_adv_book_waagenella",
+			"type": "text",
+			"text": "It is notable for its large size which can reach up to 18 cm. Many bellerophontida have a \"waterline\" about halfway up the shell, suggesting that the mantle likely covered a large portion of the shell in life such as is present in modern naticids."
+	        },
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_waagenella"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_waagenella"
+		}
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"name": "Phialaspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/phialaspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_phialaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_phialaspis",
+			"title": "Phialaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Traquairaspidiformes$(br)>Phialaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "P. angusta",
+			"entity": "lepidodendron:prehistoric_flora_phialaspis",
+			"rotate": false,
+			"scale": 1.255814,
+			"offset": 0.00625,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phialaspis",
+			"type": "text",
+			"text": "Phialaspis was a heterostracan jawless fish that lived during the Silurian to Lower Devonian (around 443 - 411 million years ago). Its remains have been found widely across the northern hemisphere, specifically in the northeast USA, northernmost Canada, Svalbard, Scotland, Ukraine, and Severny Island in the high Russian Arctic. Like some other heterostracans, Phialaspis bore a dorsal crest and a pair of wing-like side-crests on its armour,"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_phialaspis",
+			"type": "text",
+			"text": "perhaps for added stability while swimming."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_phialaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_phialaspis"
+		}
+	]
+}

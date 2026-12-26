@@ -1,0 +1,36 @@
+{
+	"name": "Isanichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/isanichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_isanichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_isanichthys",
+			"title": "Isanichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Lepisosteiformes"
+		},
+		{
+			"type": "entity",
+			"name": "I. palustris",
+			"entity": "lepidodendron:prehistoric_flora_isanichthys",
+			"rotate": false,
+			"scale": 1.051948,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_isanichthys",
+			"type": "text",
+			"text": "Isanichthys was a ginglymodian fish from the Phu Kradung Formation of north-eastern Thailand. I. lertboosi is known from Late Jurassic rocks. The younger beds that yielded I. palustris may date to the Early Cretaceous, but the genus is unlikely to have survived into the Late Cretaceous. In Prehistoric Nature, it occurs only in the Jurassic.$(br2)The slender body and short snout of I. palustris give it a gar-like appearance."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_isanichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_isanichthys"
+		}
+	]
+}

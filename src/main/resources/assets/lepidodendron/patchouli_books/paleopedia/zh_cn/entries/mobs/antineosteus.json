@@ -1,0 +1,35 @@
+{
+	"name": "Antineosteus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/antineosteus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_antineosteus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_antineosteus",
+			"title": "Antineosteus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Homosteiidae"
+		},
+		{
+			"type": "entity",
+			"name": "A. rufus",
+			"entity": "lepidodendron:prehistoric_flora_antineosteus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_antineosteus",
+			"type": "text",
+			"text": "Antineosteus was the largest Lower Devonian placoderm from the area it was discovered, which was the Prague Basin. They were adapted for plankton feeding and allowed them to become very successful in the environment which they lived in. They would have likely inhabited plankton rich reefs."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_antineosteus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_antineosteus"
+		}
+	]
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Palm, Fan",
+  "read_by_default": true,
+  "icon": "lepidodendron:sabal_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sabal",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sabal",
+      "title": "Fan Palm",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fan Palm",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "  U  ",
+            "     ",
+            "S E T",
+            "     ",
+            "  R  "
+          ],
+          [
+            "  Q  ",
+            "     ",
+            "O D P",
+            "     ",
+            "  N  "
+          ],
+          [
+            "  M  ",
+            "     ",
+            "K C L",
+            "     ",
+            "  J  "
+          ],
+          [
+            "  I  ",
+            "     ",
+            "G V H",
+            "     ",
+            "  F  "
+          ],
+          [
+            "     ",
+            "     ",
+            "  AB ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  A  ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "  0  ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:sabal_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "A": "lepidodendron:sabal_log[down=false,east=false,north=false,south=false,up=false,west=false]",
+          "B": "lepidodendron:sabal_fruit_bunch[facing=south]",
+          "C": "lepidodendron:sabal_shoot_02[check_decay=true,decayable=true]",
+          "D": "lepidodendron:sabal_shoot_03[check_decay=true,decayable=true]",
+          "E": "lepidodendron:sabal_shoot_04[check_decay=true,decayable=true]",
+          "F": "lepidodendron:sabal_shoot_side[facing=east]",
+          "G": "lepidodendron:sabal_shoot_side[facing=north]",
+          "H": "lepidodendron:sabal_shoot_side[facing=south]",
+          "I": "lepidodendron:sabal_shoot_side[facing=west]",
+          "J": "lepidodendron:sabal_shoot_side_02[facing=east]",
+          "K": "lepidodendron:sabal_shoot_side_02[facing=north]",
+          "L": "lepidodendron:sabal_shoot_side_02[facing=south]",
+          "M": "lepidodendron:sabal_shoot_side_02[facing=west]",
+          "N": "lepidodendron:sabal_shoot_side_03[facing=east]",
+          "O": "lepidodendron:sabal_shoot_side_03[facing=north]",
+          "P": "lepidodendron:sabal_shoot_side_03[facing=south]",
+          "Q": "lepidodendron:sabal_shoot_side_03[facing=west]",
+          "R": "lepidodendron:sabal_shoot_side_04[facing=east]",
+          "S": "lepidodendron:sabal_shoot_side_04[facing=north]",
+          "T": "lepidodendron:sabal_shoot_side_04[facing=south]",
+          "U": "lepidodendron:sabal_shoot_side_04[facing=west]",
+          "V": "lepidodendron:sabal_shoot_worldgen[check_decay=true,decayable=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sabal_log": 2
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sabal",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sabal"
+    }
+  ]
+}

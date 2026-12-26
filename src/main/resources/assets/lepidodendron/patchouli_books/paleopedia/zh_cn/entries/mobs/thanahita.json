@@ -1,0 +1,36 @@
+{
+	"name": "Thanahita",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/thanahita_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_thanahita",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_thanahita",
+			"title": "Thanahita",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Ecdysozoa$(br)>Panarthropoda$(br)>Lobopodia$(br)>Hallucigeniidae"
+		},
+		{
+			"type": "entity",
+			"name": "T. distos",
+			"entity": "lepidodendron:prehistoric_flora_thanahita",
+			"rotate": false,
+			"scale": 1.236641,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_thanahita",
+			"type": "text",
+			"text": "Thanahita is a Silurian member of the Cambrian lobopod group, representing a late surviving genus of the clade. It superficially resembled Hallucigenia, albeit without the long spines on its back. Thanahita is known from the Coalbrookdale Formation of England, which preserves other soft bodied arthropods in extremely good quality."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_thanahita"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_thanahita"
+		}
+	]
+}

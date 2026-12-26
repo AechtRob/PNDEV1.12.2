@@ -1,0 +1,35 @@
+{
+	"name": "Titanichthys",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/titanichthys_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_titanichthys",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_titanichthys",
+			"title": "Titanichthys",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Placodermi$(br)>Arthrodira$(br)>Brachythoraci$(br)>Dinichthyloidea"
+		},
+		{
+			"type": "entity",
+			"name": "T. agassizi",
+			"entity": "lepidodendron:prehistoric_flora_titanichthys",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_titanichthys",
+			"type": "text",
+			"text": "Titanichthys was a large placoderm that did not have sharp mouth plates leading to scientists believing it to be a filter feeder, like today's basking shark. This makes it the first known large sized vertebrate filter feeder. It probably swam around the shallow seas inhaling schools of fish or zooplankton, then allowing water to escape while retaining the prey."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_titanichthys"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_titanichthys"
+		}
+	]
+}

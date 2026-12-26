@@ -1,0 +1,35 @@
+{
+	"name": "Gigantspinosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/gigantspinosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_gigantspinosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_gigantspinosaurus",
+			"title": "Gigantspinosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Thyreophora$(br)>Stegosauria"
+		},
+		{
+			"type": "entity",
+			"name": "G. sichuanensis",
+			"entity": "lepidodendron:prehistoric_flora_gigantspinosaurus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_gigantspinosaurus",
+			"type": "text",
+			"text": "Gigantspinosaurus is an Upper Jurassic stegosaurian from the Shaximiao Formation of Sichuan, China. This animal is characterised by its big, broad, and wing-shaped parascapular spines. It grew to around 4m in length. Its head is relatively large and skin impressions showing small polygonal scales have been found. It shared an environment with many other genera of stegosaurians. Shaximiao is very rich in stegosaurian diversity."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_gigantspinosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_gigantspinosaurus"
+		}
+	]
+}

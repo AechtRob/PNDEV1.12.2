@@ -1,0 +1,35 @@
+{
+	"name": "Hibernaspis",
+	"read_by_default": true,
+	"icon": "lepidodendron:hibernaspis_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_hibernaspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_hibernaspis",
+			"title": "Hibernaspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Devonian$(br2)>Chordata$(br)>Agnatha$(br)>Pteraspidomorpha$(br)>Cyathaspidiformes$(br)>Amphiaspidida$(br)>Hibernaspidoidei$(br)>Hibernaspididae"
+		},
+		{
+			"type": "entity",
+			"name": "H. macrolepis",
+			"entity": "lepidodendron:prehistoric_flora_hibernaspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_hibernaspis",
+			"type": "text",
+			"text": "Hibernaspis is a jawless fish which was a benthic animal that likely lived most of its life buried in the sand, feeding off micro organisms. The edges of its head shield had many small ridges and it had a pair of tiny degenerated eyes at the tip of the head. It lived in a series of hypersaline lagoons along with other species of Amphiaspids."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_hibernaspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_hibernaspis"
+		}
+	]
+}

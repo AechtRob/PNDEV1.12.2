@@ -1,0 +1,46 @@
+{
+  "name": "Eschscholzia",
+  "read_by_default": true,
+  "icon": "lepidodendron:eschscholzia",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_eschscholzia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_eschscholzia",
+      "title": "Eschscholzia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene (Miocene) (?) - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Eschscholzia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:eschscholzia"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:eschscholzia": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_eschscholzia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/eschscholzia"
+    }
+  ]
+}

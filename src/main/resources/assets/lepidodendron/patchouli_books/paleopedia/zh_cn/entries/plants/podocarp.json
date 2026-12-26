@@ -1,0 +1,378 @@
+{
+  "name": "Podocarp, Spindly",
+  "read_by_default": true,
+  "icon": "lepidodendron:podocarp_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_podocarp",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_podocarp",
+      "title": "Spindly Podocarp",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Spindly Podocarp",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   C  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "   A  ",
+            "  CBA ",
+            "   A  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "  C   ",
+            "  FB  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   A  ",
+            "   C  ",
+            "  CBC ",
+            "   C  ",
+            "      ",
+            "      "
+          ],
+          [
+            "   A  ",
+            "  ABA ",
+            "   A  ",
+            "  ABA ",
+            "   A  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   E  ",
+            "  CEC ",
+            "ABABDD",
+            " A A  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "  AB  ",
+            " A A  ",
+            "AB BA ",
+            " A    ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   E  ",
+            "  AEA ",
+            " DDBDD",
+            "  AAA ",
+            "   BA ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "   A  ",
+            "  ABA ",
+            "   A  ",
+            "   B  ",
+            "   C  "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "  ABA ",
+            "   EA ",
+            "   E  ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "   A  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   A  ",
+            "      ",
+            "   B A",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "   A  ",
+            "   B  ",
+            "   C A",
+            "   BCB",
+            "     A",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   E  ",
+            "  CEC ",
+            "ABABDD",
+            " A AC ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "ABABA ",
+            "   C  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "   AA ",
+            " DDBDD",
+            "  CEC ",
+            "   E  ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "  ABA ",
+            "   C  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "   A  ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "   E  ",
+            "  AE  ",
+            " DDBA ",
+            "  AA  ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "   A  ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   B  ",
+            "      ",
+            "      ",
+            "      "
+          ],
+          [
+            "      ",
+            "      ",
+            "      ",
+            "   0  ",
+            "      ",
+            "      ",
+            "      "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:podocarp_log[facing=north]",
+          "A": "lepidodendron:podocarp_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:podocarp_log[facing=north]",
+          "C": "lepidodendron:podocarp_leaves_berries[check_decay=true,decayable=true,fruits=true]",
+          "D": "lepidodendron:podocarp_log[facing=east]",
+          "E": "lepidodendron:podocarp_log[facing=up]",
+          "F": "lepidodendron:podocarp_log[facing=west]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:podocarp_leaves_berries": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_podocarp",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/podocarp"
+    }
+  ]
+}

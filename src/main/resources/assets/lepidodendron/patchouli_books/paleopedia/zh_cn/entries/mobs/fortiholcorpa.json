@@ -1,0 +1,48 @@
+{
+	"name": "Fortiholcorpa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/fortiholcorpa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_fortiholcorpa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_fortiholcorpa",
+			"title": "Fortiholcorpa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Arthropoda$(br)>Insecta$(br)>Antliophora$(br)>Mecoptera"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. paradoxa",
+			"entity": "lepidodendron:prehistoric_flora_fortiholcorpa{PNType:\"male\",AgeTicks:64000}",
+			"label": "Male",
+			"scale": "1.173913",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"type": "lepidodendron:sexed_entity",
+			"name": "F. paradoxa",
+			"entity": "lepidodendron:prehistoric_flora_fortiholcorpa{PNType:\"female\",AgeTicks:64000}",
+			"label": "Female",
+			"scale": "1.173913",
+			"shiftX": "0",
+			"shiftY": "0",
+			"offset": "0"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_fortiholcorpa",
+			"type": "text",
+			"text": "Fortiholcorpa is an extinct genus of scorpionfly that is known from the Jurassic, Jiulongshan Formation of China. This insect is recognizable for the quite impressive length of its genitals, which are more that twice the length of its body. Like other scorpionflies, the family gets its name from the enlarged genitals that males have, raised over the body which look similar to the stingers of scorpions."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_fortiholcorpa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_fortiholcorpa"
+		}
+	]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Baiera",
+  "read_by_default": true,
+  "icon": "lepidodendron:baiera",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_baiera",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_baiera",
+      "title": "Baiera",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Fruit/Cone"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Baiera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:baiera[check_decay=false,decayable=false,var=true]",
+          "A": "lepidodendron:baiera_centre[check_decay=false,decayable=false,var=true]",
+          "B": "lepidodendron:baiera_top[check_decay=false,decayable=false,var=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:baiera": 0,
+        "lepidodendron:baiera_centre": 0,
+        "lepidodendron:baiera_top": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Baiera",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:baiera[check_decay=false,decayable=false,var=false]",
+          "A": "lepidodendron:baiera_centre[check_decay=false,decayable=false,var=false]",
+          "B": "lepidodendron:baiera_top[check_decay=false,decayable=false,var=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:baiera": 0,
+        "lepidodendron:baiera_centre": 0,
+        "lepidodendron:baiera_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_baiera",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/baiera"
+    }
+  ]
+}

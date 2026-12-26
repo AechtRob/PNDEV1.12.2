@@ -1,0 +1,36 @@
+{
+	"name": "Icarosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/icarosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_icarosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_icarosaurus",
+			"title": "Icarosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Reptilia$(br)>Lepidosauromorpha$(br)>Kuehneosauridae"
+		},
+        	{
+            "type": "entity",
+            "name": "I. siefkeri",
+            "entity": "lepidodendron:prehistoric_flora_icarosaurus",
+            "rotate": false,
+            "scale": 1.457627,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_icarosaurus",
+			"type": "text",
+			"text": "Icarosaurus is a reptilian from Lockatong Formation of New Jersey dating back to Triassic. Its name means 'Icarus lizard'. It was about 33 centimetres long with webbed wings similar to those of modern draco lizards."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_icarosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_icarosaurus"
+		}
+	]
+}

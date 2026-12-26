@@ -1,0 +1,35 @@
+{
+	"name": "Allosaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/allosaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_allosaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_allosaurus",
+			"title": "Allosaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Theropoda$(br)>Allosauridae$(br)>Allosaurinae"
+		},
+        	{
+            "type": "entity",
+            "name": "A. fragilis",
+            "entity": "lepidodendron:prehistoric_flora_allosaurus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_allosaurus",
+			"type": "text",
+			"text": "Allosaurus was a species of large theropod dinosaur from the Upper Jurassic of the ever-popular Morrison formation. Described back in 1877, the animal was named after the unique shape of its vertebrae. This \"different\" shape was concave compared to what every other theropod described at the time was like. Many fossils have been attributed to Allosaurus, with the genus being a wastebasket taxon in palaeontology's infancy. "
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_allosaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_allosaurus"
+		}
+	]
+}

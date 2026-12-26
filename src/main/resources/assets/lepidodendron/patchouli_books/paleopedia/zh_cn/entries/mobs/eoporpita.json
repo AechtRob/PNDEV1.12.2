@@ -1,0 +1,41 @@
+{
+	"name": "Eoporpita",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/eoporpita_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_eoporpita",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_eoporpita",
+			"title": "Eoporpita",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)>Cnidaria$(br)>Hydrozoa$(br)>Anthoathecata$(br)>$(o)Porpitidae (?)"
+		},
+		{
+			"type": "entity",
+			"name": "E. medusa",
+			"entity": "lepidodendron:prehistoric_flora_eoporpita",
+			"rotate": false,
+			"scale": 1.058824,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eoporpita",
+			"type": "text",
+			"text": "Eoporpita medusa comes from the late Ediacaran, with fossils found from the Flinders Ranges, South Australia; Mackenzie Mountains, Canada and White Sea, Russia. Eoporpita is a discoidal form, rimmed with hair-like 'tentacles' that grew up to 16 cm in diameter."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_eoporpita",
+			"type": "text",
+			"text": "This morphology has been the main point of contention, with interpretations for Eoporpita being a possible hydrozoan in the porpitidae family (the most accepted), a holdfast for another form, or a Foraminifera Xenophyophorean. The generic name derives from 'Porpita', a genus of hydrozoan in the family porpitidae, with the Greek word 'eo', to mean 'dawn' added on."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_eoporpita"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_eoporpita"
+		}
+	]
+}

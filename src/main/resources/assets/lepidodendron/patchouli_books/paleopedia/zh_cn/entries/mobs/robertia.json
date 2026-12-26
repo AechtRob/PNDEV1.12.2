@@ -1,0 +1,35 @@
+{
+	"name": "Robertia",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/robertia_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_robertia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_robertia",
+			"title": "Robertia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Therapsida$(br)>Anomodontia$(br)>Dicynodontia$(br)>Pylaecephalidae"
+		},
+		{
+			"type": "entity",
+			"name": "R. broomiana",
+			"entity": "lepidodendron:prehistoric_flora_robertia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_robertia",
+			"type": "text",
+			"text": "Robertia is a genus of diictodont from the Permian period. It was a small burrowing animal with canine like tusks and small teeth. This jaw structure would have allowed for more efficient cutting of vegetation. Robertia could grow up to 15 cm in length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_robertia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_robertia"
+		}
+	]
+}

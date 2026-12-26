@@ -1,0 +1,36 @@
+{
+  "name": "Nqwebasaurus",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/nqwebasaurus_icon.png",
+  "category": "lepidodendron:mobs",
+  "turnin": "lepidodendron:pf_adv_book_nqwebasaurus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nqwebasaurus",
+      "title": "Nqwebasaurus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Chordata$(br)>Dinosauria$(br)>Theropoda$(br)>Coelurosauria"
+    },
+    {
+      "type": "entity",
+      "name": "N. thwazi",
+      "entity": "lepidodendron:prehistoric_flora_nqwebasaurus",
+      "rotate": false,
+      "scale": 1.227273,
+      "default_rotation": 0
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nqwebasaurus",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:diet",
+      "mob": "lepidodendron:prehistoric_flora_nqwebasaurus"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "mob": "lepidodendron:prehistoric_flora_nqwebasaurus"
+    }
+  ]
+}

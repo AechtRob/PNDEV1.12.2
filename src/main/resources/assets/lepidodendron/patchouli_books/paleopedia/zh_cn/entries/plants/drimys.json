@@ -1,0 +1,88 @@
+{
+  "name": "Drimys",
+  "read_by_default": true,
+  "icon": "lepidodendron:drimys",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_drimys",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_drimys",
+      "title": "Drimys",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous (?) - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Flowers"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Drimys",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:drimys[flowers=false]",
+          "A": "lepidodendron:drimys2[flowers=false]",
+          "B": "lepidodendron:drimys3[flowers=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:drimys": 0,
+        "lepidodendron:drimys2": 0,
+        "lepidodendron:drimys3": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Drimys (Flowers)",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:drimys[flowers=true]",
+          "A": "lepidodendron:drimys2[flowers=true]",
+          "B": "lepidodendron:drimys3[flowers=true]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:drimys": 0,
+        "lepidodendron:drimys2": 0,
+        "lepidodendron:drimys3": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_drimys",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/drimys"
+    }
+  ]
+}

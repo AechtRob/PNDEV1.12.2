@@ -1,0 +1,117 @@
+{
+	"name": "Dinomischus",
+	"read_by_default": true,
+	"icon": "lepidodendron:dinomischus",
+	"category": "lepidodendron:statics",
+	"turnin": "lepidodendron:pf_adv_book_dinomischus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_dinomischus",
+			"title": "Dinomischus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Ctenophora (?)$()$(br)>Dinomischidae"
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 0
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 1
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 2
+		  }
+		},
+		{
+		  "type": "lepidodendron:plant_variant",
+		  "name": "D. isolatus",
+		  "enable_visualize": false,
+		  "multiblock": {
+		    "pattern": [
+		      [
+		        "1"
+		      ],
+		      [
+		        "0"
+		      ]
+		    ],
+		    "mapping": {
+		      "0": "minecraft:air",
+		      "1": "lepidodendron:dinomischus"
+		    }
+		  },
+		  "modelSlots": {
+		    "lepidodendron:dinomischus": 3
+		  }
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dinomischus",
+			"type": "text",
+			"text": "Dinomischus is a small, stalked Cambrian animal with an uncertain placement. Dinomischus consisted of a body and a thin stalk. It was a sessile organism that ate micro organisms while attached to the sea floor."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_dinomischus",
+			"type": "text",
+			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"subject": "statics/dinomischus"
+		}
+	]
+}

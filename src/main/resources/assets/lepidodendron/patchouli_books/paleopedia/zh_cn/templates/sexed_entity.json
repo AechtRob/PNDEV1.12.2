@@ -1,0 +1,17 @@
+{
+  "components": [
+    {
+      "type": "custom",
+      "class": "net.lepidodendron.util.patchouli.GenderedEntityPage",
+      "x": 0,
+      "y": 0,
+      "entity": "#entity",
+      "name": "#name",
+      "label": "#label",
+      "scale": "#scale",
+      "offset": "#offset",
+      "shiftX": "#shiftX",
+      "shiftY": "#shiftY"
+    }
+  ]
+}

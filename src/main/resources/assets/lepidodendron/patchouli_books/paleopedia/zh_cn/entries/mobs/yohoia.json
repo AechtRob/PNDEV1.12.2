@@ -1,0 +1,35 @@
+{
+	"name": "Yohoia",
+	"read_by_default": true,
+	"icon": "lepidodendron:yohoia_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yohoia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yohoia",
+			"title": "Yohoia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Megacheira$(br)>Yohoiidae"
+		},
+		{
+			"type": "entity",
+			"name": "Y. tenuis",
+			"entity": "lepidodendron:prehistoric_flora_yohoia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yohoia",
+			"type": "text",
+			"text": "Yohoia is a tiny, 2.3 cm long megacheiran from the middle Cambrian Burgess Shale of Canada and Marjum Formation of Utah (USA), which is characterised by a segmented body with frontal grasping appendages and many rows of legs along the length of its body. It was suggested to be a mainly benthic feeder, swimming just above the seafloor and using its large appendages to grasp at prey items or to scavenge."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yohoia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yohoia"
+		}
+	]
+}

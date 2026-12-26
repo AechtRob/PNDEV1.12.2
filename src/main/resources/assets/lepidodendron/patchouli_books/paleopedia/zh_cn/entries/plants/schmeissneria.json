@@ -1,0 +1,54 @@
+{
+  "name": "Schmeissneria",
+  "read_by_default": true,
+  "icon": "lepidodendron:schmeissneria",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_schmeissneria",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_schmeissneria",
+      "title": "Schmeissneria",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic$(br2)$(l)Propagation:$() Seeds"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Schmeissneria",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "A"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:schmeissneria[check_decay=false,decayable=false,var=1]",
+          "A": "lepidodendron:schmeissneria_top[check_decay=false,decayable=false,var=1]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:schmeissneria": 0,
+        "lepidodendron:schmeissneria_top": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_schmeissneria",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/schmeissneria"
+    }
+  ]
+}

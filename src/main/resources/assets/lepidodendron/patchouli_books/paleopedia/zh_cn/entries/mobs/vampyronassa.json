@@ -1,0 +1,36 @@
+{
+	"name": "Vampyronassa",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/vampyronassa_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_vampyronassa",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_vampyronassa",
+			"title": "Vampyronassa",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Mollusca$(br)>Cephalopoda$(br)>Vampyromorphida$(br)>Vampyroteuthidae"
+		},
+		{
+			"type": "entity",
+			"name": "V. rhodanica",
+			"entity": "lepidodendron:prehistoric_flora_vampyronassa",
+			"rotate": false,
+			"scale": 1.072848,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_vampyronassa",
+			"type": "text",
+			"text": "Vampyronassa is a Jurassic squid known from the La Voulte region of France. It was one of the first vampire squids and had a length about 10 centimetres, it also had eight arms with suckers flanked by cirri. Vampyronassa's name means 'vampire fish trap' referencing the way its arms looked. Similar to modern vampire squids, they lacked an ink sack."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_vampyronassa"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_vampyronassa"
+		}
+	]
+}

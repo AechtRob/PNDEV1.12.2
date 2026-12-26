@@ -1,0 +1,53 @@
+{
+  "name": "Nereocystis Kelp",
+  "read_by_default": true,
+  "icon": "lepidodendron:nereocystis_kelp",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_kelp",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_kelp",
+      "title": "Nereocystis Kelp",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Nereocystis Kelp",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "B"
+          ],
+          [
+            "A"
+          ],
+          [
+            "A"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "A": "lepidodendron:nereocystis_kelp[age=0,level=0,topshoot=false]",
+          "B": "lepidodendron:nereocystis_kelp[age=0,level=0,topshoot=true]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_kelp",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nereocystis_kelp"
+    }
+  ]
+}

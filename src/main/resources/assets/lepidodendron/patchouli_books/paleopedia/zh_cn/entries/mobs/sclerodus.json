@@ -1,0 +1,36 @@
+{
+	"name": "Sclerodus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/sclerodus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_sclerodus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_sclerodus",
+			"title": "Sclerodus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian$(br2)>Chordara$(br)>Agnatha$(br)>Cephalaspidomorphi$(br)>Osteostraci$(br)>Thyestiida$(br)>Tremataspididae"
+		},
+		{
+			"type": "entity",
+			"name": "S. pustuliferus",
+			"entity": "lepidodendron:prehistoric_flora_sclerodus",
+			"rotate": false,
+			"scale": 1.065789,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_sclerodus",
+			"type": "text",
+			"text": "First described in 1839, Sclerodus was a genus of cephalaspidomorph osteostracan jawless fish that lived during the Silurian. It is most recognizable for its extremely long and arching cornua, which closed almost against its own body. Not only were the long cornuas visually impressive, but the lateral field on its head was also remarkable due to the presence of holes running down its length."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_sclerodus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_sclerodus"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"name": "Limusaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/limusaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_limusaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_limusaurus",
+			"title": "Limusaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Saurischia$(br)>Theropoda$(br)>Noasauridae$(br)>Elaphrosaurinae"
+		},
+        	{
+            "type": "entity",
+            "name": "L. inextricabilis",
+            "entity": "lepidodendron:prehistoric_flora_limusaurus",
+            "rotate": false,
+            "default_rotation": 0
+       	},
+		{
+			"advancement": "lepidodendron:pf_adv_book_limusaurus",
+			"type": "text",
+			"text": "Limusaurus was a Jurassic elaphrosaurine theropod dinosaur with fossils known from the Junggar Basin of China. It measured about 1.7 metres long and had a very slender build. It sported a toothless skull, which led palaeontologists to theorise that it may have been herbivorous or omnivorous."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_limusaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_limusaurus"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "Yawunik",
+	"read_by_default": true,
+	"icon": "lepidodendron:yawunik_raw",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_yawunik",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_yawunik",
+			"title": "Yawunik",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Arthropoda$(br)>Megacheira$(br)>Leanchoilida$(br)>Leanchoilidae"
+		},
+		{
+			"type": "entity",
+			"name": "Y. kootenayi",
+			"entity": "lepidodendron:prehistoric_flora_yawunik",
+			"rotate": false,
+			"offset": 0.0,
+			"scale": 1.317073,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_yawunik",
+			"type": "text",
+			"text": "Yawunik was a Cambrian arthropod from the Burgess shale with large frontal appendages that looked like giant claws relative to the body. It was named after a primordial sea monster in Ktunaxa mythology."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_yawunik"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_yawunik"
+		}
+	]
+}

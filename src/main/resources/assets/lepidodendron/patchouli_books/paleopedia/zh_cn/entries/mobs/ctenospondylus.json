@@ -1,0 +1,35 @@
+{
+	"name": "Ctenospondylus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/ctenospondylus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ctenospondylus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ctenospondylus",
+			"title": "Ctenospondylus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Chordata$(br)>Synapsida$(br)>Sphenacodontidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. casei",
+			"entity": "lepidodendron:prehistoric_flora_ctenospondylus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ctenospondylus",
+			"type": "text",
+			"text": "Ctenospondylus is a sphenacodontid from the Permian period. It had a much shorter sail than Dimetrodon but it would have competed with Dimetrodon for food in its environment. Ctenospondylus could grow up to 3 metres long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ctenospondylus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ctenospondylus"
+		}
+	]
+}

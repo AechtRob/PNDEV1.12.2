@@ -1,0 +1,17 @@
+{
+  "name": "Gravelly Highlands",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_carboniferous.png",
+  "category": "lepidodendron:carboniferous/carboniferous_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Carboniferous Gravelly Highlands$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "carboniferous_biomes/carboniferous_hills_high",
+      "registry": "lepidodendron:carboniferous_hills_high"
+    }
+  ]
+}

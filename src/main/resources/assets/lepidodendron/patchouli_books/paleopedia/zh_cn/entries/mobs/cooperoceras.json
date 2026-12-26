@@ -1,0 +1,35 @@
+{
+	"name": "Cooperoceras",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_cooperoceras",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_cooperoceras",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_cooperoceras",
+			"title": "Cooperoceras",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Permian$(br2)>Mollusca$(br)>Cephalopoda$(br)>Nautiloidea$(br)>Nautilida$(br)>Tainoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "C. texanum",
+			"entity": "lepidodendron:prehistoric_flora_cooperoceras",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_cooperoceras",
+			"type": "text",
+			"text": "Cooperoceras is a nautiloid from the upper Permian period. They had a spiralled shell with curved hollow spines along the spiral. They were quite small, their shells measuring to less than half a metre in diameter."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_cooperoceras"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_cooperoceras"
+		}
+	]
+}

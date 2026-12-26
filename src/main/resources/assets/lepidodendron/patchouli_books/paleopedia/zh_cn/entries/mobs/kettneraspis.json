@@ -1,0 +1,35 @@
+{
+	"name": "Kettneraspis",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kettneraspis_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kettneraspis",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kettneraspis",
+			"title": "Kettneraspis",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)>Arthropoda$(br)>Trilobita$(br)>Odontopleurida$(br)>Odontopleuridae$(br)>Odontopleurinae"
+		},
+		{
+			"type": "entity",
+			"name": "Kettneraspis sp.",
+			"entity": "lepidodendron:prehistoric_flora_kettneraspis",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kettneraspis",
+			"type": "text",
+			"text": "Kettneraspis is a genus of spiny trilobite found worldwide, ranging from the Silurian to the Devonian. It was a rather small trilobite, growing to three centimetres in length. Like other odontopleurids it would've likely either used its spines for protection or to attract a mate. It has been proposed that this animal was sexually dimorphic, however it is likely this is merely just individual variation."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kettneraspis"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kettneraspis"
+		}
+	]
+}

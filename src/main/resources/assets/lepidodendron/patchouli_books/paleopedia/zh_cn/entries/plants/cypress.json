@@ -1,0 +1,263 @@
+{
+  "name": "Cypress",
+  "read_by_default": true,
+  "icon": "lepidodendron:cypress_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cypress",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cypress",
+      "title": "Cypress",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cypress",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   A   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "   A   ",
+            "  ABA  ",
+            "   A   ",
+            "       ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "   A   ",
+            "   A   ",
+            " AABAA ",
+            "   A   ",
+            "   A   ",
+            "       "
+          ],
+          [
+            "   A   ",
+            "  A A  ",
+            " A A   ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "   A   ",
+            "   A   ",
+            "AAABAAA",
+            "   A   ",
+            "   A   ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AA   ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A   ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  A A  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  A A  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AA   ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAAB AA",
+            " A   A ",
+            "   AA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AA BAAA",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "   A   ",
+            "  AAA  ",
+            " A A A ",
+            "AAABA A",
+            " A A A ",
+            "  AAA  ",
+            "   A   "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   B   ",
+            "       ",
+            "       ",
+            "       "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   0   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cypress_log[facing=north]",
+          "A": "lepidodendron:cypress_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cypress_log[facing=north]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cypress",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cypress"
+    }
+  ]
+}

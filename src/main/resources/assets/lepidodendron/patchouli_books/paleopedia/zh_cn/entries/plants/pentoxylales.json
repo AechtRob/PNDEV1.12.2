@@ -1,0 +1,120 @@
+{
+  "name": "Pentoxylales",
+  "read_by_default": true,
+  "icon": "lepidodendron:pentoxylales_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pentoxylales",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pentoxylales",
+      "title": "Pentoxylales",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Triassic (?) - Jurassic - Early Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pentoxylales",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "  C      ",
+            "         ",
+            "      A  ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "  A      ",
+            "  A      ",
+            "AAACA A  ",
+            "  A   A  ",
+            "  A AAAAA",
+            "   A  C  ",
+            "      A  ",
+            "         "
+          ],
+          [
+            "  A      ",
+            "         ",
+            "C B A A  ",
+            "   A     ",
+            "  CAC B A",
+            " AAAAA   ",
+            "   A  C  ",
+            "   A     "
+          ],
+          [
+            "         ",
+            "         ",
+            "  B      ",
+            "   C     ",
+            "      B  ",
+            " A B A   ",
+            "         ",
+            "   A     "
+          ],
+          [
+            "         ",
+            "         ",
+            "   B     ",
+            "         ",
+            "      B  ",
+            "   B     ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "   B     ",
+            "         ",
+            "     B   ",
+            "   B     ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "   B B   ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    B    ",
+            "    0    ",
+            "   BDB   ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:pentoxylales_log[facing=up]",
+          "A": "lepidodendron:pentoxylales_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:pentoxylales_log[facing=north]",
+          "C": "lepidodendron:pentoxylales_leaves_seeds[check_decay=true,decayable=true]",
+          "D": "lepidodendron:pentoxylales_log[facing=west]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pentoxylales",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pentoxylales"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "Chaoyangsaurus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/chaoyangsaurus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_chaoyangsaurus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_chaoyangsaurus",
+			"title": "Chaoyangsaurus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Dinosauria$(br)>Ornithischia$(br)>Ceratopsia$(br)>Chaoyangsauridae"
+		},
+		{
+			"type": "entity",
+			"name": "C. youngi",
+			"entity": "lepidodendron:prehistoric_flora_chaoyangsaurus",
+			"rotate": false,
+			"scale": 1.038462,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_chaoyangsaurus",
+			"type": "text",
+			"text": "Chaoyangsaurus is a basal ceratopsian described from Tuchengzi Formation, Liaoning, China. Only known from a skull and some postcranial elements, it was a smaller chaoyangsaurid with skull around 14 cm."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_chaoyangsaurus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_chaoyangsaurus"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"name": "Kalligramma",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/kalligrammatid_kalligramma_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_kalligrammatid_kalligramma",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_kalligrammatid_kalligramma",
+			"title": "Kalligramma",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)>Arthropoda$(br)>Insecta$(br)>Neuroptera$(br)>Kalligrammatidae"
+		},
+		{
+			"type": "lepidodendron:variant_preview",
+			"heading": "K. paradoxum",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@kalligramma",
+			"scale": "2.2135",
+			"yaw": "-43",
+			"pitch": "-40",
+			"shiftX": "2.2",
+			"shiftY": "11.25"
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_kalligrammatid_kalligramma",
+			"type": "text",
+			"text": "Kalligramma is a genus of kalligrammatid lacewing known from multiple sites in the Jurassic - Cretaceous, such as the Solnhofen limestone in Germany. It is the best known kalligrammatid and has multiple well-preserved whole body fossils, and eyespots on each wing."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@kalligramma"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_kalligrammatid@kalligramma"
+		}
+	]
+}

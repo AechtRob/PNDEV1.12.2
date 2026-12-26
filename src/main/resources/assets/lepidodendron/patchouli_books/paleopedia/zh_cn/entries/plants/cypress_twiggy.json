@@ -1,0 +1,340 @@
+{
+  "name": "Cypress, Twiggy",
+  "read_by_default": true,
+  "icon": "lepidodendron:cypress_twiggy_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cypress_twiggy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cypress_twiggy",
+      "title": "Twiggy Cypress",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() [Jurassic (?) - ] Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Twiggy Cypress",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "    A    ",
+            "   ABAA  ",
+            "    A    ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "      A  ",
+            "  A B BA ",
+            "      A  ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "  A      ",
+            " AB BDA  ",
+            "  A      ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   ACA   ",
+            "         ",
+            "  ADB    ",
+            "         ",
+            "   ACA   ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    C    ",
+            "  A B A  ",
+            "    C    ",
+            "    A    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "   ACA   ",
+            "  A   A  ",
+            " AB B BA ",
+            "  A   A  ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    A    ",
+            "    C    ",
+            " AADBDA  ",
+            "         ",
+            "    A    ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            " A       ",
+            "AB  B    ",
+            " A       ",
+            "   ACA   ",
+            "   ABA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "         ",
+            "  A      ",
+            " B  B    ",
+            "  A C    ",
+            "   AAA   ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   ABA   ",
+            "  A      ",
+            " ACA     ",
+            "  B B  A ",
+            " ACA A   ",
+            "  ADBDA  ",
+            "   A A   ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "   A A   ",
+            "       A ",
+            "  DDB  BA",
+            "    C  A ",
+            "    C    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "   A A   ",
+            "  ADBDA  ",
+            "   A AA  ",
+            "    B  B ",
+            "      A  ",
+            "         ",
+            "    A    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C A  ",
+            "    CACA ",
+            "    B B  ",
+            "     ACA ",
+            "      A  ",
+            "   ABA   ",
+            "    A    "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    BDD  ",
+            "         ",
+            "   A A   ",
+            "    B    ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            " A  B    ",
+            "   A A   ",
+            "  ADBDA  ",
+            "   A A   ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            " A       ",
+            "AB  B  A ",
+            " A  C    ",
+            "    C    ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    A    ",
+            "         ",
+            "  A    A ",
+            " B  B  BA",
+            "  A    A ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "    A    ",
+            "   ABA   ",
+            "  A      ",
+            " ACA  A  ",
+            "  B B  B ",
+            " ACA  A  ",
+            "  A      ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "    B    ",
+            "   A AA  ",
+            "     ACA ",
+            "  DDB B  ",
+            "     ACA ",
+            "      A  ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "   A A   ",
+            "  ADBDA  ",
+            "   A A   ",
+            "    BDD  ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "    C    ",
+            "    C    ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    B    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ],
+          [
+            "         ",
+            "         ",
+            "         ",
+            "         ",
+            "    0    ",
+            "         ",
+            "         ",
+            "         ",
+            "         "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:cypress_log[facing=north]",
+          "A": "lepidodendron:cypress_twiggy_leaves[check_decay=true,decayable=true]",
+          "B": "lepidodendron:cypress_log[facing=north]",
+          "C": "lepidodendron:cypress_log[facing=up]",
+          "D": "lepidodendron:cypress_log[facing=west]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:cypress_twiggy_leaves": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cypress_twiggy",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cypress_twiggy"
+    }
+  ]
+}

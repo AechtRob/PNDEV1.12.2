@@ -1,0 +1,35 @@
+{
+	"name": "Parapuzosia",
+	"read_by_default": true,
+	"icon": "lepidodendron:shell_parapuzosia",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_ammonite_parapuzosia",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_ammonite_parapuzosia",
+			"title": "Parapuzosia",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)>Mollusca$(br)>Cephalopoda$(br)>Ammonitida$(br)>Desmoceratidae"
+		},
+		{
+			"type": "entity",
+			"name": "P. daubreei",
+			"entity": "lepidodendron:prehistoric_flora_ammonite_parapuzosia",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_ammonite_parapuzosia",
+			"type": "text",
+			"text": "Parapuzosia is a genus of ammonite from the Late Cretaceous of Africa, Europe and North America. These ammonites are quite large, with many species reaching diameters of more than 1 metre, and the largest species reaching around 2 metres. Its shell was mostly flat with some slightly rounded edges. It had distinct primary and secondary ribbing."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_parapuzosia"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_ammonite_parapuzosia"
+		}
+	]
+}

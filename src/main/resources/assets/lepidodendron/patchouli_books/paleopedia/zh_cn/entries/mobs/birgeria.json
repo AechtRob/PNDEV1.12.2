@@ -1,0 +1,40 @@
+{
+	"name": "Birgeria",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/birgeria_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_birgeria",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_birgeria",
+			"title": "Birgeria",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Triassic$(br2)>Chordata$(br)>Actinopterygii$(br)>Birgeriformes$(br)>Birgeriidae"
+		},
+		{
+			"type": "entity",
+			"name": "B. mougeoti",
+			"entity": "lepidodendron:prehistoric_flora_birgeria",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_birgeria",
+			"type": "text",
+			"text": "Birgeria is a genus of actinopterigian fish from the Triassic. Found in many locales around the world including Germany, Madagascar, Italy, Slovenia, China, Russia and North America, this large marine predator was quite successful for his time period. Originally described by Louis Agassiz in 1844 as a species of Saurichthys, it would take an extra 75 years before Erik Stensiö would recognise it as its own genus and erect it in 1919."
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_birgeria",
+			"type": "text",
+			"text": "Able to reach 2 m in length, Birgeria was an offshore pelagic predator with a large mouth covered in teeth alternating in size and a long and strong body, practically scale-less if not for a small section towards the tail, covered in a small sheath of thin ganoid scales, which would provide rigidity to the top section of the tail."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_birgeria"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_birgeria"
+		}
+	]
+}

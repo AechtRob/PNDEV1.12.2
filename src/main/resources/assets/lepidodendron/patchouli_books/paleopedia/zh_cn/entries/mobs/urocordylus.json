@@ -1,0 +1,36 @@
+{
+	"name": "Urocordylus",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/urocordylus_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_urocordylus",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_urocordylus",
+			"title": "Urocordylus",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Carboniferous$(br2)>Chordata$(br)>Sarcopterygii$(br)>Tetrapodomorpha$(br)>Lepospondyli$(br)>Nectridea$(br)>Urocordylidae"
+		},
+		{
+			"type": "entity",
+			"name": "U. wandesfordii",
+			"entity": "lepidodendron:prehistoric_flora_urocordylus",
+			"rotate": false,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_urocordylus",
+			"type": "text",
+			"text": "Urocordylus is a long tailed amphibian from the Carboniferous period. It had a salamander like body and it swam by wiggling its tail. Its total length was about half a metre long."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_urocordylus"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_urocordylus"
+		}
+	]
+}
+

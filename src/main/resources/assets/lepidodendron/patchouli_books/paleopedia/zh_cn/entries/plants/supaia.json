@@ -1,0 +1,81 @@
+{
+  "name": "Supaia",
+  "read_by_default": true,
+  "icon": "lepidodendron:supaia_sapling",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_supaia",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_supaia",
+      "title": "Supaia",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Supaia",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " BA",
+            "   "
+          ],
+          [
+            "   ",
+            " BB",
+            "   "
+          ],
+          [
+            "   ",
+            "AB ",
+            "   "
+          ],
+          [
+            "   ",
+            "BB ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "lepidodendron:supaia_log",
+          "B": "lepidodendron:supaia_log",
+          "A": "lepidodendron:supaia_shoot_worldgen[check_decay=false,decayable=false]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:supaia_log": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_supaia",
+      "type": "text",
+      "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/supaia"
+    }
+  ]
+}

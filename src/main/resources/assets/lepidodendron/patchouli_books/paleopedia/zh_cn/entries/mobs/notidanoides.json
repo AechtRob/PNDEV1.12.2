@@ -1,0 +1,36 @@
+{
+	"name": "Notidanoides",
+	"read_by_default": true,
+	"icon": "paleopedia:textures/items/notidanoides_icon.png",
+	"category": "lepidodendron:mobs",
+	"turnin": "lepidodendron:pf_adv_book_notidanoides",
+	"pages": [
+		{
+			"trigger": "lepidodendron:pf_adv_book_notidanoides",
+			"title": "Notidanoides",
+			"type": "quest",
+			"text": "$(l)Temporal Range:$() Jurassic$(br2)>Chordata$(br)>Chondrichthyes$(br)>Hexanchiformes$(br)>Crassodontidanidae"
+		},
+		{
+			"type": "entity",
+			"name": "N. muensteri",
+			"entity": "lepidodendron:prehistoric_flora_notidanoides",
+			"rotate": false,
+			"offset": 0.009375,
+			"default_rotation": 0
+		},
+		{
+			"advancement": "lepidodendron:pf_adv_book_notidanoides",
+			"type": "text",
+			"text": "Notidanoides is hexanchiiform shark known from Solnhofen, related to modern cow shark. With length reaching 3 m, it had much slenderer body compared to modern relative. Although large and mostly complete specimen exists, it was destroyed during the war, and other than that it is known from a few body fossils and many teeth."
+		},
+		{
+			"type": "lepidodendron:diet",
+			"mob": "lepidodendron:prehistoric_flora_notidanoides"
+		},
+		{
+			"type": "lepidodendron:locations",
+			"mob": "lepidodendron:prehistoric_flora_notidanoides"
+		}
+	]
+}

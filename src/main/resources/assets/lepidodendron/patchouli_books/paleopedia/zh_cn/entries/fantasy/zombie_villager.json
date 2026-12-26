@@ -1,0 +1,29 @@
+{
+  "name": "Zombie Villager",
+  "read_by_default": true,
+  "icon": "minecraft:golden_apple",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_zombie_villager",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_zombie_villager",
+      "title": "Zombie Villager",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Zombie Villager",
+      "entity": "minecraft:zombie_villager",
+      "rotate": false,
+      "default_rotation": -30,
+      "scale": 0.93,
+      "offset": 0.1
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_zombie_villager",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}

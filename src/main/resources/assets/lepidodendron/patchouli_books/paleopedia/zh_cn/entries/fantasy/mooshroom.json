@@ -1,0 +1,29 @@
+{
+  "name": "Mooshroom",
+  "read_by_default": true,
+  "icon": "minecraft:mushroom_stew",
+  "category": "lepidodendron:fantasy",
+  "turnin": "lepidodendron:pf_adv_book_mooshroom",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_mooshroom",
+      "title": "Mooshroom",
+      "type": "quest",
+      "text": ""
+    },
+    {
+      "type": "entity",
+      "name": "Mooshroom",
+      "entity": "minecraft:mooshroom",
+      "rotate": false,
+      "default_rotation": -45,
+      "scale": 0.72,
+      "offset": 0.28
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_mooshroom",
+      "type": "text",
+      "text": ""
+    }
+  ]
+}
