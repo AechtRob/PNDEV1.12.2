@@ -329,6 +329,13 @@ public class ModelGangtoucunia extends AdvancedModelBase {
         updateDefaultPose();
     }
 
+    public void renderBook(float ticks) {
+        // Start each preview frame at the mouth of the tube before adding the bob.
+        worm.offsetY = 0F;
+        scaler = 1F;
+        renderAll(ticks);
+    }
+
     public void renderAll(float f) {
         this.resetToDefaultPose();
 

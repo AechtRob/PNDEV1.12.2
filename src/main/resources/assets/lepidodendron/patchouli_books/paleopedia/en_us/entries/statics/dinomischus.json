@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:dinomischus": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "D. isolatus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dinomischus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:dinomischus": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "D. isolatus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dinomischus"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:dinomischus": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "D. isolatus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dinomischus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:dinomischus": 3
 		  }
 		},
 		{

@@ -48,72 +48,6 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_cream"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_cream": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_cream"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_cream": 3
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_white"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_white": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:bivalve_white"
 		    }
 		  },
@@ -158,55 +92,11 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_grey"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_grey": 3
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:bivalve_green"
 		    }
 		  },
 		  "modelSlots": {
 		    "lepidodendron:bivalve_green": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_green"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_green": 3
 		  }
 		},
 		{
@@ -246,28 +136,6 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_dark"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_dark": 3
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:bivalve_tall"
 		    }
 		  },
@@ -290,77 +158,11 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_tall"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_tall": 3
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:bivalve_upright"
 		    }
 		  },
 		  "modelSlots": {
 		    "lepidodendron:bivalve_upright": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_upright"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_upright": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Bivalvia",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_upright"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_upright": 3
 		  }
 		},
 		{

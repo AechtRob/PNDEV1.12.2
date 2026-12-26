@@ -39,37 +39,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:gigantospongia": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "G. discoforma",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        " ",
-		        " ",
-		        " "
-		      ],
-		      [
-		        " ",
-		        "1",
-		        " "
-		      ],
-		      [
-		        " ",
-		        "0",
-		        " "
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:gigantospongia[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:gigantospongia": 1
 		  }
 		},

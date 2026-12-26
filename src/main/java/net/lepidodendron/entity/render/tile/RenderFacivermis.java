@@ -57,12 +57,14 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
             }
         }
 
-        //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-            scaler = 1.0F;
+        boolean bookPreview = false;
+        for (StackTraceElement frame : new Throwable().getStackTrace()) {
+            if ("vazkii.patchouli.client.book.page.PageMultiblock".equals(frame.getClassName())) {
+                bookPreview = true;
+                break;
+            }
         }
+        if (bookPreview) scaler = 1F;
 
         this.bindTexture(TEXTURE_FACIVERMIS);
         ModelFacivermis modelFacivermis = this.modelFacivermis;
@@ -78,14 +80,10 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
         //GlStateManager.pushMatrix();
         modelFacivermis.scaler = scaler;
-        //----Start PP Page adjustment
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-            GlStateManager.enableBlend();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-            GlStateManager.scale(2.1, 2.1, 2.1);
-            GlStateManager.translate(0,-1.0,0);
+        if (bookPreview) {
+            GlStateManager.scale(2.25F, 2.25F, 2.25F);
+            GlStateManager.translate(0F, -0.99F, 0F);
         }
-        //----End PP Page adjustment
         modelFacivermis.renderAll(Minecraft.getMinecraft().player.ticksExisted);
         GlStateManager.popMatrix();
         GlStateManager.disableRescaleNormal();
@@ -93,7 +91,7 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         //GlStateManager.popMatrix();
 
         this.bindTexture(TEXTURE_FACIVERMIS_BASE);
-        ModelFacivermis modelFacivermisBase = this.modelFacivermis;
+        ModelFacivermis modelFacivermisBase = this.modelFacivermisBase;
         GlStateManager.enableRescaleNormal();
         GlStateManager.alphaFunc(516, 0.1f);
         GlStateManager.enableBlend();
@@ -105,14 +103,11 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
         //GlStateManager.pushMatrix();
         modelFacivermisBase.scaler = scaler;
-        //----Start PP Page adjustment
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-            //Do not render the base
+        if (bookPreview) {
+            GlStateManager.scale(2.25F, 2.25F, 2.25F);
+            GlStateManager.translate(0F, -0.99F, 0F);
         }
-        //----End PP Page adjustment
-        else {
-            modelFacivermisBase.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        }
+        modelFacivermisBase.renderAll(Minecraft.getMinecraft().player.ticksExisted);
         GlStateManager.popMatrix();
         GlStateManager.disableRescaleNormal();
         GlStateManager.disableBlend();

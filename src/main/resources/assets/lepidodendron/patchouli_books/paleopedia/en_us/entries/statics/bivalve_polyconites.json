@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Polyconites sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_polyconites"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_polyconites": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_polyconites",
 			"type": "text",
 			"text": "Polyconites is a genus of mollusk that comes from the Cretaceous, with fossils being found primarily in Europe, as well as the Pandan Formation, Philippines. Polyconites is part of an informal group known as 'elevators', meaning that they grow up from the substrate."

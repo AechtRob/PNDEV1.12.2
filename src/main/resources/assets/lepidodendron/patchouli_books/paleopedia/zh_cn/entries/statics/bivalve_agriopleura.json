@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:bivalve_agriopleura": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Agriopleura sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_agriopleura"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_agriopleura": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Agriopleura sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_agriopleura"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:bivalve_agriopleura": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Agriopleura sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_agriopleura"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_agriopleura": 3
 		  }
 		},
 		{

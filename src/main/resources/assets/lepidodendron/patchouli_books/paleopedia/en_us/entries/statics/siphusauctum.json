@@ -52,51 +52,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:siphusauctum": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "S. gregarium",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:siphusauctum"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:siphusauctum": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "S. gregarium",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:siphusauctum"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:siphusauctum": 3
 		  }
 		},
 		{

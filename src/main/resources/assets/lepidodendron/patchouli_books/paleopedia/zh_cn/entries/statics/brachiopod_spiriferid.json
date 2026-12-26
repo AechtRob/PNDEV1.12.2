@@ -30,50 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:brachiopod_spiriferid": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Spiriferida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:brachiopod_spiriferid": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Spiriferida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:brachiopod_spiriferid": 3
 		  }
 		},

@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Lepidocystis sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:lepidocystis"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:lepidocystis": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_lepidocystis",
 			"type": "text",
 			"text": "Lepidocystis is a crinoid looking Cambrian organism that was more closely related to blastoids than crinoids. It had several arms on the top of its body which it used to catch prey. It lived a stationary life on the ocean seafloor as a suspension feeder."

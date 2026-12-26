@@ -30,28 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:bivalve_dicerocardium": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "D. jani",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_dicerocardium"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:bivalve_dicerocardium": 1
 		  }
 		},

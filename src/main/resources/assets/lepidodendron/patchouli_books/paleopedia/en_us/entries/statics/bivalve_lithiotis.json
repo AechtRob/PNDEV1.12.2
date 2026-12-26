@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Lithiotis sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_lithiotis"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_lithiotis": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_lithiotis",
 			"type": "text",
 			"text": "Lithiotis is a long plicatostylid bivalve that grew in groups, giving it a crystal or rock spikes appearance. Individually, they are reminiscent of modern razor shells. They are infaunal bottom dwellers."

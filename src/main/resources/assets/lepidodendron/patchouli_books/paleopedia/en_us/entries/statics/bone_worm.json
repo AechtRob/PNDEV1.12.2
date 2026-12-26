@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "O. rubiplumus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bone_worm"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bone_worm": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bone_worm",
 			"type": "text",
 			"text": "Osedax, more commonly referred to as 'Bone Worms', hails from the Cretaceous right into the Present day, with fossils being found in formations across the globe, and extant species in many deep sea regions. It is a small siboglinid, growing up to 7 cm in length. Like most siboglinids, they do not have a digestive tract, instead relying on bacteria to break down the bones they latch onto, absorbing the nutrients that the bacteria releases in the process."

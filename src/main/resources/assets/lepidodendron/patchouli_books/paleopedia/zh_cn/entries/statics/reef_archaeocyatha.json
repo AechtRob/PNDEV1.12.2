@@ -440,42 +440,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:archaeocyatha": 11
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "   ",
-		        "   ",
-		        "   "
-		      ],
-		      [
-		        "   ",
-		        " 1 ",
-		        "   "
-		      ],
-		      [
-		        "  1",
-		        "11 ",
-		        " 1 "
-		      ],
-		      [
-		        "   ",
-		        " 0 ",
-		        "   "
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:archaeocyatha"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:archaeocyatha": 12
 		  }
 		},

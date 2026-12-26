@@ -30,28 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:oesia": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "O. disjuncta, M. dorus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:oesia"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:oesia": 1
 		  }
 		},

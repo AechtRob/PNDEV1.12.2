@@ -30,28 +30,6 @@
             }
           },
           "modelSlots": {
-            "lepidodendron:capsospongia": 0
-          }
-        },
-        {
-          "type": "lepidodendron:plant_variant",
-          "name": "C. undulata",
-          "enable_visualize": false,
-          "multiblock": {
-            "pattern": [
-              [
-                "1"
-              ],
-              [
-                "0"
-              ]
-            ],
-            "mapping": {
-              "0": "minecraft:air",
-              "1": "lepidodendron:capsospongia"
-            }
-          },
-          "modelSlots": {
             "lepidodendron:capsospongia": 1
           }
         },

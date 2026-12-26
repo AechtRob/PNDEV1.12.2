@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:bivalve_monopleura": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "M. varians",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_monopleura"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_monopleura": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "M. varians",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_monopleura"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:bivalve_monopleura": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "M. varians",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_monopleura"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_monopleura": 3
 		  }
 		},
 		{

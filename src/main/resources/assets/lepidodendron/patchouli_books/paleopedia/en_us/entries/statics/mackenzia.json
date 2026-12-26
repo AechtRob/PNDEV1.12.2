@@ -30,28 +30,6 @@
             }
           },
           "modelSlots": {
-            "lepidodendron:mackenzia": 0
-          }
-        },
-        {
-          "type": "lepidodendron:plant_variant",
-          "name": "M. costalis",
-          "enable_visualize": false,
-          "multiblock": {
-            "pattern": [
-              [
-                "1"
-              ],
-              [
-                "0"
-              ]
-            ],
-            "mapping": {
-              "0": "minecraft:air",
-              "1": "lepidodendron:mackenzia"
-            }
-          },
-          "modelSlots": {
             "lepidodendron:mackenzia": 1
           }
         },

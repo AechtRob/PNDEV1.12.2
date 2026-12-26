@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "D. rigidus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dendrograptus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:dendrograptus": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_dendrograptus",
 			"type": "text",
 			"text": "Dendrograptus is a small fern looking graptolite that lived attached to the seafloor. Its name comes from the word 'dendro' meaning 'tree.'"

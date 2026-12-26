@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tabulata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tabulata_1"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:tabulata_1": 1
-		  }
-		},
-		{
 			"type": "lepidodendron:plant_variant",
 			"name": "Tabulata",
 			"enable_visualize": false,
@@ -90,28 +68,6 @@
 		  },
 		  "modelSlots": {
 		    "lepidodendron:tabulata_2": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tabulata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tabulata_2"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:tabulata_2": 1
 		  }
 		},
 		{

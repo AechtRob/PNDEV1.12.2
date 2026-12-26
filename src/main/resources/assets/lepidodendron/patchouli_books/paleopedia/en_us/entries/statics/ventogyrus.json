@@ -30,28 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:ventogyrus": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "V. chistyakovi",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:ventogyrus"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:ventogyrus": 2
 		  }
 		},

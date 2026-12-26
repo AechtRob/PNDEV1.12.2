@@ -19,12 +19,12 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
     private static final ResourceLocation TEXTURE_GANGTOUCUNIA = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/gangtoucunia.png");
     private static final ResourceLocation TEXTURE_GANGTOUCUNIA_BASE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/gangtoucunia_base.png");
     private final ModelGangtoucunia modelGangtoucunia;
-    private final ModelGangtoucunia modelGangtoucuniaBase;
+    private final ModelGangtoucunia bookModel;
     public static final PropertyDirection FACING = BlockDirectional.FACING;
 
     public RenderGangtoucunia() {
         this.modelGangtoucunia = new ModelGangtoucunia();
-        this.modelGangtoucuniaBase = new ModelGangtoucunia();
+        this.bookModel = new ModelGangtoucunia();
     }
 
     @Override
@@ -34,7 +34,14 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
         int hidden = 361;
         float offset1 = 1;
         float offset2 = 1;
-        if (entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockGangtoucunia.block) {
+        boolean bookPreview = false;
+        for (StackTraceElement frame : new Throwable().getStackTrace()) {
+            if ("vazkii.patchouli.client.book.page.PageMultiblock".equals(frame.getClassName())) {
+                bookPreview = true;
+                break;
+            }
+        }
+        if (!bookPreview && entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockGangtoucunia.block) {
             facing = entity.getWorld().getBlockState(entity.getPos()).getValue(FACING);
             cluster = entity.getCluster();
             hidden = entity.getHidden();
@@ -59,7 +66,7 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
             }
         }
 
-        ModelGangtoucunia modelGangtoucunia = this.modelGangtoucunia;
+        ModelGangtoucunia modelGangtoucunia = bookPreview ? this.bookModel : this.modelGangtoucunia;
         GlStateManager.enableRescaleNormal();
         GlStateManager.disableCull();
         GlStateManager.alphaFunc(516, 0.1f);
@@ -73,19 +80,18 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
         modelGangtoucunia.scaler = scaler;
 
         //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
         this.bindTexture(TEXTURE_GANGTOUCUNIA);
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-            GlStateManager.scale(5.0, 5., 5.);
-            GlStateManager.translate(0,-1.83,0);
+        if (bookPreview) {
+            GlStateManager.scale(4F, 4F, 4F);
+            GlStateManager.translate(0F, -1.61F, 0F);
         }
         //----End PP Page adjustment
         else {
             GlStateManager.scale(1.75, 1.75, 1.75);
             GlStateManager.translate(0,-1.03,0);
         }
-        modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        if (bookPreview) bookModel.renderBook(Minecraft.getMinecraft().player.ticksExisted + partialTicks);
+        else modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
         GlStateManager.popMatrix();
 
         if (cluster >= 2) {
@@ -94,15 +100,8 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
             GlStateManager.rotate(180, 0F, 0F, 1F);
             GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
             modelGangtoucunia.scaler = scaler;
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-                GlStateManager.scale(5.0, 5., 5.);
-                GlStateManager.translate(0,-1.83,0);
-            }
-            //----End PP Page adjustment
-            else {
-                GlStateManager.scale(1.75, 1.75, 1.75);
-                GlStateManager.translate(0,-1.03,0);
-            }
+            GlStateManager.scale(1.75, 1.75, 1.75);
+            GlStateManager.translate(0,-1.03,0);
             modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
             GlStateManager.popMatrix();
         }
@@ -113,15 +112,8 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
             GlStateManager.rotate(180, 0F, 0F, 1F);
             GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
             modelGangtoucunia.scaler = scaler;
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
-                GlStateManager.scale(5.0, 5., 5.);
-                GlStateManager.translate(0,-1.83,0);
-            }
-            //----End PP Page adjustment
-            else {
-                GlStateManager.scale(1.75, 1.75, 1.75);
-                GlStateManager.translate(0,-1.03,0);
-            }
+            GlStateManager.scale(1.75, 1.75, 1.75);
+            GlStateManager.translate(0,-1.03,0);
             modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
             GlStateManager.popMatrix();
         }

@@ -45,39 +45,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "S. elegans",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "2"
-		      ],
-		      [
-		        "2"
-		      ],
-		      [
-		        "3"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:crinoid_scyphocrinus_float",
-		      "2": "lepidodendron:crinoid_scyphocrinus[topshoot=true]",
-		      "3": "lepidodendron:crinoid_scyphocrinus[topshoot=false]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:crinoid_scyphocrinus": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_crinoid_scyphocrinus",
 			"type": "text",
 			"text": "Scyphocrinus is a crinoid species from the Silurian to Devonian periods. They may have lived growing downwards from the top of the sea and it was a suspension feeder."

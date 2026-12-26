@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Requienia sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_requienia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_requienia": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_requienia",
 			"type": "text",
 			"text": "Requienia is a genus of mollusk rudist that lived during the Cretaceous, with fossils being found across the globe. Requienia is part of an informal group known as 'clingers', which as the name suggests, cling onto the sides of other sessile creatures, and so forth."

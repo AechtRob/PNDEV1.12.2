@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:bivalve_caprina": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprina sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_caprina"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_caprina": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprina sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_caprina"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:bivalve_caprina": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprina sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_caprina"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_caprina": 3
 		  }
 		},
 		{

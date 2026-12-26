@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Fusulinid Foraminifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:fusulinid"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:fusulinid": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_fusulinid",
 			"type": "text",
 			"text": "Fusulinid foraminiferans hail from the upper Carboniferous into the middle Permian, with fossils found across the globe. They are rice-shaped foraminiferans, growing up to 14 cm in length, possibly larger. They are amongst the earliest known forams with calcareous walls, as well as possibly the earliest forams to form a symbiosis with photosynthetic organisms."

@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "P. simplex",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:palaeodiphasia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:palaeodiphasia": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_palaeodiphasia",
 			"type": "text",
 			"text": "Palaeodiphasia simplex comes from the Upper Cambrian, with fossils found in the Fengshan Formation, North China. It is a branched hydrozoan and grew up to 1 cm in height. Palaeodiphasia was originally assigned under the genus 'Siberiograptus' as 'S. simplex', which is part of the subclass graptolite, until recent further study showed this not to be the case."

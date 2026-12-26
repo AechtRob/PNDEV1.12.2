@@ -30,51 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:tentaculita": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tentaculita",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tentaculita"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:tentaculita": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tentaculita",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tentaculita"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:tentaculita": 2
 		  }
 		},
 		{

@@ -30,50 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:eoandromedastatic": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "E. octobranchiata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:eoandromedastatic"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:eoandromedastatic": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "E. octobranchiata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:eoandromedastatic"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:eoandromedastatic": 2
 		  }
 		},

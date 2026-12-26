@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:cornulitida": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Cornulitida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:cornulitida"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:cornulitida": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Cornulitida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:cornulitida"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:cornulitida": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Cornulitida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:cornulitida"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:cornulitida": 3
 		  }
 		},
 		{

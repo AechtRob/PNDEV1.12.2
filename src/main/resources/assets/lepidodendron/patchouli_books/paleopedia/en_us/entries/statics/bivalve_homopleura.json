@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Homopleura sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_homopleura"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_homopleura": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_homopleura",
 			"type": "text",
 			"text": "Homopleura is a genus of mollusk that comes from the Early Cretaceous, with fossils being found across Europe. Homopleura is part of an informal group known as 'recumbents', meaning that they lay flat on top of the substrate."

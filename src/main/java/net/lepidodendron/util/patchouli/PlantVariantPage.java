@@ -7,6 +7,8 @@ import net.lepidodendron.entity.model.tile.ModelFlowerAristolochia;
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import net.minecraft.init.Blocks;
+import net.minecraft.block.material.Material;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import org.lwjgl.BufferUtils;
 import org.lwjgl.opengl.GL11;
 import java.util.Map;
@@ -151,19 +153,49 @@ public class PlantVariantPage extends PageMultiblock {
     }
 
     private void renderPreviewWater(IBlockState state, BlockPos pos, Multiblock structure, BufferBuilder buffer) {
-        // Keep the liquid renderer's UVs, tint and lighting. Flatten only the upper vertices
-        // of these source blocks, retaining the usual tiny inset below floating leaves.
         int first = buffer.getVertexCount();
         super.renderBlock(state, pos, structure, buffer);
+        // Snap the upper face and the tops of its sides to the exact block boundary.
         int stride = buffer.getVertexFormat().getSize();
         ByteBuffer bytes = buffer.getByteBuffer();
         int end = buffer.getVertexCount() * stride;
         for (int i = first * stride + 4; i < end; i += stride) {
             if (bytes.getFloat(i) > pos.getY() + 0.01F) {
-                bytes.putFloat(i, pos.getY() + 0.999F);
+                bytes.putFloat(i, pos.getY() + 1F);
             }
         }
+
+        // Submerged stems have water material but only draw cutout plant geometry.
+        // Let the north neighbour supply the missing surface once, in the water pass.
+        BlockPos centre = pos.south();
+        IBlockAccess preview = structure;
+        if (preview.getBlockState(centre).getMaterial() == Material.WATER
+                && !isPreviewWater(structure, centre)
+                && isPreviewWater(structure, centre.east()) && isPreviewWater(structure, centre.west())
+                && isPreviewWater(structure, centre.south()) && !isPreviewWater(structure, pos.up())) {
+            renderStemSurface(state, centre, structure, buffer);
+        }
         if (previewScale != 1F || previewCentre != null) fitPreview(buffer, structure, first);
+    }
+
+    private static boolean isPreviewWater(IBlockAccess structure, BlockPos pos) {
+        IBlockState state = structure.getBlockState(pos);
+        return state.getBlock() == Blocks.WATER || state.getBlock() == Blocks.FLOWING_WATER;
+    }
+
+    private static void renderStemSurface(IBlockState water, BlockPos pos, Multiblock structure, BufferBuilder buffer) {
+        Minecraft client = Minecraft.getMinecraft();
+        TextureAtlasSprite sprite = client.getTextureMapBlocks().getAtlasSprite("minecraft:blocks/water_still");
+        int tint = client.getBlockColors().colorMultiplier(water, structure, pos, 0);
+        int light = water.getPackedLightmapCoords(structure, pos);
+        for (int i = 0; i < 4; i++) {
+            int x = i < 2 ? 0 : 1;
+            int z = i == 1 || i == 2 ? 1 : 0;
+            buffer.pos(pos.getX() + x, pos.getY() + 1, pos.getZ() + z)
+                    .color((tint >> 16) & 255, (tint >> 8) & 255, tint & 255, 255)
+                    .tex(sprite.getInterpolatedU(x * 16), sprite.getInterpolatedV(z * 16))
+                    .lightmap(light >> 16 & 65535, light & 65535).endVertex();
+        }
     }
 
     // Patchouli fits the entire rectangular footprint, including empty corners.

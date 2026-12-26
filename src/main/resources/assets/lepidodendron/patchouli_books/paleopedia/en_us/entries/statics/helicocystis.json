@@ -30,28 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:helicocystis": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "H. moroccoensis",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:helicocystis"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:helicocystis": 1
 		  }
 		},

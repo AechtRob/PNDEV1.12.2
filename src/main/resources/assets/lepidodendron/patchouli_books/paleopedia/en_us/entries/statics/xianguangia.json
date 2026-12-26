@@ -30,51 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:xianguangia": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "X. sinica",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:xianguangia"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:xianguangia": 2
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "X. sinica",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:xianguangia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:xianguangia": 3
 		  }
 		},
 		{

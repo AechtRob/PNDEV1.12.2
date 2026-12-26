@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "G. prolifica",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:gogia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:gogia": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_gogia",
 			"type": "text",
 			"text": "Gogia is a Cambrian eocrinoid blastozoan. Its body looked like a vase with many long arms extending from the top of its body. It lived attached to the seafloor and was likely a suspension feeder."

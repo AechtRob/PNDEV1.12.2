@@ -30,50 +30,6 @@
             }
           },
           "modelSlots": {
-            "lepidodendron:thylacocercus": 0
-          }
-        },
-        {
-          "type": "lepidodendron:plant_variant",
-          "name": "T. ignota",
-          "enable_visualize": false,
-          "multiblock": {
-            "pattern": [
-              [
-                "1"
-              ],
-              [
-                "0"
-              ]
-            ],
-            "mapping": {
-              "0": "minecraft:air",
-              "1": "lepidodendron:thylacocercus"
-            }
-          },
-          "modelSlots": {
-            "lepidodendron:thylacocercus": 1
-          }
-        },
-        {
-          "type": "lepidodendron:plant_variant",
-          "name": "T. ignota",
-          "enable_visualize": false,
-          "multiblock": {
-            "pattern": [
-              [
-                "1"
-              ],
-              [
-                "0"
-              ]
-            ],
-            "mapping": {
-              "0": "minecraft:air",
-              "1": "lepidodendron:thylacocercus"
-            }
-          },
-          "modelSlots": {
             "lepidodendron:thylacocercus": 2
           }
         },

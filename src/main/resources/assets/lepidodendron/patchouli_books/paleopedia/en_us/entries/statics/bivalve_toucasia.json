@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Toucasia sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_toucasia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_toucasia": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_toucasia",
 			"type": "text",
 			"text": "Toucasia is a genus of mollusk rudist that lived during the Cretaceous, with fossils being found across the globe. Toucasia is part of an informal group known as 'clingers', which as the name suggests, cling onto the sides of other sessile creatures, and so forth."

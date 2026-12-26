@@ -30,28 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:thectardis": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "T. avalonensis",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:thectardis"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:thectardis": 1
 		  }
 		},

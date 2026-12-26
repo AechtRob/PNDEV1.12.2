@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "A. bohemicus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:cystoid_aristocystites"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:cystoid_aristocystites": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_aristocystites",
 			"type": "text",
 			"text": "Aristocystites is an Ordovician diploporite that was stationary and lived as a suspension feeder. It was relatively short, and had a large bulb with extensions on top of it."

@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "P. magnificus",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:cystoid_pseudocrinites"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:cystoid_pseudocrinites": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
 			"type": "text",
 			"text": "Pseudocrinites is a cystoid from the Silurian which may have lived attached to the sides of reefs and rocks bent upwards. It had a large bulb with many small tentacles lining the sides of the bulb."

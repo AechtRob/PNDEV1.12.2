@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Epidiceras sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_epidiceras"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_epidiceras": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_epidiceras",
 			"type": "text",
 			"text": "Epidiceras is a genus of mollusk that hails from the Upper Jurassic into the Early Cretaceous, with fossils being found across Europe. Epidiceras is part of an informal group known as 'clingers', which as the name suggests, cling onto the sides of other sessile creatures, and so forth."

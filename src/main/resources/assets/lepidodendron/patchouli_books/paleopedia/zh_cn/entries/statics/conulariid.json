@@ -48,55 +48,11 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:conulariid_brown"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:conulariid_brown": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:conulariid_magenta"
 		    }
 		  },
 		  "modelSlots": {
 		    "lepidodendron:conulariid_magenta": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:conulariid_magenta"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:conulariid_magenta": 1
 		  }
 		},
 		{

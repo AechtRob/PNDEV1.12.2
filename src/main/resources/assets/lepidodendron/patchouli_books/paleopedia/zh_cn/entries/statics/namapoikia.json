@@ -30,51 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:namapoikia": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "N. rietoogensis",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:namapoikia"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:namapoikia": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "N. rietoogensis",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:namapoikia"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:namapoikia": 2
 		  }
 		},
 		{

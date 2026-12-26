@@ -48,28 +48,6 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_1"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_1": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:blastoid_2"
 		    }
 		  },
@@ -92,55 +70,11 @@
 		    ],
 		    "mapping": {
 		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_2"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_2": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
 		      "1": "lepidodendron:blastoid_3"
 		    }
 		  },
 		  "modelSlots": {
 		    "lepidodendron:blastoid_3": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_3"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_3": 1
 		  }
 		},
 		{

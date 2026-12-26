@@ -30,73 +30,7 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:brachiopod_orthid": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Orthida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:brachiopod_orthid": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Orthida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:brachiopod_orthid": 3
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Orthida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:brachiopod_orthid": 5
 		  }
 		},
 		{

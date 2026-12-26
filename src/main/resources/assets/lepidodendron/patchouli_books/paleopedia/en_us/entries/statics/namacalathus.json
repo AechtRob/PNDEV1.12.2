@@ -30,50 +30,6 @@
 		    }
 		  },
 		  "modelSlots": {
-		    "lepidodendron:namacalathus": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "N. hermanastes",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:namacalathus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:namacalathus": 4
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "N. hermanastes",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:namacalathus"
-		    }
-		  },
-		  "modelSlots": {
 		    "lepidodendron:namacalathus": 8
 		  }
 		},

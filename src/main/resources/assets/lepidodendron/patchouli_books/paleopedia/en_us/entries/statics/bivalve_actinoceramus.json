@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actinoceramus sp.",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:bivalve_actinoceramus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:bivalve_actinoceramus": 2
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_bivalve_actinoceramus",
 			"type": "text",
 			"text": "Actinoceramus is a genus of mollusk bivalve that lived during the Cretaceous, with fossils being found across the globe. Unlike their larger relatives, Actinoceramus are rather small in size, and inhabited saltwater locations. It is unique in that it currently marks the oldest known record of well-developed radial folds,"

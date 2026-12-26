@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "A. crozonensis",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:crinoid_ancyrocrinus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:crinoid_ancyrocrinus": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_crinoid_ancyrocrinus",
 			"type": "text",
 			"text": "Ancyrocrinus was a Devonian crinoid that was a suspension feeder. It lived attached to the seafloor and it had many little 'branches' extending from the top end of its stalk."

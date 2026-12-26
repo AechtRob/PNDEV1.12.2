@@ -30,28 +30,6 @@
         }
       },
       "modelSlots": {
-        "lepidodendron:glass_sponge": 0
-      }
-    },
-    {
-      "type": "lepidodendron:plant_variant",
-      "name": "Hexactinellida",
-      "enable_visualize": false,
-      "multiblock": {
-        "pattern": [
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
-        ],
-        "mapping": {
-          "0": "minecraft:air",
-          "1": "lepidodendron:glass_sponge"
-        }
-      },
-      "modelSlots": {
         "lepidodendron:glass_sponge": 4
       }
     },

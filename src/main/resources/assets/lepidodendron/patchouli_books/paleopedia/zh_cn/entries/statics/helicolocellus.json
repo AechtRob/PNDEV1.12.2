@@ -34,28 +34,6 @@
 		  }
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "H. cantori",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:helicolocellus"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:helicolocellus": 1
-		  }
-		},
-		{
 			"advancement": "lepidodendron:pf_adv_book_helicolocellus",
 			"type": "text",
 			"text": "Helicolocellus cantori comes from the late Ediacaran, with fossils found in the Dengying Formation, South China. It is a cone shaped sponge that could go up to 40 cm in height, and its fossils shows that sponges didn't start out with hard mineralised bodies, but instead soft organic bodies, changing out we look at other possible and future Ediacaran sponges."
