@@ -1,7 +1,7 @@
 {
   "name": "Horsetail, Jurassic",
   "read_by_default": true,
-  "icon": "lepidodendron:jurassic_horsetail",
+  "icon": "paleopedia:textures/items/jurassic_horsetail_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_jurassic_horsetail",
   "pages": [

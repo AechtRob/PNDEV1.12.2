@@ -101,7 +101,7 @@ public class PlantSpawns {
                 break;
         }
 
-        ObjectArrayList<PPEntry> plantListInterim = getPlantEntries(plantList);
+        ObjectArrayList<PPEntry> plantListInterim = getPlantEntries(plantList, true);
         if (!plantListInterim.isEmpty()) {
             Collections.sort(plantListInterim, new Comparator<PPEntry>() {
                 @Override
@@ -125,7 +125,7 @@ public class PlantSpawns {
             }
             if (from + 1 <= plantListInterim.size()) {
                 for (int i = from; i <= to; i++) {
-                    plantListFinal = plantListFinal + plantListInterim.get(i).getEntry() + "$(br)";
+                    plantListFinal = plantListFinal + BiomeLifePage.fitPlantLink(plantListInterim.get(i).getEntry()) + "$(br)";
                 }
             }
             if (plantListFinal.length() >= 1) {
@@ -145,13 +145,19 @@ public class PlantSpawns {
     // The dimension index and its completion totals must use the same entries.
     // nameOverrides maps both heights of each vanilla fern or grass to one book link.
     public static ObjectArrayList<PPEntry> getPlantEntries(String[] fossils) {
+        return getPlantEntries(fossils, false);
+    }
+
+    private static ObjectArrayList<PPEntry> getPlantEntries(String[] fossils, boolean bookList) {
         ObjectArrayList<PPEntry> entries = new ObjectArrayList<>();
         for (String fossil : fossils) {
-            String link = getPlantName(fossil);
+            String icon = getIconPath(fossil);
+            String link = bookList ? BiomeLifePage.groupedPlantLink(icon) : null;
+            if (link == null) link = getPlantName(fossil);
             if (link == null) continue;
             int end = link.indexOf(')');
             String sortKey = end < 0 ? link : link.substring(end);
-            PPEntry entry = new PPEntry(sortKey, link, getIconPath(fossil));
+            PPEntry entry = new PPEntry(sortKey, link, icon);
             if (!alreadyInList(entries, entry)) {
                 entries.add(entry);
             }
@@ -265,7 +271,9 @@ public class PlantSpawns {
         if (plantStr.indexOf(":") >= 0) {
             plantStr = plantStr.substring(plantStr.indexOf(":") + 1);
         }
-        plantStr = nameOverrides(plantStr);
+        String group = nameOverrides(plantStr);
+        // Each alga has its own artwork. getAmendedAdv still groups discoveries.
+        plantStr = group.startsWith("algae_") ? getHyperlink(plantStr) : group;
         return "paleopedia:textures/items/" + plantStr + "_icon.png";
     }
 
@@ -281,7 +289,7 @@ public class PlantSpawns {
            if (plantStr.indexOf(":") >= 0) {
                plantStr = plantStr.substring(plantStr.indexOf(":") + 1);
            }
-           // Algae share advancement icons but each kind has its own entry.
+           // Algae share advancements but each kind has its own entry.
            String group = nameOverrides(plantStr);
            if (!group.startsWith("algae_") && !group.equals("isopogon") && !group.equals("caytoniales")) plantStr = group;
 

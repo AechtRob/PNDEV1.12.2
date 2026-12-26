@@ -4,19 +4,10 @@ import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.lepidodendron.util.EnumBiomeTypeCambrian;
 import net.lepidodendron.world.biome.EntityLists;
 import net.lepidodendron.world.biome.cambrian.BiomeCambrian;
-import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.biome.Biome;
-import vazkii.patchouli.api.IComponentProcessor;
-import vazkii.patchouli.client.book.BookEntry;
-import vazkii.patchouli.client.book.BookPage;
-import vazkii.patchouli.client.book.gui.GuiBookEntry;
-import vazkii.patchouli.client.book.template.BookTemplate;
-import vazkii.patchouli.client.book.template.TemplateComponent;
-import vazkii.patchouli.client.book.template.component.ComponentImage;
 
 import javax.annotation.Nullable;
-import java.lang.reflect.Field;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
@@ -26,69 +17,6 @@ public class BiomeSpawns {
 
     public static final String spawnsEmpty = "$(br)No mobs spawn here";
     public static final String biomeMissing = "$(br)This biome is not currently installed";
-
-    @Nullable
-    public static String getSpawnList(String imageid, int index) {
-        return getSpawnList(imageid, index, index, 2);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to) {
-        return getSpawnList(dimid, from, to, 1);
-    }
-
-    @Nullable
-    public static String getSpawnList(String biomeID, int from, int to, int type) {
-        //type 1: Names/hyperlink texts
-        //type 2: One single icon for this reference, but this is also drawn from the spawn list ordering
-        //type 3: One single advancement reference, but this is also drawn from the spawn list ordering
-
-        String spawnListFinal = "$(br)";
-        Biome biome = Biome.REGISTRY.getObject(new ResourceLocation(biomeID));
-        if (biome == null) {
-            if (from == 0) {
-                if (type == 1) {
-                    return biomeMissing;
-                }
-                else {
-                    return "";
-                }
-            }
-            return "";
-        }
-        List<DimensionSpawns.PPEntry> spawnListInterim = entries(biomeID, biome, new java.util.HashMap<>());
-        if (!spawnListInterim.isEmpty()) {
-            if (type == 2) {
-                //icons:
-                if (from < spawnListInterim.size()) {
-                    return spawnListInterim.get(from).getIconPath();
-                }
-                else {
-                    return "";
-                }
-            }
-
-            if (to + 1 > spawnListInterim.size()) {
-                to = spawnListInterim.size() - 1;
-            }
-            if (from + 1 <= spawnListInterim.size()) {
-                for (int i = from; i <= to; i++) {
-                    spawnListFinal = spawnListFinal + spawnListInterim.get(i).getEntry() + "$(br)";
-                }
-            }
-            if (spawnListFinal.length() >= 1) {
-                return spawnListFinal;
-            }
-            if (from == 0) {
-                return spawnsEmpty;
-            }
-        }
-
-        if (from == 0) {
-            return spawnsEmpty;
-        }
-        return "";
-    }
 
     // Resolve variants once per book build, including the existing grouped biome rules.
     static List<DimensionSpawns.PPEntry> entries(String biomeID, Biome biome, java.util.Map<String, String[]> names) {
@@ -271,44 +199,4 @@ public class BiomeSpawns {
     public static String getIconPath(String mobStr) {
         return DimensionSpawns.getIconPath(mobStr);
     }
-
-    public static void refreshForRender(int pageNumber, IComponentProcessor processor, GuiScreen parent) {
-
-        try { //Reflection :/
-            Field field = BookEntry.class.getDeclaredField("realPages");
-            field.setAccessible(true);
-            List<BookPage> pagesAll = (List<BookPage>)field.get(((GuiBookEntry) parent).getEntry());
-
-            BookPage page = pagesAll.get(pageNumber);
-            field = page.getClass().getDeclaredField("template");
-            field.setAccessible(true);
-            BookTemplate booktemplate = (BookTemplate) field.get(page);
-
-            field = booktemplate.getClass().getDeclaredField("components");
-            field.setAccessible(true);
-            List<TemplateComponent> bookcomponents = (List<TemplateComponent>) field.get(booktemplate);
-
-            field = TemplateComponent.class.getDeclaredField("negateAdvancement");
-            field.setAccessible(true);
-
-            for (int i = 1; i <= 15; i++) {
-                String advStr = ((ComponentImage) bookcomponents.get(i)).image;
-                advStr = advStr.replace("paleopedia:textures/items/", "");
-                advStr = advStr.replace("_icon.png", "");
-                advStr = "lepidodendron:pf_adv_book_" + getAmendedAdv(advStr);
-                bookcomponents.get(i + 15).advancement = advStr;
-                bookcomponents.get(i + 30).advancement = advStr;
-                field.setBoolean(bookcomponents.get(i + 30), true);
-            }
-
-        }
-        catch(Exception e){
-            //Do nothing
-        }
-    }
-
-    public static String getAmendedAdv(String string) {
-        return DimensionSpawns.getAmendedAdv(string);
-    }
-
 }

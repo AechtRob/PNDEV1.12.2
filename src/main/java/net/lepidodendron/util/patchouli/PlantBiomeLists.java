@@ -1,48 +1,19 @@
 package net.lepidodendron.util.patchouli;
 
-import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import vazkii.patchouli.api.IComponentProcessor;
-import vazkii.patchouli.api.IVariableProvider;
 
 /** Book locations only. These lists never change world generation or fossil pools. */
-public class PlantBiomeLists implements IComponentProcessor {
-    private static final Map<String, List<String>> LOCATIONS = new HashMap<>();
+public class PlantBiomeLists {
     private static final Map<String, List<String>> BIOME_ENTRIES = new HashMap<>();
 
     static List<String> entriesFor(String path) {
         return BIOME_ENTRIES.getOrDefault(path, java.util.Collections.emptyList());
     }
 
-    private static final int PER_PAGE = 4;
-    private String entry;
-    private int page;
-
-    private static void biome(String path, String label, String... entries) {
+    private static void biome(String path, String... entries) {
         BIOME_ENTRIES.put(path, java.util.Arrays.asList(entries));
-        String link = "$(l:" + path + ")" + label + "$(/l)";
-        for (String id : entries) {
-            LOCATIONS.computeIfAbsent(id, key -> new ArrayList<>()).add(link);
-        }
-    }
-
-    @Override
-    public void setup(IVariableProvider<String> variables) {
-        entry = variables.get("entry");
-        page = Integer.parseInt(variables.get("index"));
-    }
-
-    @Override
-    public String process(String key) {
-        List<String> links = LOCATIONS.get(entry);
-        if (links == null) return "";
-        // Match the mob book's Widespread threshold.
-        if (links.size() > 35) return page == 0 ? "$(br)Widespread" : "";
-        int first = page * PER_PAGE;
-        if (first >= links.size()) return "";
-        return "$(br)" + String.join("$(br)", links.subList(first, Math.min(first + PER_PAGE, links.size())));
     }
 
     static {
@@ -59,15 +30,15 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void precambrian() {
-        biome("precambrian_biomes/archean_windswept", "Precambrian Desolation",
+        biome("precambrian_biomes/archean_windswept",
                 "plants/bacterial_crust", "plants/thuchomyces");
-        biome("precambrian_biomes/cryogenian_desert", "Precambrian Cryogenian Ice Desert",
+        biome("precambrian_biomes/cryogenian_desert",
                 "plants/algae_red", "plants/eukaryotic_mat");
-        biome("precambrian_biomes/cryogenian_ocean", "Precambrian Cryogenian Ice Ocean",
+        biome("precambrian_biomes/cryogenian_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/eukaryotic_mat",
                 "plants/grypania", "plants/tawuia", "plants/tuanshanzia",
                 "statics/otavia");
-        biome("precambrian_biomes/ediacaran_extreme_hills", "Precambrian Ediacaran Extreme Sea Hills",
+        biome("precambrian_biomes/ediacaran_extreme_hills",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/eukaryotic_mat", "plants/grypania", "plants/tawuia",
                 "plants/tuanshanzia", "statics/auroralumina", "statics/bomakellia",
@@ -77,7 +48,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/hylaecullulus", "statics/palaeopascichnid", "statics/parviscopa",
                 "statics/primocandelabrum", "statics/pteridinium", "statics/rangea",
                 "statics/tribrachidium", "statics/vendoconularia", "statics/ventogyrus");
-        biome("precambrian_biomes/ediacaran_frondose_forest", "Precambrian Ediacaran Frondose Forest",
+        biome("precambrian_biomes/ediacaran_frondose_forest",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/grypania",
                 "plants/tawuia", "statics/arborea", "statics/arkarua",
@@ -90,7 +61,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/pambikalbae", "statics/parviscopa", "statics/primocandelabrum",
                 "statics/pteridinium", "statics/rangea", "statics/somatohelix",
                 "statics/thectardis");
-        biome("precambrian_biomes/ediacaran_shallow_reef", "Precambrian Ediacaran Shallow Reef",
+        biome("precambrian_biomes/ediacaran_shallow_reef",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/grypania",
                 "plants/stromatolite", "plants/tawuia", "plants/thrombolite",
@@ -102,7 +73,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/palaeopascichnid", "statics/parviscopa", "statics/primocandelabrum",
                 "statics/pteridinium", "statics/rangea", "statics/swartpuntia",
                 "statics/tribrachidium");
-        biome("precambrian_biomes/ediacaran_sparse_sea", "Precambrian Ediacaran Sparse Sea",
+        biome("precambrian_biomes/ediacaran_sparse_sea",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/grypania",
                 "plants/tawuia", "plants/tuanshanzia", "statics/auroralumina",
@@ -111,7 +82,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/haootia", "statics/hapsidophyllas", "statics/hylaecullulus",
                 "statics/lantianella", "statics/palaeopascichnid", "statics/parviscopa",
                 "statics/piyuania", "statics/primocandelabrum", "statics/qianchuania");
-        biome("precambrian_biomes/ediacaran_stromatolite_pavement", "Precambrian Ediacaran Stromatolite Pavement",
+        biome("precambrian_biomes/ediacaran_stromatolite_pavement",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/grypania",
                 "plants/stromatolite", "plants/tawuia", "statics/auroralumina",
@@ -123,7 +94,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/parviscopa", "statics/primocandelabrum", "statics/pteridinium",
                 "statics/rangea", "statics/swartpuntia", "statics/thectardis",
                 "statics/tribrachidium", "statics/vendoconularia", "statics/yarnemia");
-        biome("precambrian_biomes/ediacaran_trench", "Precambrian Ediacaran Deep Trench",
+        biome("precambrian_biomes/ediacaran_trench",
                 "plants/algae_green", "plants/algae_red", "plants/eukaryotic_mat",
                 "plants/tawuia", "statics/auroralumina", "statics/bradgatia",
                 "statics/charnia", "statics/charniodiscus", "statics/fractofusus",
@@ -131,17 +102,17 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/hapsidophyllas", "statics/hylaecullulus", "statics/palaeopascichnid",
                 "statics/parviscopa", "statics/primocandelabrum", "statics/rangea",
                 "statics/thectardis");
-        biome("precambrian_biomes/mesoproterozoic_carpet", "Precambrian Mesoproterozoic Carpet",
+        biome("precambrian_biomes/mesoproterozoic_carpet",
                 "plants/eukaryotic_mat", "plants/grypania", "plants/horodyskia",
                 "plants/tawuia", "plants/tuanshanzia");
-        biome("precambrian_biomes/neoproterozoic_plains", "Precambrian Neoproterozoic Microbial Plains",
+        biome("precambrian_biomes/neoproterozoic_plains",
                 "plants/algae_red", "plants/bacterial_crust");
-        biome("precambrian_biomes/paleoproterozoic_regolith", "Precambrian Paleoproterozoic Regolith",
+        biome("precambrian_biomes/paleoproterozoic_regolith",
                 "plants/diskagma", "plants/eukaryotic_mat");
-        biome("precambrian_biomes/paleoproterozoic_shallows", "Precambrian Paleoproterozoic Shallows",
+        biome("precambrian_biomes/paleoproterozoic_shallows",
                 "plants/eukaryotic_mat", "plants/grypania", "plants/tawuia",
                 "plants/tuanshanzia");
-        biome("precambrian_biomes/precambrian_sea", "Precambrian Ediacaran Shallow Sea",
+        biome("precambrian_biomes/precambrian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/grypania",
                 "plants/tawuia", "statics/arborea", "statics/auroralumina",
@@ -151,21 +122,21 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/helicolocellus", "statics/hylaecullulus", "statics/palaeopascichnid",
                 "statics/paracharnia", "statics/parviscopa", "statics/primocandelabrum",
                 "statics/rangea", "statics/swartpuntia", "statics/tribrachidium");
-        biome("precambrian_biomes/proterozoic_rift", "Precambrian Proterozoic Rift",
+        biome("precambrian_biomes/proterozoic_rift",
                 "plants/bacterial_crust");
-        biome("precambrian_biomes/tonian_sea", "Precambrian Tonian Sea",
+        biome("precambrian_biomes/tonian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/eukaryotic_mat",
                 "plants/grypania", "plants/horodyskia", "plants/tawuia",
                 "plants/tuanshanzia", "statics/huainan_mat", "statics/otavia");
     }
 
     private static void cambrian() {
-        biome("cambrian_biomes/cambrian_abyssal", "Cambrian Abyssal Ocean",
+        biome("cambrian_biomes/cambrian_abyssal",
                 "plants/eukaryotic_mat", "plants/stromatolite", "plants/tawuia",
                 "statics/brachiopod_micromitra", "statics/brachiopod_orthid", "statics/brachiopod_spiriferid",
                 "statics/choia", "statics/conulariid", "statics/seaanemone",
                 "statics/sponge");
-        biome("cambrian_biomes/cambrian_beach", "Cambrian Gravels",
+        biome("cambrian_biomes/cambrian_beach",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/green_sprouting_algae", "plants/stromatolite", "plants/thrombolite",
                 "statics/allonnia", "statics/brachiopod_micromitra", "statics/brachiopod_orthid",
@@ -175,9 +146,9 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/helicocystis", "statics/lepidocystis", "statics/megasiphon",
                 "statics/reef_archaeocyatha", "statics/seaanemone", "statics/sphenoecium",
                 "statics/sponge", "statics/stromatocystites", "statics/thylacocercus");
-        biome("cambrian_biomes/cambrian_biome", "Cambrian Wastes",
+        biome("cambrian_biomes/cambrian_biome",
                 "plants/bacterial_crust", "plants/thrombolite");
-        biome("cambrian_biomes/cambrian_estuary", "Cambrian Lagoonal Pools",
+        biome("cambrian_biomes/cambrian_estuary",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/girvanella", "plants/green_sprouting_algae", "plants/stromatolite",
                 "plants/tawuia", "plants/thrombolite", "statics/allonnia",
@@ -186,7 +157,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dinomischus", "statics/facivermis", "statics/nailiana",
                 "statics/seaanemone", "statics/shankouclava", "statics/stromatoveris",
                 "statics/vetulocystis", "statics/xianguangia");
-        biome("cambrian_biomes/cambrian_foreshore", "Cambrian Silty Shore",
+        biome("cambrian_biomes/cambrian_foreshore",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/girvanella", "plants/stromatolite", "plants/tawuia",
                 "plants/thrombolite", "statics/allonnia", "statics/brachiopod_micromitra",
@@ -195,10 +166,10 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/gangtoucunia", "statics/halichondrites", "statics/palaeodiphasia",
                 "statics/reef_archaeocyatha", "statics/seaanemone", "statics/sponge",
                 "statics/xianguangia");
-        biome("cambrian_biomes/cambrian_moist", "Cambrian Moist Wastes",
+        biome("cambrian_biomes/cambrian_moist",
                 "plants/bacterial_crust", "plants/green_sprouting_algae", "plants/stromatolite",
                 "plants/thrombolite");
-        biome("cambrian_biomes/cambrian_sea", "Cambrian Ocean",
+        biome("cambrian_biomes/cambrian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/green_sprouting_algae",
                 "plants/stromatolite", "statics/allonnia", "statics/brachiopod_micromitra",
                 "statics/brachiopod_orthid", "statics/brachiopod_spiriferid", "statics/capsospongia",
@@ -208,14 +179,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/herpetogaster", "statics/lyracystis", "statics/mackenzia",
                 "statics/oesiamargaretia", "statics/pirania", "statics/reef_archaeocyatha",
                 "statics/seaanemone", "statics/siphusauctum", "statics/thaumaptilon");
-        biome("cambrian_biomes/cambrian_sea_reefs", "Cambrian Colonies",
+        biome("cambrian_biomes/cambrian_sea_reefs",
                 "plants/algae_green", "plants/algae_red", "plants/green_sprouting_algae",
                 "plants/stromatolite", "statics/allonnia", "statics/brachiopod_micromitra",
                 "statics/brachiopod_orthid", "statics/brachiopod_spiriferid", "statics/chancelloria",
                 "statics/conulariid", "statics/dictyonema", "statics/gogia",
                 "statics/gyaltsenglossus", "statics/lyracystis", "statics/oesiamargaretia",
                 "statics/seaanemone", "statics/sphenoecium");
-        biome("cambrian_biomes/cambrian_sea_shore", "Cambrian Ocean Reefs",
+        biome("cambrian_biomes/cambrian_sea_shore",
                 "plants/algae_green", "plants/algae_red", "plants/green_sprouting_algae",
                 "plants/stromatolite", "plants/thrombolite", "statics/allonnia",
                 "statics/brachiopod_micromitra", "statics/brachiopod_orthid", "statics/brachiopod_spiriferid",
@@ -225,7 +196,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/lepidocystis", "statics/megasiphon", "statics/reef_archaeocyatha",
                 "statics/seaanemone", "statics/sphenoecium", "statics/sponge",
                 "statics/stromatocystites", "statics/thylacocercus");
-        biome("cambrian_biomes/cambrian_sea_siphusauctum", "Cambrian Pulsating Benthos",
+        biome("cambrian_biomes/cambrian_sea_siphusauctum",
                 "plants/algae_green", "plants/algae_red", "plants/green_sprouting_algae",
                 "plants/stromatolite", "statics/allonnia", "statics/brachiopod_micromitra",
                 "statics/brachiopod_orthid", "statics/brachiopod_spiriferid", "statics/chancelloria",
@@ -235,7 +206,7 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void ordovician() {
-        biome("ordovician_biomes/ordovician_algal_reef", "Ordovician Algal Reef",
+        biome("ordovician_biomes/ordovician_algal_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -248,7 +219,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/conulariid", "statics/cystoid_echinosphaerites", "statics/dictyonema",
                 "statics/pirania", "statics/sea_pen", "statics/sponge",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_beach", "Ordovician Beach",
+        biome("ordovician_biomes/ordovician_beach",
                 "plants/algae_green", "plants/algae_red", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
@@ -263,7 +234,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dendrograptus", "statics/dictyonema", "statics/orthograptus",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/tabulata", "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_beach_frozen", "Ordovician Frozen Beach",
+        biome("ordovician_biomes/ordovician_beach_frozen",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -274,12 +245,12 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dictyonema", "statics/fenestella", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_bog", "Ordovician Muck Bog",
+        biome("ordovician_biomes/ordovician_bog",
                 "plants/algae_green", "plants/bacterial_crust", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_sprouting_algae", "plants/liverwort", "plants/piled_algae",
                 "plants/piterophyton", "plants/stalked_algae", "plants/volkhoviella");
-        biome("ordovician_biomes/ordovician_bryozoan_reef", "Ordovician Bryozoan Reef",
+        biome("ordovician_biomes/ordovician_bryozoan_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/red_tufted_algae", "plants/stromatolite",
                 "plants/thrombolite", "statics/archaeoconularia", "statics/bivalve",
@@ -292,13 +263,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/orthograptus", "statics/pirania", "statics/reef_bryozoan",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_crags", "Ordovician Craggy Wastes",
+        biome("ordovician_biomes/ordovician_crags",
                 "plants/green_filamentous_algae");
-        biome("ordovician_biomes/ordovician_hills", "Ordovician Hilly Wastes",
+        biome("ordovician_biomes/ordovician_hills",
                 "plants/green_filamentous_algae");
-        biome("ordovician_biomes/ordovician_hills_frozen", "Ordovician Frozen Jagged Wastes",
+        biome("ordovician_biomes/ordovician_hills_frozen",
                 "plants/green_filamentous_algae");
-        biome("ordovician_biomes/ordovician_lagoon", "Ordovician Lagoons",
+        biome("ordovician_biomes/ordovician_lagoon",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
@@ -312,11 +283,11 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_caryocrinites", "statics/cystoid_echinosphaerites", "statics/dendrograptus",
                 "statics/fenestella", "statics/rugosa", "statics/seaanemone",
                 "statics/tabulata", "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_land", "Ordovician Barren Land",
+        biome("ordovician_biomes/ordovician_land",
                 "plants/bacterial_crust", "plants/green_filamentous_algae");
-        biome("ordovician_biomes/ordovician_land_frozen", "Ordovician Frozen Land",
+        biome("ordovician_biomes/ordovician_land_frozen",
                 "plants/green_filamentous_algae");
-        biome("ordovician_biomes/ordovician_sea", "Ordovician Ocean",
+        biome("ordovician_biomes/ordovician_sea",
                 "plants/algae_green", "plants/algae_red", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
@@ -330,7 +301,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dendrograptus", "statics/orthograptus", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sea_ice", "Ordovician Frozen Ocean",
+        biome("ordovician_biomes/ordovician_sea_ice",
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -344,7 +315,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dictyonema", "statics/fenestella", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sea_ice_trench", "Ordovician Icy Crevasse",
+        biome("ordovician_biomes/ordovician_sea_ice_trench",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -359,7 +330,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/pirania", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata", "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sea_icebergs", "Ordovician Icebergs",
+        biome("ordovician_biomes/ordovician_sea_icebergs",
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -375,7 +346,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/sponge", "statics/tabulata",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sea_shore", "Ordovician Shallow Ocean",
+        biome("ordovician_biomes/ordovician_sea_shore",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/dollyphyton", "plants/edwardsiphyton", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -391,7 +362,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/orthograptus", "statics/reef_stromatoporoidea", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sea_shore_frozen", "Ordovician Frozen Shallow Ocean",
+        biome("ordovician_biomes/ordovician_sea_shore_frozen",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -406,7 +377,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/reef_stromatoporoidea", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
-        biome("ordovician_biomes/ordovician_sponge_forest", "Ordovician Sponge Forest",
+        biome("ordovician_biomes/ordovician_sponge_forest",
                 "plants/algae_green", "plants/algae_red", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
@@ -424,7 +395,7 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void silurian() {
-        biome("silurian_biomes/silurian_beach", "Silurian Beach & Coastal Creek",
+        biome("silurian_biomes/silurian_beach",
                 "plants/algae_green", "plants/algae_red", "plants/baragwanathia",
                 "plants/green_chara_algae", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
@@ -441,12 +412,12 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dictyonema", "statics/fenestella", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/tabulata", "statics/tentaculita");
-        biome("silurian_biomes/silurian_cooksonia", "Silurian Cooksonia Fields",
+        biome("silurian_biomes/silurian_cooksonia",
                 "plants/algae_green", "plants/ancient_moss", "plants/cooksonia",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_sprouting_algae",
                 "plants/nematophyta", "plants/piled_algae", "plants/prototaxites",
                 "plants/slimy_algae", "plants/stalked_algae", "plants/zosterophyllum");
-        biome("silurian_biomes/silurian_coral", "Silurian Coral Cleft",
+        biome("silurian_biomes/silurian_coral",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -462,13 +433,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dictyonema", "statics/fenestella", "statics/reef_bryozoan",
                 "statics/rugosa", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
-        biome("silurian_biomes/silurian_crags", "Silurian Hilly Wastes",
+        biome("silurian_biomes/silurian_crags",
                 "plants/green_filamentous_algae");
-        biome("silurian_biomes/silurian_creek_inland", "Silurian Inland Creek",
+        biome("silurian_biomes/silurian_creek_inland",
                 "plants/algae_green", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_sprouting_algae", "plants/nematophyta", "plants/piled_algae",
                 "plants/stalked_algae");
-        biome("silurian_biomes/silurian_lagoon", "Silurian Lagoons",
+        biome("silurian_biomes/silurian_lagoon",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/baragwanathia", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -483,15 +454,15 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites", "statics/crinoid_pisocrinus",
                 "statics/crinoid_scyphocrinus_item", "statics/crinoid_siphonocrinus", "statics/rugosa",
                 "statics/seaanemone", "statics/sponge", "statics/tentaculita");
-        biome("silurian_biomes/silurian_land", "Silurian Barren Land",
+        biome("silurian_biomes/silurian_land",
                 "plants/green_filamentous_algae", "plants/nematophyta");
-        biome("silurian_biomes/silurian_lush_patch", "Silurian Lush Patch",
+        biome("silurian_biomes/silurian_lush_patch",
                 "plants/algae_green", "plants/ancient_moss", "plants/cooksonia",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_sprouting_algae",
                 "plants/nematophyta", "plants/piled_algae", "plants/prototaxites",
                 "plants/slimy_algae", "plants/stalked_algae", "plants/zosterophyllum",
                 "statics/bivalve");
-        biome("silurian_biomes/silurian_reef", "Silurian Stromatoporoidea Reef",
+        biome("silurian_biomes/silurian_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -507,7 +478,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/cystoid_pseudocrinites", "statics/dictyonema", "statics/fenestella",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/tabulata", "statics/tentaculita");
-        biome("silurian_biomes/silurian_sea", "Silurian Rocky Ocean",
+        biome("silurian_biomes/silurian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -523,7 +494,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/orthograptus", "statics/reef_stromatoporoidea", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata", "statics/tentaculita");
-        biome("silurian_biomes/silurian_sea_garden", "Silurian Crinoid Garden",
+        biome("silurian_biomes/silurian_sea_garden",
                 "plants/algae_green", "plants/algae_red", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
@@ -539,7 +510,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_pisocrinus", "statics/crinoid_scyphocrinus_item", "statics/crinoid_siphonocrinus",
                 "statics/cystoid_pseudocrinites", "statics/reef_stromatoporoidea", "statics/seaanemone",
                 "statics/tentaculita");
-        biome("silurian_biomes/silurian_sea_sandy", "Silurian Sandy Ocean",
+        biome("silurian_biomes/silurian_sea_sandy",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_tufted_algae", "plants/stalked_algae",
@@ -553,7 +524,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_scyphocrinus_item", "statics/crinoid_siphonocrinus", "statics/cystoid_pseudocrinites",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/seaanemone",
                 "statics/tabulata", "statics/tentaculita");
-        biome("silurian_biomes/silurian_sea_shore", "Silurian Shallow Ocean",
+        biome("silurian_biomes/silurian_sea_shore",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -570,7 +541,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/reef_stromatoporoidea", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
-        biome("silurian_biomes/silurian_silty_swamp", "Silurian Silty Swamp",
+        biome("silurian_biomes/silurian_silty_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/cooksonia",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_sprouting_algae",
                 "plants/liverwort", "plants/nematophyta", "plants/piled_algae",
@@ -579,19 +550,19 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void devonian() {
-        biome("devonian_biomes/devonian_aztec", "Devonian Floodplain",
+        biome("devonian_biomes/devonian_aztec",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeopteris",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/sawdonia", "plants/selaginella", "plants/stalked_algae");
-        biome("devonian_biomes/devonian_brackish", "Devonian Brackish Waters",
+        biome("devonian_biomes/devonian_brackish",
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/baragwanathia", "plants/girvanella", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/sawdonia", "plants/slimy_algae",
                 "plants/stalked_algae");
-        biome("devonian_biomes/devonian_conulariid", "Devonian Polar Shore",
+        biome("devonian_biomes/devonian_conulariid",
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/cooksonia", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -604,26 +575,26 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/conulariid", "statics/crinoid_boliviacrinus", "statics/crinoid_callicrinus",
                 "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites", "statics/crinoid_monstrocrinus",
                 "statics/crinoid_scyphocrinus_item", "statics/gigantocapulus");
-        biome("devonian_biomes/devonian_floodplain", "Devonian Dunes",
+        biome("devonian_biomes/devonian_floodplain",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeopteris",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/piled_algae",
                 "plants/sawdonia", "plants/selaginella", "plants/stalked_algae");
-        biome("devonian_biomes/devonian_gilboa", "Devonian Wattieza Forest",
+        biome("devonian_biomes/devonian_gilboa",
                 "plants/algae_green", "plants/ancient_moss", "plants/aneurophyton",
                 "plants/calamophyton", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/leclercqia", "plants/piled_algae", "plants/rhacophyton",
                 "plants/sawdonia", "plants/slimy_algae", "plants/stalked_algae",
                 "plants/wattieza", "plants/xenocladia");
-        biome("devonian_biomes/devonian_gilboa_lake", "Devonian Red Lake",
+        biome("devonian_biomes/devonian_gilboa_lake",
                 "plants/algae_green", "plants/ancient_moss", "plants/aneurophyton",
                 "plants/calamophyton", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/leclercqia", "plants/piled_algae", "plants/rhacophyton",
                 "plants/sawdonia", "plants/slimy_algae", "plants/stalked_algae",
                 "plants/wattieza", "plants/xenocladia");
-        biome("devonian_biomes/devonian_hills", "Devonian Forest",
+        biome("devonian_biomes/devonian_hills",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeocalamites",
                 "plants/archaeopteris", "plants/clubmoss", "plants/elkinsia",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -632,7 +603,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/protolepidodendropsis", "plants/pseudobornia", "plants/rhacophyton",
                 "plants/selaginella", "plants/slimy_algae", "plants/sphenophyllales_1",
                 "plants/sphenopteris", "plants/stalked_algae", "plants/stauropteris");
-        biome("devonian_biomes/devonian_hills_pools", "Devonian Forest Puddles",
+        biome("devonian_biomes/devonian_hills_pools",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeopteris",
                 "plants/clubmoss", "plants/elkinsia", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -641,10 +612,10 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pseudobornia", "plants/rhacophyton", "plants/selaginella",
                 "plants/slimy_algae", "plants/sphenophyllales_1", "plants/sphenopteris",
                 "plants/stalked_algae", "plants/stauropteris");
-        biome("devonian_biomes/devonian_hypersaline_sinkhole", "Devonian Hypersaline Sinkholes",
+        biome("devonian_biomes/devonian_hypersaline_sinkhole",
                 "plants/ancient_moss", "plants/archaeopteris", "plants/green_filamentous_algae",
                 "plants/selaginella");
-        biome("devonian_biomes/devonian_lagoon", "Devonian Arid Lagoons",
+        biome("devonian_biomes/devonian_lagoon",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/baragwanathia", "plants/drepanophycus", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -652,14 +623,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_tufted_algae", "plants/renalia", "plants/sawdonia",
                 "plants/slimy_algae", "plants/stalked_algae", "plants/stromatolite",
                 "plants/thrombolite", "statics/reef_sponge");
-        biome("devonian_biomes/devonian_lycopsid_spinney", "Devonian Cold Glades",
+        biome("devonian_biomes/devonian_lycopsid_spinney",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeopteris",
                 "plants/clubmoss", "plants/colpodexylon", "plants/flabellopteris",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/keraphyton",
                 "plants/leptophloeum", "plants/piled_algae", "plants/slimy_algae",
                 "plants/sphenophyllales_1", "plants/stalked_algae");
-        biome("devonian_biomes/devonian_meadow", "Devonian Wet Meadow",
+        biome("devonian_biomes/devonian_meadow",
                 "plants/adoketophyton", "plants/algae_green", "plants/ancient_moss",
                 "plants/baragwanathia", "plants/cooksonia", "plants/crenaticaulis",
                 "plants/discalis", "plants/drepanophycus", "plants/gosslingia",
@@ -668,11 +639,11 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/nematophyta", "plants/piled_algae", "plants/prototaxites",
                 "plants/slimy_algae", "plants/stachyophyton", "plants/stalked_algae",
                 "plants/zosterophyllum");
-        biome("devonian_biomes/devonian_mountains", "Devonian Mountains",
+        biome("devonian_biomes/devonian_mountains",
                 "plants/ancient_moss", "plants/archaeopteris", "plants/green_filamentous_algae",
                 "plants/rellimia", "plants/rhacophyton", "plants/selaginella",
                 "plants/stauropteris");
-        biome("devonian_biomes/devonian_ocean", "Devonian Shallow Ocean",
+        biome("devonian_biomes/devonian_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -689,7 +660,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/gigantocapulus", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/tabulata", "statics/tentaculita");
-        biome("devonian_biomes/devonian_ocean_algae", "Devonian Algal Ocean",
+        biome("devonian_biomes/devonian_ocean_algae",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -704,7 +675,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_scyphocrinus_item", "statics/dictyonema", "statics/fenestella",
                 "statics/gigantocapulus", "statics/sea_pen", "statics/seaanemone",
                 "statics/tentaculita");
-        biome("devonian_biomes/devonian_ocean_dead_reef", "Devonian Dead Reefs",
+        biome("devonian_biomes/devonian_ocean_dead_reef",
                 "plants/archaeopteris", "plants/piled_algae", "plants/stalked_algae",
                 "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
@@ -716,7 +687,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites", "statics/crinoid_hapalocrinus",
                 "statics/crinoid_rhenocrinus", "statics/crinoid_scyphocrinus_item", "statics/crinoid_senariocrinus",
                 "statics/gigantocapulus", "statics/reef_coral", "statics/seaanemone");
-        biome("devonian_biomes/devonian_ocean_deep", "Devonian Ocean",
+        biome("devonian_biomes/devonian_ocean_deep",
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -731,7 +702,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites", "statics/crinoid_scyphocrinus_item",
                 "statics/gigantocapulus", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/tabulata", "statics/tentaculita");
-        biome("devonian_biomes/devonian_ocean_deep_rocky", "Devonian Rocky Ocean",
+        biome("devonian_biomes/devonian_ocean_deep_rocky",
                 "plants/algae_green", "plants/algae_red", "plants/archaeopteris",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -746,7 +717,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_eucalyptocrinites", "statics/crinoid_gennaeocrinus", "statics/crinoid_scyphocrinus_item",
                 "statics/gigantocapulus", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata");
-        biome("devonian_biomes/devonian_reef", "Devonian Barrier Reef",
+        biome("devonian_biomes/devonian_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -763,7 +734,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/dictyonema", "statics/fenestella", "statics/gigantocapulus",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/sponge", "statics/tabulata", "statics/tentaculita");
-        biome("devonian_biomes/devonian_reef2", "Devonian Coral Reef",
+        biome("devonian_biomes/devonian_reef2",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -781,14 +752,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/gigantocapulus", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge", "statics/tabulata", "statics/tentaculita");
-        biome("devonian_biomes/devonian_savanna", "Devonian Fluvial Desert",
+        biome("devonian_biomes/devonian_savanna",
                 "plants/algae_green", "plants/bacterial_crust", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/leclercqia", "plants/nematophyta",
                 "plants/pertica", "plants/piled_algae", "plants/prototaxites",
                 "plants/psilophyton", "plants/rellimia", "plants/sawdonia",
                 "plants/stalked_algae", "plants/tetraxylopteris");
-        biome("devonian_biomes/devonian_springs", "Devonian Hot Springs",
+        biome("devonian_biomes/devonian_springs",
                 "plants/aglaophyton", "plants/algae_green", "plants/archaeopteris",
                 "plants/asteroxylon", "plants/baragwanathia", "plants/cooksonia",
                 "plants/drepanophycus", "plants/foozia", "plants/green_chara_algae",
@@ -798,7 +769,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/psilophyton", "plants/rhynia", "plants/sawdonia",
                 "plants/slimy_algae", "plants/stalked_algae", "plants/trichopherophyton",
                 "plants/ventarura", "plants/zosterophyllum");
-        biome("devonian_biomes/devonian_swamp", "Devonian Swamp",
+        biome("devonian_biomes/devonian_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeocalamites",
                 "plants/archaeopteris", "plants/clubmoss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -806,7 +777,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/rhacophyton", "plants/selaginella",
                 "plants/sigillaria", "plants/slimy_algae", "plants/sphenophyllales_1",
                 "plants/stalked_algae");
-        biome("devonian_biomes/devonian_vale", "Devonian Vale",
+        biome("devonian_biomes/devonian_vale",
                 "plants/algae_green", "plants/ancient_moss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/guangdedendron", "plants/piled_algae",
@@ -815,7 +786,7 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void carboniferous() {
-        biome("carboniferous_biomes/carboniferous_bay", "Carboniferous Bay",
+        biome("carboniferous_biomes/carboniferous_bay",
                 "plants/algae_red", "plants/ancient_moss", "plants/cordaites",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_stemmed_algae", "plants/slimy_algae", "plants/stromatolite",
@@ -827,7 +798,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_toucasia", "statics/brachiopod_spiriferid", "statics/conulariid",
                 "statics/fenestella", "statics/fusulinid", "statics/gigantocapulus",
                 "statics/seaanemone", "statics/titusvillia");
-        biome("carboniferous_biomes/carboniferous_beach", "Carboniferous Beach",
+        biome("carboniferous_biomes/carboniferous_beach",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -844,7 +815,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/fusulinid", "statics/gigantocapulus",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge", "statics/tabulata", "statics/tentaculita");
-        biome("carboniferous_biomes/carboniferous_cold_savanna", "Carboniferous Steppe",
+        biome("carboniferous_biomes/carboniferous_cold_savanna",
                 "plants/algae_green", "plants/ancient_moss", "plants/botrychiopsis",
                 "plants/bumbudendron", "plants/colpodexylon", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -852,7 +823,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/porongodendron", "plants/sawdonia",
                 "plants/slimy_algae", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/stauropteris");
-        biome("carboniferous_biomes/carboniferous_cold_woodland", "Carboniferous Cool Cordaites Woodland",
+        biome("carboniferous_biomes/carboniferous_cold_woodland",
                 "plants/algae_green", "plants/ancient_moss", "plants/colpodexylon",
                 "plants/cordaites", "plants/cordaites_dry", "plants/giant_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -861,14 +832,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/rhacopteris", "plants/slimy_algae",
                 "plants/sphenophyllales_1", "plants/sphenophyllales_2", "plants/stalked_algae",
                 "plants/stauropteris", "plants/symplocopteris");
-        biome("carboniferous_biomes/carboniferous_estuary", "Carboniferous Estuary",
+        biome("carboniferous_biomes/carboniferous_estuary",
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/cordaites", "plants/eremopteris", "plants/fern_epiphyte",
                 "plants/giant_horsetail", "plants/girvanella", "plants/green_chara_algae",
                 "plants/green_filamentous_algae", "plants/green_stemmed_algae", "plants/macroneuropteris",
                 "plants/red_tufted_algae", "plants/reticulopteris", "plants/slimy_algae",
                 "plants/thrombolite", "plants/tmesipteris", "statics/escumasia");
-        biome("carboniferous_biomes/carboniferous_fen", "Carboniferous Medullosalan Morass",
+        biome("carboniferous_biomes/carboniferous_fen",
                 "plants/alethopteris", "plants/algae_green", "plants/ancient_moss",
                 "plants/angiopteris", "plants/calamites", "plants/cordaites",
                 "plants/fungi", "plants/giant_horsetail", "plants/green_chara_algae",
@@ -879,7 +850,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenophyllales_1", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/water_horsetail", "plants/zygopteridaceae");
-        biome("carboniferous_biomes/carboniferous_hills", "Carboniferous Hills",
+        biome("carboniferous_biomes/carboniferous_hills",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/clubmoss", "plants/cordaites_dry", "plants/eremopteris",
                 "plants/fern_epiphyte", "plants/fungi", "plants/giant_horsetail",
@@ -890,7 +861,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/selaginella", "plants/small_fern", "plants/sphenophyllales_2",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/stauropteris",
                 "plants/tmesipteris", "plants/walchia", "plants/water_horsetail");
-        biome("carboniferous_biomes/carboniferous_hills_high", "Carboniferous Gravelly Highlands",
+        biome("carboniferous_biomes/carboniferous_hills_high",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/eremopteris", "plants/fern_epiphyte", "plants/giant_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -899,7 +870,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/reticulopteris", "plants/rufloria", "plants/small_fern",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/walchia",
                 "plants/water_horsetail");
-        biome("carboniferous_biomes/carboniferous_marsh", "Carboniferous Marshland",
+        biome("carboniferous_biomes/carboniferous_marsh",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/archaeocalamites", "plants/bothrodendron", "plants/calamites",
                 "plants/diaphorodendron", "plants/eremopteris", "plants/fern_epiphyte",
@@ -911,7 +882,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sigillaria", "plants/slimy_algae", "plants/sphenophyllales_1",
                 "plants/stalked_algae", "plants/stauropteris", "plants/sublepidodendron",
                 "plants/tmesipteris", "plants/water_horsetail");
-        biome("carboniferous_biomes/carboniferous_ocean", "Carboniferous Deep Ocean",
+        biome("carboniferous_biomes/carboniferous_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -928,7 +899,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_macrocrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge", "statics/tabulata", "statics/tentaculita");
-        biome("carboniferous_biomes/carboniferous_ocean_cliff", "Carboniferous Ocean Escarpment",
+        biome("carboniferous_biomes/carboniferous_ocean_cliff",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -946,7 +917,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fusulinid", "statics/gigantocapulus", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata", "statics/tentaculita");
-        biome("carboniferous_biomes/carboniferous_ocean_shore", "Carboniferous Shallow Ocean",
+        biome("carboniferous_biomes/carboniferous_ocean_shore",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -964,20 +935,20 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fusulinid", "statics/gigantocapulus", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata", "statics/tentaculita");
-        biome("carboniferous_biomes/carboniferous_polar_desert", "Carboniferous Polar Desert",
+        biome("carboniferous_biomes/carboniferous_polar_desert",
                 "plants/algae_green", "plants/algae_red", "plants/green_chara_algae",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/lepidodendron", "plants/lichen", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae");
-        biome("carboniferous_biomes/carboniferous_polar_desert_spikes", "Carboniferous Polar Desert Ice Spikes",
+        biome("carboniferous_biomes/carboniferous_polar_desert_spikes",
                 "plants/green_filamentous_algae", "plants/lepidodendron", "plants/lichen");
-        biome("carboniferous_biomes/carboniferous_polar_lakes", "Carboniferous Polar Lakes",
+        biome("carboniferous_biomes/carboniferous_polar_lakes",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/lepidodendron", "plants/lichen",
                 "plants/piled_algae", "plants/stalked_algae");
-        biome("carboniferous_biomes/carboniferous_swamp", "Carboniferous Coal Swamp",
+        biome("carboniferous_biomes/carboniferous_swamp",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/archaeocalamites", "plants/bothrodendron", "plants/calamites",
                 "plants/cecropsis", "plants/cordaites", "plants/diaphorodendron",
@@ -991,7 +962,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris", "plants/stalked_algae", "plants/stauropteris",
                 "plants/synchysidendron", "plants/tmesipteris", "plants/valmeyerodendron",
                 "plants/water_horsetail", "statics/bivalve");
-        biome("carboniferous_biomes/carboniferous_swamp_burnt", "Carboniferous Burnt-Out Coal Swamp",
+        biome("carboniferous_biomes/carboniferous_swamp_burnt",
                 "plants/algae_green", "plants/archaeocalamites", "plants/cecropsis",
                 "plants/clubmoss", "plants/eremopteris", "plants/fern_epiphyte",
                 "plants/fungi", "plants/giant_horsetail", "plants/green_chara_algae",
@@ -1001,7 +972,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/stauropteris", "plants/tmesipteris",
                 "plants/water_horsetail", "statics/bivalve");
         // Includes carboniferous_volcanic_tarns_crater, carboniferous_volcanic_tarns and carboniferous_volcanic_tarns_ash, as in BiomeSpawns.
-        biome("carboniferous_biomes/carboniferous_volcanic_tarns_crater_water", "Carboniferous Volcanic Tarns",
+        biome("carboniferous_biomes/carboniferous_volcanic_tarns_crater_water",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaeocalamites",
                 "plants/archaeopteris", "plants/calamopitys", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -1012,20 +983,20 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void permian() {
-        biome("permian_biomes/permian_arid_hills", "Permian Arid Hills",
+        biome("permian_biomes/permian_arid_hills",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/buriadia", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
                 "plants/walchia");
-        biome("permian_biomes/permian_arid_lands", "Permian Arid Lands",
+        biome("permian_biomes/permian_arid_lands",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/buriadia",
                 "plants/equisetites", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/polyspermophyllum", "plants/stalked_algae",
                 "plants/walchia");
-        biome("permian_biomes/permian_arid_lands_lush", "Permian Arid Kettles",
+        biome("permian_biomes/permian_arid_lands_lush",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/bjuvia", "plants/brachyphyllum", "plants/buriadia",
                 "plants/equisetites", "plants/glossopteris", "plants/glossopteris_ampla",
@@ -1035,7 +1006,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/satpuraphyllum", "plants/schizoneura",
                 "plants/stalked_algae", "plants/surangephyllum", "plants/water_horsetail",
                 "statics/bivalve");
-        biome("permian_biomes/permian_beach", "Permian Beach",
+        biome("permian_biomes/permian_beach",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/cordaites", "plants/giant_horsetail", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1051,7 +1022,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_encrinus", "statics/crinoid_jimbacrinus", "statics/fenestella",
                 "statics/fusulinid", "statics/gigantocapulus", "statics/rugosa",
                 "statics/sea_pen", "statics/tabulata", "statics/tentaculita");
-        biome("permian_biomes/permian_cold_glossopteris_beach", "Permian Cold Glossopteris Beach",
+        biome("permian_biomes/permian_cold_glossopteris_beach",
                 "plants/algae_green", "plants/algae_red", "plants/giant_horsetail",
                 "plants/glossopteris", "plants/green_chara_algae", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1064,7 +1035,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_requienia", "statics/bivalve_texicaprina", "statics/bivalve_toucasia",
                 "statics/brachiopod_spiriferid", "statics/crinoid_cyathocrinus", "statics/crinoid_encrinus",
                 "statics/crinoid_jimbacrinus", "statics/gigantocapulus");
-        biome("permian_biomes/permian_cold_glossopteris_forest_light", "Permian Temperate Glossopteris Forest",
+        biome("permian_biomes/permian_cold_glossopteris_forest_light",
                 "plants/algae_green", "plants/ancient_moss", "plants/belemnopteris",
                 "plants/brasilodendron", "plants/clubmoss", "plants/cordaites_dry",
                 "plants/ctenis", "plants/cyclodendron", "plants/fungi",
@@ -1075,7 +1046,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/phyllotheca", "plants/piled_algae", "plants/rissikia",
                 "plants/schizoneura", "plants/small_fern", "plants/stalked_algae",
                 "plants/surangephyllum", "plants/tietea", "plants/wood_horsetail");
-        biome("permian_biomes/permian_cold_glossopteris_forest_ocean", "Permian Pools",
+        biome("permian_biomes/permian_cold_glossopteris_forest_ocean",
                 "plants/algae_green", "plants/ancient_moss", "plants/brasilodendron",
                 "plants/cordaites", "plants/cyclodendron", "plants/glossopteris",
                 "plants/glossopteris_ampla", "plants/glossopteris_duocaudata", "plants/green_chara_algae",
@@ -1084,36 +1055,36 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/neocalamites", "plants/paurodendron", "plants/phyllotheca",
                 "plants/piled_algae", "plants/rissikia", "plants/slimy_algae",
                 "plants/stalked_algae", "plants/wood_horsetail", "statics/bivalve");
-        biome("permian_biomes/permian_cold_glossopteris_swamp", "Permian Antarctic Glossopteris Bog",
+        biome("permian_biomes/permian_cold_glossopteris_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/cordaites",
                 "plants/giant_horsetail", "plants/glossopteris", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/paracalamites",
                 "plants/phyllotheca", "plants/piled_algae", "plants/rissikia",
                 "plants/skaaripteris", "plants/stalked_algae", "plants/wood_horsetail");
-        biome("permian_biomes/permian_desert", "Permian Desert",
+        biome("permian_biomes/permian_desert",
                 "plants/algae_green", "plants/arid_horsetail", "plants/glenopteris",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/polyspermophyllum", "plants/schizoneura", "plants/stalked_algae",
                 "plants/walchia");
-        biome("permian_biomes/permian_desert_edge", "Permian Desert Encroachment",
+        biome("permian_biomes/permian_desert_edge",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/giant_horsetail", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/isoetes", "plants/neocalamites", "plants/piled_algae",
                 "plants/quadrocladus", "plants/rufloria", "plants/schizoneura",
                 "plants/stalked_algae", "plants/walchia", "plants/water_horsetail");
-        biome("permian_biomes/permian_drumlin", "Permian Drumlin",
+        biome("permian_biomes/permian_drumlin",
                 "plants/glossopteris", "plants/phyllotheca", "plants/sphenophyllales_2");
-        biome("permian_biomes/permian_highlands", "Permian Highlands",
+        biome("permian_biomes/permian_highlands",
                 "plants/algae_green", "plants/brachyphyllum", "plants/giant_horsetail",
                 "plants/glenopteris", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/isoetes", "plants/lepidopteris", "plants/piled_algae",
                 "plants/pseudovoltzia", "plants/stalked_algae", "plants/utrechtia",
                 "plants/wachtlerina", "plants/walchia");
-        biome("permian_biomes/permian_lowlands", "Permian Lowlands",
+        biome("permian_biomes/permian_lowlands",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/baiera", "plants/bjuvia", "plants/brachyphyllum",
                 "plants/cordaites_dry", "plants/ctenis", "plants/equisetites",
@@ -1125,7 +1096,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/supaia",
                 "plants/thucydia", "plants/tmesipteris", "plants/trichopitys",
                 "plants/ullmannia", "plants/water_horsetail", "plants/wood_horsetail");
-        biome("permian_biomes/permian_lowlands_floodplain", "Permian Lowland Floodplain",
+        biome("permian_biomes/permian_lowlands_floodplain",
                 "plants/alethopteris", "plants/algae_green", "plants/ancient_moss",
                 "plants/bjuvia", "plants/chiropteris", "plants/cladophlebis",
                 "plants/clubmoss", "plants/cordaites", "plants/ctenis",
@@ -1140,7 +1111,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/walchia", "plants/water_horsetail",
                 "plants/zygopteridaceae", "plants/zygopteris");
-        biome("permian_biomes/permian_lowlands_floodplain_brake", "Permian Arid Coastal Brake",
+        biome("permian_biomes/permian_lowlands_floodplain_brake",
                 "plants/alethopteris", "plants/algae_green", "plants/ancient_moss",
                 "plants/bjuvia", "plants/chiropteris", "plants/cladophlebis",
                 "plants/clubmoss", "plants/cordaites", "plants/ctenis",
@@ -1154,7 +1125,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tmesipteris", "plants/walchia",
                 "plants/water_horsetail", "plants/zygopteridaceae", "plants/zygopteris");
-        biome("permian_biomes/permian_lowlands_forest", "Permian Wooded Scrub",
+        biome("permian_biomes/permian_lowlands_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/giant_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -1164,7 +1135,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/rufloria", "plants/schizoneura", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/vojnovskyales",
                 "plants/water_horsetail");
-        biome("permian_biomes/permian_lowlands_forest_dense", "Permian Dense Wooded Scrub",
+        biome("permian_biomes/permian_lowlands_forest_dense",
                 "plants/algae_green", "plants/ancient_moss", "plants/arid_horsetail",
                 "plants/biarmobaiera", "plants/brachyphyllum", "plants/clubmoss",
                 "plants/fungi", "plants/green_chara_algae", "plants/green_crusted_algae",
@@ -1176,10 +1147,10 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/ullmannia", "plants/vojnovskyales", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/zygopteris");
-        biome("permian_biomes/permian_mountains", "Permian Mountains",
+        biome("permian_biomes/permian_mountains",
                 "plants/buriadia", "plants/ortiseia", "plants/thucydia",
                 "plants/walchia");
-        biome("permian_biomes/permian_ocean", "Permian Deep Ocean",
+        biome("permian_biomes/permian_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/giant_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -1194,7 +1165,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_jimbacrinus", "statics/gigantocapulus", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tabulata", "statics/tentaculita");
-        biome("permian_biomes/permian_ocean_cliff", "Permian Ocean Escarpment",
+        biome("permian_biomes/permian_ocean_cliff",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/giant_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -1212,7 +1183,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/gigantospongia", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/sponge", "statics/tabulata",
                 "statics/tentaculita");
-        biome("permian_biomes/permian_ocean_shore", "Permian Shallow Ocean",
+        biome("permian_biomes/permian_ocean_shore",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/cordaites", "plants/giant_horsetail", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1229,7 +1200,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/fenestella", "statics/fusulinid", "statics/gigantocapulus",
                 "statics/rugosa", "statics/sea_pen", "statics/tabulata",
                 "statics/tentaculita");
-        biome("permian_biomes/permian_ocean_sponge_reef", "Permian Sponge Reef",
+        biome("permian_biomes/permian_ocean_sponge_reef",
                 "plants/algae_green", "plants/algae_red", "plants/giant_horsetail",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -1246,7 +1217,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/gigantocapulus", "statics/gigantospongia", "statics/reef_sponge",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge", "statics/tabulata", "statics/tentaculita");
-        biome("permian_biomes/permian_river", "Permian River",
+        biome("permian_biomes/permian_river",
                 "plants/algae_green", "plants/field_horsetail", "plants/glenopteris",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
@@ -1254,7 +1225,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/scolecopteris", "plants/skaaripteris",
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/water_horsetail", "statics/bivalve");
-        biome("permian_biomes/permian_stony_plains", "Permian Stony Plains",
+        biome("permian_biomes/permian_stony_plains",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/bjuvia", "plants/brachyphyllum", "plants/dicranophyllum",
                 "plants/equisetites", "plants/green_chara_algae", "plants/green_crusted_algae",
@@ -1263,7 +1234,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/ortiseia", "plants/phyllotheca", "plants/piled_algae",
                 "plants/pseudovoltzia", "plants/schizoneura", "plants/stalked_algae",
                 "plants/trichopitys");
-        biome("permian_biomes/permian_temperate_glossopteris", "Permian Temperate Water-Meadow",
+        biome("permian_biomes/permian_temperate_glossopteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/belemnopteris",
                 "plants/brasilodendron", "plants/clubmoss", "plants/cordaites",
                 "plants/cordaites_dry", "plants/ctenis", "plants/cyclodendron",
@@ -1276,7 +1247,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenophyllales_2", "plants/stalked_algae",
                 "plants/surangephyllum", "plants/tietea", "plants/wood_horsetail",
                 "statics/bivalve");
-        biome("permian_biomes/permian_temperate_glossopteris_copse", "Permian Temperate Glossopteris Copse",
+        biome("permian_biomes/permian_temperate_glossopteris_copse",
                 "plants/algae_green", "plants/ancient_moss", "plants/belemnopteris",
                 "plants/brasilodendron", "plants/clubmoss", "plants/cyclodendron",
                 "plants/giant_horsetail", "plants/ginkgoites", "plants/glossopteris",
@@ -1287,7 +1258,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podocarp", "plants/rissikia",
                 "plants/schizoneura", "plants/stalked_algae", "plants/surangephyllum",
                 "plants/water_horsetail", "plants/wood_horsetail");
-        biome("permian_biomes/permian_wetlands_fern_copse", "Permian Highland Cirque",
+        biome("permian_biomes/permian_wetlands_fern_copse",
                 "plants/alethopteris", "plants/algae_green", "plants/ancient_moss",
                 "plants/arthropitys", "plants/bjuvia", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clubmoss", "plants/cordaites",
@@ -1302,13 +1273,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/utrechtia",
                 "plants/wachtlerina", "plants/water_horsetail", "plants/zygopteridaceae",
                 "plants/zygopteris", "statics/bivalve");
-        biome("permian_biomes/permian_wetlands_hummocks", "Permian Hummocks",
+        biome("permian_biomes/permian_wetlands_hummocks",
                 "plants/algae_green", "plants/ancient_moss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/piled_algae",
                 "plants/rufloria", "plants/small_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/vojnovskyales", "plants/water_horsetail");
-        biome("permian_biomes/permian_wetlands_unwooded", "Permian Cathaysian Wetlands",
+        biome("permian_biomes/permian_wetlands_unwooded",
                 "plants/algae_green", "plants/ancient_moss", "plants/arthropitys",
                 "plants/calamites", "plants/cladophlebis", "plants/cordaites",
                 "plants/emplectopteris", "plants/equisetites", "plants/fern_epiphyte",
@@ -1322,7 +1293,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/ullmannia", "plants/water_horsetail",
                 "plants/zygopteris");
-        biome("permian_biomes/permian_wetlands_unwooded_earthbanks", "Permian Earthbanks",
+        biome("permian_biomes/permian_wetlands_unwooded_earthbanks",
                 "plants/algae_green", "plants/ancient_moss", "plants/arid_horsetail",
                 "plants/chiropteris", "plants/cladophlebis", "plants/clubmoss",
                 "plants/equisetites", "plants/fern_epiphyte", "plants/giant_horsetail",
@@ -1333,7 +1304,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/psygmophyllum", "plants/pterophyllum", "plants/rufloria",
                 "plants/small_fern", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/ullmannia", "plants/water_horsetail");
-        biome("permian_biomes/permian_wooded_atoll", "Permian Marine Woodland",
+        biome("permian_biomes/permian_wooded_atoll",
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/brachyphyllum", "plants/giant_horsetail", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1356,7 +1327,7 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void triassic() {
-        biome("triassic_biomes/triassic_beach", "Triassic Beach",
+        biome("triassic_biomes/triassic_beach",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
                 "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
@@ -1366,7 +1337,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/crinoid_encrinus", "statics/crinoid_holocrinus",
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_beach_black", "Triassic Pumice Beach",
+        biome("triassic_biomes/triassic_beach_black",
                 "plants/reef_algal", "plants/stromatolite", "statics/bivalve",
                 "statics/bivalve_agriopleura", "statics/bivalve_caprina", "statics/bivalve_caprinula",
                 "statics/bivalve_diceras", "statics/bivalve_dicerocardium", "statics/bivalve_epidiceras",
@@ -1376,7 +1347,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/coral", "statics/crinoid_encrinus", "statics/crinoid_holocrinus",
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_beach_white", "Triassic Bleached Beach",
+        biome("triassic_biomes/triassic_beach_white",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
                 "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
@@ -1386,7 +1357,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/crinoid_encrinus", "statics/crinoid_holocrinus",
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_cathay_lakes", "Triassic Cathay Lakes",
+        biome("triassic_biomes/triassic_cathay_lakes",
                 "plants/albertia", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baiera", "plants/bjuvia", "plants/brachyphyllum",
                 "plants/coralline_algae", "plants/ctenis", "plants/czekanowskia",
@@ -1396,7 +1367,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/stromatolite", "plants/tmesipteris",
                 "plants/voltzia");
         // Includes triassic_china_trees, as in BiomeSpawns.
-        biome("triassic_biomes/triassic_china_swamp", "Triassic Cathay Islands",
+        biome("triassic_biomes/triassic_china_swamp",
                 "plants/albertia", "plants/algae_green", "plants/angiopteris",
                 "plants/anomozamites", "plants/baiera", "plants/bjuvia",
                 "plants/brachyphyllum", "plants/caytoniales", "plants/caytoniales_2", "plants/clathropteris",
@@ -1414,7 +1385,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/swamp_horsetail", "plants/tmesipteris", "plants/todites",
                 "plants/tongchuanophyllum", "plants/voltzia", "plants/water_horsetail",
                 "statics/bivalve");
-        biome("triassic_biomes/triassic_chinle_flats", "Triassic Canyon Outflows",
+        biome("triassic_biomes/triassic_chinle_flats",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arboramosa",
                 "plants/brachyphyllum", "plants/cladophlebis", "plants/clathropteris",
                 "plants/dechellyia", "plants/dinophyton", "plants/eoginkgoites",
@@ -1428,7 +1399,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/todites", "plants/water_horsetail", "plants/woodworthia",
                 "plants/zamites");
-        biome("triassic_biomes/triassic_delta_flats", "Triassic Delta",
+        biome("triassic_biomes/triassic_delta_flats",
                 "plants/aethophyllum", "plants/algae_green", "plants/baiera",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/chiropteris", "plants/cladophlebis",
                 "plants/clathropteris", "plants/equisetites", "plants/equisetites_reed",
@@ -1445,31 +1416,31 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/thinnfeldia", "plants/tmesipteris",
                 "plants/todites", "plants/voltzia", "plants/water_horsetail",
                 "plants/yuccites", "statics/bivalve");
-        biome("triassic_biomes/triassic_desert_plateau", "Triassic Desert Plateau",
+        biome("triassic_biomes/triassic_desert_plateau",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/pleuromeia", "plants/stalked_algae",
                 "plants/walchia");
-        biome("triassic_biomes/triassic_desert_pleuromeia_beds", "Triassic Desert Pleuromeia Beds",
+        biome("triassic_biomes/triassic_desert_pleuromeia_beds",
                 "plants/aethophyllum", "plants/algae_green", "plants/arid_horsetail",
                 "plants/bacterial_crust", "plants/fern_epiphyte", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
                 "plants/lepidopteris", "plants/neocalamites", "plants/piled_algae",
                 "plants/pleuromeia", "plants/stalked_algae", "plants/tmesipteris");
-        biome("triassic_biomes/triassic_desert_rocky", "Triassic Rocky Desert",
+        biome("triassic_biomes/triassic_desert_rocky",
                 "plants/algae_green", "plants/arid_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/lepidopteris",
                 "plants/piled_algae", "plants/pleuromeia", "plants/sahnioxylon",
                 "plants/schizoneura", "plants/stalked_algae", "plants/walchia");
-        biome("triassic_biomes/triassic_desert_sandy", "Triassic Desert Dunes",
+        biome("triassic_biomes/triassic_desert_sandy",
                 "plants/algae_green", "plants/arid_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/lepidopteris",
                 "plants/piled_algae", "plants/pleuromeia", "plants/sahnioxylon",
                 "plants/schizoneura", "plants/stalked_algae", "plants/walchia");
-        biome("triassic_biomes/triassic_estuary", "Triassic Estuary",
+        biome("triassic_biomes/triassic_estuary",
                 "plants/aethophyllum", "plants/algae_green", "plants/algae_red",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/chiropteris",
                 "plants/ctenis", "plants/fern_epiphyte", "plants/gordonopteris",
@@ -1480,7 +1451,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/quadrocladus", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/voltzia",
                 "plants/wood_horsetail");
-        biome("triassic_biomes/triassic_flooded_forest", "Triassic Southern Flooded Forest",
+        biome("triassic_biomes/triassic_flooded_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/araucarioxylon", "plants/baiera", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/ctenis", "plants/czekanowskia",
@@ -1493,7 +1464,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/telemachus", "plants/water_horsetail", "plants/wood_horsetail",
                 "statics/bivalve");
-        biome("triassic_biomes/triassic_gondwanan_forest", "Triassic Polar Forest",
+        biome("triassic_biomes/triassic_gondwanan_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/antarcticycas",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/dicroidium",
                 "plants/dicroidium_e", "plants/dicroidium_f", "plants/equisetites",
@@ -1504,7 +1475,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podozamites", "plants/rissikia",
                 "plants/small_fern", "plants/spaciinodum", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/water_horsetail", "plants/wood_horsetail");
-        biome("triassic_biomes/triassic_gondwanan_forest_clearing", "Triassic Southern Lacustrine Clearing",
+        biome("triassic_biomes/triassic_gondwanan_forest_clearing",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/chiropteris", "plants/cladophlebis",
@@ -1518,7 +1489,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pleuromeia", "plants/pterophyllum", "plants/rissikia",
                 "plants/scytophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/water_horsetail");
-        biome("triassic_biomes/triassic_gondwanan_forest_dry_bayou", "Triassic Southern Seasonal Bayou",
+        biome("triassic_biomes/triassic_gondwanan_forest_dry_bayou",
                 "plants/algae_green", "plants/ancient_moss", "plants/araucarioxylon",
                 "plants/cladophlebis", "plants/dicroidium_e", "plants/dicroidium_o",
                 "plants/dictyophyllum", "plants/equisetites", "plants/fern_epiphyte",
@@ -1528,7 +1499,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/pleuromeia", "plants/selaginella",
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/water_horsetail", "plants/wood_horsetail");
-        biome("triassic_biomes/triassic_gondwanan_plain", "Triassic Southern Moss Meadows",
+        biome("triassic_biomes/triassic_gondwanan_plain",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baiera", "plants/cladophlebis", "plants/ctenis",
                 "plants/desmiophyllum", "plants/dicroidium", "plants/dicroidium_e",
@@ -1541,7 +1512,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/scytophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/swamp_horsetail", "plants/water_horsetail", "plants/wood_horsetail");
-        biome("triassic_biomes/triassic_horsetails", "Triassic Equisetites Lea",
+        biome("triassic_biomes/triassic_horsetails",
                 "plants/aethophyllum", "plants/algae_green", "plants/ancient_moss",
                 "plants/anomozamites", "plants/arid_horsetail", "plants/caytoniales", "plants/caytoniales_2",
                 "plants/czekanowskia", "plants/dictyophyllum", "plants/elatocladus",
@@ -1554,7 +1525,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/todites", "plants/tussock_horsetail",
                 "plants/voltzia", "plants/water_horsetail", "plants/wood_horsetail");
-        biome("triassic_biomes/triassic_karoo_forest", "Triassic Southern Sphenobaiera Forest",
+        biome("triassic_biomes/triassic_karoo_forest",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/cladophlebis", "plants/dicroidium_e", "plants/fern_epiphyte",
                 "plants/ginkgoites", "plants/green_chara_algae", "plants/green_crusted_algae",
@@ -1564,7 +1535,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pterophyllum", "plants/rissikia", "plants/schizoneura",
                 "plants/scytophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae");
-        biome("triassic_biomes/triassic_karoo_plains", "Triassic Southern Plains",
+        biome("triassic_biomes/triassic_karoo_plains",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/cladophlebis", "plants/dicroidium_e", "plants/fern_epiphyte",
                 "plants/ginkgoites", "plants/green_chara_algae", "plants/green_crusted_algae",
@@ -1574,7 +1545,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pterophyllum", "plants/rissikia", "plants/schizoneura",
                 "plants/scytophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae");
-        biome("triassic_biomes/triassic_karoo_swamp", "Triassic Southern Swampy Woods",
+        biome("triassic_biomes/triassic_karoo_swamp",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/baiera", "plants/brachyphyllum", "plants/caytoniales", "plants/caytoniales_2",
                 "plants/chiropteris", "plants/cladophlebis", "plants/clubmoss",
@@ -1591,7 +1562,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/swamp_horsetail", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/zamites", "statics/bivalve");
-        biome("triassic_biomes/triassic_karoo_swamp_copse", "Triassic Southern Marsh",
+        biome("triassic_biomes/triassic_karoo_swamp_copse",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/baiera", "plants/caytoniales", "plants/caytoniales_2", "plants/chiropteris",
                 "plants/cladophlebis", "plants/clubmoss", "plants/ctenis",
@@ -1607,7 +1578,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/swamp_horsetail", "plants/telemachus", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/zamites", "statics/bivalve");
-        biome("triassic_biomes/triassic_lossiemouth", "Triassic Sandy Hills",
+        biome("triassic_biomes/triassic_lossiemouth",
                 "plants/aethophyllum", "plants/algae_green", "plants/anomozamites",
                 "plants/arid_horsetail", "plants/baiera", "plants/bjuvia",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis", "plants/clathropteris",
@@ -1619,7 +1590,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/nilssoniopteris", "plants/piled_algae", "plants/pterophyllum",
                 "plants/ptilozamites", "plants/quadrocladus", "plants/slimy_algae",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/water_horsetail");
-        biome("triassic_biomes/triassic_madagascar_flats", "Triassic Southern Coast",
+        biome("triassic_biomes/triassic_madagascar_flats",
                 "plants/algae_green", "plants/algae_red", "plants/fern_epiphyte",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
@@ -1627,12 +1598,12 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/schizoneura",
                 "plants/slimy_algae", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/water_horsetail");
-        biome("triassic_biomes/triassic_mountains", "Triassic Mountains",
+        biome("triassic_biomes/triassic_mountains",
                 "plants/algae_green", "plants/dicroidium_f", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/lepidopteris", "plants/piled_algae",
                 "plants/pleuromeia", "plants/quadrocladus", "plants/stalked_algae");
-        biome("triassic_biomes/triassic_ocean", "Triassic Deep Ocean",
+        biome("triassic_biomes/triassic_ocean",
                 "plants/brachyphyllum", "plants/stromatolite", "plants/thrombolite",
                 "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
@@ -1642,7 +1613,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/coral", "statics/crinoid_encrinus",
                 "statics/crinoid_holocrinus", "statics/crinoid_vostocovacrinus", "statics/gigantocapulus",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_ocean_clam_beds", "Triassic Clam Beds",
+        biome("triassic_biomes/triassic_ocean_clam_beds",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/cordaites", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -1656,7 +1627,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/conulariid", "statics/crinoid_encrinus", "statics/crinoid_holocrinus",
                 "statics/crinoid_vostocovacrinus", "statics/gigantocapulus", "statics/sea_pen",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_ocean_reef", "Triassic Reefs",
+        biome("triassic_biomes/triassic_ocean_reef",
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/brachyphyllum", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -1672,7 +1643,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/retiophyllia", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge");
-        biome("triassic_biomes/triassic_ocean_shore", "Triassic Shallow Ocean",
+        biome("triassic_biomes/triassic_ocean_shore",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/stromatolite",
                 "statics/bivalve", "statics/bivalve_agriopleura", "statics/bivalve_caprina",
                 "statics/bivalve_caprinula", "statics/bivalve_diceras", "statics/bivalve_dicerocardium",
@@ -1682,13 +1653,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/crinoid_encrinus", "statics/crinoid_holocrinus",
                 "statics/crinoid_vostocovacrinus", "statics/fenestella", "statics/gigantocapulus",
                 "statics/tentaculita");
-        biome("triassic_biomes/triassic_river", "Triassic River",
+        biome("triassic_biomes/triassic_river",
                 "plants/algae_green", "plants/equisetites_reed", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/neocalamites", "plants/piled_algae",
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/tmesipteris");
-        biome("triassic_biomes/triassic_riverbank", "Triassic Canyons and Creeks",
+        biome("triassic_biomes/triassic_riverbank",
                 "plants/algae_green", "plants/baiera", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clathropteris", "plants/dioon",
                 "plants/equisetites", "plants/field_horsetail", "plants/green_chara_algae",
@@ -1699,14 +1670,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sanmiguelia", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/todites", "plants/water_horsetail", "plants/zamites");
-        biome("triassic_biomes/triassic_volcanic_islands", "Triassic Shattered Islands",
+        biome("triassic_biomes/triassic_volcanic_islands",
                 "plants/aethophyllum", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/fern_epiphyte", "plants/green_filamentous_algae", "plants/hirmeriella",
                 "plants/lepidopteris", "plants/liverwort", "plants/neocalamites",
                 "plants/nilssonia", "plants/pleuromeia", "plants/quadrocladus",
                 "plants/reef_algal", "plants/selaginella", "plants/tmesipteris",
                 "plants/voltzia", "statics/coral");
-        biome("triassic_biomes/triassic_warm_lakeland", "Triassic Warm Lakeland",
+        biome("triassic_biomes/triassic_warm_lakeland",
                 "plants/aethophyllum", "plants/albertia", "plants/algae_green",
                 "plants/alpia", "plants/bjuvia", "plants/brachyphyllum",
                 "plants/chiropteris", "plants/desmiophyllum", "plants/elatocladus",
@@ -1722,7 +1693,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/voltzia", "plants/wachtleria", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/yuccites");
-        biome("triassic_biomes/triassic_warm_volcanic_hills", "Triassic Warm Volcanic Hills",
+        biome("triassic_biomes/triassic_warm_volcanic_hills",
                 "plants/aethophyllum", "plants/albertia", "plants/algae_green",
                 "plants/alpia", "plants/bjuvia", "plants/brachyphyllum",
                 "plants/chiropteris", "plants/equisetites", "plants/fern_epiphyte",
@@ -1736,7 +1707,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/voltzia", "plants/wachtleria",
                 "plants/water_horsetail", "plants/wood_horsetail", "plants/yuccites");
-        biome("triassic_biomes/triassic_warm_volcanic_hills_valley", "Triassic Warm Swampy Valleys",
+        biome("triassic_biomes/triassic_warm_volcanic_hills_valley",
                 "plants/pachypteris",
                 "plants/aethophyllum", "plants/algae_green", "plants/alpia",
                 "plants/angiopteris", "plants/bjuvia", "plants/brachyphyllum",
@@ -1755,7 +1726,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/tmesipteris", "plants/todites", "plants/voltzia",
                 "plants/wachtleria", "plants/water_horsetail", "plants/wood_horsetail",
                 "statics/bivalve");
-        biome("triassic_biomes/triassic_woodland", "Triassic Woodland",
+        biome("triassic_biomes/triassic_woodland",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/brachyphyllum", "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
                 "plants/clathropteris", "plants/clubmoss", "plants/czekanowskia",
@@ -1769,7 +1740,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/todites",
                 "plants/water_horsetail", "plants/wielandiella");
-        biome("triassic_biomes/triassic_woodland_field", "Triassic Sphenopteris Heath",
+        biome("triassic_biomes/triassic_woodland_field",
                 "plants/algae_green", "plants/baiera", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clathropteris", "plants/clubmoss",
                 "plants/dinophyton", "plants/eoginkgoites", "plants/equisetites",
@@ -1783,7 +1754,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/tmesipteris", "plants/todites", "plants/water_horsetail",
                 "plants/zamites");
-        biome("triassic_biomes/triassic_woodland_polje", "Triassic Polje",
+        biome("triassic_biomes/triassic_woodland_polje",
                 "plants/algae_green", "plants/anomozamites", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clathropteris", "plants/clubmoss",
                 "plants/dinophyton", "plants/equisetites", "plants/equisetites_reed",
@@ -1796,7 +1767,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pterophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/todites",
                 "plants/voltzia", "plants/water_horsetail", "plants/zamites");
-        biome("triassic_biomes/triassic_xeric_forest", "Triassic Southern Xeric Scrubby Forest",
+        biome("triassic_biomes/triassic_xeric_forest",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clubmoss", "plants/ctenis",
                 "plants/dicroidium_e", "plants/dicroidium_o", "plants/green_chara_algae",
@@ -1812,7 +1783,7 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void jurassic() {
-        biome("jurassic_biomes/jurassic_beach", "Jurassic Beach",
+        biome("jurassic_biomes/jurassic_beach",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/frenelopsis", "plants/furcifolium",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -1826,7 +1797,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_toucasia", "statics/brachiopod_spiriferid", "statics/crinoid_apiocrinites",
                 "statics/crinoid_balanocrinus", "statics/crinoid_eugeniacrinites", "statics/crinoid_phyllocrinus",
                 "statics/gigantocapulus");
-        biome("jurassic_biomes/jurassic_beach_black", "Jurassic Volcanic Beach",
+        biome("jurassic_biomes/jurassic_beach_black",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/furcifolium", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1839,14 +1810,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_requienia", "statics/bivalve_texicaprina", "statics/bivalve_toucasia",
                 "statics/brachiopod_spiriferid", "statics/crinoid_apiocrinites", "statics/crinoid_balanocrinus",
                 "statics/crinoid_eugeniacrinites", "statics/crinoid_phyllocrinus", "statics/gigantocapulus");
-        biome("jurassic_biomes/jurassic_boulders", "Jurassic Boulders",
+        biome("jurassic_biomes/jurassic_boulders",
                 "plants/algae_green", "plants/anomozamites", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/hermanophyton", "plants/isoetes",
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/ptilophyllum", "plants/scarburgia", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_coniferous_forest", "Jurassic Coniferous Forest",
+        biome("jurassic_biomes/jurassic_coniferous_forest",
                 "plants/algae_green", "plants/amentotaxus", "plants/ancient_moss",
                 "plants/anomozamites", "plants/brachyphyllum", "plants/cephalotaxus",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
@@ -1863,7 +1834,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/redwood", "plants/schmeissneria", "plants/small_fern",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/umaltolepis",
                 "plants/water_horsetail", "plants/wood_horsetail", "plants/zamites");
-        biome("jurassic_biomes/jurassic_coniferous_hills", "Jurassic Coniferous Forest Hills",
+        biome("jurassic_biomes/jurassic_coniferous_hills",
                 "plants/algae_green", "plants/amentotaxus", "plants/ancient_moss",
                 "plants/anomozamites", "plants/araucarites", "plants/black_treefern",
                 "plants/brachyphyllum", "plants/cephalotaxus", "plants/cinnamon_fern",
@@ -1880,7 +1851,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/umaltolepis", "plants/water_horsetail", "plants/wood_horsetail",
                 "plants/zamites");
-        biome("jurassic_biomes/jurassic_coniferous_mountains", "Jurassic Coniferous Mountains",
+        biome("jurassic_biomes/jurassic_coniferous_mountains",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/araucarites", "plants/black_treefern", "plants/cephalotaxus",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
@@ -1894,7 +1865,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/umaltolepis", "plants/water_horsetail", "plants/wood_horsetail",
                 "plants/zamites");
-        biome("jurassic_biomes/jurassic_cycad_thickets", "Jurassic Cycad Thickets",
+        biome("jurassic_biomes/jurassic_cycad_thickets",
                 "plants/algae_green", "plants/anomozamites", "plants/bunya",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/ctenis", "plants/cycadeoidea", "plants/cycas",
@@ -1908,7 +1879,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/water_horsetail");
         // Includes jurassic_creek_desert, as in BiomeSpawns.
-        biome("jurassic_biomes/jurassic_desert", "Jurassic Desert",
+        biome("jurassic_biomes/jurassic_desert",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/frenelopsis", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1916,14 +1887,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/otozamites", "plants/piled_algae", "plants/protognetum",
                 "plants/sahnioxylon", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/thinnfeldia");
-        biome("jurassic_biomes/jurassic_desert_island", "Jurassic Desert Islands",
+        biome("jurassic_biomes/jurassic_desert_island",
                 "plants/algae_green", "plants/cycadeoidea", "plants/dayvaultia",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/isoetes", "plants/neocalamites", "plants/piled_algae",
                 "plants/protognetum", "plants/ptilozamites", "plants/stalked_algae",
                 "plants/water_horsetail", "plants/williamsonia");
-        biome("jurassic_biomes/jurassic_desert_rim", "Jurassic Desert Edge",
+        biome("jurassic_biomes/jurassic_desert_rim",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cycadeoidea",
                 "plants/dayvaultia", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1931,7 +1902,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podocarp", "plants/protognetum",
                 "plants/ptilozamites", "plants/scarburgia", "plants/stalked_algae",
                 "plants/water_horsetail", "plants/williamsonia");
-        biome("jurassic_biomes/jurassic_fern_pasture", "Jurassic Fern Pasture",
+        biome("jurassic_biomes/jurassic_fern_pasture",
                 "plants/algae_green", "plants/chiropteris", "plants/cladophlebis",
                 "plants/clathropteris", "plants/claytosmunda", "plants/coniopteris",
                 "plants/cycadeoidea", "plants/czekanowskia", "plants/dictyophyllum",
@@ -1941,7 +1912,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/isoetes", "plants/mop_horsetail", "plants/piled_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/water_horsetail",
                 "plants/williamsonia");
-        biome("jurassic_biomes/jurassic_floodplain", "Jurassic Floodplain",
+        biome("jurassic_biomes/jurassic_floodplain",
                 "plants/algae_green", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/coniopteris", "plants/cycadeoidea", "plants/cycas",
@@ -1957,7 +1928,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/water_clover", "plants/water_horsetail", "plants/williamsonia",
                 "plants/wood_horsetail");
-        biome("jurassic_biomes/jurassic_floodplain_forested", "Jurassic Forested Floodplain",
+        biome("jurassic_biomes/jurassic_floodplain_forested",
                 "plants/algae_green", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/bunya", "plants/cinnamon_fern", "plants/cladophlebis",
                 "plants/claytosmunda", "plants/coniopteris", "plants/cycas",
@@ -1971,7 +1942,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/water_horsetail", "plants/wood_horsetail");
-        biome("jurassic_biomes/jurassic_garrigue", "Jurassic Garrigue",
+        biome("jurassic_biomes/jurassic_garrigue",
                 "plants/algae_green", "plants/anomozamites", "plants/bunya",
                 "plants/ctenis", "plants/cycadeoidea", "plants/czekanowskia",
                 "plants/dayvaultia", "plants/dictyophyllum", "plants/green_chara_algae",
@@ -1981,7 +1952,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/podocarp", "plants/protognetum", "plants/pterophyllum",
                 "plants/ptilophyllum", "plants/scarburgia", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_garrigue_copse", "Jurassic Copse",
+        biome("jurassic_biomes/jurassic_garrigue_copse",
                 "plants/algae_green", "plants/anomozamites", "plants/cephalotaxus",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/clubmoss", "plants/ctenis", "plants/cycas",
@@ -1992,7 +1963,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/podocarp", "plants/ptilophyllum", "plants/scarburgia",
                 "plants/scrubby_pine", "plants/small_fern", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_ginkgo_parkland", "Jurassic Ginkgo Parkland",
+        biome("jurassic_biomes/jurassic_ginkgo_parkland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baiera", "plants/cinnamon_fern", "plants/cladophlebis",
                 "plants/clathropteris", "plants/claytosmunda", "plants/cycadeoidea",
@@ -2006,7 +1977,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/umaltolepis", "plants/water_clover",
                 "plants/water_horsetail", "plants/zamites");
-        biome("jurassic_biomes/jurassic_ginkgo_woodland", "Jurassic Ginkgo Woodland",
+        biome("jurassic_biomes/jurassic_ginkgo_woodland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baiera", "plants/brachyphyllum", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/clathropteris", "plants/claytosmunda",
@@ -2023,7 +1994,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/water_clover", "plants/water_horsetail", "plants/wood_horsetail",
                 "plants/zamites");
         // Includes jurassic_beach_forested_island, as in BiomeSpawns.
-        biome("jurassic_biomes/jurassic_island_forested", "Jurassic Forested Island",
+        biome("jurassic_biomes/jurassic_island_forested",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/algae_red", "plants/angiopteris",
                 "plants/anomozamites", "plants/arid_horsetail", "plants/baiera",
@@ -2039,13 +2010,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/ptilophyllum", "plants/ptilozamites", "plants/red_leafy_algae",
                 "plants/red_tufted_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/williamsonia", "plants/zamites");
-        biome("jurassic_biomes/jurassic_island_large", "Jurassic Caldera Island Cliffs",
+        biome("jurassic_biomes/jurassic_island_large",
                 "plants/araucarites", "plants/brachyphyllum", "plants/fern_epiphyte",
                 "plants/green_filamentous_algae", "plants/hermanophyton", "plants/leptopteris",
                 "plants/monkey_puzzle_araucaria", "plants/monkeypuzzle", "plants/sphenobaiera",
                 "plants/tmesipteris");
         // Includes jurassic_island_large_scrub, jurassic_island_large_wet, as in BiomeSpawns.
-        biome("jurassic_biomes/jurassic_island_large_field", "Jurassic Caldera Island Interior",
+        biome("jurassic_biomes/jurassic_island_large_field",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/angiopteris", "plants/anomozamites",
                 "plants/bunya", "plants/cladophlebis", "plants/claytosmunda",
@@ -2064,11 +2035,11 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tmesipteris", "plants/water_horsetail",
                 "plants/wielandiella", "plants/williamsonia");
-        biome("jurassic_biomes/jurassic_island_large_roost", "Jurassic Caldera Island Cliffs Roost",
+        biome("jurassic_biomes/jurassic_island_large_roost",
                 "plants/araucarites", "plants/brachyphyllum", "plants/fern_epiphyte",
                 "plants/green_filamentous_algae", "plants/leptopteris", "plants/monkey_puzzle_araucaria",
                 "plants/monkeypuzzle", "plants/sphenobaiera", "plants/tmesipteris");
-        biome("jurassic_biomes/jurassic_island_sandy", "Jurassic Sandy Atolls",
+        biome("jurassic_biomes/jurassic_island_sandy",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/coralline_algae",
                 "plants/cycadeoidea", "plants/cycadopteris", "plants/furcifolium",
@@ -2079,14 +2050,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_tufted_algae", "plants/selaginella", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/zamites", "statics/bivalve_lithiotis",
                 "statics/reef_shelly", "statics/sponge");
-        biome("jurassic_biomes/jurassic_island_sandy_hills", "Jurassic Sandy Atolls Hillocks",
+        biome("jurassic_biomes/jurassic_island_sandy_hills",
                 "plants/arid_horsetail", "plants/baiera", "plants/brachyphyllum",
                 "plants/coralline_algae", "plants/cycadeoidea", "plants/cycadopteris",
                 "plants/frenelopsis", "plants/furcifolium", "plants/giant_horsetail",
                 "plants/grassy_horsetail", "plants/leptopteris", "plants/otozamites",
                 "plants/selaginella", "plants/sphenobaiera", "plants/zamites",
                 "statics/bivalve_lithiotis", "statics/sponge");
-        biome("jurassic_biomes/jurassic_island_sandy_white", "Jurassic Windswept Isles",
+        biome("jurassic_biomes/jurassic_island_sandy_white",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/coralline_algae", "plants/furcifolium",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2098,7 +2069,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_inoceramus", "statics/bivalve_megalodon", "statics/bivalve_monopleura",
                 "statics/bivalve_pinna", "statics/bivalve_polyconites", "statics/bivalve_requienia",
                 "statics/bivalve_texicaprina", "statics/bivalve_toucasia", "statics/gigantocapulus");
-        biome("jurassic_biomes/jurassic_lakes", "Jurassic Lakes",
+        biome("jurassic_biomes/jurassic_lakes",
                 "plants/algae_green", "plants/anomozamites", "plants/clathropteris",
                 "plants/claytosmunda", "plants/clubmoss", "plants/cycadeoidea",
                 "plants/cycas", "plants/czekanowskia", "plants/dicksonia",
@@ -2112,7 +2083,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/thrombolite", "plants/umaltolepis", "plants/water_clover",
                 "plants/water_horsetail", "plants/zamites");
-        biome("jurassic_biomes/jurassic_mire", "Jurassic Horsetail Mire",
+        biome("jurassic_biomes/jurassic_mire",
                 "plants/algae_green", "plants/cypress", "plants/czekanowskia",
                 "plants/equisetites", "plants/giant_horsetail", "plants/grassy_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -2122,7 +2093,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tussock_horsetail", "plants/water_clover",
                 "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_mudflats", "Jurassic Mudbanks",
+        biome("jurassic_biomes/jurassic_mudflats",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/czekanowskia", "plants/equisetites_reed",
                 "plants/giant_horsetail", "plants/grassy_horsetail", "plants/green_chara_algae",
@@ -2131,14 +2102,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/marginal_horsetail", "plants/neocalamites", "plants/piled_algae",
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/water_clover", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_mudflats_estuary", "Jurassic Mudflats",
+        biome("jurassic_biomes/jurassic_mudflats_estuary",
                 "plants/algae_green", "plants/czekanowskia", "plants/equisetites_reed",
                 "plants/grassy_horsetail", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/isoetes", "plants/phoenicopsis", "plants/piled_algae",
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_mudflats_estuary_copse", "Jurassic Alluvial Grove",
+        biome("jurassic_biomes/jurassic_mudflats_estuary_copse",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarites",
                 "plants/claytosmunda", "plants/columnaris", "plants/coniopteris",
                 "plants/czekanowskia", "plants/equisetites_reed", "plants/giant_horsetail",
@@ -2149,7 +2120,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/palissya", "plants/pelourdea", "plants/piled_algae",
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_ocean", "Jurassic Deep Ocean",
+        biome("jurassic_biomes/jurassic_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/brachyphyllum",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -2164,7 +2135,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_hemicrinus", "statics/crinoid_phyllocrinus", "statics/gigantocapulus",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge",
                 "statics/tentaculita");
-        biome("jurassic_biomes/jurassic_ocean_coral", "Jurassic Coral Nursery",
+        biome("jurassic_biomes/jurassic_ocean_coral",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -2177,7 +2148,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/coral", "statics/crinoid_apiocrinites",
                 "statics/crinoid_balanocrinus", "statics/crinoid_eugeniacrinites", "statics/crinoid_phyllocrinus",
                 "statics/gigantocapulus");
-        biome("jurassic_biomes/jurassic_ocean_glass_sponge_reef", "Jurassic Glass Sponge Reef",
+        biome("jurassic_biomes/jurassic_ocean_glass_sponge_reef",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/red_leafy_algae",
@@ -2190,7 +2161,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/brachiopod_spiriferid", "statics/coral", "statics/crinoid_apiocrinites",
                 "statics/crinoid_balanocrinus", "statics/crinoid_eugeniacrinites", "statics/crinoid_phyllocrinus",
                 "statics/gigantocapulus", "statics/glass_sponge", "statics/reef_glass_sponge");
-        biome("jurassic_biomes/jurassic_ocean_rafts", "Jurassic Driftwood Rafts",
+        biome("jurassic_biomes/jurassic_ocean_rafts",
                 "plants/algae_green", "plants/algae_red", "plants/brachyphyllum",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -2203,7 +2174,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_toucasia", "statics/brachiopod_spiriferid", "statics/coral",
                 "statics/crinoid_apiocrinites", "statics/crinoid_balanocrinus", "statics/crinoid_eugeniacrinites",
                 "statics/crinoid_phyllocrinus", "statics/gigantocapulus");
-        biome("jurassic_biomes/jurassic_ocean_shore", "Jurassic Shallow Ocean",
+        biome("jurassic_biomes/jurassic_ocean_shore",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/cordaites", "plants/frenelopsis",
                 "plants/furcifolium", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2219,7 +2190,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_eugeniacrinites", "statics/crinoid_phyllocrinus", "statics/gigantocapulus",
                 "statics/sea_pen", "statics/sponge", "statics/tentaculita");
         // Includes jurassic_outcrops_edge, as in BiomeSpawns.
-        biome("jurassic_biomes/jurassic_outcrops", "Jurassic Outcrops",
+        biome("jurassic_biomes/jurassic_outcrops",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/cycadeoidea", "plants/dichopteris",
                 "plants/dioon", "plants/giant_horsetail", "plants/green_chara_algae",
@@ -2230,7 +2201,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/ptilophyllum", "plants/scarburgia", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail",
                 "plants/zamites");
-        biome("jurassic_biomes/jurassic_river", "Jurassic River",
+        biome("jurassic_biomes/jurassic_river",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/anomozamites", "plants/brachyphyllum",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
@@ -2246,7 +2217,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sanmiguelia", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/todites", "plants/water_clover", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_riverbank", "Jurassic Riverbanks",
+        biome("jurassic_biomes/jurassic_riverbank",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/brachyphyllum", "plants/cinnamon_fern", "plants/cladophlebis",
@@ -2263,7 +2234,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/todites",
                 "plants/tussock_horsetail", "plants/water_clover", "plants/water_horsetail");
-        biome("jurassic_biomes/jurassic_rough_hills", "Jurassic Rough Hills",
+        biome("jurassic_biomes/jurassic_rough_hills",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarites",
                 "plants/black_treefern", "plants/caytoniales", "plants/caytoniales_2", "plants/cycadeoidea",
                 "plants/czekanowskia", "plants/dioon", "plants/giant_horsetail",
@@ -2275,7 +2246,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/schmeissneria", "plants/silver_treefern", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail",
                 "plants/zamites");
-        biome("jurassic_biomes/jurassic_southern_taiga", "Jurassic Southern Taiga",
+        biome("jurassic_biomes/jurassic_southern_taiga",
                 "plants/algae_green", "plants/black_treefern", "plants/brachyphyllum",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/columnaris", "plants/coniopteris", "plants/cypress",
@@ -2287,7 +2258,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/podocarp", "plants/scarburgia", "plants/silver_treefern",
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/water_horsetail", "plants/wood_horsetail", "plants/zamites");
-        biome("jurassic_biomes/jurassic_southern_taiga_forest", "Jurassic Southern Taiga Forest",
+        biome("jurassic_biomes/jurassic_southern_taiga_forest",
                 "plants/algae_green", "plants/black_treefern", "plants/brachyphyllum",
                 "plants/cephalotaxus", "plants/cinnamon_fern", "plants/cladophlebis",
                 "plants/claytosmunda", "plants/columnaris", "plants/coniopteris",
@@ -2300,7 +2271,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/podocarp", "plants/scarburgia", "plants/silver_treefern",
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/water_horsetail", "plants/wood_horsetail", "plants/zamites");
-        biome("jurassic_biomes/jurassic_southern_taiga_hills", "Jurassic Southern Taiga Tors",
+        biome("jurassic_biomes/jurassic_southern_taiga_hills",
                 "plants/algae_green", "plants/black_treefern", "plants/brachyphyllum",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/clubmoss", "plants/columnaris", "plants/coniopteris",
@@ -2316,12 +2287,12 @@ public class PlantBiomeLists implements IComponentProcessor {
     }
 
     private static void cretaceous_early() {
-        biome("cretaceous_early_biomes/cretaceous_early_africa", "Early Cretaceous West Gondwana Africa Brownstone Mountains",
+        biome("cretaceous_early_biomes/cretaceous_early_africa",
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_africa_savanna", "Early Cretaceous West Gondwana Africa Ruddy Savanna",
+        biome("cretaceous_early_biomes/cretaceous_early_africa_savanna",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/bunya",
                 "plants/chloranthus", "plants/clathropteris", "plants/cycadeoidea",
@@ -2331,7 +2302,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/otozamites", "plants/pagiophyllum", "plants/piled_algae",
                 "plants/podocarp", "plants/sahnioxylon", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_africa_savanna_hole", "Early Cretaceous West Gondwana Africa Watering Hole",
+        biome("cretaceous_early_biomes/cretaceous_early_africa_savanna_hole",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/bunya",
                 "plants/chloranthus", "plants/clathropteris", "plants/cycadeoidea",
@@ -2343,7 +2314,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/podocarp", "plants/sahnioxylon", "plants/slimy_algae",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_africa_swamp", "Early Cretaceous West Gondwana Africa Swampy Woodland",
+        biome("cretaceous_early_biomes/cretaceous_early_africa_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/angiopteris",
                 "plants/birdsnest_fern", "plants/bolbitis", "plants/chloranthus",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
@@ -2363,7 +2334,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/swamp_horsetail", "plants/tempskya", "plants/tmesipteris",
                 "plants/tussock_horsetail", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_africa_swamp_open", "Early Cretaceous West Gondwana Africa Swamp",
+        biome("cretaceous_early_biomes/cretaceous_early_africa_swamp_open",
                 "plants/algae_green", "plants/ancient_moss", "plants/birdsnest_fern",
                 "plants/bolbitis", "plants/chloranthus", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/clubmoss", "plants/coniopteris",
@@ -2381,14 +2352,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tempskya", "plants/tmesipteris", "plants/tussock_horsetail",
                 "plants/water_horsetail", "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_africa_valley", "Early Cretaceous West Gondwana Africa Brownstone Valley",
+        biome("cretaceous_early_biomes/cretaceous_early_africa_valley",
                 "plants/algae_green", "plants/bristlecone", "plants/cinnamon_fern",
                 "plants/clubmoss", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/onychiopsis", "plants/pagiophyllum", "plants/piled_algae",
                 "plants/silver_treefern", "plants/small_fern", "plants/stalked_algae",
                 "plants/todea", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_asia", "Early Cretaceous Asia Boggy Glades",
+        biome("cretaceous_early_biomes/cretaceous_early_asia",
                 "plants/algae_green", "plants/ancient_moss", "plants/birdsnest_fern",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/ctenis",
                 "plants/dioon", "plants/doratophyllum", "plants/elatocladus",
@@ -2401,7 +2372,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/todites",
                 "plants/water_clover", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp", "Early Cretaceous Asia Drooping Marsh",
+        biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/callianthus",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/clubmoss", "plants/czekanowskia", "plants/equisetites_reed",
@@ -2413,7 +2384,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenopteris_seed",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/taxodium",
                 "plants/tempskya", "plants/wood_horsetail", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp_mound", "Early Cretaceous Asia Drooping Marsh Knolls",
+        biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp_mound",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/clubmoss", "plants/ephedra", "plants/fern_epiphyte",
@@ -2424,7 +2395,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/selaginella", "plants/shrubby_cycad", "plants/small_fern",
                 "plants/stalked_algae", "plants/wood_horsetail", "plants/yew",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_asia_phyrgana", "Early Cretaceous Asia Maritime Scrub",
+        biome("cretaceous_early_biomes/cretaceous_early_asia_phyrgana",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/arid_pine", "plants/cycadeoidea", "plants/elatocladus",
                 "plants/frenelopsis", "plants/grassy_horsetail", "plants/green_chara_algae",
@@ -2432,7 +2403,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/isoetes", "plants/sahnioxylon", "plants/sciadopitys",
                 "plants/tyrmia", "plants/umaltolepis", "plants/williamsonia",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_asia_yixian_foothills", "Early Cretaceous Asia Jagged Foothills",
+        biome("cretaceous_early_biomes/cretaceous_early_asia_yixian_foothills",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
                 "plants/clubmoss", "plants/ephedra", "plants/fungi",
@@ -2443,7 +2414,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/rose_ancient", "plants/selaginella", "plants/shrubby_cycad",
                 "plants/small_fern", "plants/stalked_algae", "plants/wood_horsetail",
                 "plants/yew", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica", "Early Cretaceous East Gondwana Podocarp Forest",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica",
                 "plants/algae_green", "plants/amborella", "plants/bunya",
                 "plants/burnished_treefern", "plants/clubmoss", "plants/columnaris",
                 "plants/elatocladus", "plants/fern_epiphyte", "plants/ginkgo",
@@ -2454,18 +2425,18 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pseudoctenis", "plants/selaginella", "plants/shrubby_cycad",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/wood_horsetail", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater", "Early Cretaceous East Gondwana Verdant Sinkhole",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/leptopteris",
                 "plants/marginal_horsetail", "plants/piled_algae", "plants/podocarp",
                 "plants/ptilophyllum", "plants/salvinia", "plants/small_fern",
                 "plants/swamp_horsetail", "plants/tmesipteris");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater_rim", "Early Cretaceous East Gondwana Scrub",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater_rim",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/leptopteris",
                 "plants/piled_algae", "plants/podocarp", "plants/ptilophyllum",
                 "plants/salvinia", "plants/small_fern", "plants/tmesipteris");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock", "Early Cretaceous East Gondwana Paddock",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock",
                 "plants/algae_green", "plants/bunya", "plants/burnished_treefern",
                 "plants/dasypogon", "plants/elatocladus", "plants/fern_epiphyte",
                 "plants/ginkgo", "plants/ginkgoites", "plants/green_chara_algae",
@@ -2474,7 +2445,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/small_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock_winter", "Early Cretaceous East Gondwana Winter Paddock",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock_winter",
                 "plants/algae_green", "plants/bunya", "plants/burnished_treefern",
                 "plants/elatocladus", "plants/fern_epiphyte", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -2482,7 +2453,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podocarp", "plants/pseudoctenis",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_winter", "Early Cretaceous East Gondwana Winter Podocarp Forest",
+        biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_winter",
                 "plants/algae_green", "plants/amborella", "plants/bunya",
                 "plants/burnished_treefern", "plants/columnaris", "plants/elatocladus",
                 "plants/fern_epiphyte", "plants/green_chara_algae", "plants/green_crusted_algae",
@@ -2491,7 +2462,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podocarp", "plants/pseudoctenis",
                 "plants/shrubby_cycad", "plants/small_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/wood_horsetail", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal", "Early Cretaceous East Gondwana Coastal Sandbars",
+        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal",
                 "plants/pachypteris",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/bolbitis", "plants/claytosmunda", "plants/cycas",
@@ -2505,7 +2476,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal_cliffs", "Early Cretaceous East Gondwana Coastal Cliffs",
+        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal_cliffs",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/cycas", "plants/fern_epiphyte", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -2513,7 +2484,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/nilssoniopteris", "plants/otozamites", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/tmesipteris");
-        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_rainforest", "Early Cretaceous East Gondwana Rainforest",
+        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_rainforest",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/angiopteris", "plants/black_treefern",
                 "plants/bolbitis", "plants/burnished_treefern", "plants/caytoniales", "plants/caytoniales_2",
@@ -2529,7 +2500,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes", "Early Cretaceous East Gondwana Sub-Alpine Lakes",
+        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes",
                 "plants/algae_green", "plants/black_treefern", "plants/burnished_treefern",
                 "plants/clubmoss", "plants/drimys", "plants/fern_epiphyte",
                 "plants/giant_horsetail", "plants/ginkgoites", "plants/green_chara_algae",
@@ -2538,13 +2509,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/palissya", "plants/piled_algae", "plants/shrubby_cycad",
                 "plants/silver_treefern", "plants/stalked_algae", "plants/ticoa",
                 "plants/tmesipteris", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes_rim", "Early Cretaceous East Gondwana Sub-Alpine Scrub",
+        biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes_rim",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/leptopteris", "plants/pentoxylales",
                 "plants/piled_algae", "plants/podocarp", "plants/stalked_algae",
                 "plants/tmesipteris", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_banded_desert", "Early Cretaceous Asia Banded Desert",
+        biome("cretaceous_early_biomes/cretaceous_early_banded_desert",
                 "plants/algae_green", "plants/amentotaxus", "plants/araucarites",
                 "plants/arid_horsetail", "plants/baikalophyllum", "plants/cephalotaxus",
                 "plants/claytosmunda", "plants/clubmoss", "plants/coniopteris",
@@ -2558,12 +2529,12 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/thuja", "plants/todites", "plants/umaltolepis",
                 "plants/water_clover", "plants/water_horsetail", "plants/yew",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_barren_hills", "Early Cretaceous Asia Dusty Hills",
+        biome("cretaceous_early_biomes/cretaceous_early_barren_hills",
                 "plants/algae_green", "plants/bristlecone", "plants/cedar",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/stalked_algae", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_africa", "Early Cretaceous West Gondwana S. America Dry Sandy Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_africa",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arlenea", "plants/baiera", "plants/brachyphyllum",
                 "plants/ephedra", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2571,14 +2542,14 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "statics/bivalve", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_asia", "Early Cretaceous Asia Ashy Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_asia",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
                 "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_asia_craggy", "Early Cretaceous Asia Maritime Scrub Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_asia_craggy",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arid_horsetail", "plants/arid_pine", "plants/brachyphyllum",
                 "plants/ephedra", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2587,7 +2558,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_tufted_algae", "plants/stalked_algae", "statics/bivalve",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_asia_marsh", "Early Cretaceous Asia Salt Marsh",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_asia_marsh",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/grassy_horsetail",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2595,7 +2566,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
                 "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica", "Early Cretaceous East Gondwana Dune Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica",
                 "plants/pachypteris",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/fern_epiphyte", "plants/frenelopsis", "plants/green_codium_algae",
@@ -2605,7 +2576,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_tufted_algae", "plants/shrubby_cycad", "plants/stalked_algae",
                 "plants/tmesipteris", "statics/bivalve", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_inland_sea", "Early Cretaceous East Gondwana Lush Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_inland_sea",
                 "plants/pachypteris",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arid_horsetail", "plants/columnaris", "plants/cycadeoidea",
@@ -2616,7 +2587,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/tmesipteris", "statics/bivalve",
                 "statics/bivalve_inoceramus", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_muddy", "Early Cretaceous East Gondwana Muddy Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_muddy",
                 "plants/pachypteris",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/fern_epiphyte", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2626,7 +2597,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "statics/bivalve", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_dry", "Early Cretaceous Europe Dry Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_dry",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/cycadeoidea",
                 "plants/erdtmanithecales", "plants/frenelopsis", "plants/green_codium_algae",
@@ -2635,7 +2606,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
                 "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_ferny", "Early Cretaceous Europe Ferny Beach",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_ferny",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/brachyphyllum", "plants/cladophlebis", "plants/frenelopsis",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2644,7 +2615,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/stalked_algae", "statics/bivalve",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_swamp", "Early Cretaceous Europe Swampy Coast",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_europe_swamp",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/clathropteris", "plants/equisetites", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -2653,7 +2624,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/taxodium",
                 "statics/bivalve", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_beach_namerica_cove", "Early Cretaceous N. America Sedimentary Cove",
+        biome("cretaceous_early_biomes/cretaceous_early_beach_namerica_cove",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/baiera", "plants/brachyphyllum", "plants/frenelopsis",
                 "plants/grassy_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2662,7 +2633,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sapindopsis", "plants/stalked_algae", "statics/bivalve",
                 "statics/bivalve_pinna", "statics/coral", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_europe", "Early Cretaceous Europe Swampy Eyotts",
+        biome("cretaceous_early_biomes/cretaceous_early_europe",
                 "plants/algae_green", "plants/bolbitis", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/clathropteris", "plants/claytosmunda",
                 "plants/coniopteris", "plants/cypress", "plants/dicksonia",
@@ -2676,7 +2647,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/taxodium", "plants/todea",
                 "plants/water_horsetail", "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_europe_field", "Early Cretaceous Europe Ferny Floodplain",
+        biome("cretaceous_early_biomes/cretaceous_early_europe_field",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cladophlebis",
                 "plants/equisetites", "plants/equisetites_reed", "plants/frenelopsis",
                 "plants/giant_horsetail", "plants/grassy_horsetail", "plants/green_chara_algae",
@@ -2686,7 +2657,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tussock_horsetail", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_europe_field_copse", "Early Cretaceous Europe Woodland",
+        biome("cretaceous_early_biomes/cretaceous_early_europe_field_copse",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cephalotaxus",
                 "plants/cladophlebis", "plants/dipteris", "plants/doratophyllum",
                 "plants/equisetites", "plants/fern_epiphyte", "plants/frenelopsis",
@@ -2696,7 +2667,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/paradoxopteris", "plants/piled_algae", "plants/rose_ancient",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/water_horsetail", "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_europe_maquis", "Early Cretaceous Europe Sandy Maquis",
+        biome("cretaceous_early_biomes/cretaceous_early_europe_maquis",
                 "plants/algae_green", "plants/arid_horsetail", "plants/cedar",
                 "plants/cycadeoidea", "plants/cycadopteris", "plants/czekanowskia",
                 "plants/desmiophyllum", "plants/equisetites", "plants/erdtmanithecales",
@@ -2706,7 +2677,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pagiophyllum", "plants/piled_algae", "plants/pterophyllum",
                 "plants/scrubby_pine", "plants/stalked_algae", "plants/yew",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_europe_swamp_lakes", "Early Cretaceous Europe Swampy Meres",
+        biome("cretaceous_early_biomes/cretaceous_early_europe_swamp_lakes",
                 "plants/algae_green", "plants/bolbitis", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/clathropteris", "plants/claytosmunda",
                 "plants/coniopteris", "plants/cypress", "plants/dicksonia",
@@ -2720,7 +2691,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/taxodium",
                 "plants/todea", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_inland_sea_australia", "Early Cretaceous East Gondwana Inland Sea",
+        biome("cretaceous_early_biomes/cretaceous_early_inland_sea_australia",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/fern_epiphyte", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -2730,7 +2701,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_actinoceramus", "statics/bivalve_inoceramus", "statics/bivalve_pinna",
                 "statics/coral", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica", "Early Cretaceous N. America Braided Floodplain",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica",
                 "plants/algae_green", "plants/ctenis", "plants/equisetites",
                 "plants/equisetites_reed", "plants/fern_epiphyte", "plants/fungi",
                 "plants/giant_horsetail", "plants/grassy_horsetail", "plants/green_chara_algae",
@@ -2740,13 +2711,13 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/tempskya",
                 "plants/water_horsetail", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_foothills", "Early Cretaceous N. America Foothills",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_foothills",
                 "plants/algae_green", "plants/bristlecone", "plants/dayvaultia",
                 "plants/dioon", "plants/drewria", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/hermanophyton", "plants/piled_algae",
                 "plants/stalked_algae", "plants/stiff_cycad", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_forest", "Early Cretaceous N. America Muddy Meadow",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/doyleales",
                 "plants/equisetites", "plants/fungi", "plants/grassy_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2755,7 +2726,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/thinnfeldia", "plants/water_horsetail",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_lagoons", "Early Cretaceous N. America Volcanic Lagoons",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_lagoons",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/brachyphyllum", "plants/coralline_algae", "plants/doyleales",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2763,12 +2734,12 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "statics/bivalve", "statics/bivalve_pinna",
                 "statics/coral", "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_mountains", "Early Cretaceous N. America Mountains",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_mountains",
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland", "Early Cretaceous N. America Shrubland",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
                 "plants/cedar", "plants/cinnamon_fern", "plants/clathropteris",
                 "plants/claytosmunda", "plants/cycadeoidea", "plants/desmiophyllum",
@@ -2777,7 +2748,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/osmunda", "plants/piled_algae", "plants/sapindopsis",
                 "plants/scrubby_pine", "plants/small_fern", "plants/stalked_algae",
                 "plants/todea", "plants/trochodendroides", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland_copse", "Early Cretaceous N. America Shrubland Copse",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland_copse",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
                 "plants/burnished_treefern", "plants/cinnamon_fern", "plants/clathropteris",
                 "plants/claytosmunda", "plants/clubmoss", "plants/cycadeoidea",
@@ -2788,7 +2759,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/scrubby_pine", "plants/small_fern", "plants/stalked_algae",
                 "plants/tempskya", "plants/thuja", "plants/todea",
                 "plants/trochodendroides", "plants/wood_horsetail", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_namerica_transition", "Early Cretaceous N. America Gravelly Runoffs",
+        biome("cretaceous_early_biomes/cretaceous_early_namerica_transition",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarites",
                 "plants/archaeanthus", "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
                 "plants/clathropteris", "plants/coniopteris", "plants/ctenis",
@@ -2798,7 +2769,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/monkeypuzzle", "plants/nilssoniopteris", "plants/piled_algae",
                 "plants/ptilophyllum", "plants/small_fern", "plants/stalked_algae",
                 "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean", "Early Cretaceous Deep Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/leafy_brown_algae",
@@ -2807,7 +2778,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve", "statics/bivalve_actinoceramus", "statics/bivalve_chama",
                 "statics/bivalve_pinna", "statics/glass_sponge", "statics/sea_pen",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_crags", "Early Cretaceous Ocean Crags",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_crags",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/ancient_moss", "plants/clubmoss", "plants/ephedra",
                 "plants/grassy_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2817,7 +2788,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/stalked_algae", "plants/stromatolite", "statics/bivalve",
                 "statics/bivalve_chama", "statics/bivalve_pinna", "statics/coral",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic", "Early Cretaceous Shallow Atlantic Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic",
                 "plants/algae_green", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/stalked_algae", "plants/stromatolite",
@@ -2828,7 +2799,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_requienia", "statics/bivalve_texicaprina", "statics/bivalve_toucasia",
                 "statics/coral", "statics/reef_coral", "statics/reef_shelly",
                 "statics/reef_sponge", "statics/sea_pen", "statics/seaanemone");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic_deep", "Early Cretaceous Deep Atlantic Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_atlantic_deep",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -2840,7 +2811,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_polyconites", "statics/bivalve_requienia", "statics/bivalve_texicaprina",
                 "statics/bivalve_toucasia", "statics/reef_shelly", "statics/reef_sponge",
                 "statics/sea_pen", "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_pacific", "Early Cretaceous Pacific Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_pacific",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
@@ -2849,7 +2820,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_requienia", "statics/coral", "statics/crinoid_nielsenicrinus",
                 "statics/reef_shelly", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_southern", "Early Cretaceous Southern Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_southern",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/coralline_algae", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
@@ -2862,7 +2833,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/bivalve_texicaprina", "statics/bivalve_toucasia", "statics/coral",
                 "statics/reef_shelly", "statics/sea_pen", "statics/seaanemone",
                 "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys", "Early Cretaceous Tethys Ocean",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
@@ -2872,7 +2843,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/coeloptychium", "statics/coral", "statics/crinoid_apiocrinites",
                 "statics/crinoid_hemicrinus", "statics/crinoid_nielsenicrinus", "statics/sea_pen",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys_coral", "Early Cretaceous Tethys Ocean Coral Reefs",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys_coral",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -2883,7 +2854,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/coral", "statics/crinoid_apiocrinites", "statics/crinoid_hemicrinus",
                 "statics/crinoid_nielsenicrinus", "statics/reef_sponge", "statics/sea_pen",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys_rudist", "Early Cretaceous Tethys Ocean Rudist Reefs",
+        biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys_rudist",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
@@ -2897,7 +2868,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "statics/crinoid_apiocrinites", "statics/crinoid_balanocrinus", "statics/crinoid_hemicrinus",
                 "statics/crinoid_nielsenicrinus", "statics/reef_shelly", "statics/sea_pen",
                 "statics/seaanemone", "statics/sponge");
-        biome("cretaceous_early_biomes/cretaceous_early_refugium", "Early Cretaceous Asia Relict Hinterlands",
+        biome("cretaceous_early_biomes/cretaceous_early_refugium",
                 "plants/algae_green", "plants/arid_horsetail", "plants/coniopteris",
                 "plants/cycadeoidea", "plants/cycas", "plants/dicksonia",
                 "plants/elatocladus", "plants/ginkgo", "plants/grassy_horsetail",
@@ -2908,7 +2879,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/rogersia", "plants/sapindopsis", "plants/scrubby_pine",
                 "plants/silver_treefern", "plants/small_fern", "plants/stalked_algae",
                 "plants/umaltolepis", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica", "Early Cretaceous West Gondwana S. America Xeric Floodplain",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica",
                 "plants/algae_green", "plants/arid_horsetail", "plants/arlenea",
                 "plants/baiera", "plants/chloranthus", "plants/cycadeoidea",
                 "plants/ephedra", "plants/erdtmanithecales", "plants/green_chara_algae",
@@ -2916,7 +2887,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/green_stemmed_algae", "plants/hirmeriella", "plants/otozamites",
                 "plants/piled_algae", "plants/sahnioxylon", "plants/stalked_algae",
                 "plants/welwitschiophyllum", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica_arid", "Early Cretaceous West Gondwana S. America Arid Lands",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica_arid",
                 "plants/algae_green", "plants/arid_horsetail", "plants/arlenea",
                 "plants/brachyphyllum", "plants/cycadeoidea", "plants/elatocladus",
                 "plants/ephedra", "plants/ginkgo", "plants/green_chara_algae",
@@ -2926,7 +2897,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/pseudoctenis", "plants/pterophyllum", "plants/sahnioxylon",
                 "plants/santaniella", "plants/stalked_algae", "plants/welwitschiophyllum",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica_arid_spikes", "Early Cretaceous West Gondwana S. America Arid Stacks",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica_arid_spikes",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/cycadeoidea", "plants/ephedra", "plants/ginkgo",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2934,7 +2905,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/otozamites", "plants/piled_algae", "plants/podocarp",
                 "plants/pseudoctenis", "plants/pterophyllum", "plants/sahnioxylon",
                 "plants/stalked_algae", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica_flats", "Early Cretaceous West Gondwana S. America Coastal Flats",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica_flats",
                 "plants/algae_green", "plants/algae_red", "plants/arlenea",
                 "plants/baiera", "plants/brachyphyllum", "plants/coralline_algae",
                 "plants/elatocladus", "plants/equisetites_reed", "plants/erdtmanithecales",
@@ -2943,21 +2914,21 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/hirmeriella", "plants/monkey_puzzle_araucaria", "plants/paradoxopteris",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/slimy_algae", "plants/stalked_algae", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert", "Early Cretaceous West Gondwana S. America Sandy Desert",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert",
                 "plants/algae_green", "plants/anomozamites", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/ephedra", "plants/frenelopsis",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/pterophyllum", "plants/sahnioxylon", "plants/stalked_algae",
                 "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert_spikes", "Early Cretaceous West Gondwana S. America Sandy Desert Eyries",
+        biome("cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert_spikes",
                 "plants/algae_green", "plants/anomozamites", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/ephedra", "plants/frenelopsis",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
                 "plants/pterophyllum", "plants/sahnioxylon", "plants/stalked_algae",
                 "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_shrubland", "Early Cretaceous Asia Shrubland",
+        biome("cretaceous_early_biomes/cretaceous_early_shrubland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baikalophyllum", "plants/cinnamon_fern", "plants/cladophlebis",
                 "plants/clathropteris", "plants/cycadeoidea", "plants/ginkgo",
@@ -2969,7 +2940,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/sphenobaiera", "plants/stalked_algae", "plants/tyrmia",
                 "plants/water_horsetail", "plants/williamsonia", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_shrubland_oasis", "Early Cretaceous Asia Muddy Oasis",
+        biome("cretaceous_early_biomes/cretaceous_early_shrubland_oasis",
                 "plants/algae_green", "plants/ancient_moss", "plants/burnished_treefern",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
                 "plants/czekanowskia", "plants/grassy_horsetail", "plants/green_chara_algae",
@@ -2978,7 +2949,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/schizaea", "plants/small_fern", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/tempskya", "plants/water_horsetail",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide", "Early Cretaceous West Gondwana S. America Riparian Wetlands",
+        biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/black_treefern",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/clathropteris", "plants/clubmoss",
@@ -2993,7 +2964,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/zamites",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide_centre", "Early Cretaceous West Gondwana Flooded Rift",
+        biome("cretaceous_early_biomes/cretaceous_early_south_america_creek_wide_centre",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/black_treefern",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/clathropteris", "plants/clubmoss",
@@ -3007,7 +2978,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/selaginella", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/swamp_horsetail", "plants/tmesipteris",
                 "plants/water_horsetail", "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_south_america_patagonia", "Early Cretaceous West Gondwana S. America Wet Forest",
+        biome("cretaceous_early_biomes/cretaceous_early_south_america_patagonia",
                 "plants/algae_green", "plants/araucarites", "plants/black_treefern",
                 "plants/brachyphyllum", "plants/chloranthus", "plants/cladophlebis",
                 "plants/claytosmunda", "plants/dicksonia", "plants/equisetites",
@@ -3020,7 +2991,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/selaginella", "plants/shrubby_cycad", "plants/small_fern",
                 "plants/stalked_algae", "plants/ticoa", "plants/tmesipteris",
                 "plants/zamites", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_yixian_highland", "Early Cretaceous Asia Smokey Highlands",
+        biome("cretaceous_early_biomes/cretaceous_early_yixian_highland",
                 "plants/algae_green", "plants/ancient_moss", "plants/araucarites",
                 "plants/arid_horsetail", "plants/baiera", "plants/baikalophyllum",
                 "plants/brachyphyllum", "plants/bristlecone", "plants/cephalotaxus",
@@ -3031,7 +3002,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/piled_algae", "plants/podocarp", "plants/rehezamites",
                 "plants/scrubby_pine", "plants/sinoherba", "plants/sphenobaiera",
                 "plants/stalked_algae", "plants/umaltolepis", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_a", "Early Cretaceous Asia Coniferous Lakelands",
+        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_a",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/baiera", "plants/baikalophyllum", "plants/black_treefern",
                 "plants/brachyphyllum", "plants/callianthus", "plants/cephalotaxus",
@@ -3046,7 +3017,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tyrmia", "plants/water_horsetail", "plants/wood_horsetail",
                 "plants/yew", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_b", "Early Cretaceous Asia Ginkgo Lakelands",
+        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_b",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/baiera", "plants/brachyphyllum", "plants/buttercup",
                 "plants/callianthus", "plants/cephalotaxus", "plants/cinnamon_fern",
@@ -3060,7 +3031,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tyrmia", "plants/umaltolepis", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/yew", "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_dead", "Early Cretaceous Asia Recovering Lakelands",
+        biome("cretaceous_early_biomes/cretaceous_early_yixian_lakes_dead",
                 "plants/algae_green", "plants/ancient_moss", "plants/archaefructus",
                 "plants/buttercup", "plants/callianthus", "plants/cinnamon_fern",
                 "plants/cladophlebis", "plants/cunninghamia", "plants/elatocladus",
@@ -3072,7 +3043,7 @@ public class PlantBiomeLists implements IComponentProcessor {
                 "plants/potamogeton", "plants/sinocarpus", "plants/sinoherba",
                 "plants/small_fern", "plants/stalked_algae", "plants/water_horsetail",
                 "statics/bivalve");
-        biome("cretaceous_early_biomes/cretaceous_early_yixian_mountains", "Early Cretaceous Asia Storied Peaks",
+        biome("cretaceous_early_biomes/cretaceous_early_yixian_mountains",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/stalked_algae", "statics/bivalve");

@@ -1,7 +1,7 @@
 {
   "name": "Algae, Green Slimy",
   "read_by_default": true,
-  "icon": "lepidodendron:slimy_algae_item",
+  "icon": "paleopedia:textures/items/slimy_algae_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_green",
   "pages": [

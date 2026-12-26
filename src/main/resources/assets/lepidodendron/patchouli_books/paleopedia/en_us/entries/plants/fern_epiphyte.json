@@ -1,7 +1,7 @@
 {
   "name": "Fern, Epiphytic",
   "read_by_default": true,
-  "icon": "lepidodendron:fern_epiphyte",
+  "icon": "paleopedia:textures/items/fern_epiphyte_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_fern_epiphyte",
   "pages": [

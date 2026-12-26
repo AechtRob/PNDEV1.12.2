@@ -1,7 +1,0 @@
-{
-    "name": "石炭纪动物",
-    "description": "石炭纪的动物",
-    "icon": "paleopedia:textures/items/arthropleura_icon.png",
-    "parent": "lepidodendron:carboniferous",
-    "sortnum": 1
-}

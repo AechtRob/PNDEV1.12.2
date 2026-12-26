@@ -1,7 +1,7 @@
 {
   "name": "Algae, Coralline",
   "read_by_default": true,
-  "icon": "lepidodendron:coralline_algae_item",
+  "icon": "paleopedia:textures/items/coralline_algae_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_coralline_algae",
   "pages": [

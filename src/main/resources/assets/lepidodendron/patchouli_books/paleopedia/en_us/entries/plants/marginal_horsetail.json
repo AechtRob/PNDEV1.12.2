@@ -1,7 +1,7 @@
 {
   "name": "Horsetail, Lush",
   "read_by_default": true,
-  "icon": "lepidodendron:marginal_horsetail_item",
+  "icon": "paleopedia:textures/items/marginal_horsetail_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_marginal_horsetail",
   "pages": [

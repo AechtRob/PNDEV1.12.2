@@ -1,7 +1,7 @@
 {
   "name": "Algae, Red Mat",
   "read_by_default": true,
-  "icon": "lepidodendron:red_algae_mat",
+  "icon": "paleopedia:textures/items/algae_red_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_red",
   "pages": [

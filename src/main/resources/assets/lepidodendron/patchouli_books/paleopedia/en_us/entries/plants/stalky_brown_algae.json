@@ -1,7 +1,7 @@
 {
   "name": "Algae, Brown Stalky",
   "read_by_default": true,
-  "icon": "lepidodendron:stalky_brown_algae",
+  "icon": "paleopedia:textures/items/stalky_brown_algae_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_brown",
   "pages": [

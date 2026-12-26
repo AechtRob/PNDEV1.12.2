@@ -1,7 +1,7 @@
 {
   "name": "Cycad, Blue",
   "read_by_default": true,
-  "icon": "lepidodendron:encblue_sapling",
+  "icon": "paleopedia:textures/items/encblue_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_encblue",
   "pages": [

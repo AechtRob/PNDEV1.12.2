@@ -1,7 +1,7 @@
 {
   "name": "Algae, Green Piled",
   "read_by_default": true,
-  "icon": "lepidodendron:piled_algae",
+  "icon": "paleopedia:textures/items/piled_algae_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_green",
   "pages": [

@@ -1,7 +1,7 @@
 {
   "name": "Cycad, Spiny",
   "read_by_default": true,
-  "icon": "lepidodendron:spiny_cycad_sapling",
+  "icon": "paleopedia:textures/items/spiny_cycad_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_spiny_cycad",
   "pages": [

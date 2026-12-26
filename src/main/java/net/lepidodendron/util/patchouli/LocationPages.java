@@ -21,6 +21,7 @@ public class LocationPages extends BookPage {
     private String mob, subject, biome, registry, heading;
     private Map<String, String> biomeIndex;
     private static final Field REAL_PAGES = pagesField();
+    private static final String BIOME_UNKNOWN = "$(br)Biomes not yet defined or not present in this modpack";
     private static final String PREFIX = "lepidodendron:";
     private static final List<String> PERIODS = Arrays.asList("precambrian", "cambrian", "ordovician",
             "silurian", "devonian", "carboniferous", "permian", "triassic", "jurassic",
@@ -67,7 +68,7 @@ public class LocationPages extends BookPage {
                     if (link.startsWith("$(l:mobs/") && end > 4) mobile.add(link.substring(4, end));
                 }
             }
-            appendRows(pages, "Mobile Creature Spawns:", mobile,
+            appendRows(pages, "Mobile Creatures", mobile,
                     installed == null ? BiomeSpawns.biomeMissing : BiomeSpawns.spawnsEmpty);
             appendLife(pages, "Static Creatures:", "statics/", "No static creatures listed here.");
             return;
@@ -89,7 +90,7 @@ public class LocationPages extends BookPage {
                 if (extra != null) add(sections, extra, true);
             }
         }
-        if (sections.isEmpty()) text(pages, "Biomes", SpawnLocations1.biomeUnknown);
+        if (sections.isEmpty()) text(pages, "Biomes", BIOME_UNKNOWN);
         for (Map.Entry<String, Map<String, String>> section : sections.entrySet()) {
             appendBiomeNames(pages, section.getKey().substring(3), section.getValue(), false);
         }

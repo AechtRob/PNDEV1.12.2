@@ -1,7 +1,7 @@
 {
   "name": "Equisetites, Reed-like",
   "read_by_default": true,
-  "icon": "lepidodendron:equisetites_reed_item",
+  "icon": "paleopedia:textures/items/equisetites_reed_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_equisetites_reed",
   "pages": [

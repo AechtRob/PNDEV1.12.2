@@ -1,7 +1,7 @@
 {
   "name": "Fern, Giant",
   "read_by_default": true,
-  "icon": "lepidodendron:angiopteris",
+  "icon": "paleopedia:textures/items/angiopteris_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_angiopteris",
   "pages": [

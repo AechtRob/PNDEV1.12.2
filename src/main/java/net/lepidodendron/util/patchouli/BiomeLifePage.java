@@ -41,9 +41,42 @@ public class BiomeLifePage implements IComponentProcessor {
         int i = Integer.parseInt(key.substring(4));
         if (i >= rows.size()) return "";
         String path = rows.get(i);
-        String name = entry(path).getName().trim();
+        return lifeLink(path, entry(path));
+    }
+
+    // Use the same group-first entry names on the dimension and biome lists.
+    static String groupedPlantLink(String icon) {
+        String id = icon.substring("paleopedia:textures/items/".length(), icon.length() - "_icon.png".length());
+        if (id.indexOf(':') >= 0) return null;
+        String path = "plants/" + id;
+        BookEntry plant = entry(path);
+        if (plant == null) return null;
+        String name = plant.getName();
+        if (!(name.startsWith("Algae, ") || name.startsWith("Fern, ") || name.startsWith("Treefern, ")
+                || name.startsWith("Horsetail, ") || name.startsWith("Cycad, ") || name.startsWith("Equisetites, "))) return null;
+        return "$(l:" + path + ")" + name + "$(/l)";
+    }
+
+    static String fitPlantLink(String link) {
+        if (!link.startsWith("$(l:plants/")) return link;
+        String path = link.substring(4, link.indexOf(')'));
+        BookEntry target = entry(path);
+        if (target == null || !link.equals("$(l:" + path + ")" + target.getName() + "$(/l)")) return link;
+        return lifeLink(path, target);
+    }
+
+    private static String lifeLink(String path, BookEntry target) {
+        String name = target.getName().trim();
         FontRenderer font = Minecraft.getMinecraft().fontRenderer;
-        if (font.getStringWidth(name) > 98) name = font.trimStringToWidth(name, 89) + "...";
+        boolean unicode = font.getUnicodeFlag();
+        try {
+            if (!target.getBook().useBlockyFont) font.setUnicodeFlag(true);
+            if (font.getStringWidth(name) > 98) {
+                name = font.trimStringToWidth(name, 98 - font.getStringWidth("...")) + "...";
+            }
+        } finally {
+            font.setUnicodeFlag(unicode);
+        }
         return "$(l:" + path + ")" + name + "$(/l)";
     }
 

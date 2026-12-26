@@ -1,7 +1,7 @@
 {
   "name": "Treefern, Black",
   "read_by_default": true,
-  "icon": "lepidodendron:black_treefern_sapling",
+  "icon": "paleopedia:textures/items/black_treefern_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_black_treefern",
   "pages": [

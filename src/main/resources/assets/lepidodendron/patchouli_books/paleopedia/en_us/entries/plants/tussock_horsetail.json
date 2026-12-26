@@ -1,7 +1,7 @@
 {
   "name": "Horsetail, Tussock",
   "read_by_default": true,
-  "icon": "lepidodendron:tussock_horsetail",
+  "icon": "paleopedia:textures/items/tussock_horsetail_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_tussock_horsetail",
   "pages": [

@@ -1,7 +1,7 @@
 {
   "name": "Treefern, Silver",
   "read_by_default": true,
-  "icon": "lepidodendron:silver_treefern_sapling",
+  "icon": "paleopedia:textures/items/silver_treefern_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_silver_treefern",
   "pages": [

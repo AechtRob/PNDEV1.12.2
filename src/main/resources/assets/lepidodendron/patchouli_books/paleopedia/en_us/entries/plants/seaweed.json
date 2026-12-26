@@ -1,7 +1,7 @@
 {
   "name": "Algae, Green Seaweed",
   "read_by_default": true,
-  "icon": "lepidodendron:seaweed",
+  "icon": "paleopedia:textures/items/seaweed_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_green",
   "pages": [

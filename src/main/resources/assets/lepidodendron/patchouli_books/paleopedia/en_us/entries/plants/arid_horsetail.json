@@ -1,7 +1,7 @@
 {
   "name": "Horsetail, Arid",
   "read_by_default": true,
-  "icon": "lepidodendron:arid_horsetail",
+  "icon": "paleopedia:textures/items/arid_horsetail_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_arid_horsetail",
   "pages": [

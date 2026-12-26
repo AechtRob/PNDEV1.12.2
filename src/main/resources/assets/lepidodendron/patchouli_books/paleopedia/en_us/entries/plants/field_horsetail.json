@@ -1,7 +1,7 @@
 {
   "name": "Horsetail, Field",
   "read_by_default": true,
-  "icon": "lepidodendron:field_horsetail",
+  "icon": "paleopedia:textures/items/field_horsetail_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_field_horsetail",
   "pages": [

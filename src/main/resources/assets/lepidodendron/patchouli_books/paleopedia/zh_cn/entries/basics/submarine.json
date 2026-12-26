@@ -1,28 +1,51 @@
 {
-	"name": "潜水艇",
-	"icon": "lepidodendron:submarine_boat_item",
-	"category": "lepidodendron:basics",
-	"pages": [
-		{
-			"type": "text",
-			"title": "潜水艇",
-			"text": "潜水艇可用于水下探索。进入潜水艇时会提示移动潜水艇所需的按键。按键绑定可以在 GUI 中更改。$(br2)潜水艇需要电池才能工作。要放入电池，在外部时可以用电池直接对潜水艇右击，在内部时可以在右上方的控制面板中添加或移除电池。"
-		},
-		{
-			"type": "text",
-			"text": "左上方的控制面板会显示当前电池的剩余电量。默认情况下，电池不会耗尽。$(br2)如果你在模组配置中开启了机器对 RF 能源的需求，那么电池首先需要充电，并会随着使用慢慢耗尽。在这种情况下，当电池电量耗尽时，潜艇将停止工作！"
-		},
-		{
-			"type": "crafting",
-			"title": "潜水艇与电池",
-			"recipe": "lepidodendron:submarine_recipe",
-			"recipe2": "lepidodendron:submarine_battery"
-		},
-		{
-			"type": "image",
-			"images":["paleopedia:textures/submarine.png"],
-			"title": "潜水艇",
-			"text": ""
-		}
-	]
+  "name": "潜水艇",
+  "icon": "lepidodendron:submarine_boat_item",
+  "category": "lepidodendron:basics",
+  "pages": [
+    {
+      "type": "text",
+      "title": "潜水艇",
+      "text": "潜水艇可用于水下探索。进入潜水艇时会提示移动潜水艇所需的按键。按键绑定可以在 GUI 中更改。$(br2)潜水艇需要电池才能工作。要放入电池，在外部时可以用电池直接对潜水艇右击，在内部时可以在右上方的控制面板中添加或移除电池。"
+    },
+    {
+      "type": "text",
+      "text": "左上方的控制面板会显示当前电池的剩余电量。默认情况下，电池不会耗尽。$(br2)如果你在模组配置中开启了机器对 RF 能源的需求，那么电池首先需要充电，并会随着使用慢慢耗尽。在这种情况下，当电池电量耗尽时，潜艇将停止工作！"
+    },
+    {
+      "type": "text",
+      "text": "There is a standard battery and also an enhanced battery. The enhanced battery holds more RF and makes the submarine travel much faster."
+    },
+    {
+      "type": "text",
+      "text": "You can equip the submarine with inventory capability by clicking a shulker box onto the submarine. An inventory-equipped submarine has 54 inventory slots which can be accessed by clicking on the central control panel once you are inside it. The submarine will pick up any dropped items it encounters and place them in here."
+    },
+    {
+      "type": "text",
+      "text": "An inventory-equipped submarine also has two extra pieces of functionality:$(br2)1. Catching mobs in buckets: if there are filled water buckets in the inventory, you can attempt to suck up bucketable mobs into the submarine. These need to be within range."
+    },
+    {
+      "type": "text",
+      "text": "2. Harvesting blocks: You can use the claw on the submarine to interact with blocks. If these blocks are easily breakable (the kind you would normally use shears for), the claw will harvest them and add them to the inventory. Aim the claw at the block intended."
+    },
+    {
+      "type": "crafting",
+      "title": "潜水艇与电池",
+      "recipe": "lepidodendron:submarine_recipe"
+    },
+    {
+      "type": "crafting",
+      "title": "Submarine batteries",
+      "recipe": "lepidodendron:submarine_battery",
+      "recipe2": "lepidodendron:submarine_battery_enhanced"
+    },
+    {
+      "type": "image",
+      "images": [
+        "paleopedia:textures/submarine.png"
+      ],
+      "title": "潜水艇",
+      "text": ""
+    }
+  ]
 }

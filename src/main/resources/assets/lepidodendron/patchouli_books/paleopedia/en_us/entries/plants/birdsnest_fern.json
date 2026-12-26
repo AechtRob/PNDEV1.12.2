@@ -1,7 +1,7 @@
 {
   "name": "Fern, Birdsnest",
   "read_by_default": true,
-  "icon": "lepidodendron:birdsnest_fern",
+  "icon": "paleopedia:textures/items/birdsnest_fern_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_birdsnest_fern",
   "pages": [

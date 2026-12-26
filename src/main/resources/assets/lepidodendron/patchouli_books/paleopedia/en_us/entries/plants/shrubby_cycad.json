@@ -1,7 +1,7 @@
 {
   "name": "Cycad, Shrubby",
   "read_by_default": true,
-  "icon": "lepidodendron:shrubby_cycad",
+  "icon": "paleopedia:textures/items/shrubby_cycad_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_shrubby_cycad",
   "pages": [

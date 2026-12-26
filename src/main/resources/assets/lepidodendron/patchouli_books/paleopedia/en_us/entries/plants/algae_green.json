@@ -1,7 +1,7 @@
 {
   "name": "Algae, Green Mat",
   "read_by_default": true,
-  "icon": "lepidodendron:green_algae_mat",
+  "icon": "paleopedia:textures/items/algae_green_icon.png",
   "category": "lepidodendron:plants",
   "turnin": "lepidodendron:pf_adv_book_algae_green",
   "pages": [
