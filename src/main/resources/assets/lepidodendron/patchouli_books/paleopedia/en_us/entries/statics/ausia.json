@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. fenestrata",
+			"name": "Ausia",
 			"enable_visualize": false,
+			"previewScale": 1.815,
+			"previewCentre": [0.5,1.031,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Chaunograptus sp.",
+			"name": "柔弱笔石",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

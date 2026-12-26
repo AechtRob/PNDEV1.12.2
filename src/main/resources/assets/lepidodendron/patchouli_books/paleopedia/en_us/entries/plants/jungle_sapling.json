@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Jungle Tree",
+      "name": "Jungle Sapling",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

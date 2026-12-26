@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "E. plateauensis",
+		  "name": "Ernietta",
 		  "enable_visualize": false,
+		  "previewCentre": [0.555,0.641,0.507],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -35,8 +36,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "E. plateauensis",
+		  "name": "Ernietta",
 		  "enable_visualize": false,
+		  "previewCentre": [0.555,0.642,0.506],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -57,8 +59,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "E. plateauensis",
+		  "name": "Ernietta",
 		  "enable_visualize": false,
+		  "previewCentre": [0.553,0.642,0.507],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -79,8 +82,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "E. plateauensis",
+		  "name": "Ernietta",
 		  "enable_visualize": false,
+		  "previewCentre": [0.555,0.642,0.507],
 		  "multiblock": {
 		    "pattern": [
 		      [

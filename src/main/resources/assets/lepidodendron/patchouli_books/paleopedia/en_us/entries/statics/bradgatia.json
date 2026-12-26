@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "B. linfordensis",
+			"name": "Bradgatia",
 			"enable_visualize": false,
+			"previewScale": 1.167,
+			"previewCentre": [0.5,1.026,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

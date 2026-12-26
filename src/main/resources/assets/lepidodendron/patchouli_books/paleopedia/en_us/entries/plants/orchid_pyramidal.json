@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pyramidal Orchid",
       "enable_visualize": false,
+      "previewScale": 1.556,
+      "previewCentre": [0.5,2.113,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -41,6 +43,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pyramidal Orchid (seed pods)",
       "enable_visualize": false,
+      "previewScale": 1.531,
+      "previewCentre": [0.5,2.123,0.5],
       "multiblock": {
         "pattern": [
           [

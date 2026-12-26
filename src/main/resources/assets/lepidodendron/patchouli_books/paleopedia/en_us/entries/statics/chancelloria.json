@@ -13,8 +13,10 @@
 		},
         {
         "type": "lepidodendron:plant_variant",
-        "name": "C. eros",
+        "name": "Chancelloria",
         "enable_visualize": false,
+        "previewScale": 1.307,
+        "previewCentre": [0.5,1.087,0.5],
         "multiblock": {
         "pattern": [
         [ "1" ],

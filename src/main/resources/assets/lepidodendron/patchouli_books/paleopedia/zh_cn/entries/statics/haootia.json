@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "H. quadriformis",
+			"name": "恶魔螅",
 			"enable_visualize": false,
+			"previewScale": 2,
+			"previewCentre": [0.5,1.067,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

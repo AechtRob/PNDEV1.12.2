@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Dawn Redwood",
       "enable_visualize": false,
+      "previewCentre": [4.5,17.373,4.5],
       "multiblock": {
         "pattern": [
           [
@@ -436,8 +437,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Dawn Redwood Autumnal",
+      "name": "Dawn Redwood",
       "enable_visualize": false,
+      "previewCentre": [4.5,17.382,4.5],
       "multiblock": {
         "pattern": [
           [

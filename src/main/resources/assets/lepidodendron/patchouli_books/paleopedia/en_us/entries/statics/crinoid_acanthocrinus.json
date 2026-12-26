@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. rex",
+			"name": "Acanthocrinus",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

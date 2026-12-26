@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Hydrangea",
+      "name": "绣球花",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.339,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -39,8 +40,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Hydrangea",
+      "name": "绣球花",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.336,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -65,8 +67,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Hydrangea",
+      "name": "绣球花",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.335,0.5],
       "multiblock": {
         "pattern": [
           [

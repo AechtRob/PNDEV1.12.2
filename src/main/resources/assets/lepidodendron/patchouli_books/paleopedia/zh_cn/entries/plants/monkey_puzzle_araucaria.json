@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Monkey Puzzle Araucaria",
       "enable_visualize": false,
+      "previewCentre": [11.5,31.562,11.5],
       "multiblock": {
         "pattern": [
           [

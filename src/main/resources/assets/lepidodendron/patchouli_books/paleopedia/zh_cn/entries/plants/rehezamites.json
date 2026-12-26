@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Rehezamites",
+      "name": "热河羽叶",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.139,0.5],
       "multiblock": {
         "pattern": [
           [

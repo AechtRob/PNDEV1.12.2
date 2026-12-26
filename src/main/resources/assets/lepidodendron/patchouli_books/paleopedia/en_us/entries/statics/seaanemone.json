@@ -1,227 +1,242 @@
 {
-	"name": "Sea Anemone",
-	"read_by_default": true,
-	"icon": "lepidodendron:sea_anemone_1",
-	"category": "lepidodendron:statics",
-	"turnin": "lepidodendron:pf_adv_book_seaanemone",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_seaanemone",
-			"title": "Sea Anemone",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Hexacorallia$(br)>Actiniaria"
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_1"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_1": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_2"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_2": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_3"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_3": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_4"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_4": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_5"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_5": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_6"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_6": 1
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_7"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_7": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_8"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_8": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Actiniaria",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:sea_anemone_9"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:sea_anemone_9": 0
-		  }
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_seaanemone",
-			"type": "text",
-			"text": "Sea Anemones are cnidarians which have existed since the Cambrian period. They are generally stationary animals which feed by catching prey in their tentacles and brining the prey to its mouth. Sea Anemones can actually move, though they usually do so in order to escape their predators, which are also slow moving."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_seaanemone",
-			"type": "text",
-			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "lepidodendron:locations",
-			"subject": "statics/seaanemone"
-		}
-	]
+  "name": "Sea Anemone",
+  "read_by_default": true,
+  "icon": "lepidodendron:sea_anemone_1",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_seaanemone",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_seaanemone",
+      "title": "Sea Anemone",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Cambrian - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Hexacorallia$(br)>Actiniaria"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Orange-Pink Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.256,
+      "previewCentre": [0.5,1.033,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_1"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_1": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue-Brown Sea Anemone",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.249,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_2"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_2": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Yellow-Brown Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.14,
+      "previewCentre": [0.5,1.129,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_3"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_3": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Red-White Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.256,
+      "previewCentre": [0.5,1.003,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_4"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_4": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "White-Red Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.256,
+      "previewCentre": [0.5,1.003,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_5"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_5": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Green-Blue Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.101,
+      "previewCentre": [0.5,1.077,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_6"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_6": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lime-Green Sea Anemone",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_7"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_7": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Burgundy-Rose Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.225,
+      "previewCentre": [0.5,1.029,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_8"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_8": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Yellow-Purple Sea Anemone",
+      "enable_visualize": false,
+      "previewScale": 1.126,
+      "previewCentre": [0.5,1.125,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_anemone_9"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:sea_anemone_9": 0
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_seaanemone",
+      "type": "text",
+      "text": "Sea Anemones are cnidarians which have existed since the Cambrian period. They are generally stationary animals which feed by catching prey in their tentacles and brining the prey to its mouth. Sea Anemones can actually move, though they usually do so in order to escape their predators, which are also slow moving."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_seaanemone",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/seaanemone"
+    }
+  ]
 }

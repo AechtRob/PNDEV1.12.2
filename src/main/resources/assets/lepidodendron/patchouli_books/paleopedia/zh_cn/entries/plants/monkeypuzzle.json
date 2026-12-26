@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bushy Araucaria",
       "enable_visualize": false,
+      "previewCentre": [10,22.382,13],
       "multiblock": {
         "pattern": [
           ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],

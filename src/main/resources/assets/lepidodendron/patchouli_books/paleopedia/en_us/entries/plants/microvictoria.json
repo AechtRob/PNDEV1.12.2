@@ -17,18 +17,71 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          [" A ","AFA"," A "],
-          ["WWW","WWW","WWW"],
-          ["WBW","BBB","WBW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "]
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "  A  ",
+            " AFA ",
+            " AUA ",
+            "  A  ",
+            "     "
+          ],
+          [
+            "WWWWW",
+            "WWWWW",
+            "WWWWW",
+            "WWWWW",
+            "WWWWW",
+            "WWWWW"
+          ],
+          [
+            "WWWWW",
+            "WWBWW",
+            "WBBBW",
+            "WBBBW",
+            "WWBWW",
+            "WWWWW"
+          ],
+          [
+            "WWWWW",
+            "WWWWW",
+            "WW0WW",
+            "WWRWW",
+            "WWWWW",
+            "WWWWW"
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ]
         ],
         "mapping": {
           "0": "lepidodendron:microvictoria[level=0]",
           "A": "lepidodendron:microvictoria_leaves",
           "B": "lepidodendron:microvictoria_stem[level=0]",
           "W": "minecraft:water[level=0]",
-          "F": "lepidodendron:microvictoria_flower_worldgen"
+          "F": "lepidodendron:microvictoria_flower_worldgen",
+          "U": "lepidodendron:microvictoria_bud",
+          "R": "lepidodendron:microvictoria[level=0]"
         }
       },
       "modelSlots": {

@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
+		  "name": "Brown Conulariid",
 		  "enable_visualize": false,
+		  "previewCentre": [0.5,0.769,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -35,8 +36,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
+		  "name": "Magenta Conulariid",
 		  "enable_visualize": false,
+		  "previewScale": 2.1,
+		  "previewCentre": [0.5,1.014,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

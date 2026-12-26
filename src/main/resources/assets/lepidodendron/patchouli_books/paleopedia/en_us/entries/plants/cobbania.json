@@ -28,11 +28,7 @@
           "W": "minecraft:water[level=0]"
         }
       },
-      "previewCentre": [
-        0.5,
-        1.32,
-        0.5
-      ]
+      "previewCentre": [0.5,1.436,0.5]
     },
     {
       "advancement": "lepidodendron:pf_adv_book_cobbania",

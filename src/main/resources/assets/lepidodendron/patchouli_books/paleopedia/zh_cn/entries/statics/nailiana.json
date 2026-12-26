@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "N. elegans",
+		  "name": "Nailiana",
 		  "enable_visualize": false,
+		  "previewScale": 1.581,
+		  "previewCentre": [0.5,0.85,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Climbing Sphenophyllales",
+      "name": "攀楔叶",
       "enable_visualize": false,
+      "previewScale": 1.21,
+      "previewCentre": [0.504,1.087,0.908],
       "multiblock": {
         "pattern": [
           [

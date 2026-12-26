@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sapindopsis",
+      "name": "拟无患子",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

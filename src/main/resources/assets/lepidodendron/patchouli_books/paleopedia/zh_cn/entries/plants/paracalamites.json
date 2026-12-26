@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Paracalamites",
+      "name": "副芦木",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. attenboroughii",
+			"name": "Auroralumina",
 			"enable_visualize": false,
+			"previewScale": 1.089,
+			"previewCentre": [0.496,1.071,0.247],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

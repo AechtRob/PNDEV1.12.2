@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Baiera",
+      "name": "裂银杏",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -45,7 +45,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Baiera",
+      "name": "裂银杏",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

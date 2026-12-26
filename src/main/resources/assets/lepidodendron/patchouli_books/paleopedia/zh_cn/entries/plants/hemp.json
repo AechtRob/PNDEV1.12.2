@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Hemp",
+      "name": "火麻",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.243,0.5],
       "multiblock": {
         "pattern": [
           [

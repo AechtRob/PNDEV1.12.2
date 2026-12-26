@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Wood Horsetail",
       "enable_visualize": false,
+      "previewCentre": [0.253,1.186,0.259],
       "multiblock": {
         "pattern": [
           [

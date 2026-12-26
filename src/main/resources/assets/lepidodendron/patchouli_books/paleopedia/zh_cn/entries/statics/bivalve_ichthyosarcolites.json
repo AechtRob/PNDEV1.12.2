@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "I. triangularis",
+		  "name": "Ichthyosarcolites Rudist",
 		  "enable_visualize": false,
+		  "previewCentre": [0.483,0.639,0.586],
 		  "multiblock": {
 		    "pattern": [
 		      [

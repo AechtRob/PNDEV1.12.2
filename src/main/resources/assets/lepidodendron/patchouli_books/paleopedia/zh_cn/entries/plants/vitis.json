@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Vitis",
+      "name": "葡萄",
       "enable_visualize": false,
+      "previewScale": 1.225,
+      "previewCentre": [0.503,1.087,0.907],
       "multiblock": {
         "pattern": [
           [

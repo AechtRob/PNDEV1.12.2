@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "T. walcotti",
+			"name": "奇翼虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

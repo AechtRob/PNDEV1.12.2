@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lophosoria",
+      "name": "毛囊蕨",
       "enable_visualize": false,
+      "previewCentre": [1.582,3.258,1.619],
       "multiblock": {
         "pattern": [
           ["   "," Z ","   "],

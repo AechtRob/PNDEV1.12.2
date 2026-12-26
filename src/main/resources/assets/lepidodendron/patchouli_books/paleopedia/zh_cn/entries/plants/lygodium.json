@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lygodium",
+      "name": "海金沙",
       "enable_visualize": false,
+      "previewCentre": [0.502,1.069,0.949],
       "multiblock": {
         "pattern": [
           [

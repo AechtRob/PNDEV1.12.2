@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Lantianella sp.",
+		  "name": "Lantianella",
 		  "enable_visualize": false,
+		  "previewScale": 1.508,
+		  "previewCentre": [0.5,1.074,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

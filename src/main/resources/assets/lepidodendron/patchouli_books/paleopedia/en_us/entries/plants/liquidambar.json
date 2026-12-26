@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Liquidambar",
       "enable_visualize": false,
+      "previewCentre": [6.5,15.624,6.5],
       "multiblock": {
         "pattern": [
           [
@@ -447,8 +448,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Liquidambar Autumnal",
+      "name": "Liquidambar",
       "enable_visualize": false,
+      "previewCentre": [6.5,15.575,6.5],
       "multiblock": {
         "pattern": [
           [

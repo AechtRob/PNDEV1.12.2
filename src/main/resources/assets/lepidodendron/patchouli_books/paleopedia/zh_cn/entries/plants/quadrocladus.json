@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Quadrocladus",
+      "name": "四爪木",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.414,0.5],
       "multiblock": {
         "pattern": [
           [

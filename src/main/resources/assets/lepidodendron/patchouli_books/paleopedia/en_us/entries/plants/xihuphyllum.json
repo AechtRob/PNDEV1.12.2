@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Xihuphyllum",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.799,0.5],
       "multiblock": {
         "pattern": [
           [

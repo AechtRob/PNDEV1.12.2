@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "M. varians",
+		  "name": "Monopleura Rudist",
 		  "enable_visualize": false,
+		  "previewScale": 1.225,
+		  "previewCentre": [0.458,0.918,0.518],
 		  "multiblock": {
 		    "pattern": [
 		      [

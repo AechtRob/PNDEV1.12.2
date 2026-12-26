@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Scrambling Sphenophyllales",
+      "name": "竞楔叶",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.881,0.5],
       "multiblock": {
         "pattern": [
           [

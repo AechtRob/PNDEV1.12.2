@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "C. ornatus",
+			"name": "胡桃海林檎",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

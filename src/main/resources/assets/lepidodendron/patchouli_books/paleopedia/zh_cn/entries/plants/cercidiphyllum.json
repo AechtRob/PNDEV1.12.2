@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Cercidiphyllum",
       "enable_visualize": false,
+      "previewCentre": [8,17.479,8.5],
       "multiblock": {
         "pattern": [
           ["                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 "],
@@ -590,8 +591,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Cercidiphyllum Autumnal",
+      "name": "Cercidiphyllum",
       "enable_visualize": false,
+      "previewCentre": [9.5,17.501,8],
       "multiblock": {
         "pattern": [
           ["                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                "],

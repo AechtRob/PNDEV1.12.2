@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "K. glabra",
+			"name": "Kuibisia",
 			"enable_visualize": false,
+			"previewScale": 1.849,
+			"previewCentre": [0.468,0.896,0.469],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

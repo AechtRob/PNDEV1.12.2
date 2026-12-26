@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Thrombolite",
+      "name": "凝块石",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.999,0.5],
       "multiblock": {
         "pattern": [
           [

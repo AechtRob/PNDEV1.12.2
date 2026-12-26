@@ -13,16 +13,23 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "P. simplex ",
+			"name": "双羽蕨虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [
-					[ "1" ],
-					[ "0" ]
+					[
+						"1"
+					],
+					[
+						"0"
+					],
+					[
+						" "
+					]
 				],
 				"mapping": {
-					"1": "lepidodendron:pteridinium",
-					"0": "minecraft:air"
+					"0": "minecraft:air",
+					"1": "lepidodendron:pteridinium"
 				}
 			}
 		},

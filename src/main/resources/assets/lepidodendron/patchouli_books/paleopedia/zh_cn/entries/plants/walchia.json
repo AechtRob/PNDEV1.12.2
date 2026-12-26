@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Walchia",
       "enable_visualize": false,
+      "previewCentre": [3.5,15.547,3.5],
       "multiblock": {
         "pattern": [
           [

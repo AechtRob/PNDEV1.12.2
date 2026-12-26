@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Baragwanathia",
+      "name": "巴氏石松",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.006,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Omprelostrobus",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.329,0.5],
       "multiblock": {
         "pattern": [
           ["T"],

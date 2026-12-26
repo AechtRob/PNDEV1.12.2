@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Acacia",
+      "name": "Acacia Sapling",
       "enable_visualize": false,
+      "previewCentre": [4.211,6.34,3.498],
       "multiblock": {
         "pattern": [
           ["       ", "       ", "       ", "       ", "       ", "       ", "       ", "       ", "       "],

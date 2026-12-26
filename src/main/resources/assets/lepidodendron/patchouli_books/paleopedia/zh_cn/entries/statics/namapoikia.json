@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "N. rietoogensis",
+		  "name": "纳马子虫",
 		  "enable_visualize": false,
+		  "previewCentre": [0.568,0.79,0.519],
 		  "multiblock": {
 		    "pattern": [
 		      [

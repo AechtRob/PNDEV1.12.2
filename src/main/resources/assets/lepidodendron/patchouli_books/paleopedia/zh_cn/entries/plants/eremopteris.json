@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Eremopteris",
+      "name": "单羊齿",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.261,0.5],
       "multiblock": {
         "pattern": [
           [

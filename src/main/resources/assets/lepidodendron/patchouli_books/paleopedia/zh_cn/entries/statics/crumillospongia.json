@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Crumillospongia sp.",
+			"name": "钱包海绵",
 			"enable_visualize": false,
+			"previewScale": 1.69,
+			"previewCentre": [0.5,0.977,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

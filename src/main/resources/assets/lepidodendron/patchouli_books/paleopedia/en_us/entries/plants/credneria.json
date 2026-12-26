@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Credneria",
       "enable_visualize": false,
+      "previewCentre": [7.772,17.783,9.637],
       "multiblock": {
         "pattern": [
           ["                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   "],

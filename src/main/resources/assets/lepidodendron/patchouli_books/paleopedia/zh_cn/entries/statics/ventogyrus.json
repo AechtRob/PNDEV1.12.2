@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "V. chistyakovi",
+		  "name": "环孔虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.556,
+		  "previewCentre": [0.5,0.993,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -13,18 +13,29 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "H. collinsi",
+			"name": "爬腹虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [
-					[" "],
-					[" "],
-					[ "1" ],
-					[ "0" ]
+					[
+						" "
+					],
+					[
+						" "
+					],
+					[
+						" "
+					],
+					[
+						"1"
+					],
+					[
+						"0"
+					]
 				],
 				"mapping": {
-					"1": "lepidodendron:herpetogaster",
-					"0": "minecraft:air"
+					"0": "minecraft:air",
+					"1": "lepidodendron:herpetogaster"
 				}
 			}
 		},

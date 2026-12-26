@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Rhacophyton",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.412,0.5],
       "multiblock": {
         "pattern": [
           [

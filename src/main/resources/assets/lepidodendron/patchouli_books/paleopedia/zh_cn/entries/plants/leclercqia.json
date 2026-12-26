@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Leclercqia",
+      "name": "勒克莱尔氏蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.817,0.5],
       "multiblock": {
         "pattern": [
           [

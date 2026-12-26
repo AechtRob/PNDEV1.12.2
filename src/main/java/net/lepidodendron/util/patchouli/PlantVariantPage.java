@@ -7,6 +7,7 @@ import net.lepidodendron.entity.model.tile.ModelFlowerAristolochia;
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import net.minecraft.init.Blocks;
+import net.lepidodendron.block.BlockWattiezaLog;
 import net.minecraft.block.material.Material;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import org.lwjgl.BufferUtils;
@@ -106,6 +107,15 @@ public class PlantVariantPage extends PageMultiblock {
             return;
         }
 
+        // Preserve the flared Wattieza base even when the book shows no soil beneath it.
+        if (state.getBlock() == BlockWattiezaLog.block) {
+            IBlockAccess preview = structure;
+            IBlockState trunk = preview.getBlockState(pos);
+            if (trunk.getBlock() == state.getBlock() && trunk.getValue(BlockWattiezaLog.BlockCustom.GROUND)) {
+                state = trunk;
+                slot = 0;
+            }
+        }
         if (slot != null) {
             // Patchouli calls getActualState first. Some plants recalculate their form from world coordinates.
             IBlockAccess preview = structure;

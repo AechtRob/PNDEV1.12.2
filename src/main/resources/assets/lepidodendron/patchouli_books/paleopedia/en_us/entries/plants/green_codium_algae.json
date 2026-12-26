@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Green Branched Algae",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.088,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprina sp.",
+		  "name": "Caprina Rudist",
 		  "enable_visualize": false,
+		  "previewCentre": [0.5,0.703,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

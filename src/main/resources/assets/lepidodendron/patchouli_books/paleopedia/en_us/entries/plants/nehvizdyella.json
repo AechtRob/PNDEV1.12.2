@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Nehvizdyella",
       "enable_visualize": false,
+      "previewCentre": [4.5,5.631,4.5],
       "multiblock": {
         "pattern": [
           ["         ", "         ", "         ", "         ", "         ", "         ", "         ", "         ", "         "],

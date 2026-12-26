@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Fiery Banksia",
       "enable_visualize": false,
+      "previewCentre": [2.685,5.757,2.507],
       "multiblock": {
         "pattern": [
           ["     ", "     ", "     ", "     ", "     ", "     "],

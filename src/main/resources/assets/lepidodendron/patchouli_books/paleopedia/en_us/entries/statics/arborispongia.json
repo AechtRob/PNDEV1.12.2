@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. delicatula",
+			"name": "Arborispongia Sponge",
 			"enable_visualize": false,
+			"previewCentre": [0.5,0.843,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

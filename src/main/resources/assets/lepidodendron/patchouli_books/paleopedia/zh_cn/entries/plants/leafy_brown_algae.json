@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Brown Leafy Algae",
+      "name": "褐叶藻",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.102,0.5],
       "multiblock": {
         "pattern": [
           [

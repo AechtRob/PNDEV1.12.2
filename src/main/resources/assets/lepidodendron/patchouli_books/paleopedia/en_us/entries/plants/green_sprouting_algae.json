@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Green Sprouting Algae",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.087,0.5],
       "multiblock": {
         "pattern": [
           [

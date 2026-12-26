@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Moss",
+      "name": "苔藓",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,6 +22,9 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {

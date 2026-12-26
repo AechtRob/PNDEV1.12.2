@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "M. granosus",
+			"name": "Bladed Monstrocrinus",
 			"enable_visualize": false,
+			"previewCentre": [-0.054,2,0.504],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

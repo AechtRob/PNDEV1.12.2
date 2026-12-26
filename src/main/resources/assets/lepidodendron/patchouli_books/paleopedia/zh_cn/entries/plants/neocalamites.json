@@ -13,11 +13,13 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Neocalamites",
+      "name": "新芦木",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
           ["   "," C ","   "],
+          ["   "," B ","   "],
+          ["   "," B ","   "],
           ["   "," B ","   "],
           ["   "," A ","   "],
           ["WWW","WWW","WWW"],

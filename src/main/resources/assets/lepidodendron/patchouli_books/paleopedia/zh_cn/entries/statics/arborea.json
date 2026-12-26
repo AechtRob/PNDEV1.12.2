@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. arborea",
+			"name": "树形虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

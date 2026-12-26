@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Todites",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.399,0.5],
       "multiblock": {
         "pattern": [
           [

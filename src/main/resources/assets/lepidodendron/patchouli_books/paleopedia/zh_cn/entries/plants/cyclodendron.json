@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Cyclodendron",
+      "name": "环木",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.277,0.5],
       "multiblock": {
         "pattern": [
           [

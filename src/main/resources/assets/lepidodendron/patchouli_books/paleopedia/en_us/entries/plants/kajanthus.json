@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Kajanthus",
       "enable_visualize": false,
+      "previewCentre": [0.504,1.09,0.949],
       "multiblock": {
         "pattern": [
           [

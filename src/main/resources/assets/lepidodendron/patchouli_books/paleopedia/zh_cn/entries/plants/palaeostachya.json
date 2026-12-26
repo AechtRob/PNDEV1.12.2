@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Palaeostachya",
+      "name": "古芦穗",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

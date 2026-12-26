@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Dicroidium hughesii",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.335,0.5],
       "multiblock": {
         "pattern": [
           [

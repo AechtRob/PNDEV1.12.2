@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.485,
+      "previewCentre": [0.5,2.099,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -41,6 +43,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.463,
+      "previewCentre": [0.5,2.121,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -67,6 +71,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.485,
+      "previewCentre": [0.5,2.106,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -93,6 +99,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.342,
+      "previewCentre": [0.5,2.131,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -119,6 +127,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.342,
+      "previewCentre": [0.5,2.129,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -145,6 +155,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anemone",
       "enable_visualize": false,
+      "previewScale": 1.441,
+      "previewCentre": [0.5,2.126,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,22 +13,26 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Nuphar waterlily",
+      "name": "萍蓬草",
       "enable_visualize": false,
+      "previewCentre": [3,3.953,2.5],
       "multiblock": {
         "pattern": [
-          [" A ","AFA"," A "],
-          ["WWW","WWW","WWW"],
-          ["WBW","BBB","WBW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "]
+          ["     ","  A  "," AFA "," AUA ","  A  ","     "],
+          ["WWWWW","WWWWW","WWWWW","WWWWW","WWWWW","WWWWW"],
+          ["WWWWW","WWBWW","WBBBW","WBBBW","WWBWW","WWWWW"],
+          ["WWWWW","WWWWW","WW0WW","WWRWW","WWWWW","WWWWW"],
+          ["     ","     ","     ","     ","     ","     "],
+          ["     ","     ","     ","     ","     ","     "]
         ],
         "mapping": {
           "0": "lepidodendron:nuphar[level=0]",
           "A": "lepidodendron:nuphar_leaves",
           "B": "lepidodendron:nuphar_stem[level=0]",
           "W": "minecraft:water[level=0]",
-          "F": "lepidodendron:nuphar_flower_worldgen[var=true]"
+          "F": "lepidodendron:nuphar_flower_worldgen[var=true]",
+          "U": "lepidodendron:nuphar_bud[var=false]",
+          "R": "lepidodendron:nuphar[level=0]"
         }
       },
       "modelSlots": {

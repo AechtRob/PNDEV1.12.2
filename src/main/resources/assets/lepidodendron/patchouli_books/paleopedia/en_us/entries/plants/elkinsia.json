@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Elkinsia",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.153,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Black Treefern",
       "enable_visualize": false,
+      "previewCentre": [2.5,6.893,2.5],
       "multiblock": {
         "pattern": [
           ["     ", "     ", "     ", "     ", "     "],

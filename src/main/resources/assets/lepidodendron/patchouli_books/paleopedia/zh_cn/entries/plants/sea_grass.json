@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Seagrass",
+      "name": "海草",
       "enable_visualize": false,
+      "previewScale": 1.531,
+      "previewCentre": [0.5,1.008,0.5],
       "multiblock": {
         "pattern": [
           [

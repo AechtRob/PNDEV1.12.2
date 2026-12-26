@@ -13,19 +13,20 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Prototaxites",
+      "name": "原杉藻",
       "enable_visualize": false,
+      "previewCentre": [2.5,4.721,2.5],
       "multiblock": {
         "pattern": [
           ["     "," A   ","     ","     ","     "],
-          [" N   ","WAE  "," S   ","     ","     "],
-          [" N   ","WA   "," S   ","     ","     "],
+          [" W   ","NAS  "," E   ","     ","     "],
+          [" W   ","NAS  ","     ","     ","     "],
           ["     "," A   ","     ","     ","     "],
           ["     "," A   ","     ","   B ","     "],
           ["     "," A   ","     ","   B ","     "],
           ["     "," A   ","     ","   B ","     "],
           ["     "," A   ","     ","   B ","     "],
-          [" MMM ","MMMMM","MM0MM","MMMMM"," MMM "],
+          [" MMM ","MAMMM","MM0MM","MMMBM"," MMM "],
           ["     ","     ","     ","     ","     "]
         ],
         "mapping": {

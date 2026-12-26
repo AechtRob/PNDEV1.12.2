@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Hymenaea protera",
       "enable_visualize": false,
+      "previewCentre": [13.363,18.759,13.972],
       "multiblock": {
         "pattern": [
           ["                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         ", "                         "],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Wetland Cordaites",
       "enable_visualize": false,
+      "previewCentre": [4.5,16.368,4.5],
       "multiblock": {
         "pattern": [
           [

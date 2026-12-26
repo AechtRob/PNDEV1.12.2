@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. plummeri",
+			"name": "Aulacera",
 			"enable_visualize": false,
+			"previewCentre": [0.5,2.785,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

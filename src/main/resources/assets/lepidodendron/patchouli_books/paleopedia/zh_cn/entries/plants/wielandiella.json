@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Wielandiella",
+      "name": "魏兰苏铁",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.731,0.5],
       "multiblock": {
         "pattern": [
           [

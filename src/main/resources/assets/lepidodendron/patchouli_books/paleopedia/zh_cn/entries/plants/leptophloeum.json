@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Leptophloeum",
       "enable_visualize": false,
+      "previewCentre": [4.055,11.875,2.437],
       "multiblock": {
         "pattern": [
           [
@@ -279,8 +280,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Leptophloeum",
+      "name": "Leptophloeum",
       "enable_visualize": false,
+      "previewCentre": [1.5,4.578,1.5],
       "multiblock": {
         "pattern": [
           [

@@ -22,11 +22,14 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:dollyphyton",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:dollyphyton"
         }
       }
     },

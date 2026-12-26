@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Seedy Grass",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.335,0.5],
       "multiblock": {
         "pattern": [
           [

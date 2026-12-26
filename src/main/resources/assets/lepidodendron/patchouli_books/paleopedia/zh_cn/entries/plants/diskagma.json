@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Diskagma",
+      "name": "盘片菌",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.604,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Orthograptus sp.",
+			"name": "直笔石",
 			"enable_visualize": false,
+			"previewScale": 1.241,
+			"previewCentre": [0.441,0.914,0.487],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

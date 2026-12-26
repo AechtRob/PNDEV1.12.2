@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Biarmobaiera",
       "enable_visualize": false,
+      "previewCentre": [11.5,20.795,12],
       "multiblock": {
         "pattern": [
           ["                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        ", "                        "],

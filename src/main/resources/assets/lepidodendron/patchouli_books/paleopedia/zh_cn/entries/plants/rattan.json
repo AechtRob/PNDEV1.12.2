@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Rattan Palm",
       "enable_visualize": false,
+      "previewCentre": [2,9.238,1.5],
       "multiblock": {
         "pattern": [
           [

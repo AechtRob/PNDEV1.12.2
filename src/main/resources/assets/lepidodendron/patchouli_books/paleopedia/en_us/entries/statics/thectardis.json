@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "T. avalonensis",
+		  "name": "Thectardis",
 		  "enable_visualize": false,
+		  "previewCentre": [0.5,0.67,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

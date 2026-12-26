@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Pertica",
+      "name": "佩特里克蕨",
       "enable_visualize": false,
+      "previewScale": 1.581,
+      "previewCentre": [0.5,1.141,0.5],
       "multiblock": {
         "pattern": [
           [

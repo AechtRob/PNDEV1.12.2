@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Columnar Araucaria",
       "enable_visualize": false,
+      "previewCentre": [4.5,28.614,4.5],
       "multiblock": {
         "pattern": [
           [

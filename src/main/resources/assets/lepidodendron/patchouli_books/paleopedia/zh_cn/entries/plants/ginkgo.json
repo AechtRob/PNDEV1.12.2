@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ginkgo",
       "enable_visualize": false,
+      "previewCentre": [13.5,27.477,13],
       "multiblock": {
         "pattern": [
           [

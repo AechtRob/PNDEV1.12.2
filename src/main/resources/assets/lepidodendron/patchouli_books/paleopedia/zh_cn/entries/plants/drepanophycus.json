@@ -17,16 +17,29 @@
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["1"],
-          ["0"],
-          [" "],
-          [" "]
+          [
+            "   ",
+            " 1 ",
+            "   "
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ]
         ],
         "mapping": {
           "0": "minecraft:water[level=0]",
-          "1": "lepidodendron:drepanophycus_water"
+          "1": "lepidodendron:drepanophycus_water",
+          "W": "minecraft:water[level=0]"
         }
-      }
+      },
+      "previewLift": 0.6
     },
     {
       "advancement": "lepidodendron:pf_adv_book_drepanophycus",

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Green Chara Algae",
+      "name": "绿轮藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

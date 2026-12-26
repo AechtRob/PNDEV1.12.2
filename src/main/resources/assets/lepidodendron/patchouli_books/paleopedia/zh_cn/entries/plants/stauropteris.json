@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Stauropteris",
+      "name": "十字蕨",
       "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [0.5,1.114,0.5],
       "multiblock": {
         "pattern": [
           [

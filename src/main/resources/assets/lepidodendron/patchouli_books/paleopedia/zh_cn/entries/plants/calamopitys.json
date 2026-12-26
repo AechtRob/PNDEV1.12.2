@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Calamopitys",
+      "name": "芦茎羊齿",
       "enable_visualize": false,
+      "previewScale": 1.114,
+      "previewCentre": [0.5,2.532,0.5],
       "multiblock": {
         "pattern": [
           [

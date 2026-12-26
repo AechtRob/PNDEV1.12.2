@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Psaronius",
       "enable_visualize": false,
+      "previewCentre": [12.5,13.22,12.5],
       "multiblock": {
         "pattern": [
           ["                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         ","                         "],

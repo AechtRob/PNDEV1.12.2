@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Water Clover",
+      "name": "四叶蘋",
       "enable_visualize": false,
+      "previewCentre": [0.5,1,0.5],
       "multiblock": {
         "pattern": [
           [

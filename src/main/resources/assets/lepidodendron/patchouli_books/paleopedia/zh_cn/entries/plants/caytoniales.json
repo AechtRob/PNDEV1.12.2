@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Red-Seeded Caytoniales",
+      "name": "红籽开通",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.626,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sphenopteris Seed-Plant",
+      "name": "楔羊齿种蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -43,8 +43,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sphenopteris Seed-Plant",
+      "name": "楔羊齿种蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.705,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Dark Oak",
+      "name": "深色橡树树苗",
       "enable_visualize": false,
+      "previewCentre": [4,6.415,4],
       "multiblock": {
         "pattern": [
           ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],

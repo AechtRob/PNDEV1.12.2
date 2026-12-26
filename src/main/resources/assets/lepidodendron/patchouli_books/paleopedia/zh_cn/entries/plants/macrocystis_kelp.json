@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Macrocystis Kelp",
+      "name": "巨藻海带",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lesleya",
+      "name": "莱斯利苏铁",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.587,0.5],
       "multiblock": {
         "pattern": [
           [

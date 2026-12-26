@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Ortiseia",
+      "name": "欧尔第斯杉",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.755,0.5],
       "multiblock": {
         "pattern": [
           [

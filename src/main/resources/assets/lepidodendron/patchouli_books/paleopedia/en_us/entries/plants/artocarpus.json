@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Artocarpus",
       "enable_visualize": false,
+      "previewCentre": [5.5,9.832,5.5],
       "multiblock": {
         "pattern": [
           ["           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           ", "           "],

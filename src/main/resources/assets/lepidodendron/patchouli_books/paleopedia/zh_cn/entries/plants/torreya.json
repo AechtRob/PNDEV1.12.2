@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Torreya",
       "enable_visualize": false,
+      "previewCentre": [5.5,8.285,5.5],
       "multiblock": {
         "pattern": [
           [

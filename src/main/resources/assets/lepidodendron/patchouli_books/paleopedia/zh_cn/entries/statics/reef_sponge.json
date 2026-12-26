@@ -1,5 +1,5 @@
 {
-	"name": "Reef, Sponge",
+	"name": "海绵礁",
 	"read_by_default": true,
 	"icon": "lepidodendron:sponge_reef",
 	"category": "lepidodendron:statics",
@@ -7,14 +7,15 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_reef_sponge",
-			"title": "Sponge Reef",
+			"title": "海绵礁",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Devonian, Permian - Present$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Sponge",
+		  "name": "海绵礁",
 		  "enable_visualize": false,
+		  "previewCentre": [2.355,1.981,1.608],
 		  "multiblock": {
 		    "pattern": [
 		      [

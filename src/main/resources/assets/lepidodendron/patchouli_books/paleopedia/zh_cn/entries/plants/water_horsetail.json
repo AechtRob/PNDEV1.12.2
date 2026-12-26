@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Water Horsetail",
+      "name": "溪木贼",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.635,0.5],
       "multiblock": {
         "pattern": [
           [

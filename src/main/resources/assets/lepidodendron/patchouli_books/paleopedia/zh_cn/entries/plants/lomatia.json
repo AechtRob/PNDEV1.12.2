@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lomatia",
+      "name": "扭瓣花",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -45,7 +45,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lomatia",
+      "name": "扭瓣花",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

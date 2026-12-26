@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Rufloria",
       "enable_visualize": false,
+      "previewCentre": [0.5,5.129,0.5],
       "multiblock": {
         "pattern": [
           [

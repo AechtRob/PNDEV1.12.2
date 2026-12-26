@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Asteroxylon",
+      "name": "星木",
       "enable_visualize": false,
+      "previewScale": 1.75,
+      "previewCentre": [0.5,2.186,0.5],
       "multiblock": {
         "pattern": [
           [

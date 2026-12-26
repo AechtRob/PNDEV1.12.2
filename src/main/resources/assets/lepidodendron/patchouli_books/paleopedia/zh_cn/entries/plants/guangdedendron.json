@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Guangdedendron",
+      "name": "广德木",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.228,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Giant Horsetail",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.715,0.5],
       "multiblock": {
         "pattern": [
           [

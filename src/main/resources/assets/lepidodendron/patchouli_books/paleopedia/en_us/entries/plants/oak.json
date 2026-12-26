@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Oak",
+      "name": "Oak Sapling",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -77,8 +77,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Mighty Oak",
+      "name": "Mighty Oak Sapling",
       "enable_visualize": false,
+      "previewCentre": [13.5,23.284,13],
       "multiblock": {
         "pattern": [
           ["                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          ", "                          "],

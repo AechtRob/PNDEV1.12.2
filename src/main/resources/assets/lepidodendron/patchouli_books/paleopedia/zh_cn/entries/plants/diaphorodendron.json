@@ -446,8 +446,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Diaphorodendron",
+      "name": "Diaphorodendron",
       "enable_visualize": false,
+      "previewCentre": [2.5,5.92,2.5],
       "multiblock": {
         "pattern": [
           [

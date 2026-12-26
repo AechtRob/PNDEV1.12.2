@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Coleicarpus sp.",
+			"name": "Coleicarpus",
 			"enable_visualize": false,
+			"previewScale": 1.4,
+			"previewCentre": [0.5,1.095,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

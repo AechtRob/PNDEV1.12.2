@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Beech",
       "enable_visualize": false,
+      "previewCentre": [10,21.658,9.5],
       "multiblock": {
         "pattern": [
           ["                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   "],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Dipteris",
       "enable_visualize": false,
+      "previewCentre": [0.471,1.141,0.551],
       "multiblock": {
         "pattern": [
           [

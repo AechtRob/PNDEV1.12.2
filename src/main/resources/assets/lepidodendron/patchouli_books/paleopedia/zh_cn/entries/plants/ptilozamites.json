@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Ptilozamites",
+      "name": "叉羽叶",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.044,0.5],
       "multiblock": {
         "pattern": [
           [

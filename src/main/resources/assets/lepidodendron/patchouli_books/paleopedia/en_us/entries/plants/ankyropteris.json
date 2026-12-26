@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ankyropteris",
       "enable_visualize": false,
+      "previewCentre": [1.5,2.963,1.5],
       "multiblock": {
         "pattern": [
           [

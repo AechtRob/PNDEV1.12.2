@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "P. pilula",
+			"name": "豆海百合",
 			"enable_visualize": false,
+			"previewScale": 1.101,
+			"previewCentre": [0.5,1.37,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

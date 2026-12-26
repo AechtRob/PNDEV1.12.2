@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Calathospermum",
+      "name": "篮籽蕨",
       "enable_visualize": false,
+      "previewScale": 1.21,
+      "previewCentre": [0.5,2.492,0.5],
       "multiblock": {
         "pattern": [
           [

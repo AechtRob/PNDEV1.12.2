@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Cinnamon",
       "enable_visualize": false,
+      "previewCentre": [6.493,10.837,6.523],
       "multiblock": {
         "pattern": [
           ["             ", "             ", "             ", "             ", "             ", "             ", "             ", "             ", "             ", "             ", "             ", "             "],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Taxodium",
       "enable_visualize": false,
+      "previewCentre": [12.951,15,10.518],
       "multiblock": {
         "pattern": [
           [

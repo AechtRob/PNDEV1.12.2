@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Nathorstiana",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.305,0.5],
       "multiblock": {
         "pattern": [
           [

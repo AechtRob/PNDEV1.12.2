@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Edwardsiphyton",
+      "name": "爱德华藓",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,11 +22,14 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:edwardsiphyton",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:edwardsiphyton"
         }
       }
     },

@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "E. asherae",
+			"name": "Essexella",
 			"enable_visualize": false,
+			"previewScale": 1.342,
+			"previewCentre": [0.5,1.071,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

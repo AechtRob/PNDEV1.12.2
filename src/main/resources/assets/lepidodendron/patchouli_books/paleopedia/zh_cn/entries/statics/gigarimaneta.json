@@ -13,16 +13,23 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "G. samsoni",
+			"name": "Gigarimaneta",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [
-					[ "1" ],
-					[ "0" ]
+					[
+						"1"
+					],
+					[
+						"0"
+					],
+					[
+						" "
+					]
 				],
 				"mapping": {
-					"1": "lepidodendron:gigarimaneta",
-					"0": "minecraft:air"
+					"0": "minecraft:air",
+					"1": "lepidodendron:gigarimaneta"
 				}
 			}
 		},

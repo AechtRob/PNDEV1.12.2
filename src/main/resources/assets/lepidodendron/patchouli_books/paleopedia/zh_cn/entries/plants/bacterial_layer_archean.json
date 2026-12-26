@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Archean Microbial Mat",
+      "name": "太古宙微生物毯",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.071,0.5],
       "multiblock": {
         "pattern": [
           [

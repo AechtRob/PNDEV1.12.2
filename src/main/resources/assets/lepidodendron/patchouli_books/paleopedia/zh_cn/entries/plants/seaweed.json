@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Seaweed",
+      "name": "海藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

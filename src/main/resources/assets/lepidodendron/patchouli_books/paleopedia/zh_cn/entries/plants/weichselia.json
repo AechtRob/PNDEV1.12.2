@@ -13,18 +13,56 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Weichselia",
+      "name": "魏奇舍尔蕨",
       "enable_visualize": false,
+      "previewCentre": [1.5,4.158,1.5],
       "multiblock": {
         "pattern": [
-          ["   ","   ","   "],
-          ["   "," B ","   "],
-          ["   "," A ","   "],
-          ["WWW","WWW","WWW"],
-          ["WWW","WWW","WWW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "],
-          ["   ","   ","   "]
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",
@@ -39,18 +77,55 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Weichselia",
+      "name": "魏奇舍尔蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["   ","   ","   "],
-          ["   "," B ","   "],
-          ["   "," A ","   "],
-          ["WWW","WWW","WWW"],
-          ["WWW","WWW","WWW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "],
-          ["   ","   ","   "]
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",
@@ -65,18 +140,55 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Weichselia",
+      "name": "魏奇舍尔蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
-          ["   ","   ","   "],
-          ["   "," B ","   "],
-          ["   "," A ","   "],
-          ["WWW","WWW","WWW"],
-          ["WWW","WWW","WWW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "],
-          ["   ","   ","   "]
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WWW",
+            "WWW"
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ]
         ],
         "mapping": {
           "0": "lepidodendron:pachypteris[deep=true,level=0]",

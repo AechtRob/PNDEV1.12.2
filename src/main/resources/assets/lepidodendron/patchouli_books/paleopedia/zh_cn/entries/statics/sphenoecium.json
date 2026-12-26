@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Sphenoecium sp.",
+		  "name": "楔笔石",
 		  "enable_visualize": false,
+		  "previewScale": 1.126,
+		  "previewCentre": [0.5,1.102,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

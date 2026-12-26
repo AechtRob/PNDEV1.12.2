@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Pandan",
+      "name": "香露兜",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

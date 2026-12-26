@@ -118,7 +118,7 @@
           [
             "     ",
             "     ",
-            "  Z  ",
+            "     ",
             "     ",
             "     "
           ]
@@ -136,8 +136,7 @@
           "I": "lepidodendron:wattieza_shoot_side_03[facing=north]",
           "J": "lepidodendron:wattieza_shoot_side_03[facing=south]",
           "K": "lepidodendron:wattieza_shoot_side_03[facing=west]",
-          "L": "lepidodendron:wattieza_shoot_worldgen[check_decay=true,decayable=true]",
-          "Z": "minecraft:dirt"
+          "L": "lepidodendron:wattieza_shoot_worldgen[check_decay=true,decayable=true]"
         }
       }
     },

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Aphananthe",
       "enable_visualize": false,
+      "previewCentre": [5.212,8.5,4.067],
       "multiblock": {
         "pattern": [
           ["         ", "         ", "         ", "         ", "         ", "         ", "         ", "         ", "         ", "         "],

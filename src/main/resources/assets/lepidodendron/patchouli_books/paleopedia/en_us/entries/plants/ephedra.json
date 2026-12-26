@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ephedra",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.09,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -37,6 +38,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ephedra",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.102,0.5],
       "multiblock": {
         "pattern": [
           [

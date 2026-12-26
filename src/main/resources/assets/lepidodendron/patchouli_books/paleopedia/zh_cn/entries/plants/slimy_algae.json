@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Slimy Algae",
+      "name": "黏滑藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,6 +22,9 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {

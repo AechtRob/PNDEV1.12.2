@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Beauprea",
       "enable_visualize": false,
+      "previewCentre": [5.621,7.508,4.995],
       "multiblock": {
         "pattern": [
           [

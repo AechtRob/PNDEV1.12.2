@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ginkgoites",
       "enable_visualize": false,
+      "previewCentre": [8.5,19.163,9],
       "multiblock": {
         "pattern": [
           [

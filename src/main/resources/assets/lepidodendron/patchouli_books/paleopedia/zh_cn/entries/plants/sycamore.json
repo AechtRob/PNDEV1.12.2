@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bombacoxylon",
       "enable_visualize": false,
+      "previewCentre": [12,20.362,11.5],
       "multiblock": {
         "pattern": [
           [

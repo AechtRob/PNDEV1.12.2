@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "E. liliiformis",
+			"name": "Encrinus",
 			"enable_visualize": false,
+			"previewCentre": [0.5,1.777,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

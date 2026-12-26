@@ -13,10 +13,13 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Phyllotheca",
+      "name": "杯叶",
       "enable_visualize": false,
+      "previewCentre": [1.5,4.125,1.5],
       "multiblock": {
         "pattern": [
+          ["   "," B ","   "],
+          ["   "," B ","   "],
           ["   "," B ","   "],
           ["   "," A ","   "],
           ["WWW","WWW","WWW"],

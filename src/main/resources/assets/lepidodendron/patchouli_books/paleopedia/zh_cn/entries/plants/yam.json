@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Yam plant",
+      "name": "山药植株",
       "enable_visualize": false,
+      "previewScale": 1.273,
+      "previewCentre": [0.504,1.095,0.909],
       "multiblock": {
         "pattern": [
           [

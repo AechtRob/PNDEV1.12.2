@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Gunnera",
       "enable_visualize": false,
+      "previewCentre": [4.5,2.553,2.5],
       "multiblock": {
         "pattern": [
           ["     ","     ","     ","     ","     ","     ","     ","     ","     "],

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Red Leafy Algae",
+      "name": "红叶藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

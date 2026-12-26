@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Brown Stalky Algae",
+      "name": "褐枝藻",
       "enable_visualize": false,
+      "previewScale": 1.289,
+      "previewCentre": [0.5,1.139,0.5],
       "multiblock": {
         "pattern": [
           [

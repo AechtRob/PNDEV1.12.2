@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "H. moroccoensis",
+		  "name": "海旋板",
 		  "enable_visualize": false,
+		  "previewScale": 1.153,
+		  "previewCentre": [0.5,1.12,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

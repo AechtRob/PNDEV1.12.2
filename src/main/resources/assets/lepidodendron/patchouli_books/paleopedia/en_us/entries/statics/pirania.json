@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Pirania sp.",
+			"name": "Pirania Sponge",
 			"enable_visualize": false,
+			"previewScale": 1.241,
+			"previewCentre": [0.5,0.972,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

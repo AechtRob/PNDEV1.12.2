@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Frondose Archaic Algae",
+      "name": "叶状古代藻类",
       "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [0.5,0.824,0.5],
       "multiblock": {
         "pattern": [
           [

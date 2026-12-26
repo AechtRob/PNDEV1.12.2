@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Mosacaulis",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.941,0.5],
       "multiblock": {
         "pattern": [
           [

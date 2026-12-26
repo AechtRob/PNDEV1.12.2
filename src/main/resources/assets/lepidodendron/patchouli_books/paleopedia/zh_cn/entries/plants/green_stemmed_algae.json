@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Green Stemmed Algae",
+      "name": "绿茎藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

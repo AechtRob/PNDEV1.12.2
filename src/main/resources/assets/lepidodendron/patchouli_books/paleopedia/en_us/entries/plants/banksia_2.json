@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Yellow Banksia",
       "enable_visualize": false,
+      "previewCentre": [2.723,5.809,2.599],
       "multiblock": {
         "pattern": [
           ["     ", "     ", "     ", "     ", "     ", "     "],

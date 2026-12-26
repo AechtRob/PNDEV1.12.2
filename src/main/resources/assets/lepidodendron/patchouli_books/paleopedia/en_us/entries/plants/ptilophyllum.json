@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ptilophyllum",
       "enable_visualize": false,
+      "previewCentre": [2.774,6.5,3.983],
       "multiblock": {
         "pattern": [
           [

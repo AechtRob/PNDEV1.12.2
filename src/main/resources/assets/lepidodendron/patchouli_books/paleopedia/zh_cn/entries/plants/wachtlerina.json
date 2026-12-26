@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Wachtlerina",
+      "name": "瓦赫特勒氏冷杉",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.316,0.5],
       "multiblock": {
         "pattern": [
           [

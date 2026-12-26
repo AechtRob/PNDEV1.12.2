@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "V. velikanovi",
+		  "name": "三腕虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.38,
+		  "previewCentre": [0.5,0.786,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

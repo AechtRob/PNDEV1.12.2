@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Hedera",
+      "name": "常春藤",
       "enable_visualize": false,
+      "previewCentre": [0.506,1.047,0.949],
       "multiblock": {
         "pattern": [
           [

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Selaginella",
+      "name": "卷柏",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -25,6 +25,9 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {

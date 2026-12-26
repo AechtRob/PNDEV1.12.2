@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Glossophyllum",
       "enable_visualize": false,
+      "previewCentre": [5,17.178,7.5],
       "multiblock": {
         "pattern": [
           [

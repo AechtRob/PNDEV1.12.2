@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Muscari",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.084,0.5],
       "multiblock": {
         "pattern": [
           [

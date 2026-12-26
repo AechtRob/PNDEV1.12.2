@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Lyginopteris",
       "enable_visualize": false,
+      "previewCentre": [2.544,5.063,0.542],
       "multiblock": {
         "pattern": [
           [

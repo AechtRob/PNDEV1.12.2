@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Climbing Gigantopterid",
       "enable_visualize": false,
+      "previewCentre": [1.5,7.099,1.5],
       "multiblock": {
         "pattern": [
           [

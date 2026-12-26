@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Satpuraphyllum",
       "enable_visualize": false,
+      "previewCentre": [7.5,14.046,7.5],
       "multiblock": {
         "pattern": [
           [

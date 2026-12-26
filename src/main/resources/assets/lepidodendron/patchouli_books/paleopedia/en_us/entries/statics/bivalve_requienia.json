@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Requienia sp.",
+		  "name": "Requienia Rudist",
 		  "enable_visualize": false,
+		  "previewScale": 1.75,
+		  "previewCentre": [0.5,0.908,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Bumbudendron",
+      "name": "邦布石松",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -35,8 +35,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Bumbudendron (Water)",
+      "name": "邦布石松 (Water)",
       "enable_visualize": false,
+      "previewCentre": [1.5,0.66,1.5],
       "multiblock": {
         "pattern": [
           [

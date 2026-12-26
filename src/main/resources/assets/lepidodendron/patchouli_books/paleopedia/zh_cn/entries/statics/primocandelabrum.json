@@ -13,31 +13,39 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "P. hiemaloranum",
+			"name": "黄色原烛台虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [
-					[ "1" ],
-					[ "0" ]
+					[
+						"1"
+					],
+					[
+						"0"
+					]
 				],
 				"mapping": {
-					"1": "lepidodendron:primocandelabrum_1",
-					"0": "minecraft:air"
+					"0": "minecraft:air",
+					"1": "lepidodendron:primocandelabrum_1"
 				}
 			}
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "P. hiemaloranum",
+			"name": "蓝色原烛台虫",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [
-					[ "1" ],
-					[ "0" ]
+					[
+						"1"
+					],
+					[
+						"0"
+					]
 				],
 				"mapping": {
-					"1": "lepidodendron:primocandelabrum_2",
-					"0": "minecraft:air"
+					"0": "minecraft:air",
+					"1": "lepidodendron:primocandelabrum_2"
 				}
 			}
 		},

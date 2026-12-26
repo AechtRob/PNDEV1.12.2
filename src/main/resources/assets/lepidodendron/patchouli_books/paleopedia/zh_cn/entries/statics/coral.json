@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Bamboo Coral",
+      "name": "竹节柳珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.097,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -32,8 +33,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Blue Crust Coral",
+      "name": "蓝壳滨珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.572,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -54,8 +56,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Blue Staghorn Coral",
+      "name": "蓝色鹿角珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.074,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -73,7 +76,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Brain Coral",
+      "name": "脑珊瑚",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -92,8 +95,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Carnation Coral",
+      "name": "梳珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.063,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -111,8 +115,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Red Tree Coral",
+      "name": "红色树珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.093,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -130,7 +135,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Soft Fan Coral",
+      "name": "海团扇",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -149,8 +154,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Blooming Stony Coral",
+      "name": "盛放石珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.319,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -171,7 +177,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Fractal Branching Stony Coral",
+      "name": "分形石珊瑚",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -190,8 +196,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lumpy Stony Coral",
+      "name": "多块石珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.905,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -209,8 +216,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Pipe Stack Stony Coral",
+      "name": "烟囱石珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.936,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -228,8 +236,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Puffy Stony Coral",
+      "name": "肿胀石珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.85,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -247,7 +256,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Rough Branching Stony Coral",
+      "name": "粗糙歧石珊瑚",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -266,8 +275,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sparse Branching Stony Coral",
+      "name": "稀疏歧石珊瑚",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.385,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -291,7 +301,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Tubular Stony Coral",
+      "name": "管状石珊瑚",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -310,7 +320,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Tan Staghorn Coral",
+      "name": "棕黄色鹿角石珊瑚",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

@@ -1,64 +1,72 @@
 {
-	"name": "Sea Pens",
-	"read_by_default": true,
-	"icon": "paleopedia:textures/items/sea_pen_icon.png",
-	"category": "lepidodendron:statics",
-	"turnin": "lepidodendron:pf_adv_book_sea_pen",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_sea_pen",
-			"title": "Sea Pens",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian (see notes) - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Octocorallia$(br)>Pennatulacea"
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Sea Pen",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:sea_pen_pink",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Sea Pen",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:sea_pen_yellow",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sea_pen",
-			"type": "text",
-			"text": "Sea pens are a diverse group of marine colonial Cnidarians in the order of Pennatulacea. They are named such due to their artificial resemblance to quill pens. This is owed to their specialised polyps which branch out from the stem to collect drifting nutrients from the water."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sea_pen",
-			"type": "text",
-			"text": "Sea pens are very cosmopolitan, existing from tropical waters to deep seas, which also means the order is extremely genetically diverse as well.$(br2)In the mod, sea pens spawn only from the Ordovician onwards. In the Cambrian dimension, their counterparts are the frond-shaped animals $(l:statics/thaumaptilon)Thaumaptilon$(/l) and $(l:statics/stromatoveris)Stromatoveris$(/l)."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sea_pen",
-			"type": "text",
-			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "lepidodendron:locations",
-			"subject": "statics/sea_pen"
-		}
-	]
+  "name": "Sea Pens",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/items/sea_pen_icon.png",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_sea_pen",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sea_pen",
+      "title": "Sea Pens",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Cambrian (see notes) - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Octocorallia$(br)>Pennatulacea"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "粉红色海鳃",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_pen_pink"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "黄色海鳃",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:sea_pen_yellow"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sea_pen",
+      "type": "text",
+      "text": "Sea pens are a diverse group of marine colonial Cnidarians in the order of Pennatulacea. They are named such due to their artificial resemblance to quill pens. This is owed to their specialised polyps which branch out from the stem to collect drifting nutrients from the water."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sea_pen",
+      "type": "text",
+      "text": "Sea pens are very cosmopolitan, existing from tropical waters to deep seas, which also means the order is extremely genetically diverse as well.$(br2)In the mod, sea pens spawn only from the Ordovician onwards. In the Cambrian dimension, their counterparts are the frond-shaped animals $(l:statics/thaumaptilon)Thaumaptilon$(/l) and $(l:statics/stromatoveris)Stromatoveris$(/l)."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sea_pen",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/sea_pen"
+    }
+  ]
 }

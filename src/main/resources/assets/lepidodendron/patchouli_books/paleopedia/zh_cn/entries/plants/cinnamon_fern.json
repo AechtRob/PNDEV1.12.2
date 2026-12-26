@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Cinnamon Fern",
+      "name": "桂皮紫萁",
       "enable_visualize": false,
+      "previewScale": 1.289,
+      "previewCentre": [0.5,2.102,0.5],
       "multiblock": {
         "pattern": [
           [

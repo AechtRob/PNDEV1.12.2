@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Buriadia",
+      "name": "布里亚特杉",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.598,0.5],
       "multiblock": {
         "pattern": [
           [

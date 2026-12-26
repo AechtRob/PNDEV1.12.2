@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "V. triradiata",
+		  "name": "Vendoconularia",
 		  "enable_visualize": false,
+		  "previewScale": 1.885,
+		  "previewCentre": [0.5,1.055,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

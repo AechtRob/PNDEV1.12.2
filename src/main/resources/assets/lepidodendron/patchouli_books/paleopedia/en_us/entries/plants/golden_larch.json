@@ -326,7 +326,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Golden Larch Autumnal",
+      "name": "Golden Larch",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

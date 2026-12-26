@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "C. tylodes",
+			"name": "Cotyledion",
 			"enable_visualize": false,
+			"previewScale": 1.556,
+			"previewCentre": [0.5,0.976,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

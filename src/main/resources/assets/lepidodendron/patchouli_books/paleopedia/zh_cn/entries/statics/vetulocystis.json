@@ -13,8 +13,9 @@
 		},
         {
           "type": "lepidodendron:plant_variant",
-          "name": "V. catenata",
+          "name": "Vetulocystis",
           "enable_visualize": false,
+          "previewCentre": [0.502,0.668,0.438],
           "multiblock": {
             "pattern": [
               [

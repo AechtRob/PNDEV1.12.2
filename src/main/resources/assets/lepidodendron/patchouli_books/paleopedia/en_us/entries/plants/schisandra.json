@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Schisandra",
       "enable_visualize": false,
+      "previewScale": 1.307,
+      "previewCentre": [0.506,1.117,0.909],
       "multiblock": {
         "pattern": [
           [
@@ -40,6 +42,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Schisandra (Berries)",
       "enable_visualize": false,
+      "previewScale": 1.307,
+      "previewCentre": [0.504,1.111,0.908],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
 		  "type": "lepidodendron:plant_variant",
 		  "name": "Choiid",
 		  "enable_visualize": false,
+		  "previewCentre": [0.484,0.661,0.448],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Piled Algae",
+      "name": "堆状藻",
       "enable_visualize": false,
+      "previewScale": 1.441,
+      "previewCentre": [0.414,0.866,0.436],
       "multiblock": {
         "pattern": [
           [

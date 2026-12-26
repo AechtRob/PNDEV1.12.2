@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Rosa sp.",
+      "name": "Rose Bush",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

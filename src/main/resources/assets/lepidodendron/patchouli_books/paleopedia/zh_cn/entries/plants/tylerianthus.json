@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Tylerianthus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.27,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -40,6 +41,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Tylerianthus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.297,0.5],
       "multiblock": {
         "pattern": [
           [

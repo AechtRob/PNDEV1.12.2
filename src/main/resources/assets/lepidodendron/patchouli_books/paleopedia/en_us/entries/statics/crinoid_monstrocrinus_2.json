@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "M. securifer",
+			"name": "Antlered Monstrocrinus",
 			"enable_visualize": false,
+			"previewCentre": [0.505,1.5,1.075],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

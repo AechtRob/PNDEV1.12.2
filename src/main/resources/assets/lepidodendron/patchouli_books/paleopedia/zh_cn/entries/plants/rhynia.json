@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Rhynia",
+      "name": "莱尼蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,6 +22,9 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ],
           [
             " "

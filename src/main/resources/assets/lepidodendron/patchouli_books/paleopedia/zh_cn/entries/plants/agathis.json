@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Agathis",
       "enable_visualize": false,
+      "previewCentre": [10,27.988,11],
       "multiblock": {
         "pattern": [
           ["                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      ", "                      "],

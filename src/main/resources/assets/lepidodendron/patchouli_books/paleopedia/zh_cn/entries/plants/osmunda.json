@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Osmunda",
+      "name": "紫萁",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

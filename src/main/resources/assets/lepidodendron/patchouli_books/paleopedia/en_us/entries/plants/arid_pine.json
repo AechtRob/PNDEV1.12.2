@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Arid Pine",
       "enable_visualize": false,
+      "previewCentre": [6.5,14.546,8],
       "multiblock": {
         "pattern": [
           ["                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                ", "                "],

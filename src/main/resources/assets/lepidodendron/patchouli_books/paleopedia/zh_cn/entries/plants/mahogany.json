@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Mahogany",
       "enable_visualize": false,
+      "previewCentre": [7.5,19.204,9],
       "multiblock": {
         "pattern": [
           ["                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  ", "                  "],

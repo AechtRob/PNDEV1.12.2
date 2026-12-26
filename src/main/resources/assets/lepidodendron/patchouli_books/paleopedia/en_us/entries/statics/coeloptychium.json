@@ -13,8 +13,9 @@
 		},
         {
           "type": "lepidodendron:plant_variant",
-          "name": "Coeloptychium sp.",
+          "name": "Coeloptychium",
           "enable_visualize": false,
+          "previewCentre": [0.5,0.863,0.5],
           "multiblock": {
             "pattern": [
               [
@@ -35,8 +36,9 @@
         },
         {
           "type": "lepidodendron:plant_variant",
-          "name": "Coeloptychium sp.",
+          "name": "Coeloptychium",
           "enable_visualize": false,
+          "previewCentre": [0.5,0.944,0.5],
           "multiblock": {
             "pattern": [
               [
@@ -57,8 +59,9 @@
         },
         {
           "type": "lepidodendron:plant_variant",
-          "name": "Coeloptychium sp.",
+          "name": "Coeloptychium",
           "enable_visualize": false,
+          "previewCentre": [0.5,0.814,0.5],
           "multiblock": {
             "pattern": [
               [

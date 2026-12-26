@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pachypteris",
       "enable_visualize": false,
+      "previewCentre": [5,8.857,4],
       "multiblock": {
         "pattern": [
           [

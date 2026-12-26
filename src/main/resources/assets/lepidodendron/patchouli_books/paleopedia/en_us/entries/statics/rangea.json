@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "R. schneiderhoehni",
+			"name": "Rangea",
 			"enable_visualize": false,
+			"previewScale": 1.153,
+			"previewCentre": [0.5,1.122,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

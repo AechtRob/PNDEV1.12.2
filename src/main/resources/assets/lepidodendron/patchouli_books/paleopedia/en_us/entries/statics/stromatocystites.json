@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "S. walcotti",
+		  "name": "Stromatocystites",
 		  "enable_visualize": false,
+		  "previewScale": 1.342,
+		  "previewCentre": [0.533,0.712,0.533],
 		  "multiblock": {
 		    "pattern": [
 		      [

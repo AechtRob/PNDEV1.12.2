@@ -13,7 +13,7 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "S. gregarium",
+		  "name": "Siphusauctum",
 		  "enable_visualize": false,
 		  "multiblock": {
 		    "pattern": [
@@ -35,8 +35,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "S. gregarium",
+		  "name": "Siphusauctum",
 		  "enable_visualize": false,
+		  "previewScale": 1.307,
+		  "previewCentre": [0.5,1.121,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

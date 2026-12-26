@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Coralline Algae",
+      "name": "珊瑚藻",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

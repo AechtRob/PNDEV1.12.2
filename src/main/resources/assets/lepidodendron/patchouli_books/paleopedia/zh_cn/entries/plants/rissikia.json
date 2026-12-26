@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Rissikia",
       "enable_visualize": false,
+      "previewCentre": [3,14.298,3.5],
       "multiblock": {
         "pattern": [
           [

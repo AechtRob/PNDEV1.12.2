@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Ibyka",
+      "name": "伊比卡蕨",
       "enable_visualize": false,
+      "previewScale": 1.225,
+      "previewCentre": [0.5,1.126,0.5],
       "multiblock": {
         "pattern": [
           [

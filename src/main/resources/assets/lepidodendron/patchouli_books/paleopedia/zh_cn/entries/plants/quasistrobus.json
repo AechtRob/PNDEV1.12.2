@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Quasistrobus",
+      "name": "准松蕨",
       "enable_visualize": false,
+      "previewCentre": [1.5,2.285,1.5],
       "multiblock": {
         "pattern": [
           [

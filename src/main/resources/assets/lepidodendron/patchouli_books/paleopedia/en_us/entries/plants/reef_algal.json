@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Algal Reef",
       "enable_visualize": false,
+      "previewCentre": [1.377,2.153,1.377],
       "multiblock": {
         "pattern": [
           [

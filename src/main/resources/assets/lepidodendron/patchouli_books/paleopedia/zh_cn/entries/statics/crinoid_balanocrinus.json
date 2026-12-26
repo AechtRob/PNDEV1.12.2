@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "B. subteres",
+			"name": "橡实海百合",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

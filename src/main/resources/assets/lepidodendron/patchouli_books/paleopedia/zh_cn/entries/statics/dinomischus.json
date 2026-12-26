@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "D. isolatus",
+		  "name": "足杯虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.14,
+		  "previewCentre": [0.452,0.688,0.515],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -434,8 +434,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Synchysidendron",
+      "name": "Synchysidendron",
       "enable_visualize": false,
+      "previewCentre": [2.5,8.074,2.5],
       "multiblock": {
         "pattern": [
           [

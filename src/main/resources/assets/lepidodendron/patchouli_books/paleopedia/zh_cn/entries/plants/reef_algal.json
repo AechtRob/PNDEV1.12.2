@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Algal Reef",
+      "name": "藻礁",
       "enable_visualize": false,
+      "previewCentre": [1.377,2.153,1.377],
       "multiblock": {
         "pattern": [
           [

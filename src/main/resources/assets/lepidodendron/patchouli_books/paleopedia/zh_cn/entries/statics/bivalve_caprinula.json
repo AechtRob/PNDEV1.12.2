@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprinula sp.",
+		  "name": "Caprinula Rudist",
 		  "enable_visualize": false,
+		  "previewScale": 1.101,
+		  "previewCentre": [0.5,0.707,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -35,8 +37,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Caprinula sp.",
+		  "name": "Caprinula Rudist",
 		  "enable_visualize": false,
+		  "previewCentre": [0.5,0.806,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

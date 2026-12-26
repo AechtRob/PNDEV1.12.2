@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "I. karli",
+			"name": "Inaria",
 			"enable_visualize": false,
+			"previewScale": 1.849,
+			"previewCentre": [0.5,0.977,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

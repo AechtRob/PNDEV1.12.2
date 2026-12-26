@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Green Leafy Algae",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.103,0.5],
       "multiblock": {
         "pattern": [
           [

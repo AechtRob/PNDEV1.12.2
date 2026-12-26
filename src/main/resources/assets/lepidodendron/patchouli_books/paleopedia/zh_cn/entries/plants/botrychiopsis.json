@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Botrychiopsis",
+      "name": "拟小阴地蕨",
       "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [0.5,1.86,0.5],
       "multiblock": {
         "pattern": [
           [

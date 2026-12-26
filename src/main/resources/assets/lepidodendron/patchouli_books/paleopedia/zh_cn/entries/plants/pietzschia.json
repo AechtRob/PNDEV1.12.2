@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Pietzschia",
+      "name": "皮奇氏树蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.37,0.5],
       "multiblock": {
         "pattern": [
           [

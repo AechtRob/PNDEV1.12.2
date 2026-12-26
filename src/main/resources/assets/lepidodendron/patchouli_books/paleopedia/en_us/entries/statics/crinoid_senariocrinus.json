@@ -13,9 +13,10 @@
 		},
         {
       "type": "lepidodendron:plant_variant",
-        	"name": "S. maucheri",
+        	"name": "Senariocrinus",
         	"enable_visualize": false,
-        	"multiblock": {
+          "previewCentre": [0.5,1.883,0.5],
+      "multiblock": {
         		"pattern": [
 					[ "1" ],
 					[ "1" ],

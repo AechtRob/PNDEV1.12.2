@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Birdsnest Fern",
+      "name": "巢蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.876,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -32,8 +33,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Bird's Nest Fern (Side)",
+      "name": "巢蕨 (Side)",
       "enable_visualize": false,
+      "previewCentre": [0.498,1.448,0.313],
       "multiblock": {
         "pattern": [
           [" "],

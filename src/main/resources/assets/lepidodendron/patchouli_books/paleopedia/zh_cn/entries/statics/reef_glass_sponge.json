@@ -1,5 +1,5 @@
 {
-	"name": "Reef, Glass Sponge",
+	"name": "玻璃海绵礁",
 	"read_by_default": true,
 	"icon": "lepidodendron:glass_sponge_reef",
 	"category": "lepidodendron:statics",
@@ -7,14 +7,15 @@
 	"pages": [
 		{
 			"trigger": "lepidodendron:pf_adv_book_reef_glass_sponge",
-			"title": "Glass Sponge Reef",
+			"title": "玻璃海绵礁",
 			"type": "quest",
 			"text": "$(l)Temporal Range:$() Jurassic - Present$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>$(o)Hexactinellida"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Hexactinellid",
+		  "name": "玻璃海绵礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.619,1.68,1.566],
 		  "multiblock": {
 		    "pattern": [
 		      [

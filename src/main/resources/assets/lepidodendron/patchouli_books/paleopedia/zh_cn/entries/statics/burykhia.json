@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "B. hunti",
+			"name": "伯里赫海鞘",
 			"enable_visualize": false,
+			"previewScale": 1.96,
+			"previewCentre": [0.5,1.009,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

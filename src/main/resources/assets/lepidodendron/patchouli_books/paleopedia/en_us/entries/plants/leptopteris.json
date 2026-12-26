@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Leptopteris",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.954,0.5],
       "multiblock": {
         "pattern": [
           [

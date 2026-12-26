@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Wood Horsetail",
+      "name": "林木贼",
       "enable_visualize": false,
+      "previewCentre": [0.253,1.186,0.259],
       "multiblock": {
         "pattern": [
           [

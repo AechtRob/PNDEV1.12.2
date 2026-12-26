@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Adoketophyton",
       "enable_visualize": false,
+      "previewScale": 1.126,
+      "previewCentre": [0.5,1.129,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Glossopteris duocaudata",
       "enable_visualize": false,
+      "previewCentre": [6.5,13.216,6.5],
       "multiblock": {
         "pattern": [
           [

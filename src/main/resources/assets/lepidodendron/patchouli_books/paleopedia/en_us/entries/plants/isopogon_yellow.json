@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Yellow Isopogon",
       "enable_visualize": false,
+      "previewScale": 1.089,
+      "previewCentre": [0.5,2.324,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -44,6 +46,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Yellow Isopogon",
       "enable_visualize": false,
+      "previewScale": 1.089,
+      "previewCentre": [0.5,2.387,0.5],
       "multiblock": {
         "pattern": [
           [

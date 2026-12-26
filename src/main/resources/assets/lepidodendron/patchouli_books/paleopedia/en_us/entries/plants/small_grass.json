@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Grass",
       "enable_visualize": false,
+      "previewScale": 1.181,
+      "previewCentre": [0.5,0.805,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -35,8 +37,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Tall Grass",
+      "name": "Double Tallgrass",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.42,0.5],
       "multiblock": {
         "pattern": [
           [

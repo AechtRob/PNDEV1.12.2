@@ -189,7 +189,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Mighty Abies",
+      "name": "Abies",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

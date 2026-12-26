@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Palaeognetaleana",
+      "name": "古买麻藤",
       "enable_visualize": false,
+      "previewScale": 1.531,
+      "previewCentre": [0.503,1.153,0.907],
       "multiblock": {
         "pattern": [
           [

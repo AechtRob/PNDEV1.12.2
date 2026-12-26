@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Buttercup",
       "enable_visualize": false,
+      "previewCentre": [0.442,0.549,0.498],
       "multiblock": {
         "pattern": [
           [

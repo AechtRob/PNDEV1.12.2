@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Gansufructus",
+      "name": "甘肃果",
       "enable_visualize": false,
+      "previewScale": 1.69,
+      "previewCentre": [0.5,0.944,0.5],
       "multiblock": {
         "pattern": [
           [

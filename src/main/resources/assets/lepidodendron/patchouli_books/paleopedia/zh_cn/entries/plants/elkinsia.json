@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Elkinsia",
+      "name": "埃尔金斯蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.153,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Dizeugotheca",
+      "name": "双联囊蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.317,0.5],
       "multiblock": {
         "pattern": [
           [

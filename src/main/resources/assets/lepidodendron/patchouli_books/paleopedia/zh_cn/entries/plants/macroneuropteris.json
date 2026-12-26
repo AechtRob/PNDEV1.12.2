@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Macroneuropteris",
       "enable_visualize": false,
+      "previewCentre": [5.5,5.066,5.5],
       "multiblock": {
         "pattern": [
           [

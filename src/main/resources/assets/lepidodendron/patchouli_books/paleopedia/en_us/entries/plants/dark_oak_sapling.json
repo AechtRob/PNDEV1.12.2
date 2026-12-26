@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Dark Oak",
+      "name": "Dark Oak Sapling",
       "enable_visualize": false,
+      "previewCentre": [4,6.415,4],
       "multiblock": {
         "pattern": [
           ["        ", "        ", "        ", "        ", "        ", "        ", "        ", "        "],

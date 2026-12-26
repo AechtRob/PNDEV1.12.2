@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Valmeyerodendron",
       "enable_visualize": false,
+      "previewCentre": [3.37,8,4.011],
       "multiblock": {
         "pattern": [
           [

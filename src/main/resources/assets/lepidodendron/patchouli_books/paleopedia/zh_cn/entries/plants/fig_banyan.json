@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Banyan",
+      "name": "榕",
       "enable_visualize": false,
+      "previewCentre": [29,28.132,26.5],
       "multiblock": {
         "pattern": [
           [

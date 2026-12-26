@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Fig",
       "enable_visualize": false,
+      "previewCentre": [5,6.454,5],
       "multiblock": {
         "pattern": [
           [

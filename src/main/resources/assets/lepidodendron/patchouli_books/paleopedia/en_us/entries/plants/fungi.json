@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Spotted Fungus",
       "enable_visualize": false,
+      "previewScale": 1.69,
+      "previewCentre": [0.5,0.988,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -34,6 +36,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Tufting Fungus",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.689,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -53,6 +56,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Yellow Fungus",
       "enable_visualize": false,
+      "previewScale": 1.361,
+      "previewCentre": [0.5,0.951,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -72,6 +77,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Russet Fungus",
       "enable_visualize": false,
+      "previewScale": 2.1,
+      "previewCentre": [0.5,0.966,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -91,6 +98,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Firey Fungus",
       "enable_visualize": false,
+      "previewScale": 1.69,
+      "previewCentre": [0.5,0.954,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -110,6 +119,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Pale Fungus",
       "enable_visualize": false,
+      "previewScale": 1.361,
+      "previewCentre": [0.5,0.852,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -129,6 +140,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Beige Fungus",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.697,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -148,6 +160,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Brown Fungus",
       "enable_visualize": false,
+      "previewScale": 1.14,
+      "previewCentre": [0.5,0.792,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -167,6 +181,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Gray Fungus",
       "enable_visualize": false,
+      "previewScale": 2.1,
+      "previewCentre": [0.5,0.998,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -186,6 +202,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Orange Fungus",
       "enable_visualize": false,
+      "previewScale": 1.922,
+      "previewCentre": [0.5,0.964,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -205,6 +223,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Trumpet Fungus",
       "enable_visualize": false,
+      "previewScale": 1.14,
+      "previewCentre": [0.5,0.873,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -224,6 +244,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Creamy Fungus",
       "enable_visualize": false,
+      "previewScale": 1.922,
+      "previewCentre": [0.5,0.931,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -243,6 +265,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Ball Fungus",
       "enable_visualize": false,
+      "previewScale": 1.14,
+      "previewCentre": [0.5,0.788,0.5],
       "multiblock": {
         "pattern": [
           [

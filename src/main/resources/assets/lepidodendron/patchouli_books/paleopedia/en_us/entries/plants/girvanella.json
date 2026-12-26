@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Girvanella",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.627,0.5],
       "multiblock": {
         "pattern": [
           [

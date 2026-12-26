@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Cloudina sp.",
+		  "name": "克劳德管虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.75,
+		  "previewCentre": [0.569,0.872,0.431],
 		  "multiblock": {
 		    "pattern": [
 		      [

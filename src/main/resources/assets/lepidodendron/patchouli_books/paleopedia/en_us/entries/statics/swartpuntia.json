@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "S. germsi",
+			"name": "Swartpuntia",
 			"enable_visualize": false,
+			"previewScale": 2.1,
+			"previewCentre": [0.5,1,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ticoa",
       "enable_visualize": false,
+      "previewCentre": [3.5,6.619,3.5],
       "multiblock": {
         "pattern": [
           [

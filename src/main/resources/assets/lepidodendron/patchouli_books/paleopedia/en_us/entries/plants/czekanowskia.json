@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Czekanowskia",
       "enable_visualize": false,
+      "previewCentre": [6.072,8.13,5.497],
       "multiblock": {
         "pattern": [
           [

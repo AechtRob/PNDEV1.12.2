@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Leptopteris",
+      "name": "膜紫萁",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.954,0.5],
       "multiblock": {
         "pattern": [
           [

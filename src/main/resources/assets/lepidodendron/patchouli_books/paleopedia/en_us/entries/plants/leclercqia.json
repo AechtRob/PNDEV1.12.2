@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Leclercqia",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.817,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Erdtmanithecales",
+      "name": "埃特曼囊",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.952,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "C. striata",
+		  "name": "Calyptrina",
 		  "enable_visualize": false,
+		  "previewScale": 1.241,
+		  "previewCentre": [0.459,0.846,0.543],
 		  "multiblock": {
 		    "pattern": [
 		      [

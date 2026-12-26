@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pagiophyllum",
       "enable_visualize": false,
+      "previewCentre": [19,23.91,17.5],
       "multiblock": {
         "pattern": [
           [

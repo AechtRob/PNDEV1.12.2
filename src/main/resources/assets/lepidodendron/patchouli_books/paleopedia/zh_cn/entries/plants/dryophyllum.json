@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Dryophyllum",
       "enable_visualize": false,
+      "previewCentre": [5.014,11.564,4.949],
       "multiblock": {
         "pattern": [
           [

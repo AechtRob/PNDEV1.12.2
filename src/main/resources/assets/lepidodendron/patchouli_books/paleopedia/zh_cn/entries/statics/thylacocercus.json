@@ -13,8 +13,9 @@
 		},
         {
           "type": "lepidodendron:plant_variant",
-          "name": "T. ignota",
+          "name": "Thylacocercus",
           "enable_visualize": false,
+          "previewCentre": [0.44,0.692,0.518],
           "multiblock": {
             "pattern": [
               [

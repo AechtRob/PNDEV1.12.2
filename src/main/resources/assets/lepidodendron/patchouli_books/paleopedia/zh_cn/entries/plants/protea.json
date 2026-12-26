@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pink Protea",
       "enable_visualize": false,
+      "previewCentre": [3.4,5,3.215],
       "multiblock": {
         "pattern": [
           ["     ", "     ", "     ", "     ", "     ", "     ", "     "],

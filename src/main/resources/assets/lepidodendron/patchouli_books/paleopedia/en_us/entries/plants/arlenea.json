@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Arlenea",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.131,0.5],
       "multiblock": {
         "pattern": [
           [

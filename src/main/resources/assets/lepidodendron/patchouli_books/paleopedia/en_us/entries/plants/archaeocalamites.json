@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Archaeocalamites",
       "enable_visualize": false,
+      "previewCentre": [1.5,3.707,1.5],
       "multiblock": {
         "pattern": [
           ["   ","   ","   "],

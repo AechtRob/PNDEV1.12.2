@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Epidiceras sp.",
+		  "name": "Epidiceras Rudist",
 		  "enable_visualize": false,
+		  "previewScale": 1.241,
+		  "previewCentre": [0.447,0.816,0.528],
 		  "multiblock": {
 		    "pattern": [
 		      [

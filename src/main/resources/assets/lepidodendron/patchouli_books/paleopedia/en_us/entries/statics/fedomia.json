@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "F. mikhaili",
+		  "name": "Fedomia",
 		  "enable_visualize": false,
+		  "previewScale": 1.75,
+		  "previewCentre": [0.5,1.055,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

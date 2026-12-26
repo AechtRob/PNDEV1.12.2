@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "F. misrai",
+		  "name": "Fractofusus",
 		  "enable_visualize": false,
+		  "previewScale": 1.153,
+		  "previewCentre": [0.507,0.646,0.56],
 		  "multiblock": {
 		    "pattern": [
 		      [

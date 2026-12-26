@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "P. simplex",
+		  "name": "Palaeodiphasia",
 		  "enable_visualize": false,
+		  "previewScale": 1.485,
+		  "previewCentre": [0.5,1.075,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

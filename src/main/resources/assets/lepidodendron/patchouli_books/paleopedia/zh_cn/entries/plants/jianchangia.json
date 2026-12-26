@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Jianchangia",
+      "name": "建昌麻黄",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.107,0.5],
       "multiblock": {
         "pattern": [
           [

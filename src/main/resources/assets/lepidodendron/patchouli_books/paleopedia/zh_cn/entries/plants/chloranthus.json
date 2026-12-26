@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Chloranthus",
+      "name": "金粟兰",
       "enable_visualize": false,
+      "previewScale": 1.289,
+      "previewCentre": [0.5,1.96,0.5],
       "multiblock": {
         "pattern": [
           [

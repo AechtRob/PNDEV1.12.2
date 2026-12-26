@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Eoginkgoites",
+      "name": "始似银杏",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.591,0.5],
       "multiblock": {
         "pattern": [
           [

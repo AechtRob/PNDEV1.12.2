@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Chaunograptus sp.",
+			"name": "Chaunograptus",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

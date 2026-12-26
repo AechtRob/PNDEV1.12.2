@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Sphenobaiera",
       "enable_visualize": false,
+      "previewCentre": [4.06,6.106,3.207],
       "multiblock": {
         "pattern": [
           ["       ", "       ", "       ", "       ", "       ", "       ", "       ", "       "],

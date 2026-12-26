@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "S. wyattii",
+      "name": "缠结蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

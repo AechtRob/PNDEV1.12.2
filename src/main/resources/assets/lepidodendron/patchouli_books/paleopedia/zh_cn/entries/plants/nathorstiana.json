@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Nathorstiana",
+      "name": "古水韭",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.305,0.5],
       "multiblock": {
         "pattern": [
           [

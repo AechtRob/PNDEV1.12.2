@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Renalia",
       "enable_visualize": false,
+      "previewScale": 1.69,
+      "previewCentre": [0.5,0.986,0.5],
       "multiblock": {
         "pattern": [
           [

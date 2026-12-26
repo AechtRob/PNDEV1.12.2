@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Notocyamus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.254,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -41,6 +42,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Notocyamus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.424,0.5],
       "multiblock": {
         "pattern": [
           [

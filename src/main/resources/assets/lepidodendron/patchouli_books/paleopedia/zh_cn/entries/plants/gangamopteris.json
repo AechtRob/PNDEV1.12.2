@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Gangamopteris",
       "enable_visualize": false,
+      "previewCentre": [6.5,13.623,6.5],
       "multiblock": {
         "pattern": [
           [

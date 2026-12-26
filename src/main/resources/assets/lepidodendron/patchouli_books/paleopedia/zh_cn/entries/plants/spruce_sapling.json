@@ -13,80 +13,21 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Spruce",
+      "name": "云杉树苗",
       "enable_visualize": false,
+      "previewCentre": [3.5,5.719,3.5],
       "multiblock": {
         "pattern": [
-          [
-            "     ",
-            "     ",
-            "  A  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "  A  ",
-            " AAA ",
-            "  A  ",
-            "     "
-          ],
-          [
-            "     ",
-            "     ",
-            "  B  ",
-            "     ",
-            "     "
-          ],
-          [
-            "     ",
-            "  A  ",
-            " ABA ",
-            "  A  ",
-            "     "
-          ],
-          [
-            " AAA ",
-            "AAAAA",
-            "AABAA",
-            "AAAAA",
-            " AAA "
-          ],
-          [
-            "     ",
-            "  A  ",
-            " ABA ",
-            "  A  ",
-            "     "
-          ],
-          [
-            " AAA ",
-            "AAAAA",
-            "AABAA",
-            "AAAAA",
-            " AAA "
-          ],
-          [
-            "     ",
-            "  A  ",
-            " ABA ",
-            "  A  ",
-            "     "
-          ],
-          [
-            " AAA ",
-            "AAAAA",
-            "AABAA",
-            "AAAAA",
-            " AAA "
-          ],
-          [
-            "     ",
-            "     ",
-            "  0  ",
-            "     ",
-            "     "
-          ]
+          ["       ","       ","       ","   A   ","       ","       ","       "],
+          ["       ","       ","   A   ","  AAA  ","   A   ","       ","       "],
+          ["       ","       ","       ","   B   ","       ","       ","       "],
+          ["       ","       ","   A   ","  ABA  ","   A   ","       ","       "],
+          ["       ","  AAA  "," AAAAA "," AABAA "," AAAAA ","  AAA  ","       "],
+          ["       ","       ","   A   ","  ABA  ","   A   ","       ","       "],
+          ["       ","  AAA  "," AAAAA "," AABAA "," AAAAA ","  AAA  ","       "],
+          [" AAAAA ","AAAAAAA","AAAAAAA","AAABAAA","AAAAAAA","AAAAAAA"," AAAAA "],
+          ["       ","       ","       ","   B   ","       ","       ","       "],
+          ["       ","       ","       ","   0   ","       ","       ","       "]
         ],
         "mapping": {
           "0": "minecraft:log[axis=y,variant=spruce]",

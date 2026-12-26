@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bamboo Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.097,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -34,6 +35,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Blue Crust Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.572,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -56,6 +58,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Blue Staghorn Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.074,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -94,6 +97,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Carnation Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.063,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -113,6 +117,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Red Tree Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.093,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -151,6 +156,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Blooming Stony Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.319,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -192,6 +198,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Lumpy Stony Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.905,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -211,6 +218,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pipe Stack Stony Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.936,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -230,6 +238,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Puffy Stony Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.85,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -268,6 +277,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Sparse Branching Stony Coral",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.385,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -527,8 +527,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Lepidophloios 1",
+      "name": "Lepidophloios",
       "enable_visualize": false,
+      "previewCentre": [2.5,8.893,2.5],
       "multiblock": {
         "pattern": [
           [
@@ -683,8 +684,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Lepidophloios 2",
+      "name": "Lepidophloios",
       "enable_visualize": false,
+      "previewCentre": [1.5,5.155,1.5],
       "multiblock": {
         "pattern": [
           [

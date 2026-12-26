@@ -12,26 +12,33 @@
 			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Spiriferida"
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Spiriferida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_spiriferid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:brachiopod_spiriferid": 3
-		  }
+			"type": "lepidodendron:plant_variant",
+			"name": "Spiriferid Brachiopod",
+			"enable_visualize": false,
+			"previewCentre": [0.554,0.999,0.493],
+			"multiblock": {
+				"pattern": [
+					[
+						" ",
+						" "
+					],
+					[
+						"0",
+						"1"
+					],
+					[
+						" ",
+						" "
+					]
+				],
+				"mapping": {
+					"0": "minecraft:stone[variant=stone]",
+					"1": "lepidodendron:brachiopod_spiriferid[facing=east]"
+				}
+			},
+			"modelSlots": {
+				"lepidodendron:brachiopod_spiriferid": 3
+			}
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_spiriferid",

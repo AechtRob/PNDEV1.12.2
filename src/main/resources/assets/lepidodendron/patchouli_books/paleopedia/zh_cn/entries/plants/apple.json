@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Apple",
       "enable_visualize": false,
+      "previewCentre": [4.568,7.749,5.717],
       "multiblock": {
         "pattern": [
           [

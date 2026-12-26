@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bisonia",
       "enable_visualize": false,
+      "previewCentre": [4.701,14.244,8.486],
       "multiblock": {
         "pattern": [
           ["                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 ", "                 "],

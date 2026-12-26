@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Cedar",
       "enable_visualize": false,
+      "previewCentre": [13,26.495,11.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "C. werneri",
+		  "name": "科伦贝拉管虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.089,
+		  "previewCentre": [0.5,0.8,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Frenelopsis",
+      "name": "拟节柏",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

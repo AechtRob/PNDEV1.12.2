@@ -12,26 +12,33 @@
 			"text": "$(l)Temporal Range:$() Cambrian - Permian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Orthida"
 		},
 		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Orthida",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:brachiopod_orthid[facing=east]"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:brachiopod_orthid": 3
-		  }
+			"type": "lepidodendron:plant_variant",
+			"name": "Orthid Brachiopod",
+			"enable_visualize": false,
+			"previewCentre": [0.611,1,0.496],
+			"multiblock": {
+				"pattern": [
+					[
+						" ",
+						" "
+					],
+					[
+						"0",
+						"1"
+					],
+					[
+						" ",
+						" "
+					]
+				],
+				"mapping": {
+					"0": "minecraft:stone[variant=stone]",
+					"1": "lepidodendron:brachiopod_orthid[facing=east]"
+				}
+			},
+			"modelSlots": {
+				"lepidodendron:brachiopod_orthid": 3
+			}
 		},
 		{
 			"advancement": "lepidodendron:pf_adv_book_brachiopod_orthid",

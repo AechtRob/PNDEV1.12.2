@@ -15,26 +15,22 @@
       "type": "lepidodendron:plant_variant",
       "name": "Pseudobornia",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.246,0.5],
       "multiblock": {
         "pattern": [
-          [
-            "B"
-          ],
-          [
-            "A"
-          ],
-          [
-            "1"
-          ],
-          [
-            "0"
-          ]
+          ["B"],
+          ["A"],
+          ["1"],
+          ["1"],
+          ["1"],
+          ["1"],
+          ["0"]
         ],
         "mapping": {
           "0": "minecraft:air",
+          "1": "lepidodendron:pseudobornia[age=0,base=false]",
           "A": "lepidodendron:pseudobornia_2[age=0]",
-          "B": "lepidodendron:pseudobornia_3[age=0]",
-          "1": "lepidodendron:pseudobornia[age=0,base=false]"
+          "B": "lepidodendron:pseudobornia_3[age=0]"
         }
       }
     },

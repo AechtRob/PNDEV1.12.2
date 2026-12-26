@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Redwood",
       "enable_visualize": false,
+      "previewCentre": [7,42.017,7.5],
       "multiblock": {
         "pattern": [
           [

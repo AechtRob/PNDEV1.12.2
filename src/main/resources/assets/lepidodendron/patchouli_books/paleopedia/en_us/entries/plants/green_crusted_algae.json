@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Green Crusted Algae",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.697,0.5],
       "multiblock": {
         "pattern": [
           [

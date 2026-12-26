@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Arid Horsetail",
+      "name": "旱木贼",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

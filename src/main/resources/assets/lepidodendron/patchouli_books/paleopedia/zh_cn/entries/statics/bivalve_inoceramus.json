@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "I. steenstrupi",
+			"name": "叠瓦蛤",
 			"enable_visualize": false,
+			"previewCentre": [0.5,0.741,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

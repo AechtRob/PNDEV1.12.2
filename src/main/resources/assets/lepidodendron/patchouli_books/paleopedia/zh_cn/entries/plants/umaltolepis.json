@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Umaltolepis",
+      "name": "乌马托鳞片",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

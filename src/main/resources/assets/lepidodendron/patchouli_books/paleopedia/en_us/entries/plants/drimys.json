@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Drimys",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.747,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -47,6 +48,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Drimys (Flowers)",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.743,0.5],
       "multiblock": {
         "pattern": [
           [

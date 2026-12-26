@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Anomozamites",
       "enable_visualize": false,
+      "previewCentre": [2.778,6.5,3.986],
       "multiblock": {
         "pattern": [
           [

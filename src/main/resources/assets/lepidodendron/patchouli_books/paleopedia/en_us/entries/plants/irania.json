@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Irania",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.698,0.5],
       "multiblock": {
         "pattern": [
           ["C"],
@@ -42,6 +43,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Irania (Water)",
       "enable_visualize": false,
+      "previewCentre": [1.5,2.858,1.5],
       "multiblock": {
         "pattern": [
           ["   "," C ","   "],

@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Alliopteris",
+      "name": "阿里奥羊齿",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

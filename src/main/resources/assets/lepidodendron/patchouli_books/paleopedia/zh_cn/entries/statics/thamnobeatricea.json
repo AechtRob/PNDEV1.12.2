@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "T. parallela",
+			"name": "丛幸层孔虫",
 			"enable_visualize": false,
+			"previewCentre": [0.5,3.549,1.5],
 			"multiblock": {
 				"pattern": [
 					[ "1 1" ],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Chiropteris",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.136,0.5],
       "multiblock": {
         "pattern": [
           [

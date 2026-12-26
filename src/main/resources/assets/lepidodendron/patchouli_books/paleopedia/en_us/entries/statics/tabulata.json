@@ -1,149 +1,173 @@
 {
-	"name": "Tabulate Coral",
-	"read_by_default": true,
-	"icon": "lepidodendron:tabulata_1",
-	"category": "lepidodendron:statics",
-	"turnin": "lepidodendron:pf_adv_book_tabulata",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_tabulata",
-			"title": "Tabulate Coral",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>$(o)Tabulata"
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tabulata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tabulata_1"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:tabulata_1": 0
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_block_1",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Tabulata",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:tabulata_2"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:tabulata_2": 0
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_block_2",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_3",
-					"0": "minecraft:air"
-				}
-			}
-		},
-
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_block_3",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Tabulata",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:tabulata_4",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_tabulata",
-			"type": "text",
-			"text": "Tabulate corals are extinct reef-building corals which are almost always colonial and form colonies with the individual organisms creating hexagonal cells. They are usually smaller than rugose corals but their shape varies from flat to conical to spherical. They lived within the Palaeozoic and vanished during the end-Permian extinction."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_tabulata",
-			"type": "text",
-			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "lepidodendron:locations",
-			"subject": "statics/tabulata"
-		}
-	]
+  "name": "Tabulate Coral",
+  "read_by_default": true,
+  "icon": "lepidodendron:tabulata_1",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_tabulata",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tabulata",
+      "title": "Tabulate Coral",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>$(o)Tabulata"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Garnet Tabulate Coral",
+      "enable_visualize": false,
+      "previewCentre": [0.5,0.676,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_1"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:tabulata_1": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Emerald Tabulate Coral Block",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.071,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_block_1"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Turquoise Tabulate Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_2"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:tabulata_2": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Amber Tabulate Coral Block",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.071,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_block_2"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Citrine Foliose Tabulate Coral",
+      "enable_visualize": false,
+      "previewCentre": [0.5,0.875,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_3"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Spessartite Tabulate Coral Block",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.071,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_block_3"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Amethyst Branching Tabulate Coral",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:tabulata_4"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tabulata",
+      "type": "text",
+      "text": "Tabulate corals are extinct reef-building corals which are almost always colonial and form colonies with the individual organisms creating hexagonal cells. They are usually smaller than rugose corals but their shape varies from flat to conical to spherical. They lived within the Palaeozoic and vanished during the end-Permian extinction."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tabulata",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/tabulata"
+    }
+  ]
 }

@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Amentotaxus",
+      "name": "穗花杉",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.265,0.5],
       "multiblock": {
         "pattern": [
           ["C"],
@@ -39,7 +40,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Amentotaxus (Berries)",
+      "name": "穗花杉 (Berries)",
       "enable_visualize": false,
       "modelSlots": {
         "lepidodendron:amentotaxus_berries": 0,
@@ -47,6 +48,7 @@
         "lepidodendron:amentotaxus3_berries": 0,
         "lepidodendron:amentotaxus4_berries": 0
       },
+      "previewCentre": [0.5,2.265,0.5],
       "multiblock": {
         "pattern": [
           ["C"],

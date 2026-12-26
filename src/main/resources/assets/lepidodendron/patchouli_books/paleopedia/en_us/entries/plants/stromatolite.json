@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Stromatolite",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.839,1.5],
       "multiblock": {
         "pattern": [
           [

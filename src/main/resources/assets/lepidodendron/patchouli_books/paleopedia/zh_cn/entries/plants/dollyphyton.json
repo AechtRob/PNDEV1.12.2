@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Dollyphyton",
+      "name": "多莉藓",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -22,11 +22,14 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:dollyphyton",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:dollyphyton"
         }
       }
     },

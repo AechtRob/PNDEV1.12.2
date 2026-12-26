@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Doratophyllum",
+      "name": "带叶",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

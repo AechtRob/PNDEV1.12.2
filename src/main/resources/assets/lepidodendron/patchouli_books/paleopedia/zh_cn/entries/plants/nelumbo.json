@@ -13,23 +13,26 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Nelumbo waterlily",
+      "name": "莲",
       "enable_visualize": false,
+      "previewCentre": [3,3.969,2.5],
       "multiblock": {
         "pattern": [
-          ["   ","   ","   "],
-          [" A ","AFA"," A "],
-          ["WWW","WWW","WWW"],
-          ["WBW","BBB","WBW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "]
+          ["     ","  A  "," AFA "," AUA ","  A  ","     "],
+          ["WWWWW","WWWWW","WWWWW","WWWWW","WWWWW","WWWWW"],
+          ["WWWWW","WWBWW","WBBBW","WBBBW","WWBWW","WWWWW"],
+          ["WWWWW","WWWWW","WW0WW","WWRWW","WWWWW","WWWWW"],
+          ["     ","     ","     ","     ","     ","     "],
+          ["     ","     ","     ","     ","     ","     "]
         ],
         "mapping": {
           "0": "lepidodendron:nelumbo[level=0]",
           "A": "lepidodendron:nelumbo_leaves",
           "B": "lepidodendron:nelumbo_stem[level=0]",
           "W": "minecraft:water[level=0]",
-          "F": "lepidodendron:nelumbo_flower_worldgen"
+          "F": "lepidodendron:nelumbo_flower_worldgen",
+          "U": "lepidodendron:nelumbo_bud",
+          "R": "lepidodendron:nelumbo[level=0]"
         }
       },
       "modelSlots": {

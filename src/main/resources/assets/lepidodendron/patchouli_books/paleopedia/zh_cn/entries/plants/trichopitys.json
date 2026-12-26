@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Trichopitys",
+      "name": "毛叶银杏",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

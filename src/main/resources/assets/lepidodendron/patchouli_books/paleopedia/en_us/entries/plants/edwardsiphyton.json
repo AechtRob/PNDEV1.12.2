@@ -22,11 +22,14 @@
           ],
           [
             "0"
+          ],
+          [
+            " "
           ]
         ],
         "mapping": {
-          "1": "lepidodendron:edwardsiphyton",
-          "0": "minecraft:air"
+          "0": "minecraft:air",
+          "1": "lepidodendron:edwardsiphyton"
         }
       }
     },

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Buriadia",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.598,0.5],
       "multiblock": {
         "pattern": [
           [

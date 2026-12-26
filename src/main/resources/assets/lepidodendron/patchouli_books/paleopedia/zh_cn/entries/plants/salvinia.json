@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Salvinia",
+      "name": "槐叶蘋",
       "enable_visualize": false,
+      "previewScale": 1.361,
+      "previewCentre": [0.5,2.099,0.5],
       "multiblock": {
         "pattern": [
           ["1"],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bothrodendron",
       "enable_visualize": false,
+      "previewCentre": [2.5,13.188,2.5],
       "multiblock": {
         "pattern": [
           [
@@ -240,8 +241,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Bothrodendron",
+      "name": "Bothrodendron",
       "enable_visualize": false,
+      "previewCentre": [1.5,6.474,1.5],
       "multiblock": {
         "pattern": [
           [

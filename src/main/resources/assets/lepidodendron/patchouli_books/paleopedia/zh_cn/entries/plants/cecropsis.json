@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Cecropsis",
+      "name": "先王蕨",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

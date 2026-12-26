@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Actinidea",
+      "name": "猕猴桃",
       "enable_visualize": false,
+      "previewCentre": [0.501,1.074,0.931],
       "multiblock": {
         "pattern": [
           [
@@ -35,8 +36,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Actinidea",
+      "name": "猕猴桃",
       "enable_visualize": false,
+      "previewCentre": [0.504,1.075,0.948],
       "multiblock": {
         "pattern": [
           [

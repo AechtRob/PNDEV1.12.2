@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Tyrmia",
+      "name": "特尔姆叶",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

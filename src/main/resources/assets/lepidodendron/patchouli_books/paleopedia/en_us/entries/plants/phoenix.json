@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Phoenix",
       "enable_visualize": false,
+      "previewCentre": [6.5,14.727,6.5],
       "multiblock": {
         "pattern": [
           [

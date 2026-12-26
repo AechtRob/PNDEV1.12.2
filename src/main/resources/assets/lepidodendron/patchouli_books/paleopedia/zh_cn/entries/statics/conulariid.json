@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
+		  "name": "棕色锥石类",
 		  "enable_visualize": false,
+		  "previewCentre": [0.5,0.769,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -35,8 +36,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Conulariida",
+		  "name": "品红色锥石类",
 		  "enable_visualize": false,
+		  "previewScale": 2.1,
+		  "previewCentre": [0.5,1.014,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

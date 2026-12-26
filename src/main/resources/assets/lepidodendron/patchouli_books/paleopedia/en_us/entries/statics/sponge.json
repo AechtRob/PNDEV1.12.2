@@ -1,215 +1,257 @@
 {
-	"name": "Sponge",
-	"read_by_default": true,
-	"icon": "lepidodendron:blue_sponge",
-	"category": "lepidodendron:statics",
-	"turnin": "lepidodendron:pf_adv_book_sponge",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_sponge",
-			"title": "Sponge",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran) - Present$(br2)$(l)Habitat:$() Marine$(br2)>Animalia$(br)>$(o)Porifera"
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        " "
-		      ],
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:blue_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blue_sponge": 0
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:brown_sponge",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		        [" "],
-		        ["1"],
-		        ["0"]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:orange_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:orange_sponge": 0
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:pink_sponge",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		        [" "],
-		        ["1"],
-		        ["0"]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:red_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:red_sponge": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		        [" "],
-		        ["1"],
-		        ["0"]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:white_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:white_sponge": 0
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:branched_sponge",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dark_pink_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:dark_pink_sponge": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Porifera",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:dark_orange_sponge"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:dark_orange_sponge": 1
-		  }
-		},
-		{
-			"type": "lepidodendron:plant_variant",
-			"name": "Porifera",
-			"enable_visualize": false,
-			"multiblock": {
-				"pattern": [
-					[ "1" ],
-					[ "0" ]
-				],
-				"mapping": {
-					"1": "lepidodendron:yellow_sponge",
-					"0": "minecraft:air"
-				}
-			}
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sponge",
-			"type": "text",
-			"text": "Sponges are basal animals that are multicellular organisms with bodies full of pores which allows water to circulate through it. They typically grow on the ocean floor and are generally filter feeders, feeding by filtering out food particles from the water that flows through them. Sponges are possibly the oldest continuously-existing family of macroscopic life on the planet, having more or less evolved into recognisable forms by the Ediacaran period."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_sponge",
-			"type": "text",
-			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "lepidodendron:locations",
-			"subject": "statics/sponge"
-		}
-	]
+  "name": "Sponge",
+  "read_by_default": true,
+  "icon": "lepidodendron:blue_sponge",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_sponge",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sponge",
+      "title": "Sponge",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran) - Present$(br2)$(l)Habitat:$() Marine$(br2)>Animalia$(br)>$(o)Porifera"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Sponge",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blue_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blue_sponge": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Brown Sponge",
+      "enable_visualize": false,
+      "previewScale": 1.14,
+      "previewCentre": [0.5,1.087,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:brown_sponge"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Orange Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.359,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:orange_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:orange_sponge": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pink Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.063,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:pink_sponge"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Red Sponge",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:red_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:red_sponge": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "White Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.393,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            " "
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:white_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:white_sponge": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Branched Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.109,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:branched_sponge"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Dark Pink Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,0.95,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:dark_pink_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:dark_pink_sponge": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Fire Sponge",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:dark_orange_sponge"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:dark_orange_sponge": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Yellow Sponge",
+      "enable_visualize": false,
+      "previewCentre": [0.5,0.701,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:yellow_sponge"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sponge",
+      "type": "text",
+      "text": "Sponges are basal animals that are multicellular organisms with bodies full of pores which allows water to circulate through it. They typically grow on the ocean floor and are generally filter feeders, feeding by filtering out food particles from the water that flows through them. Sponges are possibly the oldest continuously-existing family of macroscopic life on the planet, having more or less evolved into recognisable forms by the Ediacaran period."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sponge",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/sponge"
+    }
+  ]
 }

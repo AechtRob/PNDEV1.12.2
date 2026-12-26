@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Petriellales",
+      "name": "佩氏蕨",
       "enable_visualize": false,
+      "previewScale": 1.633,
+      "previewCentre": [0.5,1.196,0.5],
       "multiblock": {
         "pattern": [
           [

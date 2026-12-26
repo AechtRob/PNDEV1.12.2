@@ -1,5 +1,5 @@
 {
-	"name": "Reef, Sponge",
+	"name": "Sponge Reef",
 	"read_by_default": true,
 	"icon": "lepidodendron:sponge_reef",
 	"category": "lepidodendron:statics",
@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Sponge",
+		  "name": "Sponge Reef",
 		  "enable_visualize": false,
+		  "previewCentre": [2.355,1.981,1.608],
 		  "multiblock": {
 		    "pattern": [
 		      [

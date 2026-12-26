@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Homopleura sp.",
+		  "name": "Homopleura Rudist",
 		  "enable_visualize": false,
+		  "previewScale": 1.485,
+		  "previewCentre": [0.5,1.008,0.5],
 		  "multiblock": {
 		    "pattern": [
 		      [

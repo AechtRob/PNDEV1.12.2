@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Ancient Rose",
+      "name": "古代玫瑰",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

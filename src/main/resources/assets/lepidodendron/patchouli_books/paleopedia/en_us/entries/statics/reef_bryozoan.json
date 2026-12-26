@@ -1,5 +1,5 @@
 {
-	"name": "Reef, Bryozoan",
+	"name": "Bryozoan Reef",
 	"read_by_default": true,
 	"icon": "lepidodendron:bryozoan_reef",
 	"category": "lepidodendron:statics",
@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Stenolaemata",
+			"name": "Bryozoan Reef",
 			"enable_visualize": false,
+			"previewCentre": [1.499,2,1.224],
 			"multiblock": {
 				"pattern": [
 					[ "   ","   ","   " ],

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Xenocladia",
       "enable_visualize": false,
+      "previewCentre": [0.489,3.614,1.202],
       "multiblock": {
         "pattern": [
           ["  ","  "],

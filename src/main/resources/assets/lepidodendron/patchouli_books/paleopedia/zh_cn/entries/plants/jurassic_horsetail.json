@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Jurassic Horsetail",
+      "name": "侏罗纪木贼",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

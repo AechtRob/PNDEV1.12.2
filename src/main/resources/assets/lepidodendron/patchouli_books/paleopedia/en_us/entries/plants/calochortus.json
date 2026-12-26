@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -37,6 +38,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.518,1.083,0.545],
       "multiblock": {
         "pattern": [
           [
@@ -59,6 +61,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -81,6 +84,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.519,1.088,0.545],
       "multiblock": {
         "pattern": [
           [
@@ -103,6 +107,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -125,6 +130,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.519,1.086,0.545],
       "multiblock": {
         "pattern": [
           [
@@ -147,6 +153,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -169,6 +176,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.518,1.083,0.545],
       "multiblock": {
         "pattern": [
           [
@@ -191,6 +199,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -213,6 +222,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calochortus",
       "enable_visualize": false,
+      "previewCentre": [0.519,1.092,0.545],
       "multiblock": {
         "pattern": [
           [

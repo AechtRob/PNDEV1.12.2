@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bellendena",
       "enable_visualize": false,
+      "previewScale": 1.531,
+      "previewCentre": [0.5,1.984,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -41,6 +43,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bellendena (Flowers)",
       "enable_visualize": false,
+      "previewScale": 1.4,
+      "previewCentre": [0.5,2.079,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -67,6 +71,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bellendena (Seeds)",
       "enable_visualize": false,
+      "previewScale": 1.361,
+      "previewCentre": [0.5,2.068,0.5],
       "multiblock": {
         "pattern": [
           [

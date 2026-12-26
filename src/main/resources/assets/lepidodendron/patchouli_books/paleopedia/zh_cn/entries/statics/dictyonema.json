@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "D. retiforme",
+			"name": "网格笔石",
 			"enable_visualize": false,
+			"previewScale": 1.114,
+			"previewCentre": [0.5,1.228,0.5],
 			"multiblock": {
 				"pattern": [
 					[ " " ],

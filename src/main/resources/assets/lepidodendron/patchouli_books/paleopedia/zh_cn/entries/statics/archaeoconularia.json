@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "A. insignis",
+			"name": "古锥石",
 			"enable_visualize": false,
+			"previewCentre": [0.5,1.121,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

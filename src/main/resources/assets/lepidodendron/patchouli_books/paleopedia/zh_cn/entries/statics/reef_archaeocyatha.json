@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.762,1.638],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -49,8 +50,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.762,1.638],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -85,8 +87,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.359,1.762,1.64],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -121,8 +124,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.762,1.641],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -157,8 +161,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.762,1.64],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -193,8 +198,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.357,1.763,1.64],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -229,8 +235,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.762,1.64],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -265,8 +272,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.336,1.737,1.615],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -301,8 +309,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.379,1.762,1.594],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -337,8 +346,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.4,1.762,1.651],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -373,8 +383,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.332,1.762,1.645],
 		  "multiblock": {
 		    "pattern": [
 		      [
@@ -409,8 +420,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Archaeocyatha",
+		  "name": "古杯礁",
 		  "enable_visualize": false,
+		  "previewCentre": [1.358,1.761,1.638],
 		  "multiblock": {
 		    "pattern": [
 		      [

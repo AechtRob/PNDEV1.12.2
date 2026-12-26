@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Ctenis",
       "enable_visualize": false,
+      "previewCentre": [1.5,3.197,0.5],
       "multiblock": {
         "pattern": [
           [

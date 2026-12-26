@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Aethophyllum",
       "enable_visualize": false,
+      "previewCentre": [0.499,3.5,0.801],
       "multiblock": {
         "pattern": [
           ["C "],

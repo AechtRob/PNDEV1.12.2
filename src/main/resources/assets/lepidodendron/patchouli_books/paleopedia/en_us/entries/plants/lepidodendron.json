@@ -600,8 +600,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Lepidodendron 1",
+      "name": "Lepidodendron",
       "enable_visualize": false,
+      "previewCentre": [2.5,8.893,2.5],
       "multiblock": {
         "pattern": [
           [
@@ -756,8 +757,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Young Lepidodendron 2",
+      "name": "Lepidodendron",
       "enable_visualize": false,
+      "previewCentre": [1.5,5.156,1.5],
       "multiblock": {
         "pattern": [
           [

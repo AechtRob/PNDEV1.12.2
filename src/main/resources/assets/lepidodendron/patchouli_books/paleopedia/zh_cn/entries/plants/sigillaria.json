@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Sigillaria",
       "enable_visualize": false,
+      "previewCentre": [3.5,17.167,1.5],
       "multiblock": {
         "pattern": [
           [

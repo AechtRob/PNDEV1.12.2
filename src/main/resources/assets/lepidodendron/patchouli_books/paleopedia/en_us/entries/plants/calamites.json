@@ -688,6 +688,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Calamites",
       "enable_visualize": false,
+      "previewCentre": [2.5,9.894,2.5],
       "multiblock": {
         "pattern": [
           [

@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Red-Seeded Caytoniales",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.626,0.5],
       "multiblock": {
         "pattern": [
           [

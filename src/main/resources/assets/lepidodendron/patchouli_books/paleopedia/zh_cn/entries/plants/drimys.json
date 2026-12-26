@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Drimys",
+      "name": "林仙",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.747,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -45,8 +46,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Drimys (Flowers)",
+      "name": "林仙 (Flowers)",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.743,0.5],
       "multiblock": {
         "pattern": [
           [

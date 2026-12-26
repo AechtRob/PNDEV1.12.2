@@ -1,100 +1,176 @@
 {
-	"name": "Blastoids",
-	"read_by_default": true,
-	"icon": "lepidodendron:blastoid_1",
-	"category": "lepidodendron:statics",
-	"turnin": "lepidodendron:pf_adv_book_blastoids",
-	"pages": [
-		{
-			"trigger": "lepidodendron:pf_adv_book_blastoids",
-			"title": "Blastoids",
-			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Blastozoa$(br)>$(o)Blastoidea"
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_1"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_1": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_2"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_2": 0
-		  }
-		},
-		{
-		  "type": "lepidodendron:plant_variant",
-		  "name": "Blastoidea",
-		  "enable_visualize": false,
-		  "multiblock": {
-		    "pattern": [
-		      [
-		        "1"
-		      ],
-		      [
-		        "0"
-		      ]
-		    ],
-		    "mapping": {
-		      "0": "minecraft:air",
-		      "1": "lepidodendron:blastoid_3"
-		    }
-		  },
-		  "modelSlots": {
-		    "lepidodendron:blastoid_3": 0
-		  }
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_blastoids",
-			"type": "text",
-			"text": "Blastoids are a type of stemmed echinoderm that arose sometime around the Middle Ordovician, surviving until the Upper-most Permian before going extinct during the P-T Extinction Event. They had what looked like a bud at the end of their stalks and coincided with crinoids, although the crinoids were much more diverse and longer lasting, surviving beyond the Periman. Blastoids were high level suspension feeders, feeding on plankton that drifted by. "
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_blastoids",
-			"type": "text",
-			"text": "The class name derives from the Greek words 'blastós', to mean 'bud'; and 'eîdos', to mean 'form/like'."
-		},
-		{
-			"advancement": "lepidodendron:pf_adv_book_blastoids",
-			"type": "text",
-			"text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
-		},
-		{
-			"type": "lepidodendron:locations",
-			"subject": "statics/blastoids"
-		}
-	]
+  "name": "Blastoids",
+  "read_by_default": true,
+  "icon": "lepidodendron:blastoid_1",
+  "category": "lepidodendron:statics",
+  "turnin": "lepidodendron:pf_adv_book_blastoids",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_blastoids",
+      "title": "Blastoids",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Blastozoa$(br)>$(o)Blastoidea"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Blastoid",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.102,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_1[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_1": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Blue Blastoid",
+      "enable_visualize": false,
+      "previewCentre": [0.5,1.088,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_1[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_1": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Green Blastoid",
+      "enable_visualize": false,
+      "previewScale": 1.485,
+      "previewCentre": [0.5,1.083,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_2[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_2": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Green Blastoid",
+      "enable_visualize": false,
+      "previewScale": 1.441,
+      "previewCentre": [0.5,1.09,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_2[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_2": 1
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Yellow Blastoid",
+      "enable_visualize": false,
+      "previewScale": 1.101,
+      "previewCentre": [0.5,1.078,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_3[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_3": 0
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Yellow Blastoid",
+      "enable_visualize": false,
+      "previewScale": 1.089,
+      "previewCentre": [0.5,1.084,0.5],
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "lepidodendron:blastoid_3[facing=up]"
+        }
+      },
+      "modelSlots": {
+        "lepidodendron:blastoid_3": 1
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_blastoids",
+      "type": "text",
+      "text": "Blastoids are a type of stemmed echinoderm that arose sometime around the Middle Ordovician, surviving until the Upper-most Permian before going extinct during the P-T Extinction Event. They had what looked like a bud at the end of their stalks and coincided with crinoids, although the crinoids were much more diverse and longer lasting, surviving beyond the Periman. Blastoids were high level suspension feeders, feeding on plankton that drifted by. "
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_blastoids",
+      "type": "text",
+      "text": "The class name derives from the Greek words 'blastós', to mean 'bud'; and 'eîdos', to mean 'form/like'."
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_blastoids",
+      "type": "text",
+      "text": "$(l)Eats:$() N/A$(br)$(l)Breeds with:$() N/A$(br)$(l)Egg Type:$() N/A$(br)$(l)Method of Obtaining:$() Shears"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "statics/blastoids"
+    }
+  ]
 }

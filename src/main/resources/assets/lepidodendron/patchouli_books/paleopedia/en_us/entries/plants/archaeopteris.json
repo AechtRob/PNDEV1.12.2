@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Archaeopteris",
       "enable_visualize": false,
+      "previewCentre": [9.5,16.845,9.5],
       "multiblock": {
         "pattern": [
           ["                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   ", "                   "],

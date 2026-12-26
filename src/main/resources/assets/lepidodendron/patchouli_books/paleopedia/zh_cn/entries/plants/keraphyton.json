@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Keraphyton",
+      "name": "角蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.807,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "E. brachiatus",
+			"name": "埃希马特海百合",
 			"enable_visualize": false,
+			"previewCentre": [0.5,1.171,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

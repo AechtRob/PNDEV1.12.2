@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "M. sculptilis",
+		  "name": "Micromitra Brachiopod",
 		  "enable_visualize": false,
+		  "previewScale": 1.181,
+		  "previewCentre": [0.569,0.805,0.421],
 		  "multiblock": {
 		    "pattern": [
 		      [

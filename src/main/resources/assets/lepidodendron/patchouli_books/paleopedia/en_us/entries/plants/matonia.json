@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Small Matonia",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.084,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -38,6 +39,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Large Matonia",
       "enable_visualize": false,
+      "previewCentre": [0.524,1.734,0.402],
       "multiblock": {
         "pattern": [
           [

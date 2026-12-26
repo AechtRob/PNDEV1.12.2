@@ -15,6 +15,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Paleoenkianthus",
       "enable_visualize": false,
+      "previewScale": 1.69,
+      "previewCentre": [0.5,1.196,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -40,6 +42,8 @@
       "type": "lepidodendron:plant_variant",
       "name": "Paleoenkianthus",
       "enable_visualize": false,
+      "previewScale": 1.531,
+      "previewCentre": [0.5,1.23,0.5],
       "multiblock": {
         "pattern": [
           [

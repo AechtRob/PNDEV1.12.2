@@ -37,6 +37,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Large Drosera",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.609,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,10 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Cornulitida",
+		  "name": "角管虫",
 		  "enable_visualize": false,
+		  "previewScale": 1.441,
+		  "previewCentre": [0.503,1.271,0.91],
 		  "multiblock": {
 		    "pattern": [
 		      [

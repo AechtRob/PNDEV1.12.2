@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "M. konincki",
+			"name": "Macrocrinus",
 			"enable_visualize": false,
+			"previewCentre": [0.5,1.89,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

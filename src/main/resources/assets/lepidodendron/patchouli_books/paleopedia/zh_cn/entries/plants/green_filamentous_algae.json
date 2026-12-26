@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Green Filamentous Algae",
+      "name": "绿丝藻",
       "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [0.5,2.082,0.5],
       "multiblock": {
         "pattern": [
           ["1"],

@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Paurodendron",
+      "name": "保尔石松",
       "enable_visualize": false,
+      "previewScale": 1.21,
+      "previewCentre": [0.5,1.309,0.5],
       "multiblock": {
         "pattern": [
           [

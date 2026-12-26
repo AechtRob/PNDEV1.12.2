@@ -13,8 +13,10 @@
 		},
         {
           "type": "lepidodendron:plant_variant",
-          "name": "C. undulata",
+          "name": "Capsospongia",
           "enable_visualize": false,
+          "previewScale": 1.361,
+          "previewCentre": [0.5,0.933,0.5],
           "multiblock": {
             "pattern": [
               [

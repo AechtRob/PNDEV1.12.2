@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Yew",
       "enable_visualize": false,
+      "previewCentre": [10.5,13.31,10.5],
       "multiblock": {
         "pattern": [
           [

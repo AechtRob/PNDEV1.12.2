@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Santaniella",
+      "name": "圣安娜花",
       "enable_visualize": false,
+      "previewScale": 1.089,
+      "previewCentre": [0.5,1.354,0.5],
       "multiblock": {
         "pattern": [
           [

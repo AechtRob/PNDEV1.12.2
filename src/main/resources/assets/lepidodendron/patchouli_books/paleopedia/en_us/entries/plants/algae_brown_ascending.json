@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Brown Ascending Algae",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.074,0.5],
       "multiblock": {
         "pattern": [
           [

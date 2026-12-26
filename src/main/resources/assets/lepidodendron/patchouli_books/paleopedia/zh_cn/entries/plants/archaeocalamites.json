@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Archaeocalamites",
+      "name": "古芦木",
       "enable_visualize": false,
+      "previewCentre": [1.5,3.707,1.5],
       "multiblock": {
         "pattern": [
           ["   ","   ","   "],

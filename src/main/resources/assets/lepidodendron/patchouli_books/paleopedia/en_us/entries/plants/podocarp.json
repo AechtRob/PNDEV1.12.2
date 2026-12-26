@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Spindly Podocarp",
       "enable_visualize": false,
+      "previewCentre": [3.5,17.017,3],
       "multiblock": {
         "pattern": [
           [

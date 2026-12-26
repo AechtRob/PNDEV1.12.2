@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Schilderia",
       "enable_visualize": false,
+      "previewCentre": [8.5,13.893,7.5],
       "multiblock": {
         "pattern": [
           ["               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               ", "               "],

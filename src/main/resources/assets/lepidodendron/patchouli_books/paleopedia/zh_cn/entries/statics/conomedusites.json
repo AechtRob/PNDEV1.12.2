@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "C. lobatus",
+		  "name": "锥似水母",
 		  "enable_visualize": false,
+		  "previewCentre": [0.574,0.543,0.469],
 		  "multiblock": {
 		    "pattern": [
 		      [

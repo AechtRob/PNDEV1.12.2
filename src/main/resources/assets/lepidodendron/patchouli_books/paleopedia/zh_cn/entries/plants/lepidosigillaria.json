@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Lepidosigillaria",
+      "name": "鳞印木",
       "enable_visualize": false,
+      "previewCentre": [0.5,3.182,0.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "O. disjuncta, M. dorus",
+		  "name": "欧以兹虫／玛格丽塔藻",
 		  "enable_visualize": false,
+		  "previewCentre": [0.513,1,0.415],
 		  "multiblock": {
 		    "pattern": [
 		      [

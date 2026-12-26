@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Paeonia sp.",
+      "name": "牡丹",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.404,0.5],
       "multiblock": {
         "pattern": [
           [

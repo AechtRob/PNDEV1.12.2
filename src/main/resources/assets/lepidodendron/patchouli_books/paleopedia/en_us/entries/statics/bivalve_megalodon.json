@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Megalodon sp.",
+		  "name": "Megalodon Bivalve",
 		  "enable_visualize": false,
+		  "previewCentre": [0.536,0.659,0.54],
 		  "multiblock": {
 		    "pattern": [
 		      [

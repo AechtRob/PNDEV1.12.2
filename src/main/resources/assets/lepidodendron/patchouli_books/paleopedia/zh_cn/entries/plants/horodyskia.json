@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Horodyskia",
+      "name": "霍氏串珠",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -29,15 +29,11 @@
         "lepidodendron:horodyskia": 0
       },
       "previewScale": 2.65,
-      "previewCentre": [
-        0.436,
-        0,
-        0.308
-      ]
+      "previewCentre": [0.454,-0.133,0.291]
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Horodyskia",
+      "name": "霍氏串珠",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -53,11 +49,7 @@
         "lepidodendron:horodyskia": 2
       },
       "previewScale": 1.32,
-      "previewCentre": [
-        0.546,
-        0,
-        0.5
-      ]
+      "previewCentre": [0.546,-0.269,0.5]
     },
     {
       "advancement": "lepidodendron:pf_adv_book_horodyskia",

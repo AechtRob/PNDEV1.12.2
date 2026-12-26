@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Cycadopteris",
       "enable_visualize": false,
+      "previewCentre": [2.5,5.166,3.5],
       "multiblock": {
         "pattern": [
           [

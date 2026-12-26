@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Maple",
       "enable_visualize": false,
+      "previewCentre": [6.333,11.066,7.437],
       "multiblock": {
         "pattern": [
           [

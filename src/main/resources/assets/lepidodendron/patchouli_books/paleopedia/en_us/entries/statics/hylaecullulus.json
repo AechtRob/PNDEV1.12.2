@@ -13,7 +13,7 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "H. fordi",
+			"name": "Hylaecullulus",
 			"enable_visualize": false,
 			"multiblock": {
 				"pattern": [

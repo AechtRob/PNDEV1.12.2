@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sphenopteris Fern",
+      "name": "楔羊齿蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.377,0.5],
       "multiblock": {
         "pattern": [
           [
@@ -41,8 +42,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Sphenopteris Fern",
+      "name": "楔羊齿蕨",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.279,0.5],
       "multiblock": {
         "pattern": [
           [

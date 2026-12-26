@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Grypania",
+      "name": "卷曲藻",
       "enable_visualize": false,
+      "previewCentre": [0.402,0.91,0.38],
       "multiblock": {
         "pattern": [
           [

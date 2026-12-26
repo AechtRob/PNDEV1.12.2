@@ -13,7 +13,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Nothofagus",
+      "name": "Southern Beech",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

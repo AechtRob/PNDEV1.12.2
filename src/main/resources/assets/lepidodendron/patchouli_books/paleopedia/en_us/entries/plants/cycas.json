@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Bushy Cycad",
       "enable_visualize": false,
+      "previewCentre": [0.5,2.094,0.5],
       "multiblock": {
         "pattern": [
           [

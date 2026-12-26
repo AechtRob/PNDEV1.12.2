@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Mirovia",
       "enable_visualize": false,
+      "previewCentre": [4.5,10.593,4.5],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,9 @@
 		},
 		{
 		  "type": "lepidodendron:plant_variant",
-		  "name": "Texicaprina sp.",
+		  "name": "Texicaprina Rudist",
 		  "enable_visualize": false,
+		  "previewCentre": [0.453,0.734,0.465],
 		  "multiblock": {
 		    "pattern": [
 		      [

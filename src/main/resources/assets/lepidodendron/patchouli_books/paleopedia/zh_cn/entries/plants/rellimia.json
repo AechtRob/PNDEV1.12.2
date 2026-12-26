@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Rellimia",
+      "name": "瑞利木",
       "enable_visualize": false,
+      "previewScale": 1.463,
+      "previewCentre": [0.5,1.18,0.5],
       "multiblock": {
         "pattern": [
           [

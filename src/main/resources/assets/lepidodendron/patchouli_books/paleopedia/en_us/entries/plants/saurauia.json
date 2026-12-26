@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Saurauia",
       "enable_visualize": false,
+      "previewCentre": [5.227,8.795,5.197],
       "multiblock": {
         "pattern": [
           [

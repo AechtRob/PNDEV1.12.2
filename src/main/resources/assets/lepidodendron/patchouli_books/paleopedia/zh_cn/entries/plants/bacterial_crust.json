@@ -13,8 +13,9 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Bacterial Crust",
+      "name": "菌壳",
       "enable_visualize": false,
+      "previewCentre": [0.5,0.572,0.5],
       "multiblock": {
         "pattern": [
           [

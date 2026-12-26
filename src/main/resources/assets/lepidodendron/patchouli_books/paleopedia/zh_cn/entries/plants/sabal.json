@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Fan Palm",
       "enable_visualize": false,
+      "previewCentre": [2.5,7.119,2.5],
       "multiblock": {
         "pattern": [
           [

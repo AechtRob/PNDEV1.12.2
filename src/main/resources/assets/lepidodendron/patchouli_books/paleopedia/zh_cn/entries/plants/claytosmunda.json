@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Claytosmunda",
+      "name": "绒紫萁",
       "enable_visualize": false,
+      "previewScale": 1.38,
+      "previewCentre": [0.5,1.95,0.5],
       "multiblock": {
         "pattern": [
           [

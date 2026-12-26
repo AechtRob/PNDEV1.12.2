@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Flowering Dogwood",
       "enable_visualize": false,
+      "previewCentre": [3.502,5.925,4.51],
       "multiblock": {
         "pattern": [
           [

@@ -13,8 +13,10 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "Y. ascidiformis",
+			"name": "Yarnemia",
 			"enable_visualize": false,
+			"previewScale": 1.815,
+			"previewCentre": [0.505,0.825,0.449],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

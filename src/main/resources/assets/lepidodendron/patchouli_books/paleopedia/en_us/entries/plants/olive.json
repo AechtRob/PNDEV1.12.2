@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Olive",
       "enable_visualize": false,
+      "previewCentre": [6.5,7.503,6.5],
       "multiblock": {
         "pattern": [
           [

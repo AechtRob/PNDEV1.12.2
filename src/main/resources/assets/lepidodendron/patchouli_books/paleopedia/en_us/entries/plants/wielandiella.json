@@ -15,6 +15,7 @@
       "type": "lepidodendron:plant_variant",
       "name": "Wielandiella",
       "enable_visualize": false,
+      "previewCentre": [0.5,1.731,0.5],
       "multiblock": {
         "pattern": [
           [

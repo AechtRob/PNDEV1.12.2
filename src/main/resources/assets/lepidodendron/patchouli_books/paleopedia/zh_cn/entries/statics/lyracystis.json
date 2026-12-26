@@ -13,8 +13,9 @@
 		},
 		{
 			"type": "lepidodendron:plant_variant",
-			"name": "L. radiata",
+			"name": "竖琴海百合",
 			"enable_visualize": false,
+			"previewCentre": [0.5,1.116,0.5],
 			"multiblock": {
 				"pattern": [
 					[ "1" ],

@@ -13,8 +13,10 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Stalked Algae",
+      "name": "柄状藻",
       "enable_visualize": false,
+      "previewScale": 1.256,
+      "previewCentre": [0.5,0.824,0.5],
       "multiblock": {
         "pattern": [
           [

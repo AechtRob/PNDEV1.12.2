@@ -13,25 +13,74 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Reed-like Equisetites",
+      "name": "似苇拟木贼",
       "enable_visualize": false,
+      "previewCentre": [1.5,5.033,1.5],
       "multiblock": {
         "pattern": [
-          ["   "," B ","   "],
-          ["   "," A ","   "],
-          ["WWW","WCW","WWW"],
-          ["WWW","WCW","WWW"],
-          ["WWW","WCW","WWW"],
-          ["WWW","WCW","WWW"],
-          ["WWW","W0W","WWW"],
-          ["   ","   ","   "]
+          [
+            "   ",
+            " B ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " D ",
+            "   "
+          ],
+          [
+            "   ",
+            " A ",
+            "   "
+          ],
+          [
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "WCW",
+            "WWW"
+          ],
+          [
+            "WWW",
+            "W0W",
+            "WWW"
+          ],
+          [
+            "   ",
+            "   ",
+            "   "
+          ]
         ],
         "mapping": {
           "0": "lepidodendron:equisetites_reed_stem[level=0]",
           "A": "lepidodendron:equisetites_reed[age=0,water=true]",
           "B": "lepidodendron:equisetites_reed_shoot_spore[age=0]",
           "C": "lepidodendron:equisetites_reed_stem[level=0]",
-          "W": "minecraft:water[level=0]"
+          "W": "minecraft:water[level=0]",
+          "D": "lepidodendron:equisetites_reed[age=0,water=false]"
         }
       }
     },
