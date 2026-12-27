@@ -172,9 +172,7 @@ public class LepidodendronConfig {
     public static String[] palaeopediaMinecraftBiomes = new String[0];
     public static boolean palaeopediaReadBiomeSpawns = true;
     public static String[] palaeopediaMinecraftPlantChapter = new String[0];
-    public static String[] palaeopediaMinecraftRanges = new String[0];
     public static String[] palaeopediaMinecraftLife = new String[0];
-    public static String[] palaeopediaOverworldPlants = new String[0];
     public static boolean genAllPlants = false;
     public static boolean genAllPlantsModern = false;
 
