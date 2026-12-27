@@ -241,7 +241,7 @@ public class BlockRhyniaWaterSpore extends ElementsLepidodendronMod.ModElement {
 					if (spread > 100) {
 						spread = 100;
 					}
-					if (canSurviveAt(world, targetBlock)) {
+					if (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1 - (spread / 100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
 							world.setBlockState(targetBlock, BlockRhyniaWaterSpore.block.getDefaultState(), 3);
 						}

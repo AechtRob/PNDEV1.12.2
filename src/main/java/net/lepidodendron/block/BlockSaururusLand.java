@@ -224,10 +224,10 @@ public class BlockSaururusLand extends ElementsLepidodendronMod.ModElement {
 					if (Math.random() > 0.5) {spread = 1;} //lower the chance
 					if (canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
-							world.setBlockState(targetBlock, BlockSaururusWater.block.getDefaultState(), 3);
+							world.setBlockState(targetBlock, BlockSaururusLand.block.getDefaultState(), 3);
 						}
 					}
-					else if (BlockSaururusWater.BlockCustom.canSurviveAt(world, targetBlock)) {
+					else if (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && BlockSaururusWater.BlockCustom.canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
 							world.setBlockState(targetBlock, BlockSaururusWater.block.getDefaultState(), 3);
 						}

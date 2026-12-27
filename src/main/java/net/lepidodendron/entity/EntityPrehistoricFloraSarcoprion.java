@@ -432,13 +432,13 @@ public class EntityPrehistoricFloraSarcoprion extends EntityPrehistoricFloraAgea
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double upperbackverticallinedepth(String variant) { return supportDepth(1.833064, variant); }
     public static double upperbacklineoffset(String variant) { return 0.024764 * getScaler(variant); }
-    public static double upperbacklineoffsetperpendiular(String variant) { return -0.708 * getScaler(variant); }
+    public static double upperbacklineoffsetperpendiular(String variant) { return 0.292 * getScaler(variant); }
     public static double lowerfrontverticallinedepth(String variant) { return supportDepth(1.92904, variant); }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(String variant) { return supportDepth(1.804224, variant); }
     public static double lowerbacklineoffset(String variant) { return 0.024764 * getScaler(variant); }
-    public static double lowerbacklineoffsetperpendiular(String variant) { return -0.708 * getScaler(variant); }
+    public static double lowerbacklineoffsetperpendiular(String variant) { return 0.292 * getScaler(variant); }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
         return "female".equalsIgnoreCase(variant)

@@ -517,6 +517,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getTriassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockBacterialCrust.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockGlossophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockStiffCycadSapling.block).toString(),

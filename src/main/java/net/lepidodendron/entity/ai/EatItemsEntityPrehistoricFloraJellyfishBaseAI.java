@@ -6,8 +6,6 @@ import net.minecraft.entity.Entity;
 import net.minecraft.entity.ai.EntityAIBase;
 import net.minecraft.entity.item.EntityItem;
 import net.minecraft.util.EntitySelectors;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.RayTraceResult;
 import net.minecraftforge.oredict.OreDictionary;
 
 import java.util.Comparator;
@@ -75,17 +73,7 @@ public class EatItemsEntityPrehistoricFloraJellyfishBaseAI extends EntityAIBase 
     }
 
     public boolean cantReachItem(Entity item) {
-        RayTraceResult rayTrace = this.entity.world.rayTraceBlocks(this.entity.getPositionVector().add(0, this.entity.height / 2, 0), item.getPositionVector().add(0, item.height / 2, 0), false);
-        if (rayTrace != null && rayTrace.hitVec != null) {
-            BlockPos sidePos = rayTrace.getBlockPos();
-            BlockPos pos = new BlockPos(rayTrace.hitVec);
-            if (!this.entity.world.isAirBlock(pos) || !this.entity.world.isAirBlock(sidePos)) {
-                return true;
-            } else {
-                return rayTrace.typeOfHit != RayTraceResult.Type.MISS;
-            }
-        }
-        return false;
+        return Functions.isDroppedFoodObstructed(this.entity, item);
     }
 
     public class ItemsSorter implements Comparator<Entity> {

@@ -117,9 +117,7 @@ public class BiomeSpawns {
             }
         }
 
-        if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_ocean_coral")
-            || biomeID.equalsIgnoreCase("lepidodendron:jurassic_ocean_rafts"))
-        {
+        if (SpawnLocations.canGenerateJurassicRaft(biome)) {
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
             spawnListJoiner.add("lepidodendron:prehistoric_flora_dorygnathus");
             mobList = spawnListJoiner.toArray(mobList);

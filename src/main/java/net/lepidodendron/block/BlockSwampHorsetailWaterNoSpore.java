@@ -241,7 +241,7 @@ public class BlockSwampHorsetailWaterNoSpore extends ElementsLepidodendronMod.Mo
 					if (Math.random() > 0.5) {
 						spread = 1;
 					} //lower the chance
-					if (canSurviveAt(world, targetBlock)) {
+					if (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1 - (spread / 100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
 							world.setBlockState(targetBlock, BlockSwampHorsetailWaterNoSpore.block.getDefaultState(), 3);
 						}

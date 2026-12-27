@@ -44,10 +44,10 @@ public class EntityPrehistoricFloraGuizhouichthyosaurus extends EntityPrehistori
 
 	public EntityPrehistoricFloraGuizhouichthyosaurus(World world) {
 		super(world);
-		setSize(2.7F, 1.2F);
+		setSize(1.5F, 1.0F);
 		minWidth = 0.2F;
-		maxWidth = 2.7F;
-		maxHeight = 1.2F;
+		maxWidth = 1.5F;
+		maxHeight = 1.0F;
 		maxHealthAgeable = 55.0D;
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();

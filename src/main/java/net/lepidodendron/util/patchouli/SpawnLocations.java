@@ -1,6 +1,8 @@
 package net.lepidodendron.util.patchouli;
 
 import net.lepidodendron.util.EnumBiomeTypeCambrian;
+import net.lepidodendron.util.EnumBiomeTypeJurassic;
+import net.lepidodendron.world.biome.jurassic.BiomeJurassic;
 import net.lepidodendron.world.biome.EntityLists;
 import net.lepidodendron.world.biome.cambrian.BiomeCambrian;
 import net.minecraft.util.ResourceLocation;
@@ -85,13 +87,14 @@ public class SpawnLocations {
         }
 
         if (mobID.equalsIgnoreCase("lepidodendron:prehistoric_flora_dorygnathus")) {
-            if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_ocean_rafts")
-                    || biomeID.equalsIgnoreCase("lepidodendron:jurassic_ocean_coral"))
-            {
-                spawns = true;
-            }
+            return canGenerateJurassicRaft(ForgeRegistries.BIOMES.getValue(new ResourceLocation(biomeID)));
         }
         return spawns;
+    }
+
+    // StructureJurassicRaft can summon Dorygnathus at a nest wherever the water is deep enough.
+    static boolean canGenerateJurassicRaft(Biome biome) {
+        return biome instanceof BiomeJurassic && ((BiomeJurassic) biome).getBiomeType() == EnumBiomeTypeJurassic.Ocean;
     }
 
     public static boolean matchMob(String mob, String[] mobList) {

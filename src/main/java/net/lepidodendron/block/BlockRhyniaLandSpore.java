@@ -223,7 +223,7 @@ public class BlockRhyniaLandSpore extends ElementsLepidodendronMod.ModElement {
 					}
 					if (canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
-							world.setBlockState(targetBlock, BlockRhyniaWater.block.getDefaultState(), 3);
+							world.setBlockState(targetBlock, BlockRhyniaLand.block.getDefaultState(), 3);
 						}
 					}
 					//Chance of collapsing:

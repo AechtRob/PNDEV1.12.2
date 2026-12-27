@@ -226,10 +226,10 @@ public class BlockDrepanophycusLand extends ElementsLepidodendronMod.ModElement 
 					if (Math.random() > 0.5) {spread = 1;} //lower the chance
 					if (canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
-							world.setBlockState(targetBlock, BlockDrepanophycusWater.block.getDefaultState(), 3);
+							world.setBlockState(targetBlock, BlockDrepanophycusLand.block.getDefaultState(), 3);
 						}
 					}
-					else if (BlockDrepanophycusWater.BlockCustom.canSurviveAt(world, targetBlock)) {
+					else if (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && BlockDrepanophycusWater.BlockCustom.canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
 							world.setBlockState(targetBlock, BlockDrepanophycusWater.block.getDefaultState(), 3);
 						}

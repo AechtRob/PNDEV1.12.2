@@ -27,6 +27,7 @@ import net.minecraft.util.SoundEvent;
 import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
+import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
@@ -652,4 +653,25 @@ public class Functions {
         return false;
     }
 
+    // Only the dropped item's own surface may obscure its centre. Keep intervening blocks solid.
+    public static boolean isDroppedFoodObstructed(Entity eater, Entity item) {
+        World world = eater.world;
+        Vec3d from = eater.getPositionVector().add(0, eater.height * 0.5D, 0);
+        Vec3d centre = item.getPositionVector().add(0, item.height * 0.5D, 0);
+        RayTraceResult hit = world.rayTraceBlocks(from, centre, false);
+        if (hit == null || hit.typeOfHit == RayTraceResult.Type.MISS) return false;
+
+        BlockPos pos = hit.getBlockPos();
+        if (!new BlockPos(item.posX, item.posY, item.posZ).equals(pos)) return true;
+
+        // Moss can have a full selection box when attached on multiple faces, but no collision.
+        AxisAlignedBB support = world.getBlockState(pos).getCollisionBoundingBox(world, pos);
+        if (support == null) return false;
+        if (pos.getY() + support.maxY > item.getEntityBoundingBox().minY + 1.0E-6D) return true;
+
+        // Snow's selection surface is 1/8 block above its collision surface.
+        Vec3d top = item.getPositionVector().add(0, item.height * 0.95D, 0);
+        RayTraceResult upperHit = world.rayTraceBlocks(from, top, false);
+        return upperHit != null && upperHit.typeOfHit != RayTraceResult.Type.MISS;
+    }
 }

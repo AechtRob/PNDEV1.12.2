@@ -226,10 +226,10 @@ public class BlockBumbudendronLand extends ElementsLepidodendronMod.ModElement {
 					if (Math.random() > 0.5) {spread = 1;} //lower the chance
 					if (canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
-							world.setBlockState(targetBlock, BlockBumbudendronWater.block.getDefaultState(), 3);
+							world.setBlockState(targetBlock, BlockBumbudendronLand.block.getDefaultState(), 3);
 						}
 					}
-					else if (BlockBumbudendronWater.BlockCustom.canSurviveAt(world, targetBlock)) {
+					else if (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && BlockBumbudendronWater.BlockCustom.canSurviveAt(world, targetBlock)) {
 						if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock))) {
 							world.setBlockState(targetBlock, BlockBumbudendronWater.block.getDefaultState(), 3);
 						}

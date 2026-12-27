@@ -337,21 +337,10 @@ public class ModelSarcoprion extends ModelBasePalaeopedia {
 
     public void renderStaticWall(float f) {
         resetToDefaultPose();
-        this.setRotateAngle(tail4, 0.0F, 0.1745F, 0.0F);
-        this.setRotateAngle(tail3, 0.0F, 0.1745F, 0.0F);
-        this.setRotateAngle(tail2, 0.0F, 0.1745F, 0.0F);
-        this.setRotateAngle(tail, 0.0F, 0.1309F, 0.0F);
-        this.setRotateAngle(rightpectoral, 0.0F, 0.0F, -0.2618F);
-        this.setRotateAngle(leftpectoral, 0.0F, 0.0F, 0.2618F);
+        // Centre the back of the skull on the plaque, with the jaw and tooth whorl attached.
+        this.head.setRotationPoint(0.5F, 6.0F, 4.25F);
         this.setRotateAngle(jaw, 0.1745F, 0.0F, 0.0F);
-        this.setRotateAngle(head, 0.0F, -0.0873F, 0.0F);
-        this.setRotateAngle(body2, 0.0F, 0.0873F, 0.0F);
-        this.setRotateAngle(root, -0.1745F, 0.0F, 0.0F);
-        this.root.offsetX = -0.0F;
-        this.root.offsetY = -0.1925006F;
-        this.root.offsetZ = -0.5836376F;
-        this.root.render(0.01F);
-        this.root.offsetX = this.root.offsetY = this.root.offsetZ = 0.0F;
+        this.head.render(0.01F);
         resetToDefaultPose();
     }
 

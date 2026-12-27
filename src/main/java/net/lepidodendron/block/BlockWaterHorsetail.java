@@ -223,7 +223,7 @@ public class BlockWaterHorsetail extends ElementsLepidodendronMod.ModElement {
 					if (spread > 100) {
 						spread = 100;
 					}
-					if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock)) && (canSurviveAt(world, targetBlock))) {
+					if (Math.random() > (1-(spread/100)) && (targetBlock != pos) && (world.isAirBlock(targetBlock)) && (world.getBlockState(targetBlock.down()).getMaterial() == Material.WATER && canSurviveAt(world, targetBlock))) {
 						world.setBlockState(targetBlock, BlockWaterHorsetail.block.getDefaultState(), 3);
 					}
 					//Perhaps the original plant also dies back now, but only if there another plant within 2 blocks (else the colony dies!):
