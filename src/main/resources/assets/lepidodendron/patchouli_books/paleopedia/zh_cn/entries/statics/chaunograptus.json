@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_chaunograptus",
 			"title": "Chaunograptus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Hemichordata$(br)>Graptolithina$(br)>Rhabdopleuridae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Hemichordata$(br)>Graptolithina$(br)>Rhabdopleuridae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

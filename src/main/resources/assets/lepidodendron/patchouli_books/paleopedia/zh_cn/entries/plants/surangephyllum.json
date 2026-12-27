@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_surangephyllum",
       "title": "Surangephyllum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() Seeds"
+      "text": "$(l)Temporal Range:$() Permian$(br)$(l)Propagation:$() Seeds"
     },
     {
       "type": "lepidodendron:plant_variant",

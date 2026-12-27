@@ -43,6 +43,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraPiatnitzkysaurus extends EntityPrehistoricFloraLandCarnivoreBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getHurtLength() {
+		return 20;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_PIATNITZKYSAURUS;
 	}

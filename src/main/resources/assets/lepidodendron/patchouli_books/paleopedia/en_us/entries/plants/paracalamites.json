@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_paracalamites",
       "title": "Paracalamites",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Permian$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+      "text": "$(l)Temporal Range:$() Permian$(br)$(l)Propagation:$() spores$(br)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
     },
     {
       "type": "lepidodendron:plant_variant",

@@ -35,6 +35,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraCotylorhynchus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -75,7 +81,7 @@ public class EntityPrehistoricFloraCotylorhynchus extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 18;
 	}
 
 	@Override

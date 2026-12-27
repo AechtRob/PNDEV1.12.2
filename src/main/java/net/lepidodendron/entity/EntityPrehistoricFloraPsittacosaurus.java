@@ -212,7 +212,7 @@ public class EntityPrehistoricFloraPsittacosaurus extends EntityPrehistoricFlora
 	}
 
 	public int getGrappleLength() {
-		return 42;
+		return 43;
 	}
 
 	@Override

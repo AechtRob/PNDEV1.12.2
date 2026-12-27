@@ -44,6 +44,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, IScreamer, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -61,7 +67,7 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 		maxWidth = 0.316717F;
 		maxHeight = 0.57009F;
 		maxHealthAgeable = 12.0D;
-		SCRATCH_LEFT_ANIMATION = Animation.create(140);
+		SCRATCH_LEFT_ANIMATION = Animation.create(45);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -96,7 +102,7 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, DRINK_ANIMATION, SCRATCH_LEFT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, DRINK_ANIMATION, SCRATCH_LEFT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -128,7 +134,7 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getDrinkLength() {
-		return 200;
+		return 150;
 	}
 
 	@Override
@@ -170,7 +176,7 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 9;
 	}
 
 	@Override
@@ -350,7 +356,7 @@ public class EntityPrehistoricFloraShenzhousaurus extends EntityPrehistoricFlora
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

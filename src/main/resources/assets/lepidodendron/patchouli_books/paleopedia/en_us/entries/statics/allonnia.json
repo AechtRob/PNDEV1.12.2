@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_allonnia",
 			"title": "Allonnia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Eumetazoa (?)$()$(br)>Coeloscleritophora$(br)>Chancelloriida$(br)>Chancelloriidae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>$(o)Eumetazoa (?)$()$(br)>Coeloscleritophora$(br)>Chancelloriida$(br)>Chancelloriidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

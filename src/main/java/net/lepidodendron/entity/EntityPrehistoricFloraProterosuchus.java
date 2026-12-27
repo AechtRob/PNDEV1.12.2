@@ -40,6 +40,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraProterosuchus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getEatLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_PROTEROSUCHUS;
 	}

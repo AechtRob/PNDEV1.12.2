@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 
 	@Override
 	public int getEatLength() {
-		return 32;
+		return 33;
 	}
 
 	@Override

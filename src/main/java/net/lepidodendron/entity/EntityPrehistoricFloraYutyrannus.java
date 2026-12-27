@@ -115,12 +115,12 @@ public class EntityPrehistoricFloraYutyrannus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 100;
+		return 80;
 	} //Threat/roar
 
 	@Override
 	public int getNoiseLength() {
-		return 49;
+		return 45;
 	} //Idle/rumble
 
 	@Override

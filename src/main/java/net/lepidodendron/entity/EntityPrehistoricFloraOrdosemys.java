@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraOrdosemys extends EntityPrehistoricFloraSwimm
 		maxWidth = 0.2F;
 		maxHeight = 0.2F;
 		maxHealthAgeable = 6.0D;
-		EAT_ANIMATION = Animation.create(11);
+		EAT_ANIMATION = Animation.create(12);
 		STAND_ANIMATION = Animation.create(480);
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 		if (FMLCommonHandler.instance().getSide().isClient()) {

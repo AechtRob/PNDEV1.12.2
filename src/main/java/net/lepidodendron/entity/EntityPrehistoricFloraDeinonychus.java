@@ -115,13 +115,13 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 32;
+		return 33;
 	}
 
 
 	@Override
 	public int getRoarLength() {
-		return 32;
+		return 33;
 	} //Idle
 
 	@Override
@@ -136,7 +136,7 @@ public class EntityPrehistoricFloraDeinonychus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

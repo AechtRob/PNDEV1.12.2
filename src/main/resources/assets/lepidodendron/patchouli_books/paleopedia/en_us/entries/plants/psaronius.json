@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_psaronius",
       "title": "Psaronius",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br2)$(l)Growth:$() Grows from this sapling into small, medium, and large tree forms."
+      "text": "$(l)Temporal Range:$() Carboniferous - Permian$(br)$(l)Growth:$() Grows from this sapling into small, medium, and large tree forms."
     },
     {
       "type": "lepidodendron:plant_variant",

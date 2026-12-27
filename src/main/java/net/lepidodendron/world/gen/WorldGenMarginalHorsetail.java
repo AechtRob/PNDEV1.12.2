@@ -1,5 +1,7 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.block.*;
 import net.lepidodendron.item.ItemMarginalHorsetailItem;
 import net.lepidodendron.util.Functions;
@@ -22,7 +24,7 @@ public class WorldGenMarginalHorsetail extends WorldGenerator
         for (int i = 0; i < 64; ++i)
         {
             BlockPos blockpos = position.add(rand.nextInt(4) - rand.nextInt(4), rand.nextInt(4) - rand.nextInt(4), rand.nextInt(4) - rand.nextInt(4));
-            IBlockState iblockstate = worldIn.getBlockState(blockpos.down());
+
 
             if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos)-4
                     && worldIn.isAirBlock(blockpos) && (!worldIn.provider.isNether() || blockpos.getY() < 254)
@@ -34,12 +36,10 @@ public class WorldGenMarginalHorsetail extends WorldGenerator
                 flag = true;
             }
             else if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos)-4
-                    && canReplaceThis(worldIn, blockpos)
-                    && canReplaceThis(worldIn, blockpos.up())
+                    && AquaticPlantPlacement.clearAir(worldIn, blockpos, 2)
                     && (!worldIn.provider.isNether() || blockpos.getY() < 254)
                     && ItemMarginalHorsetailItem.canSurviveAt(worldIn, blockpos)
-                    && (iblockstate.getMaterial() == Material.WATER
-                    && ((Integer)iblockstate.getValue(BlockLiquid.LEVEL)).intValue() == 0))
+                    && (AquaticPlantPlacement.openWater(worldIn, blockpos.down())))
             {
                 Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos, BlockMarginalHorsetailWater.block.getDefaultState(), 2);
                 Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos.up(), BlockMarginalHorsetailWaterTop.block.getDefaultState(), 2);
@@ -50,10 +50,4 @@ public class WorldGenMarginalHorsetail extends WorldGenerator
         return flag;
     }
 
-    public boolean canReplaceThis(World worldIn, BlockPos blockpos) {
-        IBlockState state = worldIn.getBlockState(blockpos);
-        // Water belongs below the emergent stems, never in either stem position.
-        return !state.getMaterial().isLiquid()
-                && (state.getBlock().isReplaceable(worldIn, blockpos) || state.getMaterial() == Material.PLANTS);
-    }
 }

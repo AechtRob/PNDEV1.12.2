@@ -47,6 +47,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraScutellosaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, IScreamer, ITrappableLand {
 
+	@Override
+	public int getGrazeLength() {
+		return 80;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -65,8 +71,8 @@ public class EntityPrehistoricFloraScutellosaurus extends EntityPrehistoricFlora
 		maxWidth = 0.85F;
 		maxHeight = 1.1F;
 		maxHealthAgeable = 14.0D;
-		STAND_ANIMATION = Animation.create(60);
-        ALERT_ANIMATION = Animation.create(200);
+		STAND_ANIMATION = Animation.create(13);
+        ALERT_ANIMATION = Animation.create(62);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -149,7 +155,7 @@ public class EntityPrehistoricFloraScutellosaurus extends EntityPrehistoricFlora
 	}
     @Override
     public Animation[] getAnimations() {
-        return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, DRINK_ANIMATION};
+        return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION};
     }
 	@Override
 	public int getRoarLength() {

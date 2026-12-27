@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_prototaxites",
       "title": "Prototaxites",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding mycelium, sand, rock and dirt, eventually putting up fruiting bodies."
+      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Requires water proximity and spreads to surrounding mycelium, sand, rock and dirt, eventually putting up fruiting bodies."
     },
     {
       "type": "lepidodendron:plant_variant",

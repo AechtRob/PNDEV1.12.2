@@ -68,7 +68,7 @@ public class EntityPrehistoricFloraHescheleria extends EntityPrehistoricFloraAge
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, STAND_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

@@ -2,7 +2,7 @@
   "name": "Giant",
   "read_by_default": true,
   "icon": "minecraft:iron_shovel",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_giant",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_giant",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/giant"
     }
   ]
 }

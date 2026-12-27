@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_inaria",
 			"title": "Inaria",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Deep Marine$(br2)>$(o)Cnidaria (?)$(br)>$(o)Anthozoa (?)"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Deep Marine$(br)>$(o)Cnidaria (?)$(br)>$(o)Anthozoa (?)"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

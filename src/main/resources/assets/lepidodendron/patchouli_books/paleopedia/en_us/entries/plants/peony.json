@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_peony",
       "title": "Peony",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Paleogene (late Oligocene) - present$(br2)$(l)Propagation:$() Apply bone meal to obtain another plant."
+      "text": "$(l)Temporal Range:$() Paleogene (late Oligocene) - present$(br)$(l)Propagation:$() Apply bone meal to obtain another plant."
     },
     {
       "type": "lepidodendron:plant_variant",

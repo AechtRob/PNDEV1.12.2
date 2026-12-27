@@ -94,7 +94,7 @@ public class EntityPrehistoricFloraCarcinosoma extends EntityPrehistoricFloraEur
 
 	@Override
 	public int getAttackLength() {
-		return 50;
+		return 30;
 	}
 
 	protected void initEntityAI() {

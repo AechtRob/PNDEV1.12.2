@@ -40,6 +40,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraHypuronector extends EntityPrehistoricFloraLandClimbingBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 24;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;

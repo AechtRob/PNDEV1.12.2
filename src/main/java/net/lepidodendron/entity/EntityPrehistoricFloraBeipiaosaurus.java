@@ -47,6 +47,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraBeipiaosaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, IScreamer, ITrappableLand {
 
+	@Override
+	public int getGrazeLength() {
+		return 280;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -149,7 +155,7 @@ public class EntityPrehistoricFloraBeipiaosaurus extends EntityPrehistoricFloraL
 	}
     @Override
     public Animation[] getAnimations() {
-        return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, DRINK_ANIMATION};
+        return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION};
     }
 	@Override
 	public int getRoarLength() {

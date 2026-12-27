@@ -35,8 +35,6 @@ public class EntityPrehistoricFloraParioscorpio extends EntityPrehistoricFloraAg
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
-	private Animation animation = NO_ANIMATION;
 
 	public EntityPrehistoricFloraParioscorpio(World world) {
 		super(world);
@@ -87,28 +85,8 @@ public class EntityPrehistoricFloraParioscorpio extends EntityPrehistoricFloraAg
 	}
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION};
 	}
 
 	protected void initEntityAI() {

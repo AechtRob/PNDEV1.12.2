@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_equisetites_reed",
       "title": "Reed-like Equisetites",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Cretaceous$(br2)$(l)Propagation:$() spores$(br2)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Cretaceous$(br)$(l)Propagation:$() spores$(br)$(l)Growth:$() can be planted under water or on land, on dirt, grass, clay or sand"
     },
     {
       "type": "lepidodendron:plant_variant",

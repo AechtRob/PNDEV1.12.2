@@ -78,7 +78,7 @@ public class EntityPrehistoricFloraIguanodon extends EntityPrehistoricFloraLandB
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, DRINK_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, DRINK_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -139,7 +139,7 @@ public class EntityPrehistoricFloraIguanodon extends EntityPrehistoricFloraLandB
 
 	@Override
 	public int getDrinkLength() {
-		return 312;
+		return 313;
 	}
 
 	@Override

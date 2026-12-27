@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraArganaceras extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;

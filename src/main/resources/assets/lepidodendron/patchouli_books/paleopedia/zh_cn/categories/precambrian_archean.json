@@ -1,0 +1,7 @@
+{
+  "name": "太古宙",
+  "description": "距今40.31亿至25亿年",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian",
+  "sortnum": 2
+}

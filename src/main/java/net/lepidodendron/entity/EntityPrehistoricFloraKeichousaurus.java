@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraKeichousaurus extends EntityPrehistoricFloraSwimmingAmphibianBase implements IAdvancementGranter, ITrappableWater {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;

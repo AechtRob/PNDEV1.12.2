@@ -1,0 +1,7 @@
+{
+  "name": "Minecraft 生命",
+  "description": "Minecraft 中的生物与植物。",
+  "icon": "paleopedia:textures/category_icon/icon_minecraft.png",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 1
+}

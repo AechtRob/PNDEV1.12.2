@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraBandringa extends EntityPrehistoricFloraFishB
 	//public static String getHabitat() {return "Aquatic";}
 
 	public int getFeedLength() {
-		return 100;
+		return 118;
 	}
 
 	@Override

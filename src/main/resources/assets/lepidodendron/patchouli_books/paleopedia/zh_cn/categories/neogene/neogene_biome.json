@@ -1,0 +1,7 @@
+{
+  "name": "新近纪生物群系",
+  "description": "新近纪生物群系",
+  "icon": "paleopedia:textures/category_icon/icon_neogene.png",
+  "parent": "lepidodendron:neogene",
+  "sortnum": 2
+}

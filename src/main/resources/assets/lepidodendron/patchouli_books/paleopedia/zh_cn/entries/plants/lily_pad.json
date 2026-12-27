@@ -1,0 +1,47 @@
+{
+  "name": "睡莲",
+  "read_by_default": true,
+  "icon": "minecraft:waterlily",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lily_pad",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lily_pad",
+      "title": "睡莲",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)漂浮在沼泽的水面上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "睡莲",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "W"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:waterlily",
+          "W": "minecraft:water"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lily_pad",
+      "type": "text",
+      "text": "可徒手采集并放在静水上。睡莲可以承受玩家的重量。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lily_pad"
+    }
+  ]
+}

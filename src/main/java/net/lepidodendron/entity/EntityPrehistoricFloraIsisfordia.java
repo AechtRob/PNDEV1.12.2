@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraIsisfordia extends EntityPrehistoricFloraSwim
 		maxWidth = 0.322595F;
 		maxHeight = 0.322595F;
 		maxHealthAgeable = 10.0D;
-		EAT_ANIMATION = Animation.create(30);
+		EAT_ANIMATION = Animation.create(31);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(80);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -75,7 +75,7 @@ public class EntityPrehistoricFloraIsisfordia extends EntityPrehistoricFloraSwim
 
 	@Override
 	public int getRoarLength() {
-		return 51;
+		return 52;
 	}
 
 	@Override

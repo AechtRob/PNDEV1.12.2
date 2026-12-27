@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraAragochersis extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 40;
+		return 20;
 	}
 
 	@Override
@@ -81,7 +81,7 @@ public class EntityPrehistoricFloraAragochersis extends EntityPrehistoricFloraLa
 	}
 
 	public int hideAnimationLength() {
-		return 315;
+		return 300;
 	}
 
 	@Override

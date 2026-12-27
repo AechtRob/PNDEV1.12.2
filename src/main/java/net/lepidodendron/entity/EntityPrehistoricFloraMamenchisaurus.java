@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraMamenchisaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override
@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraMamenchisaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getEatLength() {
-		return 140;
+		return 176;
 	}
 
 	@Override

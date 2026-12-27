@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bellendena",
       "title": "Bellendena",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Produces envelopaable seeds on a flowering and fruiting cycle"
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene (?) - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Produces envelopaable seeds on a flowering and fruiting cycle"
     },
     {
       "type": "lepidodendron:plant_variant",

@@ -1,0 +1,43 @@
+{
+  "name": "滨菊",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:8",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_oxeye_daisy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_oxeye_daisy",
+      "title": "滨菊",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)$(l)生境：$() 平原和繁花森林。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "滨菊",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=oxeye_daisy]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_oxeye_daisy",
+      "type": "text",
+      "text": "在合适的生物群系中对草方块使用骨粉可长出野花。花的种类取决于所处的位置。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/oxeye_daisy"
+    }
+  ]
+}

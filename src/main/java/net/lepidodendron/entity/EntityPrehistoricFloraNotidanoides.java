@@ -35,6 +35,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_NOTIDANOIDES;
 	}

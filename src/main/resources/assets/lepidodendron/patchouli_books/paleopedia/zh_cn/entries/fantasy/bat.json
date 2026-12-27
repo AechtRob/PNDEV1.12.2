@@ -2,7 +2,7 @@
   "name": "Bat",
   "read_by_default": true,
   "icon": "minecraft:leather",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_bat",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_bat",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/bat"
     }
   ]
 }

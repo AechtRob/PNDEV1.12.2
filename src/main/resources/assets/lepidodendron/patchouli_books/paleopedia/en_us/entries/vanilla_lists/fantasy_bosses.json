@@ -1,6 +1,6 @@
 {
   "name": "Bosses",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy/minecraft_life",
   "icon": "minecraft:dragon_egg",
   "sortnum": 6,
   "read_by_default": true,

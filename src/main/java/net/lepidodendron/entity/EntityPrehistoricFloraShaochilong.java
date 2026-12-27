@@ -85,7 +85,7 @@ public class EntityPrehistoricFloraShaochilong extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 50;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -104,7 +104,7 @@ public class EntityPrehistoricFloraShaochilong extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 18;
+		return 15;
 	}
 
 	@Override

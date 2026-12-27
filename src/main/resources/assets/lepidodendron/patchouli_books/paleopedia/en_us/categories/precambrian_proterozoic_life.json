@@ -1,0 +1,7 @@
+{
+  "name": "Proterozoic Life",
+  "description": "Proterozoic Life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_proterozoic",
+  "sortnum": 1
+}

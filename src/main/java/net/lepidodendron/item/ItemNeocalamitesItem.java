@@ -1,6 +1,8 @@
 
 package net.lepidodendron.item;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -72,7 +74,7 @@ public class ItemNeocalamitesItem extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public EnumActionResult onItemUse(EntityPlayer player, World worldIn, BlockPos pos, EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ)
 			{
-			if (BlockNeocalamites.block.canPlaceBlockAt(worldIn, pos.up()) && worldIn.isAirBlock(pos.up()))
+			if (BlockNeocalamites.block.canPlaceBlockAt(worldIn, pos.up()) && AquaticPlantPlacement.clearAir(worldIn, pos.up(), 3))
                 {
 	                worldIn.setBlockState(pos.up(), BlockNeocalamites.block.getDefaultState(), 3);
 	                if (worldIn.isAirBlock(pos.up(2))) {
@@ -89,22 +91,13 @@ public class ItemNeocalamitesItem extends ElementsLepidodendronMod.ModElement {
                     return EnumActionResult.SUCCESS;
                 }
                	else {
-	               	if (BlockNeocalamitesStem.block.canPlaceBlockAt(worldIn, pos.up()))
-	                {
-	                   // worldIn.setBlockState(pos.up(), BlockNeocalamitesStem.block.getDefaultState(), 3);
-	                    
-						int colWater = 1;
-						while (colWater < 6 && isWaterBlock(worldIn, pos.up(colWater))) {
-				    		//Check the water column:
-				    		if (!(worldIn.isAirBlock(pos.up(colWater + 1))
-				    		 	|| worldIn.getBlockState(pos.up(colWater + 1)).getBlock() == BlockNeocalamites.block))
-				    		{
-				    			worldIn.setBlockState(pos.up(colWater), BlockNeocalamitesStem.block.getDefaultState(), 3);
-				    		}
-				    		colWater = colWater + 1;
-				    	}
-						//System.err.println("colWater:" + colWater);
-				    	if (BlockNeocalamites.block.canPlaceBlockAt(worldIn, pos.up(colWater)) && worldIn.isAirBlock(pos.up(colWater)))
+		int depth = AquaticPlantPlacement.surface(worldIn, pos.up(), 5, 3);
+		if (depth >= 2 && BlockNeocalamitesStem.block.canPlaceBlockAt(worldIn, pos.up())) {
+		    int colWater = depth + 1;
+		    for (int layer = 1; layer < depth; ++layer) {
+		        worldIn.setBlockState(pos.up(layer), BlockNeocalamitesStem.block.getDefaultState(), 3);
+		    }
+		    if (BlockNeocalamites.block.canPlaceBlockAt(worldIn, pos.up(colWater)) && worldIn.isAirBlock(pos.up(colWater)))
 		                {
 			                worldIn.setBlockState(pos.up(colWater), BlockNeocalamites.block.getDefaultState(), 3);
 			                if (worldIn.isAirBlock(pos.up(colWater + 1))) {
@@ -123,7 +116,7 @@ public class ItemNeocalamitesItem extends ElementsLepidodendronMod.ModElement {
 	                    return EnumActionResult.SUCCESS;
 	                }
 	                else {
-	                	if (isWaterBlock(worldIn, pos.up()) && worldIn.isAirBlock(pos.up(2))
+		if (depth == 1 && AquaticPlantPlacement.openWater(worldIn, pos.up())
 						&& (((worldIn.getBlockState(pos).getMaterial() == Material.SAND)
 							|| (worldIn.getBlockState(pos).getMaterial() == Material.GROUND)
 							|| (worldIn.getBlockState(pos).getMaterial() == Material.GRASS)

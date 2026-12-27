@@ -149,7 +149,7 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -181,7 +181,7 @@ public class EntityPrehistoricFloraJinzhousaurus extends EntityPrehistoricFloraB
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 18;
 	}
 
 	@Override

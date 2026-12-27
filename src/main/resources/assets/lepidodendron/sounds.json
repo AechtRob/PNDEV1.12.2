@@ -18201,5 +18201,38 @@
         "stream": false
       }
     ]
+  },
+
+  "microraptor_idle": {
+    "sounds": [
+      {
+        "name": "lepidodendron:microraptor_idle01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:microraptor_idle02",
+        "stream": false
+      }
+    ]
+  },
+  "microraptor_hurt": {
+    "sounds": [
+      {
+        "name": "lepidodendron:microraptor_hurt01",
+        "stream": false
+      },
+      {
+        "name": "lepidodendron:microraptor_hurt02",
+        "stream": false
+      }
+    ]
+  },
+  "microraptor_death": {
+    "sounds": [
+      {
+        "name": "lepidodendron:microraptor_death",
+        "stream": false
+      }
+    ]
   }
 }

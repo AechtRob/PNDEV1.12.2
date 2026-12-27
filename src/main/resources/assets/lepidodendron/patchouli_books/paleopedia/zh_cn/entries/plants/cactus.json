@@ -1,0 +1,46 @@
+{
+  "name": "仙人掌",
+  "read_by_default": true,
+  "icon": "minecraft:cactus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cactus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cactus",
+      "title": "仙人掌",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)生长在沙漠和恶地的沙地上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "仙人掌",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:cactus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cactus",
+      "type": "text",
+      "text": "种在沙子上，四周留空。采收上部后，底部会继续生长。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cactus"
+    }
+  ]
+}

@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraCratochelone extends EntityPrehistoricFloraSw
 		maxWidth = 2.2F;
 		maxHeight = 0.7F;
 		maxHealthAgeable = 50.0D;
-		EAT_ANIMATION = Animation.create(40);
+		EAT_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

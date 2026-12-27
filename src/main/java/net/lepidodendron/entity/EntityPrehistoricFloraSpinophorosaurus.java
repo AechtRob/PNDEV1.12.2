@@ -70,7 +70,7 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 		maxWidth = 2.95F;
 		maxHeight = 4.5F;
 		maxHealthAgeable = 125.0D;
-		TAIL_ANIMATION = Animation.create(210);
+		TAIL_ANIMATION = Animation.create(211);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -147,7 +147,7 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{GRAZE_ANIMATION, HURT_ANIMATION, ATTACK_ANIMATION, NOISE_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION};
+		return new Animation[]{GRAZE_ANIMATION, HURT_ANIMATION, ATTACK_ANIMATION, NOISE_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, TAIL_ANIMATION};
 	}
 
 	@Override
@@ -177,7 +177,7 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getRoarLength() {
-		return 86;
+		return 50;
 	}
 
 	@Override

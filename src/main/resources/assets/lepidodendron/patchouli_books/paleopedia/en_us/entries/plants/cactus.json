@@ -1,0 +1,46 @@
+{
+  "name": "Cactus",
+  "read_by_default": true,
+  "icon": "minecraft:cactus",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cactus",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cactus",
+      "title": "Cactus",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Grows on sand in deserts and badlands."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cactus",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:cactus"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cactus",
+      "type": "text",
+      "text": "Plant a cactus on sand with the sides clear. Harvest the upper blocks to leave the base growing."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cactus"
+    }
+  ]
+}

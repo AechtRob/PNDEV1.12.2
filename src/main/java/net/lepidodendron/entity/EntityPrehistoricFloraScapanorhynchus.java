@@ -83,7 +83,7 @@ public class EntityPrehistoricFloraScapanorhynchus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 9;
+		return 11;
 	}
 
 	@Override

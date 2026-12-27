@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 		maxWidth = 0.201117F;
 		maxHeight = 0.201117F;
 		maxHealthAgeable = 6.0D;
-		EAT_ANIMATION = Animation.create(30);
+		EAT_ANIMATION = Animation.create(31);
 		BASK_ANIMATION = Animation.create(600);
 		YAWN_ANIMATION = Animation.create(80);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -75,7 +75,7 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 
 	@Override
 	public int getRoarLength() {
-		return 51;
+		return 52;
 	}
 
 	@Override

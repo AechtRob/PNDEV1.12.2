@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_dicroidium_e",
       "title": "Dicroidium elongatum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br2)$(l)Propagation:$() Seeds"
+      "text": "$(l)Temporal Range:$() [Permian (?) - ] Triassic$(br)$(l)Propagation:$() Seeds"
     },
     {
       "type": "lepidodendron:plant_variant",

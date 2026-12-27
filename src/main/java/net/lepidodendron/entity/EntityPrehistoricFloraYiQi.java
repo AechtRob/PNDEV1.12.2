@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraYiQi extends EntityPrehistoricFloraLandClimbi
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
 		maxHealthAgeable = 5.0D;
-		STAND_ANIMATION = Animation.create(89);
+		STAND_ANIMATION = Animation.create(90);
 	}
 
 	@Override
@@ -104,7 +104,7 @@ public class EntityPrehistoricFloraYiQi extends EntityPrehistoricFloraLandClimbi
 
 	@Override
 	public int getAttackLength() {
-		return 16;
+		return 17;
 	}
 
 	@Override

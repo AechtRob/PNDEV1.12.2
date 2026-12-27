@@ -122,7 +122,7 @@ public class EntityPrehistoricFloraEuropasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getGrazeLength() {
-		return 106;
+		return 107;
 	}
 
 	@Override
@@ -163,12 +163,12 @@ public class EntityPrehistoricFloraEuropasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 35;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 35;
 	}
 
 	@Override

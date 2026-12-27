@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_shankouclava",
 			"title": "Shankouclava",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Chordata$(br)>Tunicata"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Chordata$(br)>Tunicata"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

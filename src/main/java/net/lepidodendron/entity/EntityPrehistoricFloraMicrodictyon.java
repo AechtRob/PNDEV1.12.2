@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraMicrodictyon extends EntityPrehistoricFloraTr
 	public EntityPrehistoricFloraMicrodictyon(World world) {
 		super(world);
 		setSize(0.3F, 0.3F);
-		LOOK_ANIMATION = Animation.create(170);
+		LOOK_ANIMATION = Animation.create(315);
 	}
 
 	@Override

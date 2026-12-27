@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_wheat"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:wheat"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_wheat.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_wheat.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

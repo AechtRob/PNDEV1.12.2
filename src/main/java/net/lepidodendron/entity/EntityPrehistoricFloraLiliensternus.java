@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraLiliensternus extends EntityPrehistoricFloraL
 		maxWidth = 0.825F;
 		maxHeight = 1.65F;
 		maxHealthAgeable = 40.0D;
-		NOISE_ANIMATION = Animation.create(20);
+		NOISE_ANIMATION = Animation.create(15);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -88,7 +88,7 @@ public class EntityPrehistoricFloraLiliensternus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getDrinkLength() {
-		return 80;
+		return 78;
 	}
 
 	@Override

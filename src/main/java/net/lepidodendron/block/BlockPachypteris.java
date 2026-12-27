@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -292,6 +294,13 @@ public class BlockPachypteris extends ElementsLepidodendronMod.ModElement {
 		}
 
 	    @Override
+	    public boolean removedByPlayer(IBlockState state, World world, BlockPos pos,
+	            net.minecraft.entity.player.EntityPlayer player, boolean willHarvest) {
+	        onBlockHarvested(world, pos, state, player);
+	        return AquaticPlantPlacement.restoreWater(world, pos);
+	    }
+
+	    @Override
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
 			//Remove the upper block(s):
 			if ((!state.getValue(DEEP)) && 
@@ -319,7 +328,10 @@ public class BlockPachypteris extends ElementsLepidodendronMod.ModElement {
 
 	    public boolean canPlaceBlockAt(World worldIn, BlockPos pos)
 	    {
-	    	//System.err.println("Can place");
+		if (worldIn.getBlockState(pos).getBlock() != this) {
+				int depth = AquaticPlantPlacement.surface(worldIn, pos, 3, 1);
+				if (depth < 2) return false;
+			}
 	    	
 	        if (isWaterBlock(worldIn, pos.up()) && isWaterBlock(worldIn, pos) && isWaterBlock(worldIn, pos.up(2))
 	        	&& (worldIn.isAirBlock(pos.up(3)) || (worldIn.getBlockState(pos.up(3)).getBlock() == BlockPachypterisTop.block) || (worldIn.getBlockState(pos.up(3)).getBlock() == BlockPachypterisStem.block))
@@ -358,7 +370,8 @@ public class BlockPachypteris extends ElementsLepidodendronMod.ModElement {
 		public void updateTick(World world, BlockPos pos, IBlockState state, Random random) {
 			//super.updateTick(world, pos, state, random);
 			if (!this.canPlaceBlockAt(world, pos)) {
-				world.destroyBlock(pos, true);
+				dropBlockAsItem(world, pos, world.getBlockState(pos), 0);
+				AquaticPlantPlacement.restoreWater(world, pos);
 			}
 		}
 

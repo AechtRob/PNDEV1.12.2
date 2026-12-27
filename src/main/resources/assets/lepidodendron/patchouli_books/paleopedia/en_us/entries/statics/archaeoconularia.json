@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_archaeoconularia",
 			"title": "Archaeoconularia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Cnidaria$(br)>Conulariida$(br)>Conulariidae"
+			"text": "$(l)Temporal Range:$() Ordovician$(br)$(l)Habitat:$() Shallow Marine$(br)>Cnidaria$(br)>Conulariida$(br)>Conulariidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

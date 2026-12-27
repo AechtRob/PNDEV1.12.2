@@ -37,6 +37,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraCasineria extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_CASINERIA;
 	}

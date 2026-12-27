@@ -10,6 +10,7 @@ import net.lepidodendron.util.*;
 import net.lepidodendron.util.patchouli.PercentageCollected;
 import net.minecraft.advancements.AdvancementManager;
 import net.minecraft.block.Block;
+import net.minecraft.init.Blocks;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityList;
@@ -473,7 +474,10 @@ public class LepidodendronBookSubscribers {
 		boolean grantsAdvancement = target instanceof IAdvancementGranter;
 		CustomTrigger override = null;
 		if (!grantsAdvancement && target != BlockNest.block) {
-			override = getVanillaPlantTrigger(target.getPickBlock(state, new RayTraceResult(player), world, pos, player));
+			override = getVanillaPlantTrigger(state);
+			if (override == null) {
+				override = getVanillaPlantTrigger(target.getPickBlock(state, new RayTraceResult(player), world, pos, player));
+			}
 		}
 
 		// Minecraft swings automatically for successful block clicks, but not entity clicks.
@@ -495,6 +499,42 @@ public class LepidodendronBookSubscribers {
 		if (target == BlockNest.block) {
 			deliverStatsNest(world, pos, player);
 		}
+	}
+
+	// Crops, pods and stems can pick a different item from the block being studied.
+	private static CustomTrigger getVanillaPlantTrigger(IBlockState state) {
+		Block block = state.getBlock();
+		if (block == Blocks.RED_FLOWER) {
+			switch (block.getMetaFromState(state)) {
+				case 0: return ModTriggers.CLICK_POPPY;
+				case 1: return ModTriggers.CLICK_BLUE_ORCHID;
+				case 2: return ModTriggers.CLICK_ALLIUM;
+				case 3: return ModTriggers.CLICK_AZURE_BLUET;
+				case 4:
+				case 5:
+				case 6:
+				case 7: return ModTriggers.CLICK_TULIP;
+				case 8: return ModTriggers.CLICK_OXEYE_DAISY;
+				default: return null;
+			}
+		}
+		if (block == Blocks.YELLOW_FLOWER) return ModTriggers.CLICK_DANDELION;
+		if (block == Blocks.CACTUS) return ModTriggers.CLICK_CACTUS;
+		if (block == Blocks.WATERLILY) return ModTriggers.CLICK_LILY_PAD;
+		if (block == Blocks.REEDS) return ModTriggers.CLICK_SUGAR_CANE;
+		if (block == Blocks.VINE) return ModTriggers.CLICK_VINE;
+		if (block == Blocks.WHEAT) return ModTriggers.CLICK_WHEAT;
+		if (block == Blocks.CARROTS) return ModTriggers.CLICK_CARROT;
+		if (block == Blocks.POTATOES) return ModTriggers.CLICK_POTATO;
+		if (block == Blocks.BEETROOTS) return ModTriggers.CLICK_BEETROOT;
+		if (block == Blocks.PUMPKIN || block == Blocks.PUMPKIN_STEM) return ModTriggers.CLICK_PUMPKIN;
+		if (block == Blocks.MELON_BLOCK || block == Blocks.MELON_STEM) return ModTriggers.CLICK_MELON;
+		if (block == Blocks.COCOA) return ModTriggers.CLICK_COCOA;
+		if (block == Blocks.BROWN_MUSHROOM || block == Blocks.BROWN_MUSHROOM_BLOCK) return ModTriggers.CLICK_BROWN_MUSHROOM;
+		if (block == Blocks.RED_MUSHROOM || block == Blocks.RED_MUSHROOM_BLOCK) return ModTriggers.CLICK_RED_MUSHROOM;
+		if (block == Blocks.NETHER_WART) return ModTriggers.CLICK_NETHER_WART;
+		if (block == Blocks.CHORUS_PLANT) return ModTriggers.CLICK_CHORUS_PLANT;
+		return null;
 	}
 
 	private static CustomTrigger getVanillaPlantTrigger(ItemStack picked) {

@@ -1,0 +1,7 @@
+{
+  "name": "Paleogene Biomes",
+  "description": "Paleogene Biomes",
+  "icon": "paleopedia:textures/category_icon/icon_paleogene.png",
+  "parent": "lepidodendron:paleogene",
+  "sortnum": 2
+}

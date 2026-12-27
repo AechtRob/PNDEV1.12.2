@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraEupodophis extends EntityPrehistoricFloraSwim
 		maxWidth = 0.3F;
 		maxHeight = 0.1F;
 		maxHealthAgeable = 5.0D;
-		EAT_ANIMATION = Animation.create(13);
+		EAT_ANIMATION = Animation.create(60);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -119,7 +119,7 @@ public class EntityPrehistoricFloraEupodophis extends EntityPrehistoricFloraSwim
 
 	@Override
 	public int getAttackLength() {
-		return 60;
+		return 11;
 	}
 
 	@Override
@@ -197,7 +197,7 @@ public class EntityPrehistoricFloraEupodophis extends EntityPrehistoricFloraSwim
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 9 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

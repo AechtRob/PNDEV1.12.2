@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_zosterophyllum",
       "title": "Zosterophyllum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, sand and dirt"
+      "text": "$(l)Temporal Range:$() Late Silurian - Devonian$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, sand and dirt"
     },
     {
       "type": "lepidodendron:plant_variant",

@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraPrestosuchus extends EntityPrehistoricFloraLa
 		maxWidth = 0.85F;
 		maxHeight = 1.82F;
 		maxHealthAgeable = 66;
-		NOISE_ANIMATION = Animation.create(8);
+		NOISE_ANIMATION = Animation.create(25);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -87,7 +87,7 @@ public class EntityPrehistoricFloraPrestosuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -116,7 +116,7 @@ public class EntityPrehistoricFloraPrestosuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

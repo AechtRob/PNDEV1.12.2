@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_vetulocystis",
 			"title": "Vetulocystis",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Eumetazoa$(br)>Vetulocystida$(br)>Vetulocystidae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Eumetazoa$(br)>Vetulocystida$(br)>Vetulocystidae"
 		},
         {
           "type": "lepidodendron:plant_variant",

@@ -135,7 +135,7 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 22;
+		return 23;
 	}
 
 	@Override

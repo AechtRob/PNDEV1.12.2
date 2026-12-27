@@ -68,7 +68,7 @@ public class EntityPrehistoricFloraValdosaurus extends EntityPrehistoricFloraLan
 			tailBuffer = new ChainBuffer();
 		}
 		CHATTER_ANIMATION = Animation.create(this.getChatterLength());
-		LONG_CHATTER_ANIMATION = Animation.create(this.getChatterLength());
+		LONG_CHATTER_ANIMATION = Animation.create(23);
 		ALARM_ANIMATION = Animation.create(this.getPanicLength());
 		LOOK_ANIMATION = Animation.create(this.getLookLength());
 	}
@@ -84,7 +84,7 @@ public class EntityPrehistoricFloraValdosaurus extends EntityPrehistoricFloraLan
 	}
 
 	public int getPanicLength() {
-		return 17;
+		return 18;
 	}
 
 	public int getLookLength() {

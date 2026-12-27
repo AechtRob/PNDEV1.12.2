@@ -2,7 +2,7 @@
   "name": "Tonian Sea",
   "read_by_default": true,
   "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-  "category": "lepidodendron:precambrian/precambrian_biome",
+  "category": "lepidodendron:precambrian_proterozoic_biome",
   "pages": [
     {
       "type": "lepidodendron:headerlesstext",

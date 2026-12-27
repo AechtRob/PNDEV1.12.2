@@ -89,7 +89,7 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 	}
 
 	public int hideAnimationLength() {
-		return 257;
+		return 258;
 	}
 
 	@Override

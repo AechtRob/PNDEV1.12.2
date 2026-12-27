@@ -178,17 +178,17 @@ public class EntityPrehistoricFloraCamarasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 39;
+		return 38;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 80;
+		return 81;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 93;
+		return 91;
 	}
 
 	@Override

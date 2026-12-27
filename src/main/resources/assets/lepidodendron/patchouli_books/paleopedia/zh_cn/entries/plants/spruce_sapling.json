@@ -9,25 +9,24 @@
       "trigger": "lepidodendron:pf_adv_book_spruce",
       "title": "Spruce",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
+      "text": "$(l)Temporal Range:$() Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene - present$(br)$(l)Growth:$() A single sapling grows the form shown. Four saplings in a 2 × 2 square can grow a larger tree."
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "云杉树苗",
+      "name": "云杉树",
       "enable_visualize": false,
-      "previewCentre": [3.5,5.719,3.5],
+      "previewCentre": [2.5,4.5,2.5],
       "multiblock": {
         "pattern": [
-          ["       ","       ","       ","   A   ","       ","       ","       "],
-          ["       ","       ","   A   ","  AAA  ","   A   ","       ","       "],
-          ["       ","       ","       ","   B   ","       ","       ","       "],
-          ["       ","       ","   A   ","  ABA  ","   A   ","       ","       "],
-          ["       ","  AAA  "," AAAAA "," AABAA "," AAAAA ","  AAA  ","       "],
-          ["       ","       ","   A   ","  ABA  ","   A   ","       ","       "],
-          ["       ","  AAA  "," AAAAA "," AABAA "," AAAAA ","  AAA  ","       "],
-          [" AAAAA ","AAAAAAA","AAAAAAA","AAABAAA","AAAAAAA","AAAAAAA"," AAAAA "],
-          ["       ","       ","       ","   B   ","       ","       ","       "],
-          ["       ","       ","       ","   0   ","       ","       ","       "]
+          ["     ","     ","  A  ","     ","     "],
+          ["     ","  A  "," AAA ","  A  ","     "],
+          ["     ","     ","  A  ","     ","     "],
+          ["     ","  A  "," ABA ","  A  ","     "],
+          [" AAA ","AAAAA","AABAA","AAAAA"," AAA "],
+          ["     ","  A  "," ABA ","  A  ","     "],
+          [" AAA ","AAAAA","AABAA","AAAAA"," AAA "],
+          ["     ","     ","  B  ","     ","     "],
+          ["     ","     ","  0  ","     ","     "]
         ],
         "mapping": {
           "0": "minecraft:log[axis=y,variant=spruce]",

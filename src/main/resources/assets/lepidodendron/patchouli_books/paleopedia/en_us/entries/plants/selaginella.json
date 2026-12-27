@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_selaginella",
       "title": "Selaginella",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding block faces and over liquids."
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Spreads to surrounding block faces and over liquids."
     },
     {
       "type": "lepidodendron:plant_variant",

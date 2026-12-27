@@ -2,7 +2,7 @@
   "name": "Mule",
   "read_by_default": true,
   "icon": "minecraft:lead",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_mule",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_mule",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/mule"
     }
   ]
 }

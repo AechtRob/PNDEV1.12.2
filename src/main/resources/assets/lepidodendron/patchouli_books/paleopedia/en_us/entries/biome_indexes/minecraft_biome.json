@@ -1,0 +1,13 @@
+{
+  "name": "Minecraft Biomes",
+  "category": "lepidodendron:fantasy/minecraft_biome",
+  "icon": "paleopedia:textures/category_icon/icon_minecraft.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "minecraftSection": "biomes",
+      "chinese": false
+    }
+  ]
+}

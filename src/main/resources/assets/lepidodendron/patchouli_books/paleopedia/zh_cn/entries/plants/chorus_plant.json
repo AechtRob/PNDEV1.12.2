@@ -1,0 +1,54 @@
+{
+  "name": "紫颂植物",
+  "read_by_default": true,
+  "icon": "minecraft:chorus_flower",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_chorus_plant",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_chorus_plant",
+      "title": "紫颂植物",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)生长在末地外岛。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "紫颂植物",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "F"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "E"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:chorus_plant[up=true,down=true]",
+          "F": "minecraft:chorus_flower[age=5]",
+          "E": "minecraft:end_stone"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_chorus_plant",
+      "type": "text",
+      "text": "将紫颂花种在末地石上。要重新种植，需先采集花朵再破坏茎。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/chorus_plant"
+    }
+  ]
+}

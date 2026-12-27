@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_microvictoria",
       "title": "Microvictoria waterlily",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Planted under water"
+      "text": "$(l)Temporal Range:$() Late Cretaceous$(br)$(l)Propagation:$() Flowers$(br)$(l)Growth:$() Planted under water"
     },
     {
       "type": "lepidodendron:plant_variant",

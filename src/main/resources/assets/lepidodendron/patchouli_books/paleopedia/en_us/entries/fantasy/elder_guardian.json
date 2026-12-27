@@ -2,7 +2,7 @@
   "name": "Elder Guardian",
   "read_by_default": true,
   "icon": "minecraft:sponge",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_elder_guardian",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_elder_guardian",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/elder_guardian"
     }
   ]
 }

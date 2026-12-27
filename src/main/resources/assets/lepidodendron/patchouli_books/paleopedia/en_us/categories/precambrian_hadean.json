@@ -1,0 +1,7 @@
+{
+  "name": "Hadean",
+  "description": "before 4,031 mya",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian",
+  "sortnum": 1
+}

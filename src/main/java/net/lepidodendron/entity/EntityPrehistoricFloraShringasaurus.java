@@ -50,6 +50,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+		@Override
+		public int getRoarLength() {
+				return 30;
+		}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -292,7 +298,7 @@ public class EntityPrehistoricFloraShringasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

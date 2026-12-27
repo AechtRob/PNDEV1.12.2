@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraAfrovenator extends EntityPrehistoricFloraLan
 		maxWidth = 1F;
 		maxHeight = 2F;
 		maxHealthAgeable = 70.0D;
-		STAND_ANIMATION = Animation.create(280);
+		STAND_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -135,7 +135,7 @@ public class EntityPrehistoricFloraAfrovenator extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

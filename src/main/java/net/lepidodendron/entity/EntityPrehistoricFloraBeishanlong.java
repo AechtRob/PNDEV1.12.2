@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 205;  //grazes, does not drink
+		return 145;  //grazes, does not drink
 	}
 
 	@Override
@@ -117,7 +117,7 @@ public class EntityPrehistoricFloraBeishanlong extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 50;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}

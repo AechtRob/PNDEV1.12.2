@@ -42,6 +42,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFloraLandCarnivoreBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getGrazeLength() {
+		return 220;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -86,7 +92,7 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getNoiseLength() {
-		return 32;
+		return 33;
 	}
 
 	@Override
@@ -216,7 +222,7 @@ public class EntityPrehistoricFloraLoricatosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getRoarLength() {
-		return 44;
+		return 33;
 	}
 
 	@Override

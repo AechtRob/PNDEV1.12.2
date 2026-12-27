@@ -79,7 +79,7 @@ public class EntityPrehistoricFloraEotyrannus extends EntityPrehistoricFloraLand
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 	@Override
 	public int grappleChance() {
@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraEotyrannus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 13;
 	}
 
 	@Override

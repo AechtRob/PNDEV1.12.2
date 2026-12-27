@@ -38,6 +38,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraLandClimbingBase implements IFreezes, IScreamer, ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 15;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -203,7 +209,7 @@ public class EntityPrehistoricFloraDrepanosaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_thrombolite",
       "title": "Thrombolite",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Neoproterozoic onwards$(br2)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Silk touch"
+      "text": "$(l)Temporal Range:$() Neoproterozoic onwards$(br)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Silk touch"
     },
     {
       "type": "lepidodendron:plant_variant",

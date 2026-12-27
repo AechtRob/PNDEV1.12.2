@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 
 	@Override
 	public int getEatLength() {
-		return 42;
+		return 15;
 	}
 
 	//public static String getHabitat() {
@@ -127,7 +127,7 @@ public class EntityPrehistoricFloraAdalatherium extends EntityPrehistoricFloraDi
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION};
 	}
 
 

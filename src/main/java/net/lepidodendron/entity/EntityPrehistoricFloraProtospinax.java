@@ -81,7 +81,7 @@ public class EntityPrehistoricFloraProtospinax extends EntityPrehistoricFloraAge
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 27;
 	}
 
 	@Override

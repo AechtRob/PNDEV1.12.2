@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraCoelophysis extends EntityPrehistoricFloraLan
 		maxWidth = 0.65F;
 		maxHeight = 1.05F;
 		maxHealthAgeable = 26.0D;
-		NOISE_ANIMATION = Animation.create(20);
+		NOISE_ANIMATION = Animation.create(15);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -82,7 +82,7 @@ public class EntityPrehistoricFloraCoelophysis extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 80;
+		return 78;
 	}
 
 	@Override

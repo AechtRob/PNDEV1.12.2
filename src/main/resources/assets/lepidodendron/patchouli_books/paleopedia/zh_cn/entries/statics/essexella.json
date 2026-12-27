@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_essexella",
 			"title": "Essexella",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Estuarine$(br2)>Cnidaria"
+			"text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Habitat:$() Estuarine$(br)>Cnidaria"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

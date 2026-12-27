@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 		maxWidth = 1.471748F;
 		maxHeight = 1.934297F;
 		maxHealthAgeable = 40.0D;
-		STAND_ANIMATION = Animation.create(36);
+		STAND_ANIMATION = Animation.create(37);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -100,7 +100,7 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, HURT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, HURT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Permian";}

@@ -1,0 +1,50 @@
+{
+  "name": "可可",
+  "read_by_default": true,
+  "icon": "minecraft:dye:3",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cocoa",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cocoa",
+      "title": "可可",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)果荚生长在丛林树上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "可可",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "L",
+            "1"
+          ],
+          [
+            "L",
+            " "
+          ],
+          [
+            "0",
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:cocoa[age=2,facing=north]",
+          "L": "minecraft:log[variant=jungle]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cocoa",
+      "type": "text",
+      "text": "将可可豆种在丛林原木侧面。果荚成熟时会变为橙色。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cocoa"
+    }
+  ]
+}

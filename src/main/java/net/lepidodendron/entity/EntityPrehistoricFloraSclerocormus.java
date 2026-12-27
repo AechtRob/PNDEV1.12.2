@@ -34,6 +34,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraSclerocormus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 12;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_SCLEROCORMUS;
 	}

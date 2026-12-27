@@ -292,7 +292,7 @@ public class EntityPrehistoricFloraEoconfuciusornis extends EntityPrehistoricFlo
 
 	@Override
 	public int getEatLength() {
-		return 40;
+		return 20;
 	}
 
 	@Override
@@ -372,7 +372,7 @@ public class EntityPrehistoricFloraEoconfuciusornis extends EntityPrehistoricFlo
 	}
 
 	public int getGrappleLength() {
-		return 170;
+		return 171;
 	}
 
 	@Override

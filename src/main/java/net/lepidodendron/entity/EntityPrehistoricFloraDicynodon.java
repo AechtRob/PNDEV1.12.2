@@ -44,6 +44,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraDicynodon extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getDrinkLength() {
+		return 50;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -102,7 +108,7 @@ public class EntityPrehistoricFloraDicynodon extends EntityPrehistoricFloraLandB
 
 	@Override
 	public int getRoarLength() {
-		return 36;
+		return 30;
 	}
 
 	public float getAISpeedLand() {

@@ -1,0 +1,7 @@
+{
+  "name": "Hadean Life",
+  "description": "Hadean Life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_hadean",
+  "sortnum": 1
+}

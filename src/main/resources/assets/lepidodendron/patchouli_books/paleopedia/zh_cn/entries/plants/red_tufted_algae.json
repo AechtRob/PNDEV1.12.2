@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_algae_red",
       "title": "Red Tufted Algae",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Ordovician onwards$(br2)$(l)Habitat:$() under water$(br2)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
+      "text": "$(l)Temporal Range:$() Ordovician onwards$(br)$(l)Habitat:$() under water$(br)$(l)Propagation:$() Craft with a bucket of water.$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
       "type": "lepidodendron:plant_variant",

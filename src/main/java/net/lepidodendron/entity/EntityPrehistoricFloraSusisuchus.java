@@ -75,7 +75,7 @@ public class EntityPrehistoricFloraSusisuchus extends EntityPrehistoricFloraSwim
 
 	@Override
 	public int getRoarLength() {
-		return 51;
+		return 52;
 	}
 
 	@Override

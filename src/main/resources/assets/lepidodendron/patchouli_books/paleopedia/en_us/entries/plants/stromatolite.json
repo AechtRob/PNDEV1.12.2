@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_stromatolite",
       "title": "Stromatolite",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Archean onwards$(br2)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Silk touch"
+      "text": "$(l)Temporal Range:$() Archean onwards$(br)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Silk touch"
     },
     {
       "type": "lepidodendron:plant_variant",

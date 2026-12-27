@@ -156,7 +156,7 @@ public class EntityPrehistoricFloraArchaeognatha_jungle extends EntityPrehistori
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

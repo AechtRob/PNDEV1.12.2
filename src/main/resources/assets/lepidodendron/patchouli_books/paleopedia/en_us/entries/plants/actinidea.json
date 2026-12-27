@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_actinidea",
       "title": "Actinidea",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruit"
+      "text": "$(l)Temporal Range:$() Paleogene (Eocene) - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Fruit"
     },
     {
       "type": "lepidodendron:plant_variant",

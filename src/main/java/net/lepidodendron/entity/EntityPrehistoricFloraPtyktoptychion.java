@@ -285,7 +285,7 @@ public class EntityPrehistoricFloraPtyktoptychion extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 11;
 	}
 
 	@Override

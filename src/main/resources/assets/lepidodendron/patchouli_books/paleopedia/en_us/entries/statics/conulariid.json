@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_conulariid",
 			"title": "Conulariids",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Precambrian (Ediacaran ?) - Triassic$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Cnidaria$(br)>Conulatae$(br)>Conulariida"
+			"text": "$(l)Temporal Range:$() Precambrian (Ediacaran ?) - Triassic$(br)$(l)Habitat:$() Shallow Marine$(br)>Cnidaria$(br)>Conulatae$(br)>Conulariida"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

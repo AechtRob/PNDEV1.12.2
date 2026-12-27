@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_bivalve_homopleura",
 			"title": "Homopleura",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Hippuritidina$(br)>Radiolitoidea$(br)>Monopleuridae"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br)$(l)Habitat:$() Marine$(br)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Hippuritidina$(br)>Radiolitoidea$(br)>Monopleuridae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

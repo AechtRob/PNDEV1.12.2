@@ -2,7 +2,7 @@
   "name": "Polar Bear",
   "read_by_default": true,
   "icon": "minecraft:packed_ice",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_polar_bear",
   "pages": [
     {
@@ -23,6 +23,10 @@
       "advancement": "lepidodendron:pf_adv_book_polar_bear",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/polar_bear"
     }
   ]
 }

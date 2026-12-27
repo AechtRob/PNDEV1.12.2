@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cornulitida",
 			"title": "Cornulitida",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Carboniferous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)incertae sedis$()$(br)>Tentaculita$(br)>$(o)Cornulitida"
+			"text": "$(l)Temporal Range:$() Ordovician - Carboniferous$(br)$(l)Habitat:$() Shallow Marine$(br)>$(o)incertae sedis$()$(br)>Tentaculita$(br)>$(o)Cornulitida"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

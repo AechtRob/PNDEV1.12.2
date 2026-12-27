@@ -46,7 +46,7 @@ public class EntityPrehistoricFloraNoripterus extends EntityPrehistoricFloraLand
 		maxWidth = 0.85F;
 		maxHeight = 0.5F;
 		maxHealthAgeable = 10.0D;
-		ALERT_ANIMATION = Animation.create(115);
+		ALERT_ANIMATION = Animation.create(65);
 		setNoAI(!true);
 		enablePersistence();
 	}
@@ -260,7 +260,7 @@ public class EntityPrehistoricFloraNoripterus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 41;
 	}
 
 	@Override

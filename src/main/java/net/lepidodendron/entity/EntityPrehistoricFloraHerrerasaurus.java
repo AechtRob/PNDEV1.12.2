@@ -87,7 +87,7 @@ public class EntityPrehistoricFloraHerrerasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override
@@ -106,7 +106,7 @@ public class EntityPrehistoricFloraHerrerasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

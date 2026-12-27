@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraMegalograptus extends EntityPrehistoricFloraE
 
 	@Override
 	public int getAttackLength() {
-		return 40;
+		return 30;
 	}
 
 	protected void initEntityAI() {

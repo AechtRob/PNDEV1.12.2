@@ -1,0 +1,31 @@
+{
+  "name": "Proterozoic Flora, Fungi, etc.",
+  "category": "lepidodendron:precambrian_proterozoic_life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "lifeGroup": "plants",
+      "heading": "Flora, Fungi, etc.",
+      "lifeBiomes": {
+        "precambrian_biomes/cryogenian_desert": "lepidodendron:cryogenian_desert",
+        "precambrian_biomes/cryogenian_ocean": "lepidodendron:cryogenian_ocean",
+        "precambrian_biomes/ediacaran_extreme_hills": "lepidodendron:ediacaran_extreme_hills",
+        "precambrian_biomes/ediacaran_frondose_forest": "lepidodendron:ediacaran_frondose_forest",
+        "precambrian_biomes/ediacaran_shallow_reef": "lepidodendron:ediacaran_shallow_reef",
+        "precambrian_biomes/ediacaran_sparse_sea": "lepidodendron:ediacaran_sparse_sea",
+        "precambrian_biomes/ediacaran_stromatolite_pavement": "lepidodendron:ediacaran_stromatolite_pavement",
+        "precambrian_biomes/ediacaran_trench": "lepidodendron:ediacaran_trench",
+        "precambrian_biomes/mesoproterozoic_carpet": "lepidodendron:mesoproterozoic_carpet",
+        "precambrian_biomes/neoproterozoic_plains": "lepidodendron:neoproterozoic_plains",
+        "precambrian_biomes/paleoproterozoic_regolith": "lepidodendron:paleoproterozoic_regolith",
+        "precambrian_biomes/paleoproterozoic_shallows": "lepidodendron:paleoproterozoic_shallows",
+        "precambrian_biomes/precambrian_sea": "lepidodendron:precambrian_sea",
+        "precambrian_biomes/proterozoic_hills": "lepidodendron:proterozoic_hills",
+        "precambrian_biomes/proterozoic_rift": "lepidodendron:proterozoic_rift",
+        "precambrian_biomes/tonian_sea": "lepidodendron:tonian_sea"
+      }
+    }
+  ]
+}

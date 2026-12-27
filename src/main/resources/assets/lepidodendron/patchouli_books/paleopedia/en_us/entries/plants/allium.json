@@ -1,0 +1,43 @@
+{
+  "name": "Allium",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:2",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_allium",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_allium",
+      "title": "Allium",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)$(l)Habitat:$() Flower forests."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Allium",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=allium]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_allium",
+      "type": "text",
+      "text": "Use bone meal on grass in a suitable biome to grow wild flowers. The flowers that appear depend on the location."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/allium"
+    }
+  ]
+}

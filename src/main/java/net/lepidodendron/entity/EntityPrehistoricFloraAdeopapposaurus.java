@@ -43,6 +43,12 @@ import java.util.Random;
 
 public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 35;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -99,7 +105,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, GRAZE_ANIMATION, LOOK_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, GRAZE_ANIMATION, LOOK_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -133,7 +139,7 @@ public class EntityPrehistoricFloraAdeopapposaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

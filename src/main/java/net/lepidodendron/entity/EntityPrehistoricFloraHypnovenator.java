@@ -143,7 +143,7 @@ public class EntityPrehistoricFloraHypnovenator extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION, GRAPPLE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION, GRAPPLE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -172,7 +172,7 @@ public class EntityPrehistoricFloraHypnovenator extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 9;
 	}
 
 	@Override
@@ -387,7 +387,7 @@ public class EntityPrehistoricFloraHypnovenator extends EntityPrehistoricFloraLa
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 10 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

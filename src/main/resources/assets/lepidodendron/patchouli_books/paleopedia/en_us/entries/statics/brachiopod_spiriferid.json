@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_brachiopod_spiriferid",
 			"title": "Spiriferid Brachiopod",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Spiriferida"
+			"text": "$(l)Temporal Range:$() Ordovician - Jurassic$(br)$(l)Habitat:$() Marine$(br)>Brachiopoda$(br)>Rhynchonellata$(br)>$(o)Spiriferida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

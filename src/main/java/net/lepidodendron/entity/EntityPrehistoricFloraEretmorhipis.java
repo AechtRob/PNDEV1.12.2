@@ -31,6 +31,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraEretmorhipis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_eretmorhipis;
 	}
@@ -76,7 +82,7 @@ public class EntityPrehistoricFloraEretmorhipis extends EntityPrehistoricFloraAg
 	}
 
 	public int getRoarLength() {
-		return 15;
+		return 20;
 	}
 
 

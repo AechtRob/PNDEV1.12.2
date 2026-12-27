@@ -74,7 +74,7 @@ public class EntityPrehistoricFloraSauropelta extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getEatLength() {
-		return 35;
+		return 23;
 	}
 
 	@Override

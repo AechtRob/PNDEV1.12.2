@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_orchid_mirror",
       "title": "Mirror Orchid",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Pleistocene - present$(br2)$(l)Propagation:$() Flowers and collection envelope"
+      "text": "$(l)Temporal Range:$() Pleistocene - present$(br)$(l)Propagation:$() Flowers and collection envelope"
     },
     {
       "type": "lepidodendron:plant_variant",

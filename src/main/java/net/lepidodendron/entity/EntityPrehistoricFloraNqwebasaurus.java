@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraNqwebasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getDrinkLength() {
-		return 222;  //grazes, does not drink
+		return 223;  //grazes, does not drink
 	}
 
 	@Override
@@ -106,7 +106,7 @@ public class EntityPrehistoricFloraNqwebasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 50;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -125,7 +125,7 @@ public class EntityPrehistoricFloraNqwebasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 50;
+		return 40;
 	}
 
 	@Override

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_scytophyllum",
       "title": "Scytophyllum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds"
+      "text": "$(l)Temporal Range:$() Triassic$(br)$(l)Propagation:$() Seeds"
     },
     {
       "type": "lepidodendron:plant_variant",

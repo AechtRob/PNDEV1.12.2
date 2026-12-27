@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_symplocopteris",
       "title": "Symplocopteris",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous [ - Permian]$(br2)$(l)Habitat:$() Terrestrial$(br2)>Tracheophyta$(br)>Zygopteridales"
+      "text": "$(l)Temporal Range:$() Carboniferous [ - Permian]$(br)$(l)Habitat:$() Terrestrial$(br)>Tracheophyta$(br)>Zygopteridales"
     },
     {
       "type": "lepidodendron:plant_variant",

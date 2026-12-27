@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_fedomia",
 			"title": "Fedomia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera (?)"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Marine$(br)>$(o)Porifera (?)"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

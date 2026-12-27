@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraPanguraptor extends EntityPrehistoricFloraLan
 		maxWidth = 0.6F;
 		maxHeight = 0.5F;
 		maxHealthAgeable = 16.0D;
-		HURT_ANIMATION = Animation.create(20);
+		HURT_ANIMATION = Animation.create(40);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -82,12 +82,12 @@ public class EntityPrehistoricFloraPanguraptor extends EntityPrehistoricFloraLan
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, HURT_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, ROAR_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, HURT_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
 	public int getDrinkLength() {
-		return 80;
+		return 78;
 	}
 
 	public int getRoarLength() {

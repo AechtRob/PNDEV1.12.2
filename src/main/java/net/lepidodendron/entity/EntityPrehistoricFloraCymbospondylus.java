@@ -41,6 +41,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraCymbospondylus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_CYMBOSPONDYLUS;
 	}

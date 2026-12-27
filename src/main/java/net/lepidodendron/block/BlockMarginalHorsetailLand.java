@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -205,12 +207,7 @@ public class BlockMarginalHorsetailLand extends ElementsLepidodendronMod.ModElem
 
 		@Override
 		public boolean canPlaceBlockAt(World world, BlockPos pos) {
-			if ((!world.isAirBlock(pos))
-					&& (!world.isAirBlock(pos.up()))
-					&& (!world.isAirBlock(pos.up(2)))) {
-				return false;
-			}
-			else return canSurviveAt(world, pos);
+			return AquaticPlantPlacement.clearAir(world, pos, 3) && canSurviveAt(world, pos);
 		}
 
 		@Override

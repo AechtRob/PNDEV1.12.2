@@ -1,0 +1,43 @@
+{
+  "name": "Melon",
+  "read_by_default": true,
+  "icon": "minecraft:melon_block",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_melon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_melon",
+      "title": "Melon",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Grows on the jungle floor."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Melon",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:melon_block"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_melon",
+      "type": "text",
+      "text": "Plant melon seeds on farmland. Leave room beside the stem for the fruit."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/melon"
+    }
+  ]
+}

@@ -109,7 +109,7 @@ public class EntityPrehistoricFloraGerrothorax extends EntityPrehistoricFloraAge
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 12;
 	}
 
 	@Override

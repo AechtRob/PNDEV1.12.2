@@ -41,6 +41,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBase implements IScreamer, ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getRoarLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -60,7 +66,7 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 		maxHeight = 0.4F;
 		maxHealthAgeable = 7.0D;
 		STAND_ANIMATION = Animation.create(40);
-		ALERT_ANIMATION = Animation.create(40);
+		ALERT_ANIMATION = Animation.create(110);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -100,7 +106,7 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -115,7 +121,7 @@ public class EntityPrehistoricFloraEocursor extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 20;
 	}
 
 	@Override

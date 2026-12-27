@@ -36,6 +36,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraScleromochlus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -78,7 +84,7 @@ public class EntityPrehistoricFloraScleromochlus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 9;
 	}
 
 	@Override
@@ -275,7 +281,7 @@ public class EntityPrehistoricFloraScleromochlus extends EntityPrehistoricFloraL
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 10 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

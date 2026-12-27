@@ -49,7 +49,6 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLeapingInsectBase implements IAdvancementGranter, ITrappableLand {
 
 	public BlockPos currentTarget;
-	public Animation STAND_ANIMATION;
 	private int standCooldown;
 	private static final DataParameter<Integer> PYCNOPHLEBIA_TYPE = EntityDataManager.<Integer>createKey(EntityPrehistoricFloraPycnophlebia.class, DataSerializers.VARINT);
 
@@ -114,7 +113,7 @@ public class EntityPrehistoricFloraPycnophlebia extends EntityPrehistoricFloraLe
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ROAR_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

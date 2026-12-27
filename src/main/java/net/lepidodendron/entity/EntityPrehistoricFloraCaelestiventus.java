@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraCaelestiventus extends EntityPrehistoricFlora
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 10;
 	}
 
 	@Override
@@ -260,7 +260,7 @@ public class EntityPrehistoricFloraCaelestiventus extends EntityPrehistoricFlora
 
 	@Override
 	public int getRoarLength() {
-		return 10;
+		return 30;
 	}
 
 	@Override

@@ -36,6 +36,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraLuskhan extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 15;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;

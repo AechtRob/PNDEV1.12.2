@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_bivalve_polyconites",
 			"title": "Polyconites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Hippuritidina$(br)>Radiolitoidea$(br)>Polyconitidae"
+			"text": "$(l)Temporal Range:$() Early - Late Cretaceous$(br)$(l)Habitat:$() Marine$(br)>Mollusca$(br)>Bivalvia$(br)>Hippuritida$(br)>Hippuritidina$(br)>Radiolitoidea$(br)>Polyconitidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

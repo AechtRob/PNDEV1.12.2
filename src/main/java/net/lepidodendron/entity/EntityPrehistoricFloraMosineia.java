@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
@@ -249,4 +251,10 @@ public class EntityPrehistoricFloraMosineia extends EntityPrehistoricFloraSwimmi
     public static float getScaler(String variant) {
         return 0.2F;
     }
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }

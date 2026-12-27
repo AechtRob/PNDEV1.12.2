@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bivalve_cream",
       "title": "Cream Bivalve",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Ordovician - Present$(br2)$(l)Habitat:$() Freshwater & Marine$(br2)>Mollusca$(br)>Conchifera$(br)>$(o)Bivalvia"
+      "text": "$(l)Temporal Range:$() Ordovician - Present$(br)$(l)Habitat:$() Freshwater & Marine$(br)>Mollusca$(br)>Conchifera$(br)>$(o)Bivalvia"
     },
     {
       "type": "lepidodendron:plant_variant",

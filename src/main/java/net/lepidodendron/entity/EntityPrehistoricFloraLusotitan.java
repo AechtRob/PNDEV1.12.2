@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		NOISE_ANIMATION = Animation.create(86);
+		NOISE_ANIMATION = Animation.create(87);
 		LOOK_ANIMATION = Animation.create(100);
 	}
 
@@ -176,12 +176,12 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 
 	@Override
 	public int getRoarLength() {
-		return 86;
+		return 87;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 131;
+		return 132;
 	}
 
 	@Override

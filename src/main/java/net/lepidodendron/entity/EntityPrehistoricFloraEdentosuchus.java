@@ -63,7 +63,7 @@ public class EntityPrehistoricFloraEdentosuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

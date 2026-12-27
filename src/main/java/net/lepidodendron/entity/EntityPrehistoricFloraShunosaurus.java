@@ -227,7 +227,7 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 95;
+		return 91;
 	}
 
 	@Override

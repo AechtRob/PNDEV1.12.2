@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_eremopteris",
       "title": "Eremopteris",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Seeds"
+      "text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Propagation:$() Seeds"
     },
     {
       "type": "lepidodendron:plant_variant",

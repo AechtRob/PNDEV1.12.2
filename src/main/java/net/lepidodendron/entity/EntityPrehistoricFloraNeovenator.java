@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 		maxWidth = 2.5F;
 		maxHeight = 3.5F;
 		maxHealthAgeable = 75.0D;
-		STAND_ANIMATION = Animation.create(280);
+		STAND_ANIMATION = Animation.create(50);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -120,12 +120,12 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 100;
+		return 70;
 	} //Roar/threat
 
 	@Override
 	public int getNoiseLength() {
-		return 50;
+		return 45;
 	}
 
 	@Override
@@ -135,7 +135,7 @@ public class EntityPrehistoricFloraNeovenator extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 22;
+		return 23;
 	}
 
 	@Override

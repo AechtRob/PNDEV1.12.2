@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_brachiospongia",
 			"title": "Brachiospongia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Deep Marine$(br2)>Porifera$(br)>Hexactinellida$(br)>Lyssacinosa$(br)>Brachiospongiidae"
+			"text": "$(l)Temporal Range:$() Ordovician$(br)$(l)Habitat:$() Deep Marine$(br)>Porifera$(br)>Hexactinellida$(br)>Lyssacinosa$(br)>Brachiospongiidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

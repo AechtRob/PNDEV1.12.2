@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cotyledion",
 			"title": "Cotyledion",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Entoprocta"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Entoprocta"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

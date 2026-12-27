@@ -38,6 +38,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraEorhynchochelys extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 20;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_EORHYNCHOCHELYS;
 	}

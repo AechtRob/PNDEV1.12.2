@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_chorus_plant"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:chorus_flower"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_chorus_plant.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_chorus_plant.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

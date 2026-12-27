@@ -80,7 +80,7 @@ public class EntityPrehistoricFloraSharovipteryx extends EntityPrehistoricFloraL
 
 	@Override
 	public int getEatLength() {
-		return 28;
+		return 29;
 	}
 
 	@Override

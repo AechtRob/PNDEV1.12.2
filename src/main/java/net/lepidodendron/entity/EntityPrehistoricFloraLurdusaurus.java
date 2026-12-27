@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraLurdusaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 23;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -107,7 +107,7 @@ public class EntityPrehistoricFloraLurdusaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 18;
+		return 15;
 	}
 
 	@Override

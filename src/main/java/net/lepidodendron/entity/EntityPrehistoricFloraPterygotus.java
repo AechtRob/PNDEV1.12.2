@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraPterygotus extends EntityPrehistoricFloraEury
 
 	@Override
 	public int getAttackLength() {
-		return 50;
+		return 26;
 	}
 
 	protected void initEntityAI() {

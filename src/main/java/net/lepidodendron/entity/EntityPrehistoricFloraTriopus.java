@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
@@ -219,5 +221,11 @@ public class EntityPrehistoricFloraTriopus extends EntityPrehistoricFloraEurypte
 	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_TRIOPUS;
+	}
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
 	}
 }

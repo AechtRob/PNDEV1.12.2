@@ -89,7 +89,7 @@ public class EntityPrehistoricFloraStahleckeria extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

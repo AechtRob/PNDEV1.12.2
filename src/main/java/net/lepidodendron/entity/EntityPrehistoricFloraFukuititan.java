@@ -176,7 +176,7 @@ public class EntityPrehistoricFloraFukuititan extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getEatLength() {
-		return 27;
+		return 25;
 	}
 
 	@Override

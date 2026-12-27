@@ -116,7 +116,7 @@ public class EntityPrehistoricFloraRafaeliana extends EntityPrehistoricFloraInse
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, LAY_ANIMATION};
 	}
 
 	protected void onAnimationFinish(Animation animation)

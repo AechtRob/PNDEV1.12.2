@@ -1,0 +1,50 @@
+{
+  "name": "藤蔓",
+  "read_by_default": true,
+  "icon": "minecraft:vine",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_vine",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_vine",
+      "title": "藤蔓",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)攀附在丛林和沼泽的树木上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "藤蔓",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "L",
+            "1"
+          ],
+          [
+            "L",
+            "1"
+          ],
+          [
+            "0",
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:vine[north=true]",
+          "L": "minecraft:log[variant=jungle]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_vine",
+      "type": "text",
+      "text": "使用剪刀采集。附着在墙上的藤蔓可以向下生长。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/vine"
+    }
+  ]
+}

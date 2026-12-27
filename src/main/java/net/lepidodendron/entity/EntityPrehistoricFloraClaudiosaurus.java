@@ -36,6 +36,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraClaudiosaurus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;

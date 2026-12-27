@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_chiropteris",
       "title": "Chiropteris",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic$(br2)$(l)Propagation:$() Spores"
+      "text": "$(l)Temporal Range:$() Permian - Triassic - Jurassic$(br)$(l)Propagation:$() Spores"
     },
     {
       "type": "lepidodendron:plant_variant",

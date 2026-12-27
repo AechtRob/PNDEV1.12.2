@@ -168,7 +168,7 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override
@@ -200,7 +200,7 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

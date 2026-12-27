@@ -1,5 +1,7 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.block.*;
 import net.lepidodendron.util.Functions;
 import net.lepidodendron.world.biome.ChunkGenSpawner;
@@ -27,7 +29,7 @@ public class WorldGenMicrovictoria extends WorldGenerator
                 BlockMicrovictoria.block.onBlockAdded(worldIn, blockpos, BlockMicrovictoria.block.getDefaultState());
 
                 //Do a flower?
-                if (rand.nextInt(8) == 0 && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockMicrovictoriaFlower.block)
+                if (rand.nextInt(8) == 0 && AquaticPlantPlacement.canGrowLily(worldIn, blockpos, true) && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockMicrovictoriaFlower.block)
                         && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockMicrovictoriaBud.block)) {
                     int colWater = 1;
                     while (colWater < 6 && BlockMicrovictoria.BlockCustom.isWaterBlock(worldIn, blockpos.up(colWater))) {

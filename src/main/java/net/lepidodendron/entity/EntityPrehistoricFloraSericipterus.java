@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraSericipterus extends EntityPrehistoricFloraLa
 		maxHeight = 0.5F;
 		maxHealthAgeable = 10.0D;
 		ALERT_ANIMATION = Animation.create(40);
-		PREEN_ANIMATION = Animation.create(60);
+		PREEN_ANIMATION = Animation.create(40);
 		RELAX_ANIMATION = Animation.create(114);
 		setNoAI(!true);
 		enablePersistence();
@@ -272,7 +272,7 @@ public class EntityPrehistoricFloraSericipterus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 21;
 	}
 
 	@Override

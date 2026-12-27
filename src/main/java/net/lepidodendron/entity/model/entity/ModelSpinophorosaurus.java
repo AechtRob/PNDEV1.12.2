@@ -6195,7 +6195,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
         if (tickAnim >= 0 && tickAnim < 10) {
             xx = 0 + (((tickAnim - 0) / 10) * (4.3496+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*-5-(0)));
             yy = 0 + (((tickAnim - 0) / 10) * (-0.81594-(0)));
-            zz = 1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2 + (((tickAnim - 0) / 10) * (-0.992+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*3-(1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2)));
+            zz = 1.094 + (((tickAnim - 0) / 10) * (-0.992+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*3-(1.094)));
         }
         else if (tickAnim >= 10 && tickAnim < 14) {
             xx = 4.3496+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*-5 + (((tickAnim - 10) / 4) * (4.5496+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*-5-(4.3496+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*-5)));
@@ -6220,7 +6220,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
         if (tickAnim >= 0 && tickAnim < 10) {
             xx = 0 + (((tickAnim - 0) / 10) * (-6.9004+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*8-(0)));
             yy = 0 + (((tickAnim - 0) / 10) * (-1.82233-(0)));
-            zz = 1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2 + (((tickAnim - 0) / 10) * (2.40813-(1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2)));
+            zz = 1.094 + (((tickAnim - 0) / 10) * (2.40813-(1.094)));
         }
         else if (tickAnim >= 10 && tickAnim < 13) {
             xx = -6.9004+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*8 + (((tickAnim - 10) / 3) * (-6.9004+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*8-(-6.9004+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120))*8)));
@@ -6245,7 +6245,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
         if (tickAnim >= 0 && tickAnim < 10) {
             xx = 0 + (((tickAnim - 0) / 10) * (-4.7504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*5-(0)));
             yy = 0 + (((tickAnim - 0) / 10) * (3.32101-(0)));
-            zz = 1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2 + (((tickAnim - 0) / 10) * (-3.611+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120-20))*3-(1.9392+Math.sin((Math.PI/180)*(((double)tickAnim/20)*820/0.0-25))*2)));
+            zz = 1.094 + (((tickAnim - 0) / 10) * (-3.611+Math.sin((Math.PI/180)*(((double)tickAnim/20)*120-20))*3-(1.094)));
         }
         else if (tickAnim >= 10 && tickAnim < 14) {
             xx = -4.7504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*5 + (((tickAnim - 10) / 4) * (-4.7504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*5-(-4.7504+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*5)));

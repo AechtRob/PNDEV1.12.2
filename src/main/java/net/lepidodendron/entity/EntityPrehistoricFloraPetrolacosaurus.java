@@ -84,7 +84,7 @@ public class EntityPrehistoricFloraPetrolacosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getEatLength() {
-		return 15;
+		return 20;
 	}
 
 	@Override

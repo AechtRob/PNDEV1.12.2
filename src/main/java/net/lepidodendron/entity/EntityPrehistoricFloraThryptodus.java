@@ -78,7 +78,7 @@ public class EntityPrehistoricFloraThryptodus extends EntityPrehistoricFloraAgea
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 15;
 	}
 
 	public static String getPeriod() {return "Late Cretaceous";}

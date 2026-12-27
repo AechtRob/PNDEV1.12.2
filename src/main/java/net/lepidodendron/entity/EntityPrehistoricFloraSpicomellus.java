@@ -204,7 +204,7 @@ public class EntityPrehistoricFloraSpicomellus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 22;
+		return 20;
 	}
 
 	@Override

@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_pirania",
 			"title": "Pirania",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian - Ordovician$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Demospongea$(br)>Protomonaxonida$(br)>Piraniidae"
+			"text": "$(l)Temporal Range:$() Cambrian - Ordovician$(br)$(l)Habitat:$() Shallow Marine$(br)>Demospongea$(br)>Protomonaxonida$(br)>Piraniidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

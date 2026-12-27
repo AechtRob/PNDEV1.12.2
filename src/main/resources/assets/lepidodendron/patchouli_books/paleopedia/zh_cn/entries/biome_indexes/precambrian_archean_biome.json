@@ -1,0 +1,19 @@
+{
+  "name": "太古宙生物群系",
+  "category": "lepidodendron:precambrian_archean_biome",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "太古宙",
+      "biomeIndex": {
+        "precambrian_biomes/archean_caustic": "pf_adv_biomes_precambrian_biome_archean_caustic",
+        "precambrian_biomes/archean_shallow_sea": "pf_adv_biomes_precambrian_biome_archean_shallow_sea",
+        "precambrian_biomes/archean_tide_pools": "pf_adv_biomes_precambrian_archean_beach_mixed",
+        "precambrian_biomes/archean_trench": "pf_adv_biomes_precambrian_biome_archean_trench",
+        "precambrian_biomes/archean_windswept": "pf_adv_biomes_precambrian_biome_archean_windswept"
+      }
+    }
+  ]
+}

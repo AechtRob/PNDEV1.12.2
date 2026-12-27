@@ -1,0 +1,47 @@
+{
+  "name": "下界疣",
+  "read_by_default": true,
+  "icon": "minecraft:nether_wart",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nether_wart",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nether_wart",
+      "title": "下界疣",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)见于下界要塞。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "下界疣",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:nether_wart[age=3]",
+          "S": "minecraft:soul_sand"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nether_wart",
+      "type": "text",
+      "text": "种在灵魂沙上。成熟后可收获多个下界疣。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nether_wart"
+    }
+  ]
+}

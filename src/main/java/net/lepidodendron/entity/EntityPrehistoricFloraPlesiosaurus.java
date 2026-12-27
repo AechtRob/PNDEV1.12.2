@@ -120,7 +120,7 @@ public class EntityPrehistoricFloraPlesiosaurus extends EntityPrehistoricFloraAg
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 40;
 	}
 
 	protected void initEntityAI() {

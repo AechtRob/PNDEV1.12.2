@@ -33,6 +33,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraScaphognathus extends EntityPrehistoricFloraLandClimbingFlyingWalkingBase implements IAdvancementGranter, IScreamerFlier, IGuano, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 15;
+	}
+
+
 	private boolean screaming;
 	public int screamAlarmCooldown;
 
@@ -239,7 +245,7 @@ public class EntityPrehistoricFloraScaphognathus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 15;
 	}
 
 	@Override

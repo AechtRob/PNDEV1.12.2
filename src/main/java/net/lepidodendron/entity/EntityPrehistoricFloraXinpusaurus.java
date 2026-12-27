@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
+		@Override
+		public int getAttackLength() {
+				return 12;
+		}
+
+
 	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_XINPUSAURUS;
@@ -245,7 +251,7 @@ public class EntityPrehistoricFloraXinpusaurus extends EntityPrehistoricFloraAge
 	}
 
 	public int getRoarLength() {
-		return 15;
+		return 30;
 	}
 
 

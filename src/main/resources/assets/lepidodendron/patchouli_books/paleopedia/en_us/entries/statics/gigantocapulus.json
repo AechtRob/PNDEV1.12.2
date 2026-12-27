@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_bivalve_inoceramus_gigantocapulus",
 			"title": "Gigantocapulus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Late Cretaceous$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Gastropoda$(br)>Gigantocapulidae"
+			"text": "$(l)Temporal Range:$() Late Cretaceous$(br)$(l)Habitat:$() Marine$(br)>Mollusca$(br)>Gastropoda$(br)>Gigantocapulidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

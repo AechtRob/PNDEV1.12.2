@@ -9,11 +9,11 @@
       "trigger": "lepidodendron:pf_adv_book_dark_oak",
       "title": "Dark Oak",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
+      "text": "$(l)Temporal Range:$() Paleogene - Neogene - Pleistocene - present$(br)$(l)Growth:$() Plant four dark oak saplings in a 2 × 2 square."
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "深色橡树树苗",
+      "name": "深色橡树",
       "enable_visualize": false,
       "previewCentre": [4,6.415,4],
       "multiblock": {

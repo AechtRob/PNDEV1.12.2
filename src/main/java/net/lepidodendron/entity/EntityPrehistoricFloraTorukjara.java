@@ -246,7 +246,7 @@ public class EntityPrehistoricFloraTorukjara extends EntityPrehistoricFloraLandC
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 41;
 	}
 
 	@Override

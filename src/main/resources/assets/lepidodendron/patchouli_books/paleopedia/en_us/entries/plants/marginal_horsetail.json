@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_marginal_horsetail",
       "title": "Lush Horsetail",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
     },
     {
       "type": "lepidodendron:plant_variant",

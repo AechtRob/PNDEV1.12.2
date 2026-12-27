@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
@@ -248,5 +250,11 @@ public class EntityPrehistoricFloraAntarcticarcinus extends EntityPrehistoricFlo
 	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_ANTARCTICARCINUS;
+	}
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
 	}
 }

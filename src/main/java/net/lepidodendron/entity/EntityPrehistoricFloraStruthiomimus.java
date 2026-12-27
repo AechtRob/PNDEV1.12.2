@@ -141,7 +141,7 @@ public class EntityPrehistoricFloraStruthiomimus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getEatLength() {
-		return 50;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Late Cretaceous";}

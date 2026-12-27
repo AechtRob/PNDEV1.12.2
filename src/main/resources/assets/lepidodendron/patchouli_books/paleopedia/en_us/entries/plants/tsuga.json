@@ -9,11 +9,11 @@
       "trigger": "lepidodendron:pf_adv_book_tsuga",
       "title": "Tsuga",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "Tsuga Sapling",
+      "name": "Tsuga",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [

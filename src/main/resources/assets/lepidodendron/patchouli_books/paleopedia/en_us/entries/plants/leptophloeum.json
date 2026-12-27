@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_leptophloeum",
       "title": "Leptophloeum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+      "text": "$(l)Temporal Range:$() Devonian - Carboniferous$(br)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "lepidodendron:plant_variant",

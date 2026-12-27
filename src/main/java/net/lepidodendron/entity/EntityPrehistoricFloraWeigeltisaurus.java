@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
@@ -27,6 +29,12 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraWeigeltisaurus extends EntityPrehistoricFloraLandClimbingGlidingBase implements IAdvancementGranter, ITrappableLand {
+
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -57,13 +65,14 @@ public class EntityPrehistoricFloraWeigeltisaurus extends EntityPrehistoricFlora
 	@Override
 	public void onUpdate() {
 		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
 		if (world.isRemote && !this.isAIDisabled()) {
 			tailBuffer.calculateChainSwingBuffer(swingBufferLimit(120), 5, 5F, this);
 		}
 	}
 
 	public int getRoarLength() {
-		return 40;
+		return 32;
 	}
 
 	@Override

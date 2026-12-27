@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_castericystis",
 			"title": "Coleicarpus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Soluta$(br)>Syringocrinida"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Soluta$(br)>Syringocrinida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

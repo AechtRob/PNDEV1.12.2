@@ -48,7 +48,7 @@ public class EntityPrehistoricFloraKimberella extends EntityPrehistoricFloraSlit
 	public EntityPrehistoricFloraKimberella(World world) {
 		super(world, 40);
 		setSize(0.285F, 0.105F);
-		STAND_ANIMATION = Animation.create(111);
+		STAND_ANIMATION = Animation.create(112);
 	}
 
 	@Override

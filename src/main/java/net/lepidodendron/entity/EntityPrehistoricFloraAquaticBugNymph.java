@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
@@ -384,6 +386,9 @@ public class EntityPrehistoricFloraAquaticBugNymph extends EntityPrehistoricFlor
 		matureInto(this.getEntityIn(), null);
 	}
 
-
-
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }

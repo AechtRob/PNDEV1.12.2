@@ -37,6 +37,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraCowralepis extends EntityPrehistoricFloraSwimmingBottomWalkingWaterBase implements IAdvancementGranter, ITrappableWater {
 
+	@Override
+	public int getRoarLength() {
+		return 15;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;

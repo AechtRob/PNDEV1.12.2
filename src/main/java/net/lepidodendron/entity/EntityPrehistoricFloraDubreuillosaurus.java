@@ -95,7 +95,7 @@ public class EntityPrehistoricFloraDubreuillosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getDrinkLength() {
-		return 551;
+		return 548;
 	}
 
 	@Override

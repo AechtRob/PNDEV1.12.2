@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bumbudendron",
       "title": "Bumbudendron",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
+      "text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Placed either next to water or at water surface of one-block deep water, over grass, dirt, clay or sand; spreads if there is light."
     },
     {
       "type": "lepidodendron:plant_variant",

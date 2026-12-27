@@ -39,7 +39,6 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLeapingInsectBase implements IAdvancementGranter, ITrappableLand {
 
 	public BlockPos currentTarget;
-	public Animation STAND_ANIMATION;
 	private int standCooldown;
 
 
@@ -100,7 +99,7 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

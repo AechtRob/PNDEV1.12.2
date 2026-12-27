@@ -1,0 +1,43 @@
+{
+  "name": "西瓜",
+  "read_by_default": true,
+  "icon": "minecraft:melon_block",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_melon",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_melon",
+      "title": "西瓜",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)生长在丛林地面上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "西瓜",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:melon_block"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_melon",
+      "type": "text",
+      "text": "将西瓜种子种在耕地上，在茎旁留出结果的空间。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/melon"
+    }
+  ]
+}

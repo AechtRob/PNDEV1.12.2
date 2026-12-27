@@ -35,6 +35,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraPalaeopalaemon extends EntityPrehistoricFloraSwimmingBottomWalkingWaterBase implements IAdvancementGranter, ITrappableWater {
 
+	@Override
+	public int getAttackLength() {
+		return 40;
+	}
+
+
 	public Animation SWIM_ANIMATION;
 	public Animation UNSWIM_ANIMATION;
 	public BlockPos currentTarget;

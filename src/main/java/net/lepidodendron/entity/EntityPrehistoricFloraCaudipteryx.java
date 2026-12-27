@@ -93,7 +93,7 @@ public class EntityPrehistoricFloraCaudipteryx extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 210;  //grazes, does not drink
+		return 205;  //grazes, does not drink
 	}
 
 	@Override

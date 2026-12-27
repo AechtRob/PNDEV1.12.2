@@ -81,7 +81,7 @@ public class EntityPrehistoricFloraXilousuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Triassic";}
@@ -100,7 +100,7 @@ public class EntityPrehistoricFloraXilousuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override
@@ -151,7 +151,7 @@ public class EntityPrehistoricFloraXilousuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public void writeEntityToNBT(NBTTagCompound compound)

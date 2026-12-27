@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_brachiopod_micromitra",
 			"title": "Micromitra",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Brachiopoda$(br)>Paterinata$(br)>Paterinida$(br)>Paterinidae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Brachiopoda$(br)>Paterinata$(br)>Paterinida$(br)>Paterinidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

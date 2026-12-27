@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_macrocrinus",
 			"title": "Macrocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Monobathrida$(br)>Batocrinidae"
+			"text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Habitat:$() Shallow Marine$(br)>Echinodermata$(br)>Crinoidea$(br)>Monobathrida$(br)>Batocrinidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

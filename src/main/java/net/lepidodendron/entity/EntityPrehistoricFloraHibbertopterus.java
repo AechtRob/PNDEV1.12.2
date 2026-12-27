@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
@@ -198,5 +200,10 @@ public class EntityPrehistoricFloraHibbertopterus extends EntityPrehistoricFlora
     public static float getScaler(String variant) {
         return 1.0F;
     }
-}
 
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
+}

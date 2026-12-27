@@ -1,0 +1,54 @@
+{
+  "name": "Chorus Plant",
+  "read_by_default": true,
+  "icon": "minecraft:chorus_flower",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_chorus_plant",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_chorus_plant",
+      "title": "Chorus Plant",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Grows on the outer islands of the End."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Chorus Plant",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "F"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "E"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:chorus_plant[up=true,down=true]",
+          "F": "minecraft:chorus_flower[age=5]",
+          "E": "minecraft:end_stone"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_chorus_plant",
+      "type": "text",
+      "text": "Plant a chorus flower on end stone. Harvest flowers before breaking the stem if you want to replant it."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/chorus_plant"
+    }
+  ]
+}

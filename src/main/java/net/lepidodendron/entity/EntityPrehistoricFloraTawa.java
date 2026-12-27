@@ -255,7 +255,7 @@ public class EntityPrehistoricFloraTawa extends EntityPrehistoricFloraLandBase i
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

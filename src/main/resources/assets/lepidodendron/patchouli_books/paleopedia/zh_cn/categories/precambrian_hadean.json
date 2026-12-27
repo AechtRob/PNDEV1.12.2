@@ -1,0 +1,7 @@
+{
+  "name": "冥古宙",
+  "description": "距今40.31亿年以前",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian",
+  "sortnum": 1
+}

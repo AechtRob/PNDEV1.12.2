@@ -45,6 +45,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraQianosuchus extends EntityPrehistoricFloraSwimmingAmphibianBase implements IAdvancementGranter, ITrappableWater, ITrappableLand {
 
+	@Override
+	public int getAttackLength() {
+		return 14;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -60,7 +66,7 @@ public class EntityPrehistoricFloraQianosuchus extends EntityPrehistoricFloraSwi
 		maxHeight = 0.85F;
 		maxHealthAgeable = 20.0D;
 		EAT_ANIMATION = Animation.create(20);
-		STAND_ANIMATION = Animation.create(60);
+		STAND_ANIMATION = Animation.create(57);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -76,7 +82,7 @@ public class EntityPrehistoricFloraQianosuchus extends EntityPrehistoricFloraSwi
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 21;
 	}
 
 	@Override

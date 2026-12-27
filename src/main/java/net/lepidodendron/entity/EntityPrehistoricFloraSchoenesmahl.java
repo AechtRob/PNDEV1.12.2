@@ -39,6 +39,17 @@ import java.util.List;
 
 public class EntityPrehistoricFloraSchoenesmahl extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -167,7 +178,7 @@ public class EntityPrehistoricFloraSchoenesmahl extends EntityPrehistoricFloraLa
 	}
 
 	public int getGrappleLength() {
-		return 187;
+		return 188;
 	}
 	@Override
 	public int getTalkInterval() {

@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_cyathocrinus",
 			"title": "Cyathocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Cladida$(br)>Cyathocrinitidae"
+			"text": "$(l)Temporal Range:$() Silurian - Permian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Crinoidea$(br)>Cladida$(br)>Cyathocrinitidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

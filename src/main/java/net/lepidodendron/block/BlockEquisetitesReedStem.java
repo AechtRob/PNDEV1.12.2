@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.block.base.IAdvancementGranter;
@@ -182,14 +184,21 @@ public class BlockEquisetitesReedStem extends ElementsLepidodendronMod.ModElemen
 		}
 
 	    @Override
+	    public boolean removedByPlayer(IBlockState state, World world, BlockPos pos,
+	            net.minecraft.entity.player.EntityPlayer player, boolean willHarvest) {
+	        onBlockHarvested(world, pos, state, player);
+	        return AquaticPlantPlacement.restoreWater(world, pos);
+	    }
+
+	    @Override
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
 			//Remove the upper block(s) and propagate full destruction:
 			worldIn.scheduleUpdate(pos.up(2), BlockEquisetitesReed.block, 1);
 			if (worldIn.getBlockState(pos.down()).getBlock() == this) {
-				worldIn.destroyBlock(pos.down(), true);
+				AquaticPlantPlacement.restoreWater(worldIn, pos.down());
 			}
 			if (worldIn.getBlockState(pos.up()).getBlock() == this) {
-				worldIn.destroyBlock(pos.up(), true);
+				AquaticPlantPlacement.restoreWater(worldIn, pos.up());
 			}
 	    	super.breakBlock(worldIn, pos, state);
 	    }
@@ -224,7 +233,7 @@ public class BlockEquisetitesReedStem extends ElementsLepidodendronMod.ModElemen
 		public void updateTick(World world, BlockPos pos, IBlockState state, Random random) {
 			//super.updateTick(world, pos, state, random);
 			if (!this.canPlaceBlockAt(world, pos)) {
-				world.destroyBlock(pos, true);
+				AquaticPlantPlacement.restoreWater(world, pos);
 			}
 		}
 

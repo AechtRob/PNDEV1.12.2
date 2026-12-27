@@ -39,6 +39,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraVadasaurus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 20;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_VADASAURUS;
 	}

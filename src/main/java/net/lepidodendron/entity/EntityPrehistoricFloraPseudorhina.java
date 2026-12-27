@@ -251,7 +251,7 @@ public class EntityPrehistoricFloraPseudorhina extends EntityPrehistoricFloraAge
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 27;
 	}
 
 	@Override

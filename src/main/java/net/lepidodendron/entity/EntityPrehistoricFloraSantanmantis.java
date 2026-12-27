@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraSantanmantis extends EntityPrehistoricFloraLe
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
 		maxHealthAgeable = 2.0D;
-		STAND_ANIMATION = Animation.create(76);
+		STAND_ANIMATION = Animation.create(77);
 	}
 
 	@Override
@@ -116,7 +116,7 @@ public class EntityPrehistoricFloraSantanmantis extends EntityPrehistoricFloraLe
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

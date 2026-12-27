@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_reef_sponge",
 			"title": "Sponge Reef",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian, Permian - Present$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera"
+			"text": "$(l)Temporal Range:$() Devonian, Permian - Present$(br)$(l)Habitat:$() Marine$(br)>$(o)Porifera"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

@@ -257,7 +257,7 @@ public class EntityPrehistoricFloraPhorcynis extends EntityPrehistoricFloraAgeab
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 27;
 	}
 
 	@Override

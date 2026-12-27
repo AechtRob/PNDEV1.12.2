@@ -169,6 +169,12 @@ public class LepidodendronConfig {
     public static boolean showTooltips = true;
     public static boolean doPropagation = true;
     public static boolean doPropagationVanilla = false;
+    public static String[] palaeopediaMinecraftBiomes = new String[0];
+    public static boolean palaeopediaReadBiomeSpawns = true;
+    public static String[] palaeopediaMinecraftPlantChapter = new String[0];
+    public static String[] palaeopediaMinecraftRanges = new String[0];
+    public static String[] palaeopediaMinecraftLife = new String[0];
+    public static String[] palaeopediaOverworldPlants = new String[0];
     public static boolean genAllPlants = false;
     public static boolean genAllPlantsModern = false;
 
@@ -899,6 +905,12 @@ public class LepidodendronConfig {
         prop = cfg.get("Global World-Gen", "doPropagationVanilla", doPropagationVanilla);
         prop.setComment("Use modded harvesting and propagation methods instead of vanilla shearing and sapling-drops, etc., for vanilla plants [default: false]");
         doPropagationVanilla = prop.getBoolean();
+        propOrder.add(prop.getName());
+
+        net.lepidodendron.util.MinecraftLifeConfig.loadDefaults(cfg, propOrder);
+        prop = cfg.get("Global World-Gen", "palaeopediaReadBiomeSpawns", palaeopediaReadBiomeSpawns);
+        prop.setComment("Read normal Minecraft mob spawn lists for biomes in the book. Explicit assignments remain active.");
+        palaeopediaReadBiomeSpawns = prop.getBoolean();
         propOrder.add(prop.getName());
 
         prop = cfg.get("Global World-Gen", "genAllPlants", genAllPlants);

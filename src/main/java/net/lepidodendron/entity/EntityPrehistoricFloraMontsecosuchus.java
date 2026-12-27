@@ -57,9 +57,9 @@ public class EntityPrehistoricFloraMontsecosuchus extends EntityPrehistoricFlora
 		maxWidth = 0.6F;
 		maxHeight = 0.6F;
 		maxHealthAgeable = 7.0D;
-		EAT_ANIMATION = Animation.create(30);
-		BASK_ANIMATION = Animation.create(600);
-		YAWN_ANIMATION = Animation.create(80);
+		EAT_ANIMATION = Animation.create(15);
+		BASK_ANIMATION = Animation.create(35);
+		YAWN_ANIMATION = Animation.create(9);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -75,7 +75,7 @@ public class EntityPrehistoricFloraMontsecosuchus extends EntityPrehistoricFlora
 
 	@Override
 	public int getRoarLength() {
-		return 51;
+		return 30;
 	}
 
 	@Override
@@ -186,7 +186,7 @@ public class EntityPrehistoricFloraMontsecosuchus extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 10;
 	}
 
 
@@ -306,7 +306,7 @@ public class EntityPrehistoricFloraMontsecosuchus extends EntityPrehistoricFlora
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 9 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

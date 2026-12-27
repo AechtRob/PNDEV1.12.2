@@ -1,0 +1,47 @@
+{
+  "name": "Lily Pad",
+  "read_by_default": true,
+  "icon": "minecraft:waterlily",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_lily_pad",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_lily_pad",
+      "title": "Lily Pad",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Floats on the surface of swamp water."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Lily Pad",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "W"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:waterlily",
+          "W": "minecraft:water"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_lily_pad",
+      "type": "text",
+      "text": "Collect by hand and place on still water. A lily pad can support a player."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/lily_pad"
+    }
+  ]
+}

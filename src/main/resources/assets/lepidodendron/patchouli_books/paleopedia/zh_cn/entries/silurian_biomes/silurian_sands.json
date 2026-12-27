@@ -1,0 +1,17 @@
+{
+  "name": "沙地",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_silurian.png",
+  "category": "lepidodendron:silurian/silurian_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)志留纪沙地$(br2)$()此处的植物、真菌及其他生物按类别列出。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "silurian_biomes/silurian_sands",
+      "registry": "lepidodendron:silurian_sands"
+    }
+  ]
+}

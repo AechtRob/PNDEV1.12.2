@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraLethiscus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -137,7 +143,7 @@ public class EntityPrehistoricFloraLethiscus extends EntityPrehistoricFloraSwimm
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	protected void initEntityAI() {

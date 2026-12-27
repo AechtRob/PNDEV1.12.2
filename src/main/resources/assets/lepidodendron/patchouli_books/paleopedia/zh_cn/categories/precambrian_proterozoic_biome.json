@@ -1,0 +1,7 @@
+{
+  "name": "元古宙生物群系",
+  "description": "元古宙生物群系$(br2)距今25亿至5.388亿年",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_proterozoic",
+  "sortnum": 2
+}

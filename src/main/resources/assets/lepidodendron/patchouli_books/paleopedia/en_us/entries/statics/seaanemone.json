@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_seaanemone",
       "title": "Sea Anemone",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Cambrian - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Hexacorallia$(br)>Actiniaria"
+      "text": "$(l)Temporal Range:$() Cambrian - Present$(br)$(l)Habitat:$() Marine$(br)>Cnidaria$(br)>Anthozoa$(br)>Hexacorallia$(br)>Actiniaria"
     },
     {
       "type": "lepidodendron:plant_variant",

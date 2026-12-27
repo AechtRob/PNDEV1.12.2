@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraDiplodocus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override
@@ -283,7 +283,7 @@ public class EntityPrehistoricFloraDiplodocus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getDrinkLength() {
-		return 275;
+		return 274;
 	}
 
 	@Override

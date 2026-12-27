@@ -106,7 +106,7 @@ public class EntityPrehistoricFloraOmnidens extends EntityPrehistoricFloraAgeabl
 
 	@Override
 	public int getAttackLength() {
-		return 60;
+		return 55;
 	}
 
 	@Override

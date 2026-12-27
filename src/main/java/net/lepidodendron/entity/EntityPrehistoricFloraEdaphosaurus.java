@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraEdaphosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_EDAPHOSAURUS;
 	}
@@ -110,7 +116,7 @@ public class EntityPrehistoricFloraEdaphosaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 27;
+		return 28;
 	}
 
 	@Override
@@ -149,7 +155,7 @@ public class EntityPrehistoricFloraEdaphosaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getDrinkLength() {
-		return 160;
+		return 135;
 	}
 
 	@Override

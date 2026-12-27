@@ -1,0 +1,7 @@
+{
+  "name": "太古宙生物群系",
+  "description": "太古宙生物群系$(br2)距今40.31亿至25亿年",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_archean",
+  "sortnum": 2
+}

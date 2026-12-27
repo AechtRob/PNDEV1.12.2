@@ -106,7 +106,7 @@ public class EntityPrehistoricFloraSmok extends EntityPrehistoricFloraLandCarniv
 
 	@Override
 	public int getDrinkLength() {
-		return 60;
+		return 42;
 	}
 
 	@Override

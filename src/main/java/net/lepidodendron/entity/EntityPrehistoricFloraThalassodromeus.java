@@ -60,7 +60,7 @@ public class EntityPrehistoricFloraThalassodromeus extends EntityPrehistoricFlor
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 23;
 	}
 
 	@Override
@@ -283,12 +283,12 @@ public class EntityPrehistoricFloraThalassodromeus extends EntityPrehistoricFlor
 
 	@Override
 	public int getRoarLength() {
-		return 117;
+		return 113;
 	}
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 16;
 	}
 
 	@Override

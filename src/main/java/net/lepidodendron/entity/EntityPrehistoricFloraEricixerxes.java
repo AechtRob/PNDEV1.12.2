@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -226,4 +228,10 @@ public class EntityPrehistoricFloraEricixerxes extends EntityPrehistoricFloraSwi
     public static float getScaler(String variant) {
         return 0.35F;
     }
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }

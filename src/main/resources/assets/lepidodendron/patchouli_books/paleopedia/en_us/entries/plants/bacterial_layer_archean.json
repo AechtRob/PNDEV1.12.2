@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bacterial_layer_archean",
       "title": "Archean Microbial Mat",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Archean$(br2)$(l)Habitat:$() Aquatic"
+      "text": "$(l)Temporal Range:$() Archean$(br)$(l)Habitat:$() Aquatic"
     },
     {
       "type": "lepidodendron:plant_variant",

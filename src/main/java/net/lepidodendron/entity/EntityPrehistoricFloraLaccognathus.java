@@ -77,7 +77,7 @@ public class EntityPrehistoricFloraLaccognathus extends EntityPrehistoricFloraSw
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 12;
 	}
 
 	@Override

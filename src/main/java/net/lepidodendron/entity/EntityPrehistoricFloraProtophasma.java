@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 		maxWidth = 0.3F;
 		maxHeight = 0.3F;
 		maxHealthAgeable = 2.0D;
-		STAND_ANIMATION = Animation.create(93);
+		STAND_ANIMATION = Animation.create(94);
 	}
 
 	@Override

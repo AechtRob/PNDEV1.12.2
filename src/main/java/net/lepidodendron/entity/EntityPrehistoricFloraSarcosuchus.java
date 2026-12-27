@@ -179,7 +179,7 @@ public class EntityPrehistoricFloraSarcosuchus extends EntityPrehistoricFloraSwi
 	}
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

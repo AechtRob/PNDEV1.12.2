@@ -624,7 +624,7 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(tail6, -0.1461F, 0.6167F, -0.0071F);
         this.setRotateAngle(tail7, 0.0005F, 0.2443F, 0.0044F);
         this.setRotateAngle(tail8, -0.2157F, 0.6393F, -0.098F);
-        this.main.offsetY = 0.12F;
+        this.main.offsetY = 0.16F;
         this.main.render(0.01F);
         resetToDefaultPose();
     }

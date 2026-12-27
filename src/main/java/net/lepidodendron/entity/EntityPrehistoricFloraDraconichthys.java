@@ -40,6 +40,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 15;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_DRACONICHTHYS;
 	}
@@ -206,7 +212,7 @@ public class EntityPrehistoricFloraDraconichthys extends EntityPrehistoricFloraA
 		super.onLivingUpdate();
 		////this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 15 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 14 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

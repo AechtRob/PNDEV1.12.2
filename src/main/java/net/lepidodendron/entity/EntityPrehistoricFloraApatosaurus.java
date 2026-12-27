@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 50;
 	}
 
 	@Override
@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 140;
+		return 91;
 	}
 
 	@Override

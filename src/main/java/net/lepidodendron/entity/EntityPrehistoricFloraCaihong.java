@@ -173,7 +173,7 @@ public class EntityPrehistoricFloraCaihong extends EntityPrehistoricFloraLandCli
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DISPLAY_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DISPLAY_ANIMATION, LAY_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

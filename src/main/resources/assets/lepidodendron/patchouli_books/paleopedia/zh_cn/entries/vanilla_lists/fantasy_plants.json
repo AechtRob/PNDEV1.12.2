@@ -1,0 +1,19 @@
+{
+  "name": "植物",
+  "category": "lepidodendron:fantasy/minecraft_life",
+  "icon": "minecraft:sapling",
+  "sortnum": 7,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "植物",
+      "text": "按名称排列的 Minecraft 树木、花卉和其他植物。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "minecraftSection": "plants",
+      "heading": "植物"
+    }
+  ]
+}

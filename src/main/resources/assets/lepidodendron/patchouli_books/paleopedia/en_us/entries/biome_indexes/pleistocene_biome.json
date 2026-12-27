@@ -1,0 +1,13 @@
+{
+  "name": "Pleistocene Biomes",
+  "category": "lepidodendron:pleistocene/pleistocene_biome",
+  "icon": "paleopedia:textures/category_icon/icon_pleistocene.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Pleistocene",
+      "biomeIndex": {}
+    }
+  ]
+}

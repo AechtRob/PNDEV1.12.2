@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_omprelostrobus",
       "title": "Omprelostrobus",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores"
+      "text": "$(l)Temporal Range:$() Devonian$(br)$(l)Propagation:$() Spores"
     },
     {
       "type": "lepidodendron:plant_variant",

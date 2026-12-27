@@ -37,6 +37,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraGuizhouichthyosaurus extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 16;
+	}
+
+	@Override
+	public Animation[] getAnimations() {
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, MAKE_NEST_ANIMATION, EAT_ANIMATION};
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public Animation EAT_ANIMATION;
@@ -44,6 +55,7 @@ public class EntityPrehistoricFloraGuizhouichthyosaurus extends EntityPrehistori
 
 	public EntityPrehistoricFloraGuizhouichthyosaurus(World world) {
 		super(world);
+		EAT_ANIMATION = Animation.create(20);
 		setSize(1.5F, 1.0F);
 		minWidth = 0.2F;
 		maxWidth = 1.5F;

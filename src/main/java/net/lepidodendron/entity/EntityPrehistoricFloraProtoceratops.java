@@ -60,8 +60,8 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
 		maxWidth = 0.85F;
 		maxHeight = 1.1F;
 		maxHealthAgeable = 30.0D;
-		STAND_ANIMATION = Animation.create(60);
-        ALERT_ANIMATION = Animation.create(60);
+		STAND_ANIMATION = Animation.create(50);
+        ALERT_ANIMATION = Animation.create(18);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -87,7 +87,7 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
 
 	@Override
 	public int getDrinkLength() {
-		return 280;
+		return 165;
 	}
 
 	@Override
@@ -107,7 +107,7 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 18;
+		return 15;
 	}
 
 	@Override
@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraProtoceratops extends EntityPrehistoricFloraL
     }
 	@Override
 	public int getRoarLength() {
-		return 60;
+		return 45;
 	}
 	@Override
 	public int getTalkInterval() {

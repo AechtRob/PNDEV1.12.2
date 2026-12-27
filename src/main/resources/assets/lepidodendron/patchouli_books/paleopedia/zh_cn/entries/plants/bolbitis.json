@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bolbitis",
       "title": "Bolbitis",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted 2-3 blocks under water"
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Planted 2-3 blocks under water"
     },
     {
       "type": "lepidodendron:plant_variant",

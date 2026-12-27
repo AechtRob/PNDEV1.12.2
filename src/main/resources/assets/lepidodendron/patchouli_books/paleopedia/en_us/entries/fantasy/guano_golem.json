@@ -2,7 +2,7 @@
 	"name": "Guano Golem",
 	"read_by_default": true,
 	"icon": "paleopedia:textures/items/guano_golem_icon.png",
-	"category": "lepidodendron:fantasy",
+	"category": "lepidodendron:mobs",
 	"turnin": "lepidodendron:pf_adv_book_guano_golem",
 	"pages": [
 		{
@@ -44,6 +44,10 @@
 					"A": "minecraft:air"
 				}
 			}
-		}
-	]
+		},
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/guano_golem"
+    }
+  ]
 }

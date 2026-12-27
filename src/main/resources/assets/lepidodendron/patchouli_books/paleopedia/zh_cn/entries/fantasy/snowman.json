@@ -2,7 +2,7 @@
   "name": "雪傀儡",
   "read_by_default": true,
   "icon": "paleopedia:textures/items/snow_golem_icon.png",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_snow_golem",
   "pages": [
     {
@@ -51,6 +51,10 @@
           "A": "minecraft:air"
         }
       }
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/snowman"
     }
   ]
 }

@@ -57,9 +57,9 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 		maxWidth = 0.4F;
 		maxHeight = 0.35F;
 		maxHealthAgeable = 7.0D;
-		STAND_ANIMATION = Animation.create(140);
+		STAND_ANIMATION = Animation.create(30);
 		DIG_ANIMATION = Animation.create(45);
-		NOISE2_ANIMATION = Animation.create(22);
+		NOISE2_ANIMATION = Animation.create(23);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -183,7 +183,7 @@ public class EntityPrehistoricFloraAnkylosphenodon extends EntityPrehistoricFlor
 
 	@Override
 	public int getRoarLength() {
-		return 25;
+		return 26;
 	}
 
 	protected void initEntityAI() {

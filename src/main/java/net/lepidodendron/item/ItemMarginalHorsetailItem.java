@@ -1,6 +1,8 @@
 
 package net.lepidodendron.item;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -93,14 +95,12 @@ public class ItemMarginalHorsetailItem extends ElementsLepidodendronMod.ModEleme
 	                }
 	
 	                BlockPos blockpos1 = blockpos.up();
-	                IBlockState iblockstate = worldIn.getBlockState(blockpos);
-	                IBlockState iblockstate1 = worldIn.getBlockState(blockpos1);
-					IBlockState iblockstate2 = worldIn.getBlockState(blockpos1.up());
-					IBlockState iblockstate3 = worldIn.getBlockState(blockpos1.up(2));
+
+
+
+
 					if (BlockMarginalHorsetailLand.BlockCustom.canSurviveAt(worldIn, blockpos1)
-							&& (iblockstate1.getMaterial().isReplaceable())
-							&& (iblockstate2.getMaterial().isReplaceable())
-							&& (iblockstate3.getMaterial().isReplaceable())
+							&& AquaticPlantPlacement.clearAir(worldIn, blockpos1, 3)
 					) {
 						worldIn.setBlockState(blockpos1, BlockMarginalHorsetailLand.block.getDefaultState(), 3);
 						worldIn.setBlockState(blockpos1.up(), BlockMarginalHorsetailLandMiddle.block.getDefaultState(), 3);
@@ -114,7 +114,7 @@ public class ItemMarginalHorsetailItem extends ElementsLepidodendronMod.ModEleme
 	                    return new ActionResult<ItemStack>(EnumActionResult.SUCCESS, itemstack);
 					}
 					else {
-		                if (canSurviveAt(worldIn, blockpos1) && (iblockstate.getMaterial() == Material.WATER && ((Integer)iblockstate.getValue(BlockLiquid.LEVEL)).intValue() == 0
+		                if (canSurviveAt(worldIn, blockpos1) && (AquaticPlantPlacement.openWater(worldIn, blockpos)
 								&& worldIn.isAirBlock(blockpos1)
 								&& worldIn.isAirBlock(blockpos1.up())))
 		                {
@@ -124,7 +124,8 @@ public class ItemMarginalHorsetailItem extends ElementsLepidodendronMod.ModEleme
 							worldIn.setBlockState(blockpos1.up(), BlockMarginalHorsetailWaterTop.block.getDefaultState());
 		                    if (net.minecraftforge.event.ForgeEventFactory.onPlayerBlockPlace(playerIn, blocksnapshot, net.minecraft.util.EnumFacing.UP, handIn).isCanceled())
 		                    {
-		                        blocksnapshot.restore(true, false);
+		                        if (worldIn.getBlockState(blockpos1.up()).getBlock() == BlockMarginalHorsetailWaterTop.block) worldIn.setBlockToAir(blockpos1.up());
+                    blocksnapshot.restore(true, false);
 		                        return new ActionResult<ItemStack>(EnumActionResult.FAIL, itemstack);
 		                    }
 		

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_blastoids",
       "title": "Blastoids",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Ordovician - Permian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Blastozoa$(br)>$(o)Blastoidea"
+      "text": "$(l)Temporal Range:$() Ordovician - Permian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Blastozoa$(br)>$(o)Blastoidea"
     },
     {
       "type": "lepidodendron:plant_variant",

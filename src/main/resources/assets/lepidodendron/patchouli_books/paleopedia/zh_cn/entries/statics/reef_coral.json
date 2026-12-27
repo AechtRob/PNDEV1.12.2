@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_reef_coral",
 			"title": "混合礁",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian - Present$(br2)$(l)Habitat:$() Marine$(br2)>Cnidaria$(br)>$(o)Anthozoa"
+			"text": "$(l)Temporal Range:$() Silurian - Present$(br)$(l)Habitat:$() Marine$(br)>Cnidaria$(br)>$(o)Anthozoa"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

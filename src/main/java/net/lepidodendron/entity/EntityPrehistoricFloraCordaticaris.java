@@ -6,6 +6,7 @@ import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.ai.AgeableFishWander;
 import net.lepidodendron.entity.ai.DietString;
@@ -32,6 +33,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraCordaticaris extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 40;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_CORDATICARIS;
 	}
@@ -40,8 +47,6 @@ public class EntityPrehistoricFloraCordaticaris extends EntityPrehistoricFloraAg
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
-	private Animation animation = NO_ANIMATION;
 
 	public EntityPrehistoricFloraCordaticaris(World world) {
 		super(world);
@@ -97,28 +102,8 @@ public class EntityPrehistoricFloraCordaticaris extends EntityPrehistoricFloraAg
 	}
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION};
 	}
 
 	protected void initEntityAI() {
@@ -244,5 +229,9 @@ public class EntityPrehistoricFloraCordaticaris extends EntityPrehistoricFloraAg
 		return RenderCordaticaris.getScaler();
 	}
 
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }
-

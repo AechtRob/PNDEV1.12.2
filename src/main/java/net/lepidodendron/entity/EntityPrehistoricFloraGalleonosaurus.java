@@ -83,7 +83,7 @@ public class EntityPrehistoricFloraGalleonosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getEatLength() {
-		return 15;
+		return 16;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -92,7 +92,7 @@ public class EntityPrehistoricFloraGalleonosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -112,7 +112,7 @@ public class EntityPrehistoricFloraGalleonosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 16;
 	}
 
 	@Override

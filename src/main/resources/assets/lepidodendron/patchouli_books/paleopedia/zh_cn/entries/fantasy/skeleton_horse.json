@@ -2,7 +2,7 @@
   "name": "Skeleton Horse",
   "read_by_default": true,
   "icon": "minecraft:bone",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_skeleton_horse",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_skeleton_horse",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/skeleton_horse"
     }
   ]
 }

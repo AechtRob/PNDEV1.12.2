@@ -1,0 +1,43 @@
+{
+  "name": "Brown Mushroom",
+  "read_by_default": true,
+  "icon": "minecraft:brown_mushroom",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_brown_mushroom",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_brown_mushroom",
+      "title": "Brown Mushroom",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Found in shade, on mushroom islands and in the Nether."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Brown Mushroom",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:brown_mushroom"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_brown_mushroom",
+      "type": "text",
+      "text": "Mushrooms spread in low light. Bone meal can produce a huge mushroom if there is room."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/brown_mushroom"
+    }
+  ]
+}

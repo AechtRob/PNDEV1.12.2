@@ -1311,7 +1311,8 @@ public class BlockBacterialCrust extends ElementsLepidodendronMod.ModElement {
 		@Override
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
-	        tooltip.add("Note: spreads to surrounding block faces.");}
+	            tooltip.add("Periods: Precambrian - Cambrian - Ordovician - Silurian - Devonian, Triassic");
+	            tooltip.add("Note: spreads to surrounding block faces.");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }
 

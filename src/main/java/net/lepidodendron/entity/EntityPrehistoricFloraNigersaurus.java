@@ -178,7 +178,7 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 21;
+		return 22;
 	}
 
 	@Override

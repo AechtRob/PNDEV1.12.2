@@ -44,6 +44,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraUranocentrodon extends EntityPrehistoricFloraWalkingAmphibianBase implements IAdvancementGranter, ITrappableWater, ITrappableLand {
 
+	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;

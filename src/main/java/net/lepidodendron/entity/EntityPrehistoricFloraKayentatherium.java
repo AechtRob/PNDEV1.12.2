@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.Animation;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
@@ -25,6 +27,12 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraKayentatherium extends EntityPrehistoricFloraHaldanodon implements IAdvancementGranter, ITrappableLand {
+
+	@Override
+	public Animation[] getAnimations() {
+		return new Animation[]{ATTACK_ANIMATION,ROAR_ANIMATION,MAKE_NEST_ANIMATION, LAY_ANIMATION};
+	}
+
 
 	public EntityPrehistoricFloraKayentatherium(World world) {
 		super(world);

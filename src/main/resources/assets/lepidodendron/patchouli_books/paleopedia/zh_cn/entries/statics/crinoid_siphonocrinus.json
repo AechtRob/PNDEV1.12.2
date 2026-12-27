@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_siphonocrinus",
 			"title": "Siphonocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Diplobathrida"
+			"text": "$(l)Temporal Range:$() Silurian(br2)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Crinoidea$(br)>Diplobathrida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

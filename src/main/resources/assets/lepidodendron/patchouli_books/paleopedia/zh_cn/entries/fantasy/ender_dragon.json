@@ -2,7 +2,7 @@
   "name": "Ender Dragon",
   "read_by_default": true,
   "icon": "minecraft:skull:5",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_ender_dragon",
   "pages": [
     {
@@ -18,6 +18,10 @@
       "advancement": "lepidodendron:pf_adv_book_ender_dragon",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/ender_dragon"
     }
   ]
 }

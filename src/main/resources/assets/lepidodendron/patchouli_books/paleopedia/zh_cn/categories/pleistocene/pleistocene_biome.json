@@ -1,0 +1,7 @@
+{
+  "name": "更新世生物群系",
+  "description": "更新世生物群系",
+  "icon": "paleopedia:textures/category_icon/icon_pleistocene.png",
+  "parent": "lepidodendron:pleistocene",
+  "sortnum": 2
+}

@@ -23,6 +23,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraGueragama extends EntityPrehistoricFloraMorganucodon implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 20;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 60;
+	}
+
+
 	public EntityPrehistoricFloraGueragama(World world) {
 		super(world);
 		setSize(0.3F, 0.15F);

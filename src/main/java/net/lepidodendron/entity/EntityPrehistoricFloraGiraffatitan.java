@@ -71,7 +71,7 @@ public class EntityPrehistoricFloraGiraffatitan extends EntityPrehistoricFloraLa
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		NOISE_ANIMATION = Animation.create(86);
+		NOISE_ANIMATION = Animation.create(87);
 	}
 
 	@Override
@@ -133,7 +133,7 @@ public class EntityPrehistoricFloraGiraffatitan extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getGrazeLength() {
-		return 252;
+		return 253;
 	}
 
 	@Override
@@ -169,17 +169,17 @@ public class EntityPrehistoricFloraGiraffatitan extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 86;
+		return 87;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 131;
+		return 132;
 	}
 
 	@Override

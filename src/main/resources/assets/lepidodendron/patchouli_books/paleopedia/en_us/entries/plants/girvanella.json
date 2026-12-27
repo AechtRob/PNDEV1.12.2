@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_girvanella",
       "title": "Girvanella",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Neoproterozoic (Tonian) - Paleogene$(br2)$(l)Habitat:$() Marine$(br2)>Cyanobacteria$(br)$(l)Method of Obtaining:$() Shears"
+      "text": "$(l)Temporal Range:$() Neoproterozoic (Tonian) - Paleogene$(br)$(l)Habitat:$() Marine$(br)>Cyanobacteria$(br)$(l)Method of Obtaining:$() Shears"
     },
     {
       "type": "lepidodendron:plant_variant",

@@ -66,7 +66,7 @@ public class EntityPrehistoricFloraCandidodon extends EntityPrehistoricFloraDiic
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION};
 	}
 
 	@Nullable
@@ -105,7 +105,7 @@ public class EntityPrehistoricFloraCandidodon extends EntityPrehistoricFloraDiic
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 22;
 	}
 
 	@Override

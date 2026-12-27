@@ -1,0 +1,20 @@
+{
+  "name": "Archean Flora, Fungi, etc.",
+  "category": "lepidodendron:precambrian_archean_life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "lifeGroup": "plants",
+      "heading": "Flora, Fungi, etc.",
+      "lifeBiomes": {
+        "precambrian_biomes/archean_caustic": "lepidodendron:archean_caustic",
+        "precambrian_biomes/archean_shallow_sea": "lepidodendron:archean_shallow_sea",
+        "precambrian_biomes/archean_tide_pools": "lepidodendron:archean_tide_pools",
+        "precambrian_biomes/archean_trench": "lepidodendron:archean_trench",
+        "precambrian_biomes/archean_windswept": "lepidodendron:archean_windswept"
+      }
+    }
+  ]
+}

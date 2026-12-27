@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -250,4 +252,10 @@ public class EntityPrehistoricFloraCanadia extends EntityPrehistoricFloraEurypte
     public static net.minecraft.util.ResourceLocation textureDisplayTransparent(String variant) {
         return net.lepidodendron.entity.render.entity.LayerCanadiaFrills.TEXTURE;
     }
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }

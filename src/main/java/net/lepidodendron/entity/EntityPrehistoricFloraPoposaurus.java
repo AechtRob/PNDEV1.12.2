@@ -41,6 +41,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraPoposaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_POPOSAURUS;
 	}
@@ -78,12 +84,12 @@ public class EntityPrehistoricFloraPoposaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getDrinkLength() {
-		return 80;
+		return 42;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	public static String getPeriod() {return "Triassic";}
@@ -97,7 +103,7 @@ public class EntityPrehistoricFloraPoposaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

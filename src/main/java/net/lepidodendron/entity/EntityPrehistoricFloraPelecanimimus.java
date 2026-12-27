@@ -42,6 +42,12 @@ import java.util.Random;
 
 public class EntityPrehistoricFloraPelecanimimus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, IScreamer, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -96,7 +102,7 @@ public class EntityPrehistoricFloraPelecanimimus extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION, SCRATCH_LEFT_ANIMATION, DRINK_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAZE_ANIMATION, SCRATCH_LEFT_ANIMATION, DRINK_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

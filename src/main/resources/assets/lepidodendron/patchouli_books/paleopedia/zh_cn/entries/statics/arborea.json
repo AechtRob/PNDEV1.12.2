@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_arborea",
 			"title": "Arborea",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>Petalonamae$(br)>Arboreomorpha"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Marine$(br)>Petalonamae$(br)>Arboreomorpha"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

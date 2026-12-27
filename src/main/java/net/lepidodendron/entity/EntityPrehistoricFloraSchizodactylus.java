@@ -127,7 +127,7 @@ public class EntityPrehistoricFloraSchizodactylus extends EntityPrehistoricFlora
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

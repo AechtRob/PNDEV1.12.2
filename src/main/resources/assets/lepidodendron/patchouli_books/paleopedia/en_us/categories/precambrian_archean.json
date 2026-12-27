@@ -1,0 +1,7 @@
+{
+  "name": "Archean",
+  "description": "4,031 - 2,500 mya",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian",
+  "sortnum": 2
+}

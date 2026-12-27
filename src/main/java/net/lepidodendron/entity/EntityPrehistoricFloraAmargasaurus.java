@@ -171,7 +171,7 @@ public class EntityPrehistoricFloraAmargasaurus extends EntityPrehistoricFloraLa
 
     @Override
     public int getEatLength() {
-        return 27;
+        return 20;
     }
 
     @Override

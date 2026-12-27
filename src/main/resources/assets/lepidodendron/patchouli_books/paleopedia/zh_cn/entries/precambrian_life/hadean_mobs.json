@@ -1,0 +1,19 @@
+{
+  "name": "冥古宙活动生物",
+  "category": "lepidodendron:precambrian_hadean_life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "lifeGroup": "mobs",
+      "heading": "活动生物",
+      "lifeBiomes": {
+        "precambrian_biomes/hadean_craters": "lepidodendron:hadean_craters",
+        "precambrian_biomes/hadean_lava": "lepidodendron:hadean_lava",
+        "precambrian_biomes/hadean_smelts": "lepidodendron:hadean_smelts",
+        "precambrian_biomes/precambrian_biome": "lepidodendron:precambrian_biome"
+      }
+    }
+  ]
+}

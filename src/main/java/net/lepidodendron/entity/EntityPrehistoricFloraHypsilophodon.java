@@ -48,6 +48,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraHypsilophodon extends EntityPrehistoricFloraLandBase implements IScreamer, INervous, IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -97,7 +103,7 @@ public class EntityPrehistoricFloraHypsilophodon extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{GRAZE_ANIMATION, ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, CHATTER_ANIMATION, LONG_CHATTER_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{GRAZE_ANIMATION, ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, CHATTER_ANIMATION, LONG_CHATTER_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION};
 	}
 
 	@Override

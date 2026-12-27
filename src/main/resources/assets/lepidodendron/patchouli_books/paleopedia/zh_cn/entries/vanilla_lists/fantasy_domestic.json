@@ -1,6 +1,6 @@
 {
   "name": "Domestic Animals",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy/minecraft_life",
   "icon": "minecraft:wheat",
   "sortnum": 2,
   "read_by_default": true,

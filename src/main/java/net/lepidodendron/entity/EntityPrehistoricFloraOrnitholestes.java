@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraOrnitholestes extends EntityPrehistoricFloraL
 		maxHeight = 0.9F;
 		maxHealthAgeable = 18.0D;
 		SCRATCH_ANIMATION = Animation.create(60);
-		STAND_ANIMATION = Animation.create(70);
+		STAND_ANIMATION = Animation.create(69);
 		HURT_ANIMATION = Animation.create(15);
 		NOISE_ANIMATION = Animation.create(30);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -133,7 +133,7 @@ public class EntityPrehistoricFloraOrnitholestes extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, HURT_ANIMATION, SCRATCH_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, HURT_ANIMATION, SCRATCH_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -148,7 +148,7 @@ public class EntityPrehistoricFloraOrnitholestes extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 80;
+		return 30;
 	}
 
 	public static String getPeriod() {return "Jurassic";}

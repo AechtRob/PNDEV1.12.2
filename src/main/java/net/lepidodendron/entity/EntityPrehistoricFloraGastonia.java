@@ -159,12 +159,12 @@ public class EntityPrehistoricFloraGastonia extends EntityPrehistoricFloraLandCa
 
 	@Override
 	public int getRoarLength() {
-		return 44;
+		return 35;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 22;
+		return 23;
 	}
 
 	@Override

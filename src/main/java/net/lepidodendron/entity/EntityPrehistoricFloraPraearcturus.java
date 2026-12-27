@@ -127,7 +127,7 @@ public class EntityPrehistoricFloraPraearcturus extends EntityPrehistoricFloraWa
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 22;
 	}
 
 	@Override

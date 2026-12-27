@@ -45,6 +45,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraMicrovenator extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -255,7 +261,7 @@ public class EntityPrehistoricFloraMicrovenator extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

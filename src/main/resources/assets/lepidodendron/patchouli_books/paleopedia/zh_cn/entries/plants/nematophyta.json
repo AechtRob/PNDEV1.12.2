@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_nematophyta",
       "title": "Nematophyta",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Silurian - Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding blocks."
+      "text": "$(l)Temporal Range:$() Silurian - Devonian$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Spreads to surrounding blocks."
     },
     {
       "type": "lepidodendron:plant_variant",

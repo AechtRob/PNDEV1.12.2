@@ -117,7 +117,7 @@ public class EntityPrehistoricFloraAcrocanthosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getRoarLength() {
-		return 100;
+		return 101;
 	} //Threat/roar
 
 	@Override

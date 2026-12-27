@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_protolepidodendropsis",
       "title": "Protolepidodendropsis",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
+      "text": "$(l)Temporal Range:$() Devonian$(br)$(l)Growth:$() The multiblock pages show the growth forms produced by the sapling."
     },
     {
       "type": "lepidodendron:plant_variant",

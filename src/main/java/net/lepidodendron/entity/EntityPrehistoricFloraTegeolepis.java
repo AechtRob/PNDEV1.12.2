@@ -34,6 +34,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraTegeolepis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 15;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_TEGEOLEPIS;
 	}

@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_pseudobornia",
       "title": "Pseudobornia",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Plant near water"
+      "text": "$(l)Temporal Range:$() Devonian$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Plant near water"
     },
     {
       "type": "lepidodendron:plant_variant",

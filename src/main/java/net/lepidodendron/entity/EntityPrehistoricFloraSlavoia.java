@@ -44,6 +44,22 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraSlavoia extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getEatLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -57,7 +73,7 @@ public class EntityPrehistoricFloraSlavoia extends EntityPrehistoricFloraLandBas
 		maxWidth = 0.2F;
 		maxHeight = 0.2F;
 		maxHealthAgeable = 4.0D;
-		STAND_ANIMATION = Animation.create(44);
+		STAND_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -76,7 +92,7 @@ public class EntityPrehistoricFloraSlavoia extends EntityPrehistoricFloraLandBas
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION, EAT_ANIMATION};
 	}
 
 

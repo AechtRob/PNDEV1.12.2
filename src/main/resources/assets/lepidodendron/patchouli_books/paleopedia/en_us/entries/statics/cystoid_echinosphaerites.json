@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cystoid_echinosphaerites",
 			"title": "Echinosphaerites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinozoa$(br)>Rhombifera"
+			"text": "$(l)Temporal Range:$() Ordovician$(br)$(l)Habitat:$() Shallow Marine$(br)>Echinodermata$(br)>Crinozoa$(br)>Rhombifera"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

@@ -1,0 +1,49 @@
+{
+  "name": "甘蔗",
+  "read_by_default": true,
+  "icon": "minecraft:reeds",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sugar_cane",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sugar_cane",
+      "title": "甘蔗",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)生长在水边。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "甘蔗",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:reeds"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sugar_cane",
+      "type": "text",
+      "text": "种在紧邻水的草方块、泥土或沙子上。采收时保留最下方的一节。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sugar_cane"
+    }
+  ]
+}

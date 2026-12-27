@@ -80,12 +80,12 @@ public class EntityPrehistoricFloraJonkeria extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getRoarLength() {
-		return 32;
+		return 29;
 	}
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

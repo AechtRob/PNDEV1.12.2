@@ -42,6 +42,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraRutiodon extends EntityPrehistoricFloraSwimmingAmphibianBase implements IAdvancementGranter, ITrappableWater, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -178,7 +184,7 @@ public class EntityPrehistoricFloraRutiodon extends EntityPrehistoricFloraSwimmi
 	}
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	protected void initEntityAI() {

@@ -1,0 +1,13 @@
+{
+  "name": "Neogene Biomes",
+  "category": "lepidodendron:neogene/neogene_biome",
+  "icon": "paleopedia:textures/category_icon/icon_neogene.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Neogene",
+      "biomeIndex": {}
+    }
+  ]
+}

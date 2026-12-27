@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraLupeosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -170,7 +176,7 @@ public class EntityPrehistoricFloraLupeosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getRoarLength() {
-		return 27;
+		return 28;
 	}
 	
 	@Override
@@ -255,7 +261,7 @@ public class EntityPrehistoricFloraLupeosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 160;
+		return 135;
 	}
 
 	@Override

@@ -2,6 +2,7 @@ package net.lepidodendron.entity.base;
 
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.minecraft.block.material.Material;
@@ -340,5 +341,11 @@ public abstract class EntityPrehistoricFloraNautiloidBase extends EntityPrehisto
                 this.EntityBase.setAIMoveSpeed(0.0F);
             }
         }
+    }
+
+    @Override
+    public void onUpdate() {
+        super.onUpdate();
+        AnimationHandler.INSTANCE.updateAnimations(this);
     }
 }

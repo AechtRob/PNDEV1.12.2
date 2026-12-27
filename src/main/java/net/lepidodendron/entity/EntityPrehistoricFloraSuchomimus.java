@@ -69,7 +69,7 @@ public class EntityPrehistoricFloraSuchomimus extends EntityPrehistoricFloraLand
 		maxWidth = 0.95F;
 		maxHeight = 2.5F;
 		maxHealthAgeable = 90;
-		STAND_ANIMATION = Animation.create(50);
+		STAND_ANIMATION = Animation.create(51);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -189,7 +189,7 @@ public class EntityPrehistoricFloraSuchomimus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override
@@ -347,7 +347,7 @@ public class EntityPrehistoricFloraSuchomimus extends EntityPrehistoricFloraLand
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

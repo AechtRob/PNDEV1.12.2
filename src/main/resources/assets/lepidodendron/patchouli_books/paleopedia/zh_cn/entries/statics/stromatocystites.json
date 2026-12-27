@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_stromatocystites",
 			"title": "Stromatocystites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Edrioasteroidea$(br)>Edrioasterida"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Edrioasteroidea$(br)>Edrioasterida"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

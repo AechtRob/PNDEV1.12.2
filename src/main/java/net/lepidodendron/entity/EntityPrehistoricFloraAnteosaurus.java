@@ -40,6 +40,12 @@ import java.util.List;
 public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_ANTEOSAURUS;
 	}
@@ -77,7 +83,7 @@ public class EntityPrehistoricFloraAnteosaurus extends EntityPrehistoricFloraLan
 	}
 
 	public int getGrappleLength() {
-		return 200;
+		return 195;
 	}
 
 	@Override

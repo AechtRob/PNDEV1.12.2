@@ -282,7 +282,7 @@ public class EntityPrehistoricFloraElrhazosaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getDrinkLength() {
-		return 200;  //grazes, does not drink
+		return 244;  //grazes, does not drink
 	}
 
 	@Override

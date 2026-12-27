@@ -125,7 +125,7 @@ public class EntityPrehistoricFloraKujiberotha extends EntityPrehistoricFloraIns
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, STAND_ANIMATION, LAY_ANIMATION};
 	}
 
 	protected void onAnimationFinish(Animation animation)

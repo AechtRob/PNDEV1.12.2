@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 		maxWidth = 0.2F;
 		maxHeight = 0.13F;
 		maxHealthAgeable = 2.0D;
-		STAND_ANIMATION = Animation.create(90);
+		STAND_ANIMATION = Animation.create(91);
 	}
 
 	@Override

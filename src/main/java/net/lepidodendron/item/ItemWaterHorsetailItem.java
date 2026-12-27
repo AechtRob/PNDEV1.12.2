@@ -1,6 +1,8 @@
 
 package net.lepidodendron.item;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -91,9 +93,9 @@ public class ItemWaterHorsetailItem extends ElementsLepidodendronMod.ModElement 
 	                }
 	
 	                BlockPos blockpos1 = blockpos.up();
-	                IBlockState iblockstate = worldIn.getBlockState(blockpos);
+
 	
-	                if (canSurviveAt(worldIn, blockpos1) && (iblockstate.getMaterial() == Material.WATER && ((Integer)iblockstate.getValue(BlockLiquid.LEVEL)).intValue() == 0 && worldIn.isAirBlock(blockpos1)))
+	                if (canSurviveAt(worldIn, blockpos1) && (AquaticPlantPlacement.openWater(worldIn, blockpos) && worldIn.isAirBlock(blockpos1)))
 	                {
 	                    // special case for handling block placement with water lilies
 	                    net.minecraftforge.common.util.BlockSnapshot blocksnapshot = net.minecraftforge.common.util.BlockSnapshot.getBlockSnapshot(worldIn, blockpos1);

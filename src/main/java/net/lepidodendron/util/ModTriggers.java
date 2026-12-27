@@ -438,6 +438,28 @@ public class ModTriggers
     public static final CustomTrigger CLICK_HIRMERIELLA = new CustomTrigger("pf_book_hirmeriella");
     public static final CustomTrigger CLICK_JUNGLE = new CustomTrigger("pf_book_jungle");
     public static final CustomTrigger CLICK_ROSE = new CustomTrigger("pf_book_rose");
+    public static final CustomTrigger CLICK_POPPY = new CustomTrigger("pf_book_poppy");
+    public static final CustomTrigger CLICK_BLUE_ORCHID = new CustomTrigger("pf_book_blue_orchid");
+    public static final CustomTrigger CLICK_ALLIUM = new CustomTrigger("pf_book_allium");
+    public static final CustomTrigger CLICK_AZURE_BLUET = new CustomTrigger("pf_book_azure_bluet");
+    public static final CustomTrigger CLICK_TULIP = new CustomTrigger("pf_book_tulip");
+    public static final CustomTrigger CLICK_OXEYE_DAISY = new CustomTrigger("pf_book_oxeye_daisy");
+    public static final CustomTrigger CLICK_DANDELION = new CustomTrigger("pf_book_dandelion");
+    public static final CustomTrigger CLICK_CACTUS = new CustomTrigger("pf_book_cactus");
+    public static final CustomTrigger CLICK_LILY_PAD = new CustomTrigger("pf_book_lily_pad");
+    public static final CustomTrigger CLICK_SUGAR_CANE = new CustomTrigger("pf_book_sugar_cane");
+    public static final CustomTrigger CLICK_VINE = new CustomTrigger("pf_book_vine");
+    public static final CustomTrigger CLICK_WHEAT = new CustomTrigger("pf_book_wheat");
+    public static final CustomTrigger CLICK_CARROT = new CustomTrigger("pf_book_carrot");
+    public static final CustomTrigger CLICK_POTATO = new CustomTrigger("pf_book_potato");
+    public static final CustomTrigger CLICK_BEETROOT = new CustomTrigger("pf_book_beetroot");
+    public static final CustomTrigger CLICK_PUMPKIN = new CustomTrigger("pf_book_pumpkin");
+    public static final CustomTrigger CLICK_MELON = new CustomTrigger("pf_book_melon");
+    public static final CustomTrigger CLICK_COCOA = new CustomTrigger("pf_book_cocoa");
+    public static final CustomTrigger CLICK_BROWN_MUSHROOM = new CustomTrigger("pf_book_brown_mushroom");
+    public static final CustomTrigger CLICK_RED_MUSHROOM = new CustomTrigger("pf_book_red_mushroom");
+    public static final CustomTrigger CLICK_NETHER_WART = new CustomTrigger("pf_book_nether_wart");
+    public static final CustomTrigger CLICK_CHORUS_PLANT = new CustomTrigger("pf_book_chorus_plant");
     public static final CustomTrigger CLICK_PEONY = new CustomTrigger("pf_book_peony");
     public static final CustomTrigger CLICK_LILAC = new CustomTrigger("pf_book_lilac");
     public static final CustomTrigger CLICK_SUNFLOWER = new CustomTrigger("pf_book_sunflower");
@@ -2938,6 +2960,28 @@ public class ModTriggers
             CLICK_IRANIA,
             CLICK_JUNGLE,
             CLICK_ROSE,
+            CLICK_POPPY,
+            CLICK_BLUE_ORCHID,
+            CLICK_ALLIUM,
+            CLICK_AZURE_BLUET,
+            CLICK_TULIP,
+            CLICK_OXEYE_DAISY,
+            CLICK_DANDELION,
+            CLICK_CACTUS,
+            CLICK_LILY_PAD,
+            CLICK_SUGAR_CANE,
+            CLICK_VINE,
+            CLICK_WHEAT,
+            CLICK_CARROT,
+            CLICK_POTATO,
+            CLICK_BEETROOT,
+            CLICK_PUMPKIN,
+            CLICK_MELON,
+            CLICK_COCOA,
+            CLICK_BROWN_MUSHROOM,
+            CLICK_RED_MUSHROOM,
+            CLICK_NETHER_WART,
+            CLICK_CHORUS_PLANT,
             CLICK_PEONY,
             CLICK_LILAC,
             CLICK_SUNFLOWER,

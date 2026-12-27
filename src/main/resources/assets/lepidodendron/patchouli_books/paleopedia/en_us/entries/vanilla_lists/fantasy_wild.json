@@ -1,6 +1,6 @@
 {
   "name": "Wild Animals",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy/minecraft_life",
   "icon": "minecraft:feather",
   "sortnum": 3,
   "read_by_default": true,

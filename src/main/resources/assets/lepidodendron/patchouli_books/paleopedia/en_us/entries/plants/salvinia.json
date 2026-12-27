@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_salvinia",
       "title": "Salvinia",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Placed at water surface of water 1 block deep; spreads if there is light."
+      "text": "$(l)Temporal Range:$() Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Placed at water surface of water 1 block deep; spreads if there is light."
     },
     {
       "type": "lepidodendron:plant_variant",

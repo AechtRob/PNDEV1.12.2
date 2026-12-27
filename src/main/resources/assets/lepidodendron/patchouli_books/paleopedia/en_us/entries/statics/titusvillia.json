@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_titusvillia",
 			"title": "Titusvillia ",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Habitat:$() Marine$(br2)>Porifera$(br)>Hexactinellida$(br)>Lyssakida$(br)>Titusvilliidae"
+			"text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Habitat:$() Marine$(br)>Porifera$(br)>Hexactinellida$(br)>Lyssakida$(br)>Titusvilliidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

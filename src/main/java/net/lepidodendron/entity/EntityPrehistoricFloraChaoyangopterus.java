@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraChaoyangopterus extends EntityPrehistoricFlor
 
 	@Override
 	public int getEatLength() {
-		return 35;
+		return 20;
 	}
 
 	@Override

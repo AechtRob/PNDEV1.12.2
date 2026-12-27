@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -178,10 +180,10 @@ public class BlockPachypterisStem extends ElementsLepidodendronMod.ModElement {
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
 			//Remove the base block(s):
 			if (worldIn.getBlockState(pos.down(2)).getBlock() == BlockPachypteris.block) {
-				worldIn.destroyBlock(pos.down(2), false);
+				AquaticPlantPlacement.restoreWater(worldIn, pos.down(2));
 			}
 			if (worldIn.getBlockState(pos.down(3)).getBlock() == BlockPachypteris.block) {
-				worldIn.destroyBlock(pos.down(3), false);
+				AquaticPlantPlacement.restoreWater(worldIn, pos.down(3));
 			}
 			if (worldIn.getBlockState(pos.down()).getBlock() == this) {
 				worldIn.destroyBlock(pos.down(), false);

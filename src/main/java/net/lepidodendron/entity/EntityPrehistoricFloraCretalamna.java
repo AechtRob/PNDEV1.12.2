@@ -112,7 +112,7 @@ public class EntityPrehistoricFloraCretalamna extends EntityPrehistoricFloraAgea
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 11;
 	}
 
 	@Override

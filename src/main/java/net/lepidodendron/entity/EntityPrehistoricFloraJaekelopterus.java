@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraJaekelopterus extends EntityPrehistoricFloraE
 
 	@Override
 	public int getAttackLength() {
-		return 50;
+		return 30;
 	}
 
 	protected void initEntityAI() {

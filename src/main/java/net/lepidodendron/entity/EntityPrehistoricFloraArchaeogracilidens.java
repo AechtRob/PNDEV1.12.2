@@ -89,7 +89,7 @@ public class EntityPrehistoricFloraArchaeogracilidens extends EntityPrehistoricF
 
 	@Override
 	public int getAttackLength() {
-		return 9;
+		return 10;
 	}
 
 	@Override

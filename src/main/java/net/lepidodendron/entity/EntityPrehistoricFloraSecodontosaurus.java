@@ -37,6 +37,7 @@ import net.minecraft.world.World;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
+import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
@@ -83,7 +84,7 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getRoarLength() {
-		return 27;
+		return 28;
 	}
 
 	public static String getPeriod() {return "Permian";}
@@ -102,7 +103,7 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override
@@ -153,7 +154,7 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public void writeEntityToNBT(NBTTagCompound compound)
@@ -212,7 +213,7 @@ public class EntityPrehistoricFloraSecodontosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public String[] getFoodOreDicts() {
-		return DietString.MEAT;
+		return ArrayUtils.addAll(DietString.MEAT, DietString.FISH);
 	}
 
 	@Override

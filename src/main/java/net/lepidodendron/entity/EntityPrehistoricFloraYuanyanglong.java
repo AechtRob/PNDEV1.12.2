@@ -112,7 +112,7 @@ public class EntityPrehistoricFloraYuanyanglong extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 50;
+		return 20;
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}

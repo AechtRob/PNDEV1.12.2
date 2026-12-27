@@ -124,7 +124,7 @@ public class EntityPrehistoricFloraWaeringoscorpio extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 20;
 	}
 
 	@Override

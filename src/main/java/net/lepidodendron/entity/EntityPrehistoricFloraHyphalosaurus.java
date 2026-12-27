@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraHyphalosaurus extends EntityPrehistoricFloraS
 		maxWidth = 0.3F;
 		maxHeight = 0.1F;
 		maxHealthAgeable = 7.0D;
-		EAT_ANIMATION = Animation.create(13);
+		EAT_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -69,7 +69,7 @@ public class EntityPrehistoricFloraHyphalosaurus extends EntityPrehistoricFloraS
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 30;
 	}
 
 	@Override

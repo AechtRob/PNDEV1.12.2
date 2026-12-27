@@ -87,12 +87,12 @@ public class EntityPrehistoricFloraSaurosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 60;
+		return 42;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override
@@ -111,7 +111,7 @@ public class EntityPrehistoricFloraSaurosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

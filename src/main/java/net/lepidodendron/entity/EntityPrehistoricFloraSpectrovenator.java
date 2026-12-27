@@ -171,7 +171,7 @@ public class EntityPrehistoricFloraSpectrovenator extends EntityPrehistoricFlora
 
 	@Override
 	public int getNoiseLength() {
-		return 26;
+		return 27;
 	} //Roar
 
 	@Override
@@ -181,7 +181,7 @@ public class EntityPrehistoricFloraSpectrovenator extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

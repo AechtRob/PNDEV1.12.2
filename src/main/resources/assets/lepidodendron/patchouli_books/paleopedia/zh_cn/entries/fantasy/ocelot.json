@@ -2,7 +2,7 @@
   "name": "Ocelot",
   "read_by_default": true,
   "icon": "minecraft:fish",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_ocelot",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_ocelot",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/ocelot"
     }
   ]
 }

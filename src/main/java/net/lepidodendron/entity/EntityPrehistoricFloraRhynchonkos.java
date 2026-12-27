@@ -40,6 +40,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraRhynchonkos extends EntityPrehistoricFloraLandBase implements ITrappableWater, ITrappableLand, IAdvancementGranter, INeedsWater {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;

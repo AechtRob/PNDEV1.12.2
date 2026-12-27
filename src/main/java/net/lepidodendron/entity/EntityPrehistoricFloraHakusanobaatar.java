@@ -131,7 +131,7 @@ public class EntityPrehistoricFloraHakusanobaatar extends EntityPrehistoricFlora
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION};
 	}
 
 

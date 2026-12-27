@@ -103,7 +103,7 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 
 	@Override
 	public int getDrinkLength() {
-		return 739;
+		return 650;
 	}
 
 	@Override
@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 	}
 
 	@Override
-	public int getRoarLength() { return 95; } //Warn/threat
+	public int getRoarLength() { return 65; } //Warn/threat
 
 
 	@Override
@@ -170,7 +170,7 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override
@@ -315,12 +315,12 @@ public class EntityPrehistoricFloraBaryonyx extends EntityPrehistoricFloraLandWa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
 	public int getNoiseLength() {
-		return 60;
+		return 35;
 	}
 
 	@Nullable

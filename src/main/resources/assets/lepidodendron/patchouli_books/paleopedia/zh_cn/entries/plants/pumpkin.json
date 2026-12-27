@@ -1,0 +1,43 @@
+{
+  "name": "南瓜",
+  "read_by_default": true,
+  "icon": "minecraft:pumpkin",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pumpkin",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pumpkin",
+      "title": "南瓜",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)成片生长在草地上。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "南瓜",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:pumpkin[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pumpkin",
+      "type": "text",
+      "text": "将南瓜种子种在耕地上，并在旁边留出泥土或草方块供结果。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pumpkin"
+    }
+  ]
+}

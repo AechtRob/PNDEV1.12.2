@@ -1,0 +1,43 @@
+{
+  "name": "虞美人",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:0",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_poppy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_poppy",
+      "title": "虞美人",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)$(l)生境：$() 主世界的草地。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "虞美人",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=poppy]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_poppy",
+      "type": "text",
+      "text": "在合适的生物群系中对草方块使用骨粉可长出野花。花的种类取决于所处的位置。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/poppy"
+    }
+  ]
+}

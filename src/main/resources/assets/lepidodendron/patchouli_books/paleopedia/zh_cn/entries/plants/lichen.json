@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_lichen",
       "title": "Lichen",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() [Devonian - ] Carboniferous - Permian [ - Triassic - Jurassic - ] Early Cretaceous - Present$(br2)$(l)Habitat:$() Terrestrial$(br2)>Fungi$(br)>Lichenised fungi"
+      "text": "$(l)Temporal Range:$() [Devonian - ] Carboniferous - Permian [ - Triassic - Jurassic - ] Early Cretaceous - Present$(br)$(l)Habitat:$() Terrestrial$(br)>Fungi$(br)>Lichenised fungi"
     },
     {
       "type": "lepidodendron:plant_variant",

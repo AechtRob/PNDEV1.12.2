@@ -2,7 +2,7 @@
   "name": "Tide Pools",
   "read_by_default": true,
   "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
-  "category": "lepidodendron:precambrian/precambrian_biome",
+  "category": "lepidodendron:precambrian_archean_biome",
   "pages": [
     {
       "type": "lepidodendron:headerlesstext",

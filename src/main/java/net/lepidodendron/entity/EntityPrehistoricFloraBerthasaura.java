@@ -51,6 +51,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLandBase implements IScreamer, ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getRoarLength() {
+		return 11;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -107,7 +113,7 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, ALERT_ANIMATION, GRAZE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, ALERT_ANIMATION, GRAZE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -122,7 +128,7 @@ public class EntityPrehistoricFloraBerthasaura extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 20;
 	}
 
 	@Override

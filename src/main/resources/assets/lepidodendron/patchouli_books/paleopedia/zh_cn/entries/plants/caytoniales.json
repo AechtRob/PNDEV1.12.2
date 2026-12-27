@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_caytoniales",
       "title": "Red-Seeded Caytoniales",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Propagation:$() Seeds"
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br)$(l)Propagation:$() Seeds"
     },
     {
       "type": "lepidodendron:plant_variant",

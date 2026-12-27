@@ -178,7 +178,7 @@ public class EntityPrehistoricFloraLaidleria extends EntityPrehistoricFloraSwimm
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 12;
 	}
 
 	@Override

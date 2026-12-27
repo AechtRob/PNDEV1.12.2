@@ -88,7 +88,7 @@ public class EntityPrehistoricFloraAcutiramus extends EntityPrehistoricFloraEury
 
 	@Override
 	public int getAttackLength() {
-		return 50;
+		return 30;
 	}
 
 	protected void initEntityAI() {

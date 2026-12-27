@@ -2,7 +2,7 @@
   "name": "Cave Spider",
   "read_by_default": true,
   "icon": "minecraft:fermented_spider_eye",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_cave_spider",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_cave_spider",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/cave_spider"
     }
   ]
 }

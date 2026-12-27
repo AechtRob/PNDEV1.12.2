@@ -133,7 +133,7 @@ public class EntityPrehistoricFloraArchaboilus extends EntityPrehistoricFloraLea
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION, ROAR_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, JUMP_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

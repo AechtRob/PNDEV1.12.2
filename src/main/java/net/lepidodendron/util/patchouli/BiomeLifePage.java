@@ -1,5 +1,6 @@
 package net.lepidodendron.util.patchouli;
 
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.FontRenderer;
@@ -11,11 +12,13 @@ import vazkii.patchouli.api.ICustomComponent;
 import vazkii.patchouli.api.IVariableProvider;
 import vazkii.patchouli.client.base.ClientAdvancements;
 import vazkii.patchouli.client.book.BookEntry;
+import vazkii.patchouli.client.book.BookPage;
 import vazkii.patchouli.client.book.gui.GuiBookEntry;
 import vazkii.patchouli.common.book.BookRegistry;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 
 public class BiomeLifePage implements IComponentProcessor {
     private static final ResourceLocation BOOK = new ResourceLocation("lepidodendron", "paleopedia");
@@ -94,6 +97,33 @@ public class BiomeLifePage implements IComponentProcessor {
         return "$(l:" + path + ")" + name + "$(/l)";
     }
 
+    private static boolean trackedBlock(String block) {
+        int colon = block.indexOf(':');
+        String namespace = colon < 0 ? "minecraft" : block.substring(0, colon);
+        return "minecraft".equals(namespace) || "lepidodendron".equals(namespace);
+    }
+
+    private static boolean tracksPlant(BookEntry target, JsonObject quest) {
+        // Mixed-mod previews can identify the actual plant on the first page.
+        if (quest.has("plant")) return trackedBlock(quest.get("plant").getAsString());
+        for (BookPage page : target.getPages()) {
+            JsonObject data = page.sourceObject;
+            if (data == null || !data.has("multiblock") || !data.get("multiblock").isJsonObject()) continue;
+            JsonObject mapping = data.getAsJsonObject("multiblock").getAsJsonObject("mapping");
+            if (mapping == null) continue;
+            boolean found = false;
+            for (Map.Entry<String, JsonElement> part : mapping.entrySet()) {
+                if (!part.getValue().isJsonPrimitive()) continue;
+                String block = part.getValue().getAsString().trim();
+                if (!trackedBlock(block)) return false;
+                if (!"AIR".equals(block) && !"minecraft:air".equals(block)
+                        && !"minecraft:water".equals(block)) found = true;
+            }
+            if (found) return true;
+        }
+        return false;
+    }
+
     @Override
     public boolean allowRender(String group) {
         int i = Integer.parseInt(group.substring(1));
@@ -101,10 +131,12 @@ public class BiomeLifePage implements IComponentProcessor {
         // Read the entry's quest trigger, including shared advancements such as algae.
         if (triggers[i] == null) {
             BookEntry target = entry(rows.get(i));
-            if (target.getPages().isEmpty()) return false;
+            if (target == null || target.getPages().isEmpty()) return false;
             JsonObject quest = target.getPages().get(0).sourceObject;
             if (!quest.has("trigger")) return false;
-            triggers[i] = quest.get("trigger").getAsString();
+            String trigger = quest.get("trigger").getAsString();
+            if (rows.get(i).startsWith("plants/") && !tracksPlant(target, quest)) return false;
+            triggers[i] = trigger;
         }
         return (group.charAt(0) == 't') == ClientAdvancements.hasDone(triggers[i]);
     }

@@ -3,6 +3,7 @@ package net.lepidodendron.entity;
 
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.AgeableFishWanderBottomDweller;
@@ -40,11 +41,20 @@ import java.util.List;
 
 public class EntityPrehistoricFloraWuttagoonaspis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 15;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 15;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
-	private Animation animation = NO_ANIMATION;
 
 	private static final DataParameter<Integer> BURYTICK = EntityDataManager.createKey(EntityPrehistoricFloraWuttagoonaspis.class, DataSerializers.VARINT);
 	private static final DataParameter<Boolean> BURIED = EntityDataManager.createKey(EntityPrehistoricFloraWuttagoonaspis.class, DataSerializers.BOOLEAN);
@@ -163,28 +173,8 @@ public class EntityPrehistoricFloraWuttagoonaspis extends EntityPrehistoricFlora
 	}
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION};
 	}
 
 	protected void initEntityAI() {
@@ -455,5 +445,10 @@ public class EntityPrehistoricFloraWuttagoonaspis extends EntityPrehistoricFlora
     public static float getScaler(String variant) {
         return 0.5035F;
     }
-}
 
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
+}

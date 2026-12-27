@@ -2,7 +2,7 @@
   "name": "Blaze",
   "read_by_default": true,
   "icon": "minecraft:blaze_rod",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_blaze",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_blaze",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/blaze"
     }
   ]
 }

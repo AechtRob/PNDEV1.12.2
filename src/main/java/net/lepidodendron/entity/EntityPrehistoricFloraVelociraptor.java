@@ -96,7 +96,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, GRAPPLE_ANIMATION_FEMALE, RELAX_ANIMATION, YAWN_ANIMATION, PREEN_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, GRAPPLE_ANIMATION_FEMALE, RELAX_ANIMATION, YAWN_ANIMATION, PREEN_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 	@Override
 	public int grappleChance() {
@@ -168,7 +168,7 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 111;
+		return 112;
 	}
 
 	public static String getPeriod() {return "Late Cretaceous";}

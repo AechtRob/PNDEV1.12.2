@@ -69,7 +69,7 @@ public class EntityPrehistoricFloraCoeruleodraco extends EntityPrehistoricFloraS
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 30;
 	}
 
 	@Override

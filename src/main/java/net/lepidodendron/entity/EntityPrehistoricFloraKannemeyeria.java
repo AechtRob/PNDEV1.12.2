@@ -45,6 +45,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraKannemeyeria extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -63,7 +69,7 @@ public class EntityPrehistoricFloraKannemeyeria extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 31;
+		return 32;
 	}
 
 	@Override
@@ -73,7 +79,7 @@ public class EntityPrehistoricFloraKannemeyeria extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, GRAZE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, GRAZE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Triassic";}

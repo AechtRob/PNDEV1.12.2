@@ -1,0 +1,7 @@
+{
+  "name": "Proterozoic",
+  "description": "2,500 - 538.8 mya",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian",
+  "sortnum": 3
+}

@@ -97,12 +97,12 @@ public class EntityPrehistoricFloraPlateosaurus extends EntityPrehistoricFloraLa
 	//TODO OTHER ANIMS: STAND_ANIMATION = Relax, IDLE1 = Scratch, A_GRAZE = Arboreal Graze, GRAZE = Graze, DRINK = Drink, NOISE = Call, NOISE2 = Call1Variant, ROAR = Call2
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, GRAZE_ANIMATION, ALERT_ANIMATION, NOISE2_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, GRAZE_ANIMATION, ALERT_ANIMATION, NOISE2_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
 	public int getEatLength() {
-		return 55;
+		return 54;
 	}
 
 	@Override

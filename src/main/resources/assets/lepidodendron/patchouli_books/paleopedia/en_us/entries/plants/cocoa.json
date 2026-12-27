@@ -1,0 +1,50 @@
+{
+  "name": "Cocoa",
+  "read_by_default": true,
+  "icon": "minecraft:dye:3",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_cocoa",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_cocoa",
+      "title": "Cocoa",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Pods grow on jungle trees."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Cocoa",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "L",
+            "1"
+          ],
+          [
+            "L",
+            " "
+          ],
+          [
+            "0",
+            " "
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:cocoa[age=2,facing=north]",
+          "L": "minecraft:log[variant=jungle]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_cocoa",
+      "type": "text",
+      "text": "Plant cocoa beans on the side of a jungle log. The pods turn orange as they ripen."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/cocoa"
+    }
+  ]
+}

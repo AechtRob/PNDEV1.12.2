@@ -127,7 +127,7 @@ public class EntityPrehistoricFloraCumnoria extends EntityPrehistoricFloraLandCa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, IDLE1, IDLE2, IDLE3, IDLE4};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, IDLE1, IDLE2, IDLE3, IDLE4, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Jurassic";}

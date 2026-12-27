@@ -43,6 +43,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraArchaeothyris extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -60,7 +71,7 @@ public class EntityPrehistoricFloraArchaeothyris extends EntityPrehistoricFloraL
 		maxHeight = 0.3F;
 		maxHealthAgeable = 8.0D;
 		REST_ANIMATION = Animation.create(335);
-		SCRATCH_ANIMATION = Animation.create(110);
+		SCRATCH_ANIMATION = Animation.create(115);
 		CALL_ANIMATION = Animation.create(20);
 	}
 
@@ -137,7 +148,7 @@ public class EntityPrehistoricFloraArchaeothyris extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION, REST_ANIMATION, CALL_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SCRATCH_ANIMATION, REST_ANIMATION, CALL_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	protected void initEntityAI() {

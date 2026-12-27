@@ -67,7 +67,7 @@ public class EntityPrehistoricFloraSinemys extends EntityPrehistoricFloraSwimmin
 	}
 
 	public int hideAnimationLength() {
-		return 312;
+		return 313;
 	}
 
 	@Override

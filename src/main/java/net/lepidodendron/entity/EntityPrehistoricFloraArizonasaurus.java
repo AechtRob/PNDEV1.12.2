@@ -103,7 +103,7 @@ public class EntityPrehistoricFloraArizonasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override

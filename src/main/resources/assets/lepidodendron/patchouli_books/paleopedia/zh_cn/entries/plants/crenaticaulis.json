@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_crenaticaulis",
       "title": "Crenaticaulis",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Early Devonian$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
+      "text": "$(l)Temporal Range:$() Early Devonian$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Requires water proximity and spreads to surrounding gravel, grass and dirt"
     },
     {
       "type": "lepidodendron:plant_variant",

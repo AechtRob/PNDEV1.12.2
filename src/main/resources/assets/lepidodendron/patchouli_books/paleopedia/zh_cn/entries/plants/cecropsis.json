@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_cecropsis",
       "title": "Cecropsis",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Carboniferous$(br2)$(l)Propagation:$() Spores"
+      "text": "$(l)Temporal Range:$() Carboniferous$(br)$(l)Propagation:$() Spores"
     },
     {
       "type": "lepidodendron:plant_variant",

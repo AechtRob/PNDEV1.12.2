@@ -47,6 +47,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraAetosauroides extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+		@Override
+		public int getEatLength() {
+				return 20;
+		}
+
+		@Override
+		public int getRoarLength() {
+				return 33;
+		}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -249,7 +260,7 @@ public class EntityPrehistoricFloraAetosauroides extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -273,7 +284,7 @@ public class EntityPrehistoricFloraAetosauroides extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 22;
 	}
 
 	@Override

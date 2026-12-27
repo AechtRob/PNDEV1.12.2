@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraDatheosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_DATHEOSAURUS;
 	}

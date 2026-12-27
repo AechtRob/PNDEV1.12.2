@@ -1,0 +1,22 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_lily_pad"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:waterlily"
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_lily_pad.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_lily_pad.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

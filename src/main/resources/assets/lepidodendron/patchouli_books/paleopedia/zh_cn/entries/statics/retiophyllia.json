@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_retiophyllia",
 			"title": "Retiophyllia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Triassic - [Jurassic]$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Cnidaria$(br)>Anthozoa$(br)>Scleractinia$(br)>Distichophylliina$(br)>Reimaniphylliidae"
+			"text": "$(l)Temporal Range:$() Triassic - [Jurassic]$(br)$(l)Habitat:$() Shallow Marine$(br)>Cnidaria$(br)>Anthozoa$(br)>Scleractinia$(br)>Distichophylliina$(br)>Reimaniphylliidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

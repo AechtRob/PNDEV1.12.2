@@ -2,7 +2,7 @@
   "name": "Mooshroom",
   "read_by_default": true,
   "icon": "minecraft:mushroom_stew",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_mooshroom",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_mooshroom",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/mooshroom"
     }
   ]
 }

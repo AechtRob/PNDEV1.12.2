@@ -98,12 +98,12 @@ public class EntityPrehistoricFloraBatrachotomus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getDrinkLength() {
-		return 60;
+		return 42;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override
@@ -122,7 +122,7 @@ public class EntityPrehistoricFloraBatrachotomus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

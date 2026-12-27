@@ -262,7 +262,7 @@ public class EntityPrehistoricFloraRapaxavis extends EntityPrehistoricFloraLandC
 
 	@Override
 	public int getEatLength() {
-		return 40;
+		return 20;
 	}
 
 	@Override

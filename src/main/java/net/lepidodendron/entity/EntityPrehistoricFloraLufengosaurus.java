@@ -48,6 +48,12 @@ import java.util.Random;
 
 public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 54;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -68,7 +74,7 @@ public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraL
 		maxWidth = 0.9F;
 		maxHeight = 1.8F;
 		maxHealthAgeable = 60.0D;
-		STAND_ANIMATION = Animation.create(162);
+		STAND_ANIMATION = Animation.create(163);
 		NOISE_ANIMATION = Animation.create(25);
 		SCRATCH_ANIMATION = Animation.create(105);
 
@@ -107,7 +113,7 @@ public class EntityPrehistoricFloraLufengosaurus extends EntityPrehistoricFloraL
 	//TODO OTHER ANIMS: STAND_ANIMATION = Relax, IDLE1 = Scratch, A_GRAZE = Arboreal Graze, GRAZE = Graze, DRINK = Drink, NOISE = Call, NOISE2 = Call1Variant, ROAR = Call2
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, GRAZE_ANIMATION, SCRATCH_ANIMATION, NOISE2_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, STAND_ANIMATION, GRAZE_ANIMATION, SCRATCH_ANIMATION, NOISE2_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

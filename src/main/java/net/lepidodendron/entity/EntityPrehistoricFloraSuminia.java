@@ -44,6 +44,12 @@ import java.util.List;
 public class EntityPrehistoricFloraSuminia extends EntityPrehistoricFloraLandClimbingBase implements IScreamer, ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_SUMINIA;
 	}
@@ -136,7 +142,7 @@ public class EntityPrehistoricFloraSuminia extends EntityPrehistoricFloraLandCli
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

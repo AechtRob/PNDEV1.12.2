@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraBunostegos extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_BUNOSTEGOS;
 	}
@@ -79,7 +85,7 @@ public class EntityPrehistoricFloraBunostegos extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

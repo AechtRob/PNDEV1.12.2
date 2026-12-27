@@ -92,12 +92,12 @@ public class EntityPrehistoricFloraSinosauropteryx extends EntityPrehistoricFlor
 
 	@Override
 	public int getEatLength() {
-		return 40;
+		return 20;
 	}
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{GRAPPLE_ANIMATION, GRAZE_ANIMATION, ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, DRINK_ANIMATION};
+		return new Animation[]{GRAPPLE_ANIMATION, GRAZE_ANIMATION, ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION, DRINK_ANIMATION, IDLE1, IDLE2, IDLE3, IDLE4, IDLE_CURIOUS1, IDLE_CURIOUS2};
 	}
 
 	@Override
@@ -185,7 +185,7 @@ public class EntityPrehistoricFloraSinosauropteryx extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

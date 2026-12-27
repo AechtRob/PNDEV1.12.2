@@ -2,7 +2,7 @@
   "name": "Pig",
   "read_by_default": true,
   "icon": "minecraft:porkchop",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_pig",
   "pages": [
     {
@@ -23,6 +23,10 @@
       "advancement": "lepidodendron:pf_adv_book_pig",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/pig"
     }
   ]
 }

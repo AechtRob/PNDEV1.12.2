@@ -33,11 +33,15 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraOnychoselache extends EntityPrehistoricFloraAgeableFishBase implements IAdvancementGranter, ITrappableWater {
 
+	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
-	private Animation animation = NO_ANIMATION;
 
 	public EntityPrehistoricFloraOnychoselache(World world) {
 		super(world);
@@ -88,28 +92,8 @@ public class EntityPrehistoricFloraOnychoselache extends EntityPrehistoricFloraA
 	}
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION};
 	}
 
 	protected void initEntityAI() {

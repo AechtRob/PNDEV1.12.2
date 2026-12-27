@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_calceolispongia",
 			"title": "Calceolispongia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Permian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Camerata$(br)>Cladida$(br)>Calceolispongiidae"
+			"text": "$(l)Temporal Range:$() Permian$(br)$(l)Habitat:$() Shallow Marine$(br)>Echinodermata$(br)>Crinoidea$(br)>Camerata$(br)>Cladida$(br)>Calceolispongiidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

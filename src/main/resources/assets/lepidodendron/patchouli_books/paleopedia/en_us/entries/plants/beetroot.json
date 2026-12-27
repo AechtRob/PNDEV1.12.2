@@ -1,0 +1,47 @@
+{
+  "name": "Beetroot",
+  "read_by_default": true,
+  "icon": "minecraft:beetroot",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_beetroot",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_beetroot",
+      "title": "Beetroot",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Cultivated in village fields."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Beetroot",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "F"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:beetroots[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_beetroot",
+      "type": "text",
+      "text": "Plant the seeds on farmland. Keep the soil moist and harvest when mature."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/beetroot"
+    }
+  ]
+}

@@ -126,7 +126,7 @@ public class EntityPrehistoricFloraSasayamamylos extends EntityPrehistoricFloraD
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION};
 	}
 
 

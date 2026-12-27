@@ -40,6 +40,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraEndothiodon extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_ENDOTHIODON;
 	}
@@ -74,7 +80,7 @@ public class EntityPrehistoricFloraEndothiodon extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override
@@ -171,7 +177,7 @@ public class EntityPrehistoricFloraEndothiodon extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 80;  //grazes, does not drink
+		return 85;  //grazes, does not drink
 	}
 
 	@Override

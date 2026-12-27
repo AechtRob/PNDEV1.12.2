@@ -1,5 +1,7 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.block.BlockSwampHorsetailLand;
 import net.lepidodendron.block.BlockSwampHorsetailLandNoSpore;
 import net.lepidodendron.block.BlockSwampHorsetailWater;
@@ -25,7 +27,7 @@ public class WorldGenSwampHorsetail extends WorldGenerator
         for (int i = 0; i < 64; ++i)
         {
             BlockPos blockpos = position.add(rand.nextInt(4) - rand.nextInt(4), rand.nextInt(4) - rand.nextInt(4), rand.nextInt(4) - rand.nextInt(4));
-            IBlockState iblockstate = worldIn.getBlockState(blockpos.down());
+
 
             if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos)-4 && worldIn.isAirBlock(blockpos) && (!worldIn.provider.isNether() || blockpos.getY() < 254) && BlockSwampHorsetailLand.block.canPlaceBlockAt(worldIn, blockpos))
             {
@@ -35,7 +37,7 @@ public class WorldGenSwampHorsetail extends WorldGenerator
 	        	}
                 flag = true;
             }
-            else if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos)-4 && worldIn.isAirBlock(blockpos) && (!worldIn.provider.isNether() || blockpos.getY() < 254) && ItemSwampHorsetailItem.canSurviveAt(worldIn, blockpos)  && (iblockstate.getMaterial() == Material.WATER && ((Integer)iblockstate.getValue(BlockLiquid.LEVEL)).intValue() == 0))
+            else if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos)-4 && worldIn.isAirBlock(blockpos) && (!worldIn.provider.isNether() || blockpos.getY() < 254) && ItemSwampHorsetailItem.canSurviveAt(worldIn, blockpos)  && (AquaticPlantPlacement.openWater(worldIn, blockpos.down())))
             {
                 Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos, BlockSwampHorsetailWater.block.getDefaultState(), 2);
                 if ((Math.random() > 0.5)) {

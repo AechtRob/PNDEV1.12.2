@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraArchaeoceratops extends EntityPrehistoricFlor
 		maxWidth = 0.375F;
 		maxHeight = 0.5F;
 		maxHealthAgeable = 10.0D;
-		STAND_ANIMATION = Animation.create(102);
+		STAND_ANIMATION = Animation.create(103);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

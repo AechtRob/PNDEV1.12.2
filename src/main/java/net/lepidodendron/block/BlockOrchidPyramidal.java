@@ -168,7 +168,7 @@ public class BlockOrchidPyramidal extends ElementsLepidodendronMod.ModElement {
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Flowering plant");
-	        	tooltip.add("Periods: Pleistocene - present");
+	        	tooltip.add("Periods: Pleistocene" + net.lepidodendron.util.patchouli.PlantBiomeLists.present("plants/orchid_pyramidal"));
 	        	tooltip.add("Propagation: Flowers and collection envelope");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

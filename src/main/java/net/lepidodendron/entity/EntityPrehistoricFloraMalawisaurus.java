@@ -82,7 +82,7 @@ public class EntityPrehistoricFloraMalawisaurus extends EntityPrehistoricFloraLa
         maxWidth = 1.8F;
         maxHeight = 2.7F;
         maxHealthAgeable = 75.0D;
-        NOISE_ANIMATION = Animation.create(42);
+        NOISE_ANIMATION = Animation.create(43);
         if (FMLCommonHandler.instance().getSide().isClient()) {
             tailBuffer = new ChainBuffer();
         }
@@ -171,7 +171,7 @@ public class EntityPrehistoricFloraMalawisaurus extends EntityPrehistoricFloraLa
 
     @Override
     public int getEatLength() {
-        return 27;
+        return 28;
     }
 
     @Override

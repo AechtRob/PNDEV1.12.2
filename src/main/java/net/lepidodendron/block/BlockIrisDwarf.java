@@ -172,7 +172,7 @@ public class BlockIrisDwarf extends ElementsLepidodendronMod.ModElement {
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Flowering plant");
-	        	tooltip.add("Periods: Oligocene (?) - Miocene (?) - Pliocene (?) - Pleistocene - present");
+	        	tooltip.add("Periods: Oligocene (?) - Miocene (?) - Pliocene (?) - Pleistocene" + net.lepidodendron.util.patchouli.PlantBiomeLists.present("plants/iris_dwarf"));
 	        	tooltip.add("Propagation: Flowers");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

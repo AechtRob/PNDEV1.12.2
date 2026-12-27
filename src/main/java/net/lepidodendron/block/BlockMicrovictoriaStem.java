@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.block.base.IAdvancementGranter;
@@ -171,7 +173,7 @@ public class BlockMicrovictoriaStem extends ElementsLepidodendronMod.ModElement 
 	            
 				if (!this.canBlockStay(world, pos, state))
 		        {
-		            world.destroyBlock(pos, false);
+		            AquaticPlantPlacement.restoreWater(world, pos);
 		        }
 		        
 			}
@@ -200,11 +202,18 @@ public class BlockMicrovictoriaStem extends ElementsLepidodendronMod.ModElement 
 			IBlockState state  = world.getBlockState(pos);
 			if (state.getMaterial() == Material.WATER
 					&& (state.getBlock() instanceof BlockLiquid || state.getBlock() instanceof BlockFluidBase
-					|| state.getBlock() == this)) {
+					|| state.getBlock() == this || state.getBlock() == BlockMicrovictoria.block)) {
 				return true;
 			}
 			return false;
 		}
+
+	    @Override
+	    public boolean removedByPlayer(IBlockState state, World world, BlockPos pos,
+	            net.minecraft.entity.player.EntityPlayer player, boolean willHarvest) {
+	        onBlockHarvested(world, pos, state, player);
+	        return AquaticPlantPlacement.restoreWater(world, pos);
+	    }
 
 	    @Override
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {

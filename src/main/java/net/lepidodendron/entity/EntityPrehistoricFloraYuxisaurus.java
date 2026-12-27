@@ -81,7 +81,7 @@ public class EntityPrehistoricFloraYuxisaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 29;
 	}
 
 	@Override

@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraEocaecilia extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter, INeedsWater {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -145,7 +151,7 @@ public class EntityPrehistoricFloraEocaecilia extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 15;
 	}
 
 	protected void initEntityAI() {

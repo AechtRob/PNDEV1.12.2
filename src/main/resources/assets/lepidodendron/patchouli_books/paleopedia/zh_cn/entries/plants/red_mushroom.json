@@ -1,0 +1,43 @@
+{
+  "name": "红色蘑菇",
+  "read_by_default": true,
+  "icon": "minecraft:red_mushroom",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_red_mushroom",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_red_mushroom",
+      "title": "红色蘑菇",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)见于阴暗处、蘑菇岛和下界。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "红色蘑菇",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_mushroom"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_red_mushroom",
+      "type": "text",
+      "text": "蘑菇能在弱光下扩散。空间充足时，使用骨粉可使其长成巨型蘑菇。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/red_mushroom"
+    }
+  ]
+}

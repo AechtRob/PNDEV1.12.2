@@ -80,7 +80,7 @@ public class EntityPrehistoricFloraMorganucodon extends EntityPrehistoricFloraDi
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override

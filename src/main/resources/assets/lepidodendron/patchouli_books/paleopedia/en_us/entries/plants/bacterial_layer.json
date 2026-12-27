@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_bacterial_layer",
       "title": "Microbial Mat",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Archean - Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Aquatic"
+      "text": "$(l)Temporal Range:$() Archean - Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Aquatic"
     },
     {
       "type": "lepidodendron:plant_variant",

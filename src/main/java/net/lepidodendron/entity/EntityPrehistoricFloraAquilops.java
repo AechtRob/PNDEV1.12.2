@@ -215,7 +215,7 @@ public class EntityPrehistoricFloraAquilops extends EntityPrehistoricFloraLandBa
 	}
 
 	public int getGrappleLength() {
-		return 115;
+		return 116;
 	}
 
 	@Override

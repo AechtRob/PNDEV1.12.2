@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_fenestella",
       "title": "Fenestella",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Ordovician - Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Bryozoa$(br)>Fenestrida$(br)>Fenestellidae"
+      "text": "$(l)Temporal Range:$() Ordovician - Triassic$(br)$(l)Habitat:$() Marine$(br)>Bryozoa$(br)>Fenestrida$(br)>Fenestellidae"
     },
     {
       "type": "lepidodendron:plant_variant",

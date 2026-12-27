@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraLotosaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 15;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -70,7 +76,7 @@ public class EntityPrehistoricFloraLotosaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getDrinkLength() {
-		return 0;
+		return 10;
 	}
 
 	@Override
@@ -89,7 +95,7 @@ public class EntityPrehistoricFloraLotosaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

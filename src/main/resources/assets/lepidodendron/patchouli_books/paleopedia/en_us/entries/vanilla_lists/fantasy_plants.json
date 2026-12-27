@@ -1,0 +1,19 @@
+{
+  "name": "Plants",
+  "category": "lepidodendron:fantasy/minecraft_life",
+  "icon": "minecraft:sapling",
+  "sortnum": 7,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Plants",
+      "text": "Minecraft trees, flowers and other plants in alphabetical order."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "minecraftSection": "plants",
+      "heading": "Plants"
+    }
+  ]
+}

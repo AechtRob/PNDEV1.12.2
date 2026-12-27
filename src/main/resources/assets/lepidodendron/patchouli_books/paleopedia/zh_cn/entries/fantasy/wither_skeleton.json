@@ -2,7 +2,7 @@
   "name": "Wither Skeleton",
   "read_by_default": true,
   "icon": "minecraft:skull:1",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_wither_skeleton",
   "pages": [
     {
@@ -22,6 +22,10 @@
       "advancement": "lepidodendron:pf_adv_book_wither_skeleton",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/wither_skeleton"
     }
   ]
 }

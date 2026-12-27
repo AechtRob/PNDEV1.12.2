@@ -35,6 +35,7 @@ public class EntityPrehistoricFloraTeinolophos extends EntityPrehistoricFloraHal
 
 	public EntityPrehistoricFloraTeinolophos(World world) {
 		super(world);
+        EAT_ANIMATION = Animation.create(20);
 		setSize(0.7F, 0.5F);
 		minWidth = 0.12F;
 		maxWidth = 0.7F;

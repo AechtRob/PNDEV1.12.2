@@ -42,6 +42,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraMastodonsaurus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 12;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_MASTODONSAURUS;
 	}

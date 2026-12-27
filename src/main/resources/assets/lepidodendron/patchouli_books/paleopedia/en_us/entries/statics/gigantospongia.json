@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_gigantospongia",
 			"title": "Gigantospongia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Permian$(br2)$(l)Habitat:$() Marine$(br2)>Demospongea$(br)>Agelasida$(br)>Auriculospongiidae"
+			"text": "$(l)Temporal Range:$() Permian$(br)$(l)Habitat:$() Marine$(br)>Demospongea$(br)>Agelasida$(br)>Auriculospongiidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

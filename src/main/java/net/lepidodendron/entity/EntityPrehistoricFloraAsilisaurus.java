@@ -44,6 +44,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraAsilisaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -58,7 +64,7 @@ public class EntityPrehistoricFloraAsilisaurus extends EntityPrehistoricFloraLan
 		maxWidth = 0.68F;
 		maxHeight = 0.8F;
 		maxHealthAgeable = 22.0D;
-		ALERT_ANIMATION = Animation.create(77);
+		ALERT_ANIMATION = Animation.create(78);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

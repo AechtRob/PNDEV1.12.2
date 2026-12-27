@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraAntineosteus extends EntityPrehistoricFloraAg
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 7;
 	}
 
 	@Override
@@ -189,7 +189,7 @@ public class EntityPrehistoricFloraAntineosteus extends EntityPrehistoricFloraAg
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 7 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 6 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

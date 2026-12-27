@@ -71,7 +71,7 @@ public class EntityPrehistoricFloraDryosaurus extends EntityPrehistoricFloraLand
 			tailBuffer = new ChainBuffer();
 		}
 		CHATTER_ANIMATION = Animation.create(this.getChatterLength());
-		LONG_CHATTER_ANIMATION = Animation.create(this.getChatterLength());
+		LONG_CHATTER_ANIMATION = Animation.create(45);
 		ALARM_ANIMATION = Animation.create(this.getPanicLength());
 		LOOK_ANIMATION = Animation.create(this.getLookLength());
 	}
@@ -83,11 +83,11 @@ public class EntityPrehistoricFloraDryosaurus extends EntityPrehistoricFloraLand
 	}
 
 	public int getChatterLength() {
-		return 45;
+		return 43;
 	}
 
 	public int getPanicLength() {
-		return 20;
+		return 18;
 	}
 
 	public int getLookLength() {
@@ -161,7 +161,7 @@ public class EntityPrehistoricFloraDryosaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 15;
+		return 14;
 	}
 
 	@Override
@@ -319,7 +319,7 @@ public class EntityPrehistoricFloraDryosaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getDrinkLength() {
-		return 90;
+		return 196;
 	}
 
 	@Override

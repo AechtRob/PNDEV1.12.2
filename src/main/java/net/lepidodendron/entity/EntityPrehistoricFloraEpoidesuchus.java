@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraEpoidesuchus extends EntityPrehistoricFloraSw
 		maxWidth = 0.99F;
 		maxHeight = 1.2F;
 		maxHealthAgeable = 30.0D;
-		EAT_ANIMATION = Animation.create(30);
+		EAT_ANIMATION = Animation.create(31);
 		STAND_ANIMATION = Animation.create(78);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
@@ -76,7 +76,7 @@ public class EntityPrehistoricFloraEpoidesuchus extends EntityPrehistoricFloraSw
 
 	@Override
 	public int getRoarLength() {
-		return 70;
+		return 71;
 	}
 
 	@Override

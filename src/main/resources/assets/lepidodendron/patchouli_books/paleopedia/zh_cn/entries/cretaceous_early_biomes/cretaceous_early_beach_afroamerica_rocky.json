@@ -1,0 +1,17 @@
+{
+  "name": "西冈瓦纳淹没裂谷（岩滩）",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
+  "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)早白垩世西冈瓦纳淹没裂谷（岩滩）$(br2)$()此处的植物、真菌及其他生物按类别列出。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "cretaceous_early_biomes/cretaceous_early_beach_afroamerica_rocky",
+      "registry": "lepidodendron:cretaceous_early_beach_afroamerica_rocky"
+    }
+  ]
+}

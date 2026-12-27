@@ -180,7 +180,7 @@ public class EntityPrehistoricFloraTerrestrisuchus extends EntityPrehistoricFlor
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 21;
 	}
 
 	@Override

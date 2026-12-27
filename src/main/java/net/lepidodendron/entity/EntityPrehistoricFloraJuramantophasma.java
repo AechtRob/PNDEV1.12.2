@@ -3,6 +3,7 @@ package net.lepidodendron.entity;
 
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
+import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockGlassJar;
 import net.lepidodendron.block.base.IAdvancementGranter;
@@ -41,9 +42,7 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
 	private int stepSoundTick;
-	private Animation animation = NO_ANIMATION;
 	public EntityPrehistoricFloraJuramantophasma(World world) {
 		super(world);
 		setSize(0.2F, 0.15F);
@@ -83,33 +82,13 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 	} //Only adults!
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
 	public float getAISpeedLand() {
 		return 0.2f * (float)Math.max(0.6, this.getAgeScale());
 	}
 
 	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION};
 	}
 
 	protected void initEntityAI() {
@@ -288,4 +267,10 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
     public static float getScaler(String variant) {
         return 0.1848F;
     }
+
+	@Override
+	public void onUpdate() {
+		super.onUpdate();
+		AnimationHandler.INSTANCE.updateAnimations(this);
+	}
 }

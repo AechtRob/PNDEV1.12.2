@@ -46,6 +46,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraTenontosaurus extends EntityPrehistoricFloraBiQuadLandBase implements IScreamer, IAdvancementGranter, IBluffer, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 25;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -144,14 +150,14 @@ public class EntityPrehistoricFloraTenontosaurus extends EntityPrehistoricFloraB
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, TOBI_ANIMATION, TOQUAD_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
 
 	@Override
 	public int getDrinkLength() {
-		return 211;
+		return 210;
 	}
 
 	@Override
@@ -171,7 +177,7 @@ public class EntityPrehistoricFloraTenontosaurus extends EntityPrehistoricFloraB
 
 	@Override
 	public int getAttackLength() {
-		return 17;
+		return 18;
 	}
 
 	@Override

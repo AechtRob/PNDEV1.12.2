@@ -1,6 +1,11 @@
 package net.lepidodendron.util.patchouli;
 
+import net.lepidodendron.LepidodendronConfig;
+import net.lepidodendron.util.MinecraftLifeConfig;
+
 import java.util.HashMap;
+import java.util.LinkedHashSet;
+import java.util.Set;
 import java.util.List;
 import java.util.Map;
 
@@ -8,12 +13,21 @@ import java.util.Map;
 public class PlantBiomeLists {
     private static final Map<String, List<String>> BIOME_ENTRIES = new HashMap<>();
 
+    public static String present(String subject) {
+        return !MinecraftLifeConfig.conditional(subject) || MinecraftLifeConfig.present(subject)
+                ? " - present" : " [ - present]";
+    }
+
     static List<String> entriesFor(String path) {
         return BIOME_ENTRIES.getOrDefault(path, java.util.Collections.emptyList());
     }
 
     private static void biome(String path, String... entries) {
         BIOME_ENTRIES.put(path, java.util.Arrays.asList(entries));
+    }
+
+    static Set<String> vanillaEntries() {
+        return new LinkedHashSet<>(java.util.Arrays.asList(LepidodendronConfig.palaeopediaMinecraftPlantChapter));
     }
 
     static {
@@ -28,6 +42,178 @@ public class PlantBiomeLists {
         jurassic();
         cretaceous_early();
         cretaceous_late();
+        vanillaPlants();
+    }
+
+    private static void vanillaPlants() {
+        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_arctic_base", "plants/vine");
+        biome("cretaceous_late_biomes/cretaceous_late_north_america_arctic_base", "plants/vine");
+        // BiomeDecoratorPN also attempts both mushrooms with mushroomsPerChunk = 0.
+        // Land biomes calling super.decorate where the SHROOM event is allowed by default.
+        for (String path : java.util.Arrays.asList(
+                "carboniferous_biomes/carboniferous_cold_savanna",
+                "carboniferous_biomes/carboniferous_cold_woodland",
+                "carboniferous_biomes/carboniferous_creek_cold_savanna",
+                "carboniferous_biomes/carboniferous_creek_cold_woodland",
+                "carboniferous_biomes/carboniferous_creek_estuary",
+                "carboniferous_biomes/carboniferous_creek_fen",
+                "carboniferous_biomes/carboniferous_creek_hills",
+                "carboniferous_biomes/carboniferous_creek_marsh",
+                "carboniferous_biomes/carboniferous_creek_swamp",
+                "carboniferous_biomes/carboniferous_estuary",
+                "carboniferous_biomes/carboniferous_fen",
+                "carboniferous_biomes/carboniferous_hills",
+                "carboniferous_biomes/carboniferous_hills_high",
+                "carboniferous_biomes/carboniferous_marsh",
+                "carboniferous_biomes/carboniferous_swamp",
+                "carboniferous_biomes/carboniferous_swamp_burnt",
+                "carboniferous_biomes/carboniferous_volcanic_tarns_crater_water",
+                "cretaceous_early_biomes/cretaceous_early_africa",
+                "cretaceous_early_biomes/cretaceous_early_africa_savanna",
+                "cretaceous_early_biomes/cretaceous_early_africa_savanna_hole",
+                "cretaceous_early_biomes/cretaceous_early_africa_swamp",
+                "cretaceous_early_biomes/cretaceous_early_africa_swamp_open",
+                "cretaceous_early_biomes/cretaceous_early_africa_valley",
+                "cretaceous_early_biomes/cretaceous_early_asia",
+                "cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp",
+                "cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp_mound",
+                "cretaceous_early_biomes/cretaceous_early_asia_phyrgana",
+                "cretaceous_early_biomes/cretaceous_early_asia_yixian_foothills",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater_rim",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_divider",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_paddock_winter",
+                "cretaceous_early_biomes/cretaceous_early_australia_antarctica_winter",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal_cliffs",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_rainforest",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes_peaks",
+                "cretaceous_early_biomes/cretaceous_early_austro_antarctic_subalpine_lakes_rim",
+                "cretaceous_early_biomes/cretaceous_early_banded_desert",
+                "cretaceous_early_biomes/cretaceous_early_barren_hills",
+                "cretaceous_early_biomes/cretaceous_early_beach_africa",
+                "cretaceous_early_biomes/cretaceous_early_beach_afroamerica_rocky",
+                "cretaceous_early_biomes/cretaceous_early_beach_asia",
+                "cretaceous_early_biomes/cretaceous_early_beach_asia_craggy",
+                "cretaceous_early_biomes/cretaceous_early_beach_asia_marsh",
+                "cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica",
+                "cretaceous_early_biomes/cretaceous_early_beach_australia_antarctica_muddy",
+                "cretaceous_early_biomes/cretaceous_early_beach_europe_dry",
+                "cretaceous_early_biomes/cretaceous_early_beach_europe_ferny",
+                "cretaceous_early_biomes/cretaceous_early_beach_europe_swamp",
+                "cretaceous_early_biomes/cretaceous_early_beach_namerica_cove",
+                "cretaceous_early_biomes/cretaceous_early_creek_beach_afroamerica_red",
+                "cretaceous_early_biomes/cretaceous_early_europe",
+                "cretaceous_early_biomes/cretaceous_early_europe_field",
+                "cretaceous_early_biomes/cretaceous_early_europe_field_copse",
+                "cretaceous_early_biomes/cretaceous_early_europe_maquis",
+                "cretaceous_early_biomes/cretaceous_early_europe_swamp_lakes",
+                "cretaceous_early_biomes/cretaceous_early_namerica",
+                "cretaceous_early_biomes/cretaceous_early_namerica_foothills",
+                "cretaceous_early_biomes/cretaceous_early_namerica_forest",
+                "cretaceous_early_biomes/cretaceous_early_namerica_lagoons",
+                "cretaceous_early_biomes/cretaceous_early_namerica_mountains",
+                "cretaceous_early_biomes/cretaceous_early_namerica_shrubland",
+                "cretaceous_early_biomes/cretaceous_early_namerica_shrubland_copse",
+                "cretaceous_early_biomes/cretaceous_early_namerica_transition",
+                "cretaceous_early_biomes/cretaceous_early_refugium",
+                "cretaceous_early_biomes/cretaceous_early_samerica",
+                "cretaceous_early_biomes/cretaceous_early_samerica_arid",
+                "cretaceous_early_biomes/cretaceous_early_samerica_arid_spikes",
+                "cretaceous_early_biomes/cretaceous_early_samerica_flats",
+                "cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert",
+                "cretaceous_early_biomes/cretaceous_early_samerica_sandy_desert_spikes",
+                "cretaceous_early_biomes/cretaceous_early_shrubland",
+                "cretaceous_early_biomes/cretaceous_early_shrubland_oasis",
+                "cretaceous_early_biomes/cretaceous_early_shrubland_springs",
+                "cretaceous_early_biomes/cretaceous_early_south_america_creek_wide",
+                "cretaceous_early_biomes/cretaceous_early_south_america_creek_wide_centre",
+                "cretaceous_early_biomes/cretaceous_early_south_america_patagonia",
+                "cretaceous_early_biomes/cretaceous_early_yixian_highland",
+                "cretaceous_early_biomes/cretaceous_early_yixian_lakes_a",
+                "cretaceous_early_biomes/cretaceous_early_yixian_lakes_b",
+                "cretaceous_early_biomes/cretaceous_early_yixian_lakes_dead",
+                "cretaceous_early_biomes/cretaceous_early_yixian_mountains",
+                "cretaceous_late_biomes/cretaceous_late_africa_barrier_island",
+                "cretaceous_late_biomes/cretaceous_late_africa_barrier_island_lower",
+                "cretaceous_late_biomes/cretaceous_late_africa_base",
+                "cretaceous_late_biomes/cretaceous_late_africa_brushlands_crater",
+                "cretaceous_late_biomes/cretaceous_late_africa_brushlands_wet",
+                "cretaceous_late_biomes/cretaceous_late_africa_brushlands_wet_centre",
+                "cretaceous_late_biomes/cretaceous_late_africa_coastal_swamo",
+                "cretaceous_late_biomes/cretaceous_late_africa_jungle",
+                "cretaceous_late_biomes/cretaceous_late_africa_jungle_hills",
+                "cretaceous_late_biomes/cretaceous_late_africa_jungle_hills_lake",
+                "cretaceous_late_biomes/cretaceous_late_africa_jungle_hills_outcrop",
+                "cretaceous_late_biomes/cretaceous_late_africa_marine_transgression",
+                "cretaceous_late_biomes/cretaceous_late_asia_base",
+                "cretaceous_late_biomes/cretaceous_late_asia_central_asia_base",
+                "cretaceous_late_biomes/cretaceous_late_austro_antarctica_base",
+                "cretaceous_late_biomes/cretaceous_late_beach_africa_barrier_island",
+                "cretaceous_late_biomes/cretaceous_late_beach_asia_central_asia",
+                "cretaceous_late_biomes/cretaceous_late_creek_madagascar",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_appalachia_delta",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_arctic_base",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_base",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_base_south",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_mid_cret_flats",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_northern_coasts",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_southern_estuaries",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_clearing",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_flooded",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_swamp",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_swamp_floodplain",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_temperate_boreal_forest",
+                "cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_temperate_boreal_forest_clearing",
+                "cretaceous_late_biomes/cretaceous_late_europe_base",
+                "cretaceous_late_biomes/cretaceous_late_india_base",
+                "cretaceous_late_biomes/cretaceous_late_india_lush",
+                "cretaceous_late_biomes/cretaceous_late_india_lush_coast",
+                "cretaceous_late_biomes/cretaceous_late_india_traps_bowls",
+                "cretaceous_late_biomes/cretaceous_late_madagascar_base",
+                "cretaceous_late_biomes/cretaceous_late_north_america_appalachia_delta",
+                "cretaceous_late_biomes/cretaceous_late_north_america_appalachia_mountains",
+                "cretaceous_late_biomes/cretaceous_late_north_america_arctic_base",
+                "cretaceous_late_biomes/cretaceous_late_north_america_base",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_base",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_base_south",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_mid_cret_flats",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_mountains",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_northern_coasts",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_southern_estuaries",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_clearing",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_flooded",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_flooded_knoll",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_swamp",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_swamp_floodplain",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_temperate_boreal_forest",
+                "cretaceous_late_biomes/cretaceous_late_north_america_laramidia_temperate_boreal_forest_clearing",
+                "cretaceous_late_biomes/cretaceous_late_south_america_base",
+                "devonian_biomes/devonian_aztec",
+                "devonian_biomes/devonian_brackish",
+                "devonian_biomes/devonian_floodplain",
+                "devonian_biomes/devonian_gilboa",
+                "devonian_biomes/devonian_gilboa_lake",
+                "devonian_biomes/devonian_hills",
+                "devonian_biomes/devonian_hills_pools",
+                "devonian_biomes/devonian_lycopsid_spinney",
+                "devonian_biomes/devonian_meadow",
+                "devonian_biomes/devonian_mountains",
+                "devonian_biomes/devonian_savanna",
+                "devonian_biomes/devonian_spikes",
+                "devonian_biomes/devonian_springs",
+                "devonian_biomes/devonian_swamp",
+                "devonian_biomes/devonian_vale")) {
+            List<String> plants = new java.util.ArrayList<>(entriesFor(path));
+            plants.add("plants/brown_mushroom");
+            plants.add("plants/red_mushroom");
+            BIOME_ENTRIES.put(path, plants);
+        }
     }
 
     private static void precambrian() {
@@ -3054,9 +3240,9 @@ public class PlantBiomeLists {
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_northern_coasts", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_southern_estuaries", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_clearing", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_flooded", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_swamp", "plants/salvinia");
+        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_clearing", "plants/salvinia", "plants/azure_bluet");
+        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_subtropical_forest_flooded", "plants/salvinia", "plants/vine");
+        biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_swamp", "plants/salvinia", "plants/vine");
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_swamp_floodplain", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_temperate_boreal_forest", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_creek_north_america_laramidia_temperate_boreal_forest_clearing", "plants/salvinia");
@@ -3067,10 +3253,10 @@ public class PlantBiomeLists {
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_northern_coasts", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_southern_estuaries", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_clearing", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_flooded", "plants/salvinia");
+        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_clearing", "plants/salvinia", "plants/azure_bluet");
+        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_flooded", "plants/salvinia", "plants/vine");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_subtropical_forest_flooded_knoll", "plants/salvinia");
-        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_swamp", "plants/salvinia");
+        biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_swamp", "plants/salvinia", "plants/vine");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_swamp_floodplain", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_temperate_boreal_forest", "plants/salvinia");
         biome("cretaceous_late_biomes/cretaceous_late_north_america_laramidia_temperate_boreal_forest_clearing", "plants/salvinia");

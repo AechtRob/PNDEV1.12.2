@@ -1,6 +1,6 @@
 {
   "name": "Villagers",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy/minecraft_life",
   "icon": "minecraft:emerald",
   "sortnum": 4,
   "read_by_default": true,

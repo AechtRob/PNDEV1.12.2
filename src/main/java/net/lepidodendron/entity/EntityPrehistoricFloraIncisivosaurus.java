@@ -121,7 +121,7 @@ public class EntityPrehistoricFloraIncisivosaurus extends EntityPrehistoricFlora
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 31;
 	}
 
 	@Override

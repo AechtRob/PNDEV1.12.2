@@ -42,6 +42,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraCynognathus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 12;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -55,7 +61,7 @@ public class EntityPrehistoricFloraCynognathus extends EntityPrehistoricFloraLan
 		maxWidth = 0.99F;
 		maxHeight = 0.9F;
 		maxHealthAgeable = 34.0D;
-		NOISE_ANIMATION = Animation.create(20);
+		NOISE_ANIMATION = Animation.create(30);
 	}
 
 	@Override
@@ -79,7 +85,7 @@ public class EntityPrehistoricFloraCynognathus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

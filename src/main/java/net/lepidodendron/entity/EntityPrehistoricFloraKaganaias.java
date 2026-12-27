@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraKaganaias extends EntityPrehistoricFloraSwimm
 		maxWidth = 0.3F;
 		maxHeight = 0.1F;
 		maxHealthAgeable = 6;
-		EAT_ANIMATION = Animation.create(13);
+		EAT_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -69,7 +69,7 @@ public class EntityPrehistoricFloraKaganaias extends EntityPrehistoricFloraSwimm
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 30;
 	}
 
 	@Override
@@ -178,7 +178,7 @@ public class EntityPrehistoricFloraKaganaias extends EntityPrehistoricFloraSwimm
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 11;
 	}
 
 

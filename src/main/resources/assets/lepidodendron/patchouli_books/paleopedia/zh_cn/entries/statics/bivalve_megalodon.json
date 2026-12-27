@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_bivalve_megalodon",
 			"title": "Megalodon",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian - Jurassic$(br2)$(l)Habitat:$() Marine$(br2)>Bivalvia$(br)>Megalodontida$(br)>Megalodontidae"
+			"text": "$(l)Temporal Range:$() Devonian - Jurassic$(br)$(l)Habitat:$() Marine$(br)>Bivalvia$(br)>Megalodontida$(br)>Megalodontidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

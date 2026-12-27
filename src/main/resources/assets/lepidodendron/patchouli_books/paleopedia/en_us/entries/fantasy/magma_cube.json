@@ -2,7 +2,7 @@
   "name": "Magma Cube",
   "read_by_default": true,
   "icon": "minecraft:magma_cream",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_magma_cube",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_magma_cube",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/magma_cube"
     }
   ]
 }

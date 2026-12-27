@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_ausia",
 			"title": "Ausia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Animalia$(br)>Chordata$(br)>Tunicata$(br)>$(o)Ascidiacea (?)"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Shallow Marine$(br)>Animalia$(br)>Chordata$(br)>Tunicata$(br)>$(o)Ascidiacea (?)"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

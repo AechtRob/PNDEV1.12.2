@@ -1,0 +1,43 @@
+{
+  "name": "Oxeye Daisy",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:8",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_oxeye_daisy",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_oxeye_daisy",
+      "title": "Oxeye Daisy",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)$(l)Habitat:$() Plains and flower forests."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Oxeye Daisy",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=oxeye_daisy]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_oxeye_daisy",
+      "type": "text",
+      "text": "Use bone meal on grass in a suitable biome to grow wild flowers. The flowers that appear depend on the location."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/oxeye_daisy"
+    }
+  ]
+}

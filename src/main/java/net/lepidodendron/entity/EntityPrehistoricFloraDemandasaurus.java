@@ -183,12 +183,12 @@ public class EntityPrehistoricFloraDemandasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 55;
+		return 30;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 32;
+		return 20;
 	}
 
 	@Override

@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraEoraptor extends EntityPrehistoricFloraLandBa
 		maxWidth = 0.55F;
 		maxHeight = 0.62F;
 		maxHealthAgeable = 16.0D;
-		NOISE_ANIMATION = Animation.create(20);
+		NOISE_ANIMATION = Animation.create(15);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -83,12 +83,12 @@ public class EntityPrehistoricFloraEoraptor extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getDrinkLength() {
-		return 60;
+		return 42;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override
@@ -107,7 +107,7 @@ public class EntityPrehistoricFloraEoraptor extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

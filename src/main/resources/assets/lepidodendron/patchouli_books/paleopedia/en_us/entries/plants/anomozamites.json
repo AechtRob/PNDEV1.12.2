@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_anomozamites",
       "title": "Anomozamites",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+      "text": "$(l)Temporal Range:$() Triassic - Jurassic - Early Cretaceous - Late Cretaceous$(br)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "lepidodendron:plant_variant",

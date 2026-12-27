@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_kelp",
       "title": "Macrocystis Kelp",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Neogene - Pleistocene - present$(br2)$(l)Propagation:$() Water"
+      "text": "$(l)Temporal Range:$() Neogene - Pleistocene - present$(br)$(l)Propagation:$() Water"
     },
     {
       "type": "lepidodendron:plant_variant",

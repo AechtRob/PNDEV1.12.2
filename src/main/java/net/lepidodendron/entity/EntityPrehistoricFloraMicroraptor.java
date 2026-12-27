@@ -103,7 +103,7 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override
@@ -198,19 +198,19 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 	@Override
 	public net.minecraft.util.SoundEvent getAmbientSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yiqi_idle"));
+			.getObject(new ResourceLocation("lepidodendron:microraptor_idle"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getHurtSound(DamageSource ds) {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yiqi_hurt"));
+			.getObject(new ResourceLocation("lepidodendron:microraptor_hurt"));
 	}
 
 	@Override
 	public net.minecraft.util.SoundEvent getDeathSound() {
 		return (net.minecraft.util.SoundEvent) net.minecraft.util.SoundEvent.REGISTRY
-			.getObject(new ResourceLocation("lepidodendron:yiqi_death"));
+			.getObject(new ResourceLocation("lepidodendron:microraptor_death"));
 	}
 
 	@Override

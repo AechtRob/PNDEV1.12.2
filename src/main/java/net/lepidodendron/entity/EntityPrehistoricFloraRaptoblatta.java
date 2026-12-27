@@ -111,7 +111,7 @@ public class EntityPrehistoricFloraRaptoblatta extends EntityPrehistoricFloraLea
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

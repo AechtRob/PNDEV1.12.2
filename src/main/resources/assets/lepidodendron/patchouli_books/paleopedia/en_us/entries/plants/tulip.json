@@ -1,0 +1,100 @@
+{
+  "name": "Tulip",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:4",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_tulip",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_tulip",
+      "title": "Tulip",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)$(l)Habitat:$() Plains and flower forests."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Red Tulip",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=red_tulip]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Orange Tulip",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=orange_tulip]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "White Tulip",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=white_tulip]"
+        }
+      }
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pink Tulip",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=pink_tulip]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_tulip",
+      "type": "text",
+      "text": "Use bone meal on grass in a suitable biome to grow wild flowers. The flowers that appear depend on the location."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/tulip"
+    }
+  ]
+}

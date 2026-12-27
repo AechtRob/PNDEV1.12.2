@@ -2,7 +2,7 @@
   "name": "Ghast",
   "read_by_default": true,
   "icon": "minecraft:ghast_tear",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_ghast",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_ghast",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/ghast"
     }
   ]
 }

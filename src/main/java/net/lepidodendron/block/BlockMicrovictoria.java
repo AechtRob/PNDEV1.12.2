@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronSorter;
@@ -178,7 +180,7 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 	    	int colWater;
 	    	
 	    	colWater = 1; //North
-	    	if (isWaterBlock(world, pos.north())) {
+		if (AquaticPlantPlacement.openWater(world, pos.north()) && AquaticPlantPlacement.canGrowLily(world, pos.north(), false)) {
 		    	while (colWater < 6 && isWaterBlock(world, pos.north().up(colWater))) {
 		    		//Check the water column and place stems, and then leaves, accordingly:
 		    		if (isWaterBlock(world, pos.north().up(colWater + 1)))
@@ -193,7 +195,7 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 	    	}
 
 	    	colWater = 1; //South
-	    	if (isWaterBlock(world, pos.south())) {
+		if (AquaticPlantPlacement.openWater(world, pos.south()) && AquaticPlantPlacement.canGrowLily(world, pos.south(), false)) {
 		    	while (colWater < 6 && isWaterBlock(world, pos.south().up(colWater))) {
 		    		//Check the water column and place stems, and then leaves, accordingly:
 		    		if (isWaterBlock(world, pos.south().up(colWater + 1)))
@@ -208,7 +210,7 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 	    	}
 
 	    	colWater = 1; //East
-	    	if (isWaterBlock(world, pos.east())) {
+		if (AquaticPlantPlacement.openWater(world, pos.east()) && AquaticPlantPlacement.canGrowLily(world, pos.east(), false)) {
 		    	while (colWater < 6 && isWaterBlock(world, pos.east().up(colWater))) {
 		    		//Check the water column and place stems, and then leaves, accordingly:
 		    		if (isWaterBlock(world, pos.east().up(colWater + 1)))
@@ -223,7 +225,7 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 	    	}
 
 	    	colWater = 1; //West
-	    	if (isWaterBlock(world, pos.west())) {
+		if (AquaticPlantPlacement.openWater(world, pos.west()) && AquaticPlantPlacement.canGrowLily(world, pos.west(), false)) {
 		    	while (colWater < 6 && isWaterBlock(world, pos.west().up(colWater))) {
 		    		//Check the water column and place stems, and then leaves, accordingly:
 		    		if (isWaterBlock(world, pos.west().up(colWater + 1)))
@@ -292,11 +294,18 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 			IBlockState state  = world.getBlockState(pos);
 			if (state.getMaterial() == Material.WATER
 					&& (state.getBlock() instanceof BlockLiquid || state.getBlock() instanceof BlockFluidBase
-					|| state.getBlock() == BlockMicrovictoria.block)) {
+					|| state.getBlock() == BlockMicrovictoria.block || state.getBlock() == BlockMicrovictoriaStem.block)) {
 				return true;
 			}
 			return false;
 		}
+
+	    @Override
+	    public boolean removedByPlayer(IBlockState state, World world, BlockPos pos,
+	            net.minecraft.entity.player.EntityPlayer player, boolean willHarvest) {
+	        onBlockHarvested(world, pos, state, player);
+	        return AquaticPlantPlacement.restoreWater(world, pos);
+	    }
 
 	    @Override
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
@@ -328,7 +337,9 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 
 	    public boolean canPlaceBlockAt(World worldIn, BlockPos pos)
 	    {
-	        if (!isWaterBlock(worldIn, pos.up()) || !isWaterBlock(worldIn, pos)) {
+	        if (worldIn.getBlockState(pos).getBlock() != this && (!AquaticPlantPlacement.openWater(worldIn, pos)
+					|| !AquaticPlantPlacement.canGrowLily(worldIn, pos, false))) return false;
+			if (!isWaterBlock(worldIn, pos.up()) || !isWaterBlock(worldIn, pos)) {
 	        	return false;
 	        }
 
@@ -363,12 +374,13 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 				&& (world.getBlockState(pos.down()).getMaterial() != Material.GROUND)
 				&& (world.getBlockState(pos.down()).getMaterial() != Material.CLAY)
 				)) {
-				world.destroyBlock(pos, true);
+				dropBlockAsItem(world, pos, world.getBlockState(pos), 0);
+				AquaticPlantPlacement.restoreWater(world, pos);
 			}
 			else {
 				this.onBlockAdded(world, pos, state);
 				//Do a flower?
-				if ((Math.random() > 0.6) && (Math.random() > 0.6) && (world.getBlockState(pos.up(2)).getBlock() != BlockMicrovictoriaFlower.block) 
+				if (AquaticPlantPlacement.canGrowLily(world, pos, true) && (Math.random() > 0.6) && (Math.random() > 0.6) && (world.getBlockState(pos.up(2)).getBlock() != BlockMicrovictoriaFlower.block)
 			    	&& (world.getBlockState(pos.up(2)).getBlock() != BlockMicrovictoriaBud.block)) {
 					int colWater = 1;
 			    	while (colWater < 6 && isWaterBlock(world, pos.up(colWater))) {
@@ -399,7 +411,8 @@ public class BlockMicrovictoria extends ElementsLepidodendronMod.ModElement {
 				&& (world.getBlockState(pos.down()).getMaterial() != Material.GROUND)
 				&& (world.getBlockState(pos.down()).getMaterial() != Material.CLAY)
 				)) {
-				world.destroyBlock(pos, true);
+				dropBlockAsItem(world, pos, world.getBlockState(pos), 0);
+				AquaticPlantPlacement.restoreWater(world, pos);
 			}
 		}
 

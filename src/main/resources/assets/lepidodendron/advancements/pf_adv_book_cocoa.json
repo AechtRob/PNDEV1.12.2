@@ -1,0 +1,23 @@
+{
+  "parent": "lepidodendron:pf_base_adv_knowledge",
+  "criteria": {
+    "pf_trigger": {
+      "trigger": "pf_book_cocoa"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "minecraft:dye",
+      "data": 3
+    },
+    "title": {
+      "translate": "advancements.pf_adv_book_cocoa.title"
+    },
+    "description": {
+      "translate": "advancements.pf_adv_book_cocoa.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

@@ -38,6 +38,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraTropidosuchus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 13;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -80,7 +86,7 @@ public class EntityPrehistoricFloraTropidosuchus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 7;
+		return 8;
 	}
 
 	@Override
@@ -113,7 +119,7 @@ public class EntityPrehistoricFloraTropidosuchus extends EntityPrehistoricFloraL
 	}
 	@Override
 	public int getDrinkLength() {
-		return 592;
+		return 593;
 	}
 
 	public float getAISpeedLand() {
@@ -177,7 +183,7 @@ public class EntityPrehistoricFloraTropidosuchus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 21;
 	}
 
 	@Override

@@ -80,7 +80,7 @@ public class EntityPrehistoricFloraDeltoptychius extends EntityPrehistoricFloraA
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 27;
 	}
 
 	@Override

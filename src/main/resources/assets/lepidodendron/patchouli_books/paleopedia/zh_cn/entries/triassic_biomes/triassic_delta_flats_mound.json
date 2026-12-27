@@ -1,0 +1,17 @@
+{
+  "name": "三角洲平原丘陵",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)三叠纪三角洲平原丘陵$(br2)$()此处的植物、真菌及其他生物按类别列出。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_delta_flats_mound",
+      "registry": "lepidodendron:triassic_delta_flats_mound"
+    }
+  ]
+}

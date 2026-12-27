@@ -67,7 +67,7 @@ public class EntityPrehistoricFloraSauroposeidon extends EntityPrehistoricFloraL
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
-		NOISE_ANIMATION = Animation.create(35);
+		NOISE_ANIMATION = Animation.create(30);
 	}
 
 	@Override
@@ -181,7 +181,7 @@ public class EntityPrehistoricFloraSauroposeidon extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 55;
+		return 50;
 	}
 
 	@Override

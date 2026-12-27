@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_petalocrinus",
 			"title": "Petalocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Cyathocrinida$(br)>Petalocrinidae"
+			"text": "$(l)Temporal Range:$() Silurian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Crinoidea$(br)>Cyathocrinida$(br)>Petalocrinidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

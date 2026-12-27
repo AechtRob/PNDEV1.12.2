@@ -41,6 +41,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraThecodontosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_THECODONTOSAURUS;
 	}
@@ -83,12 +89,12 @@ public class EntityPrehistoricFloraThecodontosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getDrinkLength() {
-		return 0;
+		return 22;
 	}
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 13;
 	}
 
 	public static String getPeriod() {return "Triassic";}
@@ -102,7 +108,7 @@ public class EntityPrehistoricFloraThecodontosaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 13;
 	}
 
 	@Override

@@ -1,0 +1,7 @@
+{
+  "name": "Minecraft 生物群系",
+  "description": "主世界、下界和末地的生物群系。",
+  "icon": "paleopedia:textures/category_icon/icon_minecraft.png",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 2
+}

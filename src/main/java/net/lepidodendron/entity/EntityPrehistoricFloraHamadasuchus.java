@@ -88,7 +88,7 @@ public class EntityPrehistoricFloraHamadasuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 30;
+		return 31;
 	}
 
 	@Override
@@ -163,7 +163,7 @@ public class EntityPrehistoricFloraHamadasuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, YAWN_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public void writeEntityToNBT(NBTTagCompound compound)

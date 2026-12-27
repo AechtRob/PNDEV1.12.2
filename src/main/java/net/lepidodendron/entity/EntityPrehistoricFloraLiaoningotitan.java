@@ -176,7 +176,7 @@ public class EntityPrehistoricFloraLiaoningotitan extends EntityPrehistoricFlora
 
 	@Override
 	public int getEatLength() {
-		return 25;
+		return 20;
 	}
 
 	@Override

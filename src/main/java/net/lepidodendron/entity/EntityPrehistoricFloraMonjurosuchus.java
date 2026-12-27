@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraMonjurosuchus extends EntityPrehistoricFloraS
 		maxWidth = 0.3F;
 		maxHeight = 0.1F;
 		maxHealthAgeable = 5.0D;
-		EAT_ANIMATION = Animation.create(13);
+		EAT_ANIMATION = Animation.create(20);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}

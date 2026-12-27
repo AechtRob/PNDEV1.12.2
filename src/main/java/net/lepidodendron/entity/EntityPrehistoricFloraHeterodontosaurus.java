@@ -47,6 +47,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraHeterodontosaurus extends EntityPrehistoricFloraLandBase implements IScreamer, IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getEatLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -290,7 +296,7 @@ public class EntityPrehistoricFloraHeterodontosaurus extends EntityPrehistoricFl
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 10;
 	}
 
 	@Override

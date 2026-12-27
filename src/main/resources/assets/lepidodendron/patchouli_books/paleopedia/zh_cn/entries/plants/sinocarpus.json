@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_sinocarpus",
       "title": "Sinocarpus",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Early Cretaceous$(br2)$(l)Propagation:$() Flowers$(br2)$(l)Growth:$() Plant next to water"
+      "text": "$(l)Temporal Range:$() Early Cretaceous$(br)$(l)Propagation:$() Flowers$(br)$(l)Growth:$() Plant next to water"
     },
     {
       "type": "lepidodendron:plant_variant",

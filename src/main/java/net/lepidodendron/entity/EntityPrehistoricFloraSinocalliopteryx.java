@@ -110,12 +110,12 @@ public class EntityPrehistoricFloraSinocalliopteryx extends EntityPrehistoricFlo
 
 	@Override
 	public int getEatLength() {
-		return 17;
+		return 20;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 30;
 	} //Idle
 
 	@Override
@@ -125,7 +125,7 @@ public class EntityPrehistoricFloraSinocalliopteryx extends EntityPrehistoricFlo
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 15;
 	}
 
 	@Override
@@ -238,7 +238,7 @@ public class EntityPrehistoricFloraSinocalliopteryx extends EntityPrehistoricFlo
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

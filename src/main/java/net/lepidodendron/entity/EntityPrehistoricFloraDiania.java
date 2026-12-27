@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraDiania extends EntityPrehistoricFloraTrilobit
 	public EntityPrehistoricFloraDiania(World world) {
 		super(world);
 		setSize(0.3F, 0.3F);
-		LOOK_ANIMATION = Animation.create(285);
+		LOOK_ANIMATION = Animation.create(315);
 	}
 
 	@Override

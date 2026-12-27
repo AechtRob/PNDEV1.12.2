@@ -43,6 +43,17 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAgeableFishBase implements ITrappableWater, IAdvancementGranter {
 
+		@Override
+		public int getAttackLength() {
+				return 15;
+		}
+
+		@Override
+		public int getRoarLength() {
+				return 15;
+		}
+
+
 	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_MATERPISCIS;
@@ -52,8 +63,6 @@ public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAge
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
-	private int animationTick;
-	private Animation animation = NO_ANIMATION;
 
 	private static final DataParameter<Integer> MATERPISCIS_TYPE = EntityDataManager.<Integer>createKey(EntityPrehistoricFloraMaterpiscis.class, DataSerializers.VARINT);
 
@@ -283,28 +292,8 @@ public class EntityPrehistoricFloraMaterpiscis extends EntityPrehistoricFloraAge
 	}
 
 	@Override
-	public int getAnimationTick() {
-		return getAnimationTick();
-	}
-
-	@Override
-	public void setAnimationTick(int tick) {
-		animationTick = tick;
-	}
-
-	@Override
-	public Animation getAnimation() {
-		return null;
-	}
-
-	@Override
-	public void setAnimation(Animation animation) {
-		this.animation = animation;
-	}
-
-	@Override
 	public Animation[] getAnimations() {
-		return null;
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION};
 	}
 
 	protected void initEntityAI() {

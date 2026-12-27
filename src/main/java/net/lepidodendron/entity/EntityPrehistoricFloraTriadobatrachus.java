@@ -36,6 +36,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraTriadobatrachus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, ITrappableLand, IAdvancementGranter, IWaterSurfaceEggsAmphibian {
 
+	@Override
+	public int getRoarLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	public Animation STAND_ANIMATION;//blink animation
 	private int standCooldown = 1000 + getRNG().nextInt(1001);

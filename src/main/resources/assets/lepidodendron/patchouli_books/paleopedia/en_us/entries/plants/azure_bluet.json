@@ -1,0 +1,43 @@
+{
+  "name": "Azure Bluet",
+  "read_by_default": true,
+  "icon": "minecraft:red_flower:3",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_azure_bluet",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_azure_bluet",
+      "title": "Azure Bluet",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)$(l)Habitat:$() Plains and flower forests."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Azure Bluet",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:red_flower[type=houstonia]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_azure_bluet",
+      "type": "text",
+      "text": "Use bone meal on grass in a suitable biome to grow wild flowers. The flowers that appear depend on the location."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/azure_bluet"
+    }
+  ]
+}

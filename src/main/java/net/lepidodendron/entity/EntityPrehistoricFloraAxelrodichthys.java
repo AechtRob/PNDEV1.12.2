@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraAxelrodichthys extends EntityPrehistoricFlora
 
 	@Override
 	public int getRoarLength() {
-		return 15;
+		return 8;
 	}
 
 	@Override

@@ -84,7 +84,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 21;
 	}
 
 	@Override
@@ -117,7 +117,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 	}
 	@Override
 	public int getDrinkLength() {
-		return 592;
+		return 170;
 	}
 
 	public float getAISpeedLand() {
@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 21;
 	}
 
 	@Override
@@ -195,7 +195,7 @@ public class EntityPrehistoricFloraAnatosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getRoarLength() {
-		return 15;
+		return 13;
 	}
 
 	@Override

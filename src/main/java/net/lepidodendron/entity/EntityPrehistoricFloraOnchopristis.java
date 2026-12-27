@@ -84,7 +84,7 @@ public class EntityPrehistoricFloraOnchopristis extends EntityPrehistoricFloraAg
 
 	@Override
 	public int getAttackLength() {
-		return 27;
+		return 28;
 	}
 
 	@Override

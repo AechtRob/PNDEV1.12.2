@@ -49,7 +49,7 @@ public class EntityPrehistoricFloraRhadinosteus extends EntityPrehistoricFloraSw
 		maxWidth = 0.15F;
 		maxHeight = 0.10F;
 		maxHealthAgeable = 2.0D;
-		STAND_ANIMATION = Animation.create(15);
+		STAND_ANIMATION = Animation.create(14);
 		THREAT_ANIMATION = Animation.create(100);
 	}
 

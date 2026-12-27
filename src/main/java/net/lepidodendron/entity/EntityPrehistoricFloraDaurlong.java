@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraDaurlong extends EntityPrehistoricFloraLandBa
 		maxWidth = 0.5F;
 		maxHeight = 0.4F;
 		maxHealthAgeable = 12.0D;
-		STAND_ANIMATION = Animation.create(390);
+		STAND_ANIMATION = Animation.create(100);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -110,12 +110,12 @@ public class EntityPrehistoricFloraDaurlong extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getEatLength() {
-		return 17;
+		return 20;
 	}
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 25;
 	} //Idle
 
 	@Override
@@ -125,7 +125,7 @@ public class EntityPrehistoricFloraDaurlong extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 10;
 	}
 
 	@Override
@@ -238,7 +238,7 @@ public class EntityPrehistoricFloraDaurlong extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

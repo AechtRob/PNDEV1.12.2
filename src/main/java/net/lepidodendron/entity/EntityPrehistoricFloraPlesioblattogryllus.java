@@ -86,7 +86,7 @@ public class EntityPrehistoricFloraPlesioblattogryllus extends EntityPrehistoric
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, EAT_ANIMATION, LAY_ANIMATION};
 	}
 
 	@Override

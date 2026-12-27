@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_irania",
       "title": "Irania",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Seeds$(br2)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
+      "text": "$(l)Temporal Range:$() Triassic$(br)$(l)Propagation:$() Seeds$(br)$(l)Growth:$() Placed either on land or at water surface of one-block deep water, over grass, dirt, clay or sand."
     },
     {
       "type": "lepidodendron:plant_variant",

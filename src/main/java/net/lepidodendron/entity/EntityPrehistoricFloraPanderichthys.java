@@ -56,7 +56,7 @@ public class EntityPrehistoricFloraPanderichthys extends EntityPrehistoricFloraS
 		maxWidth = 0.55F;
 		maxHeight = 0.40F;
 		maxHealthAgeable = 10.0D;
-		BREATHE_ANIMATION = Animation.create(55);
+		BREATHE_ANIMATION = Animation.create(49);
 	}
 
 	@Override

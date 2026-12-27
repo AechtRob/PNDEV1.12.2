@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_bivalve_dicerocardium",
 			"title": "Dicerocardium",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Mollusca$(br)>Bivalvia$(br)>Megalodontida$(br)>Dicerocardiidae"
+			"text": "$(l)Temporal Range:$() Triassic$(br)$(l)Habitat:$() Marine$(br)>Mollusca$(br)>Bivalvia$(br)>Megalodontida$(br)>Dicerocardiidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

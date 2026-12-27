@@ -55,12 +55,12 @@ public class EntityPrehistoricFloraNotobatrachus extends EntityPrehistoricFloraS
 		maxWidth = 0.15F;
 		maxHeight = 0.20F;
 		maxHealthAgeable = 4.0D;
-		STAND_ANIMATION = Animation.create(17);
+		STAND_ANIMATION = Animation.create(14);
 		JUMP_ANIMATION = Animation.create(this.getJumpLength());
 	}
 
 	public int getJumpLength() {
-		return 20;
+		return 18;
 	}
 
 	//TODO OTHER ANIMS: STAND_ANIMATION = Relax, IDLE1 = Scratch, A_GRAZE = Arboreal Graze, GRAZE = Graze, DRINK = Drink, NOISE = Call, NOISE2 = Call1Variant, ROAR = Call2

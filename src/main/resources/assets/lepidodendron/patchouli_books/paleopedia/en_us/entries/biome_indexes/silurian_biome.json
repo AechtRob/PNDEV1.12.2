@@ -9,6 +9,7 @@
       "heading": "Silurian",
       "biomeIndex": {
         "silurian_biomes/silurian_beach": "pf_adv_biomes_silurian_beach_mixed",
+        "silurian_biomes/silurian_beach_sand": "pf_adv_biomes_silurian_biome_silurian_beach_sand",
         "silurian_biomes/silurian_cooksonia": "pf_adv_biomes_silurian_biome_silurian_cooksonia",
         "silurian_biomes/silurian_coral": "pf_adv_biomes_silurian_biome_silurian_coral",
         "silurian_biomes/silurian_crags": "pf_adv_biomes_silurian_biome_silurian_crags",
@@ -18,6 +19,7 @@
         "silurian_biomes/silurian_land": "pf_adv_biomes_silurian_biome_silurian_land",
         "silurian_biomes/silurian_lush_patch": "pf_adv_biomes_silurian_biome_silurian_lush_patch",
         "silurian_biomes/silurian_reef": "pf_adv_biomes_silurian_biome_silurian_reef",
+        "silurian_biomes/silurian_sands": "pf_adv_biomes_silurian_biome_silurian_sands",
         "silurian_biomes/silurian_sea": "pf_adv_biomes_silurian_biome_silurian_sea",
         "silurian_biomes/silurian_sea_garden": "pf_adv_biomes_silurian_biome_silurian_sea_garden",
         "silurian_biomes/silurian_sea_sandy": "pf_adv_biomes_silurian_biome_silurian_sea_sandy",

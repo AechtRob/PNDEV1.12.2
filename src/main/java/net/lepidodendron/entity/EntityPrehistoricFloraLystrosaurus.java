@@ -2,7 +2,6 @@
 package net.lepidodendron.entity;
 
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
-import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
@@ -83,7 +82,7 @@ public class EntityPrehistoricFloraLystrosaurus extends EntityPrehistoricFloraDi
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override
@@ -223,7 +222,6 @@ public class EntityPrehistoricFloraLystrosaurus extends EntityPrehistoricFloraDi
 			launchAttack();
 		}
 
-		AnimationHandler.INSTANCE.updateAnimations(this);
 
 	}
 

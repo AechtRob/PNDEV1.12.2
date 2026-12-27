@@ -265,7 +265,7 @@ public class EntityPrehistoricFloraSqualoraja extends EntityPrehistoricFloraAgea
 
 	@Override
 	public int getAttackLength() {
-		return 8;
+		return 27;
 	}
 
 	@Override

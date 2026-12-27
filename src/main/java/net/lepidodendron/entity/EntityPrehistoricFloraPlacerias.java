@@ -41,6 +41,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraPlacerias extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 15;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_PLACERIAS;
 	}
@@ -54,6 +60,7 @@ public class EntityPrehistoricFloraPlacerias extends EntityPrehistoricFloraLandB
 
 	public EntityPrehistoricFloraPlacerias(World world) {
 		super(world);
+		NOISE_ANIMATION = Animation.create(30);
 		setSize(1.05F, 1.0F);
 		minWidth = 0.12F;
 		maxWidth = 1.05F;
@@ -82,7 +89,7 @@ public class EntityPrehistoricFloraPlacerias extends EntityPrehistoricFloraLandB
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

@@ -243,7 +243,7 @@ public class EntityPrehistoricFloraGegepterus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getRoarLength() {
-		return 27;
+		return 28;
 	}
 
 	@Override

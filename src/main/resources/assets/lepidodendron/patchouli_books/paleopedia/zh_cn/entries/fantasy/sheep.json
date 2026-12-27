@@ -2,7 +2,7 @@
   "name": "Sheep",
   "read_by_default": true,
   "icon": "minecraft:wool",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_sheep",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_sheep",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/sheep"
     }
   ]
 }

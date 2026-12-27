@@ -263,7 +263,7 @@ public class EntityPrehistoricFloraTapejara extends EntityPrehistoricFloraLandCl
 
 	@Override
 	public int getRoarLength() {
-		return 40;
+		return 41;
 	}
 
 	@Override

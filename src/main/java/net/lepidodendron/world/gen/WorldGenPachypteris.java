@@ -1,5 +1,7 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.block.BlockPachypteris;
 import net.lepidodendron.block.BlockPachypterisStem;
 import net.lepidodendron.block.BlockPachypterisTop;
@@ -29,6 +31,7 @@ public class WorldGenPachypteris extends WorldGenerator
             if (blockpos.getY() >= Functions.getAdjustedSeaLevel(worldIn, blockpos) - 6 && yy != 0)
             {
                 BlockPos pos = new BlockPos(blockpos.getX(), yy + 1, blockpos.getZ());
+                if (AquaticPlantPlacement.surface(worldIn, pos, 3, 1) < 2) continue;
                 if (isWaterBlock(worldIn, pos.up()) && isWaterBlock(worldIn, pos) && isWaterBlock(worldIn, pos.up(2))
                         && (worldIn.isAirBlock(pos.up(3)))
                 ) {
@@ -140,12 +143,6 @@ public class WorldGenPachypteris extends WorldGenerator
     }
 
     public boolean isWaterBlock(World world, BlockPos pos) {
-        if (world.getBlockState(pos).getMaterial() == Material.WATER) {
-            IBlockState iblockstate = world.getBlockState(pos);
-            if (((Integer)iblockstate.getValue(BlockLiquid.LEVEL)).intValue() == 0) {
-                return true;
-            }
-        }
-        return false;
+        return world.getBlockState(pos).getBlock() == BlockPachypteris.block || AquaticPlantPlacement.openWater(world, pos);
     }
 }

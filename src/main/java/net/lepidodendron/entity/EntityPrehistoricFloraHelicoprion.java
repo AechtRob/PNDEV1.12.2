@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraHelicoprion extends EntityPrehistoricFloraAge
 
 	@Override
 	public int getAttackLength() {
-		return 25;
+		return 15;
 	}
 
 	@Override
@@ -210,7 +210,7 @@ public class EntityPrehistoricFloraHelicoprion extends EntityPrehistoricFloraAge
 		super.onLivingUpdate();
 		////this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 20 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 14 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

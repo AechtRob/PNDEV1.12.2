@@ -2,7 +2,7 @@
   "name": "Witch",
   "read_by_default": true,
   "icon": "minecraft:brewing_stand",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_witch",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_witch",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/witch"
     }
   ]
 }

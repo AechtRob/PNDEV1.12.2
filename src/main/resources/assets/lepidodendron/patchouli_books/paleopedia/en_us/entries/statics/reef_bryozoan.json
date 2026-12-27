@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_reef_bryozoan",
 			"title": "Bryozoan Reef",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Ordovician - Silurian, Triassic$(br2)$(l)Habitat:$() Marine$(br2)>Lophophorata$(br)>$(o)Bryozoa$(br)>Stenolaemata"
+			"text": "$(l)Temporal Range:$() Ordovician - Silurian, Triassic$(br)$(l)Habitat:$() Marine$(br)>Lophophorata$(br)>$(o)Bryozoa$(br)>Stenolaemata"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

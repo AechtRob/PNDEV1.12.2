@@ -39,6 +39,12 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraSillosuchus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getRoarLength() {
+		return 40;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_SILLOSUCHUS;
 	}
@@ -76,7 +82,7 @@ public class EntityPrehistoricFloraSillosuchus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getDrinkLength() {
-		return 80;
+		return 78;
 	}
 
 	@Override

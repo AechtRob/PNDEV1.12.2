@@ -60,7 +60,7 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 		maxHeight = 0.8F;
 		maxHealthAgeable = 28.0D;
 		YAWN_ANIMATION = Animation.create(50);
-		ALERT_ANIMATION = Animation.create(210);
+		ALERT_ANIMATION = Animation.create(211);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -116,7 +116,7 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, YAWN_ANIMATION, ALERT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, YAWN_ANIMATION, ALERT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -132,7 +132,7 @@ public class EntityPrehistoricFloraTitanophoneus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getEatLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override

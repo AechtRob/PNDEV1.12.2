@@ -1,5 +1,7 @@
 package net.lepidodendron.world.gen;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.block.*;
 import net.lepidodendron.util.Functions;
 import net.lepidodendron.world.biome.ChunkGenSpawner;
@@ -27,7 +29,7 @@ public class WorldGenNuphar extends WorldGenerator
                 BlockNuphar.block.onBlockAdded(worldIn, blockpos, BlockNuphar.block.getDefaultState());
 
                 //Do a flower?
-                if (rand.nextInt(8) == 0 && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockNupharFlower.block)
+                if (rand.nextInt(8) == 0 && AquaticPlantPlacement.canGrowLily(worldIn, blockpos, true) && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockNupharFlower.block)
                         && (worldIn.getBlockState(blockpos.up(2)).getBlock() != BlockNupharBud.block)) {
                     int colWater = 1;
                     while (colWater < 6 && BlockNuphar.BlockCustom.isWaterBlock(worldIn, blockpos.up(colWater))) {

@@ -117,7 +117,7 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, YAWN_ANIMATION, BASK_ANIMATION, ALERT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, YAWN_ANIMATION, BASK_ANIMATION, ALERT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -134,7 +134,7 @@ public class EntityPrehistoricFloraKostensuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 30;
+		return 31;
 	}
 
 	@Override

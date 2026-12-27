@@ -1,6 +1,8 @@
 
 package net.lepidodendron.block;
 
+import net.lepidodendron.util.AquaticPlantPlacement;
+
 import net.lepidodendron.*;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.block.base.SeedSporeReedBase;
@@ -159,34 +161,18 @@ public class BlockParacalamites extends ElementsLepidodendronMod.ModElement {
 						if (world.isAirBlock(blockpos1) && world.isAirBlock(blockpos1.up()) && world.isAirBlock(blockpos1.up(2)) && blockpos1.getY() >= minH && (blockpos1.getY() <= maxH || maxH == 0) ) {
 							
 							//Prepare a stem if this is in suitable water:
-							int colWater = 1;
-							while (colWater <= 6 && isWaterBlock(world, blockpos1.down(colWater))) {
-					    		colWater = colWater + 1;
-					    	}
-					    	if ((colWater < 6) && (colWater > 1)) {
-					    		//Build the stem:
-					    		int counter = 2;
-					    		while (counter <= colWater) {
-									if (world.getBlockState(blockpos1.down(counter)).getMaterial() == Material.WATER) {
-										world.setBlockState(blockpos1.down(counter), BlockParacalamitesStem.block.getDefaultState(), 2);
-									}
-					    			counter = counter + 1;
-					    		}
-					    	}
+							int depth = 0;
+							while (depth < 4 && AquaticPlantPlacement.openWater(world, blockpos1.down(depth + 1))) depth++;
+							BlockPos soil = blockpos1.down(depth + 1);
+							BlockCustomFlower plant = (BlockCustomFlower) block;
+							if (!plant.canSustainPlantRevised(world.getBlockState(soil), world, soil, EnumFacing.UP, plant)) continue;
 							int j = 1 + random.nextInt(random.nextInt(7) + 2);
 							j = Math.max(3, j);
-							int heightCheck = 3;
-							boolean spaceCheck = true;
-							for (int k = 1; k <= j; ++k) {
-								if (((BlockCustomFlower) block).canBlockStay(world, blockpos1)
-									&& (world.isAirBlock(blockpos1.up(k))) && spaceCheck) {
-									heightCheck = k;
-								}
-								else {
-									spaceCheck = false;
-								}
+							// Check the complete column before replacing any submerged blocks.
+							if (!AquaticPlantPlacement.clearAir(world, blockpos1, j + 1)) continue;
+							for (int layer = depth; layer >= 2; --layer) {
+							    world.setBlockState(blockpos1.down(layer), BlockParacalamitesStem.block.getDefaultState(), 2);
 							}
-							j = heightCheck;
 							for (int k = 0; k <= j; ++k) {
 								if (((BlockCustomFlower) block).canBlockStay(world, blockpos1)) {
 									if (k <= (j - 2)) {
@@ -278,7 +264,7 @@ public class BlockParacalamites extends ElementsLepidodendronMod.ModElement {
 	    public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
 			//Check for a stem underneath:
 			if (worldIn.getBlockState(pos.down(2)).getBlock() == BlockParacalamitesStem.block) {
-				worldIn.destroyBlock(pos.down(2), true);
+				AquaticPlantPlacement.restoreWater(worldIn, pos.down(2));
 			}
 			if ((worldIn.getBlockState(pos.up()).getBlock() == this)
 				|| (worldIn.getBlockState(pos.up()).getBlock() == BlockParacalamites2.block)

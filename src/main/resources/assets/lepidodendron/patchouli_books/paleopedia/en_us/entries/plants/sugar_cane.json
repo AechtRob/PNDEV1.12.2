@@ -1,0 +1,49 @@
+{
+  "name": "Sugar Cane",
+  "read_by_default": true,
+  "icon": "minecraft:reeds",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_sugar_cane",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_sugar_cane",
+      "title": "Sugar Cane",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Grows along the water’s edge."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Sugar Cane",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:reeds"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_sugar_cane",
+      "type": "text",
+      "text": "Plant beside water on grass, dirt or sand. Cut above the lowest segment for repeated harvests."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/sugar_cane"
+    }
+  ]
+}

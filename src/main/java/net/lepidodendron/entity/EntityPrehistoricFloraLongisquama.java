@@ -42,6 +42,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraLongisquama extends EntityPrehistoricFloraLandClimbingBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 20;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -69,11 +75,11 @@ public class EntityPrehistoricFloraLongisquama extends EntityPrehistoricFloraLan
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, CHATTER_ANIMATION};
+		return new Animation[]{ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, CHATTER_ANIMATION, ATTACK_ANIMATION};
 	}
 
 	public int getChatterLength() {
-		return 30;
+		return 29;
 	}
 
 	@Override
@@ -116,7 +122,7 @@ public class EntityPrehistoricFloraLongisquama extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 9;
 	}
 
 	@Override
@@ -298,7 +304,7 @@ public class EntityPrehistoricFloraLongisquama extends EntityPrehistoricFloraLan
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 

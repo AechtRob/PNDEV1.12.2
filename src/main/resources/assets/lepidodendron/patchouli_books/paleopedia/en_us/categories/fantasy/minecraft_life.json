@@ -1,0 +1,7 @@
+{
+  "name": "Minecraft Life",
+  "description": "Creatures and plants of Minecraft.",
+  "icon": "paleopedia:textures/category_icon/icon_minecraft.png",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 1
+}

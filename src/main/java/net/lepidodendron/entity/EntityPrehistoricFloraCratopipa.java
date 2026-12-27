@@ -60,7 +60,7 @@ public class EntityPrehistoricFloraCratopipa extends EntityPrehistoricFloraSwimm
 	}
 
 	public int getJumpLength() {
-		return 20;
+		return 18;
 	}
 
 	//TODO OTHER ANIMS: STAND_ANIMATION = Relax, IDLE1 = Scratch, A_GRAZE = Arboreal Graze, GRAZE = Graze, DRINK = Drink, NOISE = Call, NOISE2 = Call1Variant, ROAR = Call2

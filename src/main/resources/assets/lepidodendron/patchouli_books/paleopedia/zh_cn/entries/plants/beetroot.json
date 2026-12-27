@@ -1,0 +1,47 @@
+{
+  "name": "甜菜根",
+  "read_by_default": true,
+  "icon": "minecraft:beetroot",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_beetroot",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_beetroot",
+      "title": "甜菜根",
+      "type": "quest",
+      "text": "$(l)生存年代：$() TBC$(br)种植在村庄的农田中。"
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "甜菜根",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "F"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:beetroots[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_beetroot",
+      "type": "text",
+      "text": "将甜菜根种子种在耕地上。保持土壤湿润，成熟后采收。"
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/beetroot"
+    }
+  ]
+}

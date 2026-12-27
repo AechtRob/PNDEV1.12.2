@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_field_horsetail",
       "title": "Field Horsetail",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Spreads to surrounding grass and dirt"
+      "text": "$(l)Temporal Range:$() [Carboniferous - ] Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Spreads to surrounding grass and dirt"
     },
     {
       "type": "lepidodendron:plant_variant",

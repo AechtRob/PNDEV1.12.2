@@ -85,7 +85,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, YAWN_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, YAWN_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Permian";}
@@ -103,7 +103,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	}
 	@Override
 	public int getGrazeLength() {
-		return 323;
+		return 200;
 	}
 
 	@Override

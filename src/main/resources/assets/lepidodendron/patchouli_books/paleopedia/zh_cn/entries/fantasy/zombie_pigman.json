@@ -2,7 +2,7 @@
   "name": "Zombie Pigman",
   "read_by_default": true,
   "icon": "minecraft:golden_sword",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_zombie_pigman",
   "pages": [
     {
@@ -22,6 +22,10 @@
       "advancement": "lepidodendron:pf_adv_book_zombie_pigman",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/zombie_pigman"
     }
   ]
 }

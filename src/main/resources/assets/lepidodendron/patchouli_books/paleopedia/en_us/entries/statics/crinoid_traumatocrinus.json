@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_traumatocrinus",
 			"title": "Traumatocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Habitat:$() Marine Driftwood$(br2)>Echinodermata$(br)>Crinoidea$(br)>Encrinida"
+			"text": "$(l)Temporal Range:$() Triassic$(br)$(l)Habitat:$() Marine Driftwood$(br)>Echinodermata$(br)>Crinoidea$(br)>Encrinida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

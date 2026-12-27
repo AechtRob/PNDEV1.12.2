@@ -2,7 +2,7 @@
   "name": "Rabbit",
   "read_by_default": true,
   "icon": "minecraft:rabbit_foot",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_rabbit",
   "pages": [
     {
@@ -24,6 +24,10 @@
       "advancement": "lepidodendron:pf_adv_book_rabbit",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/rabbit"
     }
   ]
 }

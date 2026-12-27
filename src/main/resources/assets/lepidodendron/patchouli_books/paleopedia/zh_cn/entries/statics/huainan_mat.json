@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_huainan_mat",
 			"title": "Huainan Mat",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Tonian)$(br2)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Shears"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Tonian)$(br)$(l)Habitat:$() Marine$(br)$(l)Method of Obtaining:$() Shears"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

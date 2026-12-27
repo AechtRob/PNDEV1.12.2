@@ -9,11 +9,11 @@
       "trigger": "lepidodendron:pf_adv_book_oak",
       "title": "Oak",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene - present$(br2)$(l)Growth:$() Grows from this sapling into the form shown."
+      "text": "$(l)Temporal Range:$() Late Cretaceous (?) - Paleogene - Neogene - Pleistocene - present$(br)$(l)Growth:$() Grows from this sapling into the form shown."
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "橡树树苗",
+      "name": "橡树",
       "enable_visualize": false,
       "multiblock": {
         "pattern": [
@@ -77,7 +77,7 @@
     },
     {
       "type": "lepidodendron:plant_variant",
-      "name": "大橡树苗",
+      "name": "大橡树",
       "enable_visualize": false,
       "previewCentre": [13.5,23.284,13],
       "multiblock": {

@@ -213,7 +213,7 @@ public class EntityPrehistoricFloraPrenocephale extends EntityPrehistoricFloraLa
 	}
 
 	public int getGrappleLength() {
-		return 80;
+		return 79;
 	}
 
 	@Override

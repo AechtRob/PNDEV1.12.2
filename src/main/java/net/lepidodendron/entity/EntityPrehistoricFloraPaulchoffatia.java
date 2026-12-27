@@ -52,7 +52,7 @@ public class EntityPrehistoricFloraPaulchoffatia extends EntityPrehistoricFloraD
 		maxWidth = 0.2F;
 		maxHeight = 0.1F;
 		maxHealthAgeable = 4.0D;
-		STAND_ANIMATION = Animation.create(69);
+		STAND_ANIMATION = Animation.create(70);
 	}
 
 	@Nullable
@@ -72,7 +72,7 @@ public class EntityPrehistoricFloraPaulchoffatia extends EntityPrehistoricFloraD
 
 	@Override
 	public int getEatLength() {
-		return 42;
+		return 43;
 	}
 
 	//public static String getHabitat() {
@@ -126,7 +126,7 @@ public class EntityPrehistoricFloraPaulchoffatia extends EntityPrehistoricFloraD
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION};
 	}
 
 

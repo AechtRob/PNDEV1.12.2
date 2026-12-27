@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_stromatoveris",
 			"title": "Stromatoveris",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>$(o)Petalonamae (?)/ Ctenophora (?)"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>$(o)Petalonamae (?)/ Ctenophora (?)"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

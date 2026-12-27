@@ -36,6 +36,17 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraSphenotitan extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_SPHENOTITAN;
 	}

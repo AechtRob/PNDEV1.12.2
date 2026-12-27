@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_acanthocrinus",
 			"title": "Acanthocrinus",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Devonian$(br2)$(l)Habitat:$() Estuarine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Diplobathruida"
+			"text": "$(l)Temporal Range:$() Devonian$(br)$(l)Habitat:$() Estuarine$(br)>Echinodermata$(br)>Crinoidea$(br)>Diplobathruida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

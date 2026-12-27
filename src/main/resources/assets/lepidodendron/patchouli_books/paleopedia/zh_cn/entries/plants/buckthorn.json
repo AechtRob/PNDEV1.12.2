@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_buckthorn",
       "title": "Buckthorn",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br2)$(l)Propagation:$() Fruits"
+      "text": "$(l)Temporal Range:$() Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Fruits"
     },
     {
       "type": "lepidodendron:plant_variant",

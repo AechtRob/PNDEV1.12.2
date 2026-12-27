@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 		maxHealthAgeable = 10.0D;
 		ALERT_ANIMATION = Animation.create(40);
 		PREEN_ANIMATION = Animation.create(60);
-		RELAX_ANIMATION = Animation.create(114);
+		RELAX_ANIMATION = Animation.create(113);
 		setNoAI(!true);
 		enablePersistence();
 	}
@@ -67,7 +67,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 12;
 	}
 
 	@Override
@@ -166,7 +166,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 	public void onLivingUpdate() {
 		super.onLivingUpdate();
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 12 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
@@ -277,7 +277,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 
 	@Override
 	public int getAttackLength() {
-		return 13;
+		return 12;
 	}
 
 	@Override

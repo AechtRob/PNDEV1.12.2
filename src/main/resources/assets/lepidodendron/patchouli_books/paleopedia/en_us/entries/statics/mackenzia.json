@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_mackenzia",
 			"title": "Mackenzia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Eumetazoa$(br)>Mackenziidae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Eumetazoa$(br)>Mackenziidae"
 		},
         {
           "type": "lepidodendron:plant_variant",

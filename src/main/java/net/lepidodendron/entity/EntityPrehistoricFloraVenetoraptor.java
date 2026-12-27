@@ -43,6 +43,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraVenetoraptor extends EntityPrehistoricFloraLandClimbingBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
@@ -57,7 +63,7 @@ public class EntityPrehistoricFloraVenetoraptor extends EntityPrehistoricFloraLa
 		maxWidth = 0.5F;
 		maxHeight = 0.5F;
 		maxHealthAgeable = 8.0D;
-		STAND_ANIMATION = Animation.create(41);
+		STAND_ANIMATION = Animation.create(42);
 		GRAPPLE_ANIMATION = Animation.create(getGrappleLength());
 
 	}
@@ -233,7 +239,7 @@ public class EntityPrehistoricFloraVenetoraptor extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, GRAPPLE_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

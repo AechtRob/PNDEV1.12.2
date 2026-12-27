@@ -1,0 +1,7 @@
+{
+  "name": "Archean Life",
+  "description": "Archean Life",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_archean",
+  "sortnum": 1
+}

@@ -62,7 +62,7 @@ public class EntityPrehistoricFloraTupandactylus_imperator extends EntityPrehist
 
 	@Override
 	public int getEatLength() {
-		return 22;
+		return 23;
 	}
 
 	@Override

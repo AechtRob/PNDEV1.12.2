@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_herpetogaster",
 			"title": "Herpetogaster",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Deuterostomia$(br)>Ambulacraria$(br)>Cambroernida"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)$(l)Habitat:$() Shallow Marine$(br)>Deuterostomia$(br)>Ambulacraria$(br)>Cambroernida"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

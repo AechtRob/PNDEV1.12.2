@@ -57,7 +57,7 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 		maxWidth = 0.4F;
 		maxHeight = 0.32F;
 		maxHealthAgeable = 10.0D;
-		STAND_ANIMATION = Animation.create(26);
+		STAND_ANIMATION = Animation.create(27);
 		ALERT_ANIMATION = Animation.create(120);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
@@ -94,7 +94,7 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 22;
 	}
 
 	@Override
@@ -183,7 +183,7 @@ public class EntityPrehistoricFloraAraripesuchus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getRoarLength() {
-		return 21;
+		return 20;
 	}
 
 	@Override

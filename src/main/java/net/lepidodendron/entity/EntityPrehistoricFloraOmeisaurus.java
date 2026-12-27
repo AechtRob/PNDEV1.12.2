@@ -178,7 +178,7 @@ public class EntityPrehistoricFloraOmeisaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override

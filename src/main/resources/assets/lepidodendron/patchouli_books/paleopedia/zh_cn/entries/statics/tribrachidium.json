@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_vaveliksia",
 			"title": "Vaveliksia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br2)$(l)Habitat:$() Marine$(br2)>$(o)Porifera (?)$()$(br)>Olgunidae"
+			"text": "$(l)Temporal Range:$() Neoproterozoic (Ediacaran)$(br)$(l)Habitat:$() Marine$(br)>$(o)Porifera (?)$()$(br)>Olgunidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

@@ -1,0 +1,43 @@
+{
+  "name": "Pumpkin",
+  "read_by_default": true,
+  "icon": "minecraft:pumpkin",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_pumpkin",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_pumpkin",
+      "title": "Pumpkin",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Grows in patches on grass."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Pumpkin",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:pumpkin[facing=south]"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_pumpkin",
+      "type": "text",
+      "text": "Sow pumpkin seeds on farmland. Leave an adjacent patch of dirt or grass for the fruit."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/pumpkin"
+    }
+  ]
+}

@@ -41,6 +41,22 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraToxolophosaurus extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+	@Override
+	public int getEatLength() {
+		return 9;
+	}
+
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -56,7 +72,7 @@ public class EntityPrehistoricFloraToxolophosaurus extends EntityPrehistoricFlor
 		maxHeight = 0.2F;
 		maxHealthAgeable = 6.0D;
 		STAND_ANIMATION = Animation.create(44);
-		DIG_ANIMATION = Animation.create(37);
+		DIG_ANIMATION = Animation.create(38);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -75,7 +91,7 @@ public class EntityPrehistoricFloraToxolophosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION, DIG_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION, DIG_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

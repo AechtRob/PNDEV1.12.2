@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraHyogobatrachus extends EntityPrehistoricFlora
 		maxWidth = 0.15F;
 		maxHeight = 0.20F;
 		maxHealthAgeable = 2.0D;
-		STAND_ANIMATION = Animation.create(17);
+		STAND_ANIMATION = Animation.create(14);
 		JUMP_ANIMATION = Animation.create(this.getJumpLength());
 	}
 

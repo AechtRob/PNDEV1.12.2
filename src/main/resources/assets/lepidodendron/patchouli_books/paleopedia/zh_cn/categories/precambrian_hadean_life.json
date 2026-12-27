@@ -1,0 +1,7 @@
+{
+  "name": "冥古宙生物",
+  "description": "冥古宙生物",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_hadean",
+  "sortnum": 1
+}

@@ -2,7 +2,7 @@
   "name": "Villager",
   "read_by_default": true,
   "icon": "minecraft:emerald",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_villager",
   "pages": [
     {
@@ -22,6 +22,10 @@
       "advancement": "lepidodendron:pf_adv_book_villager",
       "type": "text",
       "text": ""
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/villager"
     }
   ]
 }

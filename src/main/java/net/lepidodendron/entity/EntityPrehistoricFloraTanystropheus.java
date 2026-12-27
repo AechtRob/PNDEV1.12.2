@@ -40,6 +40,18 @@ import javax.annotation.Nullable;
 public class EntityPrehistoricFloraTanystropheus extends EntityPrehistoricFloraSwimmingAmphibianBase implements ITrappableWater, IAdvancementGranter {
 
 	@Override
+	public int getAttackLength() {
+		return 9;
+	}
+
+
+	@Override
+	public int getRoarLength() {
+		return 9;
+	}
+
+
+	@Override
 	public CustomTrigger getModTrigger() {
 		return ModTriggers.CLICK_TANYSTROPHEUS;
 	}

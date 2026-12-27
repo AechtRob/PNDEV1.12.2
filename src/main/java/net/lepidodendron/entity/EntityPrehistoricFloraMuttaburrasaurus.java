@@ -48,6 +48,12 @@ import java.util.List;
 
 public class EntityPrehistoricFloraMuttaburrasaurus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, IBluffer, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 25;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -108,7 +114,7 @@ public class EntityPrehistoricFloraMuttaburrasaurus extends EntityPrehistoricFlo
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, IDLE1, IDLE2};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, GRAZE_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, IDLE1, IDLE2, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Early Cretaceous";}
@@ -125,7 +131,7 @@ public class EntityPrehistoricFloraMuttaburrasaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getEatLength() {
-		return 16;
+		return 17;
 	}
 
 	@Override
@@ -135,7 +141,7 @@ public class EntityPrehistoricFloraMuttaburrasaurus extends EntityPrehistoricFlo
 
 	@Override
 	public int getAttackLength() {
-		return 15;
+		return 13;
 	}
 
 	@Override

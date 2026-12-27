@@ -53,7 +53,7 @@ public class EntityPrehistoricFloraCaririsuchus extends EntityPrehistoricFloraLa
 		maxWidth = 0.6F;
 		maxHeight = 0.55F;
 		maxHealthAgeable = 14.0D;
-		STAND_ANIMATION = Animation.create(27);
+		STAND_ANIMATION = Animation.create(28);
 		ALERT_ANIMATION = Animation.create(115);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
@@ -70,7 +70,7 @@ public class EntityPrehistoricFloraCaririsuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getEatLength() {
-		return 20;
+		return 21;
 	}
 
 
@@ -90,7 +90,7 @@ public class EntityPrehistoricFloraCaririsuchus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override

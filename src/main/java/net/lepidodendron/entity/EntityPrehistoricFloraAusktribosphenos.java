@@ -3,7 +3,6 @@ package net.lepidodendron.entity;
 
 import com.google.common.base.Predicate;
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
-import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
@@ -68,7 +67,7 @@ public class EntityPrehistoricFloraAusktribosphenos extends EntityPrehistoricFlo
 
 	@Override
 	public int getEatLength() {
-		return 11;
+		return 12;
 	}
 
 	//public static String getHabitat() {
@@ -229,7 +228,6 @@ public class EntityPrehistoricFloraAusktribosphenos extends EntityPrehistoricFlo
 			launchAttack();
 		}
 
-		AnimationHandler.INSTANCE.updateAnimations(this);
 
 	}
 

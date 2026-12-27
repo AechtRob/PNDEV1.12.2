@@ -91,7 +91,7 @@ public class EntityPrehistoricFloraKokomopterus extends EntityPrehistoricFloraEu
 
 	@Override
 	public int getAttackLength() {
-		return 50;
+		return 30;
 	}
 
 	protected void initEntityAI() {

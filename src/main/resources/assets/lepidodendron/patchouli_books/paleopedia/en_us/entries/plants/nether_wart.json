@@ -1,0 +1,47 @@
+{
+  "name": "Nether Wart",
+  "read_by_default": true,
+  "icon": "minecraft:nether_wart",
+  "category": "lepidodendron:plants",
+  "turnin": "lepidodendron:pf_adv_book_nether_wart",
+  "pages": [
+    {
+      "trigger": "lepidodendron:pf_adv_book_nether_wart",
+      "title": "Nether Wart",
+      "type": "quest",
+      "text": "$(l)Temporal Range:$() TBC$(br)Found in Nether fortresses."
+    },
+    {
+      "type": "lepidodendron:plant_variant",
+      "name": "Nether Wart",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "1"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "0": "minecraft:air",
+          "1": "minecraft:nether_wart[age=3]",
+          "S": "minecraft:soul_sand"
+        }
+      }
+    },
+    {
+      "advancement": "lepidodendron:pf_adv_book_nether_wart",
+      "type": "text",
+      "text": "Plant on soul sand. Mature clusters yield multiple nether warts."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "plants/nether_wart"
+    }
+  ]
+}

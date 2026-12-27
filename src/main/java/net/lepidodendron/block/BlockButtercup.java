@@ -174,7 +174,7 @@ public class BlockButtercup extends ElementsLepidodendronMod.ModElement {
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 				tooltip.add("Type: Flowering plant");
-	        	tooltip.add("Periods: Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]");
+	        	tooltip.add("Periods: Early Cretaceous (?) - Late Cretaceous - Paleogene - Neogene - Pleistocene" + net.lepidodendron.util.patchouli.PlantBiomeLists.present("plants/buttercup"));
 	        	tooltip.add("Propagation: Flowers");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

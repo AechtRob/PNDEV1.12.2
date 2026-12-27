@@ -87,7 +87,7 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -102,7 +102,7 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 25;
 	}
 
 	public static String getPeriod() {return "Triassic";}
@@ -116,7 +116,7 @@ public class EntityPrehistoricFloraNicrosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 12;
+		return 13;
 	}
 
 	@Override

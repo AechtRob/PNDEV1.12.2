@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_weichselia",
       "title": "Weichselia",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Propagation:$() Spores$(br2)$(l)Growth:$() Planted under water"
+      "text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Planted under water"
     },
     {
       "type": "lepidodendron:plant_variant",

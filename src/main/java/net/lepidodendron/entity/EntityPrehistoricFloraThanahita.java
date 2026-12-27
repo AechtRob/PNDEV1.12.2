@@ -55,7 +55,7 @@ public class EntityPrehistoricFloraThanahita extends EntityPrehistoricFloraTrilo
 	public EntityPrehistoricFloraThanahita(World world) {
 		super(world);
 		setSize(0.15F, 0.15F);
-		LOOK_ANIMATION = Animation.create(170);
+		LOOK_ANIMATION = Animation.create(195);
 	}
 
 	@Override

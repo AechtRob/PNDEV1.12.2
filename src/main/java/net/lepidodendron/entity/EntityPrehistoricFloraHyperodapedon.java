@@ -89,7 +89,7 @@ public class EntityPrehistoricFloraHyperodapedon extends EntityPrehistoricFloraD
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 15;
 	}
 
 	@Override
@@ -185,7 +185,7 @@ public class EntityPrehistoricFloraHyperodapedon extends EntityPrehistoricFloraD
 
 	@Override
 	public int getDrinkLength() {
-		return 86;  //grazes, does not drink
+		return 83;  //grazes, does not drink
 	}
 
 	@Override

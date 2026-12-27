@@ -109,7 +109,7 @@ public class EntityPrehistoricFloraLeptostyrax extends EntityPrehistoricFloraAge
 
 	@Override
 	public int getAttackLength() {
-		return 10;
+		return 11;
 	}
 
 	@Override

@@ -34,7 +34,6 @@ public class EntityPrehistoricFloraExocoetoides extends EntityPrehistoricFloraAg
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
-	public Animation STAND_ANIMATION;
 	private int standCooldown = 750 + getRNG().nextInt(751);
 	private int flightProgress;
 
@@ -66,7 +65,7 @@ public class EntityPrehistoricFloraExocoetoides extends EntityPrehistoricFloraAg
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION};
 	}
 
 	public void writeEntityToNBT(NBTTagCompound compound)

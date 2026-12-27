@@ -54,7 +54,7 @@ public class EntityPrehistoricFloraBannykus extends EntityPrehistoricFloraLandBa
 		maxWidth = 0.7F;
 		maxHeight = 0.7F;
 		maxHealthAgeable = 16;
-		STAND_ANIMATION = Animation.create(92);
+		STAND_ANIMATION = Animation.create(93);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -199,7 +199,7 @@ public class EntityPrehistoricFloraBannykus extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 

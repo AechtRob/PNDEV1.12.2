@@ -2,7 +2,7 @@
   "name": "凋灵",
   "read_by_default": true,
   "icon": "paleopedia:textures/items/wither_icon.png",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:mobs",
   "turnin": "lepidodendron:pf_adv_book_wither",
   "pages": [
     {
@@ -52,6 +52,10 @@
           "A": "minecraft:air"
         }
       }
+    },
+    {
+      "type": "lepidodendron:locations",
+      "subject": "fantasy/wither"
     }
   ]
 }

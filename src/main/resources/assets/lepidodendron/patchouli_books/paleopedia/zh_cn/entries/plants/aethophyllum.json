@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_aethophyllum",
       "title": "Aethophyllum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Fruit/Cone$(br2)$(l)Growth:$() An unusual herbaceous conifer"
+      "text": "$(l)Temporal Range:$() Triassic$(br)$(l)Propagation:$() Fruit/Cone$(br)$(l)Growth:$() An unusual herbaceous conifer"
     },
     {
       "type": "lepidodendron:plant_variant",

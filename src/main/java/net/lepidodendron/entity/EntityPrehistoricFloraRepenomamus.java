@@ -77,7 +77,7 @@ public class EntityPrehistoricFloraRepenomamus extends EntityPrehistoricFloraLan
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override

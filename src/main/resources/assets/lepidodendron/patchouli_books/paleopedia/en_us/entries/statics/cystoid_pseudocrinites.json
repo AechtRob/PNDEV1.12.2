@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_cystoid_pseudocrinites",
 			"title": "Pseudocrinites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Marine$(br2)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
+			"text": "$(l)Temporal Range:$() Silurian$(br)$(l)Habitat:$() Marine$(br)>Echinodermata$(br)>Rhombifera$(br)>Callocystitidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

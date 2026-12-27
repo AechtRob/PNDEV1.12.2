@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_crinoid_apiocrinites",
 			"title": "Apiocrinites",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br2)$(l)Habitat:$() Estuarine$(br2)>Echinodermata$(br)>Crinoidea$(br)>Millericrinida$(br)>Apiocrinitidae"
+			"text": "$(l)Temporal Range:$() Jurassic - Early Cretaceous$(br)$(l)Habitat:$() Estuarine$(br)>Echinodermata$(br)>Crinoidea$(br)>Millericrinida$(br)>Apiocrinitidae"
 		},
 		{
 			"type": "lepidodendron:plant_variant",

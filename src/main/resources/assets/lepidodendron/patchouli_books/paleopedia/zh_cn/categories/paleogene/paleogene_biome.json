@@ -1,0 +1,7 @@
+{
+  "name": "古近纪生物群系",
+  "description": "古近纪生物群系",
+  "icon": "paleopedia:textures/category_icon/icon_paleogene.png",
+  "parent": "lepidodendron:paleogene",
+  "sortnum": 2
+}

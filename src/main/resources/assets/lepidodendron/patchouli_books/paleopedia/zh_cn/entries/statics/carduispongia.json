@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_carduispongia",
 			"title": "Carduispongia",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Silurian$(br2)$(l)Habitat:$() Shallow Marine$(br2)>Porifera$(br)>Calcarea$(br)>Reticulosa"
+			"text": "$(l)Temporal Range:$() Silurian$(br)$(l)Habitat:$() Shallow Marine$(br)>Porifera$(br)>Calcarea$(br)>Reticulosa"
 		},
         {
         "type": "lepidodendron:plant_variant",

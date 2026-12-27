@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraLitorosuchus extends EntityPrehistoricFloraSw
 
 	@Override
 	public int getRoarLength() {
-		return 20;
+		return 30;
 	}
 
 	@Override

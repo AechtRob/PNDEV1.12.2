@@ -4,7 +4,6 @@ package net.lepidodendron.entity;
 import net.lepidodendron.entity.base.IdleAnimation;
 
 import net.ilexiconn.llibrary.server.animation.Animation;
-import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.DietString;
@@ -193,7 +192,6 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 		if (this.standCooldown < 0) {
 			this.standCooldown = 0;
 		}
-		AnimationHandler.INSTANCE.updateAnimations(this);
 
 		//System.err.println("Eating: " + this.getEatTarget() + " isFast " + this.getIsFast());
 
@@ -220,7 +218,7 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, MAKE_NEST_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, MAKE_NEST_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, ALERT_ANIMATION, DRINK_ANIMATION};
 	}
 
 

@@ -1,0 +1,13 @@
+{
+  "name": "Paleogene Biomes",
+  "category": "lepidodendron:paleogene/paleogene_biome",
+  "icon": "paleopedia:textures/category_icon/icon_paleogene.png",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "lepidodendron:locations",
+      "heading": "Paleogene",
+      "biomeIndex": {}
+    }
+  ]
+}

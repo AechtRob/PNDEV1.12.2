@@ -31,6 +31,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraBoreopricea extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 15;
+	}
+
+
 	public EntityPrehistoricFloraBoreopricea(World world) {
 		super(world);
 		setSize(0.3F, 0.15F);

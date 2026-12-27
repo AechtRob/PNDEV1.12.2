@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_spaciinodum",
       "title": "Spaciinodum",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Triassic$(br2)$(l)Propagation:$() Spores"
+      "text": "$(l)Temporal Range:$() Triassic$(br)$(l)Propagation:$() Spores"
     },
     {
       "type": "lepidodendron:plant_variant",

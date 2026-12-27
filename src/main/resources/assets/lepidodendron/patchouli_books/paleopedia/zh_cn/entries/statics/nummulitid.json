@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_nummulitid",
 			"title": "Nummulitid Foraminifera",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Late Cretaceous - Present$(br2)$(l)Habitat:$() Marine$(br2)>Eukaryota$(br)>Sar$(br)>Rhizaria$(br)>Retaria$(br)>Foraminifera$(br)>Globothalamea$(br)>$(o)Nummulitidae"
+			"text": "$(l)Temporal Range:$() Late Cretaceous - Present$(br)$(l)Habitat:$() Marine$(br)>Eukaryota$(br)>Sar$(br)>Rhizaria$(br)>Retaria$(br)>Foraminifera$(br)>Globothalamea$(br)>$(o)Nummulitidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_helicocystis",
 			"title": "Helicocystis",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Cambrian$(br2)>Echinodermata$(br2)$(l)Habitat:$() Marine$(br)>Helicocystitidae"
+			"text": "$(l)Temporal Range:$() Cambrian$(br)>Echinodermata$(br)$(l)Habitat:$() Marine$(br)>Helicocystitidae"
 		},
 		{
 		  "type": "lepidodendron:plant_variant",

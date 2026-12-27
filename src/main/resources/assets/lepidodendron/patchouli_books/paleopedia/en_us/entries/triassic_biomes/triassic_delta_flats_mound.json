@@ -1,0 +1,17 @@
+{
+  "name": "Delta Flats Mound",
+  "read_by_default": true,
+  "icon": "paleopedia:textures/category_icon/icon_triassic.png",
+  "category": "lepidodendron:triassic/triassic_biome",
+  "pages": [
+    {
+      "type": "lepidodendron:headerlesstext",
+      "text": "$(l)Triassic Delta Flats Mound$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+    },
+    {
+      "type": "lepidodendron:locations",
+      "biome": "triassic_biomes/triassic_delta_flats_mound",
+      "registry": "lepidodendron:triassic_delta_flats_mound"
+    }
+  ]
+}

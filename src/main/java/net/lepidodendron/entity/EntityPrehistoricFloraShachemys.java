@@ -58,7 +58,7 @@ public class EntityPrehistoricFloraShachemys extends EntityPrehistoricFloraSwimm
 		maxWidth = 0.4F;
 		maxHeight = 0.3F;
 		maxHealthAgeable = 4.0D;
-		EAT_ANIMATION = Animation.create(40);
+		EAT_ANIMATION = Animation.create(20);
 		HIDE_ANIMATION = Animation.create(this.hideAnimationLength());
 		STAND_ANIMATION = Animation.create(480);
 		if (FMLCommonHandler.instance().getSide().isClient()) {
@@ -73,7 +73,7 @@ public class EntityPrehistoricFloraShachemys extends EntityPrehistoricFloraSwimm
 	}
 
 	public int hideAnimationLength() {
-		return 301;
+		return 302;
 	}
 
 

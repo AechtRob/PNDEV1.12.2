@@ -1,6 +1,6 @@
 {
   "name": "Golems",
-  "category": "lepidodendron:fantasy",
+  "category": "lepidodendron:fantasy/minecraft_life",
   "icon": "minecraft:pumpkin",
   "sortnum": 1,
   "read_by_default": true,

@@ -1,0 +1,7 @@
+{
+  "name": "冥古宙生物群系",
+  "description": "冥古宙生物群系$(br2)距今40.31亿年以前",
+  "icon": "paleopedia:textures/category_icon/icon_precambrian.png",
+  "parent": "lepidodendron:precambrian_hadean",
+  "sortnum": 2
+}

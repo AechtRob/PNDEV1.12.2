@@ -52,6 +52,7 @@ public class EntityPrehistoricFloraMymoorapelta extends EntityPrehistoricFloraLa
 
 	public EntityPrehistoricFloraMymoorapelta(World world) {
 		super(world);
+		LAY_ANIMATION = Animation.create(160);
 		setSize(0.99F, 0.99F);
 		minWidth = 0.3F;
 		maxWidth = 0.99F;
@@ -79,7 +80,7 @@ public class EntityPrehistoricFloraMymoorapelta extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 30;
+		return 29;
 	}
 
 	@Override

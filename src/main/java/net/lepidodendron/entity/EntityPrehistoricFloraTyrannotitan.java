@@ -61,7 +61,7 @@ public class EntityPrehistoricFloraTyrannotitan extends EntityPrehistoricFloraLa
 		maxHeight = 3.5F;
 		maxHealthAgeable = 100.0D;
 		STAND_ANIMATION = Animation.create(210);
-		NOISE2_ANIMATION = Animation.create(50); //rumble
+		NOISE2_ANIMATION = Animation.create(49); //rumble
 		if (FMLCommonHandler.instance().getSide().isClient()) {
 			tailBuffer = new ChainBuffer();
 		}
@@ -122,7 +122,7 @@ public class EntityPrehistoricFloraTyrannotitan extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getRoarLength() {
-		return 100;
+		return 101;
 	} //Roar/threat
 
 	@Override

@@ -31,6 +31,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraMegachirella extends EntityPrehistoricFloraLandBase implements ITrappableLand, IAdvancementGranter {
 
+	@Override
+	public int getEatLength() {
+		return 15;
+	}
+
+
 	public EntityPrehistoricFloraMegachirella(World world) {
 		super(world);
 		setSize(0.3F, 0.15F);

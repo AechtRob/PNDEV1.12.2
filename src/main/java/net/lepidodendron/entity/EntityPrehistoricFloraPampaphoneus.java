@@ -150,7 +150,7 @@ public class EntityPrehistoricFloraPampaphoneus extends EntityPrehistoricFloraLa
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SNIFF_ANIMATION, SHAKE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, SNIFF_ANIMATION, SHAKE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override

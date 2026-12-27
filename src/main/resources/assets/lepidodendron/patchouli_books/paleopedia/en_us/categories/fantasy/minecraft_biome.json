@@ -1,0 +1,7 @@
+{
+  "name": "Minecraft Biomes",
+  "description": "Biomes of the Overworld, Nether and End.",
+  "icon": "paleopedia:textures/category_icon/icon_minecraft.png",
+  "parent": "lepidodendron:fantasy",
+  "sortnum": 2
+}

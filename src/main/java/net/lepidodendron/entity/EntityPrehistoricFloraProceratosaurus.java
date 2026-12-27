@@ -59,7 +59,7 @@ public class EntityPrehistoricFloraProceratosaurus extends EntityPrehistoricFlor
 		maxWidth = 0.7F;
 		maxHeight = 0.7F;
 		maxHealthAgeable = 18.0D;
-		STAND_ANIMATION = Animation.create(105);
+		STAND_ANIMATION = Animation.create(104);
 		HURT_ANIMATION = Animation.create(15);
 		NOISE_ANIMATION = Animation.create(20);
 		SCRATCH_ANIMATION = Animation.create(83);
@@ -124,7 +124,7 @@ public class EntityPrehistoricFloraProceratosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, HURT_ANIMATION, SCRATCH_ANIMATION, NOISE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, HURT_ANIMATION, SCRATCH_ANIMATION, NOISE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
@@ -153,7 +153,7 @@ public class EntityPrehistoricFloraProceratosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 30;
+		return 20;
 	}
 
 	@Override

@@ -41,6 +41,12 @@ import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraPristerognathus extends EntityPrehistoricFloraLandBase implements IAdvancementGranter, ITrappableLand {
 
+	@Override
+	public int getRoarLength() {
+		return 30;
+	}
+
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
@@ -81,7 +87,7 @@ public class EntityPrehistoricFloraPristerognathus extends EntityPrehistoricFlor
 
 	@Override
 	public int getAttackLength() {
-		return 20;
+		return 25;
 	}
 
 	@Override

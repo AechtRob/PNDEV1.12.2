@@ -174,7 +174,7 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 
 	@Override
 	public int getAttackLength() {
-		return 11;
+		return 12;
 	}
 
 	@Override
@@ -374,7 +374,7 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION, GRAPPLE_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, DRINK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, NOISE_ANIMATION, HURT_ANIMATION, GRAPPLE_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	@Override
