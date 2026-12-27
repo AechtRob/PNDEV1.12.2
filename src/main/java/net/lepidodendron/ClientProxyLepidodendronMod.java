@@ -97,6 +97,7 @@ public class ClientProxyLepidodendronMod implements IProxyLepidodendronMod {
 
 	@Override
 	public void postInit(FMLPostInitializationEvent event) {
+		net.lepidodendron.util.patchouli.PalaeopediaContents.install();
 	}
 
 	@Override

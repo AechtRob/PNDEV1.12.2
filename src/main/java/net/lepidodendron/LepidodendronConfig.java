@@ -169,10 +169,10 @@ public class LepidodendronConfig {
     public static boolean showTooltips = true;
     public static boolean doPropagation = true;
     public static boolean doPropagationVanilla = false;
-    public static String[] palaeopediaMinecraftBiomes = new String[0];
+    public static String[] palaeopediaNonPNBiomes = new String[0];
     public static boolean palaeopediaReadBiomeSpawns = true;
-    public static String[] palaeopediaMinecraftPlantChapter = new String[0];
-    public static String[] palaeopediaMinecraftLife = new String[0];
+    public static String[] palaeopediaNonPNPlantChapter = new String[0];
+    public static String[] palaeopediaNonPNLife = new String[0];
     public static boolean genAllPlants = false;
     public static boolean genAllPlantsModern = false;
 

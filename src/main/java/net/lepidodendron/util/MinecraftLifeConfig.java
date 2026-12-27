@@ -12,12 +12,14 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 
-/** Shared by tooltips and Patchouli. Packaged data only seeds new Forge configuration lists. */
+/** Shared by tooltips and Patchouli. Habitat rules are configurable. Conditional range formatting comes from the book data. */
 public final class MinecraftLifeConfig {
     private MinecraftLifeConfig() {}
 
+    private static Set<String> conditionalRanges = Collections.emptySet();
+
     private static final class Defaults {
-        String[] biomes, plants, life, chapter, ranges, plantUpdate;
+        String[] biomes, life, chapter, ranges;
     }
 
     public static void loadDefaults(net.minecraftforge.common.config.Configuration cfg, List<String> order) {
@@ -29,76 +31,54 @@ public final class MinecraftLifeConfig {
             throw new IllegalStateException("Cannot read the Minecraft Life defaults", e);
         }
         String category = "Global World-Gen";
-        // Older builds stored only additions. Import them once, preserving deliberately empty lists thereafter.
-        boolean migrate = !cfg.hasKey(category, "palaeopediaMinecraftPlantChapter");
-        // Upgrade existing books once, leaving unrelated list edits and later removals intact.
-        String version = "palaeopediaPlantDefaultsVersion";
-        net.minecraftforge.common.config.Property revision = cfg.get(category, version, 0);
-        if (revision.getInt() < 1) {
-            if (!migrate) {
-                Set<String> additions = new HashSet<>(Arrays.asList(defaults.plantUpdate));
-                appendNewPlants(cfg, category, "palaeopediaMinecraftPlantChapter", defaults.chapter, additions);
-                appendNewPlants(cfg, category, "palaeopediaOverworldPlants", defaults.plants, additions);
-                appendNewPlants(cfg, category, "palaeopediaMinecraftLife", defaults.life, additions);
+        if (cfg.hasKey(category, "palaeopediaPlantDefaultsVersion")) {
+            cfg.getCategory(category).remove("palaeopediaPlantDefaultsVersion");
+        }
+        for (String suffix : Arrays.asList("Biomes", "Life", "PlantChapter")) {
+            String previous = "palaeopediaMinecraft" + suffix;
+            if (!cfg.hasKey(category, previous)) continue;
+            String key = "palaeopediaNonPN" + suffix;
+            // A list explicitly set under its new name takes priority, even if empty.
+            if (!cfg.hasKey(category, key)) {
+                String[] saved = cfg.get(category, previous, new String[0]).getStringList();
+                cfg.get(category, key, saved).set(saved);
             }
+            cfg.getCategory(category).remove(previous);
         }
-        if (revision.getInt() < 2) {
-            updatePlantNames(cfg, category, "palaeopediaMinecraftPlantChapter");
-            updatePlantNames(cfg, category, "palaeopediaOverworldPlants");
-            updatePlantNames(cfg, category, "palaeopediaMinecraftLife");
-            revision.set(2);
-        }
-        revision.setComment("Version of the Minecraft plant defaults already imported into this book.");
-        order.add(version);
-        LepidodendronConfig.palaeopediaMinecraftBiomes = list(cfg, order, category, "palaeopediaMinecraftBiomes",
-                defaults.biomes, migrate, "Complete Minecraft biome index. One registry ID per line, optionally followed by | and a general config switch. Removing a biome hides it in both directions.");
-        LepidodendronConfig.palaeopediaOverworldPlants = list(cfg, order, category, "palaeopediaOverworldPlants",
-                defaults.plants, migrate, "Vanilla plant locations. One plant=modid:biome per line. Only listed biomes are shown.");
-        LepidodendronConfig.palaeopediaMinecraftLife = list(cfg, order, category, "palaeopediaMinecraftLife",
-                defaults.life, migrate, "Book only. Examples: plants/small_fern=example:wet_woods, statics/bivalve_green=example:lake, fantasy/cow=example:meadow. "
+        mergeOverworldPlants(cfg, category);
+        LepidodendronConfig.palaeopediaNonPNBiomes = list(cfg, order, category, "palaeopediaNonPNBiomes",
+                defaults.biomes, "Non-PN biome index (including configured Overworld orchards). One registry ID per line, optionally followed by | and a general config switch. Removing a biome hides it in both directions.");
+        LepidodendronConfig.palaeopediaNonPNLife = list(cfg, order, category, "palaeopediaNonPNLife",
+                defaults.life, "Book only. Extra entries can be supplied in assets/lepidodendron/patchouli_books/paleopedia/en_us/entries/<path>.json. Examples: plants/small_fern=example:wet_woods, statics/bivalve_green=example:lake, fantasy/cow=example:meadow. "
                 + "Use @TAG for a Forge biome type, * for any Overworld biome, commas for alternatives and ! for exclusions. Optional fields after | are dimension list, weight and biome filter prefix (or blacklist field alone) from the plant config.");
-        LepidodendronConfig.palaeopediaMinecraftRanges = list(cfg, order, category, "palaeopediaMinecraftRanges",
-                defaults.ranges, false, "Plant entries whose present range depends on an enabled modern habitat.");
-        LepidodendronConfig.palaeopediaMinecraftPlantChapter = list(cfg, order, category, "palaeopediaMinecraftPlantChapter",
-                defaults.chapter, false, "Entry paths in Minecraft Life / Plants. These lists only affect the book and its tooltips.");
+        conditionalRanges = new HashSet<>(Arrays.asList(defaults.ranges));
+        if (cfg.hasKey(category, "palaeopediaMinecraftRanges")) {
+            cfg.getCategory(category).remove("palaeopediaMinecraftRanges");
+        }
+        LepidodendronConfig.palaeopediaNonPNPlantChapter = list(cfg, order, category, "palaeopediaNonPNPlantChapter",
+                defaults.chapter, "Entry paths in Minecraft Life / Plants. These lists only affect the book and its tooltips.");
     }
 
-    private static void updatePlantNames(net.minecraftforge.common.config.Configuration cfg, String category, String key) {
-        if (!cfg.hasKey(category, key)) return;
-        net.minecraftforge.common.config.Property property = cfg.get(category, key, new String[0]);
-        Set<String> updated = new LinkedHashSet<>();
-        for (String rule : property.getStringList()) {
-            String id = rule.split("=", 2)[0].trim();
-            if (id.equals("dead_bush") || id.equals("plants/dead_bush")) continue;
-            updated.add(rule.replaceFirst("^(plants/)?(red|white|orange|pink)_tulip(?==|$)", "$1tulip"));
+    // The old list used bare plant paths. Its presence is the migration marker.
+    private static void mergeOverworldPlants(net.minecraftforge.common.config.Configuration cfg, String category) {
+        String oldKey = "palaeopediaOverworldPlants";
+        if (!cfg.hasKey(category, oldKey)) return;
+        net.minecraftforge.common.config.Property life = cfg.get(category, "palaeopediaNonPNLife", new String[0]);
+        Set<String> rules = new LinkedHashSet<>(Arrays.asList(life.getStringList()));
+        for (String row : cfg.get(category, oldKey, new String[0]).getStringList()) {
+            String[] pair = row.toLowerCase(Locale.ROOT).split("=", 2);
+            if (pair.length != 2 || pair[0].trim().isEmpty() || pair[1].trim().isEmpty()) continue;
+            String path = pair[0].trim();
+            if (!path.startsWith("plants/")) path = "plants/" + path;
+            rules.add(path + "=" + pair[1].trim());
         }
-        property.set(updated.toArray(new String[0]));
-    }
-
-    private static void appendNewPlants(net.minecraftforge.common.config.Configuration cfg, String category,
-                                        String key, String[] defaults, Set<String> additions) {
-        if (!cfg.hasKey(category, key)) return;
-        net.minecraftforge.common.config.Property property = cfg.get(category, key, defaults);
-        List<String> rules = new ArrayList<>(Arrays.asList(property.getStringList()));
-        Set<String> existing = new HashSet<>();
-        for (String rule : rules) existing.add(rule.split("=", 2)[0].trim());
-        for (String rule : defaults) {
-            String id = rule.split("=", 2)[0];
-            String path = id.contains("/") ? id : "plants/" + id;
-            if (additions.contains(path) && !existing.contains(id)) rules.add(rule);
-        }
-        property.set(rules.toArray(new String[0]));
+        life.set(rules.toArray(new String[0]));
+        cfg.getCategory(category).remove(oldKey);
     }
 
     private static String[] list(net.minecraftforge.common.config.Configuration cfg, List<String> order,
-                                 String category, String key, String[] defaults, boolean migrate, String comment) {
-        boolean existing = cfg.hasKey(category, key);
+                                 String category, String key, String[] defaults, String comment) {
         net.minecraftforge.common.config.Property prop = cfg.get(category, key, defaults);
-        if (migrate && existing) {
-            Set<String> merged = new LinkedHashSet<>(Arrays.asList(defaults));
-            Collections.addAll(merged, prop.getStringList());
-            prop.set(merged.toArray(new String[0]));
-        }
         prop.setComment(comment);
         order.add(prop.getName());
         return prop.getStringList();
@@ -106,7 +86,7 @@ public final class MinecraftLifeConfig {
 
     public static Map<String, Biome> biomes() {
         Map<String, Biome> result = new LinkedHashMap<>();
-        for (String rule : LepidodendronConfig.palaeopediaMinecraftBiomes) {
+        for (String rule : LepidodendronConfig.palaeopediaNonPNBiomes) {
             String[] fields = rule.trim().split("\\|", -1);
             String id = fields[0].trim().toLowerCase(Locale.ROOT);
             if (!id.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")) continue;
@@ -126,12 +106,12 @@ public final class MinecraftLifeConfig {
     }
 
     public static boolean conditional(String path) {
-        return Arrays.asList(LepidodendronConfig.palaeopediaMinecraftRanges).contains(path);
+        return conditionalRanges.contains(path);
     }
 
     public static boolean present(String path) {
         Map<String, Biome> biomes = biomes();
-        for (String rule : LepidodendronConfig.palaeopediaMinecraftLife) {
+        for (String rule : LepidodendronConfig.palaeopediaNonPNLife) {
             if (rule.trim().startsWith(path + "=") && !matches(rule, biomes).isEmpty()) return true;
         }
         return false;
@@ -145,6 +125,12 @@ public final class MinecraftLifeConfig {
         int split = rule.indexOf('=');
         if (split < 1) return Collections.emptySet();
         String[] parts = rule.substring(split + 1).trim().split("\\|", -1);
+        // Most entries point directly to a single biome without generation conditions.
+        if (parts.length == 1 && parts[0].indexOf(':') >= 0 && parts[0].indexOf(',') < 0
+                && !parts[0].startsWith("!")) {
+            String id = parts[0].toLowerCase(Locale.ROOT);
+            return biomes.containsKey(id) ? Collections.singleton(id) : Collections.emptySet();
+        }
         String[] blacklist = {}, overrides = {};
         try {
             if (parts.length > 1 && !parts[1].isEmpty()

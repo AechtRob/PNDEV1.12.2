@@ -27,7 +27,7 @@ public class PlantBiomeLists {
     }
 
     static Set<String> vanillaEntries() {
-        return new LinkedHashSet<>(java.util.Arrays.asList(LepidodendronConfig.palaeopediaMinecraftPlantChapter));
+        return new LinkedHashSet<>(java.util.Arrays.asList(LepidodendronConfig.palaeopediaNonPNPlantChapter));
     }
 
     static {

@@ -6,7 +6,6 @@ import net.minecraft.entity.EnumCreatureType;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.biome.Biome;
 import net.lepidodendron.util.MinecraftLifeConfig;
-import net.minecraftforge.common.BiomeDictionary;
 import vazkii.patchouli.client.book.BookEntry;
 import vazkii.patchouli.client.book.BookPage;
 
@@ -36,19 +35,11 @@ final class MinecraftBiomes {
             if ("lepidodendron".equals(key.getNamespace())) known.add(key.getPath());
         }
         for (String id : installed.keySet()) life.put(id, new LinkedHashSet<>());
-        for (String rule : LepidodendronConfig.palaeopediaOverworldPlants) {
-            String[] pair = rule.trim().toLowerCase(Locale.ROOT).split("=", 2);
-            if (pair.length != 2) continue;
-            String id = pair[1].trim();
-            Biome biome = installed.get(id);
-            if (biome != null && !BiomeDictionary.hasType(biome, BiomeDictionary.Type.NETHER)
-                    && !BiomeDictionary.hasType(biome, BiomeDictionary.Type.END)) add(id, "plants/" + pair[0].trim());
-        }
-        for (String rule : LepidodendronConfig.palaeopediaMinecraftLife) {
+        for (String rule : LepidodendronConfig.palaeopediaNonPNLife) {
             int split = rule.indexOf('=');
             if (split < 1) continue;
             String path = rule.substring(0, split).trim();
-            if (!path.matches("(plants|statics|fantasy|mobs)/[a-z0-9_./-]+")) continue;
+            if (!PalaeopediaContents.isLifePath(path)) continue;
             for (String id : MinecraftLifeConfig.matches(rule, installed)) add(id, path);
         }
         // Resolve configured PN spawns from the original page declarations, independent of build order.
