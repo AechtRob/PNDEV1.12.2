@@ -53,8 +53,8 @@ minecraft {
     runs {
         client {
             workingDirectory project.file('run')
-            jvmArg '-Xms4G'
-            jvmArg '-Xmx12G'
+            //jvmArg '-Xms4G'
+            //jvmArg '-Xmx12G'
 
             // Recommended logging data for a userdev environment
             property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
