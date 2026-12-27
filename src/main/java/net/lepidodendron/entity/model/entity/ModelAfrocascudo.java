@@ -262,6 +262,52 @@ public class ModelAfrocascudo extends ModelBasePalaeopedia {
         this.main.scaleChildren = false;
         resetToDefaultPose();
     }
+    public void renderStaticWall(float f) {
+        this.main.rotateAngleX = (-1.5F);
+        this.main.rotateAngleY = (3.15F);
+        this.main.offsetZ = (-0.33F);
+        this.main.offsetY = (-0.2F);
+        this.main.render(0.01F);
+        resetToDefaultPose();
+    }
+    public void renderStaticSuspended(float f) {
+        this.main.rotateAngleX = (0.2F);
+        this.main.offsetY = (-0.1F);
+        this.main.render(0.01F);
+        resetToDefaultPose();
+    }
+    public void renderStaticFloor(float f) {
+        this.setRotateAngle(cube_r1, 0.048F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r10, 0.4815F, 0.0774F, 0.0404F);
+        this.setRotateAngle(cube_r11, 0.0F, 0.1745F, 0.0F);
+        this.setRotateAngle(cube_r12, 0.2618F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r13, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r14, 0.7854F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r15, -0.1222F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r16, -0.3054F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r17, -0.7854F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r18, 0.0F, 0.3491F, 0.5672F);
+        this.setRotateAngle(cube_r19, 0.0F, -0.3491F, -0.5672F);
+        this.setRotateAngle(cube_r2, -0.0873F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r20, 0.0945F, -0.5215F, -0.4801F);
+        this.setRotateAngle(cube_r21, 0.0945F, 0.5215F, 0.4801F);
+        this.setRotateAngle(cube_r3, 0.0F, 0.0F, -0.48F);
+        this.setRotateAngle(cube_r4, 0.0F, 0.0F, 0.48F);
+        this.setRotateAngle(cube_r5, 0.6661F, -0.1726F, -0.1341F);
+        this.setRotateAngle(cube_r6, 0.4815F, -0.0774F, -0.0404F);
+        this.setRotateAngle(cube_r7, 0.0F, -0.1745F, 0.0F);
+        this.setRotateAngle(cube_r8, 0.6545F, 0.0F, 0.0F);
+        this.setRotateAngle(cube_r9, 0.6661F, 0.1726F, 0.1341F);
+        this.setRotateAngle(main, 0.0F, 0.0873F, 0.0F);
+        this.setRotateAngle(tail1, 0.0F, 0.1745F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, 0.1222F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, -0.2443F, 0.0F);
+        this.setRotateAngle(tail4, 0.0F, -0.3316F, 0.0F);
+        this.main.offsetY = -0.15f;
+        this.main.render(0.01f);
+        resetToDefaultPose();
+    }
+
 
 //    public void renderStaticWall(float f) {
 //        this.main.rotateAngleY = (float) Math.toRadians(180);
@@ -318,15 +364,5 @@ public class ModelAfrocascudo extends ModelBasePalaeopedia {
                 this.bob(main, -speed, 5F, false, f2, 1);
             }
         }
-    }
-
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.main.offsetX = -0.0F;
-        this.main.offsetY = 0.1213285F;
-        this.main.offsetZ = 5.05e-05F;
-        this.main.render(0.01F);
-        this.main.offsetX = this.main.offsetY = this.main.offsetZ = 0.0F;
-        resetToDefaultPose();
     }
 }

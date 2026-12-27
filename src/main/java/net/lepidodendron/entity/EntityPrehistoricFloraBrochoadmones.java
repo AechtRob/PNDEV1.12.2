@@ -188,7 +188,7 @@ public class EntityPrehistoricFloraBrochoadmones extends EntityPrehistoricFloraF
 		return 0.154672;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
+		return 0.3;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -197,7 +197,7 @@ public class EntityPrehistoricFloraBrochoadmones extends EntityPrehistoricFloraF
 		return 0.0;
 	}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.0;
+		return 0.03;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		return 0.0;
@@ -209,7 +209,7 @@ public class EntityPrehistoricFloraBrochoadmones extends EntityPrehistoricFloraF
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.202892;
+		return 0.55;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;
