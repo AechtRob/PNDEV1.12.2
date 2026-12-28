@@ -1,5 +1,5 @@
 {
-  "group": "lepidodendron",
+  "group": "lepidodendron:metal_barrier_block",
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "0 2",

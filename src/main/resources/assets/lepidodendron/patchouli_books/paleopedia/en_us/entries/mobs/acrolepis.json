@@ -22,7 +22,7 @@
 		{
 			"advancement": "lepidodendron:pf_adv_book_acrolepis",
 			"type": "text",
-			"text": "Acrolepis is a bony fish whose name means 'tip scale.' It was a large piscivore and was an apex predatory in its locality. They ate mainly Palaeonisciforme fish and used their teeth to hold prey in place and tear out the edible parts into smaller pieces for consumption."
+			"text": "Acrolepis is a bony fish whose name means 'tip scale.' It was a large piscivore and was an apex predatory in its locality. They ate mainly Palaeonisciforme fish and used their teeth to hold prey in place and tear out the edible parts into smaller pieces for consumption.$(br2)In the mod, Acrolepis spawns only in the Carboniferous and Permian dimensions."
 		},
 		{
 			"type": "lepidodendron:diet",

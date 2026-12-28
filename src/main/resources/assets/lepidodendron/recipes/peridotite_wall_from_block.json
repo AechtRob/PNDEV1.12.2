@@ -1,5 +1,5 @@
 {
-  "group": "lepidodendron",
+  "group": "lepidodendron:masonry_wall",
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "012",
