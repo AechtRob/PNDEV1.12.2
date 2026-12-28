@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.tile;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockParviscopa;
 import net.lepidodendron.entity.model.tile.ModelParviscopa;
@@ -42,9 +44,8 @@ public class RenderParviscopa extends TileEntitySpecialRenderer<BlockParviscopa.
         GlStateManager.rotate(180, 0F, 0F, 1F);
         GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
         //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+        boolean bookPreview = BookRenderContext.isMultiblock();
+        if (bookPreview) {
             GlStateManager.scale(2.8, 2.8, 2.8);
             GlStateManager.translate(0,-1.4,0);
         }

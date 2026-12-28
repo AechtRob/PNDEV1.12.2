@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.tile;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockShankouclava;
 import net.lepidodendron.entity.model.tile.ModelShankouclava;
@@ -96,9 +98,8 @@ public class RenderShankouclava extends TileEntitySpecialRenderer<BlockShankoucl
                 GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
                 GlStateManager.scale(0.025F, 0.025F, 0.025F);
                 //----Start PP Page adjustment
-                StackTraceElement[] elements = new Throwable().getStackTrace();
-                String callerClass = elements[5].getClassName();
-                if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+                boolean bookPreview = BookRenderContext.isMultiblock();
+                if (bookPreview) {
                     GlStateManager.enableBlend();
                     GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
                     GlStateManager.scale(PPscaler, PPscaler, PPscaler);
@@ -120,7 +121,7 @@ public class RenderShankouclava extends TileEntitySpecialRenderer<BlockShankoucl
                 GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
                 GlStateManager.scale(0.025F, 0.025F, 0.025F);
                 //----Start PP Page adjustment
-                if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+                if (bookPreview) {
                     GlStateManager.enableBlend();
                     GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
                     GlStateManager.scale(PPscaler, PPscaler, PPscaler);
@@ -143,9 +144,8 @@ public class RenderShankouclava extends TileEntitySpecialRenderer<BlockShankoucl
             GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
             GlStateManager.scale(0.025F, 0.025F, 0.025F);
             //----Start PP Page adjustment
-            StackTraceElement[] elements = new Throwable().getStackTrace();
-            String callerClass = elements[5].getClassName();
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+            boolean bookPreview = BookRenderContext.isMultiblock();
+            if (bookPreview) {
                 GlStateManager.enableBlend();
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
                 GlStateManager.scale(PPscaler, PPscaler, PPscaler);
@@ -167,7 +167,7 @@ public class RenderShankouclava extends TileEntitySpecialRenderer<BlockShankoucl
             GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
             GlStateManager.scale(0.025F, 0.025F, 0.025F);
             //----Start PP Page adjustment
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+            if (bookPreview) {
                 GlStateManager.enableBlend();
                 GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
                 GlStateManager.scale(PPscaler, PPscaler, PPscaler);

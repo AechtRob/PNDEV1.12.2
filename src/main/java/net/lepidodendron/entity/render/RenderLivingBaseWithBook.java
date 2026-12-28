@@ -17,12 +17,6 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
 
     protected ModelBasePalaeopedia bookModel;
 
-    // The sexed pages call PageEntity.renderEntity directly, replacing its outer page frame.
-    protected static boolean isBookPageCaller(String callerClass) {
-        return "vazkii.patchouli.client.book.page.PageEntity".equals(callerClass)
-                || "net.lepidodendron.util.patchouli.GenderedEntityPage".equals(callerClass);
-    }
-
     public RenderLivingBaseWithBook(RenderManager rendermanagerIn, ModelBase modelbaseIn, ModelBasePalaeopedia modelBaseBook, float shadowsizeIn) {
         super(rendermanagerIn, modelbaseIn, shadowsizeIn);
         this.bookModel = modelBaseBook;
@@ -41,9 +35,8 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
     @Override
     public void doRender(T entity, double x, double y, double z, float entityYaw, float partialTicks) {
         try {
-            StackTraceElement[] elements = new Throwable().getStackTrace();
-            String  callerClass = elements[4].getClassName();
-            if (this.bookModel != null && isBookPageCaller(callerClass)) {
+            boolean bookPreview = BookRenderContext.isEntity();
+            if (this.bookModel != null && bookPreview) {
                 GlStateManager.pushMatrix();
                 GlStateManager.disableCull();
                 GlStateManager.enableAlpha();
@@ -66,7 +59,7 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
                 GlStateManager.popMatrix();
             }
             else {
-                if (entity.isRiding() || isBookPageCaller(callerClass)) {
+                if (entity.isRiding() || bookPreview) {
                     super.doRender(entity, x, y, z, entityYaw, partialTicks);
                     return;
                 }

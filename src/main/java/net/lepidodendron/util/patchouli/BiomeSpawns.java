@@ -44,15 +44,15 @@ public class BiomeSpawns {
             spawnListJoiner.addAll(spawnListJoiner2);
             mobList = spawnListJoiner.toArray(mobList);
         }
-        if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_desert")) {
-            //Need to combine two biomes together for this one!
-            ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
-            biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_creek_desert"));
-            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
-            ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
-            spawnListJoiner.addAll(spawnListJoiner1);
-            mobList = spawnListJoiner.toArray(mobList);
-        }
+//        if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_desert")) {
+//            //Need to combine two biomes together for this one!
+//            ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));
+//            biome = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_creek_desert"));
+//            String[] mobList1 = biome == null ? new String[0] : EntityLists.mobString(biome);
+//            ObjectArrayList<String> spawnListJoiner1 = new ObjectArrayList<String>(Arrays.asList(mobList1));
+//            spawnListJoiner.addAll(spawnListJoiner1);
+//            mobList = spawnListJoiner.toArray(mobList);
+//        }
         if (biomeID.equalsIgnoreCase("lepidodendron:jurassic_outcrops")) {
             //Need to combine two biomes together for this one!
             ObjectArrayList<String> spawnListJoiner = new ObjectArrayList<String>(Arrays.asList(mobList));

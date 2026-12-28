@@ -2127,17 +2127,17 @@ public class ModelMarshosaurus extends ModelBasePalaeopedia {
 
 
         if (tickAnim >= 0 && tickAnim < 40) {
-            xx = 0 + (((tickAnim - 0) / 40) * (8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3-(0)));
+            xx = 8.5 * (tickAnim / 40);
             yy = 0 + (((tickAnim - 0) / 40) * (0-(0)));
             zz = 0 + (((tickAnim - 0) / 40) * (0-(0)));
         }
         else if (tickAnim >= 40 && tickAnim < 230) {
-            xx = 8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3 + (((tickAnim - 40) / 190) * (8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3-(8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3)));
+            xx = 8.5;
             yy = 0 + (((tickAnim - 40) / 190) * (0-(0)));
             zz = 0 + (((tickAnim - 40) / 190) * (0-(0)));
         }
         else if (tickAnim >= 230 && tickAnim < 260) {
-            xx = 8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3 + (((tickAnim - 230) / 30) * (0-(8.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150/0.3))*3)));
+            xx = 8.5 * ((260 - tickAnim) / 30);
             yy = 0 + (((tickAnim - 230) / 30) * (0-(0)));
             zz = 0 + (((tickAnim - 230) / 30) * (0-(0)));
         }

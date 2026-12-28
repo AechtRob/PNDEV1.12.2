@@ -4112,32 +4112,32 @@ public class ModelAustralovenator extends ModelBasePalaeopedia {
             zz = 0 + (((tickAnim - 5) / 3) * (0-(0)));
         }
         else if (tickAnim >= 8 && tickAnim < 17) {
-            xx = 0 + (((tickAnim - 8) / 9) * (5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5-(0)));
+            xx = 5.05 * ((tickAnim - 8) / 9);
             yy = 0 + (((tickAnim - 8) / 9) * (0-(0)));
             zz = 0 + (((tickAnim - 8) / 9) * (0-(0)));
         }
         else if (tickAnim >= 17 && tickAnim < 25) {
-            xx = 5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5 + (((tickAnim - 17) / 8) * (5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5-(5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5)));
+            xx = 5.05;
             yy = 0 + (((tickAnim - 17) / 8) * (0-(0)));
             zz = 0 + (((tickAnim - 17) / 8) * (0-(0)));
         }
         else if (tickAnim >= 25 && tickAnim < 30) {
-            xx = 5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5 + (((tickAnim - 25) / 5) * (5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5-(5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5)));
+            xx = 5.05;
             yy = 0 + (((tickAnim - 25) / 5) * (0-(0)));
             zz = 0 + (((tickAnim - 25) / 5) * (0-(0)));
         }
         else if (tickAnim >= 30 && tickAnim < 31) {
-            xx = 5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5 + (((tickAnim - 30) / 1) * (13.875-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*-5-(5.05-Math.sin((Math.PI/180)*(((double)tickAnim/20)*700/0.5))*5)));
+            xx = 5.05 + (tickAnim - 30) * (13.875 - 5.05);
             yy = 0 + (((tickAnim - 30) / 1) * (0-(0)));
             zz = 0 + (((tickAnim - 30) / 1) * (0-(0)));
         }
         else if (tickAnim >= 31 && tickAnim < 45) {
-            xx = 13.875-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*-5 + (((tickAnim - 31) / 14) * (33.8-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*5-(13.875-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*-5)));
+            xx = 13.875 + ((tickAnim - 31) / 14) * (33.8 - 13.875);
             yy = 0 + (((tickAnim - 31) / 14) * (0-(0)));
             zz = 0 + (((tickAnim - 31) / 14) * (0-(0)));
         }
         else if (tickAnim >= 45 && tickAnim < 55) {
-            xx = 33.8-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*5 + (((tickAnim - 45) / 10) * (0-(33.8-Math.sin((Math.PI/180)*(((double)tickAnim/20)*100/0.5))*5)));
+            xx = 33.8 * ((55 - tickAnim) / 10);
             yy = 0 + (((tickAnim - 45) / 10) * (0-(0)));
             zz = 0 + (((tickAnim - 45) / 10) * (0-(0)));
         }
@@ -4391,12 +4391,12 @@ public class ModelAustralovenator extends ModelBasePalaeopedia {
             zz = 0 + (((tickAnim - 18) / 12) * (0-(0)));
         }
         else if (tickAnim >= 30 && tickAnim < 40) {
-            xx = 26.5 + (((tickAnim - 30) / 10) * (-20.35-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+50))*-50-(26.5)));
+            xx = 26.5 + ((tickAnim - 30) / 10) * (17.9522 - 26.5);
             yy = 0 + (((tickAnim - 30) / 10) * (0-(0)));
             zz = 0 + (((tickAnim - 30) / 10) * (0-(0)));
         }
         else if (tickAnim >= 40 && tickAnim < 44) {
-            xx = -20.35-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+50))*-50 + (((tickAnim - 40) / 4) * (3.25-(-20.35-Math.sin((Math.PI/180)*(((double)tickAnim/20)*50+50))*-50)));
+            xx = 17.9522 + ((tickAnim - 40) / 4) * (3.25 - 17.9522);
             yy = 0 + (((tickAnim - 40) / 4) * (0-(0)));
             zz = 0 + (((tickAnim - 40) / 4) * (0-(0)));
         }

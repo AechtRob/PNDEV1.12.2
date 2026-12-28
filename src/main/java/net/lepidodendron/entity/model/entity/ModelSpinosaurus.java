@@ -1384,12 +1384,14 @@ public class ModelSpinosaurus extends ModelBasePalaeopedia {
         else {
             if (!EntitySpinosaurus.isReallyInWater() && EntitySpinosaurus.getAnimation() != EntitySpinosaurus.STAND_ANIMATION) {
 
-                if (f3 == 0.0F || !EntitySpinosaurus.getIsMoving()) { //Is moving at all
-                    this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);
-                    this.chainWave(Neck, 0.05F * 2, -0.02F, 0.5F, f2, 0.8F);
+                boolean moving = EntitySpinosaurus.getIsMoving();
+                if (f3 == 0.0F || !moving) {
+                    float swayScale = moving ? 1.0F : 0.5F;
+                    this.chainSwing(Neck, 0.05F, 0.10F * swayScale, 0.5, f2, 0.8F);
+                    this.chainWave(Neck, 0.05F * 2, -0.02F * swayScale, 0.5F, f2, 0.8F);
 
-                    this.chainWave(Tail, (0.15F * 0.35F), 0.125F * 0.15F, 0.2F, f2, 1F);
-                    this.chainSwing(Tail, (0.15F * 0.35F) * 4F, 0.05F * 0.35F, 0.12F, f2, 1F);
+                    this.chainWave(Tail, (0.15F * 0.35F), 0.125F * 0.15F * swayScale, 0.2F, f2, 1F);
+                    this.chainSwing(Tail, (0.15F * 0.35F) * 4F, 0.05F * 0.35F * swayScale, 0.12F, f2, 1F);
 
                     this.chainWaveExtended(ArmL, 0.175F, 0.03F, 0.1F, 3F, f2, 1F);
                     this.chainWaveExtended(ArmR, 0.175F, -0.03F, -0.1F, 0f, f2, 1F);
@@ -5432,17 +5434,17 @@ public class ModelSpinosaurus extends ModelBasePalaeopedia {
             zz = 0 + (((tickAnim - 0) / 80) * (0-(0)));
         }
         else if (tickAnim >= 80 && tickAnim < 120) {
-            xx = 0 + (((tickAnim - 80) / 40) * (7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1-(0)));
+            xx = 6.9825 * ((tickAnim - 80) / 40);
             yy = 0 + (((tickAnim - 80) / 40) * (0-(0)));
             zz = 0 + (((tickAnim - 80) / 40) * (0-(0)));
         }
         else if (tickAnim >= 120 && tickAnim < 410) {
-            xx = 7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1 + (((tickAnim - 120) / 290) * (7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1-(7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1)));
+            xx = 6.9825;
             yy = 0 + (((tickAnim - 120) / 290) * (0-(0)));
             zz = 0 + (((tickAnim - 120) / 290) * (0-(0)));
         }
         else if (tickAnim >= 410 && tickAnim < 425) {
-            xx = 7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1 + (((tickAnim - 410) / 15) * (0-(7.75+Math.sin((Math.PI/180)*(((double)tickAnim/20)*150))*1)));
+            xx = 6.9825 * ((425 - tickAnim) / 15);
             yy = 0 + (((tickAnim - 410) / 15) * (0-(0)));
             zz = 0 + (((tickAnim - 410) / 15) * (0-(0)));
         }

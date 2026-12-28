@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.tile;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockBrachiospongia;
 import net.lepidodendron.entity.model.tile.ModelBrachiospongia;
@@ -87,9 +89,8 @@ public class RenderBrachiospongia extends TileEntitySpecialRenderer<BlockBrachio
         }
         GlStateManager.scale(0.575F, 0.575F, 0.575F);
         //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+        boolean bookPreview = BookRenderContext.isMultiblock();
+        if (bookPreview) {
             GlStateManager.enableBlend();
             GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
             GlStateManager.scale(2.0, 2.0, 2.0);

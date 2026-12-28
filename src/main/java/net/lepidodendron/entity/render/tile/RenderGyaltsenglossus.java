@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.tile;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockGyaltsenglossus;
 import net.lepidodendron.entity.model.tile.ModelGyaltsenglossus;
@@ -112,9 +114,8 @@ public class RenderGyaltsenglossus extends TileEntitySpecialRenderer<BlockGyalts
         }
         GlStateManager.scale(0.275F, 0.275F, 0.275F);
         //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+        boolean bookPreview = BookRenderContext.isMultiblock();
+        if (bookPreview) {
             GlStateManager.enableBlend();
             GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
             GlStateManager.scale(4.5, 4.5, 4.5);

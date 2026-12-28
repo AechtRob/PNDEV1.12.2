@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.entity;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.entity.EntityPrehistoricFloraRafaeliana;
 import net.lepidodendron.entity.model.entity.ModelRafaeliana;
@@ -70,9 +72,8 @@ public class RenderRafaeliana extends RenderLivingBaseWithBook<EntityPrehistoric
     @Override
     public void doRender(EntityPrehistoricFloraRafaeliana entity, double x, double y, double z, float entityYaw, float partialTicks) {
         try {
-            StackTraceElement[] elements = new Throwable().getStackTrace();
-            String  callerClass = elements[4].getClassName();
-            if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageEntity")) {
+            boolean bookPreview = BookRenderContext.isEntity();
+            if (bookPreview) {
                 GlStateManager.pushMatrix();
                 GlStateManager.disableCull();
                 GlStateManager.enableAlpha();

@@ -8915,17 +8915,17 @@ public class ModelVelociraptor extends ModelBasePalaeopedia {
 
 
         if (tickAnim >= 0 && tickAnim < 20) {
-            xx = 0 + (((tickAnim - 0) / 20) * (7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5-(0)));
+            xx = 7.5 * (tickAnim / 20);
             yy = 0 + (((tickAnim - 0) / 20) * (0-(0)));
             zz = 0 + (((tickAnim - 0) / 20) * (0-(0)));
         }
         else if (tickAnim >= 20 && tickAnim < 200) {
-            xx = 7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5 + (((tickAnim - 20) / 180) * (7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5-(7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5)));
+            xx = 7.5;
             yy = 0 + (((tickAnim - 20) / 180) * (0-(0)));
             zz = 0 + (((tickAnim - 20) / 180) * (0-(0)));
         }
         else if (tickAnim >= 200 && tickAnim < 215) {
-            xx = 7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5 + (((tickAnim - 200) / 15) * (0-(7.5+Math.sin((Math.PI/180)*(((double)tickAnim/20)*500))*0.5)));
+            xx = 7.5 * ((215 - tickAnim) / 15);
             yy = 0 + (((tickAnim - 200) / 15) * (0-(0)));
             zz = 0 + (((tickAnim - 200) / 15) * (0-(0)));
         }

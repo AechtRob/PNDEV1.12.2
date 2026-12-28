@@ -630,17 +630,17 @@ public class ModelKettneraspis extends ModelBasePalaeopedia {
 
         if (!isBeached(ee)) {
             if (ee.getIsMoving()) {
-                this.flap(legLeft, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.3F);
-                this.flap(legRight, 0.5F, 0.5F, false, 0, 0.5F, f2, 0.3F);
-                this.flap(legLeft2, 0.5F, -0.5F, false, 1.0F, -0.5F, f2, 0.3F);
-                this.flap(legRight2, 0.5F, 0.5F, false, 1.0F, 0.5F, f2, 0.3F);
-                this.flap(legLeft3, 0.5F, -0.5F, false, 2.0F, -0.5F, f2, 0.3F);
-                this.flap(legRight3, 0.5F, 0.5F, false, 2.0F, 0.5F, f2, 0.3F);
-                this.flap(legLeft4, 0.5F, -0.5F, false, 3.0F, -0.5F, f2, 0.3F);
-                this.flap(legRight4, 0.5F, 0.5F, false, 3.0F, 0.5F, f2, 0.3F);
+                this.flap(legLeft, 0.5F, -0.5F, false, 0, -0.5F, f2, 0.15F);
+                this.flap(legRight, 0.5F, 0.5F, false, 0, 0.5F, f2, 0.15F);
+                this.flap(legLeft2, 0.5F, -0.5F, false, 1.0F, -0.5F, f2, 0.15F);
+                this.flap(legRight2, 0.5F, 0.5F, false, 1.0F, 0.5F, f2, 0.15F);
+                this.flap(legLeft3, 0.5F, -0.5F, false, 2.0F, -0.5F, f2, 0.15F);
+                this.flap(legRight3, 0.5F, 0.5F, false, 2.0F, 0.5F, f2, 0.15F);
+                this.flap(legLeft4, 0.5F, -0.5F, false, 3.0F, -0.5F, f2, 0.15F);
+                this.flap(legRight4, 0.5F, 0.5F, false, 3.0F, 0.5F, f2, 0.15F);
 
-                this.chainWave(legsL, 0.2F, 0.2F, -3, f2, 1);
-                this.chainWave(legsR, 0.6F, 0.2F, -3, f2, 1);
+                this.chainWave(legsL, 0.2F, 0.02F, -3, f2, 1);
+                this.chainWave(legsR, 0.6F, 0.02F, -3, f2, 1);
             }
         }
     }

@@ -1,5 +1,7 @@
 package net.lepidodendron.entity.render.tile;
 
+import net.lepidodendron.entity.render.BookRenderContext;
+
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockFrondophyllas;
 import net.lepidodendron.entity.model.tile.ModelFrondophyllas;
@@ -41,10 +43,9 @@ public class RenderFrondophyllas extends TileEntitySpecialRenderer<BlockFrondoph
         GlStateManager.rotate(180, 0F, 0F, 1F);
         GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
         //----Start PP Page adjustment
-        StackTraceElement[] elements = new Throwable().getStackTrace();
-        String callerClass = elements[5].getClassName();
+        boolean bookPreview = BookRenderContext.isMultiblock();
         GlStateManager.scale(0.415, 0.415, 0.415);
-        if (callerClass.equalsIgnoreCase("vazkii.patchouli.client.book.page.PageMultiblock")) {
+        if (bookPreview) {
             GlStateManager.scale(0.7, 0.7, 0.7);
             GlStateManager.translate(0,2.0,0);
         }

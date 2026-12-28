@@ -27,11 +27,12 @@ public class SpawnLocations {
     }
 
     static boolean spawnsHere(String mobID, String biomeID, String[] possibleMobs) {
-        // Riparian Wetlands and both Flooded Rift biomes are not ordinary creeks.
+        // Juriassic Dry Gulleys, Ealyl K Riparian Wetlands and both Flooded Rift biomes are not ordinary creeks.
         if (biomeID.startsWith("lepidodendron:") && biomeID.contains("_creek_")
                 && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide")
                 && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_centre")
-                && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift")) {
+                && !biomeID.equals("lepidodendron:cretaceous_early_south_america_creek_wide_rift")
+                && !biomeID.equals("lepidodendron:jurassic_creek_desert")) {
             return false;
         }
         boolean spawns = false;
