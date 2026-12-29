@@ -10,14 +10,14 @@
     },
     {
       "type": "crafting",
-      "recipe": "lepidodendron:phial_dna_acanthodes",
-      "recipe2": "lepidodendron:phial_dna_charnia",
+      "recipe": "lepidodendron:6_phial_dna_lepidodendron:prehistoric_flora_acanthodespfmob_vertebrate",
+      "recipe2": "lepidodendron:1_phial_dna_lepidodendron:charnia",
       "title": ""
     },
     {
       "type": "crafting",
-      "recipe": "lepidodendron:phial_dna_apple_sapling_oredict",
-      "recipe2": "lepidodendron:phial_dna_coelophysis_oredict",
+      "recipe": "lepidodendron:oredict_phial_dna_lepidodendron:apple_sapling",
+      "recipe2": "lepidodendron:oredict_phial_dna_lepidodendron:prehistoric_flora_coelophysis",
       "title": ""
     },
     {

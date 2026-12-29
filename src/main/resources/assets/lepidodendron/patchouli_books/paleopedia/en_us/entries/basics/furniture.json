@@ -2,6 +2,7 @@
 	"name": "Furniture and Similar",
 	"icon": "lepidodendron:lepidodendron_bench",
 	"category": "lepidodendron:basics",
+	"flag": "mod:prehistoricnaturedeco",
 	"pages": [
 		{
 			"type": "text",
@@ -25,13 +26,13 @@
 		},
 		{
 			"type": "crafting",
-			"recipe": "lepidodendron:lepidodendron_bench_recipe",
-			"recipe2": "lepidodendron:lepidodendron_bridge_recipe"
+			"recipe": "prehistoricnaturedeco:lepidodendron_bench_recipe",
+			"recipe2": "prehistoricnaturedeco:lepidodendron_bridge_recipe"
 		},
 		{
 			"type": "crafting",
-			"recipe": "lepidodendron:lepidodendron_litterbin_recipe",
-			"recipe2": "lepidodendron:rope_barrier"
+			"recipe": "prehistoricnaturedeco:lepidodendron_litterbin_recipe",
+			"recipe2": "prehistoricnaturedeco:rope_barrier"
 		}
 	]
 }
