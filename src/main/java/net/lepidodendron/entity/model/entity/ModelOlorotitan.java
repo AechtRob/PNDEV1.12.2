@@ -283,6 +283,8 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
         this.neck1.addChild(neck2);
         this.setRotateAngle(neck2, -0.743F, 0.0F, 0.0F);
         this.neck2.cubeList.add(new ModelBox(neck2, 27, 21, -2.5F, -3.5F, -6.5F, 5, 10, 8, 0.0F, false));
+        // Repeat the front edge of neck2 inside the joint as neck3 extends during display.
+        this.neck2.cubeList.add(new ModelBox(neck2, 34, 29, -2.0F, -2.5F, -7.7F, 4, 4, 1, 0.24F, false));
 
         this.neck3 = new AdvancedModelRenderer(this);
         this.neck3.setRotationPoint(0.0F, -0.6F, -6.0F);
