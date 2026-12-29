@@ -263,6 +263,8 @@ public class ModelJuracimbrophlebia extends ModelBasePalaeopedia {
         GlStateManager.pushMatrix();
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
         this.Juracimbrophlebia.render(f5);
         GlStateManager.disableBlend();
         GlStateManager.popMatrix();

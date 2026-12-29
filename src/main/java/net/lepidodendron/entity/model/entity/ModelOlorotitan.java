@@ -863,10 +863,15 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraOlorotitan entityOlorotitan = (EntityPrehistoricFloraOlorotitan) e;
 
-        this.faceTarget(f3, f4, 10, neck3);
-        this.faceTarget(f3, f4, 10, neck2);
-        this.faceTarget(f3, f4, 10, neck1);
-        this.faceTarget(f3, f4, 10, head);
+        float lead = headLead(e);
+        // Retain natural looking on gentle turns. Bend from the base of the neck
+        // so the head moves sideways as well as turning on its own pivot.
+        float look = f3;
+        this.faceTarget(look + 2.5F * lead, f4, 10, neck1);
+        this.faceTarget(look + 2.5F * lead, f4, 10, neck2);
+        this.faceTarget(look + 1.5F * lead, f4, 10, neck3);
+        this.faceTarget(lead, 0F, 10, neck4);
+        this.faceTarget(look + 2.5F * lead, f4, 10, head);
 
         AdvancedModelRenderer[] Tail = {this.tail1, this.tail2, this.tail3, this.tail4, this.tail5};
         AdvancedModelRenderer[] Neck = {this.neck3, this.neck2, this.neck1, this.head};
@@ -879,42 +884,18 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
             this.chainSwing(Neck, 0.5F, 0.10F, 0.5, f2, 0.8F);
             this.chainWave(Neck, 0.5F * 2, -0.02F, 0.5F, f2, 0.8F);
         }
-        else {
-            if (!entityOlorotitan.isReallyInWater()) {
-
-                if (f3 == 0.0F || !entityOlorotitan.getIsMoving()) {
-                    if (entityOlorotitan.getAnimation() != entityOlorotitan.EAT_ANIMATION
-                        && (!entityOlorotitan.isAnimationDirectionLocked(entityOlorotitan.getAnimation()))) {
-                        this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);
-                        this.chainWave(Neck, 0.05F * 2, -0.02F, 0.5F, f2, 0.8F);
-                    }
-
-                    this.chainWave(Tail, (0.15F * 0.35F), 0.125F * 0.15F, 0.2F, f2, 1F);
-                    this.chainSwing(Tail, (0.15F * 0.35F) * 4F, 0.05F * 0.35F, 0.12F, f2, 1F);
-                    if (entityOlorotitan.getAnimation() == entityOlorotitan.NO_ANIMATION) {
-                        
-                    }
-
-                    return;
-                }
-
-                if (entityOlorotitan.getIsFast()) { //Running
-
-
-                } else { //Walking
-
-                }
-            } else {
-                //Swimming pose:
-                if (f3 == 0.0F) { //static in water
-                    return;
-                }
-                //moving in water
-                return;
+        else if (!entityOlorotitan.isReallyInWater()) {
+            // A zero crossing in look yaw must not switch an entire sway cycle on or off.
+            float idle = 1F - Math.min(1F, Math.max(0F, f1) * 2F);
+            if (entityOlorotitan.getAnimation() != entityOlorotitan.EAT_ANIMATION
+                    && !entityOlorotitan.isAnimationDirectionLocked(entityOlorotitan.getAnimation())) {
+                this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F * idle);
+                this.chainWave(Neck, 0.10F, -0.02F, 0.5, f2, 0.8F * idle);
             }
+            this.chainWave(Tail, 0.0525F, 0.01875F, 0.2F, f2, idle);
+            this.chainSwing(Tail, 0.21F, 0.006F, 0.12F, f2, idle);
         }
     }
-
 
     @Override
     public void setLivingAnimations(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {

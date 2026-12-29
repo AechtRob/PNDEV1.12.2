@@ -116,7 +116,13 @@ public class AmphibianWander extends AnimationAINoAnimation<EntityPrehistoricFlo
                     }
 
                     else {
-                        if (Math.random() > chooser) { //Equal chance of land or water, but sometimes stay still if it's not doing the water thing
+                        vec3 = null;
+                        if (Math.random() <= chooser) {
+                            vec3 = this.PrehistoricFloraAmphibianBase.isReallyInWater()
+                                    ? this.findWaterTarget(16, false) : this.findWaterTargetIgnoreBase(16);
+                        }
+                        // Keep mandatory water searches and the normal land wander checks intact.
+                        if (vec3 == null && chooser < 1.0D) {
                             if (!this.mustUpdate && (!this.PrehistoricFloraAmphibianBase.isReallyInWater()) && this.executionChance > 0) {
                                 if (this.PrehistoricFloraAmphibianBase.getIdleTime() >= 100) {
                                     return false;
@@ -127,12 +133,6 @@ public class AmphibianWander extends AnimationAINoAnimation<EntityPrehistoricFlo
                                 }
                             }
                             vec3 = this.findLandTarget();
-                        } else {
-                            if (!this.PrehistoricFloraAmphibianBase.isReallyInWater()) {
-                                vec3 = this.findWaterTargetIgnoreBase(16);
-                            } else {
-                                vec3 = this.findWaterTarget(16, false);
-                            }
                         }
                     }
                 }

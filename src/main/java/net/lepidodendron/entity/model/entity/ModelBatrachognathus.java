@@ -290,6 +290,8 @@ public class ModelBatrachognathus extends ModelBasePalaeopedia {
             return;
         }
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {

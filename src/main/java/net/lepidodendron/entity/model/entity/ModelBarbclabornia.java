@@ -168,6 +168,8 @@ public class ModelBarbclabornia extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 2F, head);
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {

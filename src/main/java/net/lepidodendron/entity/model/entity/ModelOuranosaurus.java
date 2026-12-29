@@ -711,6 +711,8 @@ public class ModelOuranosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1F, neck4, neck3, neck2, neck, heads);
         this.hips.render(f5);
     }
 

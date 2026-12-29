@@ -521,6 +521,8 @@ public class ModelPliosaurus extends ModelBasePalaeopedia {
         if (!isBeached(entity)) {
             this.Hips.offsetY = this.Hips.offsetY + 0.7F;
         }
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, Head);
         this.Hips.render(f5);
 
     }

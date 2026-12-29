@@ -381,6 +381,8 @@ public class ModelMicrodictyon extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 2F, head);
         this.body.render(f5 * 0.125F);
     }
     public void renderStatic(float f) {

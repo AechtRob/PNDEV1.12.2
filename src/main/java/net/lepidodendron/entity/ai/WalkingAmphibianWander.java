@@ -95,8 +95,12 @@ public class WalkingAmphibianWander extends AnimationAINoAnimation<EntityPrehist
                     }
                 }
                 else {
-                    if (Math.random() > this.waterPreference) {
-
+                    vec3 = null;
+                    if (Math.random() <= this.waterPreference) {
+                        vec3 = this.findWaterTarget(16);
+                    }
+                    // Keep mandatory water searches and the normal land wander checks intact.
+                    if (vec3 == null && this.waterPreference < 1.0D) {
                         if (!this.mustUpdate && (!this.PrehistoricFloraWalkingAmphibianBase.isReallyInWater()) && this.executionChance > 0)
                         {
                             if (this.PrehistoricFloraWalkingAmphibianBase.getIdleTime() >= 100)
@@ -111,8 +115,6 @@ public class WalkingAmphibianWander extends AnimationAINoAnimation<EntityPrehist
                         }
 
                         vec3 = this.findLandTarget();
-                    } else {
-                        vec3 = this.findWaterTarget(16);
                     }
                 }
                 if (vec3 != null) {

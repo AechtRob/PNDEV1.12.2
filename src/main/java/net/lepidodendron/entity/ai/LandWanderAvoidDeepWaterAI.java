@@ -134,19 +134,16 @@ public class LandWanderAvoidDeepWaterAI extends AnimationAINoAnimation<EntityPre
             }
             return vec3d == null ? vecRnd : vec3d;
         }
-        else
-        {
-            //If it's already in water, make it more likely to stay?
-            if (this.entity.isReallyInWater() && this.entity.getRNG().nextInt(3) != 0) {
-                return this.entity.getRNG().nextFloat() >= 0.001 ? getTargetWater() : vecRnd;
-            }
-            else if (this.entity.getRNG().nextInt(4) == 0) {
-                return this.entity.getRNG().nextFloat() >= 0.001 ? RandomPositionGenerator.getLandPos(this.entity, 15, 7) : vecRnd;
-            }
-            else {
-                return this.entity.getRNG().nextFloat() >= 0.001 ? getTargetWater() : vecRnd;
-            }
+
+        boolean preferWater = (this.entity.isReallyInWater() && this.entity.getRNG().nextInt(3) != 0)
+                || this.entity.getRNG().nextInt(4) != 0;
+        if (this.entity.getRNG().nextFloat() < 0.001) return vecRnd;
+        if (preferWater) {
+            Vec3d water = getTargetWater();
+            if (water != null || this.entity.getAttackTarget() != null) return water;
         }
+        // A dry area should not waste the entire wander attempt.
+        return RandomPositionGenerator.getLandPos(this.entity, 15, 7);
     }
     
     Vec3d getTargetWater() {

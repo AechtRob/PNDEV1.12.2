@@ -1,5 +1,8 @@
 package net.lepidodendron.entity.base;
 
+import net.ilexiconn.llibrary.server.animation.Animation;
+import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
+import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.util.math.MathHelper;
 
@@ -25,19 +28,85 @@ public final class ModelTurn {
         Look look = LOOKS.computeIfAbsent(mob, ignored -> new Look());
         if (look.tick != mob.ticksExisted) {
             float rate = 0F;
-            if (mob instanceof EntityPrehistoricFloraAgeableBase) {
-                rate = ((EntityPrehistoricFloraAgeableBase) mob).getModelTurnRate();
+            if (mob instanceof EntityPrehistoricFloraTurningBase && !(mob instanceof EntityPrehistoricFloraTrilobiteBottomBase)) {
+                rate = ((EntityPrehistoricFloraTurningBase) mob).getModelTurnRate();
             } else if (mob instanceof EntityPrehistoricFloraSlitheringWaterBase) {
                 rate = ((EntityPrehistoricFloraSlitheringWaterBase) mob).getMaxTurnDistancePerTick();
             } else if (mob instanceof EntityPrehistoricFloraTrilobiteBottomBase) {
                 rate = ((EntityPrehistoricFloraTrilobiteBottomBase) mob).getMaxTurnDistancePerTick();
+            }
+            if (mob instanceof EntityPrehistoricFloraTurningBase) {
+                look.fadeAngle = ((EntityPrehistoricFloraTurningBase) mob).getHeadLookFadeAngle();
             }
             look.update(mob, rate);
         }
         return look;
     }
 
+    // Only living models with an articulated head opt in. Never store a mob in its own weak-map value.
+    public static float headLead(Entity entity) {
+        Look look = LOOKS.get(entity);
+        if (look == null || look.tick != entity.ticksExisted) return 0F;
+        look.articulated = true;
+        return look.renderLead;
+    }
+
+    static boolean updateLead(EntityPrehistoricFloraTurningBase mob, float previous, float rate, float ahead) {
+        Look look = LOOKS.get(mob);
+        if (look == null || !look.articulated) return false;
+        Animation animation = mob.getAnimation();
+        if (mob.ticksExisted <= 1 || mob.isRiding() || mob.isAIDisabled()
+                || (animation != null && animation != IAnimatedEntity.NO_ANIMATION)) {
+            look.turn.reset();
+            return false;
+        }
+        boolean moving = mob.getDistanceSq(mob.prevPosX, mob.posY, mob.prevPosZ) > 1.0E-5D
+                || (mob instanceof EntityPrehistoricFloraAgeableBase && ((EntityPrehistoricFloraAgeableBase) mob).getIsMoving());
+        if (!moving && !look.turn.following) {
+            look.turn.reset();
+            return false;
+        }
+        mob.prevRenderYawOffset = MathHelper.wrapDegrees(previous);
+        float delta = MathHelper.wrapDegrees(mob.rotationYaw - mob.prevRenderYawOffset);
+        mob.renderYawOffset = mob.prevRenderYawOffset + look.turn.advance(mob, delta, ahead, rate);
+        return true;
+    }
+
+    static final class Turn {
+        private float previousLead, lead;
+        private boolean following;
+
+        void reset() {
+            previousLead = lead = 0F;
+            following = false;
+        }
+
+        float advance(EntityPrehistoricFloraTurningBase mob, float delta, float ahead, float rate) {
+            previousLead = lead;
+            float speed = rate > 0F ? rate : Math.max(0.01F, mob.getDefaultBodyTurnRate());
+            float anticipation = Math.max(0F, mob.getHeadAnticipationLimit());
+            float headSpeed = Math.max(0F, mob.getHeadTurnRate());
+            float limit = Math.max(0F, mob.getMaxHeadLead());
+            float bodyEase = MathHelper.clamp(mob.getBodyTurnEasing(), 0.001F, 1F);
+            float headEase = MathHelper.clamp(mob.getHeadTurnEasing(), 0.001F, 1F);
+            float bodyStep = following ? MathHelper.clamp(delta * bodyEase, -speed, speed) : 0F;
+            if (Math.abs(delta) < Math.min(0.25F, speed)) bodyStep = delta;
+            float error = delta + MathHelper.clamp(ahead, -anticipation, anticipation) - lead;
+            float headStep = Math.abs(error) < Math.min(0.25F, headSpeed) ? error : MathHelper.clamp(error * headEase, -headSpeed, headSpeed);
+            lead = MathHelper.clamp(lead + headStep - bodyStep, -limit, limit);
+            following = Math.abs(delta - bodyStep) > 0.01F || Math.abs(lead) > 0.01F;
+            return bodyStep;
+        }
+
+        float interpolate(float partialTicks) {
+            return previousLead + (lead - previousLead) * MathHelper.clamp(partialTicks, 0F, 1F);
+        }
+    }
+
     public static final class Look {
+        private final Turn turn = new Turn();
+        private boolean articulated;
+        private float renderLead, fadeAngle;
         private int tick = Integer.MIN_VALUE;
         private float yaw, previousYaw, pitch, previousPitch;
 
@@ -67,7 +136,9 @@ public final class ModelTurn {
         }
 
         public float yaw(float partialTicks) {
-            return previousYaw + (yaw - previousYaw) * partialTicks;
+            renderLead = turn.interpolate(partialTicks);
+            float look = previousYaw + (yaw - previousYaw) * partialTicks;
+            return look * (1F - Math.min(1F, Math.abs(renderLead) / Math.max(0.001F, fadeAngle)));
         }
 
         public float pitch(float partialTicks) {

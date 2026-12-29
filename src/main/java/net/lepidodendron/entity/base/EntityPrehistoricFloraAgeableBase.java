@@ -2,7 +2,6 @@ package net.lepidodendron.entity.base;
 
 import com.google.common.base.Optional;
 import net.ilexiconn.llibrary.server.animation.Animation;
-import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.*;
@@ -21,7 +20,6 @@ import net.minecraft.entity.*;
 import net.minecraft.entity.ai.attributes.IAttributeInstance;
 import net.minecraft.entity.item.EntityBoat;
 import net.minecraft.entity.item.EntityItem;
-import net.minecraft.entity.passive.EntityTameable;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.MobEffects;
@@ -54,7 +52,7 @@ import javax.annotation.Nullable;
 import java.util.List;
 import java.util.Random;
 
-public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable implements IAnimatedEntity, IPrehistoricDiet {
+public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistoricFloraTurningBase implements IPrehistoricDiet {
 
     @Override
     public void addVelocity(double x, double y, double z) {
@@ -184,11 +182,6 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         this.alarmTimer = this.ticksExisted;
     }
 
-    /** Degrees per client tick, or zero to use vanilla body rotation. */
-    public float getModelTurnRate() {
-        return 0.0F;
-    }
-
     public int warnDistance() {
         return 16;
     }
@@ -250,14 +243,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         if (!this.updateBlocked) {
             this.ticksExistedAnimated += this.animSpeedAdder();
         }
-        float previousBody = this.renderYawOffset;
         super.onUpdate();
-        if (world.isRemote) {
-            float rate = getModelTurnRate();
-            if (rate > 0.0F) {
-                ModelTurn.updateBody(this, previousBody, rate);
-            }
-        }
     }
 
     public int animSpeedAdder() {

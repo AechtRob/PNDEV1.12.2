@@ -160,7 +160,7 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 	@Override
 	public AxisAlignedBB getGrappleBoundingBox() {
 		float size = this.getRenderSizeModifier() * 0.25F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return this.getEntityBoundingBox().grow(4.0F + size, 1.0F + size, 4.0F + size);
 	}
 
 	public boolean findGrappleTarget() {
@@ -238,7 +238,7 @@ public class EntityPrehistoricFloraOlorotitan extends EntityPrehistoricFloraLand
 
 	@Override
 	public boolean isDrinking() {
-        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 2.78F, 0.01F, -0.13F, 147, false,
+        return isPFAdult() && aimAtGraze(DRINK_ANIMATION, 1.78F, 0.01F, -0.13F, 147, false,
                 Material.GRASS);
     }
 

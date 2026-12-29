@@ -909,6 +909,8 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.Patagotitan.render(f5);
     }
     public void renderStaticWall(float f) {

@@ -9,6 +9,10 @@ import net.minecraft.util.math.AxisAlignedBB;
 
 public abstract class ModelBasePalaeopedia extends AdvancedModelBaseExtended {
 
+    protected static float headLead(Entity entity) {
+        return net.lepidodendron.entity.base.ModelTurn.headLead(entity);
+    }
+
     // A surface breach can leave the entity origin in air. Only use the dry
     // pose when the entire body and the block layer beneath it are clear.
     protected static boolean isBeached(Entity entity) {

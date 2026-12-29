@@ -461,6 +461,8 @@ public class ModelAbyssosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
+        float lead = headLead(entity);
+        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck, Neck2, Neck3, Neck4, Neck5, Neck6, Head);
         this.Hips.render(f5);
     }
 

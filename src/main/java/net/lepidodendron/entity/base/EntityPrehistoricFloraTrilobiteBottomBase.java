@@ -2,7 +2,6 @@ package net.lepidodendron.entity.base;
 
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
-import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.block.BlockGreenAlgaeMat;
 import net.lepidodendron.block.BlockRedAlgaeMat;
@@ -16,7 +15,6 @@ import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.*;
 import net.minecraft.entity.ai.EntityMoveHelper;
 import net.minecraft.entity.item.EntityBoat;
-import net.minecraft.entity.passive.EntityTameable;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.MobEffects;
 import net.minecraft.init.SoundEvents;
@@ -45,7 +43,7 @@ import net.minecraftforge.oredict.OreDictionary;
 import javax.annotation.Nullable;
 import java.util.List;
 
-public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityTameable implements IAnimatedEntity, IPrehistoricDiet {
+public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityPrehistoricFloraTurningBase implements IPrehistoricDiet {
 
     @Override
     public void addVelocity(double x, double y, double z) {
@@ -780,12 +778,8 @@ public abstract class EntityPrehistoricFloraTrilobiteBottomBase extends EntityTa
 
 
     @Override
-    public void onUpdate() {
-        float previousBody = this.renderYawOffset;
-        super.onUpdate();
-        if (world.isRemote) {
-            float rate = getMaxTurnDistancePerTick();
-            if (rate < 20.0F) ModelTurn.updateBody(this, previousBody, rate);
-        }
+    public float getModelTurnRate() {
+        float rate = getMaxTurnDistancePerTick();
+        return rate < 20F ? rate : 0F;
     }
 }
