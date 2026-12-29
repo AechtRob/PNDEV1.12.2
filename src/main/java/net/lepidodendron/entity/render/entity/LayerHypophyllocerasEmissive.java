@@ -34,7 +34,7 @@ public class LayerHypophyllocerasEmissive implements LayerRenderer<EntityPrehist
             }
             else
             {
-                GlStateManager.depthMask(true);
+                GlStateManager.depthMask(net.lepidodendron.entity.render.MobRenderPass.current(entitylivingbaseIn) == net.lepidodendron.entity.render.MobRenderPass.NORMAL);
             }
 
             int i = 61680;

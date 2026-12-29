@@ -564,4 +564,10 @@ public abstract class EntityPrehistoricFloraJellyfishBase extends EntityTameable
             ModelTurn.updateBody(this, previousBody, 2.0F);
         }
     }
+
+    @Override
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public boolean shouldRenderInPass(int pass) {
+        return net.lepidodendron.entity.render.MobRenderPass.shouldRender(this, pass);
+    }
 }

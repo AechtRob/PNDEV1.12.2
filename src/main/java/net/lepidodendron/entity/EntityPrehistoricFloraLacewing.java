@@ -493,6 +493,10 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 	}
 
 	@SideOnly(Side.CLIENT)
+	public static ResourceLocation textureDisplayTransparent(@Nullable String variant) {
+		return net.lepidodendron.entity.render.entity.LayerLacewingWing.texture(Type.getTypeFromString(variant));
+	}
+	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
 		switch (EntityPrehistoricFloraLacewing.Type.getTypeFromString(variant)) {
 			case AETHEOGRAMMA:

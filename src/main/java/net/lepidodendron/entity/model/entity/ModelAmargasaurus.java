@@ -101,6 +101,8 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelAmargasaurus() {
         this.textureWidth = 192;
         this.textureHeight = 192;
@@ -628,6 +630,8 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(leftToes, 0.0F, -0.1658F, 0.0F);
         this.leftToes.cubeList.add(new ModelBox(leftToes, 0, 12, -3.0F, 0.0F, -2.0F, 6, 3, 2, -0.01F, false));
 
+        attackSweep = new SauropodNeckSweep(46F, new float[]{62F, 6.5F, -34F, -41.5F, -10.5F},
+                neck1, neck2, neck3, neck4, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -635,7 +639,8 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraAmargasaurus mob = (EntityPrehistoricFloraAmargasaurus) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
         this.root.render(f5);
     }
@@ -794,7 +799,7 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraAmargasaurus ee = (EntityPrehistoricFloraAmargasaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -816,7 +821,11 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            float sweep = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraAmargasaurus.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            // Tuck the two shallowest joints into their parents during the swing.
+            neck1.rotationPointZ += 2F * sweep;
+            neck2.rotationPointZ += 0.75F * sweep;
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

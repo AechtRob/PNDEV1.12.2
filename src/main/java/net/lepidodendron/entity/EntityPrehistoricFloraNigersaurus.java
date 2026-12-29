@@ -28,7 +28,6 @@ import net.minecraft.item.ItemFood;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.DamageSource;
-import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
 import net.minecraft.util.math.AxisAlignedBB;
@@ -45,6 +44,8 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
+	public static final int ATTACK_IMPACT_TICK = 12;
+
 
 	public BlockPos currentTarget;
 
@@ -76,6 +77,7 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public float getModelTurnRate() {
+		if (this.getAnimation() == ATTACK_ANIMATION) return SauropodSweep.TURN_RATE;
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 1.0F + (40F - (40F * this.getAgeScale()));
 		}
@@ -205,7 +207,7 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 			return 0.0F; //Is talking to a colleague!
 		}
 		if (this.getAnimation() == DRINK_ANIMATION || this.getAnimation() == MAKE_NEST_ANIMATION
-			|| this.getAnimation() == ATTACK_ANIMATION || this.getAnimation() == EAT_ANIMATION
+			|| this.getAnimation() == EAT_ANIMATION
 			|| this.getAnimation() == GRAZE_ANIMATION
 				|| this.getAnimation() == TAIL_ANIMATION
 		) {
@@ -229,12 +231,12 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 
 	public AxisAlignedBB getAttackBoundingBox() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 1F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	public AxisAlignedBB getAttackBoundingBoxForDamage() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 2F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	@Override
@@ -387,8 +389,13 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 		super.onLivingUpdate();
 
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() < ATTACK_IMPACT_TICK) {
+			SauropodSweep.aim(this);
+		}
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() > 0) {
 			launchAttack();
+		} else {
+			sweepStrike.reset();
 		}
 
 		if (!this.world.isRemote) {
@@ -426,32 +433,10 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public void launchAttack() {
-		if (this.getAttackTarget() != null) {
-			if (this.getAttackBoundingBoxForDamage().intersects(this.getAttackTarget().getEntityBoundingBox())) {
-				IAttributeInstance iattributeinstance = this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE);
-				EnumFacing facing = this.getAdjustedHorizontalFacing();
-				if (facing == EnumFacing.NORTH) {
-					this.getAttackTarget().addVelocity(0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.SOUTH) {
-					this.getAttackTarget().addVelocity(-0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.EAST) {
-					this.getAttackTarget().addVelocity(0, 0.15, 0.25);
-				}
-				else if (facing == EnumFacing.WEST) {
-					this.getAttackTarget().addVelocity(0, 0.15, -0.25);
-				}
-				boolean b = this.getAttackTarget().attackEntityFrom(DamageSource.causeMobDamage(this), (float) iattributeinstance.getAttributeValue());
-				if (this.getOneHit()) {
-					this.setAttackTarget(null);
-					this.setRevengeTarget(null);
-					this.setWarnTarget(null);
-				}
-				this.setOneHit(false);
-			}
-		}
+		sweepStrike.update(this, DamageSource.causeMobDamage(this), 0.25D);
 	}
+
+	private final SweepStrike sweepStrike = new SweepStrike("Nigersaurus");
 
 	@Override
 	@SideOnly(Side.CLIENT)

@@ -105,6 +105,8 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelMalawisaurus() {
         this.textureWidth = 144;
         this.textureHeight = 144;
@@ -661,6 +663,8 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r57, 0.0F, 0.1745F, 0.0F);
         this.cube_r57.cubeList.add(new ModelBox(cube_r57, 62, 39, -2.5F, 0.0F, -1.5F, 5, 2, 2, -0.01F, true));
 
+        attackSweep = new SauropodNeckSweep(true, 34F, new float[]{45F, 23F, 15F, -2.25F, -19.5F, -31.75F, -12F},
+                neck1, neck2, neck3, neck4, neck5, neck6, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -668,7 +672,8 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraMalawisaurus mob = (EntityPrehistoricFloraMalawisaurus) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, head);
         this.Malawisaurus.render(f5);
     }
@@ -836,7 +841,7 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraMalawisaurus ee = (EntityPrehistoricFloraMalawisaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -858,7 +863,10 @@ public class ModelMalawisaurus extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            float crouch = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraMalawisaurus.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            SauropodNeckSweep.crouch(crouch, 5F, 5F, body, chest,
+                    leftArm1, leftArm2, leftHand, rightArm1, rightArm2, rightHand);
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

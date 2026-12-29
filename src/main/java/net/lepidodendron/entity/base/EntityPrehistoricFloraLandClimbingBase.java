@@ -33,6 +33,18 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import javax.annotation.Nullable;
 
 public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehistoricFloraLandBase {
+    @Override
+    public void onJarBroken() {
+        setIsClimbing(false);
+        setStartingToClimb(false);
+        setClimbFacing(EnumFacing.DOWN);
+        setHeadCollided(false);
+        setHeadBlockCooldown(0);
+        setClimbingCooldown(20);
+        getNavigator().clearPath();
+    }
+
+
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)
     public ChainBuffer chainBuffer;

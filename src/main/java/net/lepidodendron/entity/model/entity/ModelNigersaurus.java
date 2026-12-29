@@ -72,6 +72,8 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelNigersaurus() {
         this.textureWidth = 200;
         this.textureHeight = 200;
@@ -425,6 +427,8 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(lefthindfoot, -0.0637F, 0.0F, 0.0F);
         this.lefthindfoot.cubeList.add(new ModelBox(lefthindfoot, 159, 173, -3.5F, -1.0F, -6.0F, 7, 3, 10, 0.0F, false));
 
+        attackSweep = new SauropodNeckSweep(46F, new float[]{50.9F, 12.7F, -14.4F, -28.4F, -11.7F},
+                neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -432,7 +436,8 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraNigersaurus mob = (EntityPrehistoricFloraNigersaurus) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
         this.root.render(f5);
     }
@@ -628,14 +633,18 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraNigersaurus ee = (EntityPrehistoricFloraNigersaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
                     animWalking(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 }
             }
-        if (ee.getAnimation() == ee.EAT_ANIMATION) {
+        if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
+            attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraNigersaurus.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+        }
+        else if (ee.getAnimation() == ee.EAT_ANIMATION) {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {

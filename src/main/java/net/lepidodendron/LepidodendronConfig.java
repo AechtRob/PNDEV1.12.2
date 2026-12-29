@@ -67,6 +67,7 @@ public class LepidodendronConfig {
     public static int genPalaeontologist = 30;
     public static boolean renderCustomSkies = true;
     public static boolean renderBigMobsProperly = true;
+    public static int translucentMobRendering = 1;
     public static boolean blockSkeletonHorse = true;
     public static boolean blockMobs = true;
     public static boolean blockMobsFAExceptions = true;
@@ -886,6 +887,11 @@ public class LepidodendronConfig {
         prop = cfg.get("Rendering and Optimisation", "renderBigMobsProperly", renderBigMobsProperly);
         prop.setComment("Set to false to switch off extended rendering of mobs when their hitboxes are offscreen (useful for low performance graphics cards). [default: true]");
         renderBigMobsProperly = prop.getBoolean();
+        propOrder.add(prop.getName());
+
+        prop = cfg.get("Rendering and Optimisation", "translucentMobRendering", translucentMobRendering);
+        prop.setComment("Translucent animal rendering. 0 = original rendering, 1 = use Forge late pass unless OptiFine is present, 2 = also allow it with OptiFine. [default: 1]");
+        translucentMobRendering = prop.getInt();
         propOrder.add(prop.getName());
 
         //prop = cfg.get("Global World-Gen", "doShrinkBiomes", doShrinkBiomes);

@@ -59,6 +59,8 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
     private final AdvancedModelRenderer fingers3_r1;
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelVulcanodon() {
         this.textureWidth = 155;
         this.textureHeight = 155;
@@ -338,6 +340,8 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
         this.fingers3_r1.cubeList.add(new ModelBox(fingers3_r1, 0, 50, -0.9871F, 0.4674F, -2.253F, 2, 5, 5, -0.02F, false));
 
 
+        attackSweep = new SauropodNeckSweep(46F, new float[]{38F, 15F, 6F, -9F, -21F, -17F},
+                neck1, neck2, neck3, neck4, neck5, head1);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -346,7 +350,7 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, head1);
+        if (lead != 0F && ((EntityPrehistoricFloraVulcanodon) entity).getAnimation() != ((EntityPrehistoricFloraVulcanodon) entity).ATTACK_ANIMATION) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, head1);
         this.hips.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -403,6 +407,10 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraVulcanodon entityVulcanodon = (EntityPrehistoricFloraVulcanodon) e;
 
+        if (entityVulcanodon.getAnimation() == entityVulcanodon.ATTACK_ANIMATION) {
+            entityVulcanodon.tailBuffer.applyChainSwingBuffer(new AdvancedModelRenderer[]{tail1, tail2, tail3, tail4, tail5});
+            return;
+        }
         this.faceTarget(f3, f4, 12, neck1);
         this.faceTarget(f3, f4, 12, neck2);
         this.faceTarget(f3, f4, 12, neck3);
@@ -479,7 +487,11 @@ public class ModelVulcanodon extends ModelBasePalaeopedia {
                 //
             }
         }
-        if (ee.getAnimation() == ee.EAT_ANIMATION) {
+        if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
+            attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraVulcanodon.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+        }
+        else if (ee.getAnimation() == ee.EAT_ANIMATION) {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {

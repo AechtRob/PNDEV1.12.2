@@ -140,6 +140,8 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelPatagotitan() {
         this.textureWidth = 384;
         this.textureHeight = 384;
@@ -902,6 +904,8 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r86, 0.0F, 0.2618F, 0.0F);
         this.cube_r86.cubeList.add(new ModelBox(cube_r86, 232, 53, -5.0F, 0.0F, -3.0F, 10, 6, 5, -0.01F, true));
 
+        attackSweep = new SauropodNeckSweep(true, 32F, new float[]{38.5F, 20.5F, 13.5F, 6F, -6F, -4.5F, -15F, -21.5F, -25F},
+                neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -909,7 +913,8 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraPatagotitan mob = (EntityPrehistoricFloraPatagotitan) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.Patagotitan.render(f5);
     }
@@ -1057,7 +1062,7 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
         EntityPrehistoricFloraPatagotitan ee = (EntityPrehistoricFloraPatagotitan) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -1079,7 +1084,10 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            float crouch = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraPatagotitan.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            SauropodNeckSweep.crouch(crouch, 5F, 6F, body, chest,
+                    leftArm1, leftArm2, leftHand, rightArm1, rightArm2, rightHand);
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
@@ -4085,10 +4093,6 @@ public class ModelPatagotitan extends ModelBasePalaeopedia {
             zz = 0;
         }
         this.setRotateAngle(jaw, jaw.rotateAngleX + (float) Math.toRadians(xx), jaw.rotateAngleY + (float) Math.toRadians(yy), jaw.rotateAngleZ + (float) Math.toRadians(zz));
-
-    }
-    public void animAttack(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
-        EntityPrehistoricFloraPatagotitan entity = (EntityPrehistoricFloraPatagotitan) entitylivingbaseIn;
 
     }
     public void animWalking(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {

@@ -91,6 +91,8 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelBajadasaurus() {
         this.textureWidth = 160;
         this.textureHeight = 159;
@@ -564,6 +566,8 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r36, 0.2182F, 0.0F, 0.0F);
         this.cube_r36.cubeList.add(new ModelBox(cube_r36, 110, 136, -2.0F, 0.0F, -2.0F, 4, 2, 3, 0.0F, false));
 
+        attackSweep = new SauropodNeckSweep(46F, new float[]{50.5F, -4.5F, -31F, -33.5F, -1F},
+                neck1, neck2, neck3, neck4, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -571,7 +575,8 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraBajadasaurus mob = (EntityPrehistoricFloraBajadasaurus) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
         this.hips.render(f5);
     }
@@ -731,7 +736,7 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraBajadasaurus ee = (EntityPrehistoricFloraBajadasaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -742,7 +747,8 @@ public class ModelBajadasaurus extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraBajadasaurus.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

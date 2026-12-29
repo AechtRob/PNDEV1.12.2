@@ -202,8 +202,10 @@ public class EntityPrehistoricFloraLessemsaurus extends EntityPrehistoricFloraLa
 	}
 
 	public AxisAlignedBB getAttackBoundingBox() {
-		float size = this.getRenderSizeModifier() * 0.25F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		double scale = getAgeScale();
+		double yaw = Math.toRadians(renderYawOffset);
+		return getEntityBoundingBox().grow(0.25D * scale, 0.5D * scale, 0.25D * scale)
+				.expand(-Math.sin(yaw) * 2.55D * scale, 0, Math.cos(yaw) * 2.55D * scale);
 	}
 
 	@Override
@@ -298,7 +300,9 @@ public class EntityPrehistoricFloraLessemsaurus extends EntityPrehistoricFloraLa
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null
+				&& getAttackBoundingBox().intersects(getAttackTarget().getEntityBoundingBox()) && canEntityBeSeen(getAttackTarget())) {
+			SauropodSweep.pushForward(this, 0.2D, 0D);
 			launchAttack();
 		}
 

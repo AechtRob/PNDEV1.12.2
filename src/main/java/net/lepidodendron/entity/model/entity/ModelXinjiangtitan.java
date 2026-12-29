@@ -79,6 +79,8 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelXinjiangtitan() {
         this.textureWidth = 400;
         this.textureHeight = 400;
@@ -478,6 +480,8 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r30, 0.0F, 0.2182F, 0.0F);
         this.cube_r30.cubeList.add(new ModelBox(cube_r30, 89, 83, -4.5F, 0.0F, -3.0F, 9, 5, 4, -0.01F, true));
 
+        attackSweep = new SauropodNeckSweep(true, 32F, new float[]{45F, 20F, 6F, 3.5F, 3.5F, -7.5F, -20.5F, -30.5F, -27.5F},
+                neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -485,7 +489,8 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraXinjiangtitan mob = (EntityPrehistoricFloraXinjiangtitan) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.Xinjiangtitan.render(f5);
     }
@@ -709,7 +714,7 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
         EntityPrehistoricFloraXinjiangtitan ee = (EntityPrehistoricFloraXinjiangtitan) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -731,7 +736,10 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            float crouch = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraXinjiangtitan.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            SauropodNeckSweep.crouch(crouch, 5F, 5F, body, chest,
+                    leftArm1, leftArm2, leftHand, rightArm1, rightArm2, rightHand);
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

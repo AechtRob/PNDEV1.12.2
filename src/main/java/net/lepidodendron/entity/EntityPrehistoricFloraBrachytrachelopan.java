@@ -31,7 +31,6 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.DamageSource;
-import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
 import net.minecraft.util.math.AxisAlignedBB;
@@ -47,6 +46,8 @@ import org.apache.commons.lang3.ArrayUtils;
 import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
+	public static final int ATTACK_IMPACT_TICK = 16;
+
 
 	public BlockPos currentTarget;
 
@@ -81,6 +82,7 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 
 	@Override
 	public float getModelTurnRate() {
+		if (this.getAnimation() == ATTACK_ANIMATION) return SauropodSweep.TURN_RATE;
 		if ((!this.getIsFast()) && (!this.getLaying()) && (!this.isInLove())) {
 			return 8.0F + (12.0F - (12.0F * this.getAgeScale()));
 		}
@@ -214,7 +216,7 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 			return 0.0F; //Is laying eggs
 		}
 		if ((this.getAnimation() == DRINK_ANIMATION || this.getAnimation() == MAKE_NEST_ANIMATION
-			|| this.getAnimation() == ATTACK_ANIMATION || this.getAnimation() == EAT_ANIMATION
+			|| this.getAnimation() == EAT_ANIMATION
 			|| this.getAnimation() == GRAZE_ANIMATION || this.getAnimation() == TAIL_ANIMATION) && (this.willGrapple) && this.getGrappleTarget() != null) {
 			return 0.0F;
 		}
@@ -370,7 +372,10 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 		}
 
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() < ATTACK_IMPACT_TICK) {
+			SauropodSweep.aim(this);
+		}
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == ATTACK_IMPACT_TICK && this.getAttackTarget() != null) {
 			launchAttack();
 		}
 
@@ -382,19 +387,6 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 		if (this.getAttackTarget() != null) {
 			if (this.getAttackBoundingBoxForDamage().intersects(this.getAttackTarget().getEntityBoundingBox())) {
 				IAttributeInstance iattributeinstance = this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE);
-				EnumFacing facing = this.getAdjustedHorizontalFacing();
-				if (facing == EnumFacing.NORTH) {
-					this.getAttackTarget().addVelocity(0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.SOUTH) {
-					this.getAttackTarget().addVelocity(-0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.EAST) {
-					this.getAttackTarget().addVelocity(0, 0.15, 0.25);
-				}
-				else if (facing == EnumFacing.WEST) {
-					this.getAttackTarget().addVelocity(0, 0.15, -0.25);
-				}
 				boolean b = this.getAttackTarget().attackEntityFrom(DamageSource.causeMobDamage(this), (float) iattributeinstance.getAttributeValue());
 				if (this.getOneHit()) {
 					this.setAttackTarget(null);

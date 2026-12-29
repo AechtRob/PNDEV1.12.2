@@ -46,6 +46,18 @@ import java.util.List;
 import java.util.Random;
 
 public abstract class EntityPrehistoricFloraInsectFlyingBase extends EntityPrehistoricFloraTurningBase implements IPrehistoricDiet {
+    @Override
+    public void onJarBroken() {
+        setSitting(false);
+        sitTickCt = 0;
+        ticksSitted = 0;
+        sitCooldown = sitCooldownSetter();
+        dataManager.set(SIT_FACE, EnumFacing.DOWN);
+        setAttachmentPos(null);
+        startJarFlight();
+    }
+
+
 
     @Override
     public void addVelocity(double x, double y, double z) {

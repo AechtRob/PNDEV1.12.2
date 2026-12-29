@@ -86,6 +86,7 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+
     public ModelAragosaurus() {
         this.textureWidth = 298;
         this.textureHeight = 298;
@@ -546,7 +547,8 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraAragosaurus mob = (EntityPrehistoricFloraAragosaurus) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, neck4, neck5, neck6, head);
         this.main.render(f5);
     }
@@ -777,7 +779,7 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraAragosaurus ee = (EntityPrehistoricFloraAragosaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -799,7 +801,8 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            animateKick(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraAragosaurus.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
@@ -815,6 +818,22 @@ public class ModelAragosaurus extends ModelBasePalaeopedia {
         }
 
 
+    }
+
+    private void animateKick(float tick, int impact, int duration) {
+        float extend = kickProgress((tick - impact + 5F) / 5F);
+        float lift = kickProgress(tick / (impact - 5F)) * (1F - extend);
+        float strike = extend * (1F - kickProgress((tick - impact) / (duration - impact)));
+        // Fold the foreleg, then extend it forward and slightly towards the centre.
+        leftArm.rotateAngleX += (float) Math.toRadians(12F * lift - 49F * strike);
+        leftArm2.rotateAngleX += (float) Math.toRadians(-43F * lift + 13F * strike);
+        leftArm3.rotateAngleX += (float) Math.toRadians(15F * lift + 16F * strike);
+        leftArm.rotateAngleZ += (float) Math.toRadians(5F * lift + 14F * strike);
+    }
+
+    private static float kickProgress(float t) {
+        t = Math.max(0F, Math.min(1F, t));
+        return t * t * (3F - 2F * t);
     }
 
     public void animGraze(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {

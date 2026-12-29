@@ -746,7 +746,7 @@ public class ModelDicraeosaurus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraDicraeosaurus ee = (EntityPrehistoricFloraDicraeosaurus) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking

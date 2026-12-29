@@ -25,6 +25,7 @@ public class RenderLacewing extends RenderLivingBaseVariantModels<EntityPrehisto
 
     public RenderLacewing(RenderManager mgr) {
         super(mgr, new ModelLacewing(), new ModelBase[]{new ModelLacewing(), new ModelKrika(), new ModelNuddsia(), new ModelKarenina()},0.0f);
+        addLayer(new LayerLacewingWing(this));
     }
 
 

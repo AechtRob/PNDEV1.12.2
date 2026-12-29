@@ -40,6 +40,8 @@ import javax.annotation.Nullable;
 import java.util.Random;
 
 public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLandWadingBase implements IAdvancementGranter, ITrappableLand {
+	public static final int ATTACK_IMPACT_TICK = 11;
+
 
 	@Override
 	public float getSwimHeight() {
@@ -209,7 +211,7 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 
 	public AxisAlignedBB getAttackBoundingBox() {
 		float size = this.getRenderSizeModifier() * 0.25F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	@Override
@@ -321,8 +323,11 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 11 && this.getAttackTarget() != null) {
+		if (getAnimation() == ATTACK_ANIMATION && getAnimationTick() > 0) {
+			if (getAnimationTick() < ATTACK_IMPACT_TICK) SauropodSweep.aim(this);
 			launchAttack();
+		} else {
+			sweepStrike.reset();
 		}
 
 		if (this.standCooldown > 0) {
@@ -340,18 +345,10 @@ public class EntityPrehistoricFloraVulcanodon extends EntityPrehistoricFloraLand
 
 	@Override
 	public void launchAttack() {
-		if (this.getAttackTarget() != null) {
-			IAttributeInstance iattributeinstance = this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE);
-			this.getAttackTarget().addVelocity(0, 0.1, 0);
-			boolean b = this.getAttackTarget().attackEntityFrom(DamageSource.causeMobDamage(this), (float) iattributeinstance.getAttributeValue());
-			if (this.getOneHit()) {
-				this.setAttackTarget(null);
-				this.setRevengeTarget(null);
-				this.setWarnTarget(null);
-			}
-			this.setOneHit(false);
-		}
+		sweepStrike.update(this, DamageSource.causeMobDamage(this), 0.25D);
 	}
+
+	private final SweepStrike sweepStrike = new SweepStrike("Vulcanodon");
 	@Override
 	public void onEntityUpdate() {
 		super.onEntityUpdate();

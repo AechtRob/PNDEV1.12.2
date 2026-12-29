@@ -224,12 +224,12 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
         //super.doRender(entity, x, y, z, entityYaw, partialTicks);
         net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(new net.minecraftforge.client.event.RenderLivingEvent.Post<T>(entity, this, partialTicks, x, y, z));
 
-        if (!this.renderOutlines)
+        if (!this.renderOutlines && !MobRenderPass.current(entity).secondary())
         {
             this.renderLeash(entity, x, y, z, entityYaw, partialTicks);
         }
 
-        if (!this.renderOutlines) {
+        if (!this.renderOutlines && !MobRenderPass.current(entity).secondary()) {
             this.renderName(entity, x, y, z);
         }
     }
@@ -349,7 +349,19 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
         GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
     }
 
-    protected void renderModel(T entitylivingbaseIn, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch, float scaleFactor)
+    @Override
+    protected void renderModel(T mob, float swing, float amount, float age, float yaw, float pitch, float scale) {
+        MobRenderPass pass = renderOutlines ? MobRenderPass.NORMAL : MobRenderPass.current(mob);
+        if (pass == MobRenderPass.LAYERS_ONLY) return;
+        pass.beginModel();
+        try {
+            renderVariantModel(mob, swing, amount, age, yaw, pitch, scale);
+        } finally {
+            pass.endModel();
+        }
+    }
+
+    private void renderVariantModel(T entitylivingbaseIn, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch, float scaleFactor)
     {
         boolean flag = this.isVisible(entitylivingbaseIn);
         boolean flag1 = !flag && !entitylivingbaseIn.isInvisibleToPlayer(Minecraft.getMinecraft().player);
@@ -550,19 +562,24 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
         return (float)livingBase.ticksExisted + partialTicks;
     }
 
-    protected void renderLayers(T entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTicks, float ageInTicks, float netHeadYaw, float headPitch, float scaleIn)
-    {
-        for (LayerRenderer<T> layerrenderer : this.layerRenderers)
-        {
-            boolean flag = this.setBrightness(entitylivingbaseIn, partialTicks, layerrenderer.shouldCombineTextures());
-            layerrenderer.doRenderLayer(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTicks, ageInTicks, netHeadYaw, headPitch, scaleIn);
-
-            if (flag)
-            {
-                this.unsetBrightness();
+    protected void renderLayers(T mob, float swing, float amount, float partial, float age, float yaw, float pitch, float scale) {
+        MobRenderPass pass = renderOutlines ? MobRenderPass.NORMAL : MobRenderPass.current(mob);
+        for (LayerRenderer<T> layer : layerRenderers) {
+            if (!pass.drawsLayer(layer)) continue;
+            boolean bright = setBrightness(mob, partial, layer.shouldCombineTextures());
+            try {
+                pass.drawLayer(layer, mob, swing, amount, partial, age, yaw, pitch, scale);
+            } finally {
+                if (bright) unsetBrightness();
             }
         }
     }
+
+    @Override
+    public void doRenderShadowAndFire(Entity mob, double x, double y, double z, float yaw, float partial) {
+        if (!MobRenderPass.current(mob).secondary()) super.doRenderShadowAndFire(mob, x, y, z, yaw, partial);
+    }
+
 
     protected float getDeathMaxRotation(T entityLivingBaseIn)
     {

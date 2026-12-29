@@ -155,8 +155,8 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 	public void onEntityUpdate() {
 		super.onEntityUpdate();
 
-		//Managing the rotations, client-side only:
-		if (this.world.isRemote) {
+		// The server needs the same defensive rotation for tail contact.
+		{
 			if (this.getIsSneaking() && this.rotationAngle < 90) {
 				this.rotationAngle = this.rotationAngle + (90F / rotationTicks);
 			}
@@ -281,12 +281,12 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 
 	public AxisAlignedBB getAttackBoundingBox() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 1F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	public AxisAlignedBB getAttackBoundingBoxForDamage() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 2F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	@Override
@@ -429,8 +429,10 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 		super.onLivingUpdate();
 
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() > 0) {
 			launchAttack();
+		} else {
+			sweepStrike.reset();
 		}
 
 		if (this.standCooldown > 0) {
@@ -445,20 +447,10 @@ public class EntityPrehistoricFloraShunosaurus extends EntityPrehistoricFloraLan
 
 	@Override
 	public void launchAttack() {
-		if (this.getAttackTarget() != null) {
-			if (this.getAttackBoundingBoxForDamage().intersects(this.getAttackTarget().getEntityBoundingBox())) {
-				IAttributeInstance iattributeinstance = this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE);
-				this.getAttackTarget().addVelocity(0, 0.1, 0);
-				boolean b = this.getAttackTarget().attackEntityFrom(THAGOMIZED, (float) iattributeinstance.getAttributeValue());
-				if (this.getOneHit()) {
-					this.setAttackTarget(null);
-					this.setRevengeTarget(null);
-					this.setWarnTarget(null);
-				}
-				this.setOneHit(false);
-			}
-		}
+		sweepStrike.update(this, THAGOMIZED, 0.25D);
 	}
+
+	private final SweepStrike sweepStrike = new SweepStrike("Shunosaurus");
 
 
 	public static final PropertyDirection FACING = BlockDirectional.FACING;

@@ -4181,6 +4181,13 @@ public class ModelMamenchisaurus extends ModelBasePalaeopedia {
             zz = 0;
         }
         this.setRotateAngle(jaw, jaw.rotateAngleX + (float) Math.toRadians(xx), jaw.rotateAngleY + (float) Math.toRadians(yy), jaw.rotateAngleZ + (float) Math.toRadians(zz));
+        // Lift the left forefoot into the strike and ease it back onto the ground.
+        double extension = Math.max(0D, Math.min(1D, tickAnim <= 12D
+                ? (tickAnim - 5D) / 7D : (20D - tickAnim) / 8D));
+        float kick = (float)(extension * extension * (3D - 2D * extension));
+        leftArm.rotateAngleX -= 0.58F * kick;
+        leftArm2.rotateAngleX += 0.14F * kick;
+        leftHand.rotateAngleX += 0.20F * kick;
     }
 
     public void animLeafGrazeUpwards(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {

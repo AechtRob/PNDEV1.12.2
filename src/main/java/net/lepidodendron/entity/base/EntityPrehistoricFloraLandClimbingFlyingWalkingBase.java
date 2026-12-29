@@ -43,6 +43,14 @@ import javax.annotation.Nullable;
 import java.util.Random;
 
 public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extends EntityPrehistoricFloraLandBase {
+    @Override
+    public void onJarBroken() {
+        setFlyTarget(null);
+        setFlying();
+        startJarFlight();
+    }
+
+
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)
     public ChainBuffer chainBuffer;

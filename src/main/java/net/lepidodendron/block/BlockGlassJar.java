@@ -11,6 +11,7 @@ import net.minecraft.block.material.MapColor;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.BlockFaceShape;
 import net.minecraft.block.state.IBlockState;
+import net.lepidodendron.entity.base.EntityPrehistoricFloraTurningBase;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.MultiPartEntityPart;
@@ -69,6 +70,21 @@ public class BlockGlassJar extends ElementsLepidodendronMod.ModElement {
 			setLightLevel(0F);
 			setLightOpacity(0);
 			setCreativeTab(null);
+		}
+
+
+		@Override
+		public void breakBlock(World world, BlockPos pos, IBlockState state) {
+			if (!world.isRemote) {
+				for (EntityPrehistoricFloraTurningBase mob : world.getEntitiesWithinAABB(
+						EntityPrehistoricFloraTurningBase.class, new AxisAlignedBB(pos))) {
+					// Ignore neighbours whose hitboxes just overlap the jar, and captured mobs.
+					if (mob.isEntityAlive() && pos.equals(new BlockPos(mob.posX, mob.posY, mob.posZ))) {
+						mob.onJarBroken();
+					}
+				}
+			}
+			super.breakBlock(world, pos, state);
 		}
 
 		public static final DamageSource FREEZE = new DamageSource("freeze");

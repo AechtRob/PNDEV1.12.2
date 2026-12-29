@@ -84,6 +84,8 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelSauroposeidon() {
         this.textureWidth = 416;
         this.textureHeight = 416;
@@ -510,6 +512,8 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
         this.setRotateAngle(throat2, -0.3491F, 0.0F, 0.0F);
         this.throat2.cubeList.add(new ModelBox(throat2, 52, 369, -3.0F, -2.0F, -1.5F, 6, 6, 12, 0.0F, false));
 
+        attackSweep = new SauropodNeckSweep(true, 32F, new float[]{45F, 19F, 14.5F, 12F, 3.5F, -2.5F, -15.5F, -39F, -35F},
+                neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -517,7 +521,8 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraSauroposeidon mob = (EntityPrehistoricFloraSauroposeidon) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.hips.render(f5);
     }
@@ -669,7 +674,7 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
         EntityPrehistoricFloraSauroposeidon ee = (EntityPrehistoricFloraSauroposeidon) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -687,7 +692,13 @@ public class ModelSauroposeidon extends ModelBasePalaeopedia {
 //                //
 //            }
 //        }
-        if (ee.getAnimation() == ee.EAT_ANIMATION) {
+        if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
+            float crouch = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraSauroposeidon.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            SauropodNeckSweep.crouch(crouch, 7F, 6F, body, chest,
+                    leftArm1, leftArm2, leftHand, rightArm1, rightArm2, rightHand);
+        }
+        else if (ee.getAnimation() == ee.EAT_ANIMATION) {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {

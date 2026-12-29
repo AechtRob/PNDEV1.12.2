@@ -76,6 +76,7 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+
     public ModelBrachytrachelopan() {
         this.textureWidth = 180;
         this.textureHeight = 180;
@@ -459,7 +460,8 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraBrachytrachelopan mob = (EntityPrehistoricFloraBrachytrachelopan) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, Neck4, Neck3, Neck2, Neck1, Head);
         this.Brachytrachelopan.render(f5);
     }
@@ -590,7 +592,7 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
         EntityPrehistoricFloraBrachytrachelopan ee = (EntityPrehistoricFloraBrachytrachelopan) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -612,7 +614,8 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            animateBite(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraBrachytrachelopan.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
@@ -637,6 +640,27 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
     }
 
 
+
+    private void animateBite(float tick, int impact, int duration) {
+        // Open on approach and close on the exact tick the server deals damage.
+        float approach = biteProgress(tick / impact);
+        float recover = biteProgress((tick - impact) / (duration - impact));
+        float reach = approach - recover;
+        float open = biteProgress((tick - impact + 10F) / 7F)
+                - biteProgress((tick - impact + 3F) / 3F);
+        float dip = (float) Math.toRadians(reach);
+        Neck4.rotateAngleX += 13F * dip;
+        Neck3.rotateAngleX += 8F * dip;
+        Neck2.rotateAngleX -= 3F * dip;
+        Neck1.rotateAngleX -= 11F * dip;
+        Head.rotateAngleX -= 13F * dip + (float) Math.toRadians(5F * open);
+        Jaw.rotateAngleX += (float) Math.toRadians(33F * open);
+    }
+
+    private static float biteProgress(float t) {
+        t = Math.max(0F, Math.min(1F, t));
+        return t * t * (3F - 2F * t);
+    }
 
     public void animGraze(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
         EntityPrehistoricFloraBrachytrachelopan entity = (EntityPrehistoricFloraBrachytrachelopan) entitylivingbaseIn;
@@ -4717,10 +4741,6 @@ public class ModelBrachytrachelopan extends ModelBasePalaeopedia {
             zz = 1;
         }
         this.Eye.setScale((float)xx, (float)yy, (float)zz);
-
-    }
-    public void animAttack(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, double animTick) {
-        EntityPrehistoricFloraBrachytrachelopan entity = (EntityPrehistoricFloraBrachytrachelopan) entitylivingbaseIn;
 
     }
     public void animWalking(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {

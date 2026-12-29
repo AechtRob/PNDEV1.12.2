@@ -36,7 +36,7 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.io.BufferedReader;
-import java.io.FileNotFoundException;
+import java.io.File;
 import java.io.FileReader;
 import java.io.IOException;
 
@@ -754,35 +754,65 @@ public class LepidodendronFogSubscribers {
 		return 0F;
 	}
 
+	// Chunk builders also read this value. Only initialise once between refreshes.
+	private static volatile Boolean shadersEnabled;
+
 	public static boolean hasShaders() {
-		//Check if optifine is installed:
-		boolean isShaders = false;
-		if (FMLClientHandler.instance().hasOptifine()) {
-			//Read from the optionsshaders.txt file:
-			String strFile = null;
-			try {
-				strFile = Minecraft.getMinecraft().gameDir.getCanonicalPath() + "\\optionsshaders.txt";
-			} catch (IOException e) {
-			}
-			try {
-				BufferedReader reader = new BufferedReader(new FileReader(strFile));
-				String line;
-				while ((line = reader.readLine()) != null) {
-					if (line.startsWith("shaderPack=")) {
-						if (!(line.substring(11).equalsIgnoreCase("(internal)")
-								|| line.substring(11).equalsIgnoreCase("OFF"))) {
-							isShaders = true;
-						}
-					}
-				}
-				reader.close();
-				reader = null;
-				strFile = null;
-			} catch (FileNotFoundException e) {
-			} catch (IOException e) {
-			}
+		Boolean cached = shadersEnabled;
+		return cached != null ? cached : initialiseShaders();
+	}
+
+	private static synchronized boolean initialiseShaders() {
+		if (shadersEnabled == null) refreshShaders();
+		return shadersEnabled;
+	}
+
+	@SubscribeEvent
+	@SideOnly(Side.CLIENT)
+	public void onClientWorldLoad(net.minecraftforge.event.world.WorldEvent.Load event) {
+		if (event.getWorld().isRemote) refreshShaders();
+	}
+
+	@SubscribeEvent
+	@SideOnly(Side.CLIENT)
+	public void onScreenChange(net.minecraftforge.client.event.GuiOpenEvent event) {
+		// Recheck after leaving OptiFine settings, including a return to the video menu.
+		net.minecraft.client.gui.GuiScreen screen = Minecraft.getMinecraft().currentScreen;
+		if (screen != null && screen.getClass().getSimpleName().startsWith("GuiShaders")) {
+			// GuiOpenEvent fires before the old screen saves its settings.
+			refreshPending = true;
 		}
-		return isShaders;
+	}
+
+	private boolean refreshPending;
+
+	@SubscribeEvent
+	@SideOnly(Side.CLIENT)
+	public void onClientTick(net.minecraftforge.fml.common.gameevent.TickEvent.ClientTickEvent event) {
+		if (refreshPending && event.phase == net.minecraftforge.fml.common.gameevent.TickEvent.Phase.END) {
+			refreshPending = false;
+			refreshShaders();
+		}
+	}
+
+	private static synchronized void refreshShaders() {
+		shadersEnabled = FMLClientHandler.instance().hasOptifine()
+				&& readShaderPack(new File(Minecraft.getMinecraft().gameDir, "optionsshaders.txt"));
+	}
+
+	private static boolean readShaderPack(File file) {
+		try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
+			String line;
+			while ((line = reader.readLine()) != null) {
+				if (line.startsWith("shaderPack=")) {
+					String pack = line.substring("shaderPack=".length()).trim();
+					return !pack.isEmpty() && !pack.equalsIgnoreCase("(internal)") && !pack.equalsIgnoreCase("OFF");
+				}
+			}
+		} catch (IOException ignored) {
+			// No saved shader settings.
+		}
+		return false;
 	}
 
 	/*

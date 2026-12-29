@@ -767,6 +767,8 @@ public class ModelMuttaburrasaurus extends ModelBasePalaeopedia {
     public void setLivingAnimations(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         super.setLivingAnimations(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
         this.resetToDefaultPose();
+        this.nasalLeft.setScale(1F, 0F, 0F);
+        this.nasalRight.setScale(1F, 0F, 0F);
         this.eye.setScale(1,1,1);
         EntityPrehistoricFloraMuttaburrasaurus ee = (EntityPrehistoricFloraMuttaburrasaurus) entitylivingbaseIn;
 
@@ -4332,8 +4334,8 @@ public class ModelMuttaburrasaurus extends ModelBasePalaeopedia {
         }
         else {
             xx = 1;
-            yy = 1;
-            zz = 1;
+            yy = 0;
+            zz = 0;
         }
         this.nasalLeft.setScale((float)xx, (float)yy, (float)zz);
 
@@ -4362,8 +4364,8 @@ public class ModelMuttaburrasaurus extends ModelBasePalaeopedia {
         }
         else {
             xx = 1;
-            yy = 1;
-            zz = 1;
+            yy = 0;
+            zz = 0;
         }
         this.nasalRight.setScale((float)xx, (float)yy, (float)zz);
 

@@ -224,12 +224,12 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 
 	public AxisAlignedBB getAttackBoundingBox() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 1F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	public AxisAlignedBB getAttackBoundingBoxForDamage() {
 		float size = this.getRenderSizeModifier() * getAgeScale() * 2F;
-		return this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size);
+		return sweepStrike.reach(this, this.getEntityBoundingBox().grow(1.0F + size, 1.0F + size, 1.0F + size));
 	}
 
 	@Override
@@ -381,8 +381,10 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 		}
 
 
-		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 16 && this.getAttackTarget() != null) {
+		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() > 0) {
 			launchAttack();
+		} else {
+			sweepStrike.reset();
 		}
 
 		AnimationHandler.INSTANCE.updateAnimations(this);
@@ -390,32 +392,10 @@ public class EntityPrehistoricFloraLusotitan extends EntityPrehistoricFloraLandW
 
 	@Override
 	public void launchAttack() {
-		if (this.getAttackTarget() != null) {
-			if (this.getAttackBoundingBoxForDamage().intersects(this.getAttackTarget().getEntityBoundingBox())) {
-				IAttributeInstance iattributeinstance = this.getEntityAttribute(SharedMonsterAttributes.ATTACK_DAMAGE);
-				EnumFacing facing = this.getAdjustedHorizontalFacing();
-				if (facing == EnumFacing.NORTH) {
-					this.getAttackTarget().addVelocity(0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.SOUTH) {
-					this.getAttackTarget().addVelocity(-0.25, 0.15, 0);
-				}
-				else if (facing == EnumFacing.EAST) {
-					this.getAttackTarget().addVelocity(0, 0.15, 0.25);
-				}
-				else if (facing == EnumFacing.WEST) {
-					this.getAttackTarget().addVelocity(0, 0.15, -0.25);
-				}
-				boolean b = this.getAttackTarget().attackEntityFrom(DamageSource.causeMobDamage(this), (float) iattributeinstance.getAttributeValue());
-				if (this.getOneHit()) {
-					this.setAttackTarget(null);
-					this.setRevengeTarget(null);
-					this.setWarnTarget(null);
-				}
-				this.setOneHit(false);
-			}
-		}
+		sweepStrike.update(this, DamageSource.causeMobDamage(this), 0.25D);
 	}
+
+	private final SweepStrike sweepStrike = new SweepStrike("Lusotitan", true);
 
 	@Override
 	@SideOnly(Side.CLIENT)

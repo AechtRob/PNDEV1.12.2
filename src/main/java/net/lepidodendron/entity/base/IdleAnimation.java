@@ -4,6 +4,7 @@ import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
 import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
 import net.lepidodendron.LepidodendronMod;
+import net.lepidodendron.entity.EntityPrehistoricFloraBrachytrachelopan;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
@@ -194,6 +195,11 @@ public final class IdleAnimation<T extends EntityLiving & IAnimatedEntity> {
 
     @SubscribeEvent
     public static void knockedBack(LivingKnockBackEvent event) {
+        // The bite deals damage without the vanilla hit impulse.
+        if (event.getOriginalAttacker() instanceof EntityPrehistoricFloraBrachytrachelopan) {
+            event.setCanceled(true);
+            return;
+        }
         interrupt(event.getEntityLiving());
     }
 

@@ -46,6 +46,15 @@ import javax.annotation.Nullable;
 import java.util.Random;
 
 public abstract class EntityPrehistoricFloraCrawlingFlyingInsectBase extends EntityPrehistoricFloraTurningBase implements IPrehistoricDiet {
+    @Override
+    public void onJarBroken() {
+        setFlying(true);
+        setFlyCooldown(defaultFlyCooldown());
+        setWanderCooldown(Math.max(20, defaultWanderCooldown()));
+        startJarFlight();
+    }
+
+
     public BlockPos currentTarget;
     @SideOnly(Side.CLIENT)
     public ChainBuffer chainBuffer;

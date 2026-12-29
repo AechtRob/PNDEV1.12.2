@@ -8,6 +8,8 @@ import net.minecraft.client.renderer.OpenGlHelper;
 import net.minecraft.client.renderer.entity.RenderLiving;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.EntityLiving;
+import net.minecraft.entity.Entity;
+import net.minecraft.client.renderer.entity.layers.LayerRenderer;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
@@ -84,5 +86,49 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
             //Do nothing
         }
     }
-}
 
+    @Override
+    protected void renderModel(T mob, float swing, float amount, float age, float yaw, float pitch, float scale) {
+        MobRenderPass pass = renderOutlines ? MobRenderPass.NORMAL : MobRenderPass.current(mob);
+        if (pass == MobRenderPass.LAYERS_ONLY) return;
+        pass.beginModel();
+        try {
+            super.renderModel(mob, swing, amount, age, yaw, pitch, scale);
+        } finally {
+            pass.endModel();
+        }
+    }
+
+    @Override
+    protected void renderLayers(T mob, float swing, float amount, float partial, float age, float yaw, float pitch, float scale) {
+        MobRenderPass pass = renderOutlines ? MobRenderPass.NORMAL : MobRenderPass.current(mob);
+        if (pass == MobRenderPass.NORMAL) {
+            super.renderLayers(mob, swing, amount, partial, age, yaw, pitch, scale);
+            return;
+        }
+        for (LayerRenderer<T> layer : layerRenderers) {
+            if (!pass.drawsLayer(layer)) continue;
+            boolean bright = setBrightness(mob, partial, layer.shouldCombineTextures());
+            try {
+                pass.drawLayer(layer, mob, swing, amount, partial, age, yaw, pitch, scale);
+            } finally {
+                if (bright) unsetBrightness();
+            }
+        }
+    }
+
+    @Override
+    public void renderName(T mob, double x, double y, double z) {
+        if (!MobRenderPass.current(mob).secondary()) super.renderName(mob, x, y, z);
+    }
+
+    @Override
+    protected void renderLeash(T mob, double x, double y, double z, float yaw, float partial) {
+        if (!MobRenderPass.current(mob).secondary()) super.renderLeash(mob, x, y, z, yaw, partial);
+    }
+
+    @Override
+    public void doRenderShadowAndFire(Entity mob, double x, double y, double z, float yaw, float partial) {
+        if (!MobRenderPass.current(mob).secondary()) super.doRenderShadowAndFire(mob, x, y, z, yaw, partial);
+    }
+}

@@ -6,6 +6,20 @@ import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.World;
 
 public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable implements IAnimatedEntity {
+    public void onJarBroken() {
+        // Ground animals have no attachment to release.
+    }
+
+    protected void startJarFlight() {
+        getNavigator().clearPath();
+        onGround = false;
+        collidedHorizontally = false;
+        fallDistance = 0F;
+        motionY = Math.max(motionY, 0.12D);
+        velocityChanged = true;
+    }
+
+
     protected EntityPrehistoricFloraTurningBase(World world) {
         super(world);
     }
@@ -37,5 +51,11 @@ public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable i
                 ModelTurn.updateBody(this, previousBody, rate);
             }
         }
+    }
+
+    @Override
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public boolean shouldRenderInPass(int pass) {
+        return net.lepidodendron.entity.render.MobRenderPass.shouldRender(this, pass);
     }
 }

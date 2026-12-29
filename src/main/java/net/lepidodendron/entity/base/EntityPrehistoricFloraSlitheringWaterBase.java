@@ -788,4 +788,10 @@ public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTa
 			if (rate < 20.0F) ModelTurn.updateBody(this, previousBody, rate);
 		}
 	}
+
+    @Override
+    @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
+    public boolean shouldRenderInPass(int pass) {
+        return net.lepidodendron.entity.render.MobRenderPass.shouldRender(this, pass);
+    }
 }

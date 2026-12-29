@@ -34,7 +34,7 @@ public class LayerPricyclopygeEmissive implements LayerRenderer<EntityPrehistori
             }
             else
             {
-                GlStateManager.depthMask(true);
+                GlStateManager.depthMask(net.lepidodendron.entity.render.MobRenderPass.current(entitylivingbaseIn) == net.lepidodendron.entity.render.MobRenderPass.NORMAL);
             }
 
             int i = 61680;

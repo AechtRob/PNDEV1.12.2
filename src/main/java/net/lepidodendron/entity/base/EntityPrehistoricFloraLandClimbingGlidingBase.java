@@ -41,6 +41,15 @@ import javax.annotation.Nullable;
 import java.util.Random;
 
 public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends EntityPrehistoricFloraLandClimbingBase {
+    @Override
+    public void onJarBroken() {
+        super.onJarBroken();
+        setIsLaunching(false);
+        setIsFlying(canFly());
+        if (getIsFlying()) startJarFlight();
+    }
+
+
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)

@@ -71,6 +71,8 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
 
     private ModelAnimator animator;
 
+    private final SauropodNeckSweep attackSweep;
+
     public ModelLiaoningotitan() {
         this.textureWidth = 168;
         this.textureHeight = 162;
@@ -421,6 +423,8 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
         this.setRotateAngle(cube_r25, 0.7069F, 0.0F, 0.0F);
         this.cube_r25.cubeList.add(new ModelBox(cube_r25, 108, 151, -1.5F, 0.15F, -2.8F, 4, 1, 3, -0.02F, false));
 
+        attackSweep = new SauropodNeckSweep(true, 34F, new float[]{47F, 19.5F, 4F, 4.5F, -13.5F, -32.5F, -29F},
+                neck1, neck2, neck3, neck4, neck5, neck6, head);
         updateDefaultPose();
         animator = ModelAnimator.create();
     }
@@ -428,7 +432,8 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
+        EntityPrehistoricFloraLiaoningotitan mob = (EntityPrehistoricFloraLiaoningotitan) entity;
+        float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
         if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, head);
         this.hips.render(f5);
     }
@@ -648,7 +653,7 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
         EntityPrehistoricFloraLiaoningotitan ee = (EntityPrehistoricFloraLiaoningotitan) entitylivingbaseIn;
 
         //if (!ee.isInWater()) {
-            if (ee.getIsMoving() && ee.getAnimation() != ee.ATTACK_ANIMATION) {
+            if (ee.getIsMoving()) {
                 if (ee.getIsFast()) { //Running
                     animRunning(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime);
                 } else { //Walking
@@ -670,7 +675,10 @@ public class ModelLiaoningotitan extends ModelBasePalaeopedia {
             animEat(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
         else if (ee.getAnimation() == ee.ATTACK_ANIMATION) {
-            //animAttack(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
+            float crouch = attackSweep.apply(ee.getAnimationTick() + partialTickTime,
+                    EntityPrehistoricFloraLiaoningotitan.ATTACK_IMPACT_TICK, ee.ATTACK_ANIMATION.getDuration());
+            SauropodNeckSweep.crouch(crouch, 5F, 11F, body, chest,
+                    leftArm1, leftArm2, leftHand, rightArm1, rightArm2, rightHand);
         }
         else if (ee.getAnimation() == ee.MAKE_NEST_ANIMATION) {
             animNest(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());

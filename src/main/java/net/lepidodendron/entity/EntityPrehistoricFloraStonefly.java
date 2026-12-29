@@ -186,6 +186,10 @@ public class EntityPrehistoricFloraStonefly extends EntityPrehistoricFloraMegane
 		return 0.000338;
 	}
 	@SideOnly(Side.CLIENT)
+	public static ResourceLocation textureDisplayTransparent(@Nullable String variant) {
+		return net.lepidodendron.entity.render.entity.LayerStoneflyWing.TEXTURE;
+	}
+	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderStonefly.TEXTURE;}
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelStonefly;}
