@@ -27,13 +27,14 @@ public class RenderSericipterus extends RenderLivingBaseWithBook<EntityPrehistor
     @Override
     protected void applyRotations(EntityPrehistoricFloraSericipterus entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
+        float ageScale = entityLiving.getAgeScale();
         float getOffset = 0.0F;
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN: case UP:
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0, 0.05F, -getOffset);
+                GlStateManager.translate(0.0, 0.05F * ageScale, -getOffset);
                 GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
         }

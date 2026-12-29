@@ -13,7 +13,7 @@ import net.minecraft.util.ResourceLocation;
 
 public class RenderNautiloidShellHyphantoceras extends TileEntitySpecialRenderer<BlockNautiloidShellHyphantoceras.TileEntityCustom> {
 
-    private static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/Hyphantoceras_shell.png");
+    private static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/hyphantoceras_shell.png");
     private final ModelHyphantocerasShell modelNautiloidShell;
     public static final PropertyDirection FACING = BlockDirectional.FACING;
 
@@ -46,10 +46,13 @@ public class RenderNautiloidShellHyphantoceras extends TileEntitySpecialRenderer
         }
         else {
             //standing up
-            GlStateManager.translate(x + 0.5, y + 0.10, z + 0.5);
+            GlStateManager.translate(x + 0.5, y + 0.0012, z + 0.5);
             GlStateManager.scale(scale,scale,scale);
             GlStateManager.rotate(180, 0F, 0F, 1F);
             GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
+            // Undo the shell model's sideways pose and centre its base on the yaw axis.
+            GlStateManager.rotate(90F, 0F, 0F, 1F);
+            GlStateManager.translate(-1F, -(24F * 0.08F - 1F), 0F);
         }
         modelNautiloidShell.renderAll(Minecraft.getMinecraft().player.ticksExisted);
         //GlStateManager.disableAlpha();

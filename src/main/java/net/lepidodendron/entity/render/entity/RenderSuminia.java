@@ -27,6 +27,7 @@ public class RenderSuminia extends RenderLivingBaseWithBook<EntityPrehistoricFlo
     @Override
     protected void applyRotations(EntityPrehistoricFloraSuminia entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
+        float ageScale = entityLiving.getAgeScale();
 
         switch (entityLiving.getClimbFacing()) {
             case DOWN:
@@ -34,12 +35,12 @@ public class RenderSuminia extends RenderLivingBaseWithBook<EntityPrehistoricFlo
                 break;
 
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0F, 0.05F, -0.175F);
+                GlStateManager.translate(0.0F, 0.05F * ageScale, -0.175F * ageScale);
                 GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
 
             case UP:
-                GlStateManager.translate(0.0F, 0.5F, 0.0F);
+                GlStateManager.translate(0.0F, 0.5F * ageScale, 0.0F);
                 GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
         }
 

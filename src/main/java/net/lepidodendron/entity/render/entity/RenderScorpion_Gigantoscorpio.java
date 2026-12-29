@@ -35,17 +35,18 @@ public class RenderScorpion_Gigantoscorpio extends RenderLivingBaseWithBook<Enti
     @Override
     protected void applyRotations(EntityPrehistoricFloraScorpion_Gigantoscorpio entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
+        float ageScale = entityLiving.getIsBaby() ? 0.5F : 1.0F;
 
         switch (entityLiving.getClimbFacing()) {
             case DOWN:
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0F, 0.05F, -entityLiving.width * 0.5F);
+                GlStateManager.translate(0.0F, 0.05F * ageScale, -entityLiving.width * 0.5F);
                 GlStateManager.rotate(90.0F, 1.0F, 0.0F, 0.0F);
                 break;
             case UP:
-                GlStateManager.translate(0.0F, 0.5F, 0.0F);
+                GlStateManager.translate(0.0F, 0.5F * ageScale, 0.0F);
                 GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
         }
 

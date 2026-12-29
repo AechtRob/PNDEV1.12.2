@@ -103,12 +103,16 @@ public class LepidodendronFogSubscribers {
 
 			int divider = 0;
 			float fog = 0;
+			float partialTicks = (float) event.getRenderPartialTicks();
+			float baseDensity = getFogDensity(player, state, vec3d, 0F);
+			float rain = player.world.getRainStrength(partialTicks);
+			float density = rain > 0.2F ? getFogDensity(player, state, vec3d, rain) : baseDensity;
 			for (int x = -distance; x <= distance; ++x) {
 				for (int z = -distance; z <= distance; ++z) {
 					BlockPos pos = new BlockPos(vec3d).add(x, 0, z);
 					if (player.getEntityWorld().isBlockLoaded(pos, false)) {
 						Biome biome = player.world.getBiome(pos);
-						float density = this.getFogDensity(player, state, vec3d);
+
 						float biomeFog = getBiomeFactor(biome); //==0?
 						float foggy = biomeFog + (density * 5000F);
 						fog += 0.75f * f1 * (2.00f - Math.pow(foggy, 2) / 10000f);
@@ -117,13 +121,16 @@ public class LepidodendronFogSubscribers {
 				}
 			}
 
-			near = (fog / (float) divider);
+			if (divider == 0) return;
+			near = fog / divider;
 			far = f1;
 
-			float density = this.getFogDensity(player, state, vec3d);
+
 			GlStateManager.setFogDensity(density);
 			if (density != 0) {
-				GlStateManager.setFogStart(near * 0.05F);
+				// Fade in from normal visibility when rain is the only source of fog.
+				float blend = baseDensity > 0F ? 1F : Math.min(1F, density / RAIN_FOG);
+				GlStateManager.setFogStart((1F - blend) * 0.75F * far + blend * near * 0.05F);
 			}
 			//GlStateManager.setFogEnd(Math.max(far, 240) * 0.5F);
 			GlStateManager.setFogEnd(far);
@@ -147,8 +154,10 @@ public class LepidodendronFogSubscribers {
 			//	return;
 			//}
 
-			IBlockState state = ActiveRenderInfo.getBlockStateAtEntityViewpoint(player.world, player, 0);
-			Vec3d vec3d = ActiveRenderInfo.projectViewFromEntity(player, 0);
+			float partialTicks = (float) event.getRenderPartialTicks();
+			IBlockState state = ActiveRenderInfo.getBlockStateAtEntityViewpoint(player.world, player, partialTicks);
+			Vec3d vec3d = ActiveRenderInfo.projectViewFromEntity(player, partialTicks);
+
 			Block b = state.getBlock();
 
 			float red = 0;
@@ -177,7 +186,13 @@ public class LepidodendronFogSubscribers {
 					}
 
 					if (!(player instanceof EntityLivingBase && ((EntityLivingBase) player).isPotionActive(MobEffects.BLINDNESS))) {
-						if (!((b instanceof BlockLiquid) || (b instanceof BlockFluidBase) || state.getMaterial() == Material.WATER)) {
+						float light = weatherLight(world.getRainStrength(partialTicks), world.getThunderStrength(partialTicks));
+						if (state.getMaterial() == Material.WATER) {
+							// Preserve the existing water tint and underwater visibility distance.
+							event.setRed(event.getRed() * light);
+							event.setGreen(event.getGreen() * light);
+							event.setBlue(event.getBlue() * light);
+						} else if (!(b instanceof BlockLiquid) && !(b instanceof BlockFluidBase)) {
 
 							GameSettings settings = Minecraft.getMinecraft().gameSettings;
 							int[] ranges = ForgeModContainer.blendRanges;
@@ -204,15 +219,11 @@ public class LepidodendronFogSubscribers {
 								}
 							}
 
-							float rain = world.getRainStrength((float) event.getRenderPartialTicks());
-							float thunder = world.getThunderStrength((float) event.getRenderPartialTicks());
+							if (divider == 0) return;
+							event.setRed(red / divider * light);
+							event.setGreen(green / divider * light);
+							event.setBlue(blue / divider * light);
 
-							red *= (1.0F - rain * 0.5F)*(1.0F - thunder * 0.5F);
-							green *= (1.0F - rain * 0.5F)*(1.0F - thunder * 0.5F);
-							blue *= (1.0F - rain * 0.4F)*(1.0F - thunder * 0.5F);
-							event.setRed(red/divider);
-							event.setGreen(green/divider);
-							event.setBlue(blue/divider);
 						}
 					}
 				}
@@ -517,7 +528,22 @@ public class LepidodendronFogSubscribers {
 	}
 
 
+	private static final float RAIN_FOG = 0.020F;
+
+	private static float weatherLight(float rain, float thunder) {
+		return (1F - 0.20F * rain) * (1F - 0.25F * thunder);
+	}
+
+	private static float rainDensity(float rain) {
+		// 1.12.2 providers enable weather fog when World.isRaining() passes 0.2.
+		return RAIN_FOG * MathHelper.clamp((rain - 0.2F) / 0.8F, 0F, 1F);
+	}
+
 	public float getFogDensity(Entity player, IBlockState state, Vec3d vec3d) {
+		return getFogDensity(player, state, vec3d, player.world.getRainStrength(1F));
+	}
+
+	private float getFogDensity(Entity player, IBlockState state, Vec3d vec3d, float rain) {
 
 		if (LepidodendronConfig.renderFog) {
 			World world = player.getEntityWorld();
@@ -705,35 +731,18 @@ public class LepidodendronFogSubscribers {
 							}
 
 
-							if (player.world.provider.doesXZShowFog((int) player.posX, (int) player.posZ) && playerEyes >= (double) player.world.getSeaLevel()) {
-								fog1 = backgroundFog + fullFogAddition;
-								if (player.world.isRainingAt(new BlockPos(vec3d))) {
-									float d = player.world.rainingStrength;
-									fog1 = fog1 * d;
+							if (playerEyes >= world.getSeaLevel() && rain > 0.2F
+									&& world.provider.doesXZShowFog(MathHelper.floor(player.posX), MathHelper.floor(player.posZ))) {
+								fog1 = rainDensity(rain);
+							} else if (playerEyes < world.getSeaLevel() - 4) {
+								String name = biome.getRegistryName().toString();
+								if (!name.equals("lepidodendron:permian_stony_depression")
+										&& !name.equals("lepidodendron:permian_stony_depression_rim")
+										&& !name.equals("lepidodendron:cretaceous_early_australia_antarctica_crater")
+										&& !name.equals("lepidodendron:cretaceous_early_australia_antarctica_crater_rim")) {
+									fog = backgroundFog2 * 2F;
 								}
-							} else if (playerEyes < player.world.getSeaLevel() - 4
-								&& !(biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_stony_depression") || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_stony_depression_rim"))) {
-								fog1 = backgroundFog2 * 2F; //needs gradient with height
-								fog = backgroundFog2 * 2F; //needs gradient with height
-							} else {
-								fog1 = backgroundFog;
 							}
-
-							if (player.world.provider.doesXZShowFog((int) player.posX, (int) player.posZ) && playerEyes >= (double) player.world.getSeaLevel()) {
-								fog1 = backgroundFog + fullFogAddition;
-								if (player.world.isRainingAt(new BlockPos(vec3d))) {
-									float d = player.world.rainingStrength;
-									fog1 = fog1 * d;
-								}
-							} else if (playerEyes < player.world.getSeaLevel() - 4
-									&& !(biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_australia_antarctica_crater") || biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_australia_antarctica_crater_rim"))) {
-								fog1 = backgroundFog2 * 2F; //needs gradient with height
-								fog = backgroundFog2 * 2F; //needs gradient with height
-							} else {
-								fog1 = backgroundFog;
-							}
-
-							//System.err.println("fog " + fog + " fog1 " + fog1);
 
 							return (float) Math.max((double) fog, (double) fog1);
 

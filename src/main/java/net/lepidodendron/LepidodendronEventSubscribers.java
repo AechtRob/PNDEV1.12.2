@@ -337,6 +337,17 @@ public class LepidodendronEventSubscribers {
 		}
 	}
 
+	private static boolean hasPalaeopedia(EntityPlayer player) {
+		for (int slot = 0; slot < player.inventory.getSizeInventory(); slot++) {
+			ItemStack stack = player.inventory.getStackInSlot(slot);
+			if (stack.getItem() instanceof ItemModBook && stack.hasTagCompound()
+					&& "lepidodendron:paleopedia".equals(stack.getTagCompound().getString("patchouli:book"))) {
+				return true;
+			}
+		}
+		return false;
+	}
+
   	@SubscribeEvent //Give the Palaeopedia on first join and notify about flowerpots:
 	public void playerJoined(EntityJoinWorldEvent event) {
 
@@ -344,9 +355,10 @@ public class LepidodendronEventSubscribers {
 			LepidodendronBookSubscribers.updatePaleopediaStats((EntityPlayer)event.getEntity());
 		}
 
-		if (LepidodendronConfig.giveBook) {
-			if ((event.getEntity() instanceof EntityPlayerMP)) {
-				ModTriggers.PALAEOPEDIA_GIVEN.trigger((EntityPlayerMP) event.getEntity());
+		if (LepidodendronConfig.giveBook && event.getEntity() instanceof EntityPlayerMP) {
+			EntityPlayerMP player = (EntityPlayerMP) event.getEntity();
+			if (!hasPalaeopedia(player)) {
+				ModTriggers.PALAEOPEDIA_GIVEN.trigger(player);
 			}
 		}
 		if (LepidodendronConfig.modFlowerpot) {

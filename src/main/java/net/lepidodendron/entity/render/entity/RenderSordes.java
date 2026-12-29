@@ -27,13 +27,14 @@ public class RenderSordes extends RenderLivingBaseWithBook<EntityPrehistoricFlor
     @Override
     protected void applyRotations(EntityPrehistoricFloraSordes entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
+        float ageScale = entityLiving.getAgeScale();
         float getOffset = 0.175F;
         switch (entityLiving.getAttachmentFacing()) {
             case DOWN: case UP:
             default:
                 break;
             case EAST: case WEST: case NORTH: case SOUTH:
-                GlStateManager.translate(0.0, 0.05F, -getOffset);
+                GlStateManager.translate(0.0, 0.05F * ageScale, -getOffset);
                 GlStateManager.rotate(0, 1.0F, 0.0F, 0.0F);
                 break;
         }

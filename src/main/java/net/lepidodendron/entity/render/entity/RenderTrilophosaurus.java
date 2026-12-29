@@ -28,17 +28,18 @@ public class RenderTrilophosaurus extends RenderLivingBaseWithBook<EntityPrehist
     protected void applyRotations(EntityPrehistoricFloraTrilophosaurus entityLiving, float ageInTicks, float rotationYaw, float partialTicks) {
         super.applyRotations(entityLiving, ageInTicks, rotationYaw, partialTicks);
 
+        float ageScale = entityLiving.getAgeScale();
         switch (entityLiving.getClimbFacing()) {
             default:
                 break;
 
             case EAST: case WEST: case NORTH: case SOUTH: case DOWN:
-                GlStateManager.translate(0.0F, -0.6F, -0.06);
+                GlStateManager.translate(0.0F, -0.6F * ageScale, -0.06 * ageScale);
                 GlStateManager.rotate(0, 1.0F, 0.0F, 0.0F);
                 break;
 
             case UP:
-                GlStateManager.translate(0.0F, -20.5F, 0.0F);
+                GlStateManager.translate(0.0F, -20.5F * ageScale, 0.0F);
                 GlStateManager.rotate(0, 1.0F, 0.0F, 0.0F);
         }
 
