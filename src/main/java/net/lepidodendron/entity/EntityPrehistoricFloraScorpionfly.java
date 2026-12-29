@@ -437,6 +437,9 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) {
+		    return RenderScorpionfly.TEXTURE_F;
+		}
 		return RenderScorpionfly.TEXTURE;
 	}
 	@SideOnly(Side.CLIENT)

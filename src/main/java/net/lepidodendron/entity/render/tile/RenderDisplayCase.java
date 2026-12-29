@@ -169,12 +169,7 @@ public class RenderDisplayCase extends TileEntitySpecialRenderer<BlockDisplayCas
                                 ModelBase modelDisplay = null;
                                 float getScaler = 0;
 
-                                //Is there a variant included?
-                                if (itemstack.hasTagCompound()) {
-                                    if (itemstack.getTagCompound().hasKey("PNVariant")) {
-                                        PNVariant = itemstack.getTagCompound().getString("PNVariant");
-                                    }
-                                }
+                                PNVariant = RenderDisplayWallMount.getVariantFromNBT(itemstack);
 
                                 params[0] = String.class;
                                 Method method = Functions.testAndGetMethod(classEntity, "offsetCase", params);

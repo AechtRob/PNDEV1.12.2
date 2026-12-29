@@ -618,6 +618,9 @@ public class EntityPrehistoricFloraMicrovenator extends EntityPrehistoricFloraLa
     public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        if ("female".equalsIgnoreCase(variant)) {
+            return net.lepidodendron.entity.render.entity.RenderMicrovenator.TEXTURE_F;
+        }
         return net.lepidodendron.entity.render.entity.RenderMicrovenator.TEXTURE;
     }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)

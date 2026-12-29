@@ -10,7 +10,7 @@ import net.minecraft.util.ResourceLocation;
 
 public class RenderAeger extends RenderLivingBaseWithBook<EntityPrehistoricFloraAeger> {
     public static final ResourceLocation TEXTURE = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/aeger_red.png");
-    private static final ResourceLocation TEXTURE_B = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/aeger_brown.png");
+    public static final ResourceLocation TEXTURE_B = new ResourceLocation(LepidodendronMod.MODID + ":textures/entities/aeger_brown.png");
 
     public static float getScaler() {return 0.15F;}
 

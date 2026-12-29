@@ -157,15 +157,7 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
                                 float getScaler = 0.0F;
                                 float widthSupport = 0.0F;
 
-                                //Is there a variant included?
-                                if (itemstack.hasTagCompound()) {
-                                    if (itemstack.getTagCompound().hasKey("PNVariant")) {
-                                        PNVariant = itemstack.getTagCompound().getString("PNVariant");
-                                    }
-                                    if (getVariantFromNBT(itemstack) != null) {
-                                        PNVariant = getVariantFromNBT(itemstack);
-                                    }
-                                }
+                                PNVariant = getVariantFromNBT(itemstack);
 
                                 double vertical = 0;
                                 double horizontal = 0;
@@ -510,17 +502,15 @@ public class RenderDisplayWallMount extends TileEntitySpecialRenderer<BlockDispl
         if (!stack.hasTagCompound()) {
             return null;
         }
-        if (!stack.getTagCompound().hasKey("PFMob")) {
-            return null;
-        }
-        NBTTagCompound blockNBT = (NBTTagCompound) stack.getTagCompound().getTag("PFMob");
-        String stringDNA = (blockNBT.getString("id"));
-        if (stringDNA != null) {
-            if (stringDNA.indexOf("@") >= 1) {
-                return stringDNA.substring(stringDNA.indexOf("@")+1);
-            }
-        }
-        return null;
+        NBTTagCompound tag = stack.getTagCompound();
+        // The table resolves @gendered to a specific sex when crafting the display.
+        String variant = tag.getString("PNVariant");
+        if (!variant.isEmpty() && !"gendered".equalsIgnoreCase(variant)) return variant;
+        String id = tag.getCompoundTag("PFMob").getString("id");
+        int separator = id.indexOf('@');
+        if (separator < 1 || separator == id.length() - 1) return null;
+        String suffix = id.substring(separator + 1);
+        return "gendered".equalsIgnoreCase(suffix) ? null : suffix;
     }
 
     @Nullable

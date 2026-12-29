@@ -186,6 +186,9 @@ public class EntityPrehistoricFloraCidaroida extends EntityPrehistoricFloraSlith
     public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)
     public static net.minecraft.util.ResourceLocation textureDisplay(String variant) {
+        if ("1".equals(variant)) return net.lepidodendron.entity.render.entity.RenderCidaroida.TEXTURE2;
+        if ("2".equals(variant)) return net.lepidodendron.entity.render.entity.RenderCidaroida.TEXTURE3;
+        if ("3".equals(variant)) return net.lepidodendron.entity.render.entity.RenderCidaroida.TEXTURE4;
         return net.lepidodendron.entity.render.entity.RenderCidaroida.TEXTURE;
     }
     @net.minecraftforge.fml.relauncher.SideOnly(net.minecraftforge.fml.relauncher.Side.CLIENT)

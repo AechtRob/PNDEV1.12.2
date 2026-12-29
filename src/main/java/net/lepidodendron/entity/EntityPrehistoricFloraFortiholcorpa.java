@@ -431,7 +431,12 @@ public class EntityPrehistoricFloraFortiholcorpa extends EntityPrehistoricFloraI
 		return 0.000871;
 	}
 	@SideOnly(Side.CLIENT)
-	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderFortiholcorpa.TEXTURE;}
+	public static ResourceLocation textureDisplay(@Nullable String variant) {
+		if ("female".equalsIgnoreCase(variant)) {
+		    return RenderFortiholcorpa.TEXTURE_F;
+		}
+		return RenderFortiholcorpa.TEXTURE;
+	}
 	@SideOnly(Side.CLIENT)
 	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelFortiholcorpa;}
 	public static float getScaler(@Nullable String variant) {

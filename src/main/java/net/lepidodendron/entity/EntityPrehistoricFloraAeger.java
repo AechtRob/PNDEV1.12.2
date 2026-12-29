@@ -284,6 +284,9 @@ public class EntityPrehistoricFloraAeger extends EntityPrehistoricFloraEurypteri
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {
+		if (variant != null && variant.length() == 1 && variant.charAt(0) >= '4' && variant.charAt(0) <= '9') {
+		    return RenderAeger.TEXTURE_B;
+		}
 		return RenderAeger.TEXTURE;
 	}
 	@SideOnly(Side.CLIENT)
