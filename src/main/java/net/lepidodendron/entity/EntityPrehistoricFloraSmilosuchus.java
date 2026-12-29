@@ -286,18 +286,13 @@ public class EntityPrehistoricFloraSmilosuchus extends EntityPrehistoricFloraSwi
 
 	@Override
 	public void onLivingUpdate() {
+		float height = this.isInWater() ? this.maxHeight : this.maxHeightLand;
+		this.setSizer(this.width, this.getAgeScale() * height);
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 5 && this.getAttackTarget() != null) {
 			launchAttack();
-		}
-
-		if (this.isInWater()) {
-			this.setSizer(this.width, this.getAgeScale() * this.maxHeight);
-		}
-		else {
-			this.setSizer(this.width, this.getAgeScale() * this.maxHeightLand);
 		}
 
 		AnimationHandler.INSTANCE.updateAnimations(this);

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -161,7 +163,7 @@ public class EntityPrehistoricFloraWuttagoonaspis extends EntityPrehistoricFlora
 				this.setSize(0, 0.3F);
 			}
 			else {
-				this.setSize(0.47F, 0.3F);
+				if (!HitboxResize.resize(this, 0.47F, 0.3F)) return;
 			}
 			this.dataManager.set(BURIED, buried);
 		}

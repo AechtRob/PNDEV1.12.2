@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -139,7 +141,7 @@ public class EntityPrehistoricFloraOttoia extends EntityPrehistoricFloraTrilobit
 				this.setSize(0, 0.35F);
 			}
 			else {
-				this.setSize(0.6F, 0.35F);
+				if (!HitboxResize.resize(this, 0.6F, 0.35F)) return;
 			}
 			this.dataManager.set(BURIED, buried);
 		}

@@ -471,8 +471,10 @@ public class EntityPrehistoricFloraAnurognathid extends EntityPrehistoricFloraLa
 
 	@Override
 	public void onLivingUpdate() {
+		// Apply the variant hitbox before movement checks for collisions.
+		float[] hitBox = this.getHitBoxSize();
+		this.setSizer(hitBox[0], hitBox[1]);
 		super.onLivingUpdate();
-		this.setSizer(this.getHitBoxSize()[0], this.getHitBoxSize()[1]);
 
 		if (this.getAnimation() == ATTACK_ANIMATION && this.getAnimationTick() == 8 && this.getAttackTarget() != null) {
 			launchAttack();

@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -146,7 +148,7 @@ public class EntityPrehistoricFloraSelkirkia extends EntityPrehistoricFloraTrilo
 				this.setSize(0, 0.35F);
 			}
 			else {
-				this.setSize(0.6F, 0.35F);
+				if (!HitboxResize.resize(this, 0.6F, 0.35F)) return;
 			}
 			this.dataManager.set(BURIED, buried);
 		}

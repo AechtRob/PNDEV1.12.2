@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
@@ -133,7 +135,7 @@ public class EntityPrehistoricFloraPriapulites extends EntityPrehistoricFloraTri
 				this.setSize(0F, 0.525F);
 			}
 			else {
-				this.setSize(0.9F, 0.525F);
+				if (!HitboxResize.resize(this, 0.9F, 0.525F)) return;
 			}
 			this.dataManager.set(BURIED, buried);
 		}

@@ -1074,68 +1074,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
         return "undefined";
     }
 
-    private void resolveGrowthCollision() {
-        if (this.noClip) {
-            return;
-        }
-
-        AxisAlignedBB currentBox = this.getEntityBoundingBox();
-        List<AxisAlignedBB> collisions = this.world.getCollisionBoxes(this, currentBox);
-        if (collisions.isEmpty()) {
-            return;
-        }
-
-        EnumFacing[] directions = new EnumFacing[]{
-                EnumFacing.DOWN, EnumFacing.UP,
-                EnumFacing.NORTH, EnumFacing.SOUTH,
-                EnumFacing.WEST, EnumFacing.EAST
-        };
-        double bestDistance = Double.MAX_VALUE;
-        double bestX = 0.0D;
-        double bestY = 0.0D;
-        double bestZ = 0.0D;
-
-        for (EnumFacing direction : directions) {
-            double distance = 0.0D;
-            for (AxisAlignedBB collisionBox : collisions) {
-                double needed;
-                if (direction == EnumFacing.EAST) {
-                    needed = collisionBox.maxX - currentBox.minX;
-                } else if (direction == EnumFacing.WEST) {
-                    needed = currentBox.maxX - collisionBox.minX;
-                } else if (direction == EnumFacing.UP) {
-                    needed = collisionBox.maxY - currentBox.minY;
-                } else if (direction == EnumFacing.DOWN) {
-                    needed = currentBox.maxY - collisionBox.minY;
-                } else if (direction == EnumFacing.SOUTH) {
-                    needed = collisionBox.maxZ - currentBox.minZ;
-                } else {
-                    needed = currentBox.maxZ - collisionBox.minZ;
-                }
-                distance = Math.max(distance, needed);
-            }
-
-            distance += 0.001D;
-            double offsetX = direction.getXOffset() * distance;
-            double offsetY = direction.getYOffset() * distance;
-            double offsetZ = direction.getZOffset() * distance;
-            AxisAlignedBB targetBox = currentBox.offset(offsetX, offsetY, offsetZ);
-
-            if (distance < bestDistance
-                    && this.world.getCollisionBoxes(this, targetBox).isEmpty()) {
-                bestDistance = distance;
-                bestX = offsetX;
-                bestY = offsetY;
-                bestZ = offsetZ;
-            }
-        }
-
-        if (bestDistance < Double.MAX_VALUE) {
-            this.setLocationAndAngles(
-                    this.posX + bestX, this.posY + bestY, this.posZ + bestZ,
-                    this.rotationYaw, this.rotationPitch);
-        }
-    }
+    private boolean retryGrowth;
 
     @Override
     public void setScaleForAge(boolean child) {
@@ -1156,16 +1095,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
     //Taken from the Entity class, not the EntityAgeable class
     protected void setSizer(float width, float height)
     {
-        if (width != this.width || height != this.height)
-        {
-            float f = this.width;
-            this.width = width;
-            this.height = height;
-            if (this.width != f) {
-                double d0 = (double) width / 2.0D;
-                this.setEntityBoundingBox(new AxisAlignedBB(this.posX - d0, this.posY, this.posZ - d0, this.posX + d0, this.posY + (double) this.height, this.posZ + d0));
-            }
-        }
+        if (!HitboxResize.resize(this, width, height)) retryGrowth = true;
         this.stepHeight = 1F + ((this.extraStepHeight) * this.getAgeScale());
     }
 
@@ -1857,11 +1787,9 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityTameable i
             didAge = true;
         }
 
-        if (didAge && !wasAlreadyAdult) {
-            //Age the mob:
+        if ((didAge && !wasAlreadyAdult) || (retryGrowth && this.ticksExisted % 10 == 0)) {
+            retryGrowth = false;
             this.setScaleForAge(false);
-            // Resolve any block-shape overlap caused by the larger growth hitbox.
-            this.resolveGrowthCollision();
         }
 
         double oldHealthMax = this.getEntityAttribute(SharedMonsterAttributes.MAX_HEALTH).getBaseValue();

@@ -306,6 +306,8 @@ public class EntityPrehistoricFloraColossosuchus extends EntityPrehistoricFloraS
 
 	@Override
 	public void onLivingUpdate() {
+		float height = this.isInWater() ? this.maxHeight : this.maxHeightLand;
+		this.setSizer(this.width, this.getAgeScale() * height);
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
@@ -318,13 +320,6 @@ public class EntityPrehistoricFloraColossosuchus extends EntityPrehistoricFloraS
 		}
 		if (this.standCooldown < 0) {
 			this.standCooldown = 0;
-		}
-
-		if (this.isInWater()) {
-			this.setSizer(this.width, this.getAgeScale() * this.maxHeight);
-		}
-		else {
-			this.setSizer(this.width, this.getAgeScale() * this.maxHeightLand);
 		}
 
 		AnimationHandler.INSTANCE.updateAnimations(this);

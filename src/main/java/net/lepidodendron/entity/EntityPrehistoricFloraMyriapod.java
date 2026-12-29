@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.ilexiconn.llibrary.server.animation.AnimationHandler;
@@ -258,6 +260,8 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 
 	@Override
 	public void onLivingUpdate() {
+		float[] hitBox = this.getHitBoxSize();
+		this.setSizer(hitBox[0], hitBox[1]);
 		super.onLivingUpdate();
 		//this.renderYawOffset = this.rotationYaw;
 
@@ -265,7 +269,6 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 			this.setAnimation(NO_ANIMATION);
 		}
 
-		this.setSizer(this.getHitBoxSize()[0], this.getHitBoxSize()[1]);
 		
 		//Eat moss!
 
@@ -553,16 +556,7 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 
 	protected void setSizer(float width, float height)
 	{
-		if (width != this.width || height != this.height)
-		{
-			float f = this.width;
-			this.width = width;
-			this.height = height;
-			if (this.width != f) {
-				double d0 = (double) width / 2.0D;
-				this.setEntityBoundingBox(new AxisAlignedBB(this.posX - d0, this.posY, this.posZ - d0, this.posX + d0, this.posY + (double) this.height, this.posZ + d0));
-			}
-		}
+		HitboxResize.resize(this, width, height);
 	}
 
 	@Override

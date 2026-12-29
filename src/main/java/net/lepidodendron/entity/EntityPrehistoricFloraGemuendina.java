@@ -1,6 +1,8 @@
 
 package net.lepidodendron.entity;
 
+import net.lepidodendron.entity.base.HitboxResize;
+
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
@@ -160,7 +162,7 @@ public class EntityPrehistoricFloraGemuendina extends EntityPrehistoricFloraAgea
 				this.setSize(0, 0.3F);
 			}
 			else {
-				this.setSize(0.47F, 0.3F);
+				if (!HitboxResize.resize(this, 0.47F, 0.3F)) return;
 			}
 			this.dataManager.set(BURIED, buried);
 		}

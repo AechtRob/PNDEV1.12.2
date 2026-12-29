@@ -488,17 +488,10 @@ public abstract class EntityPrehistoricFloraCrawlingFlyingInsectBase extends Ent
 
     protected void setSizer(float width, float height)
     {
-        if (width != this.width || height != this.height)
-        {
-            float f = this.width;
-            this.width = width;
-            this.height = height;
-            if (this.width != f) {
-                double d0 = (double) width / 2.0D;
-                this.setEntityBoundingBox(new AxisAlignedBB(this.posX - d0, this.posY, this.posZ - d0, this.posX + d0, this.posY + (double) this.height, this.posZ + d0));
-            }
-        }
+        HitboxResize.resize(this, width, height);
     }
+
+    private boolean jarHitboxApplied;
 
     public void onEntityUpdate()
     {
@@ -524,9 +517,9 @@ public abstract class EntityPrehistoricFloraCrawlingFlyingInsectBase extends Ent
         if (this.world.getBlockState(this.getPosition()).getBlock() == BlockGlassJar.block
                 && this.canJar()) {
             this.setEntityBoundingBox(new AxisAlignedBB(this.posX - 0.05, this.posY, this.posZ - 0.05, this.posX + 0.05, this.posY + 0.1, this.posZ + 0.05));
-        }
-        else {
-            this.setSizer(this.width, this.height);
+            this.jarHitboxApplied = true;
+        } else if (this.jarHitboxApplied) {
+            this.jarHitboxApplied = !HitboxResize.fit(this, this.width, this.height);
         }
 
         //General ticker (for babies etc.)
