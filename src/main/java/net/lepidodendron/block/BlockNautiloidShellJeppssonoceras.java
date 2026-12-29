@@ -76,22 +76,23 @@ public class BlockNautiloidShellJeppssonoceras extends ElementsLepidodendronMod.
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
 
 		if (random.nextInt(36) != 0) {
-			return; //shells
+			return;
 		}
 
 		for (int i = 0; i < 10; i++) {
 			int l6 = chunkX + random.nextInt(16) + 8;
 			int l14 = chunkZ + random.nextInt(16) + 8;
 			Biome biome = world.getBiome(new BlockPos(l6, 0, l14));
-			if (!(biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:silurian_beach")
-					|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:silurian_beach_sand")
+			if (!(
+					biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:silurian_beach")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:silurian_beach_sand")
 			)
 			) {
 				break;
 			}
 			BlockPos pos = ChunkGenSpawner.getTopSolidBlock(new BlockPos(l6, 0, l14), world).up();
 			if (world.isAirBlock(pos) && pos.getY() < Functions.getAdjustedSeaLevel(world, pos) + 3
-					&& world.isSideSolid(pos.down(), EnumFacing.UP) 
+					&& world.isSideSolid(pos.down(), EnumFacing.UP)
 					&& world.getBlockState(pos.down()).getMaterial() != Material.ICE
 					&& world.getBlockState(pos.down()).getMaterial() != Material.PACKED_ICE) {
 				world.setBlockState(pos, block.getDefaultState());

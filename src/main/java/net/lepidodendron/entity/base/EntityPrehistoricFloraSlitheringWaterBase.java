@@ -9,6 +9,7 @@ import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.IPrehistoricDiet;
 import net.lepidodendron.entity.util.PathNavigateWaterBottomNoJump;
 import net.lepidodendron.item.entities.ItemUnknownEgg;
+import net.lepidodendron.util.Functions;
 import net.minecraft.block.material.Material;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.*;
@@ -43,6 +44,11 @@ import net.minecraftforge.oredict.OreDictionary;
 import javax.annotation.Nullable;
 
 public abstract class EntityPrehistoricFloraSlitheringWaterBase extends EntityTameable implements IAnimatedEntity, IPrehistoricDiet {
+    @Override
+    public boolean canEntityBeSeen(Entity target) {
+        return Functions.canSeeTarget(this, target);
+    }
+
 
     @Override
     public void addVelocity(double x, double y, double z) {

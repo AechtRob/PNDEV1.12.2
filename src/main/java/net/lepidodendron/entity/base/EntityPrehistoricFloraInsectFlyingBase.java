@@ -15,6 +15,7 @@ import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.IPrehistoricDiet;
 import net.lepidodendron.entity.util.PathNavigateFlyingNoWater;
 import net.lepidodendron.item.entities.ItemUnknownEggLand;
+import net.lepidodendron.util.GenderedEggs;
 import net.minecraft.block.material.Material;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.*;
@@ -530,7 +531,7 @@ public abstract class EntityPrehistoricFloraInsectFlyingBase extends EntityPrehi
             if (!itemstack.hasTagCompound()) {
                 itemstack.setTagCompound(new NBTTagCompound());
             }
-            itemstack.getTagCompound().setString("creature", getEntityId(this));
+            GenderedEggs.writeEgg(itemstack.getTagCompound(), getClass(), getEntityId(this), null);
             EntityItem entityToSpawn = new EntityItem(world, this.getPosition().getX(), this.getPosition().getY(), this.getPosition().getZ(), itemstack);
             entityToSpawn.setPickupDelay(10);
             if (world.spawnEntity(entityToSpawn)) {

@@ -76,7 +76,7 @@ public class BlockNautiloidShellHypophylloceras extends ElementsLepidodendronMod
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
 
 		if (random.nextInt(36) != 0) {
-			return; //shells
+			return;
 		}
 
 		for (int i = 0; i < 10; i++) {
@@ -84,10 +84,26 @@ public class BlockNautiloidShellHypophylloceras extends ElementsLepidodendronMod
 			int l14 = chunkZ + random.nextInt(16) + 8;
 			Biome biome = world.getBiome(new BlockPos(l6, 0, l14));
 			if (!(
-					biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_asia")
+					biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_africa")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_afroamerica_red")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_afroamerica_rocky")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_asia")
 							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_asia_craggy")
 							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_asia_marsh")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_australia_antarctica")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_australia_antarctica_inland_sea")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_australia_antarctica_muddy")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_europe_dry")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_europe_ferny")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_europe_swamp")
 							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_beach_namerica_cove")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_africa_barrier_island")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_appalachia_atlantic")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_appalachia_wis")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_asia_central_asia")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_laramidia_pacific")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_laramidia_wis")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_rocks")
 			)
 			) {
 				break;
@@ -100,7 +116,7 @@ public class BlockNautiloidShellHypophylloceras extends ElementsLepidodendronMod
 				world.setBlockState(pos, block.getDefaultState());
 				TileEntity tileEntity = world.getTileEntity(pos);
 				if (tileEntity != null) {
-					BlockNautiloidShellHypophylloceras.TileEntityCustom te = (BlockNautiloidShellHypophylloceras.TileEntityCustom) tileEntity;
+					TileEntityCustom te = (TileEntityCustom) tileEntity;
 					//get a random rotation in increments of 15 degrees:
 					int rotation = random.nextInt(24) * 15;
 					te.getTileData().setInteger("rotation", rotation);

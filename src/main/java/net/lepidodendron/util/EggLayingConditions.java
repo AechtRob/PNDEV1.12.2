@@ -42,10 +42,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition(), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition(), new BlockEggsWater.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition());
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     entityIn.setLaying(false);
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
@@ -55,10 +53,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition().down(), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition().down(), new BlockEggsWater.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down());
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     entityIn.setLaying(false);
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
@@ -79,10 +75,8 @@ public class EggLayingConditions {
                 entityIn.world.setBlockState(entityIn.getPosition(), eggs);
                 entityIn.world.setTileEntity(entityIn.getPosition(), new BlockEggsWater.TileEntityCustom());
                 TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition());
-                te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                    te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                }
+                GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                        entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                 entityIn.setLaying(false);
                 entityIn.setTicks(0);
             } else {
@@ -93,10 +87,8 @@ public class EggLayingConditions {
                     entityIn.world.setBlockState(entityIn.getPosition().down(), eggs);
                     entityIn.world.setTileEntity(entityIn.getPosition().down(), new BlockEggsWater.TileEntityCustom());
                     TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down());
-                    te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                    if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                        te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                    }
+                    GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                            entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     entityIn.setLaying(false);
                     entityIn.setTicks(0);
                 } else {
@@ -105,10 +97,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition().down(2), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition().down(2), new BlockEggsWater.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down(2));
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                         entityIn.setLaying(false);
                         entityIn.setTicks(0);
                     }
@@ -139,10 +129,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition(), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition(), new BlockEggsWaterSurface.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition());
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     entityIn.setLaying(false);
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
@@ -152,10 +140,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition().up(), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition().up(), new BlockEggsWaterSurface.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().up());
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     entityIn.setLaying(false);
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
@@ -166,10 +152,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition().down(), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition().down(), new BlockEggsWaterSurface.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down());
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     entityIn.setLaying(false);
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
@@ -188,10 +172,8 @@ public class EggLayingConditions {
                 entityIn.world.setBlockState(entityIn.getPosition(), eggs);
                 entityIn.world.setTileEntity(entityIn.getPosition(), new BlockEggsWaterSurface.TileEntityCustom());
                 TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition());
-                te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                    te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                }
+                GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                        entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                 entityIn.setLaying(false);
                 entityIn.setTicks(0);
             } else {
@@ -200,10 +182,8 @@ public class EggLayingConditions {
                     entityIn.world.setBlockState(entityIn.getPosition().down(), eggs);
                     entityIn.world.setTileEntity(entityIn.getPosition().down(), new BlockEggsWaterSurface.TileEntityCustom());
                     TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down());
-                    te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                    if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                        te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                    }
+                    GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                            entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     entityIn.setLaying(false);
                     entityIn.setTicks(0);
                 } else {
@@ -212,10 +192,8 @@ public class EggLayingConditions {
                         entityIn.world.setBlockState(entityIn.getPosition().down(2), eggs);
                         entityIn.world.setTileEntity(entityIn.getPosition().down(2), new BlockEggsWaterSurface.TileEntityCustom());
                         TileEntity te = entityIn.world.getTileEntity(entityIn.getPosition().down(2));
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                         entityIn.setLaying(false);
                         entityIn.setTicks(0);
                     }
@@ -245,10 +223,8 @@ public class EggLayingConditions {
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
                     TileEntity te = entityIn.world.getTileEntity(nestPos);
                     if (te != null) {
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     IBlockState state = entityIn.world.getBlockState(nestPos);
                     entityIn.world.notifyBlockUpdate(nestPos, state, state, 3);
@@ -273,10 +249,8 @@ public class EggLayingConditions {
                     entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
                     TileEntity te = entityIn.world.getTileEntity(nestPos);
                     if (te != null) {
-                        te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                        if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                            te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                        }
+                        GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                                entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                     }
                     IBlockState state = entityIn.world.getBlockState(nestPos);
                     entityIn.world.notifyBlockUpdate(nestPos, state, state, 3);
@@ -296,10 +270,8 @@ public class EggLayingConditions {
                 entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
                 TileEntity te = entityIn.world.getTileEntity(nestPos);
                 if (te != null) {
-                    te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                    if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                        te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                    }
+                    GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                            entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                 }
                 IBlockState state = entityIn.world.getBlockState(nestPos);
                 entityIn.world.notifyBlockUpdate(nestPos, state, state, 3);
@@ -312,10 +284,8 @@ public class EggLayingConditions {
                 entityIn.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (entityIn.world.rand.nextFloat() - entityIn.world.rand.nextFloat()) * 0.2F + 1.0F);
                 TileEntity te = entityIn.world.getTileEntity(nestPos);
                 if (te != null) {
-                    te.getTileData().setString("creature", entityIn.getEntityId(entityIn));
-                    if (entityIn.hasPNVariants() && entityIn.getPNTypeName() != null) {
-                        te.getTileData().setString("PNType", entityIn.getPNTypeName());
-                    }
+                    GenderedEggs.writeEgg(te.getTileData(), entityIn.getClass(), entityIn.getEntityId(entityIn),
+                            entityIn.hasPNVariants() ? entityIn.getPNTypeName() : null);
                 }
                 IBlockState state = entityIn.world.getBlockState(nestPos);
                 entityIn.world.notifyBlockUpdate(nestPos, state, state, 3);

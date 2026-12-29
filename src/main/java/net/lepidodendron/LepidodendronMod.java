@@ -1787,7 +1787,7 @@ public class LepidodendronMod {
 	public static final ResourceLocation LACEWING_GRAMMOLINGIA_LOOT_JAR = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/lacewing_grammolingia_jar"));
 	//public static final int ENTITY_SCORPIONFLY= 705;
 	//public static final ResourceLocation SCORPIONFLY_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/scorpionfly"));
-	//public static final ResourceLocation SCORPIONFLY_LOOT_JAR = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/scorpionfly_jar"));
+	public static final ResourceLocation SCORPIONFLY_LOOT_JAR = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/scorpionfly_jar"));
 	public static final int ENTITY_KAYKAY = 706;
 	public static final ResourceLocation KAYKAY_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/kaykay"));
 	public static final int ENTITY_CLARKEITEUTHIS = 707;
@@ -3586,8 +3586,8 @@ public class LepidodendronMod {
 	public static final ResourceLocation CAMPYLOCEPHALUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/campylocephalus"));
 	public static final ResourceLocation CAMPYLOCEPHALUS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/campylocephalus_young"));
 	static final int ENTITY_WAERINGOSCORPIO = 1465;
-	public static final ResourceLocation WAERINGOSCORPIO_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/waeringoscorpio"));
-	public static final ResourceLocation WAERINGOSCORPIO_LOOT_JAR = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/waeringoscorpio_jar"));
+	public static final ResourceLocation WAERINGOSCORPIO_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/scorpion_waeringoscorpio"));
+	public static final ResourceLocation WAERINGOSCORPIO_LOOT_JAR = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/scorpion_waeringoscorpio_jar"));
 	static final int ENTITY_PAPILIOMARIS = 1466;
 	public static final ResourceLocation PAPILIOMARIS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/papiliomaris"));
 	static final int ENTITY_BUMASTUS = 1467;

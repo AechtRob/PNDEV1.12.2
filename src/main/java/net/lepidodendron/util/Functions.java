@@ -653,25 +653,33 @@ public class Functions {
         return false;
     }
 
-    // Only the dropped item's own surface may obscure its centre. Keep intervening blocks solid.
     public static boolean isDroppedFoodObstructed(Entity eater, Entity item) {
-        World world = eater.world;
         Vec3d from = eater.getPositionVector().add(0, eater.height * 0.5D, 0);
         Vec3d centre = item.getPositionVector().add(0, item.height * 0.5D, 0);
-        RayTraceResult hit = world.rayTraceBlocks(from, centre, false);
-        if (hit == null || hit.typeOfHit == RayTraceResult.Type.MISS) return false;
+        return !hasClearSight(eater.world, from, centre, item, false);
+    }
+
+    public static boolean canSeeTarget(Entity observer, Entity target) {
+        // Keep vanilla eye heights and the vanilla ray's ignoreBlockWithoutBoundingBox flag.
+        Vec3d from = new Vec3d(observer.posX, observer.posY + observer.getEyeHeight(), observer.posZ);
+        Vec3d to = new Vec3d(target.posX, target.posY + target.getEyeHeight(), target.posZ);
+        return hasClearSight(observer.world, from, to, target, true);
+    }
+
+    private static boolean hasClearSight(World world, Vec3d from, Vec3d to, Entity target, boolean ignoreNonColliding) {
+        RayTraceResult hit = world.rayTraceBlocks(from, to, false, ignoreNonColliding, false);
+        if (hit == null || hit.typeOfHit == RayTraceResult.Type.MISS) return true;
+        if (hit.typeOfHit != RayTraceResult.Type.BLOCK) return false;
 
         BlockPos pos = hit.getBlockPos();
-        if (!new BlockPos(item.posX, item.posY, item.posZ).equals(pos)) return true;
+        AxisAlignedBB box = target.getEntityBoundingBox();
+        if (!pos.equals(new BlockPos(target.posX, box.minY, target.posZ))) return false;
 
-        // Moss can have a full selection box when attached on multiple faces, but no collision.
+        // Snow and guano select 1/8 block above their collision surface. Even the top
+        // of a tiny animal can be inside that overhang. Moss may have no collision.
         AxisAlignedBB support = world.getBlockState(pos).getCollisionBoundingBox(world, pos);
-        if (support == null) return false;
-        if (pos.getY() + support.maxY > item.getEntityBoundingBox().minY + 1.0E-6D) return true;
-
-        // Snow's selection surface is 1/8 block above its collision surface.
-        Vec3d top = item.getPositionVector().add(0, item.height * 0.95D, 0);
-        RayTraceResult upperHit = world.rayTraceBlocks(from, top, false);
-        return upperHit != null && upperHit.typeOfHit != RayTraceResult.Type.MISS;
+        if (support == null) return true;
+        double surface = pos.getY() + support.maxY;
+        return surface <= box.minY + 1.0E-6D && hit.hitVec.y >= surface - 1.0E-6D && to.y >= surface - 1.0E-6D;
     }
 }

@@ -56,7 +56,7 @@ public class ItemEggsGermanodactylus extends ElementsLepidodendronMod.ModElement
 
 		@Override
 		public String getMobString() {
-			return LepidodendronMod.MODID + ":prehistoric_flora_germanodactylus";
+			return LepidodendronMod.MODID + ":prehistoric_flora_germanodactylus@gendered";
 		}
 	}
 

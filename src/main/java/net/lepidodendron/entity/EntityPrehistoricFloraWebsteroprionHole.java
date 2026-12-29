@@ -14,6 +14,7 @@ import net.lepidodendron.entity.ai.DietString;
 import net.lepidodendron.entity.ai.EatItemsEntityPrehistoricFloraWebsteroprionHoleAI;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.IPrehistoricDiet;
+import net.lepidodendron.util.Functions;
 import net.minecraft.block.material.Material;
 import net.minecraft.entity.*;
 import net.minecraft.entity.ai.attributes.IAttributeInstance;
@@ -40,6 +41,11 @@ import java.util.Comparator;
 import java.util.List;
 
 public class EntityPrehistoricFloraWebsteroprionHole extends EntityAnimal implements IAnimatedEntity, IPrehistoricDiet, IAdvancementGranter {
+    @Override
+    public boolean canEntityBeSeen(Entity target) {
+        return Functions.canSeeTarget(this, target);
+    }
+
 
 	@Override
 	public CustomTrigger getModTrigger() {

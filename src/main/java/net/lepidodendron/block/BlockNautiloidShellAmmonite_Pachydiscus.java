@@ -6,6 +6,7 @@ import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.block.base.BlockPNTaxidermyItem;
 import net.lepidodendron.creativetab.TabLepidodendronMobile;
 import net.lepidodendron.util.Functions;
+import net.lepidodendron.world.biome.ChunkGenSpawner;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockDirectional;
 import net.minecraft.block.SoundType;
@@ -28,9 +29,13 @@ import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.*;
 import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.block.material.Material;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;
+import net.minecraft.world.biome.Biome;
+import net.minecraft.world.chunk.IChunkProvider;
+import net.minecraft.world.gen.IChunkGenerator;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
@@ -40,6 +45,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import net.minecraftforge.oredict.OreDictionary;
 
 import javax.annotation.Nullable;
+import java.util.Random;
 import java.util.List;
 
 @ElementsLepidodendronMod.ModElement.Tag
@@ -68,6 +74,48 @@ public class BlockNautiloidShellAmmonite_Pachydiscus extends ElementsLepidodendr
 		ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 0,
 				new ModelResourceLocation("lepidodendron:shell_pachydiscus", "inventory"));
 		//ModelLoader.setCustomStateMapper(block, (new StateMap.Builder()).ignore(BlockNautiloidShellAmmonite_pachydiscus.LEVEL).build());
+	}
+
+	@Override
+	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
+
+		if (random.nextInt(36) != 0) {
+			return;
+		}
+
+		for (int i = 0; i < 10; i++) {
+			int l6 = chunkX + random.nextInt(16) + 8;
+			int l14 = chunkZ + random.nextInt(16) + 8;
+			Biome biome = world.getBiome(new BlockPos(l6, 0, l14));
+			if (!(
+					biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_africa_barrier_island")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_appalachia_atlantic")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_appalachia_wis")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_asia_central_asia")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_laramidia_pacific")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_laramidia_wis")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_late_beach_rocks")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:paleogene_beach")
+			)
+			) {
+				break;
+			}
+			BlockPos pos = ChunkGenSpawner.getTopSolidBlock(new BlockPos(l6, 0, l14), world).up();
+			if (world.isAirBlock(pos) && pos.getY() < Functions.getAdjustedSeaLevel(world, pos) + 3
+					&& world.isSideSolid(pos.down(), EnumFacing.UP)
+					&& world.getBlockState(pos.down()).getMaterial() != Material.ICE
+					&& world.getBlockState(pos.down()).getMaterial() != Material.PACKED_ICE) {
+				world.setBlockState(pos, block.getDefaultState());
+				TileEntity tileEntity = world.getTileEntity(pos);
+				if (tileEntity != null) {
+					TileEntityCustom te = (TileEntityCustom) tileEntity;
+					//get a random rotation in increments of 15 degrees:
+					int rotation = random.nextInt(24) * 15;
+					te.getTileData().setInteger("rotation", rotation);
+					return;
+				}
+			}
+		}
 	}
 
 	public static class BlockCustom extends BlockPNTaxidermyItem {

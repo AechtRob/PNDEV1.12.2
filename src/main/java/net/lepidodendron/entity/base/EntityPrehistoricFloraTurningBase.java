@@ -1,11 +1,18 @@
 package net.lepidodendron.entity.base;
 
 import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
+import net.lepidodendron.util.Functions;
+import net.minecraft.entity.Entity;
 import net.minecraft.entity.passive.EntityTameable;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.World;
 
 public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable implements IAnimatedEntity {
+    @Override
+    public boolean canEntityBeSeen(Entity target) {
+        return Functions.canSeeTarget(this, target);
+    }
+
     public void onJarBroken() {
         // Ground animals have no attachment to release.
     }

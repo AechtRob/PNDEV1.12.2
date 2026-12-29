@@ -355,7 +355,7 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 	{
 		if (source == BlockGlassJar.BlockCustom.FREEZE) {
 			//System.err.println("Jar loot!");
-			ResourceLocation resourcelocation = LepidodendronMod.SCORPIONFLY_LOOT;
+			ResourceLocation resourcelocation = LepidodendronMod.SCORPIONFLY_LOOT_JAR;
 //			if (this.getPNType() == Type.FEMALE) {
 //				resourcelocation = LepidodendronMod.ARCHABOILUS_LOOT_JAR_F;
 //			}

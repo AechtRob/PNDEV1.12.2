@@ -56,7 +56,7 @@ public class ItemEggsMicrovenator extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public String getMobString() {
-			return LepidodendronMod.MODID + ":prehistoric_flora_microvenator";
+			return LepidodendronMod.MODID + ":prehistoric_flora_microvenator@gendered";
 		}
 	}
 

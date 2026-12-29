@@ -56,7 +56,7 @@ public class ItemEggsConfuciusornis extends ElementsLepidodendronMod.ModElement 
 
 		@Override
 		public String getMobString() {
-			return LepidodendronMod.MODID + ":prehistoric_flora_confuciusornis";
+			return LepidodendronMod.MODID + ":prehistoric_flora_confuciusornis@gendered";
 		}
 	}
 

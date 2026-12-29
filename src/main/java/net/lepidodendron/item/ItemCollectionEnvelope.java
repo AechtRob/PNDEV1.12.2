@@ -10,8 +10,10 @@ import net.lepidodendron.block.base.*;
 import net.lepidodendron.creativetab.TabLepidodendronMisc;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockDoublePlant;
+import net.minecraft.block.BlockLiquid;
 import net.minecraft.block.BlockTallGrass;
 import net.minecraft.block.BlockVine;
+import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelBakery;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
@@ -27,6 +29,7 @@ import net.minecraft.util.text.translation.I18n;
 import net.minecraft.world.World;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.client.model.ModelLoader;
+import net.minecraftforge.fluids.BlockFluidBase;
 import net.minecraftforge.fml.common.registry.ForgeRegistries;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.fml.relauncher.Side;
@@ -309,7 +312,7 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 								}
 							}
 							//Or just do the block standards:
-							else if (facing == EnumFacing.UP && worldIn.isAirBlock(pos.up(offsetY))
+							else if (facing == EnumFacing.UP && isPlantingSpace(worldIn, pos.up(offsetY), plantBlock)
 									&& plantBlock.canPlaceBlockAt(worldIn, pos.up(offsetY))
 							) {
 								//We can plant this here!
@@ -369,6 +372,15 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 				return EnumActionResult.SUCCESS;
 			}
 			return EnumActionResult.PASS;
+		}
+
+		private static boolean isPlantingSpace(World world, BlockPos pos, Block plant) {
+			if (world.isAirBlock(pos)) return true;
+			// Water plants may replace actual water, never another submerged plant.
+			if (plant.getDefaultState().getMaterial() != Material.WATER) return false;
+			IBlockState target = world.getBlockState(pos);
+			return target.getMaterial() == Material.WATER
+					&& (target.getBlock() instanceof BlockLiquid || target.getBlock() instanceof BlockFluidBase);
 		}
 
 		public static boolean collectSpores(ItemStack stack, World worldIn, BlockPos target, EntityPlayer player, @javax.annotation.Nullable EnumHand hand)

@@ -25,7 +25,6 @@ import net.minecraft.util.NonNullList;
 import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.RayTraceResult;
-import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 import net.minecraftforge.fml.common.registry.GameRegistry;
@@ -75,13 +74,6 @@ public class BlockGuano extends ElementsLepidodendronMod.ModElement {
 			setLightOpacity(0);
 			this.setTickRandomly(true);
 			this.setDefaultState(this.blockState.getBaseState().withProperty(DECAYABLE, false).withProperty(NORTH, false).withProperty(EAST, false).withProperty(SOUTH, false).withProperty(WEST, false).withProperty(LAYERS, Integer.valueOf(1)));
-		}
-
-		@Override
-		@Nullable
-		protected RayTraceResult rayTrace(BlockPos pos, Vec3d start, Vec3d end, AxisAlignedBB boundingBox)
-		{
-			return null;
 		}
 
 		@Override

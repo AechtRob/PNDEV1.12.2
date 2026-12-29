@@ -10,6 +10,7 @@ import net.lepidodendron.entity.boats.PrehistoricFloraSubmarine;
 import net.lepidodendron.entity.util.*;
 import net.lepidodendron.item.ItemNesting;
 import net.lepidodendron.item.entities.ItemUnknownEgg;
+import net.lepidodendron.util.GenderedEggs;
 import net.lepidodendron.util.patchouli.DimensionSpawns;
 import net.minecraft.block.Block;
 import net.minecraft.block.SoundType;
@@ -1831,7 +1832,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
                 if (!itemstack.hasTagCompound()) {
                     itemstack.setTagCompound(new NBTTagCompound());
                 }
-                itemstack.getTagCompound().setString("creature", getEntityId(this));
+                GenderedEggs.writeEgg(itemstack.getTagCompound(), getClass(), getEntityId(this), null);
                 EntityItem entityToSpawn = new EntityItem(world, this.getPosition().getX(), this.getPosition().getY(), this.getPosition().getZ(), itemstack);
                 entityToSpawn.setPickupDelay(10);
                 this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
@@ -1878,7 +1879,12 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
                     }
                     this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
                     if (te != null) {
-                        te.getTileData().setString("creature", creature);
+                        if (te instanceof BlockNest.TileEntityNest) {
+                            // The nest stores its owner's identity. The egg item supplies the hatch variant.
+                            te.getTileData().setString("creature", creature);
+                        } else {
+                            GenderedEggs.writeEgg(te.getTileData(), getClass(), creature, null);
+                        }
                         if (placeNest) {
                             te.getTileData().setBoolean("isMound", this.isNestMound());
                         }
@@ -1909,7 +1915,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
                     this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
                     TileEntity te = world.getTileEntity(nestPos);
                     if (te != null) {
-                        te.getTileData().setString("creature", getEntityId(this));
+                        GenderedEggs.writeEgg(te.getTileData(), getClass(), getEntityId(this), null);
                     }
                     IBlockState state = world.getBlockState(nestPos);
                     world.notifyBlockUpdate(nestPos, state, state, 3);

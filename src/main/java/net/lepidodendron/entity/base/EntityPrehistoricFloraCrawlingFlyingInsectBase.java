@@ -15,6 +15,7 @@ import net.lepidodendron.entity.util.PathNavigateFlyingNoWater;
 import net.lepidodendron.entity.util.PathNavigateGroundNoWater;
 import net.lepidodendron.item.entities.ItemUnknownEggLand;
 import net.lepidodendron.util.EggLayingConditions;
+import net.lepidodendron.util.GenderedEggs;
 import net.minecraft.block.material.Material;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.*;
@@ -546,7 +547,7 @@ public abstract class EntityPrehistoricFloraCrawlingFlyingInsectBase extends Ent
                 if (!itemstack.hasTagCompound()) {
                     itemstack.setTagCompound(new NBTTagCompound());
                 }
-                itemstack.getTagCompound().setString("creature", getEntityId(this));
+                GenderedEggs.writeEgg(itemstack.getTagCompound(), getClass(), getEntityId(this), null);
                 EntityItem entityToSpawn = new EntityItem(world, this.getPosition().getX(), this.getPosition().getY(), this.getPosition().getZ(), itemstack);
                 entityToSpawn.setPickupDelay(10);
                 this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);

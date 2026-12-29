@@ -6,6 +6,8 @@ import net.lepidodendron.block.BlockGuano;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
+import net.lepidodendron.util.Functions;
+import net.minecraft.entity.Entity;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
 import net.minecraft.entity.EntityLiving;
@@ -27,6 +29,11 @@ import net.minecraft.world.World;
 import javax.annotation.Nullable;
 
 public class EntityPrehistoricFloraGuanoGolem extends EntityGolem implements IAdvancementGranter, IRangedAttackMob {
+    @Override
+    public boolean canEntityBeSeen(Entity target) {
+        return Functions.canSeeTarget(this, target);
+    }
+
 
 	public EntityPrehistoricFloraGuanoGolem(World world) {
 		super(world);

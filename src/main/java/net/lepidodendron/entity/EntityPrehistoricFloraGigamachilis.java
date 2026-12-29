@@ -263,7 +263,7 @@ public class EntityPrehistoricFloraGigamachilis extends EntityPrehistoricFloraLe
 	{
 		if (source == BlockGlassJar.BlockCustom.FREEZE) {
 			//System.err.println("Jar loot!");
-			ResourceLocation resourcelocation = LepidodendronMod.SCHIZODACTYLUS_LOOT;
+			ResourceLocation resourcelocation = LepidodendronMod.GIGAMACHILIS_LOOT;
 			LootTable loottable = this.world.getLootTableManager().getLootTableFromLocation(resourcelocation);
 			LootContext.Builder lootcontext$builder = (new LootContext.Builder((WorldServer)this.world)).withLootedEntity(this).withDamageSource(source);
 			for (ItemStack itemstack : loottable.generateLootForPools(this.rand, lootcontext$builder.build()))

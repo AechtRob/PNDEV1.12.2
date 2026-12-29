@@ -9,7 +9,7 @@
       "trigger": "lepidodendron:pf_adv_book_ancient_moss",
       "title": "Moss",
       "type": "quest",
-      "text": "$(l)Temporal Range:$() Silurian (?) - Devonian (?) - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)$(l)Growth:$() Spreads to surrounding blocks."
+      "text": "$(l)Temporal Range:$() Silurian (?) - Devonian (?) - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene [ - present]$(br)$(l)Propagation:$() Spores$(br)对 Mossy Organic Ground 使用骨粉即可长出苔藓。"
     },
     {
       "type": "lepidodendron:plant_variant",

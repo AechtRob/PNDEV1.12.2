@@ -56,7 +56,7 @@ public class ItemEggsRapaxavis extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public String getMobString() {
-			return LepidodendronMod.MODID + ":prehistoric_flora_rapaxavis";
+			return LepidodendronMod.MODID + ":prehistoric_flora_rapaxavis@gendered";
 		}
 	}
 

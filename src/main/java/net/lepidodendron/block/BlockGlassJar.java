@@ -3,6 +3,7 @@ package net.lepidodendron.block;
 
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
+import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.item.ItemGlassJarItem;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockLiquid;
@@ -14,6 +15,8 @@ import net.minecraft.block.state.IBlockState;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraTurningBase;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.EntityList;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.entity.MultiPartEntityPart;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
@@ -107,7 +110,12 @@ public class BlockGlassJar extends ElementsLepidodendronMod.ModElement {
 						for (Entity currentEntity : entity) {
 							if (currentEntity instanceof EntityLivingBase) {
 								EntityLivingBase e = (EntityLivingBase) currentEntity;
-								e.attackEntityFrom(FREEZE, e.getMaxHealth() + 1);
+								ResourceLocation id = EntityList.getKey(e);
+								boolean nymph = id != null && id.getNamespace().equals(LepidodendronMod.MODID)
+										&& id.getPath().startsWith("prehistoric_flora_") && id.getPath().endsWith("nymph");
+								if (!nymph) {
+									e.attackEntityFrom(FREEZE, e.getMaxHealth() + 1);
+								}
 							}
 						}
 					}

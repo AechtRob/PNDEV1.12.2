@@ -26,7 +26,6 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.text.translation.I18n;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.World;
-import net.minecraft.world.WorldServer;
 
 import javax.annotation.Nullable;
 
@@ -186,7 +185,7 @@ public class EntityPrehistoricFloraAquaticBugNymph extends EntityPrehistoricFlor
 
 	@Nullable
 	protected ResourceLocation getLootTable() {
-		return null;
+		return LepidodendronMod.BUG_LOOT;
 	}
 
 	@Override

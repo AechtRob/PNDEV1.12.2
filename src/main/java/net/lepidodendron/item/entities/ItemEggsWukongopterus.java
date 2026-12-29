@@ -56,7 +56,7 @@ public class ItemEggsWukongopterus extends ElementsLepidodendronMod.ModElement {
 
 		@Override
 		public String getMobString() {
-			return LepidodendronMod.MODID + ":prehistoric_flora_wukongopterus";
+			return LepidodendronMod.MODID + ":prehistoric_flora_wukongopterus@gendered";
 		}
 	}
 

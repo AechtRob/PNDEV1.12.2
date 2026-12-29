@@ -78,7 +78,7 @@ public class BlockNautiloidShellPinacoceras extends ElementsLepidodendronMod.Mod
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
 
 		if (random.nextInt(36) != 0) {
-			return; //shells
+			return;
 		}
 
 		for (int i = 0; i < 10; i++) {
@@ -87,6 +87,8 @@ public class BlockNautiloidShellPinacoceras extends ElementsLepidodendronMod.Mod
 			Biome biome = world.getBiome(new BlockPos(l6, 0, l14));
 			if (!(
 					biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_beach")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_beach_black")
+							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_beach_white")
 							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_ocean_shore")
 							|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:triassic_volcanic_islands")
 			)
@@ -95,7 +97,7 @@ public class BlockNautiloidShellPinacoceras extends ElementsLepidodendronMod.Mod
 			}
 			BlockPos pos = ChunkGenSpawner.getTopSolidBlock(new BlockPos(l6, 0, l14), world).up();
 			if (world.isAirBlock(pos) && pos.getY() < Functions.getAdjustedSeaLevel(world, pos) + 3
-					&& world.isSideSolid(pos.down(), EnumFacing.UP) 
+					&& world.isSideSolid(pos.down(), EnumFacing.UP)
 					&& world.getBlockState(pos.down()).getMaterial() != Material.ICE
 					&& world.getBlockState(pos.down()).getMaterial() != Material.PACKED_ICE) {
 				world.setBlockState(pos, block.getDefaultState());

@@ -9,7 +9,7 @@
 			"trigger": "lepidodendron:pf_adv_book_chanopsis",
 			"title": "Chanopsis",
 			"type": "quest",
-			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Actinopterygii$(br)>Teleosti$(br)>Osteoglossiformes$(br)>Osteoglossidae"
+			"text": "$(l)Temporal Range:$() Early Cretaceous$(br2)>Actinopterygii$(br)>Teleostei$(br)>Osteoglossiformes$(br)>Osteoglossidae"
 		},
         	{
             "type": "entity",
