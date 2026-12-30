@@ -12,6 +12,8 @@ import net.minecraft.world.EnumSkyBlock;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Random;
 
 public class WorldGenArcheanProterozoicLakes extends WorldGenerator
@@ -97,6 +99,7 @@ public class WorldGenArcheanProterozoicLakes extends WorldGenerator
                 }
             }
 
+            List<BlockPos> matBeds = new ArrayList<>();
             for (int l1 = 0; l1 < 16; ++l1)
             {
                 for (int i3 = 0; i3 < 16; ++i3)
@@ -112,7 +115,7 @@ public class WorldGenArcheanProterozoicLakes extends WorldGenerator
                                         worldIn, position.add(l1, i4-2, i3), EnumFacing.UP) == BlockFaceShape.SOLID) {
                                     Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4-1, i3), this.block.getDefaultState());
                                     if (rand.nextInt(6) == 0) {
-                                        Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4-2, i3), BlockBacterialLayerArchean.block.getDefaultState());
+                                        matBeds.add(position.add(l1, i4 - 2, i3));
                                     }
                                     else if (rand.nextInt(6) == 0) {
                                         Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4-2, i3), Blocks.GRAVEL.getDefaultState());
@@ -128,6 +131,11 @@ public class WorldGenArcheanProterozoicLakes extends WorldGenerator
                         }
                     }
                 }
+            }
+
+            // Carve the lake roof before checking for open sky.
+            for (BlockPos bed : matBeds) {
+                WorldGenPrecambrianLakes.placeMicrobialMat(worldIn, bed, 3);
             }
 
             for (int i2 = 0; i2 < 16; ++i2)

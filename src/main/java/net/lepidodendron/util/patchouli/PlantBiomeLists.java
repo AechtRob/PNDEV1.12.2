@@ -217,21 +217,25 @@ public class PlantBiomeLists {
     }
 
     private static void precambrian() {
-        biome("precambrian_biomes/archean_trench",
+        // Archean terrain excludes the trench for mats. Stromatolites exclude the shallow sea.
+        biome("precambrian_biomes/archean_caustic",
+                "plants/bacterial_layer_archean", "plants/stromatolite");
+        biome("precambrian_biomes/archean_shallow_sea",
                 "plants/bacterial_layer_archean");
         biome("precambrian_biomes/archean_tide_pools",
-                "plants/bacterial_layer_archean");
+                "plants/bacterial_layer_archean", "plants/stromatolite");
         biome("precambrian_biomes/archean_windswept",
-                "plants/bacterial_crust", "plants/thuchomyces");
+                "plants/bacterial_crust", "plants/bacterial_layer_archean", "plants/stromatolite",
+                "plants/thuchomyces");
         biome("precambrian_biomes/cryogenian_desert",
-                "plants/algae_red", "plants/eukaryotic_mat");
+                "plants/algae_red", "plants/bacterial_layer", "plants/eukaryotic_mat");
         biome("precambrian_biomes/cryogenian_ocean",
-                "plants/algae_green", "plants/algae_red", "plants/eukaryotic_mat",
+                "plants/algae_green", "plants/algae_red", "plants/bacterial_layer", "plants/eukaryotic_mat",
                 "plants/girvanella", "plants/grypania", "plants/tawuia",
                 "plants/tuanshanzia", "statics/otavia");
         biome("precambrian_biomes/ediacaran_extreme_hills",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
-                "plants/eukaryotic_mat", "plants/girvanella", "plants/grypania",
+                "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella", "plants/grypania",
                 "plants/tawuia", "plants/tuanshanzia", "statics/auroralumina",
                 "statics/bomakellia", "statics/bradgatia", "statics/burykhia",
                 "statics/charnia", "statics/fedomia", "statics/fractofusus",
@@ -242,7 +246,7 @@ public class PlantBiomeLists {
                 "statics/ventogyrus");
         biome("precambrian_biomes/ediacaran_frondose_forest",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
-                "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/girvanella",
+                "plants/beltanelliformis", "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella",
                 "plants/grypania", "plants/tawuia", "statics/arborea",
                 "statics/arkarua", "statics/auroralumina", "statics/bomakellia",
                 "statics/bradgatia", "statics/charnia", "statics/charniodiscus",
@@ -255,7 +259,7 @@ public class PlantBiomeLists {
                 "statics/somatohelix", "statics/thectardis");
         biome("precambrian_biomes/ediacaran_shallow_reef",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
-                "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/girvanella",
+                "plants/beltanelliformis", "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella",
                 "plants/grypania", "plants/stromatolite", "plants/tawuia",
                 "plants/thrombolite", "statics/auroralumina", "statics/ausia",
                 "statics/bradgatia", "statics/charnia", "statics/charniodiscus",
@@ -278,7 +282,7 @@ public class PlantBiomeLists {
                 "statics/primocandelabrum", "statics/qianchuania");
         biome("precambrian_biomes/ediacaran_stromatolite_pavement",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
-                "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/girvanella",
+                "plants/beltanelliformis", "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella",
                 "plants/grypania", "plants/stromatolite", "plants/tawuia",
                 "statics/auroralumina", "statics/bradgatia", "statics/calyptrina",
                 "statics/charniodiscus", "statics/cloudina", "statics/fedomia",
@@ -290,15 +294,14 @@ public class PlantBiomeLists {
                 "statics/swartpuntia", "statics/thectardis", "statics/tribrachidium",
                 "statics/vendoconularia", "statics/yarnemia");
         biome("precambrian_biomes/ediacaran_trench",
-                "plants/algae_green", "plants/algae_red", "plants/bacterial_layer",
-                "plants/eukaryotic_mat", "plants/girvanella", "plants/tawuia",
+                "plants/eukaryotic_mat", "plants/tawuia",
                 "statics/auroralumina", "statics/bradgatia", "statics/charnia",
                 "statics/charniodiscus", "statics/fractofusus", "statics/frondophyllas",
                 "statics/gigarimaneta", "statics/haootia", "statics/hapsidophyllas",
                 "statics/hylaecullulus", "statics/palaeopascichnid", "statics/parviscopa",
-                "statics/primocandelabrum", "statics/rangea", "statics/thectardis");
+                "statics/primocandelabrum", "statics/thectardis");
         biome("precambrian_biomes/mesoproterozoic_carpet",
-                "plants/eukaryotic_mat", "plants/girvanella", "plants/grypania",
+                "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella", "plants/grypania",
                 "plants/horodyskia", "plants/tawuia", "plants/tuanshanzia");
         biome("precambrian_biomes/neoproterozoic_plains",
                 "plants/algae_red", "plants/bacterial_crust", "plants/bacterial_layer");
@@ -309,7 +312,7 @@ public class PlantBiomeLists {
                 "plants/tawuia", "plants/tuanshanzia");
         biome("precambrian_biomes/precambrian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
-                "plants/beltanelliformis", "plants/eukaryotic_mat", "plants/girvanella",
+                "plants/beltanelliformis", "plants/bacterial_layer", "plants/eukaryotic_mat", "plants/girvanella",
                 "plants/grypania", "plants/tawuia", "statics/arborea",
                 "statics/auroralumina", "statics/charnia", "statics/charniodiscus",
                 "statics/cloudina", "statics/eoandromedastatic", "statics/finkoella",
@@ -318,10 +321,11 @@ public class PlantBiomeLists {
                 "statics/hylaecullulus", "statics/palaeopascichnid", "statics/paracharnia",
                 "statics/parviscopa", "statics/primocandelabrum", "statics/rangea",
                 "statics/swartpuntia", "statics/tribrachidium");
+        biome("precambrian_biomes/proterozoic_hills", "plants/bacterial_layer");
         biome("precambrian_biomes/proterozoic_rift",
-                "plants/bacterial_crust", "plants/bacterial_layer");
+                "plants/bacterial_crust");
         biome("precambrian_biomes/tonian_sea",
-                "plants/algae_green", "plants/algae_red", "plants/eukaryotic_mat",
+                "plants/algae_green", "plants/algae_red", "plants/bacterial_layer", "plants/eukaryotic_mat",
                 "plants/girvanella", "plants/grypania", "plants/horodyskia",
                 "plants/tawuia", "plants/tuanshanzia", "statics/huainan_mat",
                 "statics/otavia");
@@ -568,7 +572,7 @@ public class PlantBiomeLists {
         biome("silurian_biomes/silurian_hills",
                 "plants/green_filamentous_algae");
         biome("silurian_biomes/silurian_beach",
-                "plants/algae_green", "plants/algae_red", "plants/baragwanathia",
+                "plants/algae_green", "plants/algae_red", "plants/bacterial_crust", "plants/baragwanathia",
                 "plants/girvanella", "plants/green_chara_algae", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
@@ -640,6 +644,7 @@ public class PlantBiomeLists {
                 "statics/cystoid_pseudocrinites", "statics/dictyonema", "statics/fenestella",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/tabulata", "statics/tentaculita");
+        biome("silurian_biomes/silurian_sands", "plants/bacterial_crust");
         biome("silurian_biomes/silurian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/girvanella",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",

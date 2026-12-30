@@ -1099,6 +1099,7 @@ public class ItemBucketOfMob extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:entities/sclerodus_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/screbinodus_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/selenopeltis_bucket", "inventory"),
+				new ModelResourceLocation("lepidodendron:entities/selkirkia_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/semaeostomites_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/semionotus_bucket", "inventory"),
 				new ModelResourceLocation("lepidodendron:entities/senekichthys_bucket", "inventory"),

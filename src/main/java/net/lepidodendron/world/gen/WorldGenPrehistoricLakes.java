@@ -4,6 +4,7 @@ import net.lepidodendron.block.*;
 import net.lepidodendron.util.Functions;
 import net.lepidodendron.world.biome.ChunkGenSpawner;
 import net.minecraft.block.Block;
+import net.minecraft.block.IGrowable;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.init.Blocks;
@@ -14,11 +15,29 @@ import net.minecraft.world.gen.IChunkGenerator;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
 import java.lang.reflect.Method;
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.Random;
 
 public class WorldGenPrehistoricLakes extends WorldGenerator
 {
     private final Block block;
+
+    static boolean hasOpenSkyAbove(World world, BlockPos bed) {
+        // Check the finished column above the water, not indirect skylight from a cave entrance.
+        BlockPos surface = bed.up();
+        while (world.getBlockState(surface).getMaterial() == Material.WATER) {
+            surface = surface.up();
+        }
+        return world.canSeeSky(surface);
+    }
+
+    private static boolean needsOpenSky(Block candidate) {
+        // Organic ground and all organic sands implement IGrowable.
+        return candidate instanceof IGrowable || candidate == BlockBacterialLayer.block
+                || candidate == BlockBacterialLayerArchean.block || candidate == BlockBacterialCrust.block
+                || candidate == Blocks.SPONGE;
+    }
 
     public WorldGenPrehistoricLakes(Block blockIn)
     {
@@ -98,6 +117,7 @@ public class WorldGenPrehistoricLakes extends WorldGenerator
                 }
             }
 
+            Map<BlockPos, IBlockState> livingBeds = new LinkedHashMap<>();
             for (int l1 = 0; l1 < 16; ++l1)
             {
                 for (int i3 = 0; i3 < 16; ++i3)
@@ -135,7 +155,12 @@ public class WorldGenPrehistoricLakes extends WorldGenerator
                                     if (method != null) {
                                         try {
                                             iBlockState = (IBlockState) method.invoke(null, worldIn.getBiome(position).getRegistryName().toString(), position.getY(), iBlockState, rand);
-                                            Functions.setBlockStateAndCheckForDoublePlant(worldIn, position.add(l1, i4, i3).down(), iBlockState, 2);
+                                            BlockPos bed = position.add(l1, i4, i3).down();
+                                            if (needsOpenSky(iBlockState.getBlock())) {
+                                                livingBeds.put(bed, iBlockState);
+                                            } else {
+                                                Functions.setBlockStateAndCheckForDoublePlant(worldIn, bed, iBlockState, 2);
+                                            }
                                         } catch (Exception e) {
                                         }
                                     }
@@ -144,6 +169,13 @@ public class WorldGenPrehistoricLakes extends WorldGenerator
                             //Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4, i3), i4 >= 4 ? Blocks.AIR.getDefaultState() : this.block.getDefaultState(), 2);
                         }
                     }
+                }
+            }
+
+            // The generator carves upwards, so the roof may still be solid when the bed is chosen.
+            for (Map.Entry<BlockPos, IBlockState> entry : livingBeds.entrySet()) {
+                if (hasOpenSkyAbove(worldIn, entry.getKey())) {
+                    Functions.setBlockStateAndCheckForDoublePlant(worldIn, entry.getKey(), entry.getValue(), 2);
                 }
             }
 
@@ -157,7 +189,7 @@ public class WorldGenPrehistoricLakes extends WorldGenerator
                         {
                             BlockPos blockpos = position.add(i2, j4 - 1, j3);
 
-                            if ((worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND || worldIn.getBlockState(blockpos).getMaterial() == Material.SAND) && worldIn.getLightFor(EnumSkyBlock.SKY, position.add(i2, j4, j3)) > 0)
+                            if ((worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND || worldIn.getBlockState(blockpos).getMaterial() == Material.SAND) && WorldGenPrehistoricLakes.hasOpenSkyAbove(worldIn, blockpos))
                             {
                                 if (!(worldIn.getBiome(blockpos).getRegistryName().toString().equalsIgnoreCase("lepidodendron:jurassic_sandbanks"))) {
                                     Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos, BlockPrehistoricGroundSand.block.getDefaultState(), 2);

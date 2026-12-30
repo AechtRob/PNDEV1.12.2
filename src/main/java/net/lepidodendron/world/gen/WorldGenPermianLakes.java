@@ -9,7 +9,6 @@ import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
 import net.minecraft.init.Blocks;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.EnumSkyBlock;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
@@ -138,7 +137,7 @@ public class WorldGenPermianLakes extends WorldGenerator
                         {
                             BlockPos blockpos = position.add(i2, j4 - 1, j3);
 
-                            if (worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND && worldIn.getLightFor(EnumSkyBlock.SKY, position.add(i2, j4, j3)) > 0
+                            if (worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND && WorldGenPrehistoricLakes.hasOpenSkyAbove(worldIn, blockpos)
                                 && !(worldIn.getBiome(position.add(i2, j4, j3)).getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_highlands")))
                             {
                                 //Biome biome = worldIn.getBiome(blockpos);
@@ -151,7 +150,7 @@ public class WorldGenPermianLakes extends WorldGenerator
                                 //}
                             }
 
-                            if (worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND && worldIn.getLightFor(EnumSkyBlock.SKY, position.add(i2, j4, j3)) > 0
+                            if (worldIn.getBlockState(blockpos).getMaterial() == Material.GROUND && WorldGenPrehistoricLakes.hasOpenSkyAbove(worldIn, blockpos)
                                     && worldIn.getBiome(position.add(i2, j4, j3)).getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_highlands"))
                             {
                                 //Biome biome = worldIn.getBiome(blockpos);

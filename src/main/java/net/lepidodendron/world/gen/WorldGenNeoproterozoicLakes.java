@@ -1,6 +1,5 @@
 package net.lepidodendron.world.gen;
 
-import net.lepidodendron.block.BlockBacterialLayer;
 import net.lepidodendron.block.BlockVolcanicAsh;
 import net.lepidodendron.block.BlockVolcanicAshDark;
 import net.lepidodendron.block.BlockVolcanicAshLight;
@@ -15,6 +14,8 @@ import net.minecraft.world.EnumSkyBlock;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Random;
 
 public class WorldGenNeoproterozoicLakes extends WorldGenerator
@@ -99,6 +100,7 @@ public class WorldGenNeoproterozoicLakes extends WorldGenerator
                 }
             }
 
+            List<BlockPos> matBeds = new ArrayList<>();
             for (int l1 = 0; l1 < 16; ++l1)
             {
                 for (int i3 = 0; i3 < 16; ++i3)
@@ -113,12 +115,17 @@ public class WorldGenNeoproterozoicLakes extends WorldGenerator
                                 if (worldIn.getBlockState(position.add(l1, i4-2, i3)).getBlockFaceShape(
                                         worldIn, position.add(l1, i4-2, i3), EnumFacing.UP) == BlockFaceShape.SOLID) {
                                     Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4-1, i3), this.block.getDefaultState());
-                                    Functions.setBlockStateAndCheckForDoublePlant(worldIn,position.add(l1, i4-2, i3), BlockBacterialLayer.block.getDefaultState());
+                                    matBeds.add(position.add(l1, i4 - 2, i3));
                                 }
                             }
                         }
                     }
                 }
+            }
+
+            // Carve the lake roof before checking for open sky.
+            for (BlockPos bed : matBeds) {
+                WorldGenPrecambrianLakes.placeMicrobialMat(worldIn, bed, 3);
             }
 
             for (int i2 = 0; i2 < 16; ++i2)
@@ -147,7 +154,7 @@ public class WorldGenNeoproterozoicLakes extends WorldGenerator
                                     }
                                 }
                                 if (this.block.getDefaultState().getMaterial() == Material.WATER) {
-                                    Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos, BlockBacterialLayer.block.getDefaultState(), 2);
+                                    WorldGenPrecambrianLakes.placeMicrobialMat(worldIn, blockpos, 2);
                                 }
                             }
                         }
