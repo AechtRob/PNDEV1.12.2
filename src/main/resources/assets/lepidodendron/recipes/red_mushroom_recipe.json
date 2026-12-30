@@ -1,0 +1,19 @@
+{
+  "group": "lepidodendron:envelope_plants",
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "minecraft:item_nbt",
+      "item": "lepidodendron:spore_collection_envelope",
+	  "nbt": {"plant":"minecraft:red_mushroom", "offsetY":1}
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dirt"
+    }
+  ],
+  "result": {
+    "item": "minecraft:red_mushroom",
+    "count": 1
+  }
+}

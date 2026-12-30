@@ -70,80 +70,29 @@ public class LepidodendronDecorationHandler {
 				event.setResult(Event.Result.DENY);
         }
 
-        if (((event.getType() == Decorate.EventType.BIG_SHROOM)) && !LepidodendronConfigPlants.genTransformBiomesMushrooms)
-        {
-        	Biome biome = event.getWorld().getBiome(event.getPos());
-        	if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-            	event.setResult(Event.Result.DENY);
-            biome = event.getWorld().getBiome(event.getPos().north(16));
-        	if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-            	event.setResult(Event.Result.DENY);
-            biome = event.getWorld().getBiome(event.getPos().south(16));
-        	if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-            	event.setResult(Event.Result.DENY);
-            biome = event.getWorld().getBiome(event.getPos().east(16));
-        	if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-            	event.setResult(Event.Result.DENY);
-            biome = event.getWorld().getBiome(event.getPos().west(16));
-        	if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-            	event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimPrecambrian == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimCambrian == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimDevonian == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimOrdovician == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimSilurian == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimCarboniferous == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimPermian == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimTriassic == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimJurassic == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimCretaceousEarly == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-			if (LepidodendronConfig.dimCretaceousLate == event.getWorld().provider.getDimension() )
-				event.setResult(Event.Result.DENY);
-
+        if (event.getType() == Decorate.EventType.SHROOM || event.getType() == Decorate.EventType.BIG_SHROOM) {
+            // PN dimensions use WorldGenFungiSimple independently of the terraforming option.
+            int dim = event.getWorld().provider.getDimension();
+            if (dim == LepidodendronConfig.dimPrecambrian || dim == LepidodendronConfig.dimCambrian
+                    || dim == LepidodendronConfig.dimOrdovician || dim == LepidodendronConfig.dimSilurian
+                    || dim == LepidodendronConfig.dimDevonian || dim == LepidodendronConfig.dimCarboniferous
+                    || dim == LepidodendronConfig.dimPermian || dim == LepidodendronConfig.dimTriassic
+                    || dim == LepidodendronConfig.dimJurassic || dim == LepidodendronConfig.dimCretaceousEarly
+                    || dim == LepidodendronConfig.dimCretaceousLate || dim == LepidodendronConfig.dimPaleogene
+                    || dim == LepidodendronConfig.dimNeogene || dim == LepidodendronConfig.dimPleistocene) {
+                event.setResult(Event.Result.DENY);
+            } else if (!LepidodendronConfigPlants.genTransformBiomesMushrooms) {
+                String[] biomes = LepidodendronConfigPlants.genTransformBiomes;
+                if (matchBiome(event.getWorld().getBiome(event.getPos()), biomes)
+                        || matchBiome(event.getWorld().getBiome(event.getPos().north(16)), biomes)
+                        || matchBiome(event.getWorld().getBiome(event.getPos().south(16)), biomes)
+                        || matchBiome(event.getWorld().getBiome(event.getPos().east(16)), biomes)
+                        || matchBiome(event.getWorld().getBiome(event.getPos().west(16)), biomes)) {
+                    event.setResult(Event.Result.DENY);
+                }
+            }
+            return;
         }
-
-	if (((event.getType() == Decorate.EventType.SHROOM)) && !LepidodendronConfigPlants.genTransformBiomesMushrooms)
-	{
-		Biome biome = event.getWorld().getBiome(event.getPos());
-		if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-			event.setResult(Event.Result.DENY);
-		biome = event.getWorld().getBiome(event.getPos().north(16));
-		if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-			event.setResult(Event.Result.DENY);
-		biome = event.getWorld().getBiome(event.getPos().south(16));
-		if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-			event.setResult(Event.Result.DENY);
-		biome = event.getWorld().getBiome(event.getPos().east(16));
-		if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-			event.setResult(Event.Result.DENY);
-		biome = event.getWorld().getBiome(event.getPos().west(16));
-		if (matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes))
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimPrecambrian == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimCambrian == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimOrdovician == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimSilurian == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimPermian == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimTriassic == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-		if (LepidodendronConfig.dimJurassic == event.getWorld().provider.getDimension() )
-			event.setResult(Event.Result.DENY);
-	}
 
         if (((event.getType() == Decorate.EventType.FLOWERS) || (event.getType() == Decorate.EventType.LILYPAD)) && !LepidodendronConfigPlants.genTransformBiomesFlowers)
         {

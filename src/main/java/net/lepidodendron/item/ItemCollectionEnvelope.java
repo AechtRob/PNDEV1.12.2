@@ -400,7 +400,12 @@ public class ItemCollectionEnvelope extends ElementsLepidodendronMod.ModElement 
 			boolean collected = false;
 			int nbtOffsetY = 0;
 
-			if (blockTarget instanceof SeedSporeBushBase) {
+			if (blockTarget instanceof BlockSmallFungus || blockTarget == Blocks.BROWN_MUSHROOM || blockTarget == Blocks.RED_MUSHROOM) {
+				nbtBlock = blockTarget.getRegistryName().toString();
+				nbtOffsetY = 1;
+				collected = true;
+			}
+			else if (blockTarget instanceof SeedSporeBushBase) {
 				if (((SeedSporeBushBase)blockTarget).canGive(iblockstate)) {
 					SeedSporeBushBase blockEnvelope = (SeedSporeBushBase) blockTarget;
 					nbtBlock = blockEnvelope.planted().getRegistryName().toString();

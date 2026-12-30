@@ -530,8 +530,8 @@ public class LepidodendronBookSubscribers {
 		if (block == Blocks.PUMPKIN || block == Blocks.PUMPKIN_STEM) return ModTriggers.CLICK_PUMPKIN;
 		if (block == Blocks.MELON_BLOCK || block == Blocks.MELON_STEM) return ModTriggers.CLICK_MELON;
 		if (block == Blocks.COCOA) return ModTriggers.CLICK_COCOA;
-		if (block == Blocks.BROWN_MUSHROOM || block == Blocks.BROWN_MUSHROOM_BLOCK) return ModTriggers.CLICK_BROWN_MUSHROOM;
-		if (block == Blocks.RED_MUSHROOM || block == Blocks.RED_MUSHROOM_BLOCK) return ModTriggers.CLICK_RED_MUSHROOM;
+		if (block == Blocks.BROWN_MUSHROOM || block == Blocks.BROWN_MUSHROOM_BLOCK
+				|| block == Blocks.RED_MUSHROOM || block == Blocks.RED_MUSHROOM_BLOCK) return ModTriggers.CLICK_FUNGI;
 		if (block == Blocks.NETHER_WART) return ModTriggers.CLICK_NETHER_WART;
 		if (block == Blocks.CHORUS_PLANT) return ModTriggers.CLICK_CHORUS_PLANT;
 		return null;

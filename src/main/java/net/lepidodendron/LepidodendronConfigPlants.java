@@ -1640,7 +1640,6 @@ public class LepidodendronConfigPlants {
     public static int minheightFungi = 1;
     public static int maxheightFungi = 0;
     public static double multiplierFungi = 1;
-    public static int radiusFungi = 2;
 
     public static boolean genNematophyta = false;
     public static String[] genNematophytaBlacklistBiomes = new String[0];
@@ -8949,10 +8948,7 @@ public class LepidodendronConfigPlants {
         prop.setComment("Number to multiply the spawn chance by (eg. 0.5 will halve the chance, and 2 will double it, etc., up to some fixed internal values) [default: 1]");
         multiplierFungi = prop.getDouble();
         propOrder.add(prop.getName());
-        prop = cfg.get("WorldGen Fungi", "radiusFungi", radiusFungi);
-        prop.setComment("Radius Fungi can spread (0 to 8). Increasing this may cause lag. [default: 2]");
-        radiusFungi = prop.getInt();
-        propOrder.add(prop.getName());
+
 
 
 

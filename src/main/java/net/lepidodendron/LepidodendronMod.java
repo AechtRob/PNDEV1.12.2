@@ -23,6 +23,7 @@ import net.minecraft.dispenser.IBlockSource;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.Bootstrap;
+import net.minecraft.init.Items;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemArmor;
@@ -43,6 +44,8 @@ import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.capabilities.CapabilityManager;
 import net.minecraftforge.common.util.ModFixs;
 import net.minecraftforge.event.RegistryEvent;
+import net.minecraftforge.oredict.ShapedOreRecipe;
+import net.minecraftforge.oredict.ShapelessOreRecipe;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.Loader;
@@ -4375,6 +4378,22 @@ public class LepidodendronMod {
 	@SubscribeEvent
 	public void registerRecipes(RegistryEvent.Register<IRecipe> event) {
 		LepidodendronRecipeFossils.registerFossilRecipes(event);
+
+		// Keep the vanilla IDs so existing recipe unlocks continue to work.
+		event.getRegistry().register(new ShapelessOreRecipe(null, Items.MUSHROOM_STEW,
+				Items.BOWL, "itemFungus", "itemFungus").setRegistryName("minecraft:mushroom_stew"));
+		event.getRegistry().register(new ShapelessOreRecipe(null, Items.FERMENTED_SPIDER_EYE,
+				Items.SPIDER_EYE, Items.SUGAR, "itemFungus").setRegistryName("minecraft:fermented_spider_eye"));
+
+		// Preserve both vanilla rabbit stew unlocks with one orientation per recipe.
+		ResourceLocation group = new ResourceLocation("minecraft", "rabbit_stew");
+		for (boolean mirrored : new boolean[]{false, true}) {
+			String id = mirrored ? "rabbit_stew_from_red_mushroom" : "rabbit_stew_from_brown_mushroom";
+			event.getRegistry().register(new ShapedOreRecipe(group, Items.RABBIT_STEW,
+					" R ", mirrored ? "MPC" : "CPM", " B ",
+					'R', Items.COOKED_RABBIT, 'P', Items.BAKED_POTATO, 'C', Items.CARROT,
+					'M', "itemFungus", 'B', Items.BOWL).setMirrored(false).setRegistryName("minecraft", id));
+		}
 	}
 
 	@SubscribeEvent

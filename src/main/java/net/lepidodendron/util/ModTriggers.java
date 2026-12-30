@@ -456,8 +456,6 @@ public class ModTriggers
     public static final CustomTrigger CLICK_PUMPKIN = new CustomTrigger("pf_book_pumpkin");
     public static final CustomTrigger CLICK_MELON = new CustomTrigger("pf_book_melon");
     public static final CustomTrigger CLICK_COCOA = new CustomTrigger("pf_book_cocoa");
-    public static final CustomTrigger CLICK_BROWN_MUSHROOM = new CustomTrigger("pf_book_brown_mushroom");
-    public static final CustomTrigger CLICK_RED_MUSHROOM = new CustomTrigger("pf_book_red_mushroom");
     public static final CustomTrigger CLICK_NETHER_WART = new CustomTrigger("pf_book_nether_wart");
     public static final CustomTrigger CLICK_CHORUS_PLANT = new CustomTrigger("pf_book_chorus_plant");
     public static final CustomTrigger CLICK_PEONY = new CustomTrigger("pf_book_peony");
@@ -2978,8 +2976,6 @@ public class ModTriggers
             CLICK_PUMPKIN,
             CLICK_MELON,
             CLICK_COCOA,
-            CLICK_BROWN_MUSHROOM,
-            CLICK_RED_MUSHROOM,
             CLICK_NETHER_WART,
             CLICK_CHORUS_PLANT,
             CLICK_PEONY,

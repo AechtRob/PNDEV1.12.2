@@ -81,6 +81,22 @@ public final class MinecraftLifeConfig {
         net.minecraftforge.common.config.Property prop = cfg.get(category, key, defaults);
         prop.setComment(comment);
         order.add(prop.getName());
+        // Fold the former vanilla mushroom pages into Small Fungi in existing books.
+        if (key.equals("palaeopediaNonPNLife") || key.equals("palaeopediaNonPNPlantChapter")) {
+            String[] saved = prop.getStringList();
+            Set<String> merged = new LinkedHashSet<>();
+            boolean changed = false;
+            for (String row : saved) {
+                int split = row.indexOf('=');
+                String path = (split < 0 ? row : row.substring(0, split)).trim();
+                if (path.equalsIgnoreCase("plants/brown_mushroom") || path.equalsIgnoreCase("plants/red_mushroom")) {
+                    row = "plants/fungi" + (split < 0 ? "" : row.substring(split));
+                    changed = true;
+                }
+                merged.add(row);
+            }
+            if (changed) prop.set(merged.toArray(new String[0]));
+        }
         return prop.getStringList();
     }
 

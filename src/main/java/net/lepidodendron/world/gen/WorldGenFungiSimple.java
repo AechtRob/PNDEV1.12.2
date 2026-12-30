@@ -2,27 +2,49 @@ package net.lepidodendron.world.gen;
 
 import net.lepidodendron.block.*;
 import net.lepidodendron.util.Functions;
+import net.lepidodendron.world.biome.ChunkGenSpawner;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockDirectional;
-import net.minecraft.block.properties.PropertyDirection;
-import net.minecraft.util.EnumFacing;
+import net.minecraft.block.state.IBlockState;
+import net.minecraft.init.Blocks;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.WorldGenerator;
+import net.minecraft.util.math.ChunkPos;
+import net.minecraftforge.common.BiomeDictionary;
+import net.minecraftforge.event.terraingen.DecorateBiomeEvent;
+import net.minecraftforge.event.terraingen.TerrainGen;
 
 import java.util.Random;
 
 public class WorldGenFungiSimple extends WorldGenerator
 {
-	
-	public static final PropertyDirection FACING = BlockDirectional.FACING;
+    private static final WorldGenFungiSimple FOREST_FUNGI = new WorldGenFungiSimple();
 
-    public boolean generate(World worldIn, Random rand, BlockPos position)
-    {
+    // Called after tree decoration so the mushroom's light check sees the canopy.
+    public static void generateInForest(World world, Random rand, BlockPos origin, Biome forest) {
+        if (forest.getRainfall() <= 0 || (!forest.canRain() && !forest.getEnableSnow())
+                || BiomeDictionary.hasType(forest, BiomeDictionary.Type.DRY)
+                || !TerrainGen.decorate(world, rand, new ChunkPos(origin), DecorateBiomeEvent.Decorate.EventType.GRASS)) {
+            return;
+        }
+        for (int attempt = 0; attempt < 3; ++attempt) {
+            BlockPos column = origin.add(rand.nextInt(16) + 8, 0, rand.nextInt(16) + 8);
+            BlockPos floor = ChunkGenSpawner.getTopSolidBlock(column, world);
+            FOREST_FUNGI.generatePatch(world, rand, floor.up(), forest);
+        }
+    }
+
+    @Override
+    public boolean generate(World worldIn, Random rand, BlockPos position) {
+        return generatePatch(worldIn, rand, position, null);
+    }
+
+    private boolean generatePatch(World worldIn, Random rand, BlockPos position, Biome forest) {
         boolean flag = false;
         Block fungus = BlockFungus1.block;
 
-        int ii = rand.nextInt(13);
+        int ii = rand.nextInt(15);
         switch (ii) {
             case 0 : default:
                 fungus = BlockFungus1.block;
@@ -63,19 +85,25 @@ public class WorldGenFungiSimple extends WorldGenerator
             case 12 :
                 fungus = BlockFungus13.block;
                 break;
+            case 13 :
+                fungus = Blocks.BROWN_MUSHROOM;
+                break;
+            case 14 :
+                fungus = Blocks.RED_MUSHROOM;
+                break;
         }
 
+        IBlockState state = fungus.getDefaultState();
         for (int i = 0; i < 18; ++i)
         {
             BlockPos blockpos = position.add(rand.nextInt(3) - rand.nextInt(3), rand.nextInt(3) - rand.nextInt(3), rand.nextInt(3) - rand.nextInt(3));
 
-            if (worldIn.isAirBlock(blockpos) && ((worldIn.getLight(blockpos) > 3) || (worldIn.canSeeSky(blockpos)))
-            && (!worldIn.provider.isNether() || blockpos.getY() < 254) && fungus.canPlaceBlockAt(worldIn, blockpos))
-			{
-				if (fungus.canPlaceBlockOnSide(worldIn, blockpos, EnumFacing.UP)) {
-					Functions.setBlockStateAndCheckForDoublePlant(worldIn,blockpos, fungus.getDefaultState().withProperty(FACING, EnumFacing.UP), 2);
-					flag = true;
-				}
+            if (worldIn.isAirBlock(blockpos) && (forest == null || worldIn.getBiome(blockpos) == forest)
+                    && (worldIn.getLight(blockpos) > 3 || worldIn.canSeeSky(blockpos))
+                    && (!worldIn.provider.isNether() || blockpos.getY() < 254)
+                    && fungus.canPlaceBlockAt(worldIn, blockpos)) {
+                Functions.setBlockStateAndCheckForDoublePlant(worldIn, blockpos, state, 2);
+                flag = true;
             }
         }
 
