@@ -1,7 +1,7 @@
 package net.lepidodendron.util.patchouli;
 
-import cpw.mods.fml.relauncher.Side;
-import cpw.mods.fml.relauncher.SideOnly;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.lepidodendron.util.AcidBathOutputPlants;
 import net.lepidodendron.util.AcidBathOutputStatics;
@@ -93,7 +93,7 @@ public class PercentageCollected {
                 break;
 
             case 10:
-                lifeList = AcidBathOutputStatics.getCretaceousCleanedFossilsStaticsLate();
+                lifeList = PlantBiomeLists.lateCretaceousStatics();
                 break;
 
             case 11:
@@ -180,27 +180,27 @@ public class PercentageCollected {
                 break;
 
             case 5:
-                lifeList = AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants());
                 break;
 
             case 6:
-                lifeList = AcidBathOutputPlants.getPermianCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getPermianCleanedFossilsPlants());
                 break;
 
             case 7:
-                lifeList = AcidBathOutputPlants.getTriassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getTriassicCleanedFossilsPlants());
                 break;
 
             case 8:
-                lifeList = AcidBathOutputPlants.getJurassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getJurassicCleanedFossilsPlants());
                 break;
 
             case 9:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly());
                 break;
 
             case 10:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsLate();
+                lifeList = PlantBiomeLists.lateCretaceousPlants();
                 break;
 
             case 11:
@@ -399,7 +399,7 @@ public class PercentageCollected {
                 break;
 
             case 10:
-                lifeList = AcidBathOutputStatics.getCretaceousCleanedFossilsStaticsLate();
+                lifeList = PlantBiomeLists.lateCretaceousStatics();
                 break;
 
             case 11:
@@ -485,27 +485,27 @@ public class PercentageCollected {
                 break;
 
             case 5:
-                lifeList = AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants());
                 break;
 
             case 6:
-                lifeList = AcidBathOutputPlants.getPermianCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getPermianCleanedFossilsPlants());
                 break;
 
             case 7:
-                lifeList = AcidBathOutputPlants.getTriassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getTriassicCleanedFossilsPlants());
                 break;
 
             case 8:
-                lifeList = AcidBathOutputPlants.getJurassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getJurassicCleanedFossilsPlants());
                 break;
 
             case 9:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly());
                 break;
 
             case 10:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsLate();
+                lifeList = PlantBiomeLists.lateCretaceousPlants();
                 break;
 
             case 11:
@@ -698,7 +698,7 @@ public class PercentageCollected {
                 break;
 
             case 10:
-                lifeList = AcidBathOutputStatics.getCretaceousCleanedFossilsStaticsLate();
+                lifeList = PlantBiomeLists.lateCretaceousStatics();
                 break;
 
             case 11:
@@ -755,27 +755,27 @@ public class PercentageCollected {
                 break;
 
             case 5:
-                lifeList = AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants());
                 break;
 
             case 6:
-                lifeList = AcidBathOutputPlants.getPermianCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getPermianCleanedFossilsPlants());
                 break;
 
             case 7:
-                lifeList = AcidBathOutputPlants.getTriassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getTriassicCleanedFossilsPlants());
                 break;
 
             case 8:
-                lifeList = AcidBathOutputPlants.getJurassicCleanedFossilsPlants();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getJurassicCleanedFossilsPlants());
                 break;
 
             case 9:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly();
+                lifeList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly());
                 break;
 
             case 10:
-                lifeList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsLate();
+                lifeList = PlantBiomeLists.lateCretaceousPlants();
                 break;
 
             case 11:

@@ -202,6 +202,8 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
     // Both animation slots are used for grazing. The coordinates describe the
     // adult mouth at the bite frame, in blocks relative to the feet.
     private GrazeBite grazeBite;
+    private GrazeBite pendingBite;
+    private int lastBiteAim;
 
     private static final class GrazeBite {
         final Animation animation;
@@ -253,9 +255,15 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         if (world.isRemote || getAnimation() != NO_ANIMATION || animation.getDuration() <= 0
                 || (animation == DRINK_ANIMATION ? getPFDrinking() : getPFGrazing()) > 0
                 || getIsFast() || !onGround || isReallyInWater() || getAttackTarget() != null
-                || (ticksExisted + getEntityId()) % 10 != 0) return false;
+                || hurtTime > 0) return false;
 
-        Vec3d mouth = grazeMouth(forward, up, side, renderYawOffset);
+        // Keep the original mouth offset, including sideways bites. Only the
+        // initial search is staggered. Validate the same block throughout the turn.
+        if (pendingBite != null && lastBiteAim < ticksExisted - 1) pendingBite = null;
+        if (pendingBite != null && pendingBite.animation != animation) return false;
+        if (pendingBite == null && (ticksExisted + getEntityId()) % 10 != 0) return false;
+        float yaw = pendingBite == null ? renderYawOffset : pendingBite.yaw;
+        Vec3d mouth = grazeMouth(forward, up, side, yaw);
         BlockPos at = new BlockPos(mouth);
         for (int offset = 0; offset <= 1; offset++) {
             BlockPos pos = at.down(offset);
@@ -269,11 +277,19 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             if (!edible) continue;
             if (!touchesGrazeBlock(pos, material, mouth)) continue;
             if (!canReachBite(pos, mouth)) continue;
-            grazeBite = new GrazeBite(animation, pos, state, forward, up, side, renderYawOffset, tick, harvest);
+            if (pendingBite == null) {
+                pendingBite = new GrazeBite(animation, pos, state, forward, up, side, yaw, tick, harvest);
+            }
+            if (!pos.equals(pendingBite.pos) || state != pendingBite.state) continue;
+            lastBiteAim = ticksExisted;
+            if (!faceForAnimation(yaw)) return false;
+            grazeBite = pendingBite;
+            pendingBite = null;
             if (animation == DRINK_ANIMATION) setDrinkingFrom(pos);
             else setGrazingFrom(pos);
             return true;
         }
+        pendingBite = null;
         return false;
     }
 
@@ -405,17 +421,13 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             }
         }
         if (waterTarget == null) return false;
-        float yaw = drinkYaw(waterTarget);
-        if (Math.abs(MathHelper.wrapDegrees(yaw - rotationYaw)) > 1F
-                || Math.abs(MathHelper.wrapDegrees(yaw - renderYawOffset)) > 1F
-                || Math.abs(MathHelper.wrapDegrees(yaw - rotationYawHead)) > 1F) return false;
+        if (!faceForAnimation(drinkYaw(waterTarget))) return false;
         setDrinkingFrom(waterTarget);
         return true;
     }
 
     @Override
     public void onUpdate() {
-        float body = renderYawOffset, head = rotationYawHead, facing = rotationYaw;
         super.onUpdate();
         if (world.isRemote) return;
         if (grazeBite != null && getAnimation() == grazeBite.animation) {
@@ -431,12 +443,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             }
             rotationYaw += MathHelper.wrapDegrees(drinkYaw(waterTarget) - rotationYaw);
             rotationYawHead = renderYawOffset = rotationYaw;
-        } else if (getAnimation() == NO_ANIMATION && lastWaterAim == ticksExisted && getPFDrinking() <= 0) {
-            float yaw = drinkYaw(waterTarget);
-            rotationYaw = updateRotation(facing, yaw, 10F);
-            rotationYawHead = updateRotation(head, yaw, 10F);
-            renderYawOffset = updateRotation(body, yaw, 10F);
-        } else {
+        } else if (getAnimation() != NO_ANIMATION || lastWaterAim != ticksExisted || getPFDrinking() > 0) {
             waterTarget = null;
         }
     }
@@ -462,28 +469,9 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                     || this.world.getBlockState(entityPos.offset(facing).down()).getMaterial() == Material.GRASS)
             );
             if (test) {
-                //Which one is grazeable?
-                facing = null;
-                if (this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.GROUND
-                    || this.world.getBlockState(entityPos.north().down()).getMaterial() == Material.GRASS) {
-                    facing = EnumFacing.NORTH;
-                }
-                else if (this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.GROUND
-                        || this.world.getBlockState(entityPos.south().down()).getMaterial() == Material.GRASS) {
-                    facing = EnumFacing.SOUTH;
-                }
-                else if (this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.GROUND
-                        || this.world.getBlockState(entityPos.east().down()).getMaterial() == Material.GRASS) {
-                    facing = EnumFacing.EAST;
-                }
-                else if (this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.GROUND
-                        || this.world.getBlockState(entityPos.west().down()).getMaterial() == Material.GRASS) {
-                    facing = EnumFacing.WEST;
-                }
-                if (facing != null) {
-                    this.setDrinkingFrom(entityPos.offset(facing));
-                    this.faceBlock(this.getDrinkingFrom(), 10F, 10F);
-                }
+                BlockPos target = entityPos.offset(facing);
+                if (!faceForAnimation(drinkYaw(target))) return false;
+                this.setDrinkingFrom(target);
             }
             return test;
         }
@@ -928,6 +916,11 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         this.moveForward *= 0.98F;
         this.randomYawVelocity *= 0.9F;
         //this.updateElytra();
+        // Keep the target in reach without cancelling momentum or external pushes.
+        if (aimingThisTick()) {
+            this.moveStrafing = 0F;
+            this.moveForward = 0F;
+        }
         this.travel(this.moveStrafing, this.moveVertical, this.moveForward);
         this.world.profiler.endSection();
         this.world.profiler.startSection("push");

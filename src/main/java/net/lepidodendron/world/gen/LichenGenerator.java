@@ -2,9 +2,9 @@ package net.lepidodendron.world.gen;
 
 import net.lepidodendron.block.BlockLichen;
 import net.lepidodendron.util.Functions;
+import net.lepidodendron.block.BlockLavaCobbleMolten;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockDirectional;
-import net.minecraft.block.material.Material;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.EnumFacing;
@@ -39,26 +39,19 @@ public class LichenGenerator extends WorldGenerator
             int k = position.getY() + rand.nextInt(4) - rand.nextInt(4);
             int l = position.getZ() + rand.nextInt(4) - rand.nextInt(4);
 
-            if (k >= Functions.getAdjustedSeaLevel(worldIn, new BlockPos(j, k, l)) && this.Lichen.canPlaceBlockAt(worldIn, new BlockPos(j, k, l))
-            	&& (worldIn.getBlockState(new BlockPos(j, k, l)).getMaterial().isReplaceable())
-					&& (worldIn.getBlockState(new BlockPos(j, k, l)).getMaterial() != Material.WATER)
-					&& (worldIn.getBlockState(new BlockPos(j, k, l)).getMaterial() != Material.LAVA) ){
-				//figure out a position and facing to place this at!
-				for (EnumFacing enumfacing : FACING.getAllowedValues())
-		        {
-		        	BlockPos pos = new BlockPos(j, k, l);
-		        	//if (enumfacing == EnumFacing.NORTH) {pos = new BlockPos(j, k, l + 1);}
-		        	//if (enumfacing == EnumFacing.SOUTH) {pos = new BlockPos(j, k, l - 1);}
-		        	//if (enumfacing == EnumFacing.EAST) {pos = new BlockPos(j - 1, k, l);}
-		        	//if (enumfacing == EnumFacing.WEST) {pos = new BlockPos(j + 1, k, l);}
+            if (k < 0 || k >= worldIn.getHeight()) continue;
+            BlockPos pos = new BlockPos(j, k, l);
+            if (k < Functions.getAdjustedSeaLevel(worldIn, pos) || !worldIn.isAirBlock(pos)
+                    || !worldIn.canSeeSky(pos) || !this.Lichen.canPlaceBlockAt(worldIn, pos)) continue;
 
-		            if (BlockLichen.BlockCustom.canPlaceAt(worldIn, pos, enumfacing)
-		            	&& worldIn.canSeeSky(pos))
-		            {
-		                Functions.setBlockStateAndCheckForDoublePlant(worldIn,pos, this.state.withProperty(FACING, enumfacing), 3);
-		                return true;
-		            }
-		        }
+            // The random offset can cross a biome boundary even within a single chunk.
+            if (BlockLichen.lichenAttempts(worldIn.getBiome(pos), worldIn.provider.getDimension()) == 0) continue;
+            for (EnumFacing facing : FACING.getAllowedValues()) {
+                if (worldIn.getBlockState(pos.offset(facing.getOpposite())).getBlock() == BlockLavaCobbleMolten.block) continue;
+                if (BlockLichen.BlockCustom.canPlaceAt(worldIn, pos, facing)) {
+                    Functions.setBlockStateAndCheckForDoublePlant(worldIn, pos, state.withProperty(FACING, facing), 3);
+                    return true;
+                }
             }
         }
         return true;

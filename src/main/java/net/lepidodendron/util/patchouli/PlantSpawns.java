@@ -65,27 +65,27 @@ public class PlantSpawns {
                 break;
 
             case 5:
-                plantList = AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants();
+                plantList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCarboniferousCleanedFossilsPlants());
                 break;
 
             case 6:
-                plantList = AcidBathOutputPlants.getPermianCleanedFossilsPlants();
+                plantList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getPermianCleanedFossilsPlants());
                 break;
 
             case 7:
-                plantList = AcidBathOutputPlants.getTriassicCleanedFossilsPlants();
+                plantList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getTriassicCleanedFossilsPlants());
                 break;
 
             case 8:
-                plantList = AcidBathOutputPlants.getJurassicCleanedFossilsPlants();
+                plantList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getJurassicCleanedFossilsPlants());
                 break;
 
             case 9:
-                plantList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly();
+                plantList = PlantBiomeLists.withSmallFungi(AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsEarly());
                 break;
 
             case 10:
-                plantList = AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsLate();
+                plantList = PlantBiomeLists.lateCretaceousPlants();
                 break;
 
             case 11:
@@ -113,7 +113,14 @@ public class PlantSpawns {
             if (type == 2) {
                 //icons:
                 if (from < plantListInterim.size()) {
-                    return plantListInterim.get(from).getIconPath();
+                    String icon = plantListInterim.get(from).getIconPath();
+                    // Reuse the block artwork for book entries without separate fossil icons.
+                    switch (icon) {
+                        case "paleopedia:textures/items/vine_icon.png": return "minecraft:textures/blocks/vine.png";
+                        case "paleopedia:textures/items/azure_bluet_icon.png": return "minecraft:textures/blocks/flower_houstonia.png";
+                        case "paleopedia:textures/items/fungi_icon.png": return "lepidodendron:textures/blocks/fungus_1.png";
+                        default: return icon;
+                    }
                 }
                 else {
                     return "";
@@ -380,6 +387,11 @@ public class PlantSpawns {
     }
 
     public static String getAmendedAdv(String string) {
+        switch (string) {
+            case "minecraft:textures/blocks/vine.png": return "vine";
+            case "minecraft:textures/blocks/flower_houstonia.png": return "azure_bluet";
+            case "lepidodendron:textures/blocks/fungus_1.png": return "fungi";
+        }
         if (string.equalsIgnoreCase("sea_grass")) {
             return "seagrass";
         }

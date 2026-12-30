@@ -72,6 +72,42 @@ public final class ModelTurn {
         return true;
     }
 
+    private static float bodyStep(EntityPrehistoricFloraTurningBase mob, float delta, float rate, boolean following) {
+        float speed = rate > 0F ? rate : Math.max(0.01F, mob.getDefaultBodyTurnRate());
+        if (Math.abs(delta) < Math.min(0.25F, speed)) return delta;
+        float ease = MathHelper.clamp(mob.getBodyTurnEasing(), 0.001F, 1F);
+        return following ? MathHelper.clamp(delta * ease, -speed, speed) : 0F;
+    }
+
+    // A dedicated server cannot read a client's renderYawOffset. Follow the same
+    // turn curve and allow for the tracking packet and client interpolation.
+    static final class TargetFacing {
+        private float body;
+        private boolean following;
+        private int settled;
+
+        void update(EntityPrehistoricFloraTurningBase mob) {
+            float yaw = mob.rotationYaw;
+            if (mob.ticksExisted <= 1 || mob.isRiding()) {
+                body = yaw;
+                following = false;
+                settled = 0;
+            }
+            float delta = MathHelper.wrapDegrees(yaw - body);
+            body = MathHelper.wrapDegrees(body + bodyStep(mob, delta, mob.getModelTurnRate(), following));
+            float lag = Math.abs(MathHelper.wrapDegrees(yaw - body));
+            following = lag > 0.01F;
+            settled = lag <= 1F ? Math.min(6, settled + 1) : 0;
+        }
+
+        boolean ready(EntityPrehistoricFloraTurningBase mob, float target) {
+            return settled >= 6 && Math.abs(MathHelper.wrapDegrees(target - body)) <= 1F
+                    && Math.abs(MathHelper.wrapDegrees(target - mob.rotationYaw)) <= 1F
+                    && Math.abs(MathHelper.wrapDegrees(target - mob.renderYawOffset)) <= 1F
+                    && Math.abs(MathHelper.wrapDegrees(target - mob.rotationYawHead)) <= 1F;
+        }
+    }
+
     static final class Turn {
         private float previousLead, lead;
         private boolean following;
@@ -83,14 +119,11 @@ public final class ModelTurn {
 
         float advance(EntityPrehistoricFloraTurningBase mob, float delta, float ahead, float rate) {
             previousLead = lead;
-            float speed = rate > 0F ? rate : Math.max(0.01F, mob.getDefaultBodyTurnRate());
             float anticipation = Math.max(0F, mob.getHeadAnticipationLimit());
             float headSpeed = Math.max(0F, mob.getHeadTurnRate());
             float limit = Math.max(0F, mob.getMaxHeadLead());
-            float bodyEase = MathHelper.clamp(mob.getBodyTurnEasing(), 0.001F, 1F);
             float headEase = MathHelper.clamp(mob.getHeadTurnEasing(), 0.001F, 1F);
-            float bodyStep = following ? MathHelper.clamp(delta * bodyEase, -speed, speed) : 0F;
-            if (Math.abs(delta) < Math.min(0.25F, speed)) bodyStep = delta;
+            float bodyStep = bodyStep(mob, delta, rate, following);
             float error = delta + MathHelper.clamp(ahead, -anticipation, anticipation) - lead;
             float headStep = Math.abs(error) < Math.min(0.25F, headSpeed) ? error : MathHelper.clamp(error * headEase, -headSpeed, headSpeed);
             lead = MathHelper.clamp(lead + headStep - bodyStep, -limit, limit);

@@ -39,6 +39,10 @@ public class GrappleAI extends EntityAIBase {
             this.entity.willGrapple=false;
             return false;
         }
+        if (inReach(target)) {
+            this.currentPath = null;
+            return true;
+        }
         this.currentPath = this.entity.getNavigator().getPathToEntityLiving(target);
         return this.currentPath != null;
     }
@@ -46,12 +50,19 @@ public class GrappleAI extends EntityAIBase {
     @Override
     public boolean shouldContinueExecuting() {
         Entity entity = this.entity.getGrappleTarget();
-        return this.entity.willGrapple && entity != null && (entity.isEntityAlive() && (!this.memory ? !this.entity.getNavigator().noPath() : this.entity.isWithinHomeDistanceFromPosition(entity.getPosition())));
+        return this.entity.willGrapple && entity != null && entity.isEntityAlive()
+                && this.entity.getAttackTarget() == null && this.entity.getEatTarget() == null
+                && (inReach(entity) || (!this.memory ? !this.entity.getNavigator().noPath()
+                : this.entity.isWithinHomeDistanceFromPosition(entity.getPosition())));
+    }
+
+    private boolean inReach(Entity target) {
+        return this.entity.getGrappleBoundingBox().intersects(target.getEntityBoundingBox());
     }
 
     @Override
     public void startExecuting() {
-        if (this.entity.getControllingPassenger() == null) {
+        if (this.currentPath != null && this.entity.getControllingPassenger() == null) {
             this.entity.getNavigator().setPath(this.currentPath, this.speed);
         }
     }
@@ -68,10 +79,8 @@ public class GrappleAI extends EntityAIBase {
         if (target == null) {
             return;
         }
-        if (this.entity.getControllingPassenger() == null) {
-            this.entity.getNavigator().tryMoveToEntityLiving(target, this.speed);
-        }
-        if (this.entity.getGrappleBoundingBox().intersects(target.getEntityBoundingBox())) {
+        if (inReach(target)) {
+            if (!this.entity.faceForGrapple(target)) return;
             this.entity.grappleEntityAsMob(target);
             if (this.grappleAnimation != null) {
                 if (this.entity.getAnimation() != this.grappleAnimation) {
@@ -82,6 +91,9 @@ public class GrappleAI extends EntityAIBase {
             }
 
         } else {
+            if (this.entity.getControllingPassenger() == null) {
+                this.entity.getNavigator().tryMoveToEntityLiving(target, this.speed);
+            }
             if (!(this.entity instanceof EntityPrehistoricFloraLandBase)) {
                 this.entity.getLookHelper().setLookPositionWithEntity(target, 30.0F, 30.0F);
             }

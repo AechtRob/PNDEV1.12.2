@@ -93,6 +93,16 @@ public final class MinecraftLifeConfig {
                     row = "plants/fungi" + (split < 0 ? "" : row.substring(split));
                     changed = true;
                 }
+                // Upgrade only the old shipped rule. Preserve edited and removed entries.
+                if (row.equals("plants/lichen=@COLD,@SNOWY,!@DEAD,!@VOID|||")) {
+                    for (String rule : defaults) {
+                        if (rule.startsWith("plants/lichen=")) {
+                            row = rule;
+                            changed = true;
+                            break;
+                        }
+                    }
+                }
                 merged.add(row);
             }
             if (changed) prop.set(merged.toArray(new String[0]));

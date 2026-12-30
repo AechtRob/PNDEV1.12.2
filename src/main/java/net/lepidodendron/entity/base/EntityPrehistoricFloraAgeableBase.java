@@ -239,12 +239,54 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
 
     public int getHomeCooldown() { return this.homeCooldown;}
 
+    private final ModelTurn.TargetFacing targetFacing = new ModelTurn.TargetFacing();
+    private int aimTick = -1;
+    private float aimYaw;
+
+    protected boolean aimingThisTick() {
+        return !world.isRemote && aimTick == ticksExisted && hurtTime == 0 && getAttackTarget() == null;
+    }
+
+    protected boolean faceForAnimation(float yaw) {
+        // Drinking and grazing can both be considered on the same tick.
+        if (aimingThisTick()) return false;
+        if (willGrapple && grappleTarget != null && grappleTarget.isEntityAlive()
+                && getGrappleBoundingBox().intersects(grappleTarget.getEntityBoundingBox())) return false;
+        return requestFacing(yaw);
+    }
+
+    private boolean requestFacing(float yaw) {
+        if (world.isRemote || hurtTime > 0 || getAttackTarget() != null || getAnimation() != NO_ANIMATION) return false;
+        getNavigator().clearPath();
+        aimTick = ticksExisted;
+        aimYaw = yaw;
+        return targetFacing.ready(this, yaw);
+    }
+
+    public boolean faceForGrapple(Entity target) {
+        float yaw = (float) Math.toDegrees(Math.atan2(target.posZ - posZ, target.posX - posX)) - 90F;
+        if (!requestFacing(yaw)) return false;
+        if (!(target instanceof EntityPrehistoricFloraAgeableBase)) return true;
+        EntityPrehistoricFloraAgeableBase other = (EntityPrehistoricFloraAgeableBase) target;
+        if (other.getGrappleTarget() != this) return true;
+        return other.getAnimation() == other.getGrappleAnimation()
+                || (other.getAnimation() == NO_ANIMATION && other.hurtTime == 0
+                && other.getAttackTarget() == null && other.targetFacing.ready(other, yaw + 180F));
+    }
+
     @Override
     public void onUpdate() {
+        float facing = rotationYaw;
+        if (!world.isRemote) targetFacing.update(this);
         if (!this.updateBlocked) {
             this.ticksExistedAnimated += this.animSpeedAdder();
         }
         super.onUpdate();
+        // Reapply after move/look helpers, only while the target is validated each tick.
+        if (aimingThisTick() && getAnimation() == NO_ANIMATION) {
+            rotationYaw = ModelTurn.step(facing, aimYaw, 10F);
+            renderYawOffset = rotationYawHead = rotationYaw;
+        }
     }
 
     public int animSpeedAdder() {

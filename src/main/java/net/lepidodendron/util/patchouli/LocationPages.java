@@ -410,6 +410,8 @@ public class LocationPages extends BookPage {
             case "archean_beach": return "archean_tide_pools";
             case "cambrian_estuary_helper": return "cambrian_estuary";
             case "cambrian_foreshore_dry": return "cambrian_foreshore";
+            case "carboniferous_creek_cold_savanna": return "carboniferous_cold_savanna";
+            case "carboniferous_creek_polar": return "carboniferous_polar_lakes";
             case "carboniferous_estuary_helper": return "carboniferous_estuary";
             case "carboniferous_hills_edge": return "carboniferous_hills";
             case "carboniferous_polar_desert_edge": return "carboniferous_polar_desert";
@@ -531,6 +533,7 @@ public class LocationPages extends BookPage {
             case "permian_creek_lowlands_floodplain_brake": return "permian_lowlands_floodplain_brake";
             case "permian_creek_lowlands_forest": return "permian_lowlands_forest";
             case "permian_creek_stony":
+            case "permian_stony_depression_rim":
             case "permian_stony_plains_spikes": return "permian_stony_plains";
             case "permian_creek_temperate_glossopteris": return "permian_temperate_glossopteris";
             case "permian_creek_wetlands_fern_copse":

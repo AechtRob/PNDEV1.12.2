@@ -225,6 +225,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getDevonianCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSphenophyllales.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockSphenophyllales1.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAdoketophyton.block).toString(),
@@ -517,6 +518,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getTriassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockBacterialCrust.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockGlossophyllumSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
@@ -657,6 +659,7 @@ public class AcidBathOutputPlants {
 
     public static String[] getJurassicCleanedFossilsPlants() {
         String[] resLoc = {
+                ForgeRegistries.BLOCKS.getKey(BlockLichen.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAngiopteris.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockDicroidiumOSapling.block).toString(),
                 ForgeRegistries.BLOCKS.getKey(BlockAnomozamitesSapling.block).toString(),

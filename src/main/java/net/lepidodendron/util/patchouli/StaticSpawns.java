@@ -89,7 +89,7 @@ public class StaticSpawns {
                 break;
 
             case 10:
-                staticsList = AcidBathOutputStatics.getCretaceousCleanedFossilsStaticsLate();
+                staticsList = PlantBiomeLists.lateCretaceousStatics();
                 break;
 
             case 11:

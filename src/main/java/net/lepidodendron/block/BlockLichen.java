@@ -5,11 +5,7 @@ import net.lepidodendron.*;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.creativetab.TabLepidodendronMisc;
 import net.lepidodendron.util.CustomTrigger;
-import net.lepidodendron.util.EnumBiomeTypeCarboniferous;
 import net.lepidodendron.util.ModTriggers;
-import net.lepidodendron.world.biome.carboniferous.BiomeCarboniferous;
-import net.lepidodendron.world.biome.cretaceous.BiomeCretaceousEarly;
-import net.lepidodendron.world.biome.permian.BiomePermian;
 import net.lepidodendron.world.gen.LichenGenerator;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockDirectional;
@@ -70,72 +66,105 @@ public class BlockLichen extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:lichen", "inventory"));
 	}
 
+	public static int lichenAttempts(Biome biome, int dimension) {
+		String id = biome.getRegistryName().toString();
+		if (dimension == 0) {
+			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.DEAD)
+					|| BiomeDictionary.hasType(biome, BiomeDictionary.Type.VOID)) return 0;
+			if ("minecraft:stone_beach".equals(id)) return 38;
+			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.MESA)) return 10;
+			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.MOUNTAIN)) return 28;
+			return BiomeDictionary.hasType(biome, BiomeDictionary.Type.COLD)
+					|| BiomeDictionary.hasType(biome, BiomeDictionary.Type.SNOWY) ? 20 : 0;
+		}
+
+		switch (id) {
+			// Exposed rock
+			case "lepidodendron:devonian_spikes":
+			case "lepidodendron:carboniferous_hills_high":
+			case "lepidodendron:permian_stony_depression_rim":
+			case "lepidodendron:permian_stony_plains":
+			case "lepidodendron:permian_stony_plains_spikes":
+			case "lepidodendron:jurassic_boulders":
+			case "lepidodendron:jurassic_outcrops_edge":
+			case "lepidodendron:jurassic_outcrops":
+			case "lepidodendron:cretaceous_early_yixian_highland":
+			case "lepidodendron:cretaceous_early_ocean_crags":
+			case "lepidodendron:cretaceous_early_ocean_crags_noroost":
+				return 38;
+			// Mountains and cliffs
+			case "lepidodendron:devonian_hypersaline_sinkhole":
+			case "lepidodendron:devonian_hypersaline_sinkhole_transition":
+			case "lepidodendron:devonian_mountains":
+			case "lepidodendron:devonian_mountains_early":
+			case "lepidodendron:permian_highlands":
+			case "lepidodendron:permian_mountains":
+			case "lepidodendron:triassic_mountains":
+			case "lepidodendron:jurassic_island_large":
+			case "lepidodendron:jurassic_island_large_roost":
+			case "lepidodendron:jurassic_southern_taiga_hills":
+			case "lepidodendron:cretaceous_early_austro_antarctic_coastal_cliffs":
+			case "lepidodendron:cretaceous_early_austro_antarctic_coastal_cliffs_noroost":
+			case "lepidodendron:cretaceous_early_beach_asia_craggy":
+			case "lepidodendron:cretaceous_early_creek_austro_antarctic_coastal_cliffs":
+			case "lepidodendron:cretaceous_early_creek_beach_asia_craggy":
+			case "lepidodendron:cretaceous_early_yixian_mountains":
+			case "lepidodendron:cretaceous_early_namerica_mountains":
+				return 28;
+			// Cold steppe and polar habitats
+			case "lepidodendron:carboniferous_cold_savanna":
+			case "lepidodendron:carboniferous_creek_cold_savanna":
+			case "lepidodendron:carboniferous_creek_polar":
+			case "lepidodendron:carboniferous_polar_desert":
+			case "lepidodendron:carboniferous_polar_desert_edge":
+			case "lepidodendron:carboniferous_polar_lakes":
+			case "lepidodendron:carboniferous_polar_desert_spikes":
+				return 20;
+			// Mixed rock and vegetation
+			case "lepidodendron:carboniferous_hills":
+			case "lepidodendron:carboniferous_hills_edge":
+			case "lepidodendron:permian_cold_glossopteris_forest_craggy":
+			case "lepidodendron:triassic_gondwanan_forest_crags":
+			case "lepidodendron:triassic_volcanic_islands":
+			case "lepidodendron:jurassic_coniferous_mountains":
+			case "lepidodendron:jurassic_rough_hills":
+			case "lepidodendron:jurassic_southern_taiga_basalt":
+			case "lepidodendron:cretaceous_early_asia_yixian_foothills":
+			case "lepidodendron:cretaceous_early_namerica_foothills":
+				return 16;
+			// Arid terrain
+			case "lepidodendron:permian_arid_hills":
+			case "lepidodendron:triassic_desert_plateau":
+			case "lepidodendron:triassic_desert_plateau_broken":
+			case "lepidodendron:triassic_desert_plateau_canyons":
+			case "lepidodendron:triassic_desert_rocky":
+			case "lepidodendron:cretaceous_early_africa":
+			case "lepidodendron:cretaceous_early_barren_hills":
+			case "lepidodendron:cretaceous_early_samerica_arid_spikes":
+			case "lepidodendron:cretaceous_early_samerica_sandy_desert_spikes":
+				return 10;
+			default:
+				return 0;
+		}
+	}
+
 	@Override
 	public void generateWorld(Random random, int chunkX, int chunkZ, World world, int dimID, IChunkGenerator cg, IChunkProvider cp) {
-
-		boolean biomeCriteria = false;
 		Biome biome = world.getBiome(new BlockPos(chunkX + 15, 0, chunkZ + 15));
-		if (biome instanceof BiomeCarboniferous) {
-			BiomeCarboniferous biomeCarboniferous = (BiomeCarboniferous) biome;
-			if (biomeCarboniferous.getBiomeType() == EnumBiomeTypeCarboniferous.Ice
-				|| biomeCarboniferous.getBiomeType() == EnumBiomeTypeCarboniferous.Savanna) {
-				biomeCriteria = true;
-			}
-		}
-		if (biome instanceof BiomePermian) {
-			if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_stony_plains")
-				|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_stony_plains_spikes")) {
-				biomeCriteria = true;
-			}
-		}
-		if (biome instanceof BiomeCretaceousEarly) {
-			if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_yixian_highland")
-				|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_ocean_crags")) {
-				biomeCriteria = true;
-			}
-		}
-
-		else if (dimID == 0) {
-			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.COLD))
-				biomeCriteria = true;
-			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.SNOWY))
-				biomeCriteria = true;
-			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.DEAD))
-				biomeCriteria = false;
-			if (BiomeDictionary.hasType(biome, BiomeDictionary.Type.VOID))
-				biomeCriteria = false;
-		}
-		else {
-			biomeCriteria = false;
-		}
-		if (!biomeCriteria)
-			return;
-
-		int GenChance = 20;
-		//double GenMultiplier = LepidodendronConfigPlants.multiplierTmesipteris;
-		if (dimID == LepidodendronConfig.dimCarboniferous) {
-			GenChance = 38;
-		}
-		if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:permian_stony_plains_spikes")) {
-			GenChance = 38;
-		}
-		if (biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_yixian_highland")
-			|| biome.getRegistryName().toString().equalsIgnoreCase("lepidodendron:cretaceous_early_ocean_crags")) {
-			GenChance = 38;
-		}
-		//if (GenMultiplier < 0) {GenMultiplier = 0;}
-		GenChance = Math.min(100, (int) Math.round((double) GenChance));
-		//Is this a transformed biome?
+		int attempts = lichenAttempts(biome, dimID);
+		if (attempts == 0) return;
 		if (LepidodendronDecorationHandler.matchBiome(biome, LepidodendronConfigPlants.genTransformBiomes)) {
-			//if (biome.getRegistryName().toString().substring(0, biome.getRegistryName().toString().indexOf(":")).equalsIgnoreCase("minecraft"))
-			GenChance = Math.min(GenChance * 10, 100);
+			attempts = Math.min(attempts * 10, 100);
 		}
 
-		for (int i = 0; i < (int) GenChance; i++) {
-			int l6 = chunkX + random.nextInt(16) + 8;
-			int i11 = random.nextInt(128);
-			int l14 = chunkZ + random.nextInt(16) + 8;
-			(new LichenGenerator((Block) block)).generate(world, random, new BlockPos(l6, i11, l14));
+		LichenGenerator generator = new LichenGenerator(block);
+		for (int i = 0; i < attempts; i++) {
+			int x = chunkX + random.nextInt(16) + 8;
+			int y = random.nextInt(128);
+			int z = chunkZ + random.nextInt(16) + 8;
+			// Slide the sampling window up to include high mountain surfaces.
+			y += Math.max(0, Math.min(world.getHeight() - 128, world.getHeight(x, z) - 124));
+			generator.generate(world, random, new BlockPos(x, y, z));
 		}
 	}
 
@@ -1470,7 +1499,7 @@ public class BlockLichen extends ElementsLepidodendronMod.ModElement {
 	    public void addInformation(ItemStack stack, World player, List<String> tooltip, ITooltipFlag advanced) {
 	        if (LepidodendronConfig.showTooltips) {
 			tooltip.add("Type: Symbiotic algae and fungi");
-			tooltip.add("Periods: [Devonian - ] Carboniferous - Permian [ - Triassic - Jurassic - ] Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
+			tooltip.add("Periods: Devonian - Carboniferous - Permian - Triassic - Jurassic - Early Cretaceous - Late Cretaceous - Paleogene - Neogene - Pleistocene - present");
 	        tooltip.add("Note: Spreads to surrounding block faces.");}
 	        super.addInformation(stack, player, tooltip, advanced);
 	    }

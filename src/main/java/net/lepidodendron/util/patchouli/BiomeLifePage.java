@@ -57,6 +57,9 @@ public class BiomeLifePage implements IComponentProcessor {
         BookEntry plant = entry(path);
         if (plant == null) return null;
         String name = plant.getName();
+        if ("vine".equals(id) || "azure_bluet".equals(id) || "fungi".equals(id)) {
+            return "$(l:" + path + ")" + name + "$(/l)";
+        }
         if (!(name.startsWith("Algae, ") || name.startsWith("Araucaria, ") || name.startsWith("Reef, ") || name.startsWith("Fern, ") || name.startsWith("Treefern, ")
                 || name.startsWith("Gigantopterid, ") || name.startsWith("Pine, ") || name.startsWith("Rose, ") || name.startsWith("Caytoniales, ")
                 || name.startsWith("Cypress, ") || name.startsWith("Sphenophyllales, ") || name.startsWith("Horsetail, ") || name.startsWith("Cycad, ") || name.startsWith("Equisetites, "))) return null;

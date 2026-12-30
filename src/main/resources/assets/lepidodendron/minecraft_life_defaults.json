@@ -232,7 +232,7 @@
     "plants/jungle_sapling=minecraft:mutated_jungle",
     "plants/jungle_sapling=minecraft:mutated_jungle_edge",
     "plants/leafy_brown_algae=@OCEAN,@BEACH,!@DEAD,!@VOID|dimModernSeaBlockLife|weightBrownLeafyAlgae|genBrownLeafyAlgae",
-    "plants/lichen=@COLD,@SNOWY,!@DEAD,!@VOID|||",
+    "plants/lichen=@COLD,@SNOWY,@MOUNTAIN,@MESA,minecraft:stone_beach,!@DEAD,!@VOID,!@NETHER,!@END|||",
     "plants/lilac=lepidodendron:appleorchard",
     "plants/lilac=minecraft:birch_forest",
     "plants/lilac=minecraft:birch_forest_hills",

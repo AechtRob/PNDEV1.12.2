@@ -18,6 +18,31 @@ public class PlantBiomeLists {
                 ? " - present" : " [ - present]";
     }
 
+    // Small fungi generate in these periods but have no fossil drop.
+    static String[] withSmallFungi(String[] fossils) {
+        return withGeneratedLife(fossils, "lepidodendron:fungi");
+    }
+
+    // Late Cretaceous has dimension lists only. Include generated life without adding fossil drops.
+    static String[] lateCretaceousPlants() {
+        return withGeneratedLife(net.lepidodendron.util.AcidBathOutputPlants.getCretaceousCleanedFossilsPlantsLate(),
+                "lepidodendron:furcifolium", "lepidodendron:pachypteris", // unsuffixed ID is Weichselia
+                "lepidodendron:chestnut_sapling", "lepidodendron:cercidiphyllum_sapling",
+                "minecraft:vine", "lepidodendron:fungi", "minecraft:azure_bluet");
+    }
+
+    static String[] lateCretaceousStatics() {
+        return withGeneratedLife(net.lepidodendron.util.AcidBathOutputStatics.getCretaceousCleanedFossilsStaticsLate(),
+                "lepidodendron:bivalve_caprina", "lepidodendron:bivalve_texicaprina",
+                "lepidodendron:bivalve_epidiceras", "lepidodendron:crinoid_hemicrinus");
+    }
+
+    private static String[] withGeneratedLife(String[] fossils, String... generated) {
+        Set<String> ids = new LinkedHashSet<>(java.util.Arrays.asList(fossils));
+        java.util.Collections.addAll(ids, generated);
+        return ids.toArray(new String[0]);
+    }
+
     static List<String> entriesFor(String path) {
         return BIOME_ENTRIES.getOrDefault(path, java.util.Collections.emptyList());
     }
@@ -157,7 +182,8 @@ public class PlantBiomeLists {
                 "statics/haootia", "statics/hapsidophyllas", "statics/helicolocellus",
                 "statics/hylaecullulus", "statics/palaeopascichnid", "statics/paracharnia",
                 "statics/parviscopa", "statics/primocandelabrum", "statics/rangea",
-                "statics/swartpuntia", "statics/tribrachidium");
+                "statics/swartpuntia", "statics/tribrachidium",
+                "statics/bradgatia");
         biome("precambrian_biomes/proterozoic_hills", "plants/bacterial_layer");
         biome("precambrian_biomes/proterozoic_rift",
                 "plants/bacterial_crust");
@@ -266,7 +292,8 @@ public class PlantBiomeLists {
                 "statics/cystoid_bolboporites", "statics/cystoid_echinosphaerites", "statics/dendrograptus",
                 "statics/dictyonema", "statics/orthograptus", "statics/reef_stromatoporoidea",
                 "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
-                "statics/tabulata", "statics/tentaculita");
+                "statics/tabulata", "statics/tentaculita",
+                "plants/bacterial_crust");
         biome("ordovician_biomes/ordovician_beach_frozen",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -277,7 +304,9 @@ public class PlantBiomeLists {
                 "statics/cystoid_aristocystites", "statics/cystoid_echinosphaerites", "statics/dendrograptus",
                 "statics/dictyonema", "statics/fenestella", "statics/rugosa",
                 "statics/sea_pen", "statics/seaanemone", "statics/tabulata",
-                "statics/tentaculita");
+                "statics/tentaculita",
+                "plants/stromatolite", "statics/aulacera", "statics/crinoid_caryocrinites",
+                "statics/orthograptus", "statics/reef_stromatoporoidea");
         biome("ordovician_biomes/ordovician_bog",
                 "plants/algae_green", "plants/bacterial_crust", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -313,9 +342,14 @@ public class PlantBiomeLists {
                 "statics/rugosa", "statics/seaanemone", "statics/tabulata",
                 "statics/tentaculita");
         biome("ordovician_biomes/ordovician_land",
-                "plants/bacterial_crust", "plants/green_filamentous_algae");
+                "plants/bacterial_crust", "plants/green_filamentous_algae",
+                "plants/algae_green", "plants/dollyphyton", "plants/edwardsiphyton",
+                "plants/green_crusted_algae", "plants/green_sprouting_algae", "plants/piled_algae",
+                "plants/stalked_algae");
         biome("ordovician_biomes/ordovician_land_frozen",
-                "plants/green_filamentous_algae");
+                "plants/green_filamentous_algae",
+                "plants/algae_green", "plants/green_crusted_algae", "plants/green_sprouting_algae",
+                "plants/piled_algae", "plants/stalked_algae");
         biome("ordovician_biomes/ordovician_sea",
                 "plants/algae_green", "plants/algae_red", "plants/dollyphyton",
                 "plants/edwardsiphyton", "plants/girvanella", "plants/green_codium_algae",
@@ -406,6 +440,20 @@ public class PlantBiomeLists {
     }
 
     private static void silurian() {
+        biome("silurian_biomes/silurian_beach_sand",
+                "plants/algae_green", "plants/algae_red", "plants/baragwanathia",
+                "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
+                "plants/green_sprouting_algae", "plants/piled_algae", "plants/red_leafy_algae",
+                "plants/red_tufted_algae", "plants/stalked_algae", "plants/stromatolite",
+                "statics/bivalve_cream", "statics/bivalve_grey", "statics/bivalve_tall",
+                "statics/blastoids", "statics/brachiopod_orthid", "statics/brachiopod_spiriferid",
+                "statics/carduispongia", "statics/choia", "statics/conulariid",
+                "statics/cornulitida", "statics/crinoid_callicrinus", "statics/crinoid_caryocrinites",
+                "statics/crinoid_cyathocrinus", "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites",
+                "statics/crinoid_pisocrinus", "statics/crinoid_siphonocrinus", "statics/cystoid_pseudocrinites",
+                "statics/dictyonema", "statics/fenestella", "statics/reef_stromatoporoidea",
+                "statics/rugosa", "statics/sea_pen", "statics/seaanemone",
+                "statics/tabulata", "statics/tentaculita");
         biome("silurian_biomes/silurian_hills",
                 "plants/green_filamentous_algae");
         biome("silurian_biomes/silurian_beach",
@@ -446,7 +494,9 @@ public class PlantBiomeLists {
         biome("silurian_biomes/silurian_creek_inland",
                 "plants/algae_green", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_sprouting_algae", "plants/nematophyta", "plants/piled_algae",
-                "plants/slimy_algae", "plants/stalked_algae");
+                "plants/slimy_algae", "plants/stalked_algae",
+                "plants/ancient_moss", "plants/cooksonia", "plants/prototaxites",
+                "plants/tichavekia", "plants/zosterophyllum");
         biome("silurian_biomes/silurian_lagoon",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/baragwanathia", "plants/girvanella", "plants/green_codium_algae",
@@ -481,7 +531,9 @@ public class PlantBiomeLists {
                 "statics/cystoid_pseudocrinites", "statics/dictyonema", "statics/fenestella",
                 "statics/reef_stromatoporoidea", "statics/rugosa", "statics/sea_pen",
                 "statics/seaanemone", "statics/tabulata", "statics/tentaculita");
-        biome("silurian_biomes/silurian_sands", "plants/bacterial_crust");
+        biome("silurian_biomes/silurian_sands", "plants/bacterial_crust",
+                "plants/green_sprouting_algae", "plants/nematophyta", "plants/piled_algae",
+                "plants/stalked_algae");
         biome("silurian_biomes/silurian_sea",
                 "plants/algae_green", "plants/algae_red", "plants/girvanella",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -546,13 +598,20 @@ public class PlantBiomeLists {
 
     private static void devonian() {
         biome("devonian_biomes/devonian_spikes",
-                "plants/green_filamentous_algae");
+                "plants/green_filamentous_algae", "plants/lichen",
+                "plants/ancient_moss", "plants/nematophyta", "plants/prototaxites",
+                "plants/selaginella", "plants/xenocladia");
         biome("devonian_biomes/devonian_beach",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_grey",
-                "statics/bivalve_megalodon", "statics/bivalve_tall", "statics/reef_coral");
+                "statics/bivalve_megalodon", "statics/bivalve_tall", "statics/reef_coral",
+                "plants/ancient_moss", "plants/selaginella", "statics/blastoids",
+                "statics/conulariid", "statics/cornulitida", "statics/crinoid_callicrinus",
+                "statics/crinoid_encrinus", "statics/crinoid_eucalyptocrinites", "statics/dictyonema",
+                "statics/fenestella", "statics/reef_stromatoporoidea", "statics/rugosa",
+                "statics/sea_pen", "statics/tabulata", "statics/tentaculita");
         biome("devonian_biomes/devonian_aztec",
                 "plants/algae_green", "plants/ancient_moss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
@@ -614,7 +673,7 @@ public class PlantBiomeLists {
                 "plants/stauropteris");
         biome("devonian_biomes/devonian_hypersaline_sinkhole",
                 "plants/ancient_moss", "plants/archaeopteris", "plants/green_filamentous_algae",
-                "plants/selaginella");
+                "plants/lichen", "plants/selaginella");
         biome("devonian_biomes/devonian_lagoon",
                 "plants/algae_green", "plants/algae_red", "plants/bacterial_crust",
                 "plants/baragwanathia", "plants/drepanophycus", "plants/green_codium_algae",
@@ -641,7 +700,7 @@ public class PlantBiomeLists {
                 "plants/zosterophyllum");
         biome("devonian_biomes/devonian_mountains",
                 "plants/ancient_moss", "plants/archaeopteris", "plants/green_filamentous_algae",
-                "plants/rellimia", "plants/rhacophyton", "plants/selaginella",
+                "plants/lichen", "plants/rellimia", "plants/rhacophyton", "plants/selaginella",
                 "plants/stauropteris");
         biome("devonian_biomes/devonian_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/green_codium_algae",
@@ -752,7 +811,10 @@ public class PlantBiomeLists {
                 "plants/lepidosigillaria", "plants/omprelostrobus", "plants/piled_algae",
                 "plants/sigillaria", "plants/slimy_algae", "plants/sphenophyllales",
                 "plants/sphenopteris", "plants/stalked_algae", "plants/sublepidodendron",
-                "plants/xihuphyllum", "plants/xinhangia");
+                "plants/xihuphyllum", "plants/xinhangia",
+                "plants/archaeocalamites", "plants/archaeopteris", "plants/liverwort",
+                "plants/protolepidodendropsis", "plants/pseudobornia", "plants/rhacophyton",
+                "plants/selaginella");
     }
 
     private static void carboniferous() {
@@ -787,17 +849,20 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/lichen", "plants/piled_algae", "plants/porongodendron",
                 "plants/sawdonia", "plants/slimy_algae", "plants/sphenopteris_seed",
-                "plants/stalked_algae", "plants/stauropteris", "plants/thucydia");
+                "plants/stalked_algae", "plants/stauropteris", "plants/thucydia",
+                "plants/archaeocalamites", "plants/archaeopteris", "plants/giant_horsetail",
+                "plants/sphenophyllales_1");
         biome("carboniferous_biomes/carboniferous_cold_woodland",
                 "plants/algae_green", "plants/ancient_moss", "plants/callistophytales",
                 "plants/colpodexylon", "plants/cordaites", "plants/cordaites_dry",
                 "plants/dicranophyllum", "plants/giant_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/leptophloeum",
-                "plants/lichen", "plants/liverwort", "plants/piled_algae",
+                "plants/liverwort", "plants/piled_algae",
                 "plants/rhacopteris", "plants/slimy_algae", "plants/sphenophyllales",
                 "plants/sphenophyllales_1", "plants/sphenophyllales_2", "plants/stalked_algae",
-                "plants/stauropteris", "plants/symplocopteris");
+                "plants/stauropteris", "plants/symplocopteris",
+                "plants/odontopteris", "plants/walchia");
         biome("carboniferous_biomes/carboniferous_estuary",
                 "plants/algae_green", "plants/algae_red", "plants/ancient_moss",
                 "plants/callistophytales", "plants/cordaites", "plants/eremopteris",
@@ -827,21 +892,25 @@ public class PlantBiomeLists {
                 "plants/fern_epiphyte", "plants/fungi", "plants/giant_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/lesleya", "plants/lyginopteris", "plants/nemejcopteris",
+                "plants/lesleya", "plants/lichen", "plants/lyginopteris", "plants/nemejcopteris",
                 "plants/odontopteris", "plants/piled_algae", "plants/psaronius",
                 "plants/reticulopteris", "plants/rufloria", "plants/selaginella",
                 "plants/small_fern", "plants/sphenophyllales", "plants/sphenophyllales_2",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/stauropteris",
-                "plants/tmesipteris", "plants/walchia", "plants/water_horsetail");
+                "plants/tmesipteris", "plants/walchia", "plants/water_horsetail",
+                "plants/alethopteris", "plants/archaeocalamites", "plants/cordaites",
+                "plants/marattia", "plants/medullosales", "plants/pitys",
+                "plants/zygopteridaceae");
         biome("carboniferous_biomes/carboniferous_hills_high",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/ankyropteris", "plants/dicranophyllum", "plants/eremopteris",
                 "plants/fern_epiphyte", "plants/giant_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/lesleya",
-                "plants/nemejcopteris", "plants/piled_algae", "plants/reticulopteris",
+                "plants/lichen", "plants/nemejcopteris", "plants/piled_algae", "plants/reticulopteris",
                 "plants/rufloria", "plants/small_fern", "plants/stalked_algae",
-                "plants/tmesipteris", "plants/walchia", "plants/water_horsetail");
+                "plants/tmesipteris", "plants/walchia", "plants/water_horsetail",
+                "plants/cordaites_dry", "plants/lyginopteris", "plants/pitys");
         biome("carboniferous_biomes/carboniferous_marsh",
                 "plants/algae_green", "plants/alliopteris", "plants/ancient_moss",
                 "plants/ankyropteris", "plants/archaeocalamites", "plants/bothrodendron",
@@ -855,7 +924,8 @@ public class PlantBiomeLists {
                 "plants/selaginella", "plants/sigillaria", "plants/slimy_algae",
                 "plants/sphenophyllales", "plants/sphenophyllales_1", "plants/stalked_algae",
                 "plants/stauropteris", "plants/sublepidodendron", "plants/tmesipteris",
-                "plants/water_horsetail");
+                "plants/water_horsetail",
+                "plants/psaronius", "plants/walchia", "plants/zygopteridaceae");
         biome("carboniferous_biomes/carboniferous_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -929,7 +999,9 @@ public class PlantBiomeLists {
                 "plants/sphenophyllales", "plants/sphenophyllales_1", "plants/sphenopteris",
                 "plants/stalked_algae", "plants/stauropteris", "plants/synchysidendron",
                 "plants/tmesipteris", "plants/valmeyerodendron", "plants/water_horsetail",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/marattia", "plants/psaronius", "plants/walchia",
+                "plants/zygopteridaceae");
         biome("carboniferous_biomes/carboniferous_swamp_burnt",
                 "plants/algae_green", "plants/archaeocalamites", "plants/cecropsis",
                 "plants/clubmoss", "plants/dicranophyllum", "plants/eremopteris",
@@ -948,7 +1020,8 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/pitys", "plants/sanfordiacaulis",
                 "plants/slimy_algae", "plants/sphenophyllales_1", "plants/sphenophyllales_2",
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stauropteris",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/ankyropteris", "plants/lyginopteris");
     }
 
     private static void permian() {
@@ -961,12 +1034,15 @@ public class PlantBiomeLists {
                 "statics/bivalve_grey", "statics/bivalve_megalodon", "statics/bivalve_pinna",
                 "statics/bivalve_shikamaia", "statics/bivalve_tall", "statics/conulariid",
                 "statics/crinoid_calceolispongia", "statics/fusulinid", "statics/sea_pen",
-                "statics/tabulata", "statics/tentaculita");
+                "statics/tabulata", "statics/tentaculita",
+                "plants/fern_epiphyte", "plants/giant_horsetail", "plants/green_filamentous_algae",
+                "plants/neocalamites", "plants/tmesipteris", "statics/blastoids",
+                "statics/fenestella", "statics/rugosa");
         biome("permian_biomes/permian_arid_hills",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/buriadia", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
-                "plants/green_stemmed_algae", "plants/piled_algae", "plants/stalked_algae",
+                "plants/green_stemmed_algae", "plants/lichen", "plants/piled_algae", "plants/stalked_algae",
                 "plants/walchia");
         biome("permian_biomes/permian_arid_lands",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
@@ -974,7 +1050,10 @@ public class PlantBiomeLists {
                 "plants/equisetites", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/piled_algae", "plants/polyspermophyllum", "plants/stalked_algae",
-                "plants/walchia");
+                "plants/walchia",
+                "plants/bjuvia", "plants/glossopteris", "plants/isoetes",
+                "plants/lepidopteris", "plants/phyllotheca", "plants/schizoneura",
+                "plants/water_horsetail");
         biome("permian_biomes/permian_arid_lands_lush",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/bjuvia", "plants/brachyphyllum", "plants/buriadia",
@@ -1012,11 +1091,12 @@ public class PlantBiomeLists {
                 "plants/gangamopteris", "plants/glossopteris", "plants/glossopteris_ampla",
                 "plants/glossopteris_duocaudata", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/isoetes", "plants/liverwort", "plants/palaeognetaleana",
+                "plants/isoetes", "plants/lichen", "plants/liverwort", "plants/palaeognetaleana",
                 "plants/paurodendron", "plants/phyllotheca", "plants/piled_algae",
                 "plants/rissikia", "plants/schizoneura", "plants/small_fern",
                 "plants/stalked_algae", "plants/surangephyllum", "plants/tietea",
-                "plants/wood_horsetail");
+                "plants/wood_horsetail",
+                "plants/neocalamites");
         biome("permian_biomes/permian_cold_glossopteris_forest_ocean",
                 "plants/algae_green", "plants/ancient_moss", "plants/brasilodendron",
                 "plants/cordaites", "plants/cyclodendron", "plants/gangamopteris",
@@ -1055,9 +1135,11 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/brachyphyllum", "plants/giant_horsetail",
                 "plants/glenopteris", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/isoetes", "plants/lepidopteris", "plants/piled_algae",
+                "plants/isoetes", "plants/lepidopteris", "plants/lichen", "plants/piled_algae",
                 "plants/pseudovoltzia", "plants/stalked_algae", "plants/utrechtia",
-                "plants/wachtlerina", "plants/walchia");
+                "plants/wachtlerina", "plants/walchia",
+                "plants/buriadia", "plants/glossopteris", "plants/surangephyllum",
+                "plants/thucydia");
         biome("permian_biomes/permian_lowlands",
                 "plants/algae_green", "plants/araucarioxylon", "plants/arid_horsetail",
                 "plants/baiera", "plants/bjuvia", "plants/brachyphyllum",
@@ -1124,8 +1206,9 @@ public class PlantBiomeLists {
                 "plants/ullmannia", "plants/vojnovskyales", "plants/water_horsetail",
                 "plants/wood_horsetail", "plants/zygopteris");
         biome("permian_biomes/permian_mountains",
-                "plants/buriadia", "plants/ortiseia", "plants/thucydia",
-                "plants/walchia");
+                "plants/buriadia", "plants/lichen", "plants/ortiseia", "plants/thucydia",
+                "plants/walchia",
+                "plants/utrechtia");
         biome("permian_biomes/permian_ocean",
                 "plants/algae_green", "plants/algae_red", "plants/cordaites",
                 "plants/giant_horsetail", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -1193,7 +1276,8 @@ public class PlantBiomeLists {
                 "plants/isoetes", "plants/lichen", "plants/neocalamites",
                 "plants/ortiseia", "plants/phyllotheca", "plants/piled_algae",
                 "plants/pseudovoltzia", "plants/schizoneura", "plants/stalked_algae",
-                "plants/trichopitys");
+                "plants/trichopitys",
+                "plants/giant_horsetail", "plants/glossopteris", "plants/lepidopteris");
         biome("permian_biomes/permian_temperate_glossopteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/belemnopteris",
                 "plants/brasilodendron", "plants/clubmoss", "plants/cordaites",
@@ -1233,7 +1317,8 @@ public class PlantBiomeLists {
                 "plants/sphenopteris", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/utrechtia", "plants/wachtlerina",
                 "plants/water_horsetail", "plants/zygopteridaceae", "plants/zygopteris",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/walchia");
         biome("permian_biomes/permian_wetlands_hummocks",
                 "plants/algae_green", "plants/ancient_moss", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
@@ -1254,7 +1339,8 @@ public class PlantBiomeLists {
                 "plants/sigillaria", "plants/slimy_algae", "plants/small_fern",
                 "plants/sphenophyllales", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tmesipteris", "plants/ullmannia",
-                "plants/water_horsetail", "plants/zygopteris");
+                "plants/water_horsetail", "plants/zygopteris",
+                "plants/walchia", "plants/zygopteridaceae");
         biome("permian_biomes/permian_wetlands_unwooded_earthbanks",
                 "plants/algae_green", "plants/ancient_moss", "plants/arid_horsetail",
                 "plants/chiropteris", "plants/cladophlebis", "plants/clubmoss",
@@ -1286,6 +1372,26 @@ public class PlantBiomeLists {
     }
 
     private static void triassic() {
+        biome("triassic_biomes/triassic_delta_flats_mound",
+                "plants/aethophyllum", "plants/algae_green", "plants/anomozamites",
+                "plants/baiera", "plants/caytoniales", "plants/caytoniales_2",
+                "plants/chiropteris", "plants/cladophlebis", "plants/clathropteris",
+                "plants/coniopteris", "plants/dictyophyllum", "plants/elatocladus",
+                "plants/equisetites", "plants/equisetites_reed", "plants/fern_epiphyte",
+                "plants/field_horsetail", "plants/ginkgoites", "plants/glossophyllum",
+                "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
+                "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
+                "plants/isoetes", "plants/lepidopteris", "plants/marattia",
+                "plants/marginal_horsetail", "plants/neocalamites", "plants/otozamites",
+                "plants/palissya", "plants/phoenicopsis", "plants/piled_algae",
+                "plants/pleuromeia", "plants/podozamites", "plants/pseudoctenis",
+                "plants/pterophyllum", "plants/ptilozamites", "plants/quadrocladus",
+                "plants/sahnioxylon", "plants/scytophyllum", "plants/selaginella",
+                "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
+                "plants/sphenopteris", "plants/sphenopteris_fern", "plants/stalked_algae",
+                "plants/thinnfeldia", "plants/tmesipteris", "plants/todites",
+                "plants/voltzia", "plants/water_horsetail", "plants/yuccites",
+                "statics/bivalve_green");
         biome("triassic_biomes/triassic_beach",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/girvanella",
                 "plants/stromatolite", "statics/bivalve_cream", "statics/bivalve_dark",
@@ -1293,7 +1399,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_pinna", "statics/bivalve_tall", "statics/bivalve_upright",
                 "statics/bivalve_white", "statics/brachiopod_spiriferid", "statics/crinoid_encrinus",
                 "statics/crinoid_holocrinus", "statics/crinoid_traumatocrinus", "statics/crinoid_vostocovacrinus",
-                "statics/fenestella", "statics/tentaculita");
+                "statics/fenestella", "statics/tentaculita",
+                "plants/antarcticycas", "plants/hirmeriella");
         biome("triassic_biomes/triassic_beach_black",
                 "plants/girvanella", "plants/reef_algal", "plants/stromatolite",
                 "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_dicerocardium",
@@ -1370,11 +1477,14 @@ public class PlantBiomeLists {
                 "plants/sphenobaiera", "plants/sphenopteris", "plants/stalked_algae",
                 "plants/thinnfeldia", "plants/tmesipteris", "plants/todites",
                 "plants/voltzia", "plants/water_horsetail", "plants/yuccites",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/sahnioxylon");
         biome("triassic_biomes/triassic_desert_plateau",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/piled_algae", "plants/pleuromeia", "plants/stalked_algae");
+                "plants/lichen", "plants/piled_algae", "plants/pleuromeia", "plants/stalked_algae",
+                "plants/arid_horsetail", "plants/dicroidium_h", "plants/isoetes",
+                "plants/lepidopteris", "plants/sahnioxylon", "plants/schizoneura");
         biome("triassic_biomes/triassic_desert_pleuromeia_beds",
                 "plants/aethophyllum", "plants/algae_green", "plants/arid_horsetail",
                 "plants/bacterial_crust", "plants/fern_epiphyte", "plants/green_chara_algae",
@@ -1386,7 +1496,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/arid_horsetail", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/lepidopteris",
-                "plants/piled_algae", "plants/pleuromeia", "plants/sahnioxylon",
+                "plants/lichen", "plants/piled_algae", "plants/pleuromeia", "plants/sahnioxylon",
                 "plants/schizoneura", "plants/stalked_algae");
         biome("triassic_biomes/triassic_desert_sandy",
                 "plants/algae_green", "plants/arid_horsetail", "plants/green_chara_algae",
@@ -1404,7 +1514,9 @@ public class PlantBiomeLists {
                 "plants/pelourdea", "plants/piled_algae", "plants/pleuromeia",
                 "plants/quadrocladus", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
-                "plants/voltzia", "plants/wood_horsetail");
+                "plants/voltzia", "plants/wood_horsetail",
+                "plants/albertia", "plants/desmiophyllum", "plants/glossophyllum",
+                "plants/podozamites");
         biome("triassic_biomes/triassic_flooded_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/araucarioxylon", "plants/baiera", "plants/brachyphyllum",
@@ -1417,7 +1529,8 @@ public class PlantBiomeLists {
                 "plants/podozamites", "plants/pterophyllum", "plants/slimy_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/telemachus", "plants/water_horsetail", "plants/wood_horsetail",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/dicroidium", "plants/sphenobaiera");
         biome("triassic_biomes/triassic_gondwanan_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/antarcticycas",
                 "plants/cladophlebis", "plants/claytosmunda", "plants/dicroidium",
@@ -1425,10 +1538,12 @@ public class PlantBiomeLists {
                 "plants/fern_epiphyte", "plants/field_horsetail", "plants/fungi", "plants/ginkgoites",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/lepidopteris",
-                "plants/liverwort", "plants/neocalamites", "plants/petriellales",
+                "plants/lichen", "plants/liverwort", "plants/neocalamites", "plants/petriellales",
                 "plants/piled_algae", "plants/podozamites", "plants/rissikia",
                 "plants/small_fern", "plants/spaciinodum", "plants/sphenobaiera",
-                "plants/stalked_algae", "plants/water_horsetail", "plants/wood_horsetail");
+                "plants/stalked_algae", "plants/water_horsetail", "plants/wood_horsetail",
+                "plants/clubmoss", "plants/dicroidium_o", "plants/isoetes",
+                "plants/nilssoniopteris", "plants/telemachus");
         biome("triassic_biomes/triassic_gondwanan_forest_clearing",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
@@ -1465,7 +1580,9 @@ public class PlantBiomeLists {
                 "plants/pleuromeia", "plants/pterophyllum", "plants/rissikia",
                 "plants/scytophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
-                "plants/swamp_horsetail", "plants/water_horsetail", "plants/wood_horsetail");
+                "plants/swamp_horsetail", "plants/water_horsetail", "plants/wood_horsetail",
+                "plants/czekanowskia", "plants/equisetites_reed", "plants/marattia",
+                "plants/pagiophyllum", "plants/podozamites", "plants/telemachus");
         biome("triassic_biomes/triassic_horsetails",
                 "plants/aethophyllum", "plants/algae_green", "plants/ancient_moss",
                 "plants/anomozamites", "plants/arid_horsetail", "plants/caytoniales", "plants/caytoniales_2",
@@ -1478,7 +1595,8 @@ public class PlantBiomeLists {
                 "plants/pleuromeia", "plants/pterophyllum", "plants/small_fern",
                 "plants/sphenopteris", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/todites", "plants/tussock_horsetail",
-                "plants/voltzia", "plants/water_horsetail", "plants/wood_horsetail");
+                "plants/voltzia", "plants/water_horsetail", "plants/wood_horsetail",
+                "plants/podozamites");
         biome("triassic_biomes/triassic_karoo_forest",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/cladophlebis", "plants/dicroidium_e", "plants/fern_epiphyte",
@@ -1488,7 +1606,8 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/pseudoctenis", "plants/pterophyllum",
                 "plants/rissikia", "plants/schizoneura", "plants/scytophyllum",
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/dicroidium_o");
         biome("triassic_biomes/triassic_karoo_plains",
                 "plants/algae_green", "plants/arid_horsetail", "plants/baiera",
                 "plants/cladophlebis", "plants/dicroidium_e", "plants/fern_epiphyte",
@@ -1514,7 +1633,8 @@ public class PlantBiomeLists {
                 "plants/scytophyllum", "plants/selaginella", "plants/sphenophyllales_2",
                 "plants/sphenopteris_fern", "plants/sphenopteris_seed", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/swamp_horsetail", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green");
+                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green",
+                "plants/equisetites_reed", "plants/pachypteris");
         biome("triassic_biomes/triassic_karoo_swamp_copse",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/baiera", "plants/caytoniales", "plants/caytoniales_2",
@@ -1543,7 +1663,9 @@ public class PlantBiomeLists {
                 "plants/nilssonia", "plants/nilssoniopteris", "plants/piled_algae",
                 "plants/pterophyllum", "plants/ptilozamites", "plants/quadrocladus",
                 "plants/slimy_algae", "plants/small_fern", "plants/stalked_algae",
-                "plants/tmesipteris", "plants/water_horsetail");
+                "plants/tmesipteris", "plants/water_horsetail",
+                "plants/elatocladus", "plants/ginkgoites", "plants/glossophyllum",
+                "plants/sphenobaiera");
         biome("triassic_biomes/triassic_madagascar_flats",
                 "plants/algae_green", "plants/algae_red", "plants/fern_epiphyte",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -1555,7 +1677,7 @@ public class PlantBiomeLists {
         biome("triassic_biomes/triassic_mountains",
                 "plants/algae_green", "plants/dicroidium_f", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
-                "plants/green_stemmed_algae", "plants/lepidopteris", "plants/piled_algae",
+                "plants/green_stemmed_algae", "plants/lepidopteris", "plants/lichen", "plants/piled_algae",
                 "plants/pleuromeia", "plants/quadrocladus", "plants/stalked_algae");
         biome("triassic_biomes/triassic_ocean",
                 "plants/girvanella", "plants/stromatolite", "plants/thrombolite",
@@ -1611,11 +1733,13 @@ public class PlantBiomeLists {
                 "plants/sanmiguelia", "plants/schilderia", "plants/slimy_algae",
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/tmesipteris", "plants/todites", "plants/water_horsetail",
-                "plants/zamites");
+                "plants/zamites",
+                "plants/araucarioxylon", "plants/arboramosa", "plants/elatocladus",
+                "plants/podozamites", "plants/woodworthia");
         biome("triassic_biomes/triassic_volcanic_islands",
                 "plants/aethophyllum", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/fern_epiphyte", "plants/green_filamentous_algae", "plants/hirmeriella",
-                "plants/lepidopteris", "plants/liverwort", "plants/neocalamites",
+                "plants/lepidopteris", "plants/lichen", "plants/liverwort", "plants/neocalamites",
                 "plants/nilssonia", "plants/pleuromeia", "plants/quadrocladus",
                 "plants/reef_algal", "plants/selaginella", "plants/tmesipteris",
                 "plants/voltzia", "statics/coral", "statics/reef_coral");
@@ -1634,7 +1758,10 @@ public class PlantBiomeLists {
                 "plants/ptilozamites", "plants/quadrocladus", "plants/slimy_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/voltzia", "plants/wachtleria", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/yuccites");
+                "plants/wood_horsetail", "plants/yuccites",
+                "plants/ancient_moss", "plants/caytoniales", "plants/caytoniales_2",
+                "plants/claytosmunda", "plants/czekanowskia", "plants/macrotaeniopteris",
+                "plants/todites", "plants/zamites");
         biome("triassic_biomes/triassic_warm_volcanic_hills",
                 "plants/aethophyllum", "plants/albertia", "plants/algae_green",
                 "plants/alpia", "plants/bjuvia", "plants/brachyphyllum",
@@ -1667,7 +1794,10 @@ public class PlantBiomeLists {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/todites", "plants/voltzia",
                 "plants/wachtleria", "plants/water_horsetail", "plants/wood_horsetail",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/albertia", "plants/hirmeriella", "plants/ladinia",
+                "plants/nilssonia", "plants/pelourdea", "plants/pterophyllum",
+                "plants/ptilozamites", "plants/quadrocladus", "plants/yuccites");
         biome("triassic_biomes/triassic_woodland",
                 "plants/algae_green", "plants/anomozamites", "plants/araucarioxylon",
                 "plants/brachyphyllum", "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
@@ -1681,7 +1811,8 @@ public class PlantBiomeLists {
                 "plants/pterophyllum", "plants/ptilophyllum", "plants/ptilozamites",
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/todites",
-                "plants/water_horsetail", "plants/wielandiella");
+                "plants/water_horsetail", "plants/wielandiella",
+                "plants/equisetites_reed", "plants/giant_horsetail");
         biome("triassic_biomes/triassic_woodland_field",
                 "plants/algae_green", "plants/baiera", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clathropteris", "plants/clubmoss",
@@ -1695,7 +1826,9 @@ public class PlantBiomeLists {
                 "plants/small_fern", "plants/sphenobaiera", "plants/sphenopteris_fern",
                 "plants/sphenopteris_seed", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/tmesipteris", "plants/todites", "plants/water_horsetail",
-                "plants/zamites");
+                "plants/zamites",
+                "plants/anomozamites", "plants/ischnophyton", "plants/otozamites",
+                "plants/podozamites", "plants/voltzia");
         biome("triassic_biomes/triassic_woodland_polje",
                 "plants/algae_green", "plants/anomozamites", "plants/brachyphyllum",
                 "plants/cladophlebis", "plants/clathropteris", "plants/clubmoss",
@@ -1721,10 +1854,20 @@ public class PlantBiomeLists {
                 "plants/schizoneura", "plants/scytophyllum", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/stiff_cycad",
                 "plants/telemachus", "plants/tmesipteris", "plants/water_horsetail",
-                "plants/wood_horsetail", "plants/zamites");
+                "plants/wood_horsetail", "plants/zamites",
+                "plants/araucarioxylon", "plants/baiera", "plants/desmiophyllum",
+                "plants/pterophyllum", "plants/sahnioxylon");
     }
 
     private static void jurassic() {
+        biome("jurassic_biomes/jurassic_creek_desert",
+                "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
+                "plants/frenelopsis", "plants/green_chara_algae", "plants/green_crusted_algae",
+                "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
+                "plants/green_stemmed_algae", "plants/isoetes", "plants/neocalamites",
+                "plants/otozamites", "plants/piled_algae", "plants/protognetum",
+                "plants/sahnioxylon", "plants/small_fern", "plants/sphenobaiera",
+                "plants/stalked_algae", "plants/thinnfeldia", "statics/bivalve_green");
         biome("jurassic_biomes/jurassic_beach",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/ancient_moss", "plants/arid_horsetail", "plants/brachyphyllum",
@@ -1735,7 +1878,8 @@ public class PlantBiomeLists {
                 "plants/selaginella", "plants/slimy_algae", "plants/stalked_algae",
                 "plants/stalky_brown_algae", "plants/stromatolite", "statics/brachiopod_spiriferid",
                 "statics/crinoid_apiocrinites", "statics/crinoid_balanocrinus", "statics/crinoid_eugeniacrinites",
-                "statics/crinoid_pentacrinites", "statics/crinoid_phyllocrinus", "statics/crinoid_seirocrinus");
+                "statics/crinoid_pentacrinites", "statics/crinoid_phyllocrinus", "statics/crinoid_seirocrinus",
+                "plants/hirmeriella");
         biome("jurassic_biomes/jurassic_beach_black",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/ancient_moss", "plants/arid_horsetail", "plants/brachyphyllum",
@@ -1751,7 +1895,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/anomozamites", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/hermanophyton", "plants/isoetes",
-                "plants/otozamites", "plants/piled_algae", "plants/ptilophyllum",
+                "plants/lichen", "plants/otozamites", "plants/piled_algae", "plants/ptilophyllum",
                 "plants/scarburgia", "plants/small_fern", "plants/stalked_algae",
                 "plants/stiff_cycad", "plants/water_horsetail", "statics/bivalve_green");
         biome("jurassic_biomes/jurassic_coniferous_forest",
@@ -1771,7 +1915,8 @@ public class PlantBiomeLists {
                 "plants/redwood", "plants/schmeissneria", "plants/small_fern",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/umaltolepis",
                 "plants/water_horsetail", "plants/weichselia", "plants/wood_horsetail",
-                "plants/zamites", "statics/bivalve_green");
+                "plants/zamites", "statics/bivalve_green",
+                "plants/marginal_horsetail");
         biome("jurassic_biomes/jurassic_coniferous_hills",
                 "plants/algae_green", "plants/amentotaxus", "plants/ancient_moss",
                 "plants/anomozamites", "plants/araucarites", "plants/black_treefern",
@@ -1798,7 +1943,7 @@ public class PlantBiomeLists {
                 "plants/dioon", "plants/fern_epiphyte", "plants/fungi", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
                 "plants/green_stemmed_algae", "plants/isoetes", "plants/leptopteris",
-                "plants/mirovia", "plants/osmunda", "plants/weichselia",
+                "plants/lichen", "plants/mirovia", "plants/osmunda", "plants/weichselia",
                 "plants/piled_algae", "plants/ptilophyllum", "plants/schmeissneria",
                 "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/umaltolepis", "plants/water_horsetail", "plants/wood_horsetail",
@@ -1849,7 +1994,8 @@ public class PlantBiomeLists {
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/isoetes", "plants/mop_horsetail", "plants/piled_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/water_horsetail",
-                "plants/williamsonia", "statics/bivalve_green");
+                "plants/williamsonia", "statics/bivalve_green",
+                "plants/marginal_horsetail");
         biome("jurassic_biomes/jurassic_floodplain",
                 "plants/algae_green", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
@@ -1865,7 +2011,8 @@ public class PlantBiomeLists {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "plants/water_clover", "plants/water_horsetail", "plants/weichselia",
-                "plants/williamsonia", "plants/wood_horsetail", "statics/bivalve_green");
+                "plants/williamsonia", "plants/wood_horsetail", "statics/bivalve_green",
+                "plants/marginal_horsetail", "plants/nilssoniopteris");
         biome("jurassic_biomes/jurassic_floodplain_forested",
                 "plants/algae_green", "plants/ancient_moss", "plants/brachyphyllum",
                 "plants/bunya", "plants/cinnamon_fern", "plants/cladophlebis",
@@ -1902,7 +2049,8 @@ public class PlantBiomeLists {
                 "plants/nilssoniocladus", "plants/osmunda", "plants/otozamites",
                 "plants/piled_algae", "plants/ptilophyllum", "plants/scarburgia",
                 "plants/scrubby_pine", "plants/small_fern", "plants/sphenopteris_fern",
-                "plants/stalked_algae", "plants/water_horsetail", "statics/bivalve_green");
+                "plants/stalked_algae", "plants/water_horsetail", "statics/bivalve_green",
+                "plants/dicksonia");
         biome("jurassic_biomes/jurassic_ginkgo_parkland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
                 "plants/baiera", "plants/cinnamon_fern", "plants/cladophlebis",
@@ -1933,7 +2081,8 @@ public class PlantBiomeLists {
                 "plants/ptilophyllum", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/umaltolepis",
                 "plants/water_clover", "plants/water_horsetail", "plants/weichselia",
-                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green");
+                "plants/wood_horsetail", "plants/zamites", "statics/bivalve_green",
+                "plants/doratophyllum", "plants/marginal_horsetail");
         // Includes jurassic_beach_forested_island, as in BiomeSpawns.
         biome("jurassic_biomes/jurassic_island_forested",
                 "plants/fungi", "plants/pachypteris",
@@ -1954,7 +2103,7 @@ public class PlantBiomeLists {
         biome("jurassic_biomes/jurassic_island_large",
                 "plants/araucarites", "plants/brachyphyllum", "plants/fern_epiphyte",
                 "plants/fungi", "plants/green_filamentous_algae", "plants/hermanophyton", "plants/leptopteris",
-                "plants/monkey_puzzle_araucaria", "plants/monkeypuzzle", "plants/nilssoniocladus",
+                "plants/lichen", "plants/monkey_puzzle_araucaria", "plants/monkeypuzzle", "plants/nilssoniocladus",
                 "plants/sphenobaiera", "plants/tmesipteris", "statics/bivalve_green");
         // Includes jurassic_island_large_scrub, jurassic_island_large_wet, as in BiomeSpawns.
         biome("jurassic_biomes/jurassic_island_large_field",
@@ -1975,10 +2124,15 @@ public class PlantBiomeLists {
                 "plants/slimy_algae", "plants/small_fern", "plants/sphenobaiera",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tmesipteris", "plants/water_horsetail", "plants/wielandiella",
-                "plants/williamsonia", "statics/bivalve_green");
+                "plants/williamsonia", "statics/bivalve_green",
+                "plants/ancient_moss", "plants/brachyphyllum", "plants/cinnamon_fern",
+                "plants/cycas", "plants/dicksonia", "plants/ginkgo",
+                "plants/ginkgoites", "plants/matonia", "plants/nilssonia",
+                "plants/sahnioxylon", "plants/sanmiguelia", "plants/todites",
+                "plants/weichselia");
         biome("jurassic_biomes/jurassic_island_large_roost",
                 "plants/araucarites", "plants/brachyphyllum", "plants/fern_epiphyte",
-                "plants/fungi", "plants/green_filamentous_algae", "plants/leptopteris", "plants/monkey_puzzle_araucaria",
+                "plants/fungi", "plants/green_filamentous_algae", "plants/leptopteris", "plants/lichen", "plants/monkey_puzzle_araucaria",
                 "plants/monkeypuzzle", "plants/nilssoniocladus", "plants/sphenobaiera",
                 "plants/tmesipteris", "statics/bivalve_green");
         biome("jurassic_biomes/jurassic_island_sandy",
@@ -1998,14 +2152,16 @@ public class PlantBiomeLists {
                 "plants/frenelopsis", "plants/furcifolium", "plants/giant_horsetail",
                 "plants/grassy_horsetail", "plants/leptopteris", "plants/otozamites",
                 "plants/selaginella", "plants/sphenobaiera", "plants/zamites",
-                "statics/bivalve_lithiotis", "statics/sponge");
+                "statics/bivalve_lithiotis", "statics/sponge",
+                "statics/reef_shelly");
         biome("jurassic_biomes/jurassic_island_sandy_white",
                 "plants/algae_green", "plants/algae_red", "plants/arid_horsetail",
                 "plants/brachyphyllum", "plants/coralline_algae", "plants/furcifolium",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
-                "plants/selaginella", "plants/stalked_algae", "statics/reef_sponge");
+                "plants/selaginella", "plants/stalked_algae", "statics/reef_sponge",
+                "statics/reef_shelly");
         biome("jurassic_biomes/jurassic_lakes",
                 "plants/algae_green", "plants/anomozamites", "plants/clathropteris",
                 "plants/claytosmunda", "plants/clubmoss", "plants/cycadeoidea",
@@ -2020,7 +2176,8 @@ public class PlantBiomeLists {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/thrombolite", "plants/umaltolepis", "plants/water_clover",
                 "plants/water_horsetail", "plants/weichselia", "plants/zamites",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/nilssoniopteris");
         biome("jurassic_biomes/jurassic_mire",
                 "plants/algae_green", "plants/cypress", "plants/czekanowskia",
                 "plants/equisetites", "plants/giant_horsetail", "plants/grassy_horsetail",
@@ -2030,7 +2187,8 @@ public class PlantBiomeLists {
                 "plants/phoenicopsis", "plants/piled_algae", "plants/selaginella",
                 "plants/slimy_algae", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/tussock_horsetail", "plants/water_clover",
-                "plants/water_horsetail", "statics/bivalve_green");
+                "plants/water_horsetail", "statics/bivalve_green",
+                "plants/marginal_horsetail");
         biome("jurassic_biomes/jurassic_mudflats",
                 "plants/pachypteris",
                 "plants/algae_green", "plants/czekanowskia", "plants/equisetites_reed",
@@ -2059,7 +2217,8 @@ public class PlantBiomeLists {
                 "plants/pagiophyllum", "plants/palissya", "plants/pelourdea",
                 "plants/piled_algae", "plants/selaginella", "plants/slimy_algae",
                 "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
-                "plants/water_horsetail", "statics/bivalve_green");
+                "plants/water_horsetail", "statics/bivalve_green",
+                "plants/todites");
         biome("jurassic_biomes/jurassic_ocean",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/ancient_moss", "plants/girvanella", "plants/green_codium_algae",
@@ -2132,7 +2291,7 @@ public class PlantBiomeLists {
                 "plants/dichopteris", "plants/dioon", "plants/giant_horsetail",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hermanophyton",
-                "plants/isoetes", "plants/leptopteris", "plants/otozamites",
+                "plants/isoetes", "plants/leptopteris", "plants/lichen", "plants/otozamites",
                 "plants/pentoxylales", "plants/phoenicopsis", "plants/piled_algae",
                 "plants/ptilophyllum", "plants/scarburgia", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail",
@@ -2177,7 +2336,7 @@ public class PlantBiomeLists {
                 "plants/giant_horsetail", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
                 "plants/hermanophyton", "plants/isoetes", "plants/leptopteris",
-                "plants/mirovia", "plants/otozamites", "plants/piled_algae",
+                "plants/lichen", "plants/mirovia", "plants/otozamites", "plants/piled_algae",
                 "plants/ptilophyllum", "plants/sahnioxylon", "plants/scarburgia",
                 "plants/schmeissneria", "plants/silver_treefern", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/water_horsetail",
@@ -2189,7 +2348,7 @@ public class PlantBiomeLists {
                 "plants/dicroidium_o", "plants/equisetites_reed", "plants/fern_epiphyte",
                 "plants/fungi", "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
-                "plants/leptopteris", "plants/mop_horsetail", "plants/osmunda",
+                "plants/leptopteris", "plants/lichen", "plants/mop_horsetail", "plants/osmunda",
                 "plants/otozamites", "plants/piled_algae", "plants/scarburgia",
                 "plants/silver_treefern", "plants/small_fern", "plants/sphenopteris_fern",
                 "plants/stalked_algae", "plants/water_horsetail", "plants/wood_horsetail",
@@ -2214,7 +2373,7 @@ public class PlantBiomeLists {
                 "plants/cypress", "plants/dicroidium_o", "plants/equisetites_reed",
                 "plants/fern_epiphyte", "plants/fungi", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/isoetes", "plants/leptopteris", "plants/monkey_puzzle_araucaria",
+                "plants/isoetes", "plants/leptopteris", "plants/lichen", "plants/monkey_puzzle_araucaria",
                 "plants/osmunda", "plants/otozamites", "plants/piled_algae",
                 "plants/scarburgia", "plants/silver_treefern", "plants/small_fern",
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/water_horsetail",
@@ -2222,6 +2381,16 @@ public class PlantBiomeLists {
     }
 
     private static void cretaceous_early() {
+        biome("cretaceous_early_biomes/cretaceous_early_beach_afroamerica_rocky",
+                "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
+                "plants/brachyphyllum", "plants/green_codium_algae", "plants/green_crusted_algae",
+                "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
+                "plants/hirmeriella", "plants/piled_algae", "plants/pseudoctenis",
+                "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/stalked_algae",
+                "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey",
+                "statics/bivalve_pinna", "statics/bivalve_tall", "statics/bivalve_upright",
+                "statics/bivalve_white", "statics/coral", "statics/seaanemone",
+                "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_divider", "plants/salvinia");
         biome("cretaceous_early_biomes/cretaceous_early_shrubland_springs", "plants/salvinia");
         biome("cretaceous_early_biomes/cretaceous_early_creek_beach_afroamerica_red",
@@ -2231,11 +2400,13 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/salvinia", "plants/stalked_algae", "statics/bivalve_cream", "statics/bivalve_dark",
                 "statics/bivalve_grey", "statics/bivalve_homopleura", "statics/bivalve_pinna",
-                "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white");
+                "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
+                "plants/baiera", "plants/brachyphyllum", "statics/coral",
+                "statics/seaanemone", "statics/sponge");
         biome("cretaceous_early_biomes/cretaceous_early_africa",
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
-                "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
+                "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/lichen", "plants/piled_algae",
                 "plants/salvinia", "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_africa_savanna",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
@@ -2247,7 +2418,8 @@ public class PlantBiomeLists {
                 "plants/hoop_araucaria", "plants/mirovia", "plants/otozamites",
                 "plants/pagiophyllum", "plants/piled_algae", "plants/podocarp",
                 "plants/sahnioxylon", "plants/salvinia", "plants/small_fern", "plants/stalked_algae",
-                "plants/stiff_cycad", "plants/zamites", "statics/bivalve_green");
+                "plants/stiff_cycad", "plants/zamites", "statics/bivalve_green",
+                "plants/equisetites_reed");
         biome("cretaceous_early_biomes/cretaceous_early_africa_savanna_hole",
                 "plants/algae_green", "plants/araucarites", "plants/arid_horsetail",
                 "plants/baiera", "plants/brachyphyllum", "plants/bunya",
@@ -2260,7 +2432,9 @@ public class PlantBiomeLists {
                 "plants/pagiophyllum", "plants/piled_algae", "plants/podocarp",
                 "plants/sahnioxylon", "plants/salvinia", "plants/slimy_algae", "plants/small_fern",
                 "plants/stalked_algae", "plants/stiff_cycad", "plants/zamites",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/coniopteris", "plants/equisetites_reed", "plants/matonia",
+                "plants/weichselia");
         biome("cretaceous_early_biomes/cretaceous_early_africa_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/angiopteris",
                 "plants/birdsnest_fern", "plants/bolbitis", "plants/chloranthus",
@@ -2319,7 +2493,10 @@ public class PlantBiomeLists {
                 "plants/primaeval_grass", "plants/pseudoctenis", "plants/ptilophyllum",
                 "plants/salvinia", "plants/small_fern", "plants/sphenopteris_fern", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/todites", "plants/water_clover",
-                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green");
+                "plants/water_horsetail", "plants/zamites", "statics/bivalve_green",
+                "plants/brachyphyllum", "plants/czekanowskia", "plants/dicksonia",
+                "plants/ginkgoites", "plants/nilssoniocladus", "plants/scrubby_pine",
+                "plants/silver_treefern");
         biome("cretaceous_early_biomes/cretaceous_early_asia_drooping_swamp",
                 "plants/algae_green", "plants/ancient_moss", "plants/callianthus",
                 "plants/caytoniales", "plants/caytoniales_2", "plants/cladophlebis",
@@ -2351,7 +2528,8 @@ public class PlantBiomeLists {
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/hirmeriella", "plants/isoetes",
                 "plants/sahnioxylon", "plants/salvinia", "plants/sciadopitys", "plants/tyrmia",
-                "plants/umaltolepis", "plants/williamsonia", "statics/bivalve_green");
+                "plants/umaltolepis", "plants/williamsonia", "statics/bivalve_green",
+                "plants/baiera");
         biome("cretaceous_early_biomes/cretaceous_early_asia_yixian_foothills",
                 "plants/algae_green", "plants/ancient_moss", "plants/baiera",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/claytosmunda",
@@ -2359,7 +2537,7 @@ public class PlantBiomeLists {
                 "plants/ginkgo", "plants/ginkgoites", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hemp",
-                "plants/jianchangia", "plants/osmunda", "plants/piled_algae",
+                "plants/jianchangia", "plants/lichen", "plants/osmunda", "plants/piled_algae",
                 "plants/redwood", "plants/rose_ancient", "plants/salvinia", "plants/selaginella",
                 "plants/shrubby_cycad", "plants/small_fern", "plants/stalked_algae",
                 "plants/wood_horsetail", "plants/yew", "statics/bivalve_green");
@@ -2374,7 +2552,8 @@ public class PlantBiomeLists {
                 "plants/piled_algae", "plants/podocarp", "plants/pseudoctenis",
                 "plants/salvinia", "plants/selaginella", "plants/shrubby_cycad", "plants/small_fern",
                 "plants/stalked_algae", "plants/tmesipteris", "plants/wood_horsetail",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/claytosmunda");
         biome("cretaceous_early_biomes/cretaceous_early_australia_antarctica_crater",
                 "plants/algae_green", "plants/fern_epiphyte", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/leptopteris",
@@ -2420,7 +2599,7 @@ public class PlantBiomeLists {
                 "plants/equisetites", "plants/fern_epiphyte", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/isoetes",
-                "plants/leptopteris", "plants/nilssonia", "plants/nilssoniopteris",
+                "plants/leptopteris", "plants/lichen", "plants/nilssonia", "plants/nilssoniopteris",
                 "plants/otozamites", "plants/pachypteris", "plants/piled_algae",
                 "plants/podozamites", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/salvinia", "plants/selaginella", "plants/small_fern", "plants/sphenopteris_fern",
@@ -2429,13 +2608,14 @@ public class PlantBiomeLists {
                 "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_homopleura",
                 "statics/bivalve_pinna", "statics/bivalve_tall", "statics/bivalve_upright",
                 "statics/bivalve_white", "statics/coral", "statics/seaanemone",
-                "statics/sponge");
+                "statics/sponge",
+                "plants/dicksonia", "plants/hirmeriella");
         biome("cretaceous_early_biomes/cretaceous_early_austro_antarctic_coastal_cliffs",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/cycas", "plants/fern_epiphyte", "plants/green_codium_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
-                "plants/leptopteris", "plants/nilssoniopteris", "plants/otozamites",
+                "plants/leptopteris", "plants/lichen", "plants/nilssoniopteris", "plants/otozamites",
                 "plants/piled_algae", "plants/red_leafy_algae", "plants/red_tufted_algae",
                 "plants/salvinia", "plants/sphenopteris_fern", "plants/stalked_algae", "plants/tmesipteris",
                 "statics/bivalve_homopleura");
@@ -2489,7 +2669,7 @@ public class PlantBiomeLists {
                 "plants/algae_green", "plants/bristlecone", "plants/cedar",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/piled_algae", "plants/salvinia", "plants/stalked_algae", "statics/bivalve_green");
+                "plants/lichen", "plants/piled_algae", "plants/salvinia", "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_beach_africa",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arlenea", "plants/baiera", "plants/brachyphyllum",
@@ -2500,7 +2680,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_dark", "statics/bivalve_grey", "statics/bivalve_homopleura",
                 "statics/bivalve_pinna", "statics/bivalve_tall", "statics/bivalve_upright",
                 "statics/bivalve_white", "statics/coral", "statics/seaanemone",
-                "statics/sponge");
+                "statics/sponge",
+                "plants/ticoa");
         biome("cretaceous_early_biomes/cretaceous_early_beach_asia",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
@@ -2515,7 +2696,7 @@ public class PlantBiomeLists {
                 "plants/arid_horsetail", "plants/arid_pine", "plants/brachyphyllum",
                 "plants/ephedra", "plants/green_codium_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
-                "plants/green_stemmed_algae", "plants/hirmeriella", "plants/piled_algae",
+                "plants/green_stemmed_algae", "plants/hirmeriella", "plants/lichen", "plants/piled_algae",
                 "plants/red_leafy_algae", "plants/red_tufted_algae", "plants/salvinia", "plants/stalked_algae",
                 "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey",
                 "statics/bivalve_homopleura", "statics/bivalve_pinna", "statics/bivalve_tall",
@@ -2567,7 +2748,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_cream", "statics/bivalve_dark", "statics/bivalve_grey",
                 "statics/bivalve_homopleura", "statics/bivalve_pinna", "statics/bivalve_tall",
                 "statics/bivalve_upright", "statics/bivalve_white", "statics/coral",
-                "statics/seaanemone", "statics/sponge");
+                "statics/seaanemone", "statics/sponge",
+                "plants/dicksonia");
         biome("cretaceous_early_biomes/cretaceous_early_beach_europe_dry",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/arid_horsetail", "plants/brachyphyllum", "plants/cycadeoidea",
@@ -2627,7 +2809,8 @@ public class PlantBiomeLists {
                 "plants/sphenopteris_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/taxodium", "plants/todea", "plants/water_horsetail",
                 "plants/weichselia", "plants/zamites", "statics/bivalve_chama",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/clubmoss", "plants/czekanowskia", "plants/stromatolite");
         biome("cretaceous_early_biomes/cretaceous_early_europe_field",
                 "plants/algae_green", "plants/brachyphyllum", "plants/cladophlebis",
                 "plants/equisetites", "plants/equisetites_reed", "plants/frenelopsis",
@@ -2695,13 +2878,14 @@ public class PlantBiomeLists {
                 "plants/paradoxopteris", "plants/piled_algae", "plants/salvinia", "plants/slimy_algae",
                 "plants/small_fern", "plants/stalked_algae", "plants/swamp_horsetail",
                 "plants/tempskya", "plants/water_horsetail", "plants/weichselia",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/czekanowskia", "plants/sahnioxylon");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_foothills",
                 "plants/algae_green", "plants/bristlecone", "plants/dayvaultia",
                 "plants/dioon", "plants/drewria", "plants/fungi", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hermanophyton",
-                "plants/nilssoniocladus", "plants/piled_algae", "plants/salvinia", "plants/spruce_sapling",
+                "plants/lichen", "plants/nilssoniocladus", "plants/piled_algae", "plants/salvinia", "plants/spruce_sapling",
                 "plants/stalked_algae", "plants/stiff_cycad", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_forest",
                 "plants/algae_green", "plants/ancient_moss", "plants/doyleales",
@@ -2712,7 +2896,8 @@ public class PlantBiomeLists {
                 "plants/nilssoniopteris", "plants/piled_algae", "plants/salvinia", "plants/slimy_algae",
                 "plants/small_fern", "plants/spruce_sapling", "plants/stalked_algae",
                 "plants/swamp_horsetail", "plants/thinnfeldia", "plants/water_horsetail",
-                "statics/bivalve_green");
+                "statics/bivalve_green",
+                "plants/pachypteris", "plants/sahnioxylon");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_lagoons",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/brachyphyllum", "plants/coralline_algae", "plants/doyleales",
@@ -2726,7 +2911,7 @@ public class PlantBiomeLists {
         biome("cretaceous_early_biomes/cretaceous_early_namerica_mountains",
                 "plants/algae_green", "plants/bristlecone", "plants/green_chara_algae",
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
-                "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/piled_algae",
+                "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/lichen", "plants/piled_algae",
                 "plants/salvinia", "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
@@ -2737,7 +2922,9 @@ public class PlantBiomeLists {
                 "plants/green_stemmed_algae", "plants/mirovia", "plants/osmunda",
                 "plants/piled_algae", "plants/salvinia", "plants/sapindopsis", "plants/scrubby_pine",
                 "plants/small_fern", "plants/stalked_algae", "plants/todea",
-                "plants/trochodendroides", "statics/bivalve_green");
+                "plants/trochodendroides", "statics/bivalve_green",
+                "plants/burnished_treefern", "plants/clubmoss", "plants/redwood",
+                "plants/tempskya", "plants/thuja");
         biome("cretaceous_early_biomes/cretaceous_early_namerica_shrubland_copse",
                 "plants/algae_green", "plants/araucarites", "plants/baiera",
                 "plants/burnished_treefern", "plants/cinnamon_fern", "plants/clathropteris",
@@ -2772,7 +2959,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_homopleura", "statics/bivalve_pinna", "statics/bivalve_tall",
                 "statics/bivalve_upright", "statics/bivalve_white", "statics/bone_worm",
                 "statics/glass_sponge", "statics/reef_glass_sponge", "statics/sea_pen",
-                "statics/sponge");
+                "statics/sponge",
+                "statics/coral", "statics/seaanemone");
         biome("cretaceous_early_biomes/cretaceous_early_ocean_crags",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/ancient_moss", "plants/clubmoss", "plants/ephedra",
@@ -2839,7 +3027,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_requienia", "statics/bivalve_tall", "statics/bivalve_texicaprina",
                 "statics/bivalve_toucasia", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/coral", "statics/reef_shelly", "statics/sea_pen",
-                "statics/seaanemone", "statics/sponge");
+                "statics/seaanemone", "statics/sponge",
+                "statics/reef_coral", "statics/reef_sponge");
         biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/girvanella",
                 "plants/green_codium_algae", "plants/green_crusted_algae", "plants/green_leafy_algae",
@@ -2865,7 +3054,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_tall", "statics/bivalve_upright", "statics/bivalve_white",
                 "statics/coeloptychium", "statics/coral", "statics/crinoid_apiocrinites",
                 "statics/crinoid_hemicrinus", "statics/crinoid_nielsenicrinus", "statics/reef_sponge",
-                "statics/sea_pen", "statics/seaanemone", "statics/sponge");
+                "statics/sea_pen", "statics/seaanemone", "statics/sponge",
+                "statics/reef_coral");
         biome("cretaceous_early_biomes/cretaceous_early_ocean_shore_tethys_rudist",
                 "plants/algae_brown_ascending", "plants/algae_green", "plants/algae_red",
                 "plants/girvanella", "plants/green_codium_algae", "plants/green_crusted_algae",
@@ -2881,7 +3071,8 @@ public class PlantBiomeLists {
                 "statics/bivalve_white", "statics/coeloptychium", "statics/coral",
                 "statics/crinoid_apiocrinites", "statics/crinoid_balanocrinus", "statics/crinoid_hemicrinus",
                 "statics/crinoid_nielsenicrinus", "statics/reef_shelly", "statics/sea_pen",
-                "statics/seaanemone", "statics/sponge");
+                "statics/seaanemone", "statics/sponge",
+                "statics/reef_coral", "statics/reef_sponge");
         biome("cretaceous_early_biomes/cretaceous_early_refugium",
                 "plants/algae_green", "plants/arid_horsetail", "plants/coniopteris",
                 "plants/cycadeoidea", "plants/cycas", "plants/dicksonia",
@@ -2900,7 +3091,9 @@ public class PlantBiomeLists {
                 "plants/green_crusted_algae", "plants/green_filamentous_algae", "plants/green_leafy_algae",
                 "plants/green_sprouting_algae", "plants/green_stemmed_algae", "plants/hirmeriella",
                 "plants/otozamites", "plants/piled_algae", "plants/sahnioxylon",
-                "plants/salvinia", "plants/stalked_algae", "plants/welwitschiophyllum", "statics/bivalve_green");
+                "plants/salvinia", "plants/stalked_algae", "plants/welwitschiophyllum", "statics/bivalve_green",
+                "plants/brachyphyllum", "plants/equisetites_reed", "plants/giant_horsetail",
+                "plants/monkey_puzzle_araucaria");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_arid",
                 "plants/algae_green", "plants/arid_horsetail", "plants/arlenea",
                 "plants/brachyphyllum", "plants/cycadeoidea", "plants/elatocladus",
@@ -2910,13 +3103,14 @@ public class PlantBiomeLists {
                 "plants/monkey_puzzle_araucaria", "plants/otozamites", "plants/piled_algae",
                 "plants/podocarp", "plants/pseudoctenis", "plants/pterophyllum",
                 "plants/sahnioxylon", "plants/salvinia", "plants/santaniella", "plants/stalked_algae",
-                "plants/welwitschiophyllum", "statics/bivalve_green");
+                "plants/welwitschiophyllum", "statics/bivalve_green",
+                "plants/baiera", "plants/equisetites_reed");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_arid_spikes",
                 "plants/algae_green", "plants/arid_horsetail", "plants/brachyphyllum",
                 "plants/cycadeoidea", "plants/ephedra", "plants/ginkgo",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/hirmeriella", "plants/otozamites", "plants/piled_algae",
+                "plants/hirmeriella", "plants/lichen", "plants/otozamites", "plants/piled_algae",
                 "plants/podocarp", "plants/pseudoctenis", "plants/pterophyllum",
                 "plants/sahnioxylon", "plants/salvinia", "plants/stalked_algae", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_samerica_flats",
@@ -2942,7 +3136,7 @@ public class PlantBiomeLists {
                 "plants/brachyphyllum", "plants/ephedra", "plants/frenelopsis",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/piled_algae", "plants/pterophyllum", "plants/sahnioxylon",
+                "plants/lichen", "plants/piled_algae", "plants/pterophyllum", "plants/sahnioxylon",
                 "plants/salvinia", "plants/stalked_algae", "plants/zamites", "statics/bivalve_green");
         biome("cretaceous_early_biomes/cretaceous_early_shrubland",
                 "plants/algae_green", "plants/ancient_moss", "plants/anomozamites",
@@ -2955,7 +3149,9 @@ public class PlantBiomeLists {
                 "plants/ptilophyllum", "plants/rehezamites", "plants/sahnioxylon",
                 "plants/salvinia", "plants/small_fern", "plants/sphenobaiera", "plants/stalked_algae",
                 "plants/tyrmia", "plants/water_horsetail", "plants/williamsonia",
-                "plants/zamites", "statics/bivalve_green");
+                "plants/zamites", "statics/bivalve_green",
+                "plants/burnished_treefern", "plants/czekanowskia", "plants/grassy_horsetail",
+                "plants/tempskya");
         biome("cretaceous_early_biomes/cretaceous_early_shrubland_oasis",
                 "plants/algae_green", "plants/ancient_moss", "plants/burnished_treefern",
                 "plants/cinnamon_fern", "plants/cladophlebis", "plants/clathropteris",
@@ -3034,7 +3230,7 @@ public class PlantBiomeLists {
                 "plants/ephedra", "plants/fungi", "plants/gansufructus", "plants/golden_larch",
                 "plants/green_chara_algae", "plants/green_crusted_algae", "plants/green_filamentous_algae",
                 "plants/green_leafy_algae", "plants/green_sprouting_algae", "plants/green_stemmed_algae",
-                "plants/isoetes", "plants/nilssoniopteris", "plants/onychiopsis",
+                "plants/isoetes", "plants/nilssoniocladus", "plants/nilssoniopteris", "plants/onychiopsis",
                 "plants/osmunda", "plants/pagiophyllum", "plants/phoenicopsis",
                 "plants/piled_algae", "plants/potamogeton", "plants/rehezamites",
                 "plants/salvinia", "plants/scrubby_pine", "plants/sinocarpus", "plants/sinoherba",
@@ -3071,7 +3267,7 @@ public class PlantBiomeLists {
         biome("cretaceous_early_biomes/cretaceous_early_yixian_mountains",
                 "plants/algae_green", "plants/green_chara_algae", "plants/green_crusted_algae",
                 "plants/green_filamentous_algae", "plants/green_leafy_algae", "plants/green_sprouting_algae",
-                "plants/green_stemmed_algae", "plants/piled_algae", "plants/salvinia", "plants/stalked_algae",
+                "plants/green_stemmed_algae", "plants/lichen", "plants/piled_algae", "plants/salvinia", "plants/stalked_algae",
                 "statics/bivalve_green");
     }
 

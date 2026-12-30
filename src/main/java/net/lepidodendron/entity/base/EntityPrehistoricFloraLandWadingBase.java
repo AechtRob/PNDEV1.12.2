@@ -371,18 +371,14 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
         }
         // Stop voluntary movement while aiming. IdleAnimation allows residual momentum.
         // Give up in a current rather than holding the mob in place indefinitely.
-        if (++fishingAimTicks > 40) {
+        // Slow adult models can take longer than two seconds to turn around.
+        float rate = getModelTurnRate();
+        if (++fishingAimTicks > 40 + MathHelper.ceil(180F / (rate > 0F ? rate : getDefaultBodyTurnRate()))) {
             pendingFishingSpot = null;
             setIsDrinking(40);
             return false;
         }
-        getNavigator().clearPath();
-        float yaw = fishingYaw(pendingFishingSpot);
-        if (Math.abs(MathHelper.wrapDegrees(yaw - rotationYaw)) > 1F
-                || Math.abs(MathHelper.wrapDegrees(yaw - rotationYawHead)) > 1F
-                || Math.abs(MathHelper.wrapDegrees(yaw - renderYawOffset)) > 1F) {
-            return false;
-        }
+        if (!faceForAnimation(fishingYaw(pendingFishingSpot))) return false;
         setDrinkingFrom(pendingFishingSpot);
         pendingFishingSpot = null;
         return true;
@@ -390,9 +386,6 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
 
     @Override
     public void onUpdate() {
-        float body = renderYawOffset;
-        float head = rotationYawHead;
-        float facing = rotationYaw;
         super.onUpdate();
         if (getAdultFishingReach() <= 0F) {
             return;
@@ -402,11 +395,6 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
             float yaw = fishingYaw(getDrinkingFrom());
             rotationYaw += MathHelper.wrapDegrees(yaw - rotationYaw);
             rotationYawHead = renderYawOffset = rotationYaw;
-        } else if (pendingFishingSpot != null && getAnimation() == NO_ANIMATION) {
-            float yaw = fishingYaw(pendingFishingSpot);
-            rotationYaw = updateRotation(facing, yaw, 10F);
-            rotationYawHead = updateRotation(head, yaw, 10F);
-            renderYawOffset = updateRotation(body, yaw, 10F);
         }
     }
 
@@ -568,8 +556,8 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
         this.randomYawVelocity *= 0.9F;
         //this.updateElytra();
         // Suppress voluntary movement only. Keep external pushes and knockback intact.
-        if (!world.isRemote && getAdultFishingReach() > 0F
-                && (pendingFishingSpot != null || getAnimation() == DRINK_ANIMATION)) {
+        if (aimingThisTick() || (!world.isRemote && getAdultFishingReach() > 0F
+                && (pendingFishingSpot != null || getAnimation() == DRINK_ANIMATION))) {
             this.moveStrafing = 0F;
             this.moveForward = 0F;
         }

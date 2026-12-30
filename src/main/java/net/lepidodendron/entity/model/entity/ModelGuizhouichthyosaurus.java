@@ -322,13 +322,13 @@ public class ModelGuizhouichthyosaurus extends ModelBasePalaeopedia {
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.main.offsetY = -0.85438F;
-        this.main.offsetX = 0.53438F;
-        this.main.rotateAngleY = (float)Math.toRadians(230);
+        this.main.offsetY = -0.35438F;
+        this.main.offsetX = 0.21438F;
+        this.main.rotateAngleY = (float)Math.toRadians(228);
         this.main.rotateAngleX = (float)Math.toRadians(20);
         this.main.rotateAngleZ = (float)Math.toRadians(-8);
         this.main.scaleChildren = true;
-        float scaler = 0.6F;
+        float scaler = 0.40F;
         this.main.setScale(scaler, scaler, scaler);
         //Start of pose:
       
