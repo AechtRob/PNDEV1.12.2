@@ -248,7 +248,7 @@ public class ModelSphenotitan extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.body.render(f5 * 0.2f);
     }
     public void renderStatic(float f) {
@@ -331,7 +331,7 @@ public class ModelSphenotitan extends ModelBasePalaeopedia {
         float speed = 0.65F;
 
         //EntityPrehistoricFloraentitySphenotitan entitySphenotitan = (EntityPrehistoricFloraentitySphenotitan) e;
-        if (f3 == 0.0F || !entitySphenotitan.getIsMoving()) { //Not moving
+        if (!entitySphenotitan.getIsMoving()) { //Not moving
             this.chainWave(Tail, speed * 0.23F, 0.025F, -1.5, f2, 1);
             this.chainSwing(Tail, speed * 0.2F, 0.08F, -1.8, f2, 0.8F);
             return;

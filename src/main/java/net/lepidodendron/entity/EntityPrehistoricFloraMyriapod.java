@@ -702,6 +702,12 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 		}
 	}
 
+	public static double offsetFloor(@Nullable String variant) {
+		if ("eoarthropleura".equalsIgnoreCase(variant)) return -0.12;
+		if ("latzelia".equalsIgnoreCase(variant)) return -0.012;
+		if ("crussolum".equalsIgnoreCase(variant)) return -0.014;
+		return 0.0;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		switch (EntityPrehistoricFloraMyriapod.Type.getTypeFromString(variant)) {
 			case PNEUMODESMUS:
@@ -757,7 +763,7 @@ public class EntityPrehistoricFloraMyriapod extends EntityPrehistoricFloraLandBa
 		return 0.0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		if ("eoarthropleura".equalsIgnoreCase(variant)) return 0.142349;
+		if ("eoarthropleura".equalsIgnoreCase(variant)) return 0.022349;
 		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {

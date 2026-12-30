@@ -358,7 +358,7 @@ public class ModelShantungosuchus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, head);
+        if (lead != 0F) applyHeadLead(lead, false, head);
         this.main.render(f5);
     }
     @Override
@@ -424,7 +424,7 @@ public class ModelShantungosuchus extends ModelBasePalaeopedia {
         else {
             if (!proteros.isReallyInWater()) {
 
-                if (f3 == 0.0F || !proteros.getIsMoving()) {
+                if (!proteros.getIsMoving()) {
                     if (proteros.getAnimation() != proteros.EAT_ANIMATION
                         && proteros.getAnimation() != proteros.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

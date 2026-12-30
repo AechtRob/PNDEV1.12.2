@@ -426,10 +426,36 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         return true;
     }
 
+    // Only the rendered pose should see this. A previous tick's turn must never
+    // feed back into ModelTurn.updateLead or change the synced movement flag.
+    private int turnWalkTick = -1;
+
+    @Override
+    public boolean getIsMoving() {
+        return super.getIsMoving() || (world.isRemote && turnWalkTick == ticksExisted);
+    }
+
+    private boolean shouldStepThroughTurn() {
+        if (ticksExisted <= 1 || !onGround || isRiding() || isAIDisabled() || !isEntityAlive()
+                || getAnimation() != NO_ANIMATION) return false;
+
+        float rate = getModelTurnRate();
+        // Ignore fast pivots and the last fraction of a degree of body easing.
+        return rate > 0F && rate <= 10F
+                && Math.abs(MathHelper.wrapDegrees(renderYawOffset - prevRenderYawOffset)) >= 0.25F;
+    }
+
     @Override
     public void onUpdate() {
         super.onUpdate();
-        if (world.isRemote) return;
+        if (world.isRemote) {
+            // The client has now applied the body's turn limit for this frame.
+            if (!getIsFast()) {
+                if (!super.getIsMoving() && shouldStepThroughTurn()) turnWalkTick = ticksExisted;
+                if (getIsMoving() && !isSneaking()) updateWalkingSound();
+            }
+            return;
+        }
         if (grazeBite != null && getAnimation() == grazeBite.animation) {
             rotationYaw = rotationYawHead = renderYawOffset = grazeBite.yaw;
             return;
@@ -577,6 +603,14 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
 
     @Override
     public boolean attackEntityFrom(DamageSource ds, float i) {
+        if (HIDE_ANIMATION != null && getAnimation() == HIDE_ANIMATION) {
+            return false;
+        }
+        return super.attackEntityFrom(ds, i);
+    }
+
+    @Override
+    protected void onAcceptedDamage() {
         IdleAnimation.interrupt(this);
         if (this.getAnimationCountdown() >= 0) {
             this.setAnimationCountdown(-1);
@@ -599,10 +633,6 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         this.getNavigator().clearPath();
         this.setDrinkingFrom(null);
         this.setGrazingFrom(null);
-        if (this.getAnimation() == this.HIDE_ANIMATION && this.HIDE_ANIMATION != null && this.getAnimation() != null) {
-            return false;
-        }
-        return super.attackEntityFrom(ds, i);
     }
 
     public float getTravelSpeed() {
@@ -806,38 +836,19 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             }
         }
 
-        if (this.getIsMoving() && !this.isSneaking()) {
-            if (this.getIsFast()) {
-                int animCycle = this.getRunCycleLength();
-                if (animCycle > 0) {
-                    double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) / (double) animCycle) * (double) animCycle);
-                    if (this.tetrapodRunFootstepOffset() != 0) {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
-                            || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
-                            playStepSoundPublic();
-                        }
-                    }
-                    else {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
-                            playStepSoundPublic();
-                        }
+        if (this.getIsMoving() && !this.isSneaking() && this.getIsFast()) {
+            int animCycle = this.getRunCycleLength();
+            if (animCycle > 0) {
+                double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) / (double) animCycle) * (double) animCycle);
+                if (this.tetrapodRunFootstepOffset() != 0) {
+                    if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
+                        || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
+                        playStepSoundPublic();
                     }
                 }
-            }
-            else {
-                int animCycle = this.getWalkCycleLength();
-                if (animCycle > 0) {
-                    double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getFootstepOffset()) / (double) animCycle) * (double) animCycle);
-                    if (this.tetrapodWalkFootstepOffset() != 0) {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
-                                || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
-                            playStepSoundPublic();
-                        }
-                    }
-                    else {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
-                            playStepSoundPublic();
-                        }
+                else {
+                    if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
+                        playStepSoundPublic();
                     }
                 }
             }

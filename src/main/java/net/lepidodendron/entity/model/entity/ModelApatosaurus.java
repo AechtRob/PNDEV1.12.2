@@ -563,8 +563,6 @@ public class ModelApatosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -713,13 +711,16 @@ public class ModelApatosaurus extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraApatosaurus apato = (EntityPrehistoricFloraApatosaurus) e;
 
-        this.faceTarget(f3, f4, 12, neck1);
-        this.faceTarget(f3, f4, 12, neck2);
-        this.faceTarget(f3, f4, 12, neck3);
-        this.faceTarget(f3, f4, 8, neck4);
-        this.faceTarget(f3, f4, 8, neck5);
-        this.faceTarget(f3, f4, 8, neck6);
-        this.faceTarget(f3, f4, 8, head);
+        // Turn from the base first so the head travels sideways ahead of the body.
+        // Keep the ordinary look and pitch weights when walking straight.
+        float lead = 1.2F * headLead(e);
+        this.faceTarget(f3 + 3F * lead, f4, 12, neck1);
+        this.faceTarget(f3 + 3F * lead, f4, 12, neck2);
+        this.faceTarget(f3 + 2.4F * lead, f4, 12, neck3);
+        this.faceTarget(f3 + 0.8F * lead, f4, 8, neck4);
+        this.faceTarget(f3 + 0.6F * lead, f4, 8, neck5);
+        this.faceTarget(f3 + 0.4F * lead, f4, 8, neck6);
+        this.faceTarget(f3 + 0.6F * lead, f4, 8, head);
 
         boolean isBaby = apato.getJuvenile();
 
@@ -750,7 +751,7 @@ public class ModelApatosaurus extends ModelBasePalaeopedia {
 
             if (!apato.isInWater()) {
 
-                if (f3 == 0.0F || !apato.getIsMoving()) {
+                if (!apato.getIsMoving()) {
                     if (apato.getAnimation() != apato.EAT_ANIMATION
                         && apato.getAnimation() != apato.DRINK_ANIMATION
                         && apato.getAnimation() != apato.ATTACK_ANIMATION) {

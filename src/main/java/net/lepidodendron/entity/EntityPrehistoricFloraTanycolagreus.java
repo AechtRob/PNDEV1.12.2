@@ -305,6 +305,9 @@ public class EntityPrehistoricFloraTanycolagreus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00571;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.93;
 	}

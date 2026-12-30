@@ -342,7 +342,7 @@ public class EntityPrehistoricFloraSmilosuchus extends EntityPrehistoricFloraSwi
 		return 1.2;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		return 0.8;
+		return 0.366228;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
 		return -0.055;
@@ -351,10 +351,10 @@ public class EntityPrehistoricFloraSmilosuchus extends EntityPrehistoricFloraSwi
 		return -0.8;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
-		return 0.678;
+		return 0.685273;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		return 3.5;
+		return 3.404609;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

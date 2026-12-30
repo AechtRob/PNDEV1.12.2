@@ -463,7 +463,7 @@ public class ModelSiderops extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, wholehead);
+        if (lead != 0F) applyHeadLead(lead, false, neck, wholehead);
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -561,7 +561,7 @@ public class ModelSiderops extends ModelBasePalaeopedia {
 
         if (!sider.isReallyInWater()) {//on land
 
-            if (f3 == 0.0F || !sider.getIsMoving()) { //Not moving
+            if (!sider.getIsMoving()) { //Not moving
                 return;
             }
 

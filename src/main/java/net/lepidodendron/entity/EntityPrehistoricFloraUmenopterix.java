@@ -264,7 +264,7 @@ public class EntityPrehistoricFloraUmenopterix extends EntityPrehistoricFloraLea
 		return 2.32942;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.01;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

@@ -541,7 +541,7 @@ public class ModelLusotitan extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, neck9, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, neck9, head);
         this.hips.render(f5);
     }
 
@@ -730,7 +730,7 @@ public class ModelLusotitan extends ModelBasePalaeopedia {
 
         if (!lusotitan.isInWater()) {
 
-            if (f3 == 0.0F || !lusotitan.getIsMoving()) {
+            if (!lusotitan.getIsMoving()) {
                 if (lusotitan.getAnimation() != lusotitan.EAT_ANIMATION
                         && lusotitan.getAnimation() != lusotitan.DRINK_ANIMATION
                         && lusotitan.getAnimation() != lusotitan.ATTACK_ANIMATION) {

@@ -195,7 +195,7 @@ public class EntityPrehistoricFloraBrindabellaspis extends EntityPrehistoricFlor
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.151457;
+		return 0.137457;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

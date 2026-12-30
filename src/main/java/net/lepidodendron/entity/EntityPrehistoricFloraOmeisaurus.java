@@ -105,13 +105,8 @@ public class EntityPrehistoricFloraOmeisaurus extends EntityPrehistoricFloraLand
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 60;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 19 || tick == 27 || tick == 38 || tick == 49;
 	}
 
 	@Override

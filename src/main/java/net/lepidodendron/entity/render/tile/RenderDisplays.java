@@ -536,7 +536,7 @@ public class RenderDisplays {
     public static final ModelLepidotes modelLepidotes = new ModelLepidotes();
     public static final ModelLeptocleidus modelLeptocleidus= new ModelLeptocleidus();
     public static final ModelLeptolepis modelLeptolepis = new ModelLeptolepis();
-    public static final ModelLeptoteuthis modelLeptoteuthis = new ModelLeptoteuthis();
+    public static final ModelLeptotheuthis modelLeptotheuthis = new ModelLeptotheuthis();
     public static final ModelLessemsaurus modelLessemsaurus = new ModelLessemsaurus();
     public static final ModelLethiscus modelLethiscus= new ModelLethiscus();
     public static final ModelLeviathania modelLeviathania = new ModelLeviathania();

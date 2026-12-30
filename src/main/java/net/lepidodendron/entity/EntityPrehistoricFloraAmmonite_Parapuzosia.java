@@ -133,7 +133,7 @@ public class EntityPrehistoricFloraAmmonite_Parapuzosia extends EntityPrehistori
 	}
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.01; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

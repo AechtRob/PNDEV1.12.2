@@ -185,7 +185,7 @@ public class EntityPrehistoricFloraPromexyele extends EntityPrehistoricFloraFish
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -0.537729;
+		return -0.550729;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

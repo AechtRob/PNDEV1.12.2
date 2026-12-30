@@ -266,7 +266,7 @@ public class EntityPrehistoricFloraNigerpeton extends EntityPrehistoricFloraSwim
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.058403;
+		return 0.016823;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;

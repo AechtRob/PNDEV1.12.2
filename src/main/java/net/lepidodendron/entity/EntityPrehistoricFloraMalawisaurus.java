@@ -97,17 +97,12 @@ public class EntityPrehistoricFloraMalawisaurus extends EntityPrehistoricFloraLa
 
     @Override
     public int getWalkCycleLength() {
-        return 35;
+        return 30;
     }
 
     @Override
-    public int getFootstepOffset() {
-        return 10;
-    }
-
-    @Override
-    public int tetrapodWalkFootstepOffset() {
-        return 15;
+    public boolean isWalkFootstep(int tick) {
+        return tick == 1 || tick == 4 || tick == 14 || tick == 20;
     }
 
     @Override
@@ -463,6 +458,9 @@ public class EntityPrehistoricFloraMalawisaurus extends EntityPrehistoricFloraLa
     //--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.00429;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }

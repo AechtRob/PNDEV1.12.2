@@ -226,7 +226,7 @@ public class EntityPrehistoricFloraCladoselache extends EntityPrehistoricFloraAg
 		return 0.834488;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 1.022653;
+		return 1.009653;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

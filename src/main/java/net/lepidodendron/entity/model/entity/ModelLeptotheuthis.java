@@ -6,7 +6,7 @@ import net.minecraft.client.model.ModelBox;
 import net.minecraft.client.model.ModelRenderer;
 import net.minecraft.entity.Entity;
 
-public class ModelLeptoteuthis extends ModelBasePalaeopedia {
+public class ModelLeptotheuthis extends ModelBasePalaeopedia {
     private final AdvancedModelRendererExtended body;
     private final AdvancedModelRendererExtended cube_r1;
     private final AdvancedModelRendererExtended cube_r2;
@@ -45,7 +45,7 @@ public class ModelLeptoteuthis extends ModelBasePalaeopedia {
     private final AdvancedModelRendererExtended finL4;
     private final AdvancedModelRendererExtended finL5;
 
-    public ModelLeptoteuthis() {
+    public ModelLeptotheuthis() {
         this.textureWidth = 128;
         this.textureHeight = 128;
 

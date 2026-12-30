@@ -64,8 +64,8 @@ public class EntityPrehistoricFloraCryolophosaurus extends EntityPrehistoricFlor
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 5;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 2 || tick == 23;
 	}
 
 	@Override

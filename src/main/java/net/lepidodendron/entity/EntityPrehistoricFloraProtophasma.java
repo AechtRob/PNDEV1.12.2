@@ -313,8 +313,11 @@ public class EntityPrehistoricFloraProtophasma extends EntityPrehistoricFloraLea
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 1.15704;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.02;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.013;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

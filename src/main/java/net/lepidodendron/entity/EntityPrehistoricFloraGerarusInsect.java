@@ -149,6 +149,9 @@ public class EntityPrehistoricFloraGerarusInsect extends EntityPrehistoricFloraA
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 1.09979;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.01;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

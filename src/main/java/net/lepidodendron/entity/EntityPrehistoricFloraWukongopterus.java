@@ -595,6 +595,9 @@ public class EntityPrehistoricFloraWukongopterus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00315;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -619,7 +622,7 @@ public class EntityPrehistoricFloraWukongopterus extends EntityPrehistoricFloraL
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.1;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.09685;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;
 	}

@@ -590,7 +590,7 @@ public class ModelGiraffatitan extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.hips.render(f5);
     }
 
@@ -741,7 +741,7 @@ public class ModelGiraffatitan extends ModelBasePalaeopedia {
 
         if (!Giraffatitan.isInWater()) {
 
-            if (f3 == 0.0F || !Giraffatitan.getIsMoving()) {
+            if (!Giraffatitan.getIsMoving()) {
                 if (Giraffatitan.getAnimation() != Giraffatitan.EAT_ANIMATION
                         && Giraffatitan.getAnimation() != Giraffatitan.DRINK_ANIMATION
                         && Giraffatitan.getAnimation() != Giraffatitan.ATTACK_ANIMATION) {

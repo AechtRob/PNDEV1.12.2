@@ -438,7 +438,7 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         EntityPrehistoricFloraNigersaurus mob = (EntityPrehistoricFloraNigersaurus) entity;
         float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
+        if (lead != 0F) applyHeadLead(lead, true, neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
         this.root.render(f5);
     }
 
@@ -574,7 +574,7 @@ public class ModelNigersaurus extends ModelBasePalaeopedia {
 
         if (!Nigersaurus.isInWater()) {
 
-            if (f3 == 0.0F || !Nigersaurus.getIsMoving()) {
+            if (!Nigersaurus.getIsMoving()) {
                 if (Nigersaurus.getAnimation() != Nigersaurus.EAT_ANIMATION
                         && Nigersaurus.getAnimation() != Nigersaurus.DRINK_ANIMATION
                         && Nigersaurus.getAnimation() != Nigersaurus.ATTACK_ANIMATION) {

@@ -449,7 +449,7 @@ public class ModelSinemys extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, neck3);
         this.main.render(f5);
 
     }
@@ -524,7 +524,7 @@ public class ModelSinemys extends ModelBasePalaeopedia {
         else {
             if (!entitySinemys.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entitySinemys.getIsMoving()) {
+                if (!entitySinemys.getIsMoving()) {
                     if (entitySinemys.getAnimation() != entitySinemys.EAT_ANIMATION
                         && entitySinemys.getAnimation() != entitySinemys.HIDE_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

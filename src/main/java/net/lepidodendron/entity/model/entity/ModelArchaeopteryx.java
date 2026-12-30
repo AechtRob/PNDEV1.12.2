@@ -542,7 +542,7 @@ public class ModelArchaeopteryx extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, head);
         this.Archaeopteryx.render(f5);
     }
 

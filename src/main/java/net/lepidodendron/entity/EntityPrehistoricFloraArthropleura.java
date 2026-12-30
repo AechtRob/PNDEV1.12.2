@@ -244,7 +244,7 @@ public class EntityPrehistoricFloraArthropleura extends EntityPrehistoricFloraLa
 	//--------------------
 	public static double offsetPlinth() { return 0.56; }
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.019024;
+		return 0.003024;
 	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {

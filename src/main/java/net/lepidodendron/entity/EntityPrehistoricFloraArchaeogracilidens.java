@@ -326,7 +326,7 @@ public class EntityPrehistoricFloraArchaeogracilidens extends EntityPrehistoricF
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return -1.07185;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return -0.129575;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.998459;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.026656;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.763209;}

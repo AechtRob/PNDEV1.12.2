@@ -250,7 +250,7 @@ public class EntityPrehistoricFloraCtenospondylus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.041162;
+		return 0.024382;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;

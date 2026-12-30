@@ -551,7 +551,7 @@ public class ModelChilesaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neckBase, neckMiddlebase, neckMiddlefront, neckFront, head);
+        if (lead != 0F) applyHeadLead(lead, false, neckBase, neckMiddlebase, neckMiddlefront, neckFront, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -833,7 +833,7 @@ public class ModelChilesaurus extends ModelBasePalaeopedia {
         else {
             if (!entityChilesaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityChilesaurus.getIsMoving()) {
+                if (!entityChilesaurus.getIsMoving()) {
                     if (entityChilesaurus.getAnimation() != entityChilesaurus.EAT_ANIMATION
                         && entityChilesaurus.getAnimation() != entityChilesaurus.DRINK_ANIMATION) {
                         this.chainWaveExtended(ArmL, 0.175F, 0.03F, 0.1F, 3F, f2, 1F);

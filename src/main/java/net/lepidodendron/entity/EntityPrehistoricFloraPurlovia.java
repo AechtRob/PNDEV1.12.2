@@ -50,7 +50,7 @@ public class EntityPrehistoricFloraPurlovia extends EntityPrehistoricFloraDiicto
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, LAY_ANIMATION, EAT_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 	public static String getPeriod() {return "Permian";}
@@ -164,6 +164,9 @@ public class EntityPrehistoricFloraPurlovia extends EntityPrehistoricFloraDiicto
 	}
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00382;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

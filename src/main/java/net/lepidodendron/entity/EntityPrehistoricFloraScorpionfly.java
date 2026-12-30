@@ -394,7 +394,7 @@ public class EntityPrehistoricFloraScorpionfly extends EntityPrehistoricFloraIns
 		return 0.76762;
 	}
 	public static double offsetFloor(@Nullable String variant) {
-		return -0.309921;
+		return -0.330921;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;

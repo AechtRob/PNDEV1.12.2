@@ -5439,10 +5439,10 @@ public class RenderHandler {
                 return new RenderCaihong(manager);
             }
         });
-        RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraLeptoteuthis.class, new IRenderFactory<EntityPrehistoricFloraLeptoteuthis>() {
+        RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraLeptotheuthis.class, new IRenderFactory<EntityPrehistoricFloraLeptotheuthis>() {
             @Override
-            public Render<? super EntityPrehistoricFloraLeptoteuthis> createRenderFor(RenderManager manager) {
-                return new RenderLeptoteuthis(manager);
+            public Render<? super EntityPrehistoricFloraLeptotheuthis> createRenderFor(RenderManager manager) {
+                return new RenderLeptotheuthis(manager);
             }
         });
         RenderingRegistry.registerEntityRenderingHandler(EntityPrehistoricFloraLufengosaurus.class, new IRenderFactory<EntityPrehistoricFloraLufengosaurus>() {

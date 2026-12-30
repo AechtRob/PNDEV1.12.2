@@ -9,7 +9,6 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
 import net.minecraft.network.datasync.EntityDataManager;
-import net.minecraft.util.DamageSource;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.World;
@@ -196,28 +195,6 @@ public abstract class EntityPrehistoricFloraBiQuadLandBase extends EntityPrehist
                 this.navigator = new PathNavigateGroundNoWater(this, world);
             }
         }
-    }
-
-
-    @Override
-    public boolean attackEntityFrom(DamageSource ds, float i) {
-        if (this.getAnimationCountdown() >= 0) {
-            this.setAnimationCountdown(-1);
-        }
-        if (!(this instanceof EntityPrehistoricFloraBiQuadLandBase)) {
-            if (this.getAnimation() != this.ATTACK_ANIMATION) {
-                if (this.getAnimation() != this.HIDE_ANIMATION) {
-                    this.setAnimation(NO_ANIMATION);
-                }
-            }
-        }
-        this.getNavigator().clearPath();
-        this.setDrinkingFrom(null);
-        this.setGrazingFrom(null);
-        if (this.getAnimation() == this.HIDE_ANIMATION && this.HIDE_ANIMATION != null && this.getAnimation() != null) {
-            return false;
-        }
-        return super.attackEntityFrom(ds, i);
     }
 
     @Override

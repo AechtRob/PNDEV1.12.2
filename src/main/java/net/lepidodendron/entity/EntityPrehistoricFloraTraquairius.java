@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraTraquairius extends EntityPrehistoricFloraFis
 		return -0.128292;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.585306;
+		return -0.609306;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

@@ -108,17 +108,12 @@ public class EntityPrehistoricFloraDicraeosaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getWalkCycleLength() {
-		return 43;
+		return 30;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 6;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 5 || tick == 15 || tick == 22;
 	}
 
 	@Override

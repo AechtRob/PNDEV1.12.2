@@ -189,7 +189,7 @@ public class EntityPrehistoricFloraPalaeoniscum extends EntityPrehistoricFloraFi
 	public static double offsetWallY(@Nullable String variant) {
 		return 0.960616;
 	}
-	public static double offsetWall(@Nullable String variant) {return -5.545022;}
+	public static double offsetWall(@Nullable String variant) {return -5.565022;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}

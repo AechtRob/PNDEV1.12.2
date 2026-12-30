@@ -307,7 +307,7 @@ public class ModelLufengosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head2);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, head2);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -432,7 +432,7 @@ public class ModelLufengosaurus extends ModelBasePalaeopedia {
         else {
             if (!entityLufengosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityLufengosaurus.getIsMoving()) {
+                if (!entityLufengosaurus.getIsMoving()) {
                     if (entityLufengosaurus.getAnimation() != entityLufengosaurus.EAT_ANIMATION
                         && entityLufengosaurus.getAnimation() != entityLufengosaurus.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

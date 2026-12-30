@@ -1114,7 +1114,7 @@ public class ModelLoricatosaurus extends ModelBasePalaeopedia {
         //this.main.rotateAngleY = (float)Math.toRadians(((EntityPrehistoricFloraLoricatosaurus)entity).getRotationAngle());
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, neck3, neck4, head);
         this.Loricatosaurus.render(f5);
     }
 
@@ -1193,7 +1193,7 @@ public class ModelLoricatosaurus extends ModelBasePalaeopedia {
         else {
             if (!Loricatosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !Loricatosaurus.getIsMoving()) {
+                if (!Loricatosaurus.getIsMoving()) {
                     if (Loricatosaurus.getAnimation() != Loricatosaurus.EAT_ANIMATION
                             && Loricatosaurus.getAnimation() != Loricatosaurus.DRINK_ANIMATION
                             && Loricatosaurus.getAnimation() != Loricatosaurus.ATTACK_ANIMATION) {

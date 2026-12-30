@@ -230,7 +230,7 @@ public class EntityPrehistoricFloraMicroraptor extends EntityPrehistoricFloraLan
 		return 0.032797;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.45;
+		return -0.024;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

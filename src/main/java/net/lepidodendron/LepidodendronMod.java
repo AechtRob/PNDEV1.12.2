@@ -2257,9 +2257,9 @@ public class LepidodendronMod {
 	public static final int ENTITY_LUFENGOSAURUS = 902;
 	public static final ResourceLocation LUFENGOSAURUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/lufengosaurus"));
 	public static final ResourceLocation LUFENGOSAURUS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/lufengosaurus_young"));
-	public static final int ENTITY_LEPTOTEUTHIS = 903;
-	public static final ResourceLocation LEPTOTEUTHIS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/leptoteuthis"));
-	public static final ResourceLocation LEPTOTEUTHIS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/leptoteuthis_young"));
+	public static final int ENTITY_LEPTOTHEUTHIS = 903;
+	public static final ResourceLocation LEPTOTHEUTHIS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/leptotheuthis"));
+	public static final ResourceLocation LEPTOTHEUTHIS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/leptotheuthis_young"));
 	public static final int ENTITY_CAIHONG = 904;
 	public static final ResourceLocation CAIHONG_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/caihong"));
 	public static final ResourceLocation CAIHONG_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/caihong_young"));

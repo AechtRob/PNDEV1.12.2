@@ -209,14 +209,14 @@ public class EntityPrehistoricFloraDiscophyllum extends EntityPrehistoricFloraAg
 	//--------------------
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.08; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double upperbackverticallinedepth(String variant) { return 0.0; }
     public static double upperbacklineoffset(String variant) { return 0.0; }
     public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerfrontverticallinedepth(String variant) { return 0.2102; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.22875; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(String variant) { return 0.0; }

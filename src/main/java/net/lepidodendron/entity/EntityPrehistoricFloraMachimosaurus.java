@@ -378,7 +378,7 @@ public class EntityPrehistoricFloraMachimosaurus extends EntityPrehistoricFloraS
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.056606;
+		return 0.025286;
 	}
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}

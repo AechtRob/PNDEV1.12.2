@@ -234,7 +234,7 @@ public class EntityPrehistoricFloraSpathobatis extends EntityPrehistoricFloraAge
 	public static double offsetCase(@Nullable String variant) { return 0.46; }
 
 	public static double offsetWall(@Nullable String variant) {
-		return 0.08;
+		return 0.059;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

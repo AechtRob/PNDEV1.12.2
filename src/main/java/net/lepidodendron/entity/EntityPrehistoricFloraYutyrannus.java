@@ -71,8 +71,8 @@ public class EntityPrehistoricFloraYutyrannus extends EntityPrehistoricFloraLand
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 20;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 28;
 	}
 
 	@Override
@@ -377,15 +377,18 @@ public class EntityPrehistoricFloraYutyrannus extends EntityPrehistoricFloraLand
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {return -0.45;}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.014;
+	}
+	public static double offsetWall(@Nullable String variant) {return -0.495;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.403752;}
-	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.308089;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 1.389752;}
+	public static double lowerbackverticallinedepth(@Nullable String variant) {return 1.294089;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.212597;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.902555;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.144566;}

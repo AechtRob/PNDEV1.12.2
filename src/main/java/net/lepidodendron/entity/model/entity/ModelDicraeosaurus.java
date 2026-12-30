@@ -558,7 +558,7 @@ public class ModelDicraeosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck, neck2, neck3, neck4, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -707,7 +707,7 @@ public class ModelDicraeosaurus extends ModelBasePalaeopedia {
 
             if (!camara.isInWater()) {
 
-                if (f3 == 0.0F || !camara.getIsMoving()) {
+                if (!camara.getIsMoving()) {
                     if (camara.getAnimation() != camara.EAT_ANIMATION
                         && camara.getAnimation() != camara.DRINK_ANIMATION
                         && camara.getAnimation() != camara.ATTACK_ANIMATION) {

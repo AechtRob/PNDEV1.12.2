@@ -95,17 +95,12 @@ public class EntityPrehistoricFloraBarosaurus extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 45;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 60;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 15 || tick == 26 || tick == 35;
 	}
 
 	@Override

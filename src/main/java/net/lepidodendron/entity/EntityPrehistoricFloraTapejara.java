@@ -402,7 +402,10 @@ public class EntityPrehistoricFloraTapejara extends EntityPrehistoricFloraLandCl
 	//--------------------
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetFloor(String variant) {
+        return -0.01813;
+    }
+    public static double offsetWall(String variant) { return -0.013; }
     public static double upperfrontverticallinedepth(String variant) { return 0.514465; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

@@ -289,7 +289,7 @@ public class EntityPrehistoricFloraMicrobrachis extends EntityPrehistoricFloraSw
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -1.120214;
+		return -1.133214;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

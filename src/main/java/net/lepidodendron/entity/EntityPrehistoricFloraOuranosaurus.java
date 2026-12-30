@@ -103,7 +103,11 @@ public class EntityPrehistoricFloraOuranosaurus extends EntityPrehistoricFloraBi
 				else {
 					IdleAnimation.start(this, ROAR_ANIMATION);
 				}
-				super.playLivingSound();
+				// The parent checks for an idle animation again after we have started the call.
+				SoundEvent sound = this.getAmbientSound();
+				if (sound != null) {
+					this.playSound(sound, this.getSoundVolume(), this.getSoundPitch());
+				}
 			}
 		}
 	}

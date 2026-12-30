@@ -497,7 +497,7 @@ public class EntityPrehistoricFloraStruthiocephalus extends EntityPrehistoricFlo
 	}
 
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.042664;
+		return 0.027664;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;

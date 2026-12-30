@@ -162,6 +162,9 @@ public class EntityPrehistoricFloraChasmataspis extends EntityPrehistoricFloraTr
 	protected ResourceLocation getLootTable() {
 		return LepidodendronMod.CHASMATASPIS_LOOT;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00491;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

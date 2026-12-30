@@ -375,14 +375,14 @@ public static String getHabitat() {
 		return 0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
+		return 0.153;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
-	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
+	public static double lowerfrontlineoffset(@Nullable String variant) {return -0.005625;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0;
+		return -0.005625;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0;

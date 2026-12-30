@@ -290,7 +290,7 @@ public class EntityPrehistoricFloraCratosirex extends EntityPrehistoricFloraInse
 		return 1.85895;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.014;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

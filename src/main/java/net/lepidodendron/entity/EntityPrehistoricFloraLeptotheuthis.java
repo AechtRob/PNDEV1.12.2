@@ -6,11 +6,11 @@ import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.*;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraNautiloidBase;
-import net.lepidodendron.entity.render.entity.RenderLeptoteuthis;
+import net.lepidodendron.entity.render.entity.RenderLeptotheuthis;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.EnumCreatureAttributePN;
 import net.lepidodendron.entity.util.ITrappableWater;
-import net.lepidodendron.item.entities.ItemNautiloidEggsLeptoteuthis;
+import net.lepidodendron.item.entities.ItemNautiloidEggsLeptotheuthis;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.client.model.ModelBase;
@@ -27,7 +27,7 @@ import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
 
-public class EntityPrehistoricFloraLeptoteuthis extends EntityPrehistoricFloraNautiloidBase implements ITrappableWater, IAdvancementGranter {
+public class EntityPrehistoricFloraLeptotheuthis extends EntityPrehistoricFloraNautiloidBase implements ITrappableWater, IAdvancementGranter {
 
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
@@ -35,7 +35,7 @@ public class EntityPrehistoricFloraLeptoteuthis extends EntityPrehistoricFloraNa
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer chainBuffer;
 
-	public EntityPrehistoricFloraLeptoteuthis(World world) {
+	public EntityPrehistoricFloraLeptotheuthis(World world) {
 		super(world);
 		setSize(0.8F, 0.4F);
 		minWidth = 0.07F;
@@ -138,7 +138,7 @@ public class EntityPrehistoricFloraLeptoteuthis extends EntityPrehistoricFloraNa
 
 	@Override
 	public ItemStack getPropagule() {
-		return new ItemStack(ItemNautiloidEggsLeptoteuthis.block, (int) (1));
+		return new ItemStack(ItemNautiloidEggsLeptotheuthis.block, (int) (1));
 	}
 	@Override
 	public void onUpdate() {
@@ -155,9 +155,9 @@ public class EntityPrehistoricFloraLeptoteuthis extends EntityPrehistoricFloraNa
 	@Nullable
 	protected ResourceLocation getLootTable() {
 		if (!this.isPFAdult()) {
-			return LepidodendronMod.LEPTOTEUTHIS_LOOT_YOUNG;
+			return LepidodendronMod.LEPTOTHEUTHIS_LOOT_YOUNG;
 		}
-		return LepidodendronMod.LEPTOTEUTHIS_LOOT;
+		return LepidodendronMod.LEPTOTHEUTHIS_LOOT;
 	}
 	//Rendering taxidermy:
 	//--------------------
@@ -199,16 +199,16 @@ public class EntityPrehistoricFloraLeptoteuthis extends EntityPrehistoricFloraNa
 		return -0.12;
 	}
 	@SideOnly(Side.CLIENT)
-	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderLeptoteuthis.TEXTURE;}
+	public static ResourceLocation textureDisplay(@Nullable String variant) {return RenderLeptotheuthis.TEXTURE;}
 	@SideOnly(Side.CLIENT)
-	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelLeptoteuthis;}
+	public static ModelBase modelDisplay(@Nullable String variant) {return RenderDisplays.modelLeptotheuthis;}
 	public static float getScaler(@Nullable String variant) {
-		return RenderLeptoteuthis.getScaler();
+		return RenderLeptotheuthis.getScaler();
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.04F;}
 	@Nullable
 	@Override
 	public CustomTrigger getModTrigger() {
-		return ModTriggers.CLICK_LEPTOTEUTHIS;
+		return ModTriggers.CLICK_LEPTOTHEUTHIS;
 	}
 }

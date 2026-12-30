@@ -186,7 +186,7 @@ public class EntityPrehistoricFloraLigulella extends EntityPrehistoricFloraFishB
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.03;
+		return 0.015;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;

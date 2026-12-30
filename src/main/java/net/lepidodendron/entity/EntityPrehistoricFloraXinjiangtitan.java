@@ -106,13 +106,8 @@ public class EntityPrehistoricFloraXinjiangtitan extends EntityPrehistoricFloraL
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 16 || tick == 26 || tick == 39;
 	}
 
 	@Override

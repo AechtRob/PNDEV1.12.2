@@ -329,7 +329,7 @@ public class ModelFortiholcorpa extends ModelBasePalaeopedia {
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.scorpionfly.render(f5);
         GlStateManager.disableBlend();
         GlStateManager.popMatrix();

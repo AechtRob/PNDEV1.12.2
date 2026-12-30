@@ -829,7 +829,7 @@ public class ModelIguanodon extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         this.hips.offsetZ = 0.7F;
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck4, neck3, neck2, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck4, neck3, neck2, neck, head);
         this.hips.render(f5);
     }
 
@@ -906,7 +906,7 @@ public class ModelIguanodon extends ModelBasePalaeopedia {
         else {
             if (!entityIguanodon.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityIguanodon.getIsMoving()) {
+                if (!entityIguanodon.getIsMoving()) {
                     if (entityIguanodon.getAnimation() != entityIguanodon.EAT_ANIMATION
                         && (!entityIguanodon.isAnimationDirectionLocked(entityIguanodon.getAnimation()))) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

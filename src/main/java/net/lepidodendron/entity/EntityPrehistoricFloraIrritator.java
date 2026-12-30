@@ -118,12 +118,12 @@ public class EntityPrehistoricFloraIrritator extends EntityPrehistoricFloraLandW
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 32;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 25;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 16;
 	}
 
 	@Override

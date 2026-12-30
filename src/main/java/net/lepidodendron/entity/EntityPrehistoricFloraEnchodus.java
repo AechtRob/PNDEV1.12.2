@@ -213,7 +213,7 @@ public class EntityPrehistoricFloraEnchodus extends EntityPrehistoricFloraAgeabl
 
 	//Rendering taxidermy:
 	//--------------------
-	public static double offsetWall(@Nullable String variant) {return -0.45;}
+	public static double offsetWall(@Nullable String variant) {return -0.462;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}

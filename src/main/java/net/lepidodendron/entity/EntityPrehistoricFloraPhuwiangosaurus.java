@@ -108,13 +108,8 @@ public class EntityPrehistoricFloraPhuwiangosaurus extends EntityPrehistoricFlor
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 60;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 17 || tick == 28 || tick == 40;
 	}
 
 	@Override

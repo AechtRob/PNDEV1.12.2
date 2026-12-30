@@ -263,8 +263,11 @@ public class EntityPrehistoricFloraEoproscopia extends EntityPrehistoricFloraLea
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 0.83603;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.047;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.01;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

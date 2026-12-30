@@ -3718,8 +3718,8 @@ public class LepidodendronSorter {
     public static final int leptophloeum_trapdoor = 3691; // Leptophloeum Trapdoor
     public static final int leptopteris = 3692; // Leptopteris
     public static final int leptostyrax_raw = 3693; // Raw Leptostyrax
-    public static final int leptoteuthis_raw = 3694; // Raw Leptoteuthis
-    public static final int eggs_leptoteuthis = 3695; // Leptoteuthis Eggs
+    public static final int leptotheuthis_raw = 3694; // Raw Leptotheuthis
+    public static final int eggs_leptotheuthis = 3695; // Leptotheuthis Eggs
     public static final int lesleya = 3696; // Lesleya
     public static final int lesleya_cone = 3697; // Lesleya Cone
     public static final int lesleya_shoot_cone = 3698; // Lesleya Fruiting

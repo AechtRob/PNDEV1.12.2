@@ -274,6 +274,9 @@ public class EntityPrehistoricFloraBunostegos extends EntityPrehistoricFloraLand
 		}
 		return LepidodendronMod.BUNOSTEGOS_LOOT;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00212;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

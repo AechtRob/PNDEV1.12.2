@@ -10,6 +10,7 @@ import net.minecraft.block.material.Material;
 import net.minecraft.entity.ai.RandomPositionGenerator;
 import net.minecraft.pathfinding.PathPoint;
 import net.minecraft.util.EnumFacing;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
 
@@ -146,16 +147,46 @@ public class LandWanderAvoidDeepWaterAI extends AnimationAINoAnimation<EntityPre
         return RandomPositionGenerator.getLandPos(this.entity, 15, 7);
     }
     
+    private Vec3d findDryBank(BlockPos water) {
+        if (entity.world.getBlockState(water.up()).getMaterial() == Material.WATER) return null;
+        int inset = Math.max(1, (int) Math.ceil(entity.width * 0.5D + 0.5D));
+        for (EnumFacing direction : EnumFacing.Plane.HORIZONTAL) {
+            BlockPos edge = water.offset(direction);
+            if (!entity.world.isBlockLoaded(edge) || edge.getY() < 1
+                    || entity.world.getBlockState(edge).getMaterial() == Material.WATER) continue;
+            BlockPos bank = water.offset(direction, inset);
+            for (int dy = 0; dy <= 1; dy++) {
+                BlockPos ground = bank.up(dy);
+                if (!entity.world.isBlockLoaded(ground)
+                        || !entity.world.getBlockState(ground).isSideSolid(entity.world, ground, EnumFacing.UP)) continue;
+                double x = ground.getX() + 0.5D, y = ground.getY() + 1, z = ground.getZ() + 0.5D;
+                AxisAlignedBB bounds = entity.getEntityBoundingBox().offset(x - entity.posX, y - entity.posY, z - entity.posZ);
+                if (entity.world.isAreaLoaded(new BlockPos(bounds.minX, bounds.minY, bounds.minZ),
+                        new BlockPos(bounds.maxX, bounds.maxY, bounds.maxZ))
+                        && !entity.world.containsAnyLiquid(bounds) && entity.world.getCollisionBoxes(null, bounds).isEmpty()) {
+                    return new Vec3d(x, y, z);
+                }
+            }
+        }
+        return null;
+    }
+
     Vec3d getTargetWater() {
         Random rand = this.entity.getRNG();
         if (this.entity.getAttackTarget() == null) {
+            // Choose once per wander, not once per sample. A failed bank search falls back to land.
+            boolean bank = entity instanceof EntityPrehistoricFloraLandWadingBase
+                    && ((EntityPrehistoricFloraLandWadingBase) entity).prefersFishingBanks()
+                    && rand.nextInt(5) != 0;
             for (int i = 0; i < 256; i++) {
                 Vec3d randPos = this.entity.getPositionVector().add(rand.nextInt(17) - 8, rand.nextInt(17) - 8, rand.nextInt(17) - 8);
                 if (this.entity.world.isBlockLoaded(new BlockPos(randPos))) {
                     if (this.entity.world.getBlockState(new BlockPos(randPos)).getMaterial() == Material.WATER) {
                         if (this.entity.world.getBlockState(new BlockPos(randPos)).getBlock().isPassable(this.entity.world, new BlockPos(randPos))) {
                             if (!PathNavigateGroundNoDeepWater.isTooDeep(this.entity.world, new BlockPos(randPos))) {
-                                return randPos;
+                                if (!bank) return randPos;
+                                Vec3d shore = findDryBank(new BlockPos(randPos));
+                                if (shore != null) return shore;
                             }
                         }
                     }

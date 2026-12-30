@@ -250,6 +250,9 @@ public class EntityPrehistoricFloraHomoeosaurus extends EntityPrehistoricFloraLa
 		return LepidodendronMod.HOMOEOSAURUS_LOOT;
 	}
 
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.0075;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.7;
 	}

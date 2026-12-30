@@ -85,13 +85,8 @@ public class EntityPrehistoricFloraStegosaurus extends EntityPrehistoricFloraLan
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 0;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 1;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 1 || tick == 19 || tick == 21;
 	}
 
 	@Override

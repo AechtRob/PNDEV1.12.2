@@ -106,13 +106,8 @@ public class EntityPrehistoricFloraTambatitanis extends EntityPrehistoricFloraLa
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 11 || tick == 23 || tick == 33 || tick == 48;
 	}
 
 	@Override

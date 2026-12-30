@@ -397,7 +397,7 @@ public class EntityPrehistoricFloraManidens extends EntityPrehistoricFloraLandBa
 	//Rendering taxidermy:
 	//--------------------
     public static double offsetWall(@Nullable String variant) {
-        return -0.225;
+        return -0.237;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;

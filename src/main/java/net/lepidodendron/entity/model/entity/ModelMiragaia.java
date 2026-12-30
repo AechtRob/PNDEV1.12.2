@@ -3025,7 +3025,7 @@ public class ModelMiragaia extends ModelBasePalaeopedia {
         //this.main.rotateAngleY = (float)Math.toRadians(((EntityPrehistoricFloraMiragaia)entity).getRotationAngle());
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck4, neck3, neck2, neck, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck4, neck3, neck2, neck, head);
         this.main.render(f5);
     }
 
@@ -4360,7 +4360,7 @@ public class ModelMiragaia extends ModelBasePalaeopedia {
         else {
             if (!miragaia.isReallyInWater()) {
 
-                if (f3 == 0.0F || !miragaia.getIsMoving()) {
+                if (!miragaia.getIsMoving()) {
                     if (miragaia.getAnimation() != miragaia.EAT_ANIMATION
                             && miragaia.getAnimation() != miragaia.DRINK_ANIMATION
                             && miragaia.getAnimation() != miragaia.ATTACK_ANIMATION) {

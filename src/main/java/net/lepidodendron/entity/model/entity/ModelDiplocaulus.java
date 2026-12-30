@@ -283,7 +283,7 @@ public class ModelDiplocaulus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, wholehead);
+        if (lead != 0F) applyHeadLead(lead, false, neck, wholehead);
         this.body.render(f5);
     }
     public void renderStatic(float f) {
@@ -370,7 +370,7 @@ public class ModelDiplocaulus extends ModelBasePalaeopedia {
 
         if (!Diplocaulus.isReallyInWater()) {
 
-            if (f3 == 0.0F || !Diplocaulus.getIsMoving()) { //Not moving
+            if (!Diplocaulus.getIsMoving()) { //Not moving
                 return;
             }
 

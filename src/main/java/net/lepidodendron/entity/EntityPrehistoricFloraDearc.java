@@ -421,7 +421,7 @@ public class EntityPrehistoricFloraDearc extends EntityPrehistoricFloraLandClimb
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.023119;
+		return 0.009799;
 	}
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}

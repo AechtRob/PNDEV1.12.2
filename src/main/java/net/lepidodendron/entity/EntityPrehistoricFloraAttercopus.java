@@ -231,7 +231,7 @@ public class EntityPrehistoricFloraAttercopus extends EntityPrehistoricFloraLand
 		return 0.70911;
 	}
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.05378;
+		return 0.00778;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;

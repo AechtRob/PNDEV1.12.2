@@ -289,8 +289,11 @@ public class EntityPrehistoricFloraLocustopsis extends EntityPrehistoricFloraLea
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 0.818;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.014;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.032;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

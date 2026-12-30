@@ -102,17 +102,12 @@ public class EntityPrehistoricFloraFukuititan extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 40;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 8 || tick == 19 || tick == 27 || tick == 38;
 	}
 
 	@Override
@@ -452,6 +447,9 @@ public class EntityPrehistoricFloraFukuititan extends EntityPrehistoricFloraLand
 
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.00438;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

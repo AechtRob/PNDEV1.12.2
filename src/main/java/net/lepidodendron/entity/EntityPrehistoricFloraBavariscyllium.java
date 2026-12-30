@@ -299,7 +299,7 @@ public class EntityPrehistoricFloraBavariscyllium extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return -0.022;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

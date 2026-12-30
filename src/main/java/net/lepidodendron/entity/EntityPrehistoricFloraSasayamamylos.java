@@ -84,31 +84,7 @@ public class EntityPrehistoricFloraSasayamamylos extends EntityPrehistoricFloraD
 		return false;
 	}
 
-	@Override
-	public boolean hasNest() {
-		return false;
-	}
-
-	@Override
-	public boolean dropsEggs() {
-		return false;
-	}
-
-	@Override
-	public boolean laysEggs() {
-		return false;
-	}
-
-	@Override
-	public boolean placesNest() {
-		return false;
-	}
-
-	@Override
-	public boolean isNestMound() {
-		return false;
-	}
-
+	// Use Diictodon's burrow and laying behaviour, but deliver a live baby at the nest.
 	@Override
 	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
 		return new EntityPrehistoricFloraSasayamamylos(this.world);
@@ -126,7 +102,7 @@ public class EntityPrehistoricFloraSasayamamylos extends EntityPrehistoricFloraD
 
 	@Override
 	public Animation[] getAnimations() {
-		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION};
+		return new Animation[]{ATTACK_ANIMATION, ROAR_ANIMATION, EAT_ANIMATION, STAND_ANIMATION, DRINK_ANIMATION, LAY_ANIMATION, MAKE_NEST_ANIMATION};
 	}
 
 
@@ -165,19 +141,20 @@ public class EntityPrehistoricFloraSasayamamylos extends EntityPrehistoricFloraD
 	}
 
 	protected void initEntityAI() {
-		tasks.addTask(0, new EntityMateAILiveBirth(this, 1.0D));
+		tasks.addTask(0, new EntityMateAIAgeableBase(this, 1.0D));
 		tasks.addTask(1, new EntityTemptAI(this, 1, false, true, 0));
 		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, false));
-		tasks.addTask(3, new AttackAI(this, 1.0D, false, this.getAttackLength()));
-		tasks.addTask(4, new PanicAI(this, 1.0));
-        tasks.addTask(5, new AvoidEntityPN<>(this, EntityLivingBase.class, 6.0F, true));
-		tasks.addTask(6, new LandWanderNestAI(this));
-		tasks.addTask(7, new LandWanderFollowParent(this, 1.05D));
-		tasks.addTask(8, new LandWanderHerd(this, 1.00D, Math.max(1F, this.width) * this.getNavigator().getPathSearchRange() * 0.75F));
-		tasks.addTask(9, new LandWanderAvoidWaterAI(this, 1.0D));
-		tasks.addTask(10, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));
-		tasks.addTask(11, new EntityWatchClosestAI(this, EntityPrehistoricFloraAgeableBase.class, 8.0F));
-		tasks.addTask(12, new EntityLookIdleAI(this));
+		tasks.addTask(3, new NightFindNestAI(this));
+		tasks.addTask(4, new AttackAI(this, 1.0D, false, this.getAttackLength()));
+		tasks.addTask(5, new PanicFindNestAI(this, 1.0));
+        tasks.addTask(6, new AvoidEntityPN<>(this, EntityLivingBase.class, 6.0F, true));
+		tasks.addTask(7, new LandWanderNestAI(this));
+		tasks.addTask(8, new LandWanderFollowParent(this, 1.05D));
+		tasks.addTask(9, new LandWanderHerd(this, 1.00D, Math.max(1F, this.width) * this.getNavigator().getPathSearchRange() * 0.75F));
+		tasks.addTask(10, new LandWanderAvoidWaterAI(this, 1.0D));
+		tasks.addTask(11, new EntityWatchClosestAI(this, EntityPlayer.class, 6.0F));
+		tasks.addTask(12, new EntityWatchClosestAI(this, EntityPrehistoricFloraAgeableBase.class, 8.0F));
+		tasks.addTask(13, new EntityLookIdleAI(this));
 		this.targetTasks.addTask(0, new EatItemsEntityPrehistoricFloraAgeableBaseAI(this, 1));
 		//this.targetTasks.addTask(1, new HuntSmallerThanMeAIAgeable(this, EntityLivingBase.class, true, (Predicate<Entity>) entity -> entity instanceof EntityLivingBase, 0.0));
 		this.targetTasks.addTask(1, new EntityHurtByTargetSmallerThanMeAI(this, false));

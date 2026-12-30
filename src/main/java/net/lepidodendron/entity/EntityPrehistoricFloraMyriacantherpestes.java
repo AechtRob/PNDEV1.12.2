@@ -277,6 +277,9 @@ public class EntityPrehistoricFloraMyriacantherpestes extends EntityPrehistoricF
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 1.55237;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.011;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.3;
 	}

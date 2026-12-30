@@ -63,9 +63,9 @@ public class EntityPrehistoricFloraDvinia extends EntityPrehistoricFloraDiictodo
 	}
 
 	@Override
-	public boolean attackEntityFrom(DamageSource source, float amount) {
+	protected void onAcceptedDamage() {
 		this.setAnimation(NO_ANIMATION);
-		return super.attackEntityFrom(source, amount);
+		super.onAcceptedDamage();
 	}
 
 	@Override
@@ -339,6 +339,9 @@ public class EntityPrehistoricFloraDvinia extends EntityPrehistoricFloraDiictodo
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.16; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.033;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -359,7 +362,7 @@ public class EntityPrehistoricFloraDvinia extends EntityPrehistoricFloraDiictodo
 		return 0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.36;
+		return 0.327;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;

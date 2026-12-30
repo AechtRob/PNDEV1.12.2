@@ -322,7 +322,7 @@ public class ModelProganochelys extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.body.render(f5);
 
     }
@@ -458,7 +458,7 @@ public class ModelProganochelys extends ModelBasePalaeopedia {
         else {
             if (!entityProganochelys.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityProganochelys.getIsMoving()) {
+                if (!entityProganochelys.getIsMoving()) {
                     if (entityProganochelys.getAnimation() != entityProganochelys.EAT_ANIMATION
                         && entityProganochelys.getAnimation() != entityProganochelys.DRINK_ANIMATION
                         && entityProganochelys.getAnimation() != entityProganochelys.HIDE_ANIMATION) {

@@ -2327,7 +2327,7 @@ public class ModelGastonia extends ModelBasePalaeopedia {
         //this.main.rotateAngleY = (float)Math.toRadians(((EntityPrehistoricFloraGastonia)entity).getRotationAngle());
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, head);
         this.root.render(f5);
     }
 
@@ -2404,7 +2404,7 @@ public class ModelGastonia extends ModelBasePalaeopedia {
         else {
             if (!gastonia.isReallyInWater()) {
 
-                if (f3 == 0.0F || !gastonia.getIsMoving()) {
+                if (!gastonia.getIsMoving()) {
                     if (gastonia.getAnimation() != gastonia.EAT_ANIMATION
                             && gastonia.getAnimation() != gastonia.DRINK_ANIMATION
                             && gastonia.getAnimation() != gastonia.ATTACK_ANIMATION) {

@@ -276,8 +276,11 @@ public class EntityPrehistoricFloraPlesioblattogryllus extends EntityPrehistoric
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 1.65348;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.01;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.028;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

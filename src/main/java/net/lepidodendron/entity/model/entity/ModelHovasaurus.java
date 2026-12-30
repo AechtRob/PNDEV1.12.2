@@ -226,7 +226,7 @@ public class ModelHovasaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.main.render(f5);
     }
 
@@ -322,7 +322,7 @@ public class ModelHovasaurus extends ModelBasePalaeopedia {
             this.setRotateAngle(backrightleg, (float)Math.toRadians(14.769), -(float)Math.toRadians(21.366), (float)Math.toRadians(20.1972));
             this.setRotateAngle(backrightleg2, (float)Math.toRadians(16.4264), -(float)Math.toRadians(4.5679), (float)Math.toRadians(6.4066));
             this.setRotateAngle(jaw, 0.1745F, 0.0F, 0.0F);
-            if (f3 == 0.0F || !hova.getIsMoving()) {
+            if (!hova.getIsMoving()) {
                 this.chainSwing(Tail, speed*0.8F, 0.25F, -2.8, f2, 0.5F);
                 return;
             }
@@ -355,7 +355,7 @@ public class ModelHovasaurus extends ModelBasePalaeopedia {
             this.walk(jaw, (float) (speed * 0.75), 0.2F, true, 0, 0, f2, 1);
 
 
-            if (f3 == 0.0F || !hova.getIsMoving()) { //Not moving
+            if (!hova.getIsMoving()) { //Not moving
                 this.chainSwingExtended(FrontL, speed * 0.2F, -0.3F, -1, 0F, f2, 1);
                 this.chainSwingExtended(FrontR, speed * 0.2F, -0.3F, -1, 3F, f2, 1);
                 this.chainSwingExtended(BackL, speed * 0.2F, -0.3F, -1, 0F, f2, 1);

@@ -186,7 +186,7 @@ public class EntityPrehistoricFloraDendrocystites extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.018; }
-	public static double offsetWall(@Nullable String variant) { return 0.05; }
+	public static double offsetWall(@Nullable String variant) { return 0.04; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.8;
 	}

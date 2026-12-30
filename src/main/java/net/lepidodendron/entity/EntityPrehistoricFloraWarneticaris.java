@@ -195,7 +195,7 @@ public class EntityPrehistoricFloraWarneticaris extends EntityPrehistoricFloraFi
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 1.3;
+		return 1.356269;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 1;

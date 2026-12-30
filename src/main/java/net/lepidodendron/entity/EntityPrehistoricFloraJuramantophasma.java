@@ -229,7 +229,10 @@ public class EntityPrehistoricFloraJuramantophasma extends EntityPrehistoricFlor
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 0.70538;
 	}
-	public static double offsetWall(@Nullable String variant) { return 0.0; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.019;
+	}
+	public static double offsetWall(@Nullable String variant) { return -0.017; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double upperbackverticallinedepth(@Nullable String variant) { return 0.0; }
 	public static double upperfrontlineoffset(@Nullable String variant) { return 0.0; }

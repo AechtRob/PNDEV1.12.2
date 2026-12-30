@@ -1695,7 +1695,7 @@ public class ModelSpicomellus extends ModelBasePalaeopedia {
         //this.main.rotateAngleY = (float)Math.toRadians(((EntityPrehistoricFloraSpicomellus)entity).getRotationAngle());
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, head);
         this.main.render(f5);
     }
 
@@ -1980,7 +1980,7 @@ public class ModelSpicomellus extends ModelBasePalaeopedia {
         else {
             if (!Spicomellus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !Spicomellus.getIsMoving()) {
+                if (!Spicomellus.getIsMoving()) {
                     if (Spicomellus.getAnimation() != Spicomellus.EAT_ANIMATION
                             && Spicomellus.getAnimation() != Spicomellus.DRINK_ANIMATION
                             && Spicomellus.getAnimation() != Spicomellus.ATTACK_ANIMATION) {

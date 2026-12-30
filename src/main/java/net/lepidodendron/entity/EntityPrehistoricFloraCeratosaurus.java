@@ -79,8 +79,8 @@ public class EntityPrehistoricFloraCeratosaurus extends EntityPrehistoricFloraLa
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 2 || tick == 27;
 	}
 
 	@Override

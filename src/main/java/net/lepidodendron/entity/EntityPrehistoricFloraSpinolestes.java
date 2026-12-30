@@ -7,7 +7,6 @@ import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.base.IAdvancementGranter;
 import net.lepidodendron.entity.ai.DietString;
-import net.lepidodendron.entity.base.EntityPrehistoricFloraAgeableBase;
 import net.lepidodendron.entity.render.entity.RenderSpinolestes;
 import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
@@ -111,36 +110,6 @@ public class EntityPrehistoricFloraSpinolestes extends EntityPrehistoricFloraMor
 	@Override
 	public int getEatLength() {
 		return 25;
-	}
-
-	@Override
-	public boolean hasNest() {
-		return false;
-	}
-
-	@Override
-	public boolean dropsEggs() {
-		return false;
-	}
-
-	@Override
-	public boolean laysEggs() {
-		return false;
-	}
-
-	@Override
-	public boolean placesNest() {
-		return false;
-	}
-
-	@Override
-	public boolean isNestMound() {
-		return false;
-	}
-
-	@Override
-	public EntityPrehistoricFloraAgeableBase createPFChild(EntityPrehistoricFloraAgeableBase entity) {
-		return new EntityPrehistoricFloraPaulchoffatia(this.world);
 	}
 
 	@Override

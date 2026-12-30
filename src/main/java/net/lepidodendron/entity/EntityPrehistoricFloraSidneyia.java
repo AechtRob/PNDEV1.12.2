@@ -170,10 +170,10 @@ public class EntityPrehistoricFloraSidneyia extends EntityPrehistoricFloraTrilob
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.0;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.017;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontlineoffset(@Nullable String variant) {return 0.0;}
-	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.0;}
+	public static double lowerfrontlineoffset(@Nullable String variant) {return -0.003164;}
+	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return -0.003164;}
 	public static double lowerbacklineoffset(@Nullable String variant) {return 0.0;}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {return -0.0;}
 	@SideOnly(Side.CLIENT)

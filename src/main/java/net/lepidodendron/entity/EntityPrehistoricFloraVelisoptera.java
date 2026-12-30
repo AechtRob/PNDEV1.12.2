@@ -146,6 +146,9 @@ public class EntityPrehistoricFloraVelisoptera extends EntityPrehistoricFloraMeg
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 1.20463;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.019;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

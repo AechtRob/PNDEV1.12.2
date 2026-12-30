@@ -486,7 +486,7 @@ public class EntityPrehistoricFloraGlacialisaurus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.08128;
+		return 0.0752;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;

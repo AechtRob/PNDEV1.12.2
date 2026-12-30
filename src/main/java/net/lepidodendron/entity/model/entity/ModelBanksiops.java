@@ -468,7 +468,7 @@ public class ModelBanksiops extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.hip.render(f5);
     }
 
@@ -569,7 +569,7 @@ public class ModelBanksiops extends ModelBasePalaeopedia {
 
         if (!Banksiops.isReallyInWater()) {//on land
 
-            if (f3 == 0.0F || !Banksiops.getIsMoving()) { //Not moving
+            if (!Banksiops.getIsMoving()) { //Not moving
                 this.chainSwing(Tail, speed * bottomModifierTail, 0.6F * bottomModifierTail, -0.4, f2, 0.5F * bottomModifierTail);
                 return;
             }

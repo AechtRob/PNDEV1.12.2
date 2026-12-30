@@ -287,7 +287,7 @@ public class EntityPrehistoricFloraPristerognathus extends EntityPrehistoricFlor
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.055998;
+		return 0.032118;
 	}
 	public static double offsetWall(@Nullable String variant) {return -0.45;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}

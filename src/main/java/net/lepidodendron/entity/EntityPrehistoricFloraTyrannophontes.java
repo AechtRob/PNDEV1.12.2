@@ -233,6 +233,9 @@ public class EntityPrehistoricFloraTyrannophontes extends EntityPrehistoricFlora
 		return 0.4446F;
 	}
 
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00469;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -256,7 +259,7 @@ public class EntityPrehistoricFloraTyrannophontes extends EntityPrehistoricFlora
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.06;
+		return 0.073654;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;

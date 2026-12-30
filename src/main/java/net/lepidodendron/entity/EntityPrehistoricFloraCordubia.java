@@ -190,7 +190,7 @@ public class EntityPrehistoricFloraCordubia extends EntityPrehistoricFloraEoandr
 
     // Taxidermy display
     public static double offsetWall(String variant) { return 0.0; }
-    public static double upperfrontverticallinedepth(String variant) { return 0.331667; }
+    public static double upperfrontverticallinedepth(String variant) { return 0.448437; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double upperbackverticallinedepth(String variant) { return 0.0; }

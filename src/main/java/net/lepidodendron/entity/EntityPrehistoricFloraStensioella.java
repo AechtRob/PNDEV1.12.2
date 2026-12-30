@@ -359,7 +359,7 @@ public class EntityPrehistoricFloraStensioella extends EntityPrehistoricFloraSwi
         return 1.433955;
     }
     public static double offsetWall(@Nullable String variant) {
-        return -2.284286;
+        return -2.351286;
     }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 2.450542;

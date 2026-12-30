@@ -1737,7 +1737,7 @@ public class ModelKunbarrasaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, head);
         this.base.render(f5);
     }
 
@@ -1809,7 +1809,7 @@ public class ModelKunbarrasaurus extends ModelBasePalaeopedia {
         else {
             if (!entityYuxi.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityYuxi.getIsMoving()) {
+                if (!entityYuxi.getIsMoving()) {
                     if (entityYuxi.getAnimation() != entityYuxi.EAT_ANIMATION
                         && entityYuxi.getAnimation() != entityYuxi.DRINK_ANIMATION
                         && entityYuxi.getAnimation() != entityYuxi.HIDE_ANIMATION) {

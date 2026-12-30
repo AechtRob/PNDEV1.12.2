@@ -197,7 +197,7 @@ public class EntityPrehistoricFloraProtosphyraena extends EntityPrehistoricFlora
 	//--------------------
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.022; }
     public static double upperfrontverticallinedepth(String variant) { return 1.016154; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

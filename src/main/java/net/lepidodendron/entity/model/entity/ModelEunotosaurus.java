@@ -333,7 +333,7 @@ public class ModelEunotosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, head);
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -423,7 +423,7 @@ public class ModelEunotosaurus extends ModelBasePalaeopedia {
             return;
         }
 
-        if (f3 == 0.0F || !euno.getIsMoving()) { //Not moving
+        if (!euno.getIsMoving()) { //Not moving
             this.swing(neck, 0.06F, 0.10F, false, 0.5F,-0.05F, f2, 0.8F);
             this.walk(neck, 0.06F * 2F, -0.02F, false, 0.5F,0.01F, f2, 0.8F);
             //this.chainWave(Tail, (0.06F*0.9F), -0.06F, -0.10F, f2, 1F);

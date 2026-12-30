@@ -107,13 +107,8 @@ public class EntityPrehistoricFloraDiplodocus extends EntityPrehistoricFloraLand
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 60;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 15 || tick == 28 || tick == 38 || tick == 47;
 	}
 
 	@Override
@@ -488,7 +483,7 @@ public class EntityPrehistoricFloraDiplodocus extends EntityPrehistoricFloraLand
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.201746;
+		return 0.085526;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
@@ -512,10 +507,10 @@ public class EntityPrehistoricFloraDiplodocus extends EntityPrehistoricFloraLand
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 3.201746;
+		return 3.085526;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 6.001746;
+		return 5.885526;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.0;

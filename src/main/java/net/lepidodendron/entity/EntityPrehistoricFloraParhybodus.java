@@ -240,7 +240,7 @@ public class EntityPrehistoricFloraParhybodus extends EntityPrehistoricFloraAgea
 		return 0.431612;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.054566;
+		return -0.119566;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

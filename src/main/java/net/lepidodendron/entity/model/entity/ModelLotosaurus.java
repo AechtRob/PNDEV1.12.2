@@ -301,7 +301,7 @@ public class ModelLotosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, Neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck, Head);
         this.Hips.render(f5);
     }
 
@@ -427,7 +427,7 @@ public class ModelLotosaurus extends ModelBasePalaeopedia {
 
         if (!Lotosaurus.isReallyInWater()) {
 
-            if (f3 == 0.0F || !Lotosaurus.getIsMoving()) {
+            if (!Lotosaurus.getIsMoving()) {
                 this.swing(Neck, 0.05F, 0.10F, false, 0F, 0.05F, f2, 0.8F);
                 this.walk(Neck, 0.05F * 2, -0.02F, false, 0F, -0.01F, f2, 0.8F);
 

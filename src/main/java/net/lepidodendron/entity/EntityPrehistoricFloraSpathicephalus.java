@@ -447,7 +447,7 @@ public class EntityPrehistoricFloraSpathicephalus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return -0.060925;
+		return -0.067815;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;

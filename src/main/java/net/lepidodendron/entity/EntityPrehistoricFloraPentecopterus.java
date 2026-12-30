@@ -357,7 +357,7 @@ public class EntityPrehistoricFloraPentecopterus extends EntityPrehistoricFloraS
 		return -0.146132;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 1.062943;
+		return 1.051943;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.0;

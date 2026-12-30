@@ -369,6 +369,9 @@ public class EntityPrehistoricFloraUktenadactylus extends EntityPrehistoricFlora
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.01631;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.998696; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }

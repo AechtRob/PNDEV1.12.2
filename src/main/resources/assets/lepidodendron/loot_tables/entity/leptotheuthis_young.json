@@ -1,18 +1,18 @@
 {
   "pools": [
     {
-      "name": "leptoteuthis",
+      "name": "leptotheuthis",
       "rolls": 1,
       "entries": [
         {
           "type": "item",
-          "name": "lepidodendron:leptoteuthis_raw",
+          "name": "lepidodendron:leptotheuthis_raw",
           "weight": 1,
           "functions": [
             {
               "function": "set_count",
               "count": {
-                "min": 1,
+                "min": 0,
                 "max": 1
               }
             }

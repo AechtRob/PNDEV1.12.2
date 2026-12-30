@@ -1078,7 +1078,7 @@ public class ModelArthropleura extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, HeadSegment);
+        if (lead != 0F) applyHeadLead(lead, false, HeadSegment);
         this.Arthropleura.render(f5);
     }
 
@@ -1161,7 +1161,7 @@ public class ModelArthropleura extends ModelBasePalaeopedia {
         this.Antennae1.swing(0.65F, (float)Math.toRadians(-16), false, 0, 0F, f2, 0.70F);
         this.Antennae2.swing(0.65F, (float)Math.toRadians(16), false, 0, 0F, f2, 0.70F);
 
-        if (f3 == 0.0F || !Arthropleura.getIsMoving()) { //Not moving
+        if (!Arthropleura.getIsMoving()) { //Not moving
             //this.faceTarget(f3, f4, 12, HeadSegment);
             //this.faceTarget(f3, f4, 12, FrontSegment4);
             //this.head.rotateAngleY += f3 / (180F / (float) Math.PI) * 0.4;

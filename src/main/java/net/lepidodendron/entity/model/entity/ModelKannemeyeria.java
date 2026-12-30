@@ -345,7 +345,7 @@ public class ModelKannemeyeria extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.hip.render(f5);
     }
 
@@ -451,7 +451,7 @@ public class ModelKannemeyeria extends ModelBasePalaeopedia {
         } else {
             if (!entityKannemeyeria.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityKannemeyeria.getIsMoving()) {
+                if (!entityKannemeyeria.getIsMoving()) {
                     if (entityKannemeyeria.getAnimation() != entityKannemeyeria.EAT_ANIMATION
                             && entityKannemeyeria.getAnimation() != entityKannemeyeria.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

@@ -208,7 +208,7 @@ public class ModelCaptorhinus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, Neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck, Head);
         this.Captorhinus.render(f5 * 0.2f);
     }
 
@@ -318,7 +318,7 @@ public class ModelCaptorhinus extends ModelBasePalaeopedia {
         float speed = 0.95F;
 
         //EntityPrehistoricFloraentityCaptorhinus entityCaptorhinus = (EntityPrehistoricFloraentityCaptorhinus) e;
-        if (f3 == 0.0F || !entityCaptorhinus.getIsMoving()) { //Not moving
+        if (!entityCaptorhinus.getIsMoving()) { //Not moving
             this.chainWave(Tail, speed * 0.23F, 0.015F, -1.5, f2, 1);
             this.chainSwing(Tail, speed * 0.1F, 0.05F, -1.8, f2, 0.8F);
             return;

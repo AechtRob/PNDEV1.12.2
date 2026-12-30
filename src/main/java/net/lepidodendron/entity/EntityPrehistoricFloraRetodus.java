@@ -208,16 +208,16 @@ public class EntityPrehistoricFloraRetodus extends EntityPrehistoricFloraSwimmin
 	}
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.012; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double upperbackverticallinedepth(String variant) { return 0.0; }
     public static double upperbacklineoffset(String variant) { return 0.0; }
     public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerfrontverticallinedepth(String variant) { return 0.0; }
-    public static double lowerfrontlineoffset(String variant) { return 0.0; }
-    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.19; }
+    public static double lowerfrontlineoffset(String variant) { return -0.01125; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return -0.01125; }
     public static double lowerbackverticallinedepth(String variant) { return 0.0; }
     public static double lowerbacklineoffset(String variant) { return 0.0; }
     public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }

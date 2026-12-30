@@ -1034,7 +1034,7 @@ public class ModelProtoceratops extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, Head);
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -1247,7 +1247,7 @@ public class ModelProtoceratops extends ModelBasePalaeopedia {
         else {
             if (!entityProtoceratops.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityProtoceratops.getIsMoving()) {
+                if (!entityProtoceratops.getIsMoving()) {
                     if (entityProtoceratops.getAnimation() != entityProtoceratops.EAT_ANIMATION
                         && entityProtoceratops.getAnimation() != entityProtoceratops.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

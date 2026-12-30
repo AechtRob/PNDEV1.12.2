@@ -169,6 +169,9 @@ public class EntityPrehistoricFloraSaperion extends EntityPrehistoricFloraTrilob
 	public static float getScalerMagnified(@Nullable String variant) {
 		return 1.7094F;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.01188;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -1.36;
 	}

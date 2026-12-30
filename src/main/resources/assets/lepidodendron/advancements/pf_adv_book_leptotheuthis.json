@@ -2,18 +2,18 @@
   "parent": "lepidodendron:pf_base_adv_knowledge",
   "criteria": {
     "pf_trigger": {
-      "trigger": "pf_book_leptoteuthis"
+      "trigger": "pf_book_leptotheuthis"
     }
   },
   "display": {
     "icon": {
-      "item": "lepidodendron:leptoteuthis_raw"
+      "item": "lepidodendron:leptotheuthis_raw"
     },
     "title": {
-      "translate": "advancements.pf_adv_book_leptoteuthis.title"
+      "translate": "advancements.pf_adv_book_leptotheuthis.title"
     },
     "description": {
-      "translate": "advancements.pf_adv_book_leptoteuthis.description"
+      "translate": "advancements.pf_adv_book_leptotheuthis.description"
     },
     "show_toast": true,
     "announce_to_chat": true,

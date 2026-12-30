@@ -393,7 +393,7 @@ public class EntityPrehistoricFloraPsittacosaurus_sinensis extends EntityPrehist
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return -0.225;
+		return -0.145;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

@@ -352,7 +352,7 @@ public class EntityPrehistoricFloraPlacolepis extends EntityPrehistoricFloraSwim
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double offsetWall(@Nullable String variant) { return -0.012; }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
     }

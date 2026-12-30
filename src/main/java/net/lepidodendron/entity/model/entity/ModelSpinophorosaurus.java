@@ -313,7 +313,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck4, neck3, neck2, neck1, neckend, headbase);
+        if (lead != 0F) applyHeadLead(lead, true, neck4, neck3, neck2, neck1, neckend, headbase);
         this.mainbody.render(f5);
     }
 
@@ -484,7 +484,7 @@ public class ModelSpinophorosaurus extends ModelBasePalaeopedia {
 
         if (!Spinophorosaurus.isInWater()) {
 
-            if (f3 == 0.0F || !Spinophorosaurus.getIsMoving()) {
+            if (!Spinophorosaurus.getIsMoving()) {
                 if (Spinophorosaurus.getAnimation() != Spinophorosaurus.EAT_ANIMATION
                         && Spinophorosaurus.getAnimation() != Spinophorosaurus.DRINK_ANIMATION
                         && Spinophorosaurus.getAnimation() != Spinophorosaurus.ATTACK_ANIMATION) {

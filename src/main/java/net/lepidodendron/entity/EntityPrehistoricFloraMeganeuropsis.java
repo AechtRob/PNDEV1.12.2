@@ -519,7 +519,7 @@ public class EntityPrehistoricFloraMeganeuropsis extends EntityPrehistoricFloraI
 		public static double offsetCaseMagnified(@Nullable String variant) {
 			return 0.50194;
 		}
-		public static double offsetWall(@Nullable String variant) {return 0.075;}
+		public static double offsetWall(@Nullable String variant) {return -0.016;}
 		public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.55;}
 		public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 		public static double upperfrontlineoffset(@Nullable String variant) {return 0.02;}

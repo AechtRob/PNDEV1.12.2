@@ -105,17 +105,12 @@ public class EntityPrehistoricFloraBrachytrachelopan extends EntityPrehistoricFl
 
 	@Override
 	public int getWalkCycleLength() {
-		return 43;
+		return 27;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 6;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 6 || tick == 14 || tick == 19 || tick == 26;
 	}
 
 	@Override

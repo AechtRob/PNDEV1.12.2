@@ -361,6 +361,9 @@ public class EntityPrehistoricFloraChaoyangsaurus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.16; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.053;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;
@@ -381,7 +384,7 @@ public class EntityPrehistoricFloraChaoyangsaurus extends EntityPrehistoricFlora
 		return 0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.3;
+		return 0.247;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;

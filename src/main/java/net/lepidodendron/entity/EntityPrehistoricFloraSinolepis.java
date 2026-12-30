@@ -342,7 +342,7 @@ public class EntityPrehistoricFloraSinolepis extends EntityPrehistoricFloraSwimm
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double offsetWall(@Nullable String variant) { return -0.022; }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
     }
@@ -357,13 +357,13 @@ public class EntityPrehistoricFloraSinolepis extends EntityPrehistoricFloraSwimm
     public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
         return 0.0;
     }
-    public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(@Nullable String variant) { return 0.022; }
     public static double lowerbackverticallinedepth(@Nullable String variant) {
         return 0;
     }
-    public static double lowerfrontlineoffset(@Nullable String variant) {return -0.;}
+    public static double lowerfrontlineoffset(@Nullable String variant) {return -0.003797;}
     public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-        return -0.0;
+        return -0.003797;
     }
     public static double lowerbacklineoffset(@Nullable String variant) {
         return -0.;

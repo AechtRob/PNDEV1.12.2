@@ -97,17 +97,12 @@ public class EntityPrehistoricFloraAmargasaurus extends EntityPrehistoricFloraLa
 
     @Override
     public int getWalkCycleLength() {
-        return 35;
+        return 40;
     }
 
     @Override
-    public int getFootstepOffset() {
-        return 10;
-    }
-
-    @Override
-    public int tetrapodWalkFootstepOffset() {
-        return 15;
+    public boolean isWalkFootstep(int tick) {
+        return tick == 5 || tick == 15 || tick == 24 || tick == 34;
     }
 
     @Override

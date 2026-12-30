@@ -302,7 +302,7 @@ public class EntityPrehistoricFloraPalaeocarcharias extends EntityPrehistoricFlo
 		return -0.184723;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.019562;
+		return -0.030562;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

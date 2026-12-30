@@ -103,6 +103,9 @@ public class EntityPrehistoricFloraTritylodon extends EntityPrehistoricFloraDiic
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00764;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

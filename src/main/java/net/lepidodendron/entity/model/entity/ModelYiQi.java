@@ -551,7 +551,7 @@ public class ModelYiQi extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -561,18 +561,13 @@ public class ModelYiQi extends ModelBasePalaeopedia {
         this.setRotateAngle(Neck3, -0.4F, 0.0F, 0.0F);
         this.setRotateAngle(head, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(Jaw, 0.5F, 0.0F, 0.0F);
-        this.setRotateAngle(UpperLegL, 0.5F, 0.0F, 0.0F);
-        this.setRotateAngle(UpperLegL2, 0.5F, 0.0F, 0.0F);
         this.setRotateAngle(UpperArmL, -0.7F, 1.0F, -0.8F);
         this.setRotateAngle(LowerArmL, 0.2F, 0.5F, 0.0F);
         this.setRotateAngle(HandL, 0.0F, 0.0F, 0.0F);
         this.setRotateAngle(UpperArmR, -0.7F, -1.0F, 0.8F);
         this.setRotateAngle(LowerArmR, 0.2F, -0.5F, 0.0F);
         this.setRotateAngle(HandR, 0.0F,0.0F, 0.0F);
-        this.root.offsetY = -0.15F;
-        this.root.offsetX = 0.0F;
-        this.root.offsetZ = -0.4F;
-        this.root.render(0.01F);
+        this.Chest.render(0.01F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

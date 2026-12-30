@@ -400,7 +400,7 @@ public class ModelNothosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neckbase, Neckmiddlebase, Neckmiddlefront, Neckfront, Head);
+        if (lead != 0F) applyHeadLead(lead, true, Neckbase, Neckmiddlebase, Neckmiddlefront, Neckfront, Head);
         this.Hips.render(f5);
     }
 
@@ -572,7 +572,7 @@ public class ModelNothosaurus extends ModelBasePalaeopedia {
             //this.leftleg.rotateAngleX = -(float) Math.toRadians(22.9232);
             //this.rightleg3.rotateAngleX = -(float) Math.toRadians(22.9232);
 
-            if (f3 == 0.0F || !Nothosaurus.getIsMoving()) {
+            if (!Nothosaurus.getIsMoving()) {
                 return;
             }
 

@@ -254,7 +254,7 @@ public class EntityPrehistoricFloraRhizodus extends EntityPrehistoricFloraAgeabl
 		return -0.121361;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -1.38233;
+		return -1.40433;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 2.087559;

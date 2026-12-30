@@ -122,12 +122,12 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 40;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 25;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 19;
 	}
 
 	@Override
@@ -507,6 +507,9 @@ public class EntityPrehistoricFloraIchthyovenator extends EntityPrehistoricFlora
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.00343;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

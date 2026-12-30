@@ -940,7 +940,7 @@ public class ModelStegosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, neck3, head);
         this.main.render(f5);
     }
     @Override
@@ -1271,7 +1271,7 @@ public class ModelStegosaurus extends ModelBasePalaeopedia {
         else {
             if (!stegosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !stegosaurus.getIsMoving()) {
+                if (!stegosaurus.getIsMoving()) {
                     if (stegosaurus.getAnimation() != stegosaurus.EAT_ANIMATION
                         && stegosaurus.getAnimation() != stegosaurus.DRINK_ANIMATION
                         && stegosaurus.getAnimation() != stegosaurus.ATTACK_ANIMATION) {

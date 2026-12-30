@@ -338,7 +338,7 @@ public class ModelVesperopterylus extends ModelBasePalaeopedia {
         }
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, head);
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {

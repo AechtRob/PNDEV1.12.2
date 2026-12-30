@@ -261,7 +261,7 @@ public class ModelCriocephalosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, head);
         this.root.render(f5);
     }
 
@@ -400,7 +400,7 @@ public class ModelCriocephalosaurus extends ModelBasePalaeopedia {
         }
         else {
             if (!Criocephalosaurus.isReallyInWater()) {
-                if (f3 == 0.0F || !Criocephalosaurus.getIsMoving()) {
+                if (!Criocephalosaurus.getIsMoving()) {
                     this.swing(neck1, 0.06F, 0.10F, false, 0.5F,-0.05F, f2, 0.8F);
                     this.walk(neck1, 0.06F * 2F, -0.02F, false, 0.5F,0.01F, f2, 0.8F);
                     this.chainFlap(tail, (0.06F*0.9F), 0.10F, 0.10F, f2, 1F);

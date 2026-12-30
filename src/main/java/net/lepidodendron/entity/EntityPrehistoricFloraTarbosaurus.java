@@ -71,8 +71,8 @@ public class EntityPrehistoricFloraTarbosaurus extends EntityPrehistoricFloraLan
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 20;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 28 || tick == 59;
 	}
 
 	@Override

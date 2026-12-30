@@ -328,16 +328,16 @@ public class EntityPrehistoricFloraParameteoraspis extends EntityPrehistoricFlor
 		return -0.04F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.00;
+		return 0.077;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.00;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.0;
+		return -0.005344;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.4F;
+		return -0.005344;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0.0;

@@ -164,6 +164,9 @@ public class EntityPrehistoricFloraDicranurus extends EntityPrehistoricFloraTril
 	protected ResourceLocation getLootTable() {
 		return LepidodendronMod.DICRANURUS_LOOT;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.004;
+	}
 	public static double offsetWall(@Nullable String variant) {return -1.36;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 2.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 2.0;}

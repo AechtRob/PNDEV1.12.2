@@ -343,6 +343,9 @@ public class EntityPrehistoricFloraCandidodon extends EntityPrehistoricFloraDiic
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.16; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.016;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.8;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.5;}
@@ -350,7 +353,7 @@ public class EntityPrehistoricFloraCandidodon extends EntityPrehistoricFloraDiic
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.2;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.160943;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.144943;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.013088;}

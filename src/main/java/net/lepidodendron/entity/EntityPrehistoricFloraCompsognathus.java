@@ -623,6 +623,9 @@ public class EntityPrehistoricFloraCompsognathus extends EntityPrehistoricFloraL
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00572;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.225;
 	}

@@ -103,17 +103,12 @@ public class EntityPrehistoricFloraCamarasaurus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getWalkCycleLength() {
-		return 43;
+		return 42;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 6;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 20;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 4 || tick == 21 || tick == 29 || tick == 38;
 	}
 
 	@Override

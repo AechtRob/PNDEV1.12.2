@@ -108,13 +108,8 @@ public class EntityPrehistoricFloraNigersaurus extends EntityPrehistoricFloraLan
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 8 || tick == 15 || tick == 20;
 	}
 
 	@Override

@@ -375,6 +375,9 @@ public class EntityPrehistoricFloraLaganosuchus extends EntityPrehistoricFloraSw
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.01734;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }

@@ -275,7 +275,7 @@ public class ModelMegalocephalus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, Neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck, Head);
         this.Hips.render(f5);
     }
     public void renderStatic(float f) {
@@ -356,7 +356,7 @@ public class ModelMegalocephalus extends ModelBasePalaeopedia {
         AdvancedModelRenderer[] Torso = {this.Head, this.Neck, this.Bodyfront, this.Bodymiddle, this.Hips};
 
         if (!Megalocephalus.isReallyInWater()) { //walk on land
-            if (f3 == 0.0F || !Megalocephalus.getIsMoving()) {
+            if (!Megalocephalus.getIsMoving()) {
                 return;
             }
             //this.flap(Leftthigh, speed, 0.65F, false, -3, -0.35F, f2, 0.5F);

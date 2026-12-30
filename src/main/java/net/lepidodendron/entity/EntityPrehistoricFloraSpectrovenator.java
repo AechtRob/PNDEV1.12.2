@@ -131,12 +131,12 @@ public class EntityPrehistoricFloraSpectrovenator extends EntityPrehistoricFlora
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 21;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 10;
 	}
 
 	@Override

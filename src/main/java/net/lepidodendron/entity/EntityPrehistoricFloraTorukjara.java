@@ -358,7 +358,7 @@ public class EntityPrehistoricFloraTorukjara extends EntityPrehistoricFloraLandC
     public static double offsetFloor(String variant) {
         return -0.0233;
     }
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetWall(String variant) { return -0.01; }
     public static double upperfrontverticallinedepth(String variant) { return 0.556422; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

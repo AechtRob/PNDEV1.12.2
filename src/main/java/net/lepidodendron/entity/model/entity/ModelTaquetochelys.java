@@ -580,7 +580,7 @@ public class ModelTaquetochelys extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, neck4, neck5, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, neck3, neck4, neck5, head);
         this.main.render(f5);
 
     }
@@ -655,7 +655,7 @@ public class ModelTaquetochelys extends ModelBasePalaeopedia {
         else {
             if (!entityTaquetochelys.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityTaquetochelys.getIsMoving()) {
+                if (!entityTaquetochelys.getIsMoving()) {
                     if (entityTaquetochelys.getAnimation() != entityTaquetochelys.EAT_ANIMATION
                         && entityTaquetochelys.getAnimation() != entityTaquetochelys.HIDE_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

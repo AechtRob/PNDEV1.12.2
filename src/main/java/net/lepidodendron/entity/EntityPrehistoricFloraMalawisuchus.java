@@ -346,6 +346,9 @@ public class EntityPrehistoricFloraMalawisuchus extends EntityPrehistoricFloraDi
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.16; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.016;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.05; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.8;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.5;}
@@ -353,7 +356,7 @@ public class EntityPrehistoricFloraMalawisuchus extends EntityPrehistoricFloraDi
 	public static double upperfrontlineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
 	public static double upperbacklineoffset(@Nullable String variant) {return 0.2;}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {return 0.0F;}
-	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.159333;}
+	public static double lowerfrontverticallinedepth(@Nullable String variant) {return 0.143333;}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffset(@Nullable String variant) {return 0;}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {return 0.017348;}

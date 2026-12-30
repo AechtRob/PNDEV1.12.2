@@ -342,7 +342,7 @@ public class EntityPrehistoricFloraArchaeognatha_jungle extends EntityPrehistori
 		return 1.30822;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.028;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

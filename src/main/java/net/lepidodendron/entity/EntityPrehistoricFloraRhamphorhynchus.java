@@ -410,7 +410,7 @@ public class EntityPrehistoricFloraRhamphorhynchus extends EntityPrehistoricFlor
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.028414;
+		return 0.007624;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;

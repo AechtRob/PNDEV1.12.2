@@ -230,6 +230,9 @@ public class EntityPrehistoricFloraHarvestman extends EntityPrehistoricFloraLand
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 0.3392;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.038;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

@@ -517,7 +517,7 @@ public class ModelCamptosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck4, Neck3, Neck2, Neck1, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck4, Neck3, Neck2, Neck1, Head);
         this.Camptosaurus.render(f5);
     }
 
@@ -783,7 +783,7 @@ public class ModelCamptosaurus extends ModelBasePalaeopedia {
         else {
             if (!entityCamptosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityCamptosaurus.getIsMoving()) {
+                if (!entityCamptosaurus.getIsMoving()) {
                     if (entityCamptosaurus.getAnimation() != entityCamptosaurus.EAT_ANIMATION
                         && (!entityCamptosaurus.isAnimationDirectionLocked(entityCamptosaurus.getAnimation()))) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

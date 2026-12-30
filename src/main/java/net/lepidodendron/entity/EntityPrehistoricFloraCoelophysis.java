@@ -327,6 +327,9 @@ public class EntityPrehistoricFloraCoelophysis extends EntityPrehistoricFloraLan
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00422;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.23;
 	}
@@ -349,10 +352,10 @@ public class EntityPrehistoricFloraCoelophysis extends EntityPrehistoricFloraLan
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.6;
+		return 0.59578;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.6;
+		return 0.59578;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0.4;

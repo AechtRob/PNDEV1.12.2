@@ -316,7 +316,7 @@ public class EntityPrehistoricFloraSchizodactylus extends EntityPrehistoricFlora
 		return 0.55001;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.011;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

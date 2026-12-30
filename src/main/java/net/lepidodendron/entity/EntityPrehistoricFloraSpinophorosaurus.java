@@ -110,13 +110,8 @@ public class EntityPrehistoricFloraSpinophorosaurus extends EntityPrehistoricFlo
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 3 || tick == 12 || tick == 18 || tick == 28;
 	}
 
 	@Override

@@ -396,7 +396,7 @@ public class EntityPrehistoricFloraMastodonsaurus extends EntityPrehistoricFlora
 		return LepidodendronMod.MASTODONSAURUS_LOOT;
 	}
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.217602;
+		return 0.038162;
 	}
 	public static double offsetSuspended(@Nullable String variant) {
 		return -1.273295;

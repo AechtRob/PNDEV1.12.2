@@ -224,16 +224,16 @@ public class EntityPrehistoricFloraTomlinsonus extends EntityPrehistoricFloraFis
 
 	//this line is being rendered
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
+		return 0.027;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0;
+		return -0.002531;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return -0.012656;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0;

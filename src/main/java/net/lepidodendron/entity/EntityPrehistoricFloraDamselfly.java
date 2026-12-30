@@ -137,7 +137,7 @@ public class EntityPrehistoricFloraDamselfly extends EntityPrehistoricFloraMegan
 		return 1.40931;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.019;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.153989; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {

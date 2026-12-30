@@ -148,7 +148,7 @@ public class EntityPrehistoricFloraArgentinala extends EntityPrehistoricFloraMeg
 		return 1.63781;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.027139;
+		return 0.011139;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.152835; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {

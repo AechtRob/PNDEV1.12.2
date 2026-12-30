@@ -159,8 +159,8 @@ public class EntityPrehistoricFloraEustreptospondylus extends EntityPrehistoricF
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 25;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 25;
 	}
 
 	@Override

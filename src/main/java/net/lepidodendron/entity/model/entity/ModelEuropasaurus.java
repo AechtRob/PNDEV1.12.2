@@ -279,7 +279,7 @@ public class ModelEuropasaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, Neck4, Neck5, Head);
+        if (lead != 0F) applyHeadLead(lead, true, Neck1, Neck2, Neck3, Neck4, Neck5, Head);
         this.Hips.render(f5);
     }
 
@@ -429,7 +429,7 @@ public class ModelEuropasaurus extends ModelBasePalaeopedia {
 
             if (!europa.isReallyInWater()) {
 
-                if (f3 == 0.0F || !europa.getIsMoving()) {
+                if (!europa.getIsMoving()) {
                     if (europa.getAnimation() != europa.EAT_ANIMATION
                         && europa.getAnimation() != europa.DRINK_ANIMATION
                         && europa.getAnimation() != europa.ATTACK_ANIMATION) {

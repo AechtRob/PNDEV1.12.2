@@ -67,12 +67,12 @@ public class EntityPrehistoricFloraAustralovenator extends EntityPrehistoricFlor
 
 	@Override
 	public int getWalkCycleLength() {
-		return 60;
+		return 34;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 20;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 16 || tick == 33;
 	}
 
 	@Override

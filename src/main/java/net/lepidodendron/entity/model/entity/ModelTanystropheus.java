@@ -392,7 +392,7 @@ public class ModelTanystropheus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neckbase, neck, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, true, neckbase, neck, neck2, neck3, neck4, head);
         this.body2.render(f5);
     }
     @Override
@@ -595,7 +595,7 @@ public class ModelTanystropheus extends ModelBasePalaeopedia {
         if (!Tanystropheus.isReallyInWater()) {
             //speed = masterSpeed / 2.5F;
 
-            if (f3 == 0 || !Tanystropheus.getIsMoving()) {
+            if (!Tanystropheus.getIsMoving()) {
                 this.chainWave(Tail, (speed * 0.25F), 0.125F * 0.15F, 0.2F, f2, 1F);
                 this.chainSwing(Tail, (speed * 0.25F) * 4F, 0.05F * 0.45F, 0.12F, f2, 1F);
                 this.body2.offsetZ = offsetZ;

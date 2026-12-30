@@ -194,16 +194,16 @@ public class EntityPrehistoricFloraChronocancer extends EntityPrehistoricFloraTr
 		return -0.15F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0;
+		return 0.053;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0;
+		return 0.003375;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0F;
+		return -0.010125;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0;

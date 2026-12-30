@@ -225,6 +225,9 @@ public class EntityPrehistoricFloraJuracimbrophlebia extends EntityPrehistoricFl
 	public static double offsetCaseMagnified(@Nullable String variant) {
 		return 0.70052;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.027;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;
 	}

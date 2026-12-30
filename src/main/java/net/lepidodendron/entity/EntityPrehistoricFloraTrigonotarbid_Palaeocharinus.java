@@ -227,7 +227,7 @@ public class EntityPrehistoricFloraTrigonotarbid_Palaeocharinus extends EntityPr
 		return 0.70911;
 	}
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.05378;
+		return 0.00578;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;

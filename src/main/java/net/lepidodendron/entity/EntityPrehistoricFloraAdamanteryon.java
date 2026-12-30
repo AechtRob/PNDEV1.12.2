@@ -167,6 +167,9 @@ public class EntityPrehistoricFloraAdamanteryon extends EntityPrehistoricFloraTr
 	//--------------------
 	public static double offsetCase(@Nullable String variant) { return 0.34; }
 
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00708;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

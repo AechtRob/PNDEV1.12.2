@@ -367,7 +367,7 @@ public class EntityPrehistoricFloraMegalithomerus extends EntityPrehistoricFlora
 		return 2.5296;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.01;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

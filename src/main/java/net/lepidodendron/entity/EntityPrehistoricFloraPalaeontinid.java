@@ -463,7 +463,7 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 		return 0.0;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.729602;
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.749375;
 		return 0.75;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
@@ -484,11 +484,11 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.259916;
-		if ("baeocossus".equalsIgnoreCase(variant)) return 0.241743;
-		if ("colossocossus".equalsIgnoreCase(variant)) return 0.242719;
-		if ("pachypsyche".equalsIgnoreCase(variant)) return 0.242719;
-		if ("daohugoucossus".equalsIgnoreCase(variant)) return 0.242719;
+		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.617375;
+		if ("baeocossus".equalsIgnoreCase(variant)) return 0.593938;
+		if ("colossocossus".equalsIgnoreCase(variant)) return 0.590375;
+		if ("pachypsyche".equalsIgnoreCase(variant)) return 0.590375;
+		if ("daohugoucossus".equalsIgnoreCase(variant)) return 0.591375;
 		return 0.6;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
@@ -499,7 +499,7 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.025816;
-		if ("baeocossus".equalsIgnoreCase(variant)) return -0.008863;
+		if ("baeocossus".equalsIgnoreCase(variant)) return -0.008438;
 		if ("colossocossus".equalsIgnoreCase(variant)) return -0.003219;
 		if ("pachypsyche".equalsIgnoreCase(variant)) return -0.003219;
 		if ("daohugoucossus".equalsIgnoreCase(variant)) return -0.003219;
@@ -507,7 +507,7 @@ public class EntityPrehistoricFloraPalaeontinid extends EntityPrehistoricFloraIn
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
 		if ("ilerdocossus".equalsIgnoreCase(variant)) return 0.02263;
-		if ("baeocossus".equalsIgnoreCase(variant)) return -0.051323;
+		if ("baeocossus".equalsIgnoreCase(variant)) return -0.019688;
 		if ("colossocossus".equalsIgnoreCase(variant)) return 0.029047;
 		if ("pachypsyche".equalsIgnoreCase(variant)) return 0.029047;
 		if ("daohugoucossus".equalsIgnoreCase(variant)) return 0.029047;

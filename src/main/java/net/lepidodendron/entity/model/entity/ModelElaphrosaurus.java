@@ -330,7 +330,7 @@ public class ModelElaphrosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neckbase, Neckmiddlebase, Neckmiddlefront, Neckfront, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neckbase, Neckmiddlebase, Neckmiddlefront, Neckfront, Head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -465,7 +465,7 @@ public class ModelElaphrosaurus extends ModelBasePalaeopedia {
         else {
             if (!entityElaphrosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityElaphrosaurus.getIsMoving()) {
+                if (!entityElaphrosaurus.getIsMoving()) {
                     if (entityElaphrosaurus.getAnimation() != entityElaphrosaurus.EAT_ANIMATION
                         && entityElaphrosaurus.getAnimation() != entityElaphrosaurus.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

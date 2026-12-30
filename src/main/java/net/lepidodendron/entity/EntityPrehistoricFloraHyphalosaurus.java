@@ -357,7 +357,10 @@ public class EntityPrehistoricFloraHyphalosaurus extends EntityPrehistoricFloraS
 	//--------------------
 
     // Taxidermy display
-    public static double offsetWall(String variant) { return 0.0; }
+    public static double offsetFloor(String variant) {
+        return -0.00928;
+    }
+    public static double offsetWall(String variant) { return -0.041; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }
     public static double upperfrontlineoffsetperpendiular(String variant) { return 0.0; }

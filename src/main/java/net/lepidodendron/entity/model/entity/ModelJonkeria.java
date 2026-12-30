@@ -252,7 +252,7 @@ public class ModelJonkeria extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, head1);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, neck3, head1);
         this.body1.render(f5);
     }
 
@@ -368,7 +368,7 @@ public class ModelJonkeria extends ModelBasePalaeopedia {
             //return;
         //}
 
-        if (f3 == 0.0F || !Jonkeria.getIsMoving()) { //Not moving
+        if (!Jonkeria.getIsMoving()) { //Not moving
             this.swing(neck1, 0.06F, 0.10F, false, 0.5F,-0.05F, f2, 0.8F);
             this.walk(neck1, 0.06F * 2, -0.02F, false, 0.5F,0.01F, f2, 0.8F);
             this.chainFlap(Tail, (0.06F*0.6F), 0.20F, 0.2F, f2, 1F);

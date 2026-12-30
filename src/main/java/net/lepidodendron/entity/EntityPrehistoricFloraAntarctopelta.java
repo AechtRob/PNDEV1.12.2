@@ -369,7 +369,7 @@ public class EntityPrehistoricFloraAntarctopelta extends EntityPrehistoricFloraL
 	//--------------------
 
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.165905;
+		return 0.153905;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.0;

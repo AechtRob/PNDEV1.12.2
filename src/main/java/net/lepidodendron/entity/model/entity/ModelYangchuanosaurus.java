@@ -529,7 +529,7 @@ public class ModelYangchuanosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, Neck4, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, Neck4, Head);
         this.Hips.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -679,7 +679,7 @@ public class ModelYangchuanosaurus extends ModelBasePalaeopedia {
         else {
             if (!EntityYangchuanosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !EntityYangchuanosaurus.getIsMoving()) {
+                if (!EntityYangchuanosaurus.getIsMoving()) {
                     this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);
                     this.chainWave(Neck, 0.05F * 2, -0.02F, 0.5F, f2, 0.8F);
 

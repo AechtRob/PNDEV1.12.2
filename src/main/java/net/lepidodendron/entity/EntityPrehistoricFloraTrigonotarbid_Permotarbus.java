@@ -227,7 +227,7 @@ public class EntityPrehistoricFloraTrigonotarbid_Permotarbus extends EntityPrehi
 		return 0.70911;
 	}
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.05378;
+		return 0.02078;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.0;

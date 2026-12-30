@@ -1014,7 +1014,7 @@ public class ModelMyriacantherpestes extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, head);
+        if (lead != 0F) applyHeadLead(lead, false, head);
         this.main.render(f5);
     }
 
@@ -1386,7 +1386,7 @@ public class ModelMyriacantherpestes extends ModelBasePalaeopedia {
         this.antennaL.swing(0.65F, (float)Math.toRadians(-16), false, 0, 0F, f2, 0.70F);
         this.antennaR.swing(0.65F, (float)Math.toRadians(16), false, 0, 0F, f2, 0.70F);
 
-        if (f3 == 0.0F || !myria.getIsMoving()) { //Not moving
+        if (!myria.getIsMoving()) { //Not moving
             //this.faceTarget(f3, f4, 12, HeadSegment);
             //this.faceTarget(f3, f4, 12, FrontSegment4);
             //this.head.rotateAngleY += f3 / (180F / (float) Math.PI) * 0.4;

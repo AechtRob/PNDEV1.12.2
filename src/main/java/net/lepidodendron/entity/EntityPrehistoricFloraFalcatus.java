@@ -378,7 +378,7 @@ public class EntityPrehistoricFloraFalcatus extends EntityPrehistoricFloraAgeabl
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.029;
+		return 0.009;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

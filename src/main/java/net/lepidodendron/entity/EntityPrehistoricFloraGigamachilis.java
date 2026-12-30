@@ -316,7 +316,7 @@ public class EntityPrehistoricFloraGigamachilis extends EntityPrehistoricFloraLe
 		return 1.80017;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.049;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

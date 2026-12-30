@@ -235,7 +235,7 @@ public class ModelVadasaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, Neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck, Head);
         this.Hips.render(f5);
     }
 
@@ -381,7 +381,7 @@ public class ModelVadasaurus extends ModelBasePalaeopedia {
 
 
             this.bob(Hips, speed * 1.5F, 2F, false, f2, 1F);
-            if (f3 == 0.0F || !greer.getIsMoving()) {
+            if (!greer.getIsMoving()) {
                 return;
             }
 
@@ -402,7 +402,7 @@ public class ModelVadasaurus extends ModelBasePalaeopedia {
              speed = 0.85F;
 
             //EntityPrehistoricFloraentityCasineria entityCasineria = (EntityPrehistoricFloraentityCasineria) e;
-            if (f3 == 0.0F || !greer.getIsMoving()) { //Not moving
+            if (!greer.getIsMoving()) { //Not moving
                 this.chainWave(tail, speed * 0.33F, 0.025F, -1.5, f2, 1);
                 this.chainSwing(tail, speed * 0.2F, 0.08F, -1.8, f2, 0.8F);
                 return;

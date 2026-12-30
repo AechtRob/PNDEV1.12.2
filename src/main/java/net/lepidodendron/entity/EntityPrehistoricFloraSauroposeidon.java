@@ -101,17 +101,12 @@ public class EntityPrehistoricFloraSauroposeidon extends EntityPrehistoricFloraL
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 53;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 10;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 60;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 13 || tick == 26 || tick == 39 || tick == 52;
 	}
 
 	@Override

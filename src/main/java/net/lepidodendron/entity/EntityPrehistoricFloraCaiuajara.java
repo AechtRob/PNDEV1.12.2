@@ -355,6 +355,9 @@ public class EntityPrehistoricFloraCaiuajara extends EntityPrehistoricFloraLandC
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.02687;
+    }
     public static double offsetWall(String variant) { return -0.036795; }
     public static double upperfrontverticallinedepth(String variant) { return 0.63996; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }

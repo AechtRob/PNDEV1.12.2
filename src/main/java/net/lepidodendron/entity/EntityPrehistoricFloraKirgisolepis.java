@@ -342,7 +342,7 @@ public class EntityPrehistoricFloraKirgisolepis extends EntityPrehistoricFloraSw
 
     //Rendering taxidermy:
     //--------------------
-    public static double offsetWall(@Nullable String variant) { return 0.0; }
+    public static double offsetWall(@Nullable String variant) { return -0.017; }
     public static double upperfrontverticallinedepth(@Nullable String variant) {
         return 0;
     }

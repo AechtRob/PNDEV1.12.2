@@ -1725,7 +1725,7 @@ public class ModTriggers
     public static final CustomTrigger CLICK_BETHESDAICHTHYS = new CustomTrigger("pf_book_bethesdaichthys");
     public static final CustomTrigger CLICK_NAMUROTYPUS = new CustomTrigger("pf_book_namurotypus");
     public static final CustomTrigger CLICK_ERASIPTEROIDES = new CustomTrigger("pf_book_erasipteroides");
-    public static final CustomTrigger CLICK_LEPTOTEUTHIS = new CustomTrigger("pf_book_leptoteuthis");
+    public static final CustomTrigger CLICK_LEPTOTHEUTHIS = new CustomTrigger("pf_book_leptotheuthis");
     public static final CustomTrigger CLICK_LUFENGOSAURUS = new CustomTrigger("pf_book_lufengosaurus");
     public static final CustomTrigger CLICK_CAIHONG = new CustomTrigger("pf_book_caihong");
     public static final CustomTrigger CLICK_MEGALICHTHYS = new CustomTrigger("pf_book_megalichthys");
@@ -4239,7 +4239,7 @@ public class ModTriggers
             CLICK_BETHESDAICHTHYS,
             CLICK_NAMUROTYPUS,
             CLICK_ERASIPTEROIDES,
-            CLICK_LEPTOTEUTHIS,
+            CLICK_LEPTOTHEUTHIS,
             CLICK_LUFENGOSAURUS,
             CLICK_CAIHONG,
             CLICK_MEGALICHTHYS,

@@ -365,7 +365,7 @@ public class ModelSlavoia extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         //this.base.offsetZ = this.base.offsetZ + 0.7F;
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck1, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, head);
         this.root.render(f5);
     }
 

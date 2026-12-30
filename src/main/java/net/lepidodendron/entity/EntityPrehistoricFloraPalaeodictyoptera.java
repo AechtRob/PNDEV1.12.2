@@ -672,34 +672,34 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 	public static double offsetWall(@Nullable String variant) {
 		switch (EntityPrehistoricFloraPalaeodictyoptera.Type.getTypeFromString(variant)) {
 			case DELITZSCHALA: default:
-				return 0.01;
+				return -0.01;
 
 			case DUNBARIA:
-				return 0.01;
+				return -0.037;
 
 			case HOMALONEURA:
-				return 0.01;
+				return -0.045;
 
 			case HOMOIOPTERA:
-				return 0.01;
+				return -0.015;
 
 			case LITHOMANTIS:
-				return 0.01;
+				return -0.04;
 
 			case LYCOCERCUS:
-				return 0.01;
+				return -0.042;
 
 			case SINODUNBARIA:
-				return 0.01;
+				return -0.012;
 
 			case STENODICTYA:
-				return 0.01;
+				return -0.049;
 
 			case MAZOTHAIROS:
-				return 0.01;
+				return -0.019;
 
 			case PSYCHROPTILUS:
-				return 0.01;
+				return -0.012;
 		}
 	}
 
@@ -708,7 +708,7 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
 		if ("dunbaria".equalsIgnoreCase(variant)) return 0.653957;
-		if ("homoioptera".equalsIgnoreCase(variant)) return 0.71339;
+		if ("homoioptera".equalsIgnoreCase(variant)) return 0.629938;
 		if ("stenodictya".equalsIgnoreCase(variant)) return 0.699731;
 		return 0.67;
 	}
@@ -720,13 +720,13 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
 		if ("dunbaria".equalsIgnoreCase(variant)) return 0.001905;
-		if ("homoioptera".equalsIgnoreCase(variant)) return -0.275909;
+		if ("homoioptera".equalsIgnoreCase(variant)) return -0.008438;
 		if ("stenodictya".equalsIgnoreCase(variant)) return 0.002487;
 		return 0.0;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
 		if ("dunbaria".equalsIgnoreCase(variant)) return 0.001672;
-		if ("homoioptera".equalsIgnoreCase(variant)) return 0.014085;
+		if ("homoioptera".equalsIgnoreCase(variant)) return 0.025313;
 		if ("stenodictya".equalsIgnoreCase(variant)) return 0.002164;
 		return -0.0F;
 	}
@@ -734,8 +734,8 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.625386;
-		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.625386;
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.612725;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.612725;
 		return 0.6;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
@@ -745,13 +745,13 @@ public class EntityPrehistoricFloraPalaeodictyoptera extends EntityPrehistoricFl
 		return -0.6F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		if ("sinodunbaria".equalsIgnoreCase(variant)) return -0.062385;
-		if ("psychroptilus".equalsIgnoreCase(variant)) return -0.062385;
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return -0.003375;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return -0.003375;
 		return -0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.005506;
-		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.005506;
+		if ("sinodunbaria".equalsIgnoreCase(variant)) return 0.003375;
+		if ("psychroptilus".equalsIgnoreCase(variant)) return 0.003375;
 		return 0F;
 	}
 	public static float widthSupport(@Nullable String variant) {return 0.01F;}

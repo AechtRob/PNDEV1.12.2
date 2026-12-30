@@ -570,34 +570,34 @@ public class EntityPrehistoricFloraDragonfly extends EntityPrehistoricFloraInsec
 	public static double offsetWall(@Nullable String variant) {
 		switch (EntityPrehistoricFloraDragonfly.Type.getTypeFromString(variant)) {
 			case DRAGONFLY1: default:
-				return -0.005014;
+				return -0.037014;
 
 			case DRAGONFLY2:
-				return -0.005014;
+				return -0.037014;
 
 			case DRAGONFLY3:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY4:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY5:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY6:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY7:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY8:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY9:
-				return -0.005014;
+				return -0.040264;
 
 			case DRAGONFLY10:
-				return -0.005014;
+				return -0.040264;
 		}
 	}
 

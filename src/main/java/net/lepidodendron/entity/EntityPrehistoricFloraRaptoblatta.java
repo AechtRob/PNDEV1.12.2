@@ -322,7 +322,7 @@ public class EntityPrehistoricFloraRaptoblatta extends EntityPrehistoricFloraLea
 		return 1.91598;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.021;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.0;

@@ -196,7 +196,7 @@ public class EntityPrehistoricFloraBurgessomedusa extends EntityPrehistoricFlora
     public static double upperbackverticallinedepth(String variant) { return 0.0; }
     public static double upperbacklineoffset(String variant) { return 0.0; }
     public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerfrontverticallinedepth(String variant) { return 0.2188; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.323063; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(String variant) { return 0.0; }

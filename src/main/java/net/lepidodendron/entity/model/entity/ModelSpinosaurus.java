@@ -1273,7 +1273,7 @@ public class ModelSpinosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, neck3, neck4, head);
         this.hips.render(f5);
     }
 
@@ -1387,7 +1387,7 @@ public class ModelSpinosaurus extends ModelBasePalaeopedia {
             if (!EntitySpinosaurus.isReallyInWater() && EntitySpinosaurus.getAnimation() != EntitySpinosaurus.STAND_ANIMATION) {
 
                 boolean moving = EntitySpinosaurus.getIsMoving();
-                if (f3 == 0.0F || !moving) {
+                if (!moving) {
                     float swayScale = moving ? 1.0F : 0.5F;
                     this.chainSwing(Neck, 0.05F, 0.10F * swayScale, 0.5, f2, 0.8F);
                     this.chainWave(Neck, 0.05F * 2, -0.02F * swayScale, 0.5F, f2, 0.8F);

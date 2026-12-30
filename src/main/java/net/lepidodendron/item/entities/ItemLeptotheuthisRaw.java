@@ -15,11 +15,11 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import net.minecraftforge.oredict.OreDictionary;
 
 @ElementsLepidodendronMod.ModElement.Tag
-public class ItemLeptoteuthisRaw extends ElementsLepidodendronMod.ModElement {
-	@GameRegistry.ObjectHolder("lepidodendron:leptoteuthis_raw")
+public class ItemLeptotheuthisRaw extends ElementsLepidodendronMod.ModElement {
+	@GameRegistry.ObjectHolder("lepidodendron:leptotheuthis_raw")
 	public static final Item block = null;
-	public ItemLeptoteuthisRaw(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.leptoteuthis_raw);
+	public ItemLeptotheuthisRaw(ElementsLepidodendronMod instance) {
+		super(instance, LepidodendronSorter.leptotheuthis_raw);
 	}
 
 	@Override
@@ -30,22 +30,22 @@ public class ItemLeptoteuthisRaw extends ElementsLepidodendronMod.ModElement {
 	@SideOnly(Side.CLIENT)
 	@Override
 	public void registerModels(ModelRegistryEvent event) {
-		ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:entities/leptoteuthis_raw", "inventory"));
+		ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:entities/leptotheuthis_raw", "inventory"));
 	}
 
 	@Override
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_leptoteuthis", ItemLeptoteuthisRaw.block);
-		OreDictionary.registerOre("pnfurnaceCalamari", ItemLeptoteuthisRaw.block);
-		OreDictionary.registerOre("pndietNautiloid", ItemLeptoteuthisRaw.block);
+		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_leptotheuthis", ItemLeptotheuthisRaw.block);
+		OreDictionary.registerOre("pnfurnaceCalamari", ItemLeptotheuthisRaw.block);
+		OreDictionary.registerOre("pndietNautiloid", ItemLeptotheuthisRaw.block);
 	}
 
 	public static class ItemFoodCustom extends ItemPNTaxidermyItem {
 		public ItemFoodCustom() {
 			super(2, 0.1f, false);
-			setTranslationKey("pf_leptoteuthis_raw");
-			setRegistryName("leptoteuthis_raw");
+			setTranslationKey("pf_leptotheuthis_raw");
+			setRegistryName("leptotheuthis_raw");
 			setCreativeTab(TabLepidodendronMobile.tab);
 			setMaxStackSize(64);
 		}

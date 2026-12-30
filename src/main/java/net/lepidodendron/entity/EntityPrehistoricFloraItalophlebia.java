@@ -261,7 +261,7 @@ public class EntityPrehistoricFloraItalophlebia extends EntityPrehistoricFloraIn
 		return 1.41936;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.0;
+		return -0.113;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) { return 0.156857; }
 	public static double upperbackverticallinedepth(@Nullable String variant) {

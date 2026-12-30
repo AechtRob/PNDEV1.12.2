@@ -407,7 +407,7 @@ public class ModelAnkylosphenodon extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, head);
         this.Ankylosphenodon.render(f5);
     }
 
@@ -472,7 +472,7 @@ public class ModelAnkylosphenodon extends ModelBasePalaeopedia {
         else {
             if (!entityAnkylosphenodon.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityAnkylosphenodon.getIsMoving()) {
+                if (!entityAnkylosphenodon.getIsMoving()) {
                     if (entityAnkylosphenodon.getAnimation() != entityAnkylosphenodon.ATTACK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);
                         this.chainWave(Neck, 0.05F * 2, -0.02F, 0.5F, f2, 0.8F);

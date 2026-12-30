@@ -328,7 +328,7 @@ public class ModelLessemsaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head1);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, head1);
         this.root.render(f5);
     }
 
@@ -494,7 +494,7 @@ public class ModelLessemsaurus extends ModelBasePalaeopedia {
             return;
          }
 
-        if (f3 == 0.0F || !Lessemsaurus.getIsMoving()) { //Not moving
+        if (!Lessemsaurus.getIsMoving()) { //Not moving
             this.swing(neck1, 0.06F, 0.10F, false, 0.5F,-0.05F, f2, 0.8F);
             this.walk(neck1, 0.06F * 2F, -0.02F, false, 0.5F,0.01F, f2, 0.8F);
             this.chainFlap(Tail, (0.06F*0.9F), 0.10F, 0.10F, f2, 1F);

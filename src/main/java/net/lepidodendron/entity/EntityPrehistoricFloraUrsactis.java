@@ -227,16 +227,16 @@ public class EntityPrehistoricFloraUrsactis extends EntityPrehistoricFloraTrilob
 		return -0.04F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.0;
+		return 0.028;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.0;
+		return -0.02373;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return -0.0F;
+		return -0.014238;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
 		return 0;

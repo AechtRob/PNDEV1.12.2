@@ -103,17 +103,12 @@ public class EntityPrehistoricFloraDemandasaurus extends EntityPrehistoricFloraL
 
 	@Override
 	public int getWalkCycleLength() {
-		return 43;
+		return 40;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 6;
-	}
-
-	@Override
-	public int tetrapodWalkFootstepOffset() {
-		return 15;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 5 || tick == 16 || tick == 24 || tick == 35;
 	}
 
 	@Override

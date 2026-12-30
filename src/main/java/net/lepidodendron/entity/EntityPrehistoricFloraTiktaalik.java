@@ -289,7 +289,7 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 	public static double offsetPlinth() { return 0.58; }
 
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.032284;
+		return 0.003234;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
@@ -313,7 +313,7 @@ public class EntityPrehistoricFloraTiktaalik extends EntityPrehistoricFloraSwimm
 		return -0.04F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.182284;
+		return 0.153234;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0;

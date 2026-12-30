@@ -209,7 +209,7 @@ public class EntityPrehistoricFloraJellyfish_Palaeo1 extends EntityPrehistoricFl
     public static double upperbackverticallinedepth(String variant) { return 0.0; }
     public static double upperbacklineoffset(String variant) { return 0.0; }
     public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerfrontverticallinedepth(String variant) { return 0.3459; }
+    public static double lowerfrontverticallinedepth(String variant) { return 0.414438; }
     public static double lowerfrontlineoffset(String variant) { return -0.0; }
     public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
     public static double lowerbackverticallinedepth(String variant) { return 0.0; }

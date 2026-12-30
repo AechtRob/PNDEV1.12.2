@@ -66,12 +66,12 @@ public class EntityPrehistoricFloraMonolophosaurus extends EntityPrehistoricFlor
 
 	@Override
 	public int getWalkCycleLength() {
-		return 40;
+		return 50;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 5;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 0 || tick == 25;
 	}
 
 	@Override

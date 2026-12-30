@@ -654,7 +654,7 @@ public class ModelEocursor extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, Head);
         this.Eocursor.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -729,7 +729,7 @@ public class ModelEocursor extends ModelBasePalaeopedia {
         } else {
             if (!entityEocursor.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityEocursor.getIsMoving()) {
+                if (!entityEocursor.getIsMoving()) {
                     if (entityEocursor.getAnimation() != entityEocursor.EAT_ANIMATION
                             && entityEocursor.getAnimation() != entityEocursor.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

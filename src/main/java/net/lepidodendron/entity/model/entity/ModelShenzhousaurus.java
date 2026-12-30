@@ -517,7 +517,7 @@ public class ModelShenzhousaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck, neck2, neck3, neck4, head);
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -650,7 +650,7 @@ public class ModelShenzhousaurus extends ModelBasePalaeopedia {
         else {
             if (!entityShenzhousaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityShenzhousaurus.getIsMoving()) {
+                if (!entityShenzhousaurus.getIsMoving()) {
                     if (entityShenzhousaurus.getAnimation() != entityShenzhousaurus.EAT_ANIMATION
                         && entityShenzhousaurus.getAnimation() != entityShenzhousaurus.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

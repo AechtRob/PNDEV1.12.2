@@ -472,7 +472,7 @@ public class ModelDemandasaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         EntityPrehistoricFloraDemandasaurus mob = (EntityPrehistoricFloraDemandasaurus) entity;
         float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, head);
         this.Demandasaurus.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -615,7 +615,7 @@ public class ModelDemandasaurus extends ModelBasePalaeopedia {
 
             if (!camara.isInWater()) {
 
-                if (f3 == 0.0F || !camara.getIsMoving()) {
+                if (!camara.getIsMoving()) {
                     if (camara.getAnimation() != camara.EAT_ANIMATION
                         && camara.getAnimation() != camara.DRINK_ANIMATION
                         && camara.getAnimation() != camara.ATTACK_ANIMATION) {

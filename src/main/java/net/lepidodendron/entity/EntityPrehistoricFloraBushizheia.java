@@ -200,6 +200,9 @@ public class EntityPrehistoricFloraBushizheia extends EntityPrehistoricFloraEury
 	}
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.00749;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.0; }
     public static double upperfrontlineoffset(String variant) { return 0.0; }

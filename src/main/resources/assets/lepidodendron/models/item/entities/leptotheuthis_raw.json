@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "paleopedia:items/leptoteuthis_icon"
+    "layer0": "paleopedia:items/leptotheuthis_icon"
   },
   "display": {
     "ground": {

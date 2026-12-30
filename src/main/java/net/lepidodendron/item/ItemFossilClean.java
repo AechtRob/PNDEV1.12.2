@@ -1320,7 +1320,7 @@ public class ItemFossilClean extends ElementsLepidodendronMod.ModElement {
 				new ModelResourceLocation("lepidodendron:fossils/fossil_leptophloeum_sapling_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_leptopteris_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_leptostyrax_clean", "inventory"),
-				new ModelResourceLocation("lepidodendron:fossils/fossil_leptoteuthis_clean", "inventory"),
+				new ModelResourceLocation("lepidodendron:fossils/fossil_leptotheuthis_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_lesleya_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_lesothosaurus_clean", "inventory"),
 				new ModelResourceLocation("lepidodendron:fossils/fossil_lessemsaurus_clean", "inventory"),

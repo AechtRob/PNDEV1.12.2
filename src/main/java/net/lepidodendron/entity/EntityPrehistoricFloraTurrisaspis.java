@@ -214,7 +214,7 @@ public class EntityPrehistoricFloraTurrisaspis extends EntityPrehistoricFloraAge
 	public static double offsetWallY(@Nullable String variant) {
 		return 1.682465;
 	}
-	public static double offsetWall(@Nullable String variant) {return -3.733804;}
+	public static double offsetWall(@Nullable String variant) {return -3.749804;}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperfrontlineoffset(@Nullable String variant) {return 0.0;}

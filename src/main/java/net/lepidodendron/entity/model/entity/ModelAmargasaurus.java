@@ -641,7 +641,7 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         EntityPrehistoricFloraAmargasaurus mob = (EntityPrehistoricFloraAmargasaurus) entity;
         float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -742,7 +742,7 @@ public class ModelAmargasaurus extends ModelBasePalaeopedia {
 
         if (!Amargasaurus.isInWater()) {
 
-            if (f3 == 0.0F || !Amargasaurus.getIsMoving()) {
+            if (!Amargasaurus.getIsMoving()) {
                 if (Amargasaurus.getAnimation() != Amargasaurus.EAT_ANIMATION
                         && Amargasaurus.getAnimation() != Amargasaurus.DRINK_ANIMATION
                         && Amargasaurus.getAnimation() != Amargasaurus.ATTACK_ANIMATION) {

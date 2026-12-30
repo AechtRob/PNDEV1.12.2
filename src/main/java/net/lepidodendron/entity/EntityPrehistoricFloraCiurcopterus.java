@@ -339,7 +339,7 @@ public class EntityPrehistoricFloraCiurcopterus extends EntityPrehistoricFloraSw
 		return LepidodendronMod.CIURCOPTERUS_LOOT;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.7;
+		return -0.712;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 2;

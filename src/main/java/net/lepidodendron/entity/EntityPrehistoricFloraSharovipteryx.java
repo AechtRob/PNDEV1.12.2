@@ -287,6 +287,9 @@ public class EntityPrehistoricFloraSharovipteryx extends EntityPrehistoricFloraL
 
     //Rendering taxidermy:
     //--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.0063;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

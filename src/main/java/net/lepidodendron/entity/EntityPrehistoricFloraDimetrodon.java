@@ -64,12 +64,12 @@ public class EntityPrehistoricFloraDimetrodon extends EntityPrehistoricFloraLand
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 30;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 25;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 2 || tick == 14 || tick == 16 || tick == 28;
 	}
 
 	@Override

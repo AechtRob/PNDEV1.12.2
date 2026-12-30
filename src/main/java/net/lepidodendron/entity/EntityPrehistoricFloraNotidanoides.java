@@ -244,7 +244,7 @@ public class EntityPrehistoricFloraNotidanoides extends EntityPrehistoricFloraAg
 		return -0.20492;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.560886;
+		return 0.539886;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.2;

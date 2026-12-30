@@ -277,6 +277,9 @@ public class EntityPrehistoricFloraAusktribosphenos extends EntityPrehistoricFlo
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetPlinth() { return 0.16; }
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00238;
+	}
 	public static double offsetWall(@Nullable String variant) { return 0.00; }
 	public static double upperfrontverticallinedepth(@Nullable String variant) {return 0.0;}
 	public static double upperbackverticallinedepth(@Nullable String variant) {return 0.0;}

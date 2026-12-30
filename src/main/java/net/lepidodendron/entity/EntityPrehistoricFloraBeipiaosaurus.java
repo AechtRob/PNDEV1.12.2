@@ -414,7 +414,7 @@ public class EntityPrehistoricFloraBeipiaosaurus extends EntityPrehistoricFloraL
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.07477;
+		return 0.01951;
 	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0;

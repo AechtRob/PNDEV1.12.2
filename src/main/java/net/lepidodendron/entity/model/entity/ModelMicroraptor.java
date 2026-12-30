@@ -666,14 +666,11 @@ public class ModelMicroraptor extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3, neck4, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, neck3, neck4, head);
         this.hips.render(f5);
     }
     public void renderStaticWall(float f) {
-        this.hips.offsetY = -0.15F;
-        this.hips.offsetX = 0.0F;
-        this.hips.offsetZ = -0.4F;
-        this.hips.render(0.01F);
+        this.neck.render(0.01F);
         resetToDefaultPose();
     }
     public void renderStaticFloor(float f) {

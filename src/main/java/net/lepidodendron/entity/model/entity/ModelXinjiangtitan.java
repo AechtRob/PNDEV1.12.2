@@ -491,7 +491,7 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         EntityPrehistoricFloraXinjiangtitan mob = (EntityPrehistoricFloraXinjiangtitan) entity;
         float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, neck5, neck6, neck7, neck8, head);
         this.Xinjiangtitan.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -657,7 +657,7 @@ public class ModelXinjiangtitan extends ModelBasePalaeopedia {
 
         if (!Xinjiangtitan.isInWater()) {
 
-            if (f3 == 0.0F || !Xinjiangtitan.getIsMoving()) {
+            if (!Xinjiangtitan.getIsMoving()) {
                 if (Xinjiangtitan.getAnimation() != Xinjiangtitan.EAT_ANIMATION
                         && Xinjiangtitan.getAnimation() != Xinjiangtitan.DRINK_ANIMATION
                         && Xinjiangtitan.getAnimation() != Xinjiangtitan.ATTACK_ANIMATION) {

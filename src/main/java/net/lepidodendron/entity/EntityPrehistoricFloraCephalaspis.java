@@ -173,7 +173,7 @@ public class EntityPrehistoricFloraCephalaspis extends EntityPrehistoricFloraFis
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return 0;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 1.4;

@@ -384,6 +384,9 @@ public class EntityPrehistoricFloraPterodaustro extends EntityPrehistoricFloraLa
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return -0.02005;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.6508; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }

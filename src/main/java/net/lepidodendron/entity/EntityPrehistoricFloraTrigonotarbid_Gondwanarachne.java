@@ -207,7 +207,7 @@ public class EntityPrehistoricFloraTrigonotarbid_Gondwanarachne extends EntityPr
 	//-------------------
 	//Taxidermy:
 	public static double offsetFloor(@Nullable String variant) {
-		return 0.056547;
+		return 0.001547;
 	}
 	public static double offsetWall(@Nullable String variant) {return 0.075;}
 	public static double offsetCaseMagnified(@Nullable String variant) {

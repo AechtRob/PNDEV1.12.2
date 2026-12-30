@@ -447,7 +447,7 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 		return 0.0;
 	}
 	public static double upperbackverticallinedepth(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.729602;
+		if ("krika".equalsIgnoreCase(variant)) return 0.778938;
 		return 0.75;
 	}
 	public static double upperfrontlineoffset(@Nullable String variant) {
@@ -457,18 +457,18 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 		return -0F;
 	}
 	public static double upperbacklineoffset(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.025816;
+		if ("krika".equalsIgnoreCase(variant)) return 0.0;
 		return 0.0;
 	}
 	public static double upperbacklineoffsetperpendiular(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.02263;
+		if ("krika".equalsIgnoreCase(variant)) return 0.0;
 		return 0.0F;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.259916;
+		if ("krika".equalsIgnoreCase(variant)) return 0.228938;
 		if ("nuddsia".equalsIgnoreCase(variant)) return 0.241743;
 		if ("karenina".equalsIgnoreCase(variant)) return 0.242719;
 		return 0.6;
@@ -480,13 +480,13 @@ public class EntityPrehistoricFloraLacewing extends EntityPrehistoricFloraInsect
 		return 0.0F;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.025816;
+		if ("krika".equalsIgnoreCase(variant)) return 0.0;
 		if ("nuddsia".equalsIgnoreCase(variant)) return -0.008863;
 		if ("karenina".equalsIgnoreCase(variant)) return -0.003219;
 		return -0.0;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		if ("krika".equalsIgnoreCase(variant)) return 0.02263;
+		if ("krika".equalsIgnoreCase(variant)) return 0.0;
 		if ("nuddsia".equalsIgnoreCase(variant)) return -0.051323;
 		if ("karenina".equalsIgnoreCase(variant)) return 0.029047;
 		return 0F;

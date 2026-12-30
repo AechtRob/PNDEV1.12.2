@@ -193,7 +193,7 @@ public class ModelUrocordylus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, Cephalon);
+        if (lead != 0F) applyHeadLead(lead, false, Cephalon);
         this.Body1.render(f5 * 0.465F);
     }
     public void renderStatic(float f) {
@@ -276,7 +276,7 @@ public class ModelUrocordylus extends ModelBasePalaeopedia {
             AdvancedModelRenderer[] BackR = {this.HindlimbL, this.HindlimbLjoint, this.HindlimbLjoint2};
             AdvancedModelRenderer[] BackL = {this.HindlimbR, this.hindlimbRjoint, this.hindlimbRjoint2};
 
-            if (f3 == 0.0F || !Urocordylus.getIsMoving()) { //Not moving
+            if (!Urocordylus.getIsMoving()) { //Not moving
                 this.chainSwingExtended(FrontL, speed * 0.2F, -0.3F, -1, 0F, f2, 1);
                 this.chainSwingExtended(FrontR, speed *0.2F, -0.3F, -1, 3F, f2, 1);
                 this.chainSwingExtended(BackL, speed * 0.2F, -0.3F, -1, 0F, f2, 1);

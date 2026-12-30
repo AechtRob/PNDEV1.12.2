@@ -389,8 +389,11 @@ public class EntityPrehistoricFloraBanksiops extends EntityPrehistoricFloraSwimm
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.0137;
+	}
 	public static double offsetWall(@Nullable String variant) {
-		return 0.01;
+		return -0.002;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0.9;

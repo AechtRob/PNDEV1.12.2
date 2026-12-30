@@ -389,7 +389,7 @@ public class ModelEoherpeton extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, upperhead);
+        if (lead != 0F) applyHeadLead(lead, false, neck, upperhead);
         this.main.render(f5);
     }
 
@@ -491,7 +491,7 @@ public class ModelEoherpeton extends ModelBasePalaeopedia {
         else {
             if (!entitySilesaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entitySilesaurus.getIsMoving()) {
+                if (!entitySilesaurus.getIsMoving()) {
 
                     this.chainWave(Tail, (0.15F * 0.35F), 0.125F * 0.15F, 0.2F, f2, 1F);
                     this.chainSwing(Tail, (0.15F * 0.35F) * 4F, 0.05F * 0.35F, 0.12F, f2, 1F);

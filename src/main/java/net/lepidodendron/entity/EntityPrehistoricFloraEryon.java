@@ -176,6 +176,9 @@ public class EntityPrehistoricFloraEryon extends EntityPrehistoricFloraTrilobite
 	public static float getScalerMagnified(@Nullable String variant) {
 		return 1.1864F;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.04095;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}
@@ -199,7 +202,7 @@ public class EntityPrehistoricFloraEryon extends EntityPrehistoricFloraTrilobite
 		return 0;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
-		return 0.06;
+		return 0.01905;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
 		return 0;

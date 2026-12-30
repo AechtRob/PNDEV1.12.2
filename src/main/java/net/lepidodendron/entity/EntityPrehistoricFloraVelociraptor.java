@@ -470,6 +470,9 @@ public class EntityPrehistoricFloraVelociraptor extends EntityPrehistoricFloraLa
 
 	//Rendering taxidermy:
 	//--------------------
+    public static double offsetFloor(@Nullable String variant) {
+        return -0.01006;
+    }
     public static double offsetWall(@Nullable String variant) {
         return -0.225;
     }

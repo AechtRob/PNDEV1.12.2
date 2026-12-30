@@ -276,6 +276,9 @@ public class EntityPrehistoricFloraEastmanosteus extends EntityPrehistoricFloraA
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetWallY(@Nullable String variant) {
+		return 0.78;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return 0.01;
 	}

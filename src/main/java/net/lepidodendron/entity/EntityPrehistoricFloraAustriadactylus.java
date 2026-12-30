@@ -342,6 +342,9 @@ public class EntityPrehistoricFloraAustriadactylus extends EntityPrehistoricFlor
 	//--------------------
 
     // Taxidermy display
+    public static double offsetFloor(String variant) {
+        return 1.93;
+    }
     public static double offsetWall(String variant) { return 0.0; }
     public static double upperfrontverticallinedepth(String variant) { return 0.24067; }
     public static double upperfrontlineoffset(String variant) { return -0.0; }
@@ -349,9 +352,9 @@ public class EntityPrehistoricFloraAustriadactylus extends EntityPrehistoricFlor
     public static double upperbackverticallinedepth(String variant) { return 0.0; }
     public static double upperbacklineoffset(String variant) { return 0.0; }
     public static double upperbacklineoffsetperpendiular(String variant) { return 0.0; }
-    public static double lowerfrontverticallinedepth(String variant) { return 0.0; }
+    public static double lowerfrontverticallinedepth(String variant) { return 2.0; }
     public static double lowerfrontlineoffset(String variant) { return 0.0; }
-    public static double lowerfrontlineoffsetperpendiular(String variant) { return 0.0; }
+    public static double lowerfrontlineoffsetperpendiular(String variant) { return -0.16; }
     public static double lowerbackverticallinedepth(String variant) { return 0.0; }
     public static double lowerbacklineoffset(String variant) { return 0.0; }
     public static double lowerbacklineoffsetperpendiular(String variant) { return 0.0; }

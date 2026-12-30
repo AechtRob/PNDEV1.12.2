@@ -173,6 +173,9 @@ public class EntityPrehistoricFloraPlatypeltoides extends EntityPrehistoricFlora
 	public static float getScalerMagnified(@Nullable String variant) {
 		return 0.828F;
 	}
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.01023;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.45;
 	}

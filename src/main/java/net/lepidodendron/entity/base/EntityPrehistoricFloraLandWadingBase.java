@@ -85,7 +85,11 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
                 else {
                     IdleAnimation.start(this, ROAR_ANIMATION);
                 }
-                super.playLivingSound();
+                // The parent checks for an idle animation again after we have started the call.
+                SoundEvent sound = this.getAmbientSound();
+                if (sound != null) {
+                    this.playSound(sound, this.getSoundVolume(), this.getSoundPitch());
+                }
             }
         }
     }
@@ -301,6 +305,10 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
         return 0;
     }
 
+    public boolean prefersFishingBanks() {
+        return getAdultFishingReach() > 0F;
+    }
+
     private int getFishingReach() {
         return Math.max(1, Math.round(getAdultFishingReach() * getAgeScale()));
     }
@@ -426,38 +434,19 @@ public abstract class EntityPrehistoricFloraLandWadingBase extends EntityPrehist
 
         }
 
-        if (this.getIsMoving() && !this.isSneaking()) {
-            if (this.getIsFast()) {
-                int animCycle = this.getRunCycleLength();
-                if (animCycle > 0) {
-                    double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) / (double) animCycle) * (double) animCycle);
-                    if (this.tetrapodRunFootstepOffset() != 0) {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
-                                || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
-                            playStepSoundPublic();
-                        }
-                    }
-                    else {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
-                            playStepSoundPublic();
-                        }
+        if (this.getIsMoving() && !this.isSneaking() && this.getIsFast()) {
+            int animCycle = this.getRunCycleLength();
+            if (animCycle > 0) {
+                double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getRunFootstepOffset()) / (double) animCycle) * (double) animCycle);
+                if (this.tetrapodRunFootstepOffset() != 0) {
+                    if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
+                            || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
+                        playStepSoundPublic();
                     }
                 }
-            }
-            else {
-                int animCycle = this.getWalkCycleLength();
-                if (animCycle > 0) {
-                    double tickAnim = (this.ticksExisted + this.getTickOffset() + this.getFootstepOffset()) - (int) (Math.floor((double) (this.ticksExisted + this.getTickOffset() + this.getFootstepOffset()) / (double) animCycle) * (double) animCycle);
-                    if (this.tetrapodWalkFootstepOffset() != 0) {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D
-                                || Math.floor(tickAnim) == this.tetrapodRunFootstepOffset() || Math.floor(tickAnim) == (animCycle / 2D) + this.tetrapodRunFootstepOffset()) {
-                            playStepSoundPublic();
-                        }
-                    }
-                    else {
-                        if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
-                            playStepSoundPublic();
-                        }
+                else {
+                    if (Math.floor(tickAnim) == 0 || Math.floor(tickAnim) == animCycle / 2D) {
+                        playStepSoundPublic();
                     }
                 }
             }

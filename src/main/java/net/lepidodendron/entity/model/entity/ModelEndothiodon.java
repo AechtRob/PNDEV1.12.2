@@ -309,7 +309,7 @@ public class ModelEndothiodon extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, head);
         this.endothiodon.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -422,7 +422,7 @@ public class ModelEndothiodon extends ModelBasePalaeopedia {
             return;
         }
 
-        if (f3 == 0.0F || !Endothiodon.getIsMoving()) { //Not moving
+        if (!Endothiodon.getIsMoving()) { //Not moving
             this.swing(neck1, 0.06F, 0.05F, false, 0.5F,-0.025F, f2, 0.8F);
             this.walk(neck1, 0.06F * 2F, -0.01F, false, 0.5F,0.005F, f2, 0.8F);
             this.swing(neck2, 0.06F, 0.05F, false, 0.5F,-0.025F, f2, 0.8F);

@@ -753,7 +753,7 @@ public class ModelTianyulong extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck, Neck2, Neck1, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck, Neck2, Neck1, Head);
         this.Hips.render(f5);
     }
     
@@ -1113,7 +1113,7 @@ public class ModelTianyulong extends ModelBasePalaeopedia {
         } else {
             if (!entityTianyulong.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityTianyulong.getIsMoving()) {
+                if (!entityTianyulong.getIsMoving()) {
                     if (entityTianyulong.getAnimation() != entityTianyulong.EAT_ANIMATION
                             && entityTianyulong.getAnimation() != entityTianyulong.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

@@ -4,7 +4,7 @@ package net.lepidodendron.item.entities;
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronSorter;
 import net.lepidodendron.creativetab.TabLepidodendronMobile;
-import net.lepidodendron.entity.EntityPrehistoricFloraLeptoteuthis;
+import net.lepidodendron.entity.EntityPrehistoricFloraLeptotheuthis;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
@@ -30,17 +30,17 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import net.minecraftforge.oredict.OreDictionary;
 
 @ElementsLepidodendronMod.ModElement.Tag
-public class ItemNautiloidEggsLeptoteuthis extends ElementsLepidodendronMod.ModElement {
-	@GameRegistry.ObjectHolder("lepidodendron:eggs_leptoteuthis")
+public class ItemNautiloidEggsLeptotheuthis extends ElementsLepidodendronMod.ModElement {
+	@GameRegistry.ObjectHolder("lepidodendron:eggs_leptotheuthis")
 	public static final Item block = null;
-	public ItemNautiloidEggsLeptoteuthis(ElementsLepidodendronMod instance) {
-		super(instance, LepidodendronSorter.eggs_leptoteuthis);
+	public ItemNautiloidEggsLeptotheuthis(ElementsLepidodendronMod instance) {
+		super(instance, LepidodendronSorter.eggs_leptotheuthis);
 	}
 
 	@Override
 	public void init(FMLInitializationEvent event) {
 		super.init(event);
-		OreDictionary.registerOre("pnfurnaceSeafood", ItemNautiloidEggsLeptoteuthis.block);
+		OreDictionary.registerOre("pnfurnaceSeafood", ItemNautiloidEggsLeptotheuthis.block);
 	}
 
 	@Override
@@ -51,12 +51,12 @@ public class ItemNautiloidEggsLeptoteuthis extends ElementsLepidodendronMod.ModE
 	@SideOnly(Side.CLIENT)
 	@Override
 	public void registerModels(ModelRegistryEvent event) {
-		ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:entities/eggs_leptoteuthis", "inventory"));
+		ModelLoader.setCustomModelResourceLocation(block, 0, new ModelResourceLocation("lepidodendron:entities/eggs_leptotheuthis", "inventory"));
 	}
 	public static class ItemCustom extends Item {
 		public ItemCustom() {
-			setTranslationKey("pf_eggs_leptoteuthis");
-			setRegistryName("eggs_leptoteuthis");
+			setTranslationKey("pf_eggs_leptotheuthis");
+			setRegistryName("eggs_leptotheuthis");
 			setCreativeTab(TabLepidodendronMobile.tab);
 			setMaxStackSize(16);
 		}
@@ -85,7 +85,7 @@ public class ItemNautiloidEggsLeptoteuthis extends ElementsLepidodendronMod.ModE
 
 					if (iblockstate.getMaterial() == Material.WATER) {
 						if (!(worldIn.isRemote)) {
-							EntityPrehistoricFloraLeptoteuthis.summon(worldIn, EntityList.getKey(EntityPrehistoricFloraLeptoteuthis.class).toString(), "{AgeTicks:0}", blockpos.getX() + 0.5, blockpos.getY() + 0.5, blockpos.getZ() + 0.5);
+							EntityPrehistoricFloraLeptotheuthis.summon(worldIn, EntityList.getKey(EntityPrehistoricFloraLeptotheuthis.class).toString(), "{AgeTicks:0}", blockpos.getX() + 0.5, blockpos.getY() + 0.5, blockpos.getZ() + 0.5);
 						}
 						if (!playerIn.capabilities.isCreativeMode) {
 							itemstack.shrink(1);

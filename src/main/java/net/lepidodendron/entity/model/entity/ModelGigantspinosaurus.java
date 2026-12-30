@@ -727,7 +727,7 @@ public class ModelGigantspinosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, neck3, head);
         this.root.render(f5);
     }
 
@@ -1049,7 +1049,7 @@ public class ModelGigantspinosaurus extends ModelBasePalaeopedia {
         else {
             if (!kentrosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !kentrosaurus.getIsMoving()) {
+                if (!kentrosaurus.getIsMoving()) {
                     if (kentrosaurus.getAnimation() != kentrosaurus.EAT_ANIMATION
                         && kentrosaurus.getAnimation() != kentrosaurus.DRINK_ANIMATION
                         && kentrosaurus.getAnimation() != kentrosaurus.ATTACK_ANIMATION) {

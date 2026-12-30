@@ -318,7 +318,7 @@ public class ModelGreererpeton extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Head);
         this.Hips.render(f5);
     }
     public void renderStaticFloor(float f) {
@@ -431,7 +431,7 @@ public class ModelGreererpeton extends ModelBasePalaeopedia {
             this.setRotateAngle(FootL, -(float)Math.toRadians(2.7647), -(float)Math.toRadians(-25.0981), -(float)Math.toRadians(-5.4974));
             this.setRotateAngle(FootR, -(float)Math.toRadians(2.7647), (float)Math.toRadians(-25.0981), -(float)Math.toRadians(-5.4974));
 
-            if (f3 == 0.0F || !greer.getIsMoving()) {
+            if (!greer.getIsMoving()) {
                 return;
             }
 

@@ -71,8 +71,8 @@ public class EntityPrehistoricFloraAfrovenator extends EntityPrehistoricFloraLan
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 20;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 18 || tick == 36;
 	}
 
 	@Override

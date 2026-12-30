@@ -69,12 +69,12 @@ public class EntityPrehistoricFloraSinotyrannus extends EntityPrehistoricFloraLa
 
 	@Override
 	public int getWalkCycleLength() {
-		return 50;
+		return 55;
 	}
 
 	@Override
-	public int getFootstepOffset() {
-		return 25;
+	public boolean isWalkFootstep(int tick) {
+		return tick == 26 || tick == 54;
 	}
 
 	@Override

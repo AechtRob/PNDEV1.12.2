@@ -296,7 +296,7 @@ public class ModelAustriadactylus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck1, neck2, head);
         this.chest.render(f5 * this.scaler);
     }
 
@@ -454,7 +454,7 @@ public class ModelAustriadactylus extends ModelBasePalaeopedia {
             this.chainWave(tailFull, speed * 0.5F, 0.02F, 0.2F, f2, 1F);
             this.chainSwing(tailFull, speed * 0.5F, 0.05F, 0.5F, f2, 1F);
 
-            if (f3 == 0 || !flier.getIsMoving() || flier.getAnimation() == flier.FLY_ANIMATION || flier.getAnimation() == flier.UNFLY_ANIMATION) {
+            if (!flier.getIsMoving() || flier.getAnimation() == flier.FLY_ANIMATION || flier.getAnimation() == flier.UNFLY_ANIMATION) {
                 return;
             }
 

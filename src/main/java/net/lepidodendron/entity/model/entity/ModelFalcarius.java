@@ -655,7 +655,7 @@ public class ModelFalcarius extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
+        if (lead != 0F) applyHeadLead(lead, true, neckbase, neckmiddlebase, neckmiddlefront, neckfront, head);
         this.root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -730,7 +730,7 @@ public class ModelFalcarius extends ModelBasePalaeopedia {
         else {
             if (!entityFalcarius.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityFalcarius.getIsMoving()) {
+                if (!entityFalcarius.getIsMoving()) {
                     if (entityFalcarius.getAnimation() != entityFalcarius.EAT_ANIMATION
                         && entityFalcarius.getAnimation() != entityFalcarius.DRINK_ANIMATION) {
                         this.chainWaveExtended(ArmL, 0.175F, 0.03F, 0.1F, 3F, f2, 1F);

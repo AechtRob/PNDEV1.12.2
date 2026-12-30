@@ -268,10 +268,10 @@ public class EntityPrehistoricFloraOtwayemys extends EntityPrehistoricFloraLandB
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetFloor(@Nullable String variant) {
-		return -0.210049;
+		return -0.212569;
 	}
 	public static double offsetWall(@Nullable String variant) {
-		return -0.123398;
+		return -0.148398;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0;

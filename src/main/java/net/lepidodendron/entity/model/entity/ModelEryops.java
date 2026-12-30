@@ -291,7 +291,7 @@ public class ModelEryops extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, headpart);
+        if (lead != 0F) applyHeadLead(lead, false, neck, headpart);
         this.body.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -428,7 +428,7 @@ public class ModelEryops extends ModelBasePalaeopedia {
                 this.flap(eyeR,0.06F, -0.4F,true,0F,-0.4F, f2, 1.0F);
             }
 
-            if (f3 == 0.0F || !Eryops.getIsMoving()) { //Not moving
+            if (!Eryops.getIsMoving()) { //Not moving
                 return;
             }
 

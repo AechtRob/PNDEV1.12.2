@@ -579,7 +579,7 @@ public class ModelBarosaurus extends ModelBasePalaeopedia {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         EntityPrehistoricFloraBarosaurus mob = (EntityPrehistoricFloraBarosaurus) entity;
         float lead = mob.getAnimation() == mob.ATTACK_ANIMATION ? 0F : headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck1, neck2, neck3, neck4, neck5, neck6, head);
+        if (lead != 0F) applyHeadLead(lead, true, neck1, neck2, neck3, neck4, neck5, neck6, head);
         this.hips.render(f5);
     }
 
@@ -692,7 +692,7 @@ public class ModelBarosaurus extends ModelBasePalaeopedia {
 
         if (!diplo.isInWater()) {
 
-            if (f3 == 0.0F || !diplo.getIsMoving()) {
+            if (!diplo.getIsMoving()) {
                 if (diplo.getAnimation() != diplo.EAT_ANIMATION
                         && diplo.getAnimation() != diplo.DRINK_ANIMATION
                         && diplo.getAnimation() != diplo.ATTACK_ANIMATION) {

@@ -341,6 +341,9 @@ public class EntityPrehistoricFloraSlimonia extends EntityPrehistoricFloraSwimmi
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.0098;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.7;
 	}

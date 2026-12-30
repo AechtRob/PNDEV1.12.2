@@ -387,7 +387,7 @@ public class ModelOrdosemys extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, neck, neck2, neck3);
+        if (lead != 0F) applyHeadLead(lead, false, neck, neck2, neck3);
         this.main.render(f5);
 
     }
@@ -462,7 +462,7 @@ public class ModelOrdosemys extends ModelBasePalaeopedia {
         else {
             if (!entityOrdosemys.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityOrdosemys.getIsMoving()) {
+                if (!entityOrdosemys.getIsMoving()) {
                     if (entityOrdosemys.getAnimation() != entityOrdosemys.EAT_ANIMATION
                         && entityOrdosemys.getAnimation() != entityOrdosemys.HIDE_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

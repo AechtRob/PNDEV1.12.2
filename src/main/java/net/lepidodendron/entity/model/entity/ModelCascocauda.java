@@ -282,7 +282,7 @@ public class ModelCascocauda extends ModelBasePalaeopedia {
         }
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, Head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, Head);
         this.main.render(f5);
     }
     public void renderStaticWall(float f) {

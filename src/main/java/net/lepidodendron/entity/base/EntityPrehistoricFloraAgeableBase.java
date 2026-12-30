@@ -211,17 +211,25 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
             || this.world.getBlockState(pos.down()).getBlock() == Blocks.SNOW)
         {
             soundtype = Blocks.SNOW_LAYER.getSoundType();
-            this.getEntityWorld().playSound(null, this.getPosition(), soundeventSnow, SoundCategory.BLOCKS, soundtype.getVolume() * 0.15F, soundtype.getPitch());
+            playFootstep(pos, soundeventSnow, soundtype.getVolume() * 0.15F, soundtype.getPitch());
         }
         else if (this.world.getBlockState(pos).getBlock() == Blocks.WATER)
         {
             soundtype = Blocks.WATER.getSoundType();
-            this.getEntityWorld().playSound(null, this.getPosition(), soundeventWater, SoundCategory.BLOCKS, soundtype.getVolume() * 0.15F, soundtype.getPitch());
+            playFootstep(pos, soundeventWater, soundtype.getVolume() * 0.15F, soundtype.getPitch());
         }
         else if (!blockIn.getDefaultState().getMaterial().isLiquid())
         {
             soundtype = Blocks.DIRT.getSoundType();
-            this.getEntityWorld().playSound(null, this.getPosition(), soundevent, SoundCategory.BLOCKS, soundtype.getVolume() * 0.15F, soundtype.getPitch());
+            playFootstep(pos, soundevent, soundtype.getVolume() * 0.15F, soundtype.getPitch());
+        }
+    }
+
+    private void playFootstep(BlockPos pos, SoundEvent sound, float volume, float pitch) {
+        if (world.isRemote) {
+            world.playSound(posX, posY, posZ, sound, SoundCategory.BLOCKS, volume, pitch, false);
+        } else {
+            world.playSound(null, pos, sound, SoundCategory.BLOCKS, volume, pitch);
         }
     }
 
@@ -769,16 +777,22 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
         this.shoalLeader = leader;
     }
 
-    public int getFootstepOffset() {
-        return 0;
+    // Zero-based contact ticks in the model walking cycle, including all four feet when applicable.
+    public boolean isWalkFootstep(int tick) {
+        return tick == 0 || tick == getWalkCycleLength() / 2;
     }
 
     public int getWalkCycleLength() {
         return 0;
     }
 
-    public int tetrapodWalkFootstepOffset() {
-        return 0;
+    protected final void updateWalkingSound() {
+        // Match the local model clock, even when tracking starts long after the mob spawned.
+        if (!world.isRemote) return;
+        int cycle = getWalkCycleLength();
+        if (cycle > 0 && isWalkFootstep(Math.floorMod(ticksExisted + getTickOffset(), cycle))) {
+            playStepSoundPublic();
+        }
     }
 
     public int getRunFootstepOffset() {
@@ -925,9 +939,15 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
     }
 
     public static void summon(World worldIn, String mobToSpawn, String nbtStr, double xpos, double ypos, double zpos, boolean isBaby) {
+        summon(worldIn, mobToSpawn, nbtStr, xpos, ypos, zpos, isBaby, null);
+    }
+
+    // World generation can validate the initialised mob before it is added to the world.
+    public static boolean summon(World worldIn, String mobToSpawn, String nbtStr, double xpos, double ypos, double zpos,
+                                 boolean isBaby, java.util.function.Predicate<Entity> placement) {
 
         if (worldIn.isRemote) {
-            return;
+            return false;
         }
 
         String s = mobToSpawn;
@@ -946,7 +966,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
 
         if (!worldIn.isBlockLoaded(pos))
         {
-            return;
+            return false;
         }
 
         NBTTagCompound nbttagcompound = new NBTTagCompound();
@@ -962,7 +982,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
             }
             catch (NBTException nbtexception)
             {
-                return;
+                return false;
             }
         }
 
@@ -988,10 +1008,10 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
         //}
 
         nbttagcompound.setString("id", s);
-        Entity entity = AnvilChunkLoader.readWorldEntityPos(nbttagcompound, worldIn, xpos, ypos, zpos, true);
+        Entity entity = AnvilChunkLoader.readWorldEntityPos(nbttagcompound, worldIn, xpos, ypos, zpos, placement == null);
         if (entity == null)
         {
-            return;
+            return false;
         }
         else {
             //System.err.println("Rand: " + ((world.rand.nextFloat() - 0.5F)/10F));
@@ -1005,7 +1025,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
                 if (!variantStr.equalsIgnoreCase("")) {
                     if (!DimensionSpawns.doesVariantExist((EntityLiving) entity, variantStr)) {
                         entity.setDead();
-                        return;
+                        return false;
                     }
                 }
             }
@@ -1014,6 +1034,10 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
             if (isBaby) {
                 nbttagcompound.setInteger("AgeTicks", 0);
                 entity.readFromNBT(nbttagcompound);
+            }
+
+            if (placement != null && (!placement.test(entity) || !worldIn.spawnEntity(entity))) {
+                return false;
             }
 
             //Force it to recognise a nest if applicable
@@ -1093,6 +1117,7 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
 //            }
 //
 //        }, "pf_summon " + mobToSpawn + " " + xpos + " " + ypos + " " + zpos + " " + nbtStr);
+        return true;
     }
 
     public static String getHabitat() {
@@ -1292,47 +1317,42 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
 
         }
 
-        if (this.getHurtSound(DamageSource.GENERIC) != null && i >= 1) {
-            //if (this.getAnimation() != null) {
-                if (this.getAnimation() == NO_ANIMATION) {
-                    if (this instanceof EntityPrehistoricFloraLandCarnivoreBase) {
-                        this.setAnimation(((EntityPrehistoricFloraLandCarnivoreBase)this).HURT_ANIMATION);
-                    }
-                    else if (this instanceof EntityPrehistoricFloraLandWadingBase) {
-                        this.setAnimation(((EntityPrehistoricFloraLandWadingBase)this).HURT_ANIMATION);
-                    }
-                    else if (this instanceof EntityPrehistoricFloraPanguraptor) {
-                        this.setAnimation(((EntityPrehistoricFloraPanguraptor)this).HURT_ANIMATION);
-                    }
-                    else if (this instanceof EntityPrehistoricFloraGuanlong) {
-                        this.setAnimation(((EntityPrehistoricFloraGuanlong)this).HURT_ANIMATION);
-                    }
-                    else if (this instanceof EntityPrehistoricFloraProceratosaurus) {
-                        this.setAnimation(((EntityPrehistoricFloraProceratosaurus)this).HURT_ANIMATION);
-                    }
-                    else {
-                        this.setAnimation(ROAR_ANIMATION);
-                    }
-                }
-            //}
-        }
-        if (this.isEntityInvulnerable(ds))
-        {
+        // Both sides check for suffocation. Only the server can accept a hit.
+        if (world.isRemote || isEntityInvulnerable(ds) || !super.attackEntityFrom(ds, i)) {
             return false;
         }
-        else
-        {
-            this.inPFLove = 0;
-            Entity e = ds.getTrueSource();
-            if (e instanceof EntityLivingBase) {
-                List<EntityPrehistoricFloraAgeableBase> ageableBase = this.world.getEntitiesWithinAABB(this.getClass(), new AxisAlignedBB(this.getPosition().add(-this.getShoalDist(), -this.getShoalDist(), -this.getShoalDist()), this.getPosition().add(this.getShoalDist(), this.getShoalDist(), this.getShoalDist())));
-                for (EntityPrehistoricFloraAgeableBase currentageableBase : ageableBase) {
-                    currentageableBase.setShoalLeader(null);
-                    currentageableBase.alarmCooldown = rand.nextInt(20) + 20;
-                }
+
+        onAcceptedDamage();
+        if (i >= 1 && getAnimation() == NO_ANIMATION && getHurtSound(DamageSource.GENERIC) != null) {
+            if (this instanceof EntityPrehistoricFloraLandCarnivoreBase) {
+                setAnimation(((EntityPrehistoricFloraLandCarnivoreBase) this).HURT_ANIMATION);
+            } else if (this instanceof EntityPrehistoricFloraLandWadingBase) {
+                setAnimation(((EntityPrehistoricFloraLandWadingBase) this).HURT_ANIMATION);
+            } else if (this instanceof EntityPrehistoricFloraPanguraptor) {
+                setAnimation(((EntityPrehistoricFloraPanguraptor) this).HURT_ANIMATION);
+            } else if (this instanceof EntityPrehistoricFloraGuanlong) {
+                setAnimation(((EntityPrehistoricFloraGuanlong) this).HURT_ANIMATION);
+            } else if (this instanceof EntityPrehistoricFloraProceratosaurus) {
+                setAnimation(((EntityPrehistoricFloraProceratosaurus) this).HURT_ANIMATION);
+            } else {
+                setAnimation(ROAR_ANIMATION);
             }
-            return super.attackEntityFrom(ds, i);
         }
+
+        this.inPFLove = 0;
+        Entity e = ds.getTrueSource();
+        if (e instanceof EntityLivingBase) {
+            List<EntityPrehistoricFloraAgeableBase> ageableBase = this.world.getEntitiesWithinAABB(this.getClass(), new AxisAlignedBB(this.getPosition().add(-this.getShoalDist(), -this.getShoalDist(), -this.getShoalDist()), this.getPosition().add(this.getShoalDist(), this.getShoalDist(), this.getShoalDist())));
+            for (EntityPrehistoricFloraAgeableBase currentageableBase : ageableBase) {
+                currentageableBase.setShoalLeader(null);
+                currentageableBase.alarmCooldown = rand.nextInt(20) + 20;
+            }
+        }
+        return true;
+    }
+
+    protected void onAcceptedDamage() {
+        // Subclasses can interrupt their current activity before the hurt pose starts.
     }
 
     @Nullable
@@ -1900,6 +1920,19 @@ public abstract class EntityPrehistoricFloraAgeableBase extends EntityPrehistori
 
                 //this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
                 if (this.testLay(world, this.getPosition())) {
+                    // Nest-dependent live births use the same contact and timing checks as eggs.
+                    EntityPrehistoricFloraAgeableBase child = this.createPFChild(this);
+                    if (child != null) {
+                        child.setAgeTicks(0);
+                        child.setLocationAndAngles(this.posX, this.posY, this.posZ, 0.0F, 0.0F);
+                        this.playSound(SoundEvents.ENTITY_CHICKEN_EGG, 1.0F, (this.rand.nextFloat() - this.rand.nextFloat()) * 0.2F + 1.0F);
+                        if (world.spawnEntity(child)) {
+                            this.setLaying(false);
+                            this.setTicks(0);
+                        }
+                        return;
+                    }
+
                     BlockPos nestPos = this.getPosition();
                     String creature = getEntityId(this);
                     boolean placeNest = this.placesNest();

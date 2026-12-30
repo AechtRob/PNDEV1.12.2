@@ -25,6 +25,7 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
@@ -45,6 +46,103 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
     }
 
 
+    private static double burrowSpread(EntityPrehistoricFloraAgeableBase mob) {
+        // Leave a small margin at the wall even after growth.
+        return Math.max(0.05D, 0.49D - Math.max(mob.width, mob.getMaxWidth()) * 0.5D);
+    }
+
+    private static boolean fitsBurrowSpawn(World world, BlockPos pos, EntityPrehistoricFloraAgeableBase mob) {
+        double radius = Math.max(mob.width, mob.getMaxWidth()) * 0.5D + burrowSpread(mob);
+        double height = Math.max(mob.height, mob.getMaxHeight());
+        double x = pos.getX() + 0.5D;
+        double z = pos.getZ() + 0.5D;
+        AxisAlignedBB bounds = new AxisAlignedBB(x - radius, pos.getY(), z - radius,
+                x + radius, pos.getY() + height, z + radius);
+        return world.getCollisionBoxes(null, bounds).isEmpty() && !world.containsAnyLiquid(bounds);
+    }
+
+    // Nearest first, in quarter-block steps. Keep the group's individual jitter at every offset.
+    private static final List<BlockPos> SPAWN_OFFSETS = spawnOffsets();
+
+    private static List<BlockPos> spawnOffsets() {
+        List<BlockPos> offsets = new ArrayList<>();
+        for (int x = -8; x <= 8; x++) {
+            for (int z = -8; z <= 8; z++) {
+                if (x * x + z * z <= 64) offsets.add(new BlockPos(x, 0, z));
+            }
+        }
+        offsets.sort(Comparator.comparingInt(p -> p.getX() * p.getX() + p.getZ() * p.getZ()));
+        return offsets;
+    }
+
+    private static boolean nearWater(World world, BlockPos pos) {
+        for (BlockPos p : BlockPos.getAllInBoxMutable(pos.add(-3, -2, -3), pos.add(3, 0, 3))) {
+            if (world.isBlockLoaded(p) && world.getBlockState(p).getMaterial() == Material.WATER) return true;
+        }
+        return false;
+    }
+
+    private static boolean validColumn(World world, BlockPos origin, BlockPos pos, int habitat) {
+        if (origin.equals(pos)) return true; // Already checked by the habitat roll.
+        if (world.getBiome(pos) != world.getBiome(origin)) return false;
+        IBlockState state = world.getBlockState(pos);
+        if (habitat == 5) {
+            IBlockState below = world.getBlockState(pos.down());
+            if (!(below.getBlock() instanceof BlockLeaves) || !below.isFullCube()) return false;
+            for (int i = 0; i < 4; i++) {
+                BlockPos p = pos.up(i);
+                if (!world.isAirBlock(p) && world.getBlockState(p).getMaterial() != Material.PLANTS) return false;
+            }
+            return true;
+        }
+        if (habitat != 1 && habitat != 8) return state.getMaterial() == Material.WATER;
+        return world.getBlockState(pos.down()).isSideSolid(world, pos.down(), EnumFacing.UP)
+                && !state.causesSuffocation() && !state.getMaterial().isLiquid()
+                && !(state.getBlock() instanceof IFluidBlock)
+                && state.getMaterial() != MaterialResin.RESIN && state.getMaterial() != MaterialLatex.LATEX
+                && (habitat != 8 || nearWater(world, pos));
+    }
+
+    private static boolean placeSpawn(Entity mob, BlockPos origin, int habitat, double x, double y, double z) {
+        World world = mob.world;
+        mob.setPosition(x, y, z);
+        AxisAlignedBB box = mob.getEntityBoundingBox();
+        if (mob instanceof EntityPrehistoricFloraAgeableBase) {
+            // The first age update can enlarge the constructor's hitbox.
+            EntityPrehistoricFloraAgeableBase animal = (EntityPrehistoricFloraAgeableBase) mob;
+            float scale = animal.getAgeScale();
+            double radius = scale * animal.getMaxWidth() * 0.5D;
+            box = box.union(new AxisAlignedBB(x - radius, y, z - radius,
+                    x + radius, y + scale * animal.getMaxHeight(), z + radius));
+        }
+        List<AxisAlignedBB> obstacles = null;
+        candidates:
+        for (BlockPos step : SPAWN_OFFSETS) {
+            double dx = step.getX() * 0.25D;
+            double dz = step.getZ() * 0.25D;
+            AxisAlignedBB test = box.offset(dx, 0, dz);
+            BlockPos min = new BlockPos(test.minX, test.minY, test.minZ);
+            BlockPos max = new BlockPos(Math.nextDown(test.maxX), Math.nextDown(test.maxY), Math.nextDown(test.maxZ));
+            if (!world.isAreaLoaded(min, max)) continue;
+            if (step.equals(BlockPos.ORIGIN)) {
+                if (!world.getCollisionBoxes(null, test).isEmpty()) continue;
+            } else {
+                // Query block shapes once for the entire search, ignoring other members of the group.
+                if (obstacles == null) obstacles = world.getCollisionBoxes(null, box.grow(2, 0, 2));
+                for (AxisAlignedBB obstacle : obstacles) {
+                    if (test.intersects(obstacle)) continue candidates;
+                }
+            }
+            if (!validColumn(world, origin, new BlockPos(x + dx, origin.getY(), z + dz), habitat)) continue;
+            for (BlockPos p : BlockPos.getAllInBoxMutable(min, max)) {
+                if (world.getBlockState(p).causesSuffocation()) continue candidates;
+            }
+            mob.setLocationAndAngles(x + dx, y, z + dz, mob.rotationYaw, mob.rotationPitch);
+            return true;
+        }
+        return false;
+    }
+
     public static void executeProcedure(World world, BlockPos pos, Random rand, @Nullable String[] mobList, boolean worldGen) {
         executeProcedure(world, pos, rand, mobList, worldGen, false);
     }
@@ -64,7 +162,9 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
         int spawnerCycle = 0;
         int spawnCounter = 0;
         int throttle = 0; //Used as an absolute maximum and for dealing with invalid entries on the list etc.
+        int retriesLeft = 4;
         while (throttle <= 100 && spawnerCycle < (int)Math.ceil((5.0D * spawnDensity))) {
+            boolean retryPlacement = false;
             BlockPos spawnPos = pos.add(16, 0, 16); //move to the centre of the 2x2 of chunks we are populating
             spawnPos = spawnPos.add(rand.nextInt(16) - 8, 0, rand.nextInt(16) - 8); //Pick a random coordinate around
             if (genLakes) {
@@ -392,32 +492,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                     }
                                                                 }
                                                                 else if (locationID == 8) {
-                                                                    //Check for water:
-                                                                    boolean waterCriteria = false;
-                                                                    int i = pos1.getX();
-                                                                    int j = pos1.getY();
-                                                                    int k = pos1.getZ();
-                                                                    //Is there water nearby?
-                                                                    int xct = -3;
-                                                                    int yct;
-                                                                    int zct;
-                                                                    while ((xct < 4) && (!waterCriteria)) {
-                                                                        yct = -2;
-                                                                        while ((yct <= 0) && (!waterCriteria)) {
-                                                                            zct = -3;
-                                                                            while ((zct < 4) && (!waterCriteria)) {
-                                                                                if (world.isBlockLoaded(new BlockPos(i + xct, j + yct, k + zct))) {
-                                                                                    if ((world.getBlockState(new BlockPos(i + xct, j + yct, k + zct))).getMaterial() == Material.WATER) {
-                                                                                        waterCriteria = true;
-                                                                                    }
-                                                                                }
-                                                                                zct = zct + 1;
-                                                                            }
-                                                                            yct = yct + 1;
-                                                                        }
-                                                                        xct = xct + 1;
-                                                                    }
-                                                                    if (waterCriteria) {
+                                                                    if (nearWater(world, pos1)) {
                                                                         posCheck = true;
                                                                         //System.err.println("Spawnable " + checkEntity);
                                                                         spawnPos = pos1;
@@ -1225,6 +1300,8 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                 }
                                                             }
                                                             //System.err.println("spawnQty: " + spawnQty);
+                                                            BlockPos burrowNest = null;
+                                                            boolean preferNest = false;
                                                             //Check if an associated block or structure is required:
                                                             //EntityEntry ee = ForgeRegistries.ENTITIES.getValue(new ResourceLocation(mobToSpawn));
                                                             //EntityLiving entity = (EntityLiving) ee.newInstance(world);
@@ -1251,9 +1328,8 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                         //Spawn a nest and burrow for it:
                                                                         //Buildburrow:
                                                                         BlockPos pos1 = EntityPrehistoricFloraDiictodon.buildBurrow(world, spawnPos, ((EntityPrehistoricFloraDiictodon) entity).hasLargeBurrow());
-                                                                        if (rand.nextInt(3) == 0) {
-                                                                            spawnPos = pos1; //Spawn sometimes at the nest burrow and sometime inside
-                                                                        }
+                                                                        burrowNest = pos1;
+                                                                        preferNest = rand.nextInt(3) == 0;
                                                                         offsetter = 0;
                                                                         Functions.setBlockStateAndCheckForDoublePlant(world, pos1, BlockNest.block.getDefaultState(), 16);
                                                                         //world.setBlockState(pos1, BlockNest.block.getDefaultState(), 16);
@@ -1316,9 +1392,8 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                         //Spawn a nest and burrow for it:
                                                                         //Buildburrow:
                                                                         BlockPos pos1 = EntityPrehistoricFloraHaldanodon.buildBurrow(world, spawnPos, ((EntityPrehistoricFloraHaldanodon) entity).hasLargeBurrow());
-                                                                        if (rand.nextInt(3) == 0) {
-                                                                            spawnPos = pos1; //Spawn sometimes at the nest burrow and sometime inside
-                                                                        }
+                                                                        burrowNest = pos1;
+                                                                        preferNest = rand.nextInt(3) == 0;
                                                                         offsetter = 0;
                                                                         Functions.setBlockStateAndCheckForDoublePlant(world, pos1, BlockNest.block.getDefaultState(), 16);
                                                                         //world.setBlockState(pos1, BlockNest.block.getDefaultState(), 16);
@@ -1454,6 +1529,23 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                     }
                                                                 }
                                                             }
+                                                            double spread = 0.0D;
+                                                            double startAngle = 0.0D;
+                                                            if (burrowNest != null) {
+                                                                // Both burrow builders can change the surrounding terrain. Check the finished chamber.
+                                                                EntityPrehistoricFloraAgeableBase burrower = (EntityPrehistoricFloraAgeableBase) entity;
+                                                                spread = burrowSpread(burrower);
+                                                                startAngle = world.rand.nextDouble() * Math.PI * 2.0D;
+                                                                BlockPos preferred = preferNest ? burrowNest : spawnPos;
+                                                                BlockPos fallback = preferNest ? spawnPos : burrowNest;
+                                                                if (preferred.getY() >= yMin && preferred.getY() <= yMax && fitsBurrowSpawn(world, preferred, burrower)) {
+                                                                    spawnPos = preferred;
+                                                                } else if (fallback.getY() >= yMin && fallback.getY() <= yMax && fitsBurrowSpawn(world, fallback, burrower)) {
+                                                                    spawnPos = fallback;
+                                                                } else {
+                                                                    spawnQty = 0;
+                                                                }
+                                                            }
                                                             boolean doAgeVar = false;
                                                             if (nbtStr.equalsIgnoreCase("")) {
                                                                 doAgeVar = true;
@@ -1464,6 +1556,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                             }
 
                                                             if (!(TriassicCanyons && spawnPos.getY() > 70)) {
+                                                                int spawned = 0;
                                                                 for (int i = 0; i < spawnQty; ++i) {
 
                                                                     //Is the nbt string made of alternates?
@@ -1513,21 +1606,40 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                                                                         break;
                                                                     }
                                                                     if (!world.isRemote && world.getMinecraftServer() != null) {
-                                                                        if (mobToSpawn.equalsIgnoreCase("lepidodendron:prehistoric_flora_turboscinetes")
-                                                                                && world.rand.nextInt(16) == 0) {
-                                                                            EntityPrehistoricFloraAgeableBase.summon(world, "lepidodendron:prehistoric_flora_piranhamesodon", nbtStr, spawnPos.getX() + ((world.rand.nextFloat() - 0.5F) / 10F), (spawnPos.getY() + offsetter), spawnPos.getZ() + ((world.rand.nextFloat() - 0.5F) / 10F));
+                                                                        if (burrowNest != null) {
+                                                                            // Spread the group around a randomly rotated circle so even pairs start apart.
+                                                                            double angle = startAngle + 2.0D * Math.PI * i / spawnQty;
+                                                                            EntityPrehistoricFloraAgeableBase.summon(world, mobToSpawn, nbtStr,
+                                                                                    spawnPos.getX() + 0.5D + spread * Math.cos(angle), spawnPos.getY(),
+                                                                                    spawnPos.getZ() + 0.5D + spread * Math.sin(angle));
+                                                                            spawned++;
+                                                                        } else {
+                                                                            String id = mobToSpawn.equalsIgnoreCase("lepidodendron:prehistoric_flora_turboscinetes")
+                                                                                    && world.rand.nextInt(16) == 0 ? "lepidodendron:prehistoric_flora_piranhamesodon" : mobToSpawn;
+                                                                            double x = spawnPos.getX() + (worldGen ? 0.5D : 0) + (world.rand.nextFloat() - 0.5F) / 10F;
+                                                                            double y = spawnPos.getY() + offsetter;
+                                                                            double z = spawnPos.getZ() + (worldGen ? 0.5D : 0) + (world.rand.nextFloat() - 0.5F) / 10F;
+                                                                            if (!worldGen) {
+                                                                                EntityPrehistoricFloraAgeableBase.summon(world, id, nbtStr, x, y, z);
+                                                                                spawned++;
+                                                                            } else {
+                                                                                BlockPos origin = spawnPos;
+                                                                                int habitat = locationID;
+                                                                                if (EntityPrehistoricFloraAgeableBase.summon(world, id, nbtStr, x, y, z, false,
+                                                                                        mob -> placeSpawn(mob, origin, habitat, x, y, z))) spawned++;
+                                                                            }
                                                                         }
-                                                                        else {
-                                                                            EntityPrehistoricFloraAgeableBase.summon(world, mobToSpawn, nbtStr, spawnPos.getX() + ((world.rand.nextFloat() - 0.5F) / 10F), (spawnPos.getY() + offsetter), spawnPos.getZ() + ((world.rand.nextFloat() - 0.5F) / 10F));
-                                                                        }
-                                                                     }
+                                                                    }
 
                                                                     //System.err.println("Spawned in " + world.getBiome(spawnPos).getBiomeName() + " at locID " + locationID + " " + mobToSpawn + " at " + spawnPos.getX() + " " + (spawnPos.getY() + 1) + " " + spawnPos.getZ());
                                                                 }
-                                                                if (spawnQty > 2 && rand.nextInt(spawnQty) > 1) {
-                                                                    spawnCounter = spawnCounter + spawnQty - 1;
+                                                                if (spawned > 0) {
+                                                                    spawnCounter += spawned > 2 && rand.nextInt(spawned) > 1 ? spawned : 1;
+                                                                } else if (worldGen && (spawnQty > 0 || burrowNest != null) && retriesLeft > 0) {
+                                                                    // Retry the whole roll without charging the density budget. The outer throttle still advances.
+                                                                    retriesLeft--;
+                                                                    retryPlacement = true;
                                                                 }
-                                                                spawnCounter ++;
                                                             }
                                                             if (spawnCounter > (int)Math.ceil((2D * spawnDensity))) {
                                                                 //System.err.println("spawnCounter " + spawnCounter);
@@ -1553,7 +1665,7 @@ public class ChunkGenSpawner extends ElementsLepidodendronMod.ModElement {
                     System.err.println("Syntax error in mob spawn config: '" + checkEntity + "'!");
                 }
             }
-            if (!errFound) {
+            if (!errFound && !retryPlacement) {
                 spawnerCycle += 1;
             }
             throttle ++;

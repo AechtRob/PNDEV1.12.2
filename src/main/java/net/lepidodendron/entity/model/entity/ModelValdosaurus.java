@@ -622,7 +622,7 @@ public class ModelValdosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1F, Neck1, Neck2, Neck3, Neck4, Head);
+        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, Neck4, Head);
         this.Root.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -697,7 +697,7 @@ public class ModelValdosaurus extends ModelBasePalaeopedia {
         } else {
             if (!entityValdosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !entityValdosaurus.getIsMoving()) {
+                if (!entityValdosaurus.getIsMoving()) {
                     if (entityValdosaurus.getAnimation() != entityValdosaurus.EAT_ANIMATION
                             && entityValdosaurus.getAnimation() != entityValdosaurus.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

@@ -384,7 +384,7 @@ public class ModelAlbalophosaurus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 1.25F, neck, head);
+        if (lead != 0F) applyHeadLead(lead, false, neck, head);
         this.body.render(f5);
     }
 
@@ -470,7 +470,7 @@ public class ModelAlbalophosaurus extends ModelBasePalaeopedia {
         else {
             if (!EntityAlbalophosaurus.isReallyInWater()) {
 
-                if (f3 == 0.0F || !EntityAlbalophosaurus.getIsMoving()) {
+                if (!EntityAlbalophosaurus.getIsMoving()) {
                     if (EntityAlbalophosaurus.getAnimation() != EntityAlbalophosaurus.EAT_ANIMATION
                         && EntityAlbalophosaurus.getAnimation() != EntityAlbalophosaurus.DRINK_ANIMATION) {
                         this.chainSwing(Neck, 0.05F, 0.10F, 0.5, f2, 0.8F);

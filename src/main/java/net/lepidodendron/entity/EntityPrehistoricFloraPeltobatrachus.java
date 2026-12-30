@@ -268,7 +268,7 @@ public class EntityPrehistoricFloraPeltobatrachus extends EntityPrehistoricFlora
 	//Rendering taxidermy:
 	//--------------------
 	public static double offsetWall(@Nullable String variant) {
-		return 0;
+		return -0.01;
 	}
 	public static double upperfrontverticallinedepth(@Nullable String variant) {
 		return 0;

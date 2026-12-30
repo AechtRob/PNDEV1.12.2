@@ -10,12 +10,15 @@ import net.lepidodendron.entity.render.tile.RenderDisplays;
 import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
+import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.EnumCreatureAttribute;
 import net.minecraft.entity.SharedMonsterAttributes;
 import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.init.Blocks;
+import net.minecraft.item.ItemStack;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
@@ -27,6 +30,7 @@ import net.minecraft.world.World;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
+import net.minecraftforge.oredict.OreDictionary;
 import org.apache.commons.lang3.ArrayUtils;
 
 import javax.annotation.Nullable;
@@ -87,6 +91,53 @@ public class EntityPrehistoricFloraEunotosaurus extends EntityPrehistoricFloraDi
 	}
 
 	@Override
+	public boolean hasNest() {
+		return false;
+	}
+
+	@Override
+	public boolean homesToNest() {
+		return false;
+	}
+
+	@Override
+	public boolean placesNest() {
+		return true;
+	}
+
+	@Override
+	public boolean isNestMound() {
+		return true;
+	}
+
+	@Override
+	public boolean nestBlockMatch(World world, BlockPos pos) {
+		if (!world.isBlockLoaded(pos) || !world.isAirBlock(pos)) {
+			return false;
+		}
+		IBlockState ground = world.getBlockState(pos.down());
+		if (ground.getBlock() == Blocks.SAND || ground.getBlock() == Blocks.DIRT) {
+			return true;
+		}
+		ItemStack stack = new ItemStack(ground.getBlock(), 1, ground.getBlock().getMetaFromState(ground));
+		if (stack.isEmpty()) {
+			return false;
+		}
+		for (int id : OreDictionary.getOreIDs(stack)) {
+			String name = OreDictionary.getOreName(id);
+			if ("sand".equals(name) || "dirt".equals(name)) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	@Override
+	public boolean testLay(World world, BlockPos pos) {
+		return nestBlockMatch(world, pos);
+	}
+
+	@Override
 	public boolean dropsEggs() {
 		return false;
 	}
@@ -131,7 +182,6 @@ public class EntityPrehistoricFloraEunotosaurus extends EntityPrehistoricFloraDi
 		tasks.addTask(0, new EntityMateAIAgeableBase(this, 1.0D));
 		tasks.addTask(1, new EntityTemptAI(this, 1, false, true, 0));
 		tasks.addTask(2, new LandEntitySwimmingAI(this, 0.75, false));
-		tasks.addTask(3, new NightFindNestAI(this));
 		tasks.addTask(4, new AttackAI(this, 1.0D, false, this.getAttackLength()));
 		tasks.addTask(5, new PanicAI(this, 1.0));
         tasks.addTask(6, new AvoidEntityPN<>(this, EntityLivingBase.class, 6.0F, true));
@@ -234,6 +284,9 @@ public class EntityPrehistoricFloraEunotosaurus extends EntityPrehistoricFloraDi
 
 	//Rendering taxidermy:
 	//--------------------
+	public static double offsetFloor(@Nullable String variant) {
+		return -0.00336;
+	}
 	public static double offsetWall(@Nullable String variant) {
 		return -0.0;
 	}

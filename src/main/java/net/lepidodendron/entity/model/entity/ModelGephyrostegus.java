@@ -301,7 +301,7 @@ public class ModelGephyrostegus extends ModelBasePalaeopedia {
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
         float lead = headLead(entity);
-        if (lead != 0F) faceTarget(lead, 0F, 2F, head);
+        if (lead != 0F) applyHeadLead(lead, false, head);
         this.gephyrostegus.render(f5);
     }
     public void renderStaticWall(float f) {
@@ -410,7 +410,7 @@ public class ModelGephyrostegus extends ModelBasePalaeopedia {
         float speed = 0.85F;
 
         //EntityPrehistoricFloraentityCasineria entityCasineria = (EntityPrehistoricFloraentityCasineria) e;
-        if (f3 == 0.0F || !entityCasineria.getIsMoving()) { //Not moving
+        if (!entityCasineria.getIsMoving()) { //Not moving
             this.chainWave(Tail, speed * 0.33F, 0.025F, -1.5, f2, 1);
             this.chainSwing(Tail, speed * 0.2F, 0.08F, -1.8, f2, 0.8F);
             return;
