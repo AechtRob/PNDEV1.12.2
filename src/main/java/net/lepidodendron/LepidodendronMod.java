@@ -3762,7 +3762,7 @@ public class LepidodendronMod {
 	static final int ENTITY_CAERULEUM = 1548;
     public static final ResourceLocation CAERULEUM_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/caeruleum"));
 	static final int ENTITY_HANDUICHTHYS = 1549;
-    public static final ResourceLocation HANDUICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/hundichthys"));
+    public static final ResourceLocation HANDUICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/handuichthys"));
 	static final int ENTITY_SHULEICHTHYS = 1550;
     public static final ResourceLocation SHULEICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/shuleichthys"));
 	static final int ENTITY_STEMMATODUS = 1551;
@@ -3861,7 +3861,7 @@ public class LepidodendronMod {
     public static final ResourceLocation DEMANDASAURUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/demandasaurus"));
     public static final ResourceLocation DEMANDASAURUS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/demandasaurus_young"));
 	static final int ENTITY_PHUWIANGOSAURUS = 1590;
-    public static final ResourceLocation PHUWIANGOSAURUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/phuwiangosauruss"));
+    public static final ResourceLocation PHUWIANGOSAURUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/phuwiangosaurus"));
     public static final ResourceLocation PHUWIANGOSAURUS_LOOT_YOUNG = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/phuwiangosaurus_young"));
 	static final int ENTITY_SAUROPELTA = 1591;
 	public static final ResourceLocation SAUROPELTA_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/sauropelta"));
@@ -3947,7 +3947,7 @@ public class LepidodendronMod {
     static final int ENTITY_RETODUS = 1627;
     public static final ResourceLocation RETODUS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/retodus"));
     static final int ENTITY_ELLIMMICHTHYS = 1628;
-    public static final ResourceLocation ELLIMMICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/ellimichthys"));
+    public static final ResourceLocation ELLIMMICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/ellimmichthys"));
     static final int ENTITY_SIYUICHTHYS = 1629;
     public static final ResourceLocation SIYUICHTHYS_LOOT = LootTableList.register(new ResourceLocation(LepidodendronMod.MODID, "entity/siyuichthys"));
     static final int ENTITY_BARBALEPIS = 1630;

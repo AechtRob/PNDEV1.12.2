@@ -115,13 +115,4 @@ public class ModelLandSnail extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.Snail.offsetX = -0.0093209F;
-        this.Snail.offsetY = -0.0733333F;
-        this.Snail.offsetZ = -0.0142621F;
-        this.Snail.render(0.01F);
-        this.Snail.offsetX = this.Snail.offsetY = this.Snail.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

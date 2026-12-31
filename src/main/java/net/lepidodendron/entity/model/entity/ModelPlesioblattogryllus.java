@@ -389,13 +389,7 @@ public class ModelPlesioblattogryllus extends ModelBasePalaeopedia {
                     || ee.getClimbFacing() == EnumFacing.SOUTH
                     || ee.getClimbFacing() == EnumFacing.WEST
                     || ee.getIsClimbing()) {
-                if (!ee.getHeadCollided()) {
-                    animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, true);
-                }
-                else {
-                    //Just pose with no animation running:
-                    animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);
-                }
+                animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getHeadCollided());
             }
             else if (ee.getIsMoving()) {
                 if (!ee.getIsFlying()) {

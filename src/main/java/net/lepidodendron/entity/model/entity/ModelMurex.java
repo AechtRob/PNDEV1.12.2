@@ -275,13 +275,4 @@ public class ModelMurex extends ModelBasePalaeopedia {
         this.foot.scaleChildren = false;
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.snail.offsetX = 0.0097137F;
-        this.snail.offsetY = 0.0245503F;
-        this.snail.offsetZ = 0.035F;
-        this.snail.render(0.01F);
-        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

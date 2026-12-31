@@ -117,13 +117,4 @@ public class ModelMarmolatella extends ModelBasePalaeopedia {
         this.righteyestalk.rotateAngleX += f3 / (180F / (float) Math.PI) * 0.5;
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.snail.offsetX = -0.0F;
-        this.snail.offsetY = 0.061243F;
-        this.snail.offsetZ = 0.015F;
-        this.snail.render(0.01F);
-        this.snail.offsetX = this.snail.offsetY = this.snail.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

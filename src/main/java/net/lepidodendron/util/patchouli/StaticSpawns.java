@@ -3,18 +3,8 @@ package net.lepidodendron.util.patchouli;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.util.AcidBathOutputStatics;
-import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.util.text.translation.I18n;
-import vazkii.patchouli.api.IComponentProcessor;
-import vazkii.patchouli.client.book.BookEntry;
-import vazkii.patchouli.client.book.BookPage;
-import vazkii.patchouli.client.book.gui.GuiBookEntry;
-import vazkii.patchouli.client.book.template.BookTemplate;
-import vazkii.patchouli.client.book.template.TemplateComponent;
-import vazkii.patchouli.client.book.template.component.ComponentImage;
 
-import javax.annotation.Nullable;
-import java.lang.reflect.Field;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
@@ -25,28 +15,11 @@ public class StaticSpawns {
     public static double totalLife = 0;
     public static double foundLife = 0;
 
-    @Nullable
-    public static String getSpawnList(String imageid, int index) {
-        return getSpawnList(imageid, index, index, 2);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to) {
-        return getSpawnList(dimid, from, to, 1);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to, int type) {
-        //type 1: Names/hyperlink texts
-        //type 2: One single icon for this reference, but this is also drawn from the spawn list ordering
-        //type 3: One single advancement reference, but this is also drawn from the spawn list ordering
-        //type 4: A count of the number of statics
-
-        String staticListFinal = "$(br)";
+    static List<PPEntry> entries(String dimid) {
         String[] staticsList = null;
         switch (Integer.parseInt(dimid)) {
             default:
-                return staticsEmpty;
+                return Collections.emptyList();
 
             case 0:
                 staticsList = AcidBathOutputStatics.getPrecambrianCleanedFossilsStatics();
@@ -128,40 +101,11 @@ public class StaticSpawns {
                     return s1.getSortKey().compareToIgnoreCase(s2.getSortKey());
                 }
             });
-
-            if (type == 2) {
-                //icons:
-                if (from < staticListInterim.size()) {
-                    return staticListInterim.get(from).getIconPath();
-                }
-                else {
-                    return "";
-                }
-            }
-
-            if (to + 1 > staticListInterim.size()) {
-                to = staticListInterim.size() - 1;
-            }
-            if (from + 1 <= staticListInterim.size()) {
-                for (int i = from; i <= to; i++) {
-                    staticListFinal = staticListFinal + BiomeLifePage.fitLifeLink(staticListInterim.get(i).getEntry()) + "$(br)";
-                }
-            }
-            if (staticListFinal.length() >= 1) {
-                return staticListFinal;
-            }
-            if (from == 0) {
-                return staticsEmpty;
-            }
         }
-
-        if (from == 0) {
-            return staticsEmpty;
-        }
-        return "";
+        return staticListInterim;
     }
 
-    public static class PPEntry {
+    public static class PPEntry implements DimensionLife.Row {
         private String sortkey;
         private String entry;
         private String iconpath;
@@ -370,41 +314,6 @@ public class StaticSpawns {
             return "fenestella";
         }
         return staticStr;
-    }
-
-    public static void refreshForRender(int pageNumber, IComponentProcessor processor, GuiScreen parent) {
-
-        try { //Reflection :/
-            Field field = BookEntry.class.getDeclaredField("realPages");
-            field.setAccessible(true);
-            List<BookPage> pagesAll = (List<BookPage>)field.get(((GuiBookEntry) parent).getEntry());
-
-            BookPage page = pagesAll.get(pageNumber);
-            field = page.getClass().getDeclaredField("template");
-            field.setAccessible(true);
-            BookTemplate booktemplate = (BookTemplate) field.get(page);
-
-            field = booktemplate.getClass().getDeclaredField("components");
-            field.setAccessible(true);
-            List<TemplateComponent> bookcomponents = (List<TemplateComponent>) field.get(booktemplate);
-
-            field = TemplateComponent.class.getDeclaredField("negateAdvancement");
-            field.setAccessible(true);
-
-            for (int i = 1; i <= 15; i++) {
-                String advStr = ((ComponentImage) bookcomponents.get(i)).image;
-                advStr = advStr.replace("paleopedia:textures/items/", "");
-                advStr = advStr.replace("_icon.png", "");
-                advStr = "lepidodendron:pf_adv_book_" + getAmendedAdv(advStr);
-                bookcomponents.get(i + 15).advancement = advStr;
-                bookcomponents.get(i + 30).advancement = advStr;
-                field.setBoolean(bookcomponents.get(i + 30), true);
-            }
-
-        }
-        catch(Exception e){
-            //Do nothing
-        }
     }
 
     public static String getAmendedAdv(String string) {

@@ -388,7 +388,7 @@ public class EntityPrehistoricFloraSusisuchus extends EntityPrehistoricFloraSwim
 	}
 	@Nullable
 	protected ResourceLocation getLootTable() {
-		return LepidodendronMod.PIETRAROIASUCHUS_LOOT;
+		return LepidodendronMod.SUSISUCHUS_LOOT;
 	}
 	//Rendering taxidermy:
 	//--------------------

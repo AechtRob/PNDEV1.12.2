@@ -474,10 +474,10 @@ public class EntityPrehistoricFloraEoconfuciusornis extends EntityPrehistoricFlo
 		switch (this.getPNType()) {
 			case MALE:
 			default:
-				return LepidodendronMod.CONFUCIUSORNIS_LOOT;
+				return LepidodendronMod.EOCONFUCIUSORNIS_LOOT;
 
 			case FEMALE:
-				return LepidodendronMod.CONFUCIUSORNIS_LOOT_F;
+				return LepidodendronMod.EOCONFUCIUSORNIS_LOOT_F;
 		}
 	}
 	//Rendering taxidermy:

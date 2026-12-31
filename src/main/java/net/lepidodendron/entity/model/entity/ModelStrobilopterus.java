@@ -384,8 +384,9 @@ public class ModelStrobilopterus extends ModelBasePalaeopedia {
         EntityPrehistoricFloraStrobilopterus entity = (EntityPrehistoricFloraStrobilopterus) entitylivingbaseIn;
         int animCycle = 20;
         double tickAnim = 0;
-
-        tickAnim = (entity.ticksExisted + entity.getTickOffset()) - (int) (Math.floor((double) (entity.ticksExisted + entity.getTickOffset()) / (double) animCycle) * (double) animCycle) + partialTickTime;
+        if (!isStatic) {
+            tickAnim = (entity.ticksExisted + entity.getTickOffset()) - (int) (Math.floor((double) (entity.ticksExisted + entity.getTickOffset()) / (double) animCycle) * (double) animCycle) + partialTickTime;
+        }
 
         double xx = 0;
         double yy = 0;

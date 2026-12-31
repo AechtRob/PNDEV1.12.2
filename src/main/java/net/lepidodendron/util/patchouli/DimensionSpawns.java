@@ -4,7 +4,6 @@ import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.entity.base.*;
 import net.lepidodendron.world.biome.EntityLists;
-import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.nbt.JsonToNBT;
 import net.minecraft.nbt.NBTException;
@@ -12,40 +11,15 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.common.registry.EntityEntry;
 import net.minecraftforge.fml.common.registry.ForgeRegistries;
-import vazkii.patchouli.api.IComponentProcessor;
-import vazkii.patchouli.client.book.BookEntry;
-import vazkii.patchouli.client.book.BookPage;
-import vazkii.patchouli.client.book.gui.GuiBookEntry;
-import vazkii.patchouli.client.book.template.BookTemplate;
-import vazkii.patchouli.client.book.template.TemplateComponent;
-import vazkii.patchouli.client.book.template.component.ComponentImage;
 
 import javax.annotation.Nullable;
-import java.lang.reflect.Field;
 import java.util.*;
 
 public class DimensionSpawns {
 
     public static final String spawnsEmpty = "$(br)No mobs spawn here";
 
-    @Nullable
-    public static String getSpawnList(String imageid, int index) {
-        return getSpawnList(imageid, index, index, 2);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to) {
-        return getSpawnList(dimid, from, to, 1);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to, int type) {
-        //type 1: Names/hyperlink texts
-        //type 2: One single icon for this reference, but this is also drawn from the spawn list ordering
-        //type 3: One single advancement reference, but this is also drawn from the spawn list ordering
-
-
-        String spawnListFinal = "$(br)";
+    static List<PPEntry> entries(String dimid) {
         String[] mobList = EntityLists.mobStringInDimension(Integer.parseInt(dimid));
 
         //Websteroprioin spawns as a block, so this needs an overrride here:
@@ -110,40 +84,11 @@ public class DimensionSpawns {
                     return s1.getSortKey().compareToIgnoreCase(s2.getSortKey());
                 }
             });
-
-            if (type == 2) {
-                //icons:
-                if (from < spawnListInterim.size()) {
-                    return spawnListInterim.get(from).getIconPath();
-                }
-                else {
-                    return "";
-                }
-            }
-
-            if (to + 1 > spawnListInterim.size()) {
-                to = spawnListInterim.size() - 1;
-            }
-            if (from + 1 <= spawnListInterim.size()) {
-                for (int i = from; i <= to; i++) {
-                    spawnListFinal = spawnListFinal + spawnListInterim.get(i).getEntry() + "$(br)";
-                }
-            }
-            if (spawnListFinal.length() >= 1) {
-                return spawnListFinal;
-            }
-            if (from == 0) {
-                return spawnsEmpty;
-            }
         }
-
-        if (from == 0) {
-            return spawnsEmpty;
-        }
-        return "";
+        return spawnListInterim;
     }
 
-    public static class PPEntry {
+    public static class PPEntry implements DimensionLife.Row {
         private String sortkey;
         private String entry;
         private String iconpath;
@@ -338,41 +283,6 @@ public class DimensionSpawns {
             mobStr = "epoidesuchus";
         }
         return "paleopedia:textures/items/" + mobStr + "_icon.png";
-    }
-
-    public static void refreshForRender(int pageNumber, IComponentProcessor processor, GuiScreen parent) {
-
-        try { //Reflection :/
-            Field field = BookEntry.class.getDeclaredField("realPages");
-            field.setAccessible(true);
-            List<BookPage> pagesAll = (List<BookPage>)field.get(((GuiBookEntry) parent).getEntry());
-
-            BookPage page = pagesAll.get(pageNumber);
-            field = page.getClass().getDeclaredField("template");
-            field.setAccessible(true);
-            BookTemplate booktemplate = (BookTemplate) field.get(page);
-
-            field = booktemplate.getClass().getDeclaredField("components");
-            field.setAccessible(true);
-            List<TemplateComponent> bookcomponents = (List<TemplateComponent>) field.get(booktemplate);
-
-            field = TemplateComponent.class.getDeclaredField("negateAdvancement");
-            field.setAccessible(true);
-
-            for (int i = 1; i <= 15; i++) {
-                String advStr = ((ComponentImage) bookcomponents.get(i)).image;
-                advStr = advStr.replace("paleopedia:textures/items/", "");
-                advStr = advStr.replace("_icon.png", "");
-                advStr = "lepidodendron:pf_adv_book_" + getAmendedAdv(advStr);
-                bookcomponents.get(i + 15).advancement = advStr;
-                bookcomponents.get(i + 30).advancement = advStr;
-                field.setBoolean(bookcomponents.get(i + 30), true);
-            }
-
-        }
-        catch(Exception e){
-            //Do nothing
-        }
     }
 
     public static String getAmendedAdv(String string) {

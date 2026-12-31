@@ -18,6 +18,7 @@ import java.util.*;
 
 /** Final page declaration in an entry. Expand it while Patchouli builds the book. */
 public class LocationPages extends BookPage {
+    private String dimensionLife, dimid;
     private String mob, subject, biome, registry, heading, lifeGroup, minecraftSection;
     private boolean chinese;
 
@@ -57,6 +58,10 @@ public class LocationPages extends BookPage {
         }
         if (pages.get(pages.size() - 1) != this) throw new IllegalStateException("Unexpected Patchouli page order");
         pages.remove(pages.size() - 1);
+        if (dimensionLife != null) {
+            DimensionLife.paginate(dimensionLife, dimid, data -> append(pages, data));
+            return;
+        }
         if ("plants".equals(minecraftSection)) {
             appendRows(pages, heading, PlantBiomeLists.vanillaEntries(), BIOME_UNKNOWN);
             return;

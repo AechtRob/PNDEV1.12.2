@@ -360,6 +360,89 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
     private BlockPos waterTarget;
     private int lastWaterAim;
 
+    // A normal path ends near the block centre. Short mouths may need one
+    // final walk within that same block, with the centre still over solid ground.
+    private static final class BankWalk {
+        final BlockPos bank;
+        final BlockPos water;
+        final int deadline;
+        double stepX, stepZ;
+        double coastX, coastZ;
+
+        BankWalk(BlockPos bank, BlockPos water, int deadline) {
+            this.bank = bank;
+            this.water = water;
+            this.deadline = deadline;
+        }
+    }
+
+    private BankWalk bankWalk;
+
+    private boolean needsBankWalk() {
+        // From the centre to a corner of a block is just over 0.7 blocks.
+        return !wadingDrink() && adultDrinkReach() < 0.7F;
+    }
+
+    private boolean safeBank(BlockPos bank) {
+        BlockPos floor = bank.down();
+        return onGround && !isRiding() && !getLeashed() && !isOnLadder() && !isReallyInWater()
+                && bank.equals(new BlockPos(this)) && Math.abs(posY - bank.getY()) < 0.001
+                && world.getBlockState(floor).isSideSolid(world, floor, EnumFacing.UP);
+    }
+
+    private BankWalk findBankWalk() {
+        BlockPos bank = new BlockPos(this);
+        if (!safeBank(bank)) return null;
+        BankWalk best = null;
+        double nearest = Double.MAX_VALUE;
+        for (EnumFacing side : EnumFacing.Plane.HORIZONTAL) {
+            BlockPos water = bank.offset(side);
+            double distance = Math.hypot(water.getX() + 0.5 - posX, water.getZ() + 0.5 - posZ);
+            // Test visibility to the water centre only for planning. The actual
+            // animation still requires the normal age-scaled mouth projection.
+            if (distance < nearest && clearDrinkPath(water, distance)) {
+                best = new BankWalk(bank, water, ticksExisted + 60);
+                nearest = distance;
+            }
+        }
+        return best;
+    }
+
+    private boolean approachBank(double reach) {
+        BankWalk walk = bankWalk;
+        double dx = walk.water.getX() + 0.5 - posX;
+        double dz = walk.water.getZ() + 0.5 - posZ;
+        double distance = Math.hypot(dx, dz);
+        if (ticksExisted >= walk.deadline || !safeBank(walk.bank) || hurtTime > 0
+                || !clearDrinkPath(walk.water, distance)) {
+            bankWalk = null;
+            return false;
+        }
+
+        // Distance along the facing ray to the shared edge. Leave a quarter
+        // of the mouth reach over water, even on a diagonal approach.
+        double normal = Math.max(Math.abs(dx), Math.abs(dz));
+        double remaining = distance * (1 - 0.5 / normal) - 0.75 * reach;
+        double fraction = Math.max(0, remaining) / distance;
+        AxisAlignedBB path = getEntityBoundingBox().expand(dx * fraction, 0, dz * fraction);
+        if (!world.getCollisionBoxes(this, path).isEmpty() || !world.checkNoEntityCollision(path, this)
+                || world.isFlammableWithin(path)) {
+            bankWalk = null;
+            return false;
+        }
+        if (!faceForAnimation(drinkYaw(walk.water)) || motionX != 0 || motionZ != 0 || motionY > 0) return false;
+        if (remaining > 0.001) {
+            double step = Math.min(0.05, remaining) / distance;
+            walk.stepX = dx * step;
+            walk.stepZ = dz * step;
+            return false;
+        }
+        if (!clearDrinkPath(walk.water, reach)) return false;
+        waterTarget = walk.water;
+        setDrinkingFrom(waterTarget);
+        return true;
+    }
+
     private float drinkYaw(BlockPos target) {
         return (float) Math.toDegrees(Math.atan2(target.getZ() + 0.5 - posZ, target.getX() + 0.5 - posX)) - 90F;
     }
@@ -404,6 +487,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         lastWaterAim = ticksExisted;
         double reach = drinkReach();
         if (reach <= 0) return false;
+        if (bankWalk != null) return approachBank(reach);
         int targetY = MathHelper.floor(posY) + (wadingDrink() ? 1 : 0);
         if (!clearDrinkPath(waterTarget, reach)) {
             waterTarget = null;
@@ -420,8 +504,12 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                 }
             }
         }
-        if (waterTarget == null) return false;
+        if (waterTarget == null) {
+            if (needsBankWalk()) bankWalk = findBankWalk();
+            return bankWalk != null && approachBank(reach);
+        }
         if (!faceForAnimation(drinkYaw(waterTarget))) return false;
+        if (needsBankWalk() && (motionX != 0 || motionZ != 0 || motionY > 0)) return false;
         setDrinkingFrom(waterTarget);
         return true;
     }
@@ -462,7 +550,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         }
         if (waterTarget == null) return;
         if (getAnimation() == DRINK_ANIMATION && waterTarget.equals(getDrinkingFrom())) {
-            if (!clearDrinkPath(waterTarget, drinkReach())) {
+            if (!clearDrinkPath(waterTarget, drinkReach()) || (bankWalk != null && !safeBank(bankWalk.bank))) {
                 IdleAnimation.interrupt(this);
                 waterTarget = null;
                 return;
@@ -721,6 +809,14 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         super.onEntityUpdate();
 
         if (!world.isRemote) {
+            if (bankWalk != null) {
+                // Brake only our own step. Preserve knockback, leashes and pushes.
+                if (motionX == bankWalk.coastX && motionZ == bankWalk.coastZ) {
+                    motionX = motionZ = 0;
+                }
+                bankWalk.stepX = bankWalk.stepZ = bankWalk.coastX = bankWalk.coastZ = 0;
+                if (getAnimation() != DRINK_ANIMATION && lastWaterAim != ticksExisted - 1) bankWalk = null;
+            }
             updateGrazeBite();
             if (this.isDrinking() && this.getAnimation() != DRINK_ANIMATION && this.getAnimation() != GRAZE_ANIMATION) {
                 IdleAnimation.start(this, DRINK_ANIMATION, mob -> {
@@ -729,6 +825,9 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                 });
             }
 
+            if (bankWalk != null && getAnimation() != DRINK_ANIMATION && (lastWaterAim != ticksExisted || getAnimation() != NO_ANIMATION)) {
+                bankWalk = null;
+            }
             if (this.getAnimation() == DRINK_ANIMATION && this.getAnimationTick() >= DRINK_ANIMATION.getDuration() - 1) {
                 int i = Math.max((int)Math.round(getDrinkCooldown()/2), 1);
                 this.setIsDrinking(rand.nextInt(i) + i);
@@ -907,6 +1006,12 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         this.world.profiler.endSection();
         this.world.profiler.startSection("jump");
 
+        boolean atBank = waterTarget != null && needsBankWalk() && getAnimation() == DRINK_ANIMATION;
+        boolean positioning = aimingThisTick() && (bankWalk != null || (waterTarget != null && needsBankWalk()));
+        if (atBank || positioning) {
+            this.isJumping = false;
+            getNavigator().clearPath();
+        }
         if (this.isJumping) {
             if (this.isInWater() && this.jumpTicks == 0) {
                 this.jump();
@@ -928,11 +1033,22 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         this.randomYawVelocity *= 0.9F;
         //this.updateElytra();
         // Keep the target in reach without cancelling momentum or external pushes.
-        if (aimingThisTick()) {
+        if (aimingThisTick() || atBank) {
             this.moveStrafing = 0F;
             this.moveForward = 0F;
         }
+        boolean stepToWater = bankWalk != null && positioning && getAnimation() == NO_ANIMATION
+                && (bankWalk.stepX != 0 || bankWalk.stepZ != 0) && motionX == 0 && motionZ == 0
+                && motionY <= 0 && safeBank(bankWalk.bank);
+        if (stepToWater) {
+            motionX = bankWalk.stepX;
+            motionZ = bankWalk.stepZ;
+        }
         this.travel(this.moveStrafing, this.moveVertical, this.moveForward);
+        if (stepToWater) {
+            bankWalk.coastX = motionX;
+            bankWalk.coastZ = motionZ;
+        }
         this.world.profiler.endSection();
         this.world.profiler.startSection("push");
         this.collideWithNearbyEntities();

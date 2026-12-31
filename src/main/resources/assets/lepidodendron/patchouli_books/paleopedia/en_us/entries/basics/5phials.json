@@ -9,13 +9,13 @@
 			"text": "Phials of DNA are produced by dissolving organic material in Benzo-Solvent in a phial. You can dissolve raw fossils produced from the acid bath, as well as raw meat dropped by mobs, or from static creatures and plants (logs and leaves only). Some example recipes are shown on the next few pages."
 		},
 		{
-			"type": "crafting",
+			"type": "lepidodendron:phial_crafting",
 			"recipe": "lepidodendron:6_phial_dna_lepidodendron:prehistoric_flora_acanthodespfmob_vertebrate",
 			"recipe2": "lepidodendron:1_phial_dna_lepidodendron:charnia",
 			"title": ""
 		},
 		{
-			"type": "crafting",
+			"type": "lepidodendron:phial_crafting",
 			"recipe": "lepidodendron:oredict_phial_dna_lepidodendron:apple_sapling",
 			"recipe2": "lepidodendron:oredict_phial_dna_lepidodendron:prehistoric_flora_coelophysis",
 			"title": ""

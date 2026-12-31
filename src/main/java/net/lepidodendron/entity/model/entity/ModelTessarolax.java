@@ -157,17 +157,6 @@ public class ModelTessarolax extends ModelBasePalaeopedia {
         //this.body.render(f5 * 0.2F);
         body.render(f5);
     }
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.setRotateAngle(eye1, 0.0F, 0.0F, 0.0F);
-        this.setRotateAngle(eye2, 0.0F, 0.15F, 0.0F);
-        this.body.offsetX = 0.0172424F;
-        this.body.offsetY = 0.088313F;
-        this.body.offsetZ = 0.0224258F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:

@@ -134,13 +134,4 @@ public class ModelAkasakiella extends ModelBasePalaeopedia {
         this.cube_r1.setScaleX(scaler2 * 0.7F);
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.body.offsetX = 0.01F;
-        this.body.offsetY = -0.1304509F;
-        this.body.offsetZ = 0.0170981F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

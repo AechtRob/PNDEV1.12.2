@@ -392,7 +392,7 @@ public class EntityPrehistoricFloraBernissartia extends EntityPrehistoricFloraSw
 	}
 	@Nullable
 	protected ResourceLocation getLootTable() {
-		return LepidodendronMod.PIETRAROIASUCHUS_LOOT;
+		return LepidodendronMod.BERNISSARTIA_LOOT;
 	}
 	//Rendering taxidermy:
 	//--------------------

@@ -330,12 +330,9 @@ public class ModelEupodophis extends ModelBasePalaeopedia {
 
     public void animMove(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime) {
         EntityPrehistoricFloraEupodophis entity = (EntityPrehistoricFloraEupodophis) entitylivingbaseIn;
-        if (entity.animSpeedAdder() <= 0) {
-            partialTickTime = 0; //If it's static don't increment partial ticks either
-        }
-
         int animCycle = 40;
-        double tickAnim = (entity.ticksExisted + entity.getTickOffset()) - (int) (Math.floor((double) (entity.ticksExisted + entity.getTickOffset()) / (double) animCycle) * (double) animCycle) + partialTickTime;
+        int phase = Math.floorMod(entity.ticksExistedAnimated + entity.getTickOffset(), animCycle);
+        double tickAnim = (phase + (double) partialTickTime * entity.animSpeedAdder()) % animCycle;
         double xx = 0;
         double yy = 0;
         double zz = 0;

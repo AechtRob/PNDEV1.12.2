@@ -263,13 +263,4 @@ public class ModelCidaroida extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.body.offsetX = -0.001507F;
-        this.body.offsetY = 0.1387879F;
-        this.body.offsetZ = 0.0001704F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

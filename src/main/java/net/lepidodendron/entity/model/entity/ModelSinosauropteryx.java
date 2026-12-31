@@ -632,13 +632,25 @@ public class ModelSinosauropteryx extends ModelBasePalaeopedia {
         else if (ee.getAnimation() == ee.IDLE4) {
             //animIdle4(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
         }
-        else if (ee.getAnimation() == ee.GRAZE_ANIMATION) {
-            //animLook(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getAnimationTick());
-        }
-        if (ee.getAnimation() == ee.DRINK_ANIMATION) {
+        else if (ee.getAnimation() == ee.DRINK_ANIMATION) {
             float tick = ee.getAnimationTick() + partialTickTime;
-            float weight = Math.min(1F, Math.min(tick, ee.DRINK_ANIMATION.getDuration() - tick) / 15F);
-            this.neck1.rotateAngleX += 1.08F * Math.max(0F, weight);
+            float weight = Math.max(0F, Math.min(1F, Math.min(tick, ee.DRINK_ANIMATION.getDuration() - tick) / 15F));
+
+            // Lean over the bank and fold both legs to reach the water below foot level.
+            this.hips.rotateAngleX += 0.52F * weight;
+            this.neck1.rotateAngleX += 0.70F * weight;
+            this.leftLeg1.rotateAngleX -= 0.97F * weight;
+            this.rightLeg1.rotateAngleX -= 0.97F * weight;
+            this.leftLeg2.rotateAngleX += 1.13F * weight;
+            this.rightLeg2.rotateAngleX += 1.13F * weight;
+            this.leftLeg3.rotateAngleX -= 0.96F * weight;
+            this.rightLeg3.rotateAngleX -= 0.96F * weight;
+            this.leftFoot.rotateAngleX += 0.28F * weight;
+            this.rightFoot.rotateAngleX += 0.28F * weight;
+
+            // Compensate for the leg arc to keep the feet planted through the dip.
+            this.hips.rotationPointY += weight * (3.90F + 1.28F * weight);
+            this.hips.rotationPointZ += weight * (-1.37F + 0.95F * weight);
         }
     }
 

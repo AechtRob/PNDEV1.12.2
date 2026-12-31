@@ -426,13 +426,7 @@ public class ModelMecistotrachelos extends ModelBasePalaeopedia {
                     || ee.getClimbFacing() == EnumFacing.SOUTH
                     || ee.getClimbFacing() == EnumFacing.WEST
                     || ee.getIsClimbing()) {
-                if (!ee.getHeadCollided()) {
-                    animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, true);
-                }
-                else {
-                    //Just pose with no animation running:
-                    animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, false);
-                }
+                animClimbing(entitylivingbaseIn, limbSwing, limbSwingAmount, partialTickTime, ee.getHeadCollided());
             }
             else if (ee.getIsMoving()) {
                 if (!ee.getIsFlying()) {
@@ -1724,7 +1718,10 @@ public class ModelMecistotrachelos extends ModelBasePalaeopedia {
     public void animClimbing(EntityLivingBase entitylivingbaseIn, float limbSwing, float limbSwingAmount, float partialTickTime, boolean isStatic) {
         EntityPrehistoricFloraMecistotrachelos entity = (EntityPrehistoricFloraMecistotrachelos) entitylivingbaseIn;
         int animCycle = 20;
-        double tickAnim = (entity.ticksExisted + entity.getTickOffset()) - (int) (Math.floor((double) (entity.ticksExisted + entity.getTickOffset()) / (double) animCycle) * (double) animCycle) + partialTickTime;
+        double tickAnim = 0;
+        if (!isStatic) {
+            tickAnim = (entity.ticksExisted + entity.getTickOffset()) - (int) (Math.floor((double) (entity.ticksExisted + entity.getTickOffset()) / (double) animCycle) * (double) animCycle) + partialTickTime;
+        }
         double xx = 0;
         double yy = 0;
         double zz = 0;

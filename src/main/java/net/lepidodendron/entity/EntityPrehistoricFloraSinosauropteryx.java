@@ -21,7 +21,6 @@ import net.lepidodendron.entity.util.ITrappableLand;
 import net.lepidodendron.util.CustomTrigger;
 import net.lepidodendron.util.ModTriggers;
 import net.minecraft.block.BlockDirectional;
-import net.minecraft.block.material.Material;
 import net.minecraft.block.properties.PropertyDirection;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.entity.*;
@@ -334,13 +333,14 @@ public class EntityPrehistoricFloraSinosauropteryx extends EntityPrehistoricFlor
 	}
 
 	@Override
-	public boolean drinksWater() {
-		return false; //grazes, does not drink
+	protected float adultDrinkReach() {
+		// Horizontal distance from the hips to the lowered jaw at full size.
+		return 0.23F;
 	}
 
 	@Override
 	public int getDrinkLength() {
-		return 70;  //grazes, does not drink
+		return 70;
 	}
 
 	@Override
@@ -348,10 +348,10 @@ public class EntityPrehistoricFloraSinosauropteryx extends EntityPrehistoricFlor
 		return 400;
 	}
 
+	@Override
 	public boolean isDrinking() {
-        return !getIsMoving() && aimAtGraze(DRINK_ANIMATION, 0.27F, 0.09F, -0.01F, 47, false,
-                Material.GROUND, Material.GRASS, Material.PLANTS, Material.LEAVES, Material.SAND);
-    }
+		return isPFAdult() && aimAtWater();
+	}
 
 	@Override
 	protected boolean canDespawn() {

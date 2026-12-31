@@ -282,7 +282,7 @@ public class EntityPrehistoricFloraEdentosuchus extends EntityPrehistoricFloraLa
 
 	@Nullable
 	protected ResourceLocation getLootTable() {
-		return LepidodendronMod.KNOETSCHKESUCHUS_LOOT;
+		return LepidodendronMod.EDENTOSUCHUS_LOOT;
 	}
 
 	@Nullable

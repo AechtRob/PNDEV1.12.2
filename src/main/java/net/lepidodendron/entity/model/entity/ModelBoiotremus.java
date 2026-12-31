@@ -266,13 +266,4 @@ public class ModelBoiotremus extends ModelBasePalaeopedia {
         this.Snail.setScaleZ(scaler);
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.Snail.offsetX = -0.0F;
-        this.Snail.offsetY = 0.0933333F;
-        this.Snail.offsetZ = 0.0205948F;
-        this.Snail.render(0.01F);
-        this.Snail.offsetX = this.Snail.offsetY = this.Snail.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

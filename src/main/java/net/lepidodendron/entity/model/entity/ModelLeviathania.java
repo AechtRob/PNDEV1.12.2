@@ -89,13 +89,6 @@ public class ModelLeviathania extends ModelBasePalaeopedia {
         //this.body.render(f5 * 0.2F);
         snail.render(f5);
     }
-    public void renderStaticFloor(float f) {
-        this.setRotateAngle(lefteyestalk, 0.0F, 0.0F, 0.0F);
-        this.setRotateAngle(righteyestalk, 0.0F, 0.15F, 0.0F);
-        this.snail.offsetY = -0.5F;
-        this.snail.render(0.01F);
-        resetToDefaultPose();
-    }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:

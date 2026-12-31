@@ -201,13 +201,4 @@ public class ModelMaclurina extends ModelBasePalaeopedia {
 
     }
 
-    public void renderStaticFloor(float f) {
-        resetToDefaultPose();
-        this.body.offsetX = -0.0009071F;
-        this.body.offsetY = -0.0317667F;
-        this.body.offsetZ = 0.0122536F;
-        this.body.render(0.01F);
-        this.body.offsetX = this.body.offsetY = this.body.offsetZ = 0.0F;
-        resetToDefaultPose();
-    }
 }

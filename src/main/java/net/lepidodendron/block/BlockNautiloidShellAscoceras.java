@@ -62,7 +62,7 @@ public class BlockNautiloidShellAscoceras extends ElementsLepidodendronMod.ModEl
 	@Override
 	public void init(FMLInitializationEvent event) {
 		GameRegistry.registerTileEntity(BlockNautiloidShellAscoceras.TileEntityCustom.class, "lepidodendron:tileentityshell_ascoceras");
-		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_ascoceras_baby", BlockNautiloidShellAscoceras.block);
+		OreDictionary.registerOre("mobdnaPNlepidodendron:prehistoric_flora_ascoceras", BlockNautiloidShellAscoceras.block);
 	}
 
 	@SideOnly(Side.CLIENT)

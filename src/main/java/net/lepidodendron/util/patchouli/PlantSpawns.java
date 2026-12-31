@@ -2,18 +2,8 @@ package net.lepidodendron.util.patchouli;
 
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.lepidodendron.util.AcidBathOutputPlants;
-import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.util.text.translation.I18n;
-import vazkii.patchouli.api.IComponentProcessor;
-import vazkii.patchouli.client.book.BookEntry;
-import vazkii.patchouli.client.book.BookPage;
-import vazkii.patchouli.client.book.gui.GuiBookEntry;
-import vazkii.patchouli.client.book.template.BookTemplate;
-import vazkii.patchouli.client.book.template.TemplateComponent;
-import vazkii.patchouli.client.book.template.component.ComponentImage;
 
-import javax.annotation.Nullable;
-import java.lang.reflect.Field;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
@@ -22,27 +12,11 @@ public class PlantSpawns {
 
     public static final String plantsEmpty = "$(br)No plants occur here";
 
-    @Nullable
-    public static String getSpawnList(String imageid, int index) {
-        return getSpawnList(imageid, index, index, 2);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to) {
-        return getSpawnList(dimid, from, to, 1);
-    }
-
-    @Nullable
-    public static String getSpawnList(String dimid, int from, int to, int type) {
-        //type 1: Names/hyperlink texts
-        //type 2: One single icon for this reference, but this is also drawn from the spawn list ordering
-        //type 3: One single advancement reference, but this is also drawn from the spawn list ordering
-
-        String plantListFinal = "$(br)";
+    static List<PPEntry> entries(String dimid) {
         String[] plantList = null;
         switch (Integer.parseInt(dimid)) {
             default:
-                return plantsEmpty;
+                return Collections.emptyList();
 
             case 0:
                 plantList = AcidBathOutputPlants.getPrecambrianCleanedFossilsPlants();
@@ -109,44 +83,17 @@ public class PlantSpawns {
                     return s1.getSortKey().compareToIgnoreCase(s2.getSortKey());
                 }
             });
-
-            if (type == 2) {
-                //icons:
-                if (from < plantListInterim.size()) {
-                    String icon = plantListInterim.get(from).getIconPath();
-                    // Reuse the block artwork for book entries without separate fossil icons.
-                    switch (icon) {
-                        case "paleopedia:textures/items/vine_icon.png": return "minecraft:textures/blocks/vine.png";
-                        case "paleopedia:textures/items/azure_bluet_icon.png": return "minecraft:textures/blocks/flower_houstonia.png";
-                        case "paleopedia:textures/items/fungi_icon.png": return "lepidodendron:textures/blocks/fungus_1.png";
-                        default: return icon;
-                    }
-                }
-                else {
-                    return "";
-                }
-            }
-
-            if (to + 1 > plantListInterim.size()) {
-                to = plantListInterim.size() - 1;
-            }
-            if (from + 1 <= plantListInterim.size()) {
-                for (int i = from; i <= to; i++) {
-                    plantListFinal = plantListFinal + BiomeLifePage.fitLifeLink(plantListInterim.get(i).getEntry()) + "$(br)";
-                }
-            }
-            if (plantListFinal.length() >= 1) {
-                return plantListFinal;
-            }
-            if (from == 0) {
-                return plantsEmpty;
-            }
         }
+        return plantListInterim;
+    }
 
-        if (from == 0) {
-            return plantsEmpty;
+    static String bookIcon(String icon) {
+        switch (icon) {
+            case "paleopedia:textures/items/vine_icon.png": return "minecraft:textures/blocks/vine.png";
+            case "paleopedia:textures/items/azure_bluet_icon.png": return "minecraft:textures/blocks/flower_houstonia.png";
+            case "paleopedia:textures/items/fungi_icon.png": return "lepidodendron:textures/blocks/fungus_1.png";
+            default: return icon;
         }
-        return "";
     }
 
     // The dimension index and its completion totals must use the same entries.
@@ -172,7 +119,7 @@ public class PlantSpawns {
         return entries;
     }
 
-    public static class PPEntry {
+    public static class PPEntry implements DimensionLife.Row {
         private String sortkey;
         private String entry;
         private String iconpath;
@@ -349,41 +296,6 @@ public class PlantSpawns {
 
         plantStr = plantStr.replace("_item", "");
         return plantStr;
-    }
-
-    public static void refreshForRender(int pageNumber, IComponentProcessor processor, GuiScreen parent) {
-
-        try { //Reflection :/
-            Field field = BookEntry.class.getDeclaredField("realPages");
-            field.setAccessible(true);
-            List<BookPage> pagesAll = (List<BookPage>)field.get(((GuiBookEntry) parent).getEntry());
-
-            BookPage page = pagesAll.get(pageNumber);
-            field = page.getClass().getDeclaredField("template");
-            field.setAccessible(true);
-            BookTemplate booktemplate = (BookTemplate) field.get(page);
-
-            field = booktemplate.getClass().getDeclaredField("components");
-            field.setAccessible(true);
-            List<TemplateComponent> bookcomponents = (List<TemplateComponent>) field.get(booktemplate);
-
-            field = TemplateComponent.class.getDeclaredField("negateAdvancement");
-            field.setAccessible(true);
-
-            for (int i = 1; i <= 15; i++) {
-                String advStr = ((ComponentImage) bookcomponents.get(i)).image;
-                advStr = advStr.replace("paleopedia:textures/items/", "");
-                advStr = advStr.replace("_icon.png", "");
-                advStr = "lepidodendron:pf_adv_book_" + getAmendedAdv(advStr);;
-                bookcomponents.get(i + 15).advancement = advStr;
-                bookcomponents.get(i + 30).advancement = advStr;
-                field.setBoolean(bookcomponents.get(i + 30), true);
-            }
-
-        }
-        catch(Exception e){
-            //Do nothing
-        }
     }
 
     public static String getAmendedAdv(String string) {
