@@ -259,18 +259,6 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 		return !canFly() && super.canClimbDown();
 	}
 
-    @Override
-    protected boolean leaveWallByGliding() {
-        if (!canFly() || isOnGround() || isReallyInWater() || getHeadCollided()
-                || getAnimation() != NO_ANIMATION || getLaying()) return false;
-        setIsClimbing(false);
-        setStartingToClimb(false);
-        setClimbFacing(EnumFacing.DOWN);
-        setClimbingCooldown(getClimbCooldown());
-        setIsFlying(true);
-        return true;
-    }
-
 	public boolean canFly() {
 		return true;
 	}

@@ -262,127 +262,33 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         }
     }
 
-    // Flying climbers store the direction towards their support. Walkers store
-    // the outward face instead. Exclude walking and ceiling attachments.
     public interface WallFlier {
         BlockPos getAttachmentPos();
         EnumFacing getAttachmentFacing();
-        boolean checkFlyConditions();
-        void setFlying();
 
         default boolean onVerticalWall() {
             return getAttachmentPos() != null && getAttachmentFacing().getAxis().isHorizontal();
         }
     }
 
-    private int departingId;
-    private int departureTicks;
-
-    private boolean waitingFor(Entity other) {
-        return departureTicks > 0 && other.getEntityId() == departingId;
-    }
-
-    static boolean skipWallPush(EntityPrehistoricFloraLandClimbingBase walker, Entity other) {
-        if (!walker.getIsClimbing()) return false;
-        if (walker.waitingFor(other)) return true;
-        if (other instanceof WallFlier) return ((WallFlier) other).onVerticalWall();
-        return other instanceof EntityPrehistoricFloraLandClimbingBase
-                && ((EntityPrehistoricFloraLandClimbingBase) other).getIsClimbing();
+    // Climbers can share a wall, including while crossing its lip. Keep normal
+    // collisions with grounded mobs and other occupants of the landing.
+    static boolean isOnWall(Entity entity) {
+        if (entity instanceof WallFlier) return ((WallFlier) entity).onVerticalWall();
+        if (!(entity instanceof EntityPrehistoricFloraLandClimbingBase)) return false;
+        EntityPrehistoricFloraLandClimbingBase climber = (EntityPrehistoricFloraLandClimbingBase) entity;
+        return climber.getIsClimbing() || climber.crossingLedge() || climber.isWallTransitionActive();
     }
 
     @Override
     public void applyEntityCollision(Entity other) {
-        if (!skipWallPush(this, other)) super.applyEntityCollision(other);
-    }
-
-    protected boolean leaveWallByGliding() {
-        return false;
-    }
-
-    private void meetFlier(EntityPrehistoricFloraLandBase other, WallFlier flier) {
-        EnumFacing out = getClimbFacing();
-        AxisAlignedBB exit = other.getEntityBoundingBox().expand(
-                out.getXOffset() * width, 0, out.getZOffset() * width);
-        if (!clearLedgePath(exit) || other.isRiding() || other.getLeashed()) {
-            turnBackUp();
-            return;
-        }
-        if (flier != null) {
-            if (!flier.checkFlyConditions()) {
-                turnBackUp();
-                return;
-            }
-            flier.setFlying();
-        } else if (!((EntityPrehistoricFloraLandClimbingBase) other).leaveWallByGliding()) {
-            turnBackUp();
-            return;
-        }
-        // Start away from the wall, rather than continuing upwards into the walker.
-        other.motionX = 0.15 * out.getXOffset();
-        other.motionZ = 0.15 * out.getZOffset();
-        other.motionY = 0;
-        departingId = other.getEntityId();
-        departureTicks = 20;
-        setIsMoving(false);
+        if (isOnWall(this) && isOnWall(other)) return;
+        super.applyEntityCollision(other);
     }
 
     private void turnBackUp() {
         returningUpWall = true;
         setDescentTick(-WALL_TURN_TICKS);
-    }
-
-    private boolean yieldOnWall(boolean descending, double step) {
-        AxisAlignedBB box = getEntityBoundingBox();
-        // Only look along this wall, with room for the next step and a small gap.
-        AxisAlignedBB ahead = box.expand(0, (descending ? -1 : 1) * (step + 0.1), 0);
-        for (EntityPrehistoricFloraLandBase nearby :
-                world.getEntitiesWithinAABB(EntityPrehistoricFloraLandBase.class, ahead)) {
-            if (nearby == this || !nearby.isEntityAlive()) continue;
-            if (descending && waitingFor(nearby)) {
-                if (--departureTicks == 0) turnBackUp();
-                else setIsMoving(false);
-                return true;
-            }
-            if (nearby instanceof WallFlier) {
-                WallFlier flier = (WallFlier) nearby;
-                if (descending && flier.onVerticalWall() && flier.getAttachmentFacing() == getClimbFacing().getOpposite()
-                        && nearby.getEntityBoundingBox().minY <= box.minY) {
-                    meetFlier(nearby, flier);
-                    return true;
-                }
-                continue;
-            }
-            if (!(nearby instanceof EntityPrehistoricFloraLandClimbingBase)) continue;
-            EntityPrehistoricFloraLandClimbingBase other = (EntityPrehistoricFloraLandClimbingBase) nearby;
-            if (!other.getIsClimbing() || other.getClimbFacing() != getClimbFacing()) continue;
-            if (!other.canClimbDown()) {
-                if (descending && other.getEntityBoundingBox().minY <= box.minY) {
-                    meetFlier(other, null);
-                    return true;
-                }
-                continue;
-            }
-            // Break exact ties consistently so two overlapping followers can separate.
-            int order = Double.compare(other.getEntityBoundingBox().minY, box.minY);
-            if (order == 0) order = Integer.compare(other.getEntityId(), getEntityId());
-            if (descending ? order > 0 : order < 0) continue;
-
-            if (!descending && other.getDescentTick() > 0 && !returningUpWall) {
-                if (startDescent()) return true;
-                // At the foot of the wall there may be no room even to turn.
-                if (floorDistance(0.05) < 0.05) releaseWall();
-            } else if (descending && other.returningUpWall && other.getDescentTick() <= 0) {
-                // A climber retreating from an unsafe gap cannot yield downwards.
-                turnBackUp();
-                return true;
-            }
-            motionX = motionY = motionZ = 0;
-            fallDistance = 0;
-            setIsMoving(false);
-            return true;
-        }
-        departureTicks = 0;
-        return false;
     }
 
     protected boolean travelWallTransition(float forward) {
@@ -392,9 +298,6 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
             travelDownWall();
             return true;
         }
-        if (getIsClimbing() && canClimbDown() && !crossingLedge() && hurtTime == 0
-                && getClimbFacing().getAxis().isHorizontal() && hasDescentSupport(getClimbFacing())
-                && yieldOnWall(false, Math.max(0, motionY))) return true;
         if (descentEdge == null && !crossingLedge() && !getIsClimbing() && onGround && canClimbDown()
                 && hurtTime == 0 && !isRiding() && !getLeashed() && !isInWater() && !isInLava()
                 && !isJumping && motionY <= 0 && getAnimation() == NO_ANIMATION) {
@@ -507,7 +410,6 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
 
         // Match the net upward speed after the usual gravity and drag.
         double speed = Math.max(0.01, (0.2 * getClimbSpeed() - 0.08) * 0.98);
-        if (yieldOnWall(true, speed)) return;
         // Recheck the remaining distance in case the floor moves mid-landing.
         double approach = speed * (DESCENT_END - tick);
         double gap = floorDistance(approach + 0.001);
@@ -731,7 +633,6 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
     public void setIsClimbing(boolean climbing)
     {
         if (!climbing || !canClimb()) {
-            departureTicks = 0;
             returningUpWall = false;
             setDescentTick(0);
         }
@@ -1047,7 +948,7 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         setIsFast(false);
         rotationYaw = rotationYawHead = renderYawOffset = step.inward.getHorizontalAngle();
         for (Entity other : world.getEntitiesWithinAABBExcludingEntity(this, crossing.union(box).union(step.landing))) {
-            if (other.canBeCollidedWith()) {
+            if (other.canBeCollidedWith() && !isOnWall(other)) {
                 setIsMoving(false);
                 if (++step.waitTicks >= 200) releaseWall();
                 return;

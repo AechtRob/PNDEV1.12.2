@@ -34,9 +34,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends Entit
         implements EntityPrehistoricFloraLandClimbingBase.WallFlier {
     @Override
     public void applyEntityCollision(Entity other) {
-        if (other instanceof EntityPrehistoricFloraLandClimbingBase
-                && EntityPrehistoricFloraLandClimbingBase.skipWallPush(
-                        (EntityPrehistoricFloraLandClimbingBase) other, this)) return;
+        if (onVerticalWall() && EntityPrehistoricFloraLandClimbingBase.isOnWall(other)) return;
         super.applyEntityCollision(other);
     }
 
