@@ -183,7 +183,7 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         AxisAlignedBB box = getEntityBoundingBox();
         AxisAlignedBB contact = outsideEdge(ascentWall, edgeDirection);
         BlockPos floor = ascentWall.offset(edgeDirection).down();
-        if (!isEntityAlive() || hurtTime > 0 || isRiding() || getLeashed() || !canClimbDown()
+        if (!isEntityAlive() || hurtTime > 0 || isRiding() || getLeashed() || !(canClimbDown() || canGlideFromEdge())
                 || getClimbingCooldown() > 0 || getAttackTarget() != null || getLaying() || inPFLove > 0
                 || Math.abs(motionX) + Math.abs(motionY) + Math.abs(motionZ) > 0.001
                 || !getPosition().down().equals(floor) || !usableAscentTarget(floor, edgeDirection.getOpposite())
@@ -206,8 +206,19 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         return ascentWall != null || descentEdge != null || getDescentTick() != 0;
     }
 
+    protected boolean canGlideFromEdge() {
+        return false;
+    }
+
+    protected boolean clearGlideExit(AxisAlignedBB outside, EnumFacing side) {
+        return false;
+    }
+
+    protected void glideFromEdge(EnumFacing side) {
+    }
+
     public boolean canTargetWall() {
-        return canClimbDown() && onGround && !getIsClimbing() && !isMovementBlocked()
+        return (canClimbDown() || canGlideFromEdge()) && onGround && !getIsClimbing() && !isMovementBlocked()
                 && getClimbingCooldown() <= 0 && getAttackTarget() == null && !getLaying()
                 && inPFLove <= 0 && !isRiding() && !getLeashed() && hurtTime == 0
                 && !isJumping && !isInWater() && !isInLava() && getAnimation() == NO_ANIMATION;
@@ -216,17 +227,22 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
     // A wander destination is the top block and a specific face, never the ground below it.
     public boolean usableDescentEdge(BlockPos edge, EnumFacing side) {
         if (!world.isBlockLoaded(edge.offset(side)) || !isBlockClimbable(world, edge, side)
-                || !isBlockClimbable(world, edge.down(), side)) return false;
+                || (!canGlideFromEdge() && !isBlockClimbable(world, edge.down(), side))) return false;
         AxisAlignedBB top = getEntityBoundingBox().offset(edge.getX() + 0.5 - posX,
                 edge.getY() + 1 - getEntityBoundingBox().minY, edge.getZ() + 0.5 - posZ);
         AxisAlignedBB outside = outsideEdge(edge, side).offset(0, top.minY - getEntityBoundingBox().minY, 0);
         return supported(top) && clearLedgePath(top.union(outside))
-                && !safeDrop(outside) && clearLedgePath(outside.expand(0, -1, 0));
+                && !safeDrop(outside) && (canGlideFromEdge() ? clearGlideExit(outside, side)
+                : clearLedgePath(outside.expand(0, -1, 0)));
     }
 
     public void beginTargetedDescent(BlockPos edge, EnumFacing side) {
         if (!canTargetWall() || !usableDescentEdge(edge, side)
                 || !clearLedgePath(getEntityBoundingBox().union(outsideEdge(edge, side)))) return;
+        commitEdge(edge, side);
+    }
+
+    private void commitEdge(BlockPos edge, EnumFacing side) {
         getNavigator().clearPath();
         idleEdgeTicks = 0;
         descentEdge = edge;
@@ -251,12 +267,8 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
                 AxisAlignedBB outside = outsideEdge(edge, side);
                 if (!clearLedgePath(box.union(outside))) break;
                 if (safeDrop(outside)) continue;
-                // A single overhanging block would force an immediate turn back.
-                if (!isBlockClimbable(world, edge.down(), side)
-                        || !clearLedgePath(outside.expand(0, -1, 0))) break;
-                descentEdge = edge;
-                edgeDirection = side;
-                motionX = motionY = motionZ = 0;
+                if (!usableDescentEdge(edge, side)) break;
+                commitEdge(edge, side);
                 return;
             }
         }
@@ -298,7 +310,8 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
             travelDownWall();
             return true;
         }
-        if (descentEdge == null && !crossingLedge() && !getIsClimbing() && onGround && canClimbDown()
+        if (descentEdge == null && !crossingLedge() && !getIsClimbing() && onGround
+                && (canClimbDown() || canGlideFromEdge())
                 && hurtTime == 0 && !isRiding() && !getLeashed() && !isInWater() && !isInLava()
                 && !isJumping && motionY <= 0 && getAnimation() == NO_ANIMATION) {
             BlockPos edge = new BlockPos(posX, getEntityBoundingBox().minY - 0.001, posZ);
@@ -318,7 +331,7 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
                     && getClimbingCooldown() <= 0 && Math.abs(motionX) + Math.abs(motionZ) < 0.001) {
                 tryIdleDescent(edge);
             }
-            if (direction != null && isBlockClimbable(world, edge, direction)) {
+            if (direction != null && canClimbDown() && isBlockClimbable(world, edge, direction)) {
                 AxisAlignedBB outside = outsideEdge(edge, direction);
                 if (!safeDrop(outside) && clearLedgePath(getEntityBoundingBox().union(outside))) {
                     descentEdge = edge;
@@ -334,7 +347,10 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
 
         AxisAlignedBB box = getEntityBoundingBox();
         AxisAlignedBB outside = outsideEdge(descentEdge, edgeDirection);
-        if (!isEntityAlive() || hurtTime > 0 || isRiding() || getLeashed() || !canClimbDown()
+        boolean glide = canGlideFromEdge();
+        if (!isEntityAlive() || hurtTime > 0 || isRiding() || getLeashed() || !(canClimbDown() || glide)
+                || (glide && (getClimbingCooldown() > 0 || getAttackTarget() != null
+                || !clearGlideExit(outside, edgeDirection)))
                 || Math.abs(motionX) + Math.abs(motionY) + Math.abs(motionZ) > 0.001
                 || !isBlockClimbable(world, descentEdge, edgeDirection)
                 || !clearLedgePath(box.union(outside)) || safeDrop(outside)) {
@@ -343,6 +359,11 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         }
         rotationYaw = rotationYawHead = renderYawOffset = edgeDirection.getHorizontalAngle();
         if (stepToWall(box, outside)) return true;
+        if (glide) {
+            descentEdge = null;
+            glideFromEdge(edgeDirection);
+            return true;
+        }
         setIsClimbing(true);
         setClimbFacing(edgeDirection);
         setHeadCollided(false);
@@ -861,7 +882,7 @@ public abstract class EntityPrehistoricFloraLandClimbingBase extends EntityPrehi
         return supported(box, world.getCollisionBoxes(null, feet));
     }
 
-    private boolean clearLedgePath(AxisAlignedBB path) {
+    protected boolean clearLedgePath(AxisAlignedBB path) {
         return world.getWorldBorder().contains(path) && !world.collidesWithAnyBlock(path)
                 && !world.containsAnyLiquid(path) && !world.isFlammableWithin(path);
     }

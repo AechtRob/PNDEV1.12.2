@@ -190,7 +190,7 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 	public void onLivingUpdate()
 	{
 		super.onLivingUpdate();
-		if (crossingLedge() || getDescentTick() != 0) {
+		if (crossingLedge() || isWallTransitionActive()) {
 			setIsLaunching(false);
 			setIsFlying(false);
 			return;
@@ -262,6 +262,43 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 		// The server knows whether an airborne walker is still crossing a ledge.
 		if (!world.isRemote) this.setIsFlying(canFly() && (!this.collidedHorizontally) && (this.getIsLaunching() || ((!this.getIsClimbing()) && (!this.getHeadCollided()) && (!this.isReallyInWater()) && (!this.isOnGround()) && (!this.isJumping))));
 
+	}
+
+	@Override
+	protected boolean canGlideFromEdge() {
+		return canFly() && canClimb() && !getIsFlying() && !getIsLaunching();
+	}
+
+	@Override
+	protected boolean clearGlideExit(AxisAlignedBB outside, EnumFacing side) {
+		// Check the first two blocks across the full width, including the initial descent.
+		double reach = Math.max(1.0, 2.0 - width);
+		AxisAlignedBB exit = outside.expand(side.getXOffset() * reach, -1, side.getZOffset() * reach);
+		if (!clearLedgePath(exit)) return false;
+		for (int x = MathHelper.floor(exit.minX); x < MathHelper.ceil(exit.maxX); x++) {
+			for (int z = MathHelper.floor(exit.minZ); z < MathHelper.ceil(exit.maxZ); z++) {
+				BlockPos start = new BlockPos(x, outside.minY, z);
+				if (!world.isBlockLoaded(start)) return false;
+				for (int depth = 1; depth <= 6 && depth <= start.getY(); depth++) {
+					BlockPos pos = start.down(depth);
+					IBlockState state = world.getBlockState(pos);
+					if (state.getMaterial().isLiquid() || state.getBlock() instanceof BlockFluidBase
+							|| state.getBlock() instanceof BlockLiquid) return false;
+					if (state.getBlockFaceShape(world, pos, EnumFacing.UP) == BlockFaceShape.SOLID) break;
+				}
+			}
+		}
+		return true;
+	}
+
+	@Override
+	protected void glideFromEdge(EnumFacing side) {
+		onGround = false;
+		fallDistance = 0;
+		motionX = side.getXOffset() * 0.15D;
+		motionZ = side.getZOffset() * 0.15D;
+		motionY = Math.min(0, descentSpeed());
+		setIsFlying(true);
 	}
 
 	@Override

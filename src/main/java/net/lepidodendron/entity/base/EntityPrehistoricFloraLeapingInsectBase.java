@@ -24,6 +24,11 @@ import javax.annotation.Nullable;
 
 public abstract class EntityPrehistoricFloraLeapingInsectBase extends EntityPrehistoricFloraLandClimbingGlidingBase {
 
+	@Override
+	protected boolean canGlideFromEdge() {
+		return false;
+	}
+
 	public BlockPos currentTarget;
 	@SideOnly(Side.CLIENT)
 	public ChainBuffer tailBuffer;
