@@ -1,5 +1,6 @@
 package net.lepidodendron.entity.render;
 
+import net.lepidodendron.entity.base.EntityPrehistoricFloraLandClimbingBase;
 import net.lepidodendron.entity.base.ModelTurn;
 import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.minecraft.client.model.ModelBase;
@@ -32,6 +33,37 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
         catch (Exception e) {
             this.bookModel = null;
         }
+    }
+
+    @Override
+    protected void applyRotations(T entity, float age, float yaw, float partialTicks) {
+        if (!(entity instanceof EntityPrehistoricFloraLandClimbingBase) || entity.isRiding()
+                || BookRenderContext.isEntity()) {
+            super.applyRotations(entity, age, yaw, partialTicks);
+            return;
+        }
+        EntityPrehistoricFloraLandClimbingBase climber = (EntityPrehistoricFloraLandClimbingBase) entity;
+        if (!climber.getIsClimbing() || !climber.getClimbFacing().getAxis().isHorizontal()) {
+            super.applyRotations(entity, age, yaw, partialTicks);
+            return;
+        }
+        // The wall fixes the local rotation axis, independent of network yaw corrections.
+        super.applyRotations(entity, age, climber.getClimbFacing().getOpposite().getHorizontalAngle(), partialTicks);
+        float pose = climber.getWallPose(partialTicks);
+        if (pose <= 0F) return;
+        float turn = ease(pose / EntityPrehistoricFloraLandClimbingBase.WALL_TURN_TICKS);
+        float landing = ease((pose - EntityPrehistoricFloraLandClimbingBase.WALL_TURN_TICKS)
+                / EntityPrehistoricFloraLandClimbingBase.WALL_LANDING_TICKS);
+        float pivot = entity.height * 0.5F;
+        GlStateManager.translate(0F, pivot + (entity.width * 0.5F - pivot) * landing, 0F);
+        GlStateManager.rotate(-90F * landing, 1F, 0F, 0F);
+        GlStateManager.rotate(180F * turn, 0F, 0F, 1F);
+        GlStateManager.translate(0F, -pivot, 0F);
+    }
+
+    private static float ease(float value) {
+        float t = Math.max(0F, Math.min(1F, value));
+        return t * t * (3F - 2F * t);
     }
 
     @Override

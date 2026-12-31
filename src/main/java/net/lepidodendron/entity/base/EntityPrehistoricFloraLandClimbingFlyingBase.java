@@ -16,6 +16,7 @@ import net.minecraft.network.datasync.EntityDataManager;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RayTraceResult;
@@ -29,7 +30,16 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends EntityPrehistoricFloraLandBase {
+public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends EntityPrehistoricFloraLandBase
+        implements EntityPrehistoricFloraLandClimbingBase.WallFlier {
+    @Override
+    public void applyEntityCollision(Entity other) {
+        if (other instanceof EntityPrehistoricFloraLandClimbingBase
+                && EntityPrehistoricFloraLandClimbingBase.skipWallPush(
+                        (EntityPrehistoricFloraLandClimbingBase) other, this)) return;
+        super.applyEntityCollision(other);
+    }
+
     @Override
     public void onJarBroken() {
         setFlying();
@@ -53,6 +63,8 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends Entit
     public int ticksSitted;
     protected boolean isSitting;
     public int climbingpause;
+    private static final int BLOCKED_CLIMB_TIMEOUT = 200;
+    private int blockedClimbTicks;
 
     public EntityPrehistoricFloraLandClimbingFlyingBase(World world) {
         super(world);
@@ -267,6 +279,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends Entit
 
     public void setFlying() {
         if (!world.isRemote) {
+            blockedClimbTicks = 0;
             this.setSitting(false);
             this.sitTickCt = 0;
             ticksSitted = 0;
@@ -397,14 +410,17 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends Entit
             }
 
 
-            if ((!world.isAirBlock(new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up()))
-                    && !world.getBlockState(new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up()).getBlock().isPassable(world, new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up())
-                    && this.posY % 1 > this.headHitHeight()) {
-                //System.err.println("Is collided at head");
-                this.setHeadCollided(true);
-            } else {
-                this.setHeadCollided(false);
+            BlockPos above = new BlockPos(this).up();
+            boolean blocked = posY % 1 > headHitHeight() && !world.isAirBlock(above)
+                    && !world.getBlockState(above).getBlock().isPassable(world, above);
+            boolean onWall = getAttachmentPos() != null && getAttachmentFacing().getAxis().isHorizontal();
+            if (onWall && !blocked) {
+                // A partial block can stop the hitbox before the usual head-height test.
+                AxisAlignedBB box = getEntityBoundingBox();
+                blocked = world.collidesWithAnyBlock(new AxisAlignedBB(box.minX, box.maxY, box.minZ,
+                        box.maxX, box.maxY + getClimbSpeed(), box.maxZ).grow(-1.0E-6D, 0, -1.0E-6D));
             }
+            setHeadCollided(blocked);
 
             if (this.getAttachmentPos() == null) {
                 sitTickCt = 0;
@@ -468,9 +484,19 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingBase extends Entit
                 }
             }
 
-            if (sitTickCt > this.sitTickCtMax() && rand.nextInt(123) == 0 || this.getAttachmentPos() != null && (this.getAttackTarget() != null || this.getEatTarget() != null)) {
-                if (checkFlyConditions() || rand.nextInt(250) == 0) {
-                    this.setFlying();
+            // A normal climbing pause is not an obstruction. While blocked, never
+            // let the random takeoff override bypass the species' flight schedule.
+            if (onWall && getAttachmentPos() != null && blocked) {
+                if (blockedClimbTicks < BLOCKED_CLIMB_TIMEOUT) blockedClimbTicks++;
+                if (blockedClimbTicks >= BLOCKED_CLIMB_TIMEOUT && checkFlyConditions()) {
+                    setFlying();
+                }
+            } else {
+                blockedClimbTicks = 0;
+                if (sitTickCt > this.sitTickCtMax() && rand.nextInt(123) == 0 || this.getAttachmentPos() != null && (this.getAttackTarget() != null || this.getEatTarget() != null)) {
+                    if (checkFlyConditions() || rand.nextInt(250) == 0) {
+                        this.setFlying();
+                    }
                 }
             }
             if (flying && getFlyProgress() < 20.0F) {

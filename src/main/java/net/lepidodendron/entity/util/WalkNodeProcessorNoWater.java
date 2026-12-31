@@ -2,6 +2,7 @@ package net.lepidodendron.entity.util;
 
 import com.google.common.collect.Sets;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandBase;
+import net.lepidodendron.entity.base.EntityPrehistoricFloraLandClimbingBase;
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandClimbingGlidingBase;
 import net.lepidodendron.util.MaterialLatex;
 import net.lepidodendron.util.MaterialResin;
@@ -115,10 +116,10 @@ public class WalkNodeProcessorNoWater extends NodeProcessor
 
         BlockPos blockpos = (new BlockPos(currentPoint.x, currentPoint.y, currentPoint.z)).down();
         double d0 = (double)currentPoint.y - (1.0D - this.blockaccess.getBlockState(blockpos).getBoundingBox(this.blockaccess, blockpos).maxY);
-        PathPoint pathpoint = this.getSafePoint(currentPoint.x, currentPoint.y, currentPoint.z + 1, j, d0, EnumFacing.SOUTH);
-        PathPoint pathpoint1 = this.getSafePoint(currentPoint.x - 1, currentPoint.y, currentPoint.z, j, d0, EnumFacing.WEST);
-        PathPoint pathpoint2 = this.getSafePoint(currentPoint.x + 1, currentPoint.y, currentPoint.z, j, d0, EnumFacing.EAST);
-        PathPoint pathpoint3 = this.getSafePoint(currentPoint.x, currentPoint.y, currentPoint.z - 1, j, d0, EnumFacing.NORTH);
+        PathPoint pathpoint = cardinalStep(currentPoint, EnumFacing.SOUTH, j, d0, maxDistance);
+        PathPoint pathpoint1 = cardinalStep(currentPoint, EnumFacing.WEST, j, d0, maxDistance);
+        PathPoint pathpoint2 = cardinalStep(currentPoint, EnumFacing.EAST, j, d0, maxDistance);
+        PathPoint pathpoint3 = cardinalStep(currentPoint, EnumFacing.NORTH, j, d0, maxDistance);
 
         if (pathpoint != null && !pathpoint.visited && pathpoint.distanceTo(targetPoint) < maxDistance)
         {
@@ -189,6 +190,36 @@ public class WalkNodeProcessorNoWater extends NodeProcessor
     }
 
     @Nullable
+    // Normal walking (including all vanilla-safe falls) gets first refusal.
+    // Only cardinal steps have a wall immediately behind the descent column.
+    private PathPoint cardinalStep(PathPoint from, EnumFacing side, int stepHeight, double floor, float range) {
+        int x = from.x + side.getXOffset(), z = from.z + side.getZOffset();
+        PathPoint ordinary = getSafePoint(x, from.y, z, stepHeight, floor, side);
+        if (ordinary != null || !(entity instanceof EntityPrehistoricFloraLandClimbingBase)) return ordinary;
+        EntityPrehistoricFloraLandClimbingBase climber = (EntityPrehistoricFloraLandClimbingBase) entity;
+        if (!climber.canClimbDown() || getPathNodeType(entity, x, from.y, z) != PathNodeType.OPEN) return null;
+
+        int safeFall = entity.getMaxFallHeight();
+        int unsupported = 0;
+        for (int drop = 1; drop <= range && from.y - drop > 0; drop++) {
+            int y = from.y - drop;
+            BlockPos wall = new BlockPos(from.x, y, from.z);
+            if (!entity.world.isBlockLoaded(wall) || !entity.world.isBlockLoaded(wall.offset(side))) return null;
+            // After releasing a grip we cannot assume a second grip in midair.
+            if (unsupported > 0 || !climber.isBlockClimbable(entity.world, wall, side)) {
+                if (drop == 1 || ++unsupported > safeFall) return null;
+            }
+            PathNodeType type = getPathNodeType(entity, x, y, z);
+            if (type == PathNodeType.OPEN) continue;
+            if (drop <= safeFall || type != PathNodeType.WALKABLE || entity.getPathPriority(type) < 0) return null;
+            PathPoint landing = openPoint(x, y, z);
+            landing.nodeType = type;
+            landing.costMalus = Math.max(landing.costMalus, entity.getPathPriority(type));
+            return landing;
+        }
+        return null;
+    }
+
     private PathPoint getSafePoint(int x, int y, int z, int p_186332_4_, double p_186332_5_, EnumFacing facing)
     {
         PathPoint pathpoint = null;

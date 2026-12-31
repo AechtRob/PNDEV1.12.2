@@ -42,7 +42,16 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extends EntityPrehistoricFloraLandBase {
+public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extends EntityPrehistoricFloraLandBase
+        implements EntityPrehistoricFloraLandClimbingBase.WallFlier {
+    @Override
+    public void applyEntityCollision(Entity other) {
+        if (other instanceof EntityPrehistoricFloraLandClimbingBase
+                && EntityPrehistoricFloraLandClimbingBase.skipWallPush(
+                        (EntityPrehistoricFloraLandClimbingBase) other, this)) return;
+        super.applyEntityCollision(other);
+    }
+
     @Override
     public void onJarBroken() {
         setFlyTarget(null);
@@ -72,6 +81,8 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
     protected boolean isSitting;
     public int ticksFreeflight;
     public int climbingpause;
+    private static final int BLOCKED_CLIMB_TIMEOUT = 200;
+    private int blockedClimbTicks;
     public BlockPos targetBlock;
     public Animation FLY_ANIMATION;
     public Animation UNFLY_ANIMATION;
@@ -177,6 +188,21 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
     private int stalledFlightTicks;
     private double flightCheckX, flightCheckY, flightCheckZ;
 
+    // getPosition() is at eye height. Use the bottom of the hitbox for landings,
+    // including paused climbers whose onGround flag may not yet be set.
+    private boolean attachToFloor() {
+        if (!canWalk()) return false;
+        double feet = getEntityBoundingBox().minY;
+        BlockPos support = new BlockPos(posX, feet - 0.001D, posZ);
+        if (Math.abs(feet - support.getY() - 1) > 0.001D || !world.isSideSolid(support, EnumFacing.UP)) {
+            return false;
+        }
+        setAttachmentPos(support);
+        dataManager.set(SIT_FACE, EnumFacing.UP);
+        selectNavigator();
+        return true;
+    }
+
     private void checkFlightProgress() {
         if (!isReallyFlying() || !isEntityAlive() || isAIDisabled() || isInWater() || isInLava()
                 || isRiding() || isBeingRidden() || getLeashed() || getLaying() || inPFLove > 0
@@ -197,13 +223,8 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         // A stationary flier has no gravity. Reissue movement even if the saved target is stale.
         getNavigator().clearPath();
         setFlyTarget(null);
-        double feet = getEntityBoundingBox().minY;
-        BlockPos support = new BlockPos(posX, feet - 0.001D, posZ);
-        if (canWalk() && Math.abs(feet - support.getY() - 1) < 0.001D && world.isSideSolid(support, EnumFacing.UP)) {
-            setAttachmentPos(support);
-            dataManager.set(SIT_FACE, EnumFacing.UP);
+        if (attachToFloor()) {
             setAnimation(UNFLY_ANIMATION);
-            selectNavigator();
             return;
         }
 
@@ -326,13 +347,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         // getPosition() uses eye height here. Test the feet before the first collision tick.
         if (!world.isRemote && canWalk() && getAttachmentPos() == null && getFlyTarget() == null
                 && getAttachmentFacing() == EnumFacing.DOWN && sitCooldown == 0) {
-            double feetY = getEntityBoundingBox().minY;
-            BlockPos support = new BlockPos(posX, feetY - 0.001D, posZ);
-            if (Math.abs(feetY - (support.getY() + 1)) <= 0.001D && world.isSideSolid(support, EnumFacing.UP)) {
-                setAttachmentPos(support);
-                dataManager.set(SIT_FACE, EnumFacing.UP);
-                selectNavigator();
-            }
+            attachToFloor();
         }
         return livingdata;
     }
@@ -520,6 +535,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
 
     public void setFlying() {
         if (!world.isRemote) {
+            blockedClimbTicks = 0;
             if (!this.isReallyFlying() && this.getAnimation() != this.FLY_ANIMATION) {
                 if (this.getAttachmentFacing() == EnumFacing.UP) {
                     this.setAnimation(FLY_ANIMATION);
@@ -603,6 +619,15 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         }
 
 
+        // Resolve a wall landing before travel can apply another upward step.
+        // Older saves can also contain a DOWN attachment from a top-face hit.
+        if (!world.isRemote && getAttachmentPos() != null && getAttachmentFacing() != EnumFacing.UP) {
+            if (attachToFloor()) {
+                motionY = 0;
+            } else if (!getAttachmentFacing().getAxis().isHorizontal() || !canClimb()) {
+                setFlying();
+            }
+        }
         super.onLivingUpdate();
 
         if (this.getLaying()) {
@@ -691,14 +716,17 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         }
 
         if (!world.isRemote) {
-            if ((!world.isAirBlock(new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up()))
-                    && !world.getBlockState(new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up()).getBlock().isPassable(world, new BlockPos(this.posX, Math.floor(this.posY), this.posZ).up())
-                    && this.posY % 1 > this.headHitHeight()) {
-                //System.err.println("Is collided at head");
-                this.setHeadCollided(true);
-            } else {
-                this.setHeadCollided(false);
+            BlockPos above = new BlockPos(this).up();
+            boolean blocked = posY % 1 > headHitHeight() && !world.isAirBlock(above)
+                    && !world.getBlockState(above).getBlock().isPassable(world, above);
+            boolean onWall = getAttachmentPos() != null && getAttachmentFacing().getAxis().isHorizontal();
+            if (onWall && !blocked) {
+                // A partial block can stop the hitbox before the usual head-height test.
+                AxisAlignedBB box = getEntityBoundingBox();
+                blocked = world.collidesWithAnyBlock(new AxisAlignedBB(box.minX, box.maxY, box.minZ,
+                        box.maxX, box.maxY + getClimbSpeed(), box.maxZ).grow(-1.0E-6D, 0, -1.0E-6D));
             }
+            setHeadCollided(blocked);
 
             if (this.getAttachmentPos() == null) {
                 sitTickCt = 0;
@@ -706,9 +734,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                     sitCooldown = 5;
                     //Are we on the ground?
                     if (this.onGround && this.canWalk()) {
-                        if (world.isSideSolid(this.getPosition().down(), EnumFacing.UP)) {
-                            this.setAttachmentPos(this.getPosition().down());
-                            this.dataManager.set(SIT_FACE, EnumFacing.UP);
+                        if (attachToFloor()) {
                             this.setAnimation(UNFLY_ANIMATION);
                         }
                     }
@@ -724,7 +750,8 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                         if (rayTrace != null && rayTrace.hitVec != null) {
                             BlockPos sidePos = rayTrace.getBlockPos();
                             try {
-                                if (world.isSideSolid(sidePos, rayTrace.sideHit) && rayTrace.sideHit != EnumFacing.DOWN) {
+                                if (rayTrace.sideHit != null && rayTrace.sideHit.getAxis().isHorizontal()
+                                        && world.isSideSolid(sidePos, rayTrace.sideHit)) {
                                     this.setAttachmentPos(sidePos);
                                     this.dataManager.set(SIT_FACE, rayTrace.sideHit.getOpposite());
                                     this.motionX = 0.0D;
@@ -756,7 +783,9 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                     sitTickCt++;
                     sitCooldown = 150;
                 }
-                else if (world.isSideSolid(pos, this.getAttachmentFacing())) {
+                // SIT_FACE points towards the wall. Test the face towards the mob.
+                else if (getAttachmentFacing().getAxis().isHorizontal()
+                        && world.isSideSolid(pos, getAttachmentFacing().getOpposite())) {
                     sitTickCt++;
                     sitCooldown = 150;
                     if (this.getAttachmentFacing() == EnumFacing.NORTH) {
@@ -799,9 +828,19 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                 }
             }
 
-            if (sitTickCt > this.sitTickCtMax() && rand.nextInt(123) == 0 || this.getAttachmentPos() != null && (this.getAttackTarget() != null || this.getEatTarget() != null)) {
-                if (checkFlyConditions() || rand.nextInt(3000) == 0) {
-                    this.setFlying();
+            // A normal climbing pause is not an obstruction. While blocked, never
+            // let the random takeoff override bypass the species' flight schedule.
+            if (onWall && getAttachmentPos() != null && blocked) {
+                if (blockedClimbTicks < BLOCKED_CLIMB_TIMEOUT) blockedClimbTicks++;
+                if (blockedClimbTicks >= BLOCKED_CLIMB_TIMEOUT && checkFlyConditions()) {
+                    setFlying();
+                }
+            } else {
+                blockedClimbTicks = 0;
+                if (sitTickCt > this.sitTickCtMax() && rand.nextInt(123) == 0 || this.getAttachmentPos() != null && (this.getAttackTarget() != null || this.getEatTarget() != null)) {
+                    if (checkFlyConditions() || rand.nextInt(3000) == 0) {
+                        this.setFlying();
+                    }
                 }
             }
             if (flying && getFlyProgress() < 20.0F) {
@@ -1002,10 +1041,9 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         }
 
         if (!world.isRemote) {
-            if (this.getAttachmentPos() != null && this.climbingpause <= 0 && !this.getHeadCollided()) {
-                if (this.getAttachmentFacing() != EnumFacing.UP) {
-                    this.motionY = this.getClimbSpeed();
-                }
+            if (getAttachmentPos() != null && getAttachmentFacing().getAxis().isHorizontal()
+                    && climbingpause <= 0 && !getHeadCollided()) {
+                motionY = getClimbSpeed();
             }
             else {
                 if (this.getAttachmentFacing() != EnumFacing.UP) {

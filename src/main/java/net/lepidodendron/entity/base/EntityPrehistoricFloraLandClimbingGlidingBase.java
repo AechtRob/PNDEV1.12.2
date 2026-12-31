@@ -179,6 +179,11 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 	public void onLivingUpdate()
 	{
 		super.onLivingUpdate();
+		if (crossingLedge() || getDescentTick() != 0) {
+			setIsLaunching(false);
+			setIsFlying(false);
+			return;
+		}
 
 		if (this.launchCooldown > 0) {
 			this.launchCooldown -= rand.nextInt(3) + 1;
@@ -244,9 +249,27 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 			}
 		}
 
-		this.setIsFlying(canFly() && (!this.collidedHorizontally) && (this.getIsLaunching() || ((!this.getIsClimbing()) && (!this.getHeadCollided()) && (!this.isReallyInWater()) && (!this.isOnGround()) && (!this.isJumping))));
+		// The server knows whether an airborne walker is still crossing a ledge.
+		if (!world.isRemote) this.setIsFlying(canFly() && (!this.collidedHorizontally) && (this.getIsLaunching() || ((!this.getIsClimbing()) && (!this.getHeadCollided()) && (!this.isReallyInWater()) && (!this.isOnGround()) && (!this.isJumping))));
 
 	}
+
+	@Override
+	public boolean canClimbDown() {
+		return !canFly() && super.canClimbDown();
+	}
+
+    @Override
+    protected boolean leaveWallByGliding() {
+        if (!canFly() || isOnGround() || isReallyInWater() || getHeadCollided()
+                || getAnimation() != NO_ANIMATION || getLaying()) return false;
+        setIsClimbing(false);
+        setStartingToClimb(false);
+        setClimbFacing(EnumFacing.DOWN);
+        setClimbingCooldown(getClimbCooldown());
+        setIsFlying(true);
+        return true;
+    }
 
 	public boolean canFly() {
 		return true;
@@ -290,7 +313,11 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 	@Override
 	public void travel(float strafe, float vertical, float forward) {
 		float f4;
-		if (this.isServerWorld()) {
+		if (travelWallTransition(forward)) {
+			// Keep the normal limb-swing update below.
+		} else if (crossingLedge()) {
+			travelOverLedge();
+		} else if (this.isServerWorld()) {
 
 			double yy = this.posY + Math.max((this.getSwimHeight() - 0.2), 0.1);
 			BlockPos posEyes = new BlockPos(this.posX, yy, this.posZ);
