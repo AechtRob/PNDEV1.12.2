@@ -68,17 +68,13 @@ public class EntityPrehistoricFloraDimorphodon extends EntityPrehistoricFloraLan
 				currentDimorphodon.setRevengeTarget(ee);
 				currentDimorphodon.setAlarmTarget(ee);
 				currentDimorphodon.screamAlarmCooldown = rand.nextInt(20);
-				if (
-						(!currentDimorphodon.getIsFlying())
-				) {
+				if (!currentDimorphodon.getIsFlying() && currentDimorphodon.canLaunch(0F, currentDimorphodon.getJumpUpwardsMotion())) {
 					currentDimorphodon.setIsLaunching(true);
 					currentDimorphodon.motionY = currentDimorphodon.getJumpUpwardsMotion();
 					currentDimorphodon.launchProgress = 100;
 				}
 			}
-			if (
-				(!this.getIsFlying())
-			) {
+			if (!this.getIsFlying() && this.canLaunch(0F, this.getJumpUpwardsMotion())) {
 				this.setIsLaunching(true);
 				this.motionY = this.getJumpUpwardsMotion();
 				this.launchProgress = 100;

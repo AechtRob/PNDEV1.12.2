@@ -27,6 +27,7 @@ import net.minecraft.network.datasync.EntityDataManager;
 import net.minecraft.pathfinding.Path;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumFacing;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RayTraceResult;
@@ -163,16 +164,26 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 	}
 
 	public boolean canLaunch() {
-		for (int xx = -2; xx <= 2; xx++) {
-			for (int yy = 0; yy <= 3; yy++) {
-				for (int zz = -2; zz <= 2; zz++) {
-					if (this.world.getBlockState(this.getPosition().add(xx, yy, zz)).causesSuffocation()) {
-						return false;
-					}
-				}
-			}
+		return canLaunch(getAIMoveSpeed(), getJumpUpwardsMotion());
+	}
+
+	protected boolean canLaunch(float forward, double rise) {
+		// Project just the initial movement. Later steering uses normal block collisions.
+		float acceleration = jumpMovementFactor;
+		if (isReallyInWater()) {
+			acceleration = 0.1F;
+		} else if (onGround) {
+			BlockPos below = new BlockPos(posX, getEntityBoundingBox().minY - 1.0D, posZ);
+			IBlockState ground = world.getBlockState(below);
+			float friction = ground.getBlock().getSlipperiness(ground, world, below, this) * 0.91F;
+			acceleration = getAIMoveSpeed() * (0.16277136F / (friction * friction * friction));
 		}
-		return true;
+		float impulse = MathHelper.clamp(forward, -1F, 1F) * acceleration;
+		float yaw = rotationYaw * 0.017453292F;
+		double dx = motionX - MathHelper.sin(yaw) * impulse;
+		double dz = motionZ + MathHelper.cos(yaw) * impulse;
+		AxisAlignedBB path = getEntityBoundingBox().expand(dx, rise, dz);
+		return world.getWorldBorder().contains(path) && !world.collidesWithAnyBlock(path);
 	}
 
 	@Override
@@ -209,7 +220,6 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 					&& (!this.collidedHorizontally)
 					&& this.getAnimation() == NO_ANIMATION
 					&& this.canLaunch()
-					//&& (!this.world.getBlockState(this.getPosition().up()).causesSuffocation())
 			) {
 				this.setIsLaunching(true);
 				this.motionY = this.getJumpUpwardsMotion();
@@ -236,7 +246,7 @@ public abstract class EntityPrehistoricFloraLandClimbingGlidingBase extends Enti
 
 			if (this.getIsFlying() && this.canRelaunch()
 					&& this.posY - ChunkGenSpawner.getTopSolidOrLiquidBlockIncludingLeaves(this.getPosition(), this.world).getY() <= 25
-					&& this.canLaunch()) {
+					&& this.canLaunch(0.1F, getJumpUpwardsMotion() / 2)) {
 				if (rand.nextInt(64) == 0) {
 					this.setIsLaunching(true);
 					this.setMoveForward(0.1F);
