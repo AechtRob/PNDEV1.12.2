@@ -247,22 +247,22 @@ public class EntityPrehistoricFloraCladoselache extends EntityPrehistoricFloraAg
 		return 0.0;
 	}
 	public static double lowerfrontverticallinedepth(@Nullable String variant) {
-		return 0.880684;
+		return 0.95;
 	}
 	public static double lowerbackverticallinedepth(@Nullable String variant) {
 		return 0.875195;
 	}
 	public static double lowerfrontlineoffset(@Nullable String variant) {
-		return 0.796539;
+		return 0.396539;
 	}
 	public static double lowerfrontlineoffsetperpendiular(@Nullable String variant) {
-		return 0.745633;
+		return -0.06;
 	}
 	public static double lowerbacklineoffset(@Nullable String variant) {
-		return -0.760632;
+		return 0.2;
 	}
 	public static double lowerbacklineoffsetperpendiular(@Nullable String variant) {
-		return 0.766248;
+		return -0.07;
 	}
 	@SideOnly(Side.CLIENT)
 	public static ResourceLocation textureDisplay(@Nullable String variant) {

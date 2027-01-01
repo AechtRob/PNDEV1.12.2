@@ -656,7 +656,7 @@ public class Functions {
     public static boolean isDroppedFoodObstructed(Entity eater, Entity item) {
         Vec3d from = eater.getPositionVector().add(0, eater.height * 0.5D, 0);
         Vec3d centre = item.getPositionVector().add(0, item.height * 0.5D, 0);
-        return !hasClearSight(eater.world, from, centre, item, false);
+        return !hasClearSight(eater.world, from, centre, item, true);
     }
 
     public static boolean canSeeTarget(Entity observer, Entity target) {

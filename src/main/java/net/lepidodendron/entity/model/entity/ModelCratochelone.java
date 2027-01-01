@@ -695,22 +695,21 @@ public class ModelCratochelone extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
-        if (lead != 0F) applyHeadLead(lead, false, neck, head);
+        enableBodyTurn(entity);
         this.body.render(f5);
 
     }
     @Override
     public void renderStaticBook(float f) {
         //Rotations, positions and sizing:
-        this.body.offsetY = -0.42188F;
-        this.body.offsetX = -0.19375F;
+        this.body.offsetY = -1.2F;
+        this.body.offsetX = -0.4F;
         this.body.offsetZ = 2.0F;
         this.body.rotateAngleY = (float)Math.toRadians(120);
         this.body.rotateAngleX = (float)Math.toRadians(0);
         this.body.rotateAngleZ = (float)Math.toRadians(0);
         this.body.scaleChildren = true;
-        float scaler = 0.25F;
+        float scaler = 0.55F;
         this.body.setScale(scaler, scaler, scaler);
         //Start of pose:
         this.setRotateAngle(body, 0.6F, 3.8F, -0.2F);

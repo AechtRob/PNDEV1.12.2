@@ -32,7 +32,7 @@
         ],
         "mapping": {
           "0": "minecraft:air",
-          "1": "minecraft:cocoa[age=2,facing=north]",
+          "1": "minecraft:cocoa[age=2,facing=west]",
           "L": "minecraft:log[variant=jungle]"
         }
       }

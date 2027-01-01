@@ -385,8 +385,8 @@ public class ModelGymnotrachelus extends ModelBasePalaeopedia {
         this.setRotateAngle(backLeftFin, 0.0F, 0.0F, 0.1309F);
         this.setRotateAngle(backRightFin, 0.0F, 0.2618F, -0.1309F);
         this.setRotateAngle(tail, 0.0F, 0.2618F, 0.0F);
-        this.setRotateAngle(tail2, 0.0F, 0.48F, 0.0F);
-        this.setRotateAngle(tail3, 0.0F, -0.3054F, 0.0F);
+        this.setRotateAngle(tail2, 0.0F, -0.08F, 0.0F);
+        this.setRotateAngle(tail3, 0.0F, 0.0054F, 0.0F);
         this.main.rotateAngleY = (float) Math.toRadians(90);
         this.main.offsetX = -0.06F;
         this.main.offsetZ = 0.03F;

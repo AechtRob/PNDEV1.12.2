@@ -106,7 +106,7 @@ public class PlantSpawns {
         ObjectArrayList<PPEntry> entries = new ObjectArrayList<>();
         for (String fossil : fossils) {
             String icon = getIconPath(fossil);
-            String link = bookList ? BiomeLifePage.groupedPlantLink(icon, fossil) : null;
+            String link = bookList ? BiomeLifePage.groupedPlantLink(icon) : null;
             if (link == null) link = getPlantName(fossil);
             if (link == null) continue;
             int end = link.indexOf(')');
@@ -226,8 +226,8 @@ public class PlantSpawns {
             plantStr = plantStr.substring(plantStr.indexOf(":") + 1);
         }
         String group = nameOverrides(plantStr);
-        // Each alga has its own artwork. getAmendedAdv still groups discoveries.
-        plantStr = group.startsWith("algae_") ? getHyperlink(plantStr) : group;
+        // Separate artwork for entries that share a discovery.
+        plantStr = group.startsWith("algae_") || "caytoniales_2".equals(plantStr) ? getHyperlink(plantStr) : group;
         return "paleopedia:textures/items/" + plantStr + "_icon.png";
     }
 
@@ -300,6 +300,7 @@ public class PlantSpawns {
 
     public static String getAmendedAdv(String string) {
         switch (string) {
+            case "caytoniales_2": return "caytoniales";
             case "minecraft:textures/blocks/vine.png": return "vine";
             case "minecraft:textures/blocks/flower_houstonia.png": return "azure_bluet";
             case "lepidodendron:textures/blocks/fungus_1.png": return "fungi";

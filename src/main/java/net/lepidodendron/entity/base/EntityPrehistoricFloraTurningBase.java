@@ -4,7 +4,6 @@ import net.ilexiconn.llibrary.server.animation.IAnimatedEntity;
 import net.lepidodendron.util.Functions;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.passive.EntityTameable;
-import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.World;
 
 public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable implements IAnimatedEntity {
@@ -31,21 +30,18 @@ public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable i
         super(world);
     }
 
+    private boolean bodyTurnEnabled;
+    boolean followingBodyTurn;
+
+    public void enableBodyTurn() {
+        bodyTurnEnabled = true;
+    }
+
     public float getModelTurnRate() { return 0F; }
 
     public float getDefaultBodyTurnRate() { return 7F; }
 
-    public float getMaxHeadLead() { return 45F; }
-
-    public float getHeadTurnRate() { return 15F; }
-
     public float getBodyTurnEasing() { return 0.20F; }
-
-    public float getHeadTurnEasing() { return 0.65F; }
-
-    public float getHeadAnticipationLimit() { return 30F; }
-
-    public float getHeadLookFadeAngle() { return 20F; }
 
     @Override
     public void onUpdate() {
@@ -53,8 +49,8 @@ public abstract class EntityPrehistoricFloraTurningBase extends EntityTameable i
         super.onUpdate();
         if (world.isRemote) {
             float rate = getModelTurnRate();
-            float ahead = newPosRotationIncrements > 0 ? (float) MathHelper.wrapDegrees(interpTargetYaw - rotationYaw) : 0F;
-            if (!ModelTurn.updateLead(this, previousBody, rate, ahead) && rate > 0F) {
+            if (bodyTurnEnabled && ModelTurn.updateMovingBody(this, previousBody, rate)) return;
+            if (rate > 0F) {
                 ModelTurn.updateBody(this, previousBody, rate);
             }
         }

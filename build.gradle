@@ -27,6 +27,7 @@ archivesBaseName = 'lepidodendron'
 sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8' // Need this here so eclipse task generates correctly.
 
 tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
     options.incremental = true
 }
 

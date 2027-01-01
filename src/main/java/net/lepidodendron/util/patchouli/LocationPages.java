@@ -19,6 +19,7 @@ import java.util.*;
 /** Final page declaration in an entry. Expand it while Patchouli builds the book. */
 public class LocationPages extends BookPage {
     private String dimensionLife, dimid;
+    private EntityLists.PrecambrianEon precambrianEon;
     private String mob, subject, biome, registry, heading, lifeGroup, minecraftSection;
     private boolean chinese;
 
@@ -72,6 +73,12 @@ public class LocationPages extends BookPage {
         }
         if (biomeIndex != null) {
             appendBiomeIndex(pages);
+            return;
+        }
+        if (precambrianEon != null) {
+            Set<String> ids = new LinkedHashSet<>();
+            collectMobileEntries(DimensionSpawns.entries(EntityLists.precambrianMobs(precambrianEon)), ids);
+            appendRows(pages, heading, ids, DimensionSpawns.spawnsEmpty);
             return;
         }
         if (lifeBiomes != null) {
@@ -138,13 +145,17 @@ public class LocationPages extends BookPage {
     private boolean collectMobile(String registry, Set<String> mobile) {
         Biome installed = ForgeRegistries.BIOMES.getValue(new ResourceLocation(registry));
         if (installed != null) {
-            for (DimensionSpawns.PPEntry row : BiomeSpawns.entries(registry, installed, index().mobNames)) {
-                String link = row.getEntry();
-                int end = link.indexOf(')');
-                if (link.startsWith("$(l:mobs/") && end > 4) mobile.add(link.substring(4, end));
-            }
+            collectMobileEntries(BiomeSpawns.entries(registry, installed, index().mobNames), mobile);
         }
         return installed != null;
+    }
+
+    private static void collectMobileEntries(List<DimensionSpawns.PPEntry> entries, Set<String> mobile) {
+        for (DimensionSpawns.PPEntry row : entries) {
+            String link = row.getEntry();
+            int end = link.indexOf(')');
+            if (link.startsWith("$(l:mobs/") && end > 4) mobile.add(link.substring(4, end));
+        }
     }
 
     private static String minecraftHeading(Place place) {

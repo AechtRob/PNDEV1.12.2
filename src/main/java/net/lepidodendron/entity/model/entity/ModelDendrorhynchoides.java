@@ -251,8 +251,7 @@ public class ModelDendrorhynchoides extends ModelBasePalaeopedia {
             return;
         }
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
-        if (lead != 0F) applyHeadLead(lead, false, neck, Head);
+        enableBodyTurn(entity);
         this.main.render(f5);
     }
 

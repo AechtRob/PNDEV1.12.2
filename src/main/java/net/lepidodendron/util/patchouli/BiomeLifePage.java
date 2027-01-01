@@ -48,11 +48,9 @@ public class BiomeLifePage implements IComponentProcessor {
     }
 
     // Use the same group-first entry names on the dimension and biome lists.
-    static String groupedPlantLink(String icon, String fossil) {
+    static String groupedPlantLink(String icon) {
         String id = icon.substring("paleopedia:textures/items/".length(), icon.length() - "_icon.png".length());
         if (id.indexOf(':') >= 0) return null;
-        // Both Caytoniales share an icon but have separate book entries.
-        if ("caytoniales".equals(id) && "lepidodendron:caytoniales_2".equals(fossil)) id = "caytoniales_2";
         String path = "plants/" + id;
         BookEntry plant = entry(path);
         if (plant == null) return null;

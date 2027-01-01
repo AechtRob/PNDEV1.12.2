@@ -196,6 +196,7 @@ public class EntityPrehistoricFloraApatosaurus extends EntityPrehistoricFloraLan
 		return true;
 	}
 
+	@Override
 	public float getAISpeedLand() {
 		float speedBase = 0.45F;
 		if (this.getTicks() < 0) {

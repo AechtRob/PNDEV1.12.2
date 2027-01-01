@@ -2,6 +2,7 @@ package net.lepidodendron.entity.model.llibraryextensions;
 
 import net.ilexiconn.llibrary.client.model.tools.AdvancedModelBase;
 import net.ilexiconn.llibrary.client.model.tools.AdvancedModelRenderer;
+import net.minecraft.client.model.ModelRenderer;
 import net.minecraft.util.math.MathHelper;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
@@ -9,6 +10,41 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 @SideOnly(Side.CLIENT)
 public class AdvancedModelBaseExtended extends AdvancedModelBase {
     private float movementScale = 1.0F;
+
+    // The renderer reuses the same boxes for every animal. LLibrary saves the
+    // rotations, offsets and pivots, but leaves scale untouched on pose reset.
+    private float[] defaultScales;
+
+    @Override
+    public void updateDefaultPose() {
+        super.updateDefaultPose();
+        defaultScales = new float[boxList.size() * 3];
+        for (int i = 0; i < boxList.size(); i++) {
+            ModelRenderer box = boxList.get(i);
+            if (box instanceof AdvancedModelRenderer) {
+                AdvancedModelRenderer part = (AdvancedModelRenderer) box;
+                defaultScales[i * 3] = part.scaleX;
+                defaultScales[i * 3 + 1] = part.scaleY;
+                defaultScales[i * 3 + 2] = part.scaleZ;
+            }
+        }
+    }
+
+    @Override
+    public void resetToDefaultPose() {
+        // Reset each part once, in the same pass as its scale.
+        for (int i = 0; i < boxList.size(); i++) {
+            ModelRenderer box = boxList.get(i);
+            if (box instanceof AdvancedModelRenderer) {
+                AdvancedModelRenderer part = (AdvancedModelRenderer) box;
+                part.resetToDefaultPose();
+                int index = i * 3;
+                if (defaultScales != null && index < defaultScales.length) {
+                    part.setScale(defaultScales[index], defaultScales[index + 1], defaultScales[index + 2]);
+                }
+            }
+        }
+    }
 
     /**
      * Moves this box up and down (rotationPointY). Useful for bodies.

@@ -1006,8 +1006,7 @@ public class ModelPalaeocampa extends ModelBasePalaeopedia {
 
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
-        float lead = headLead(entity);
-        if (lead != 0F) applyHeadLead(lead, false, neck, head);
+        enableBodyTurn(entity);
         this.body.render(f5);
     }
     public void renderStaticFloor(float f) {

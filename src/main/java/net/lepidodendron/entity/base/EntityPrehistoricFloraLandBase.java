@@ -5,6 +5,7 @@ import net.ilexiconn.llibrary.client.model.tools.ChainBuffer;
 import net.ilexiconn.llibrary.server.animation.Animation;
 import net.lepidodendron.block.BlockNest;
 import net.lepidodendron.entity.EntityPrehistoricFloraDiictodon;
+import net.lepidodendron.entity.util.PathNavigateGroundNoDeepWater;
 import net.lepidodendron.entity.util.PathNavigateGroundNoWater;
 import net.lepidodendron.entity.util.PathNavigateSwimmerTopLayer;
 import net.lepidodendron.item.entities.ItemUnknownEggLand;
@@ -30,6 +31,7 @@ import net.minecraft.network.datasync.EntityDataManager;
 import net.minecraft.pathfinding.NodeProcessor;
 import net.minecraft.pathfinding.PathNavigate;
 import net.minecraft.pathfinding.PathNodeType;
+import net.minecraft.pathfinding.PathPoint;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumFacing;
@@ -515,7 +517,7 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
     }
 
     // Only the rendered pose should see this. A previous tick's turn must never
-    // feed back into ModelTurn.updateLead or change the synced movement flag.
+    // feed back into ModelTurn.updateMovingBody or change the synced movement flag.
     private int turnWalkTick = -1;
 
     @Override
@@ -1394,6 +1396,22 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
         this.limbSwing += this.limbSwingAmount;
     }
 
+    public boolean canSidestepObstacles() {
+        return this.width >= 1.0F;
+    }
+
+    public double getMaxSidestepDistance() {
+        return width * 0.5D + 1.0D;
+    }
+
+    public float getSidestepSpeedMultiplier() {
+        return 0.75F;
+    }
+
+    public int getSidestepDelay() {
+        return 10;
+    }
+
     public class WanderMoveHelper extends EntityMoveHelper {
 
         private final EntityPrehistoricFloraLandBase EntityBase = EntityPrehistoricFloraLandBase.this;
@@ -1402,7 +1420,178 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
             super(EntityPrehistoricFloraLandBase.this);
         }
 
+        private int blockedTicks, sidestepTicks, retryDelay;
+        private double startX, startZ, goalX, goalZ;
+        private double sideX, sideZ, distanceToClear;
+        private double nextLegX, nextLegZ;
+        private boolean wasStrafing;
+
+        // Test the swept hitbox and the ground along a level, axis-aligned leg.
+        private boolean clearLeg(AxisAlignedBB box, double dx, double dz) {
+            if (EntityBase.world.collidesWithAnyBlock(box.expand(dx, 0, dz))) return false;
+            NodeProcessor nodes = EntityBase.getNavigator().getNodeProcessor();
+            if (nodes == null) return false;
+            int steps = MathHelper.ceil(Math.max(Math.abs(dx), Math.abs(dz)) * 4);
+            BlockPos last = null;
+            for (int i = 1; i <= steps; i++) {
+                BlockPos feet = new BlockPos((box.minX + box.maxX) * 0.5 + dx * i / steps,
+                        box.minY, (box.minZ + box.maxZ) * 0.5 + dz * i / steps);
+                if (feet.equals(last)) continue;
+                last = feet;
+                if (!EntityBase.world.isBlockLoaded(feet)) return false;
+                PathNodeType type = nodes.getPathNodeType(EntityBase.world, feet.getX(), feet.getY(),
+                        feet.getZ(), EntityBase, 1, 1, 1, false, true);
+                if (type == PathNodeType.WATER && EntityBase.getNavigator() instanceof PathNavigateGroundNoDeepWater
+                        && !PathNavigateGroundNoDeepWater.isTooDeep(EntityBase.world, feet)) continue;
+                if (type != PathNodeType.WALKABLE || EntityBase.getPathPriority(type) < 0) return false;
+            }
+            return true;
+        }
+
+        private boolean chooseSidestep() {
+            AxisAlignedBB box = EntityBase.getEntityBoundingBox();
+            double dx = this.posX - EntityBase.posX;
+            double dz = this.posZ - EntityBase.posZ;
+            // Follow the block face. A perpendicular to a diagonal path can point into the wall.
+            boolean alongX = Math.abs(dx) >= Math.abs(dz);
+            double ahead = Math.max(1.0, EntityBase.width * 0.5);
+            double forwardX = alongX ? Math.copySign(ahead, dx) : 0;
+            double forwardZ = alongX ? 0 : Math.copySign(ahead, dz);
+            if (!EntityBase.world.collidesWithAnyBlock(box.expand(forwardX, 0, forwardZ))) return false;
+            double preferred = alongX ? dz : dx;
+            double sign = preferred == 0 ? (EntityBase.getRNG().nextBoolean() ? 1 : -1) : Math.signum(preferred);
+            double limit = getMaxSidestepDistance();
+            // Include exact centres of full-block gaps. A 2.95-wide animal has only
+            // 0.025 blocks of tolerance on either side of a three-block opening.
+            double lateral = alongX ? EntityBase.posZ : EntityBase.posX;
+            for (int i = 1; i <= MathHelper.ceil(limit * 4); i++) {
+                double reach = Math.min(limit, i * 0.25);
+                for (int sample = 0; sample < 4; sample++) {
+                    double offset = reach * (sample % 2 == 0 ? sign : -sign);
+                    if (sample < 2) {
+                        offset = Math.round((lateral + offset) * 2) * 0.5 - lateral;
+                        if (Math.abs(offset) > reach || Math.abs(offset) <= (i - 1) * 0.25) continue;
+                    }
+                    double distance = Math.abs(offset);
+                    double x = alongX ? 0 : offset;
+                    double z = alongX ? offset : 0;
+                    if (!clearLeg(box, x, z) || !clearLeg(box.offset(x, 0, z), forwardX, forwardZ)) continue;
+                    sideX = x / distance;
+                    sideZ = z / distance;
+                    distanceToClear = distance;
+                    startX = EntityBase.posX;
+                    startZ = EntityBase.posZ;
+                    // Stay aligned until the rear of the hitbox clears a one-block doorway.
+                    double through = EntityBase.width + 1.05;
+                    double throughX = Math.signum(forwardX) * through;
+                    double throughZ = Math.signum(forwardZ) * through;
+                    boolean narrow = EntityBase.world.collidesWithAnyBlock(box.offset(x + sideX * 0.125, 0,
+                            z + sideZ * 0.125).expand(forwardX, 0, forwardZ));
+                    if (narrow && clearLeg(box.offset(x, 0, z), throughX, throughZ)) {
+                        forwardX = throughX;
+                        forwardZ = throughZ;
+                        ahead = through;
+                    }
+                    nextLegX = forwardX;
+                    nextLegZ = forwardZ;
+                    PathPoint destination = EntityBase.getNavigator().getPath().getFinalPathPoint();
+                    goalX = destination.x;
+                    goalZ = destination.z;
+                    sidestepTicks = 10 + MathHelper.ceil((distance + ahead) / Math.max(0.02, sidestepSpeed()));
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        private double sidestepSpeed() {
+            return 0.4D * this.speed * getAISpeedLand() * getSidestepSpeedMultiplier();
+        }
+
+        private boolean trySidestep() {
+            if (wasStrafing) EntityBase.setMoveStrafing(0);
+            if (retryDelay > 0) retryDelay--;
+            if ((sidestepTicks == 0 && (!EntityBase.collidedHorizontally || retryDelay > 0))
+                    || action != Action.MOVE_TO || speed <= 0 || !EntityBase.onGround || EntityBase.isRiding()
+                    || EntityBase.isBeingRidden() || EntityBase.isInLava() || EntityBase.isOnLadder()
+                    || EntityBase.getNavigator().noPath() || EntityBase.aimingThisTick()
+                    || EntityBase.isAnimationDirectionLocked(EntityBase.getAnimation()) || animationStopsTravel()) {
+                blockedTicks = sidestepTicks = 0;
+                return false;
+            }
+
+            if (sidestepTicks == 0) {
+                if (blockedTicks == 0 || EntityBase.getDistanceSq(startX, EntityBase.posY, startZ) > 0.01D) {
+                    startX = EntityBase.posX;
+                    startZ = EntityBase.posZ;
+                    blockedTicks = 1;
+                    return false;
+                }
+                if (++blockedTicks < getSidestepDelay()) return false;
+                blockedTicks = 0;
+                if (!chooseSidestep()) {
+                    retryDelay = 20;
+                    EntityBase.getNavigator().updatePath();
+                    return false;
+                }
+            }
+
+            // The next waypoint can change while rounding the corner. Only cancel for a new destination.
+            PathPoint destination = EntityBase.getNavigator().getPath().getFinalPathPoint();
+            if (Math.abs(goalX - destination.x) > 1 || Math.abs(goalZ - destination.z) > 1) {
+                sidestepTicks = 0;
+                return false;
+            }
+            double remaining = distanceToClear - (EntityBase.posX - startX) * sideX - (EntityBase.posZ - startZ) * sideZ;
+            if (remaining <= 0.005) {
+                if (nextLegX == 0 && nextLegZ == 0) {
+                    // Discard this tick's old waypoint before asking for a route from the clear side.
+                    sidestepTicks = 0;
+                    action = Action.WAIT;
+                    EntityBase.getNavigator().updatePath();
+                    return false;
+                }
+                // Brake before turning so momentum cannot carry us into the opposite post.
+                if (Math.abs(EntityBase.motionX * sideX + EntityBase.motionZ * sideZ) > 0.003D) {
+                    remaining = 0;
+                } else {
+                    // Walk the forward leg we checked before surrendering control to the navigator.
+                    startX = EntityBase.posX;
+                    startZ = EntityBase.posZ;
+                    sideX = Math.signum(nextLegX);
+                    sideZ = Math.signum(nextLegZ);
+                    distanceToClear = Math.abs(nextLegX) + Math.abs(nextLegZ);
+                    nextLegX = nextLegZ = 0;
+                    remaining = distanceToClear;
+                }
+            }
+            if (!clearLeg(EntityBase.getEntityBoundingBox(), sideX * remaining, sideZ * remaining)) {
+                sidestepTicks = 0;
+                retryDelay = 20;
+                EntityBase.getNavigator().updatePath();
+                return false;
+            }
+            // Convert the chosen world direction to vanilla's local forward/strafe inputs.
+            float yaw = EntityBase.rotationYaw * 0.017453292F;
+            float sin = MathHelper.sin(yaw), cos = MathHelper.cos(yaw);
+            // strafe() resets speed to 0.25, so preserve the scaled navigation speed first.
+            double speedScale = this.speed * 0.4D * getSidestepSpeedMultiplier();
+            // Steer with vanilla inputs, subtracting the speed already carried from the last tick.
+            double acceleration = Math.max(0.001, sidestepSpeed() * 0.98D);
+            double desired = Math.min(remaining, acceleration);
+            double inputX = (sideX * desired - EntityBase.motionX) / acceleration;
+            double inputZ = (sideZ * desired - EntityBase.motionZ) / acceleration;
+            strafe((float)(inputZ * cos - inputX * sin), (float)(inputX * cos + inputZ * sin));
+            this.speed = speedScale;
+            if (--sidestepTicks == 0) {
+                retryDelay = 20;
+                EntityBase.getNavigator().updatePath();
+            }
+            return true;
+        }
+
         public void onUpdateMoveHelper() {
+            wasStrafing = canSidestepObstacles() && trySidestep();
 
             if (this.action == Action.STRAFE) {
                 //float f = (float) this.EntityBase.getEntityAttribute(SharedMonsterAttributes.MOVEMENT_SPEED).getAttributeValue();
@@ -1425,7 +1614,8 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                 float f8 = f3 * f6 + f2 * f5;
                 PathNavigate pathnavigate = this.EntityBase.getNavigator();
 
-                if (pathnavigate != null) {
+                // The sidestep has already checked the entire route with the entity-aware node processor.
+                if (!wasStrafing && pathnavigate != null) {
                     NodeProcessor nodeprocessor = pathnavigate.getNodeProcessor();
 
                     if (nodeprocessor != null && nodeprocessor.getPathNodeType(this.EntityBase.world, MathHelper.floor(this.EntityBase.posX + (double) f7), MathHelper.floor(this.EntityBase.posY), MathHelper.floor(this.EntityBase.posZ + (double) f8)) != PathNodeType.WALKABLE) {
@@ -1446,7 +1636,8 @@ public abstract class EntityPrehistoricFloraLandBase extends EntityPrehistoricFl
                 double d2 = this.posY - this.EntityBase.posY;
                 double heightfactor = Math.max(0, Math.ceil(this.EntityBase.height) - 2);
                 double d3 = d0 * d0 + d2 * d2 + d1 * d1;
-                d2 = d2 + heightfactor;
+                // A tall body does not make a level waypoint an uphill jump.
+                if (!canSidestepObstacles()) d2 += heightfactor;
 
                 if (d3 < 2.500000277905201E-7D) {
                     this.EntityBase.setMoveForward(0.0F);

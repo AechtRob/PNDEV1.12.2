@@ -19,6 +19,15 @@ import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
+import net.minecraft.client.renderer.OpenGlHelper;
+import net.minecraft.client.renderer.RenderHelper;
+import net.minecraft.client.renderer.entity.RenderLivingBase;
+import net.minecraft.util.math.Vec3d;
+import net.minecraftforge.client.event.RenderWorldLastEvent;
+import net.minecraftforge.fml.common.eventhandler.EventPriority;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
 import java.util.Collections;
 import java.util.IdentityHashMap;
 import java.util.Map;
@@ -30,7 +39,6 @@ import java.util.Set;
 public enum MobRenderPass {
     NORMAL, BODY_ONLY, LAYERS_ONLY, WHOLE;
 
-    // No entity references, queues or per-frame sorting. Unknown classes use the vanilla pass.
     private static final Map<Class<?>, MobRenderPass> MODES = new IdentityHashMap<>();
     private static final Set<Class<?>> LAYERS = Collections.newSetFromMap(new IdentityHashMap<>());
     private static boolean sawLatePass;
@@ -55,18 +63,9 @@ public enum MobRenderPass {
                 EntityPrehistoricFloraEulithota.class,
                 EntityPrehistoricFloraGemmactena.class,
                 EntityPrehistoricFloraIchnusa.class,
-                EntityPrehistoricFloraJellyfish1.class,
-                EntityPrehistoricFloraJellyfish2.class,
-                EntityPrehistoricFloraJellyfish3.class,
-                EntityPrehistoricFloraJellyfish4.class,
-                EntityPrehistoricFloraJellyfish5.class,
-                EntityPrehistoricFloraJellyfish6.class,
-                EntityPrehistoricFloraJellyfish7.class,
-                EntityPrehistoricFloraJellyfish_Palaeo1.class,
                 EntityPrehistoricFloraJellyfish_Palaeo2.class,
                 EntityPrehistoricFloraJellyfish_Palaeo3.class,
                 EntityPrehistoricFloraJellyfish_Palaeo4.class,
-                EntityPrehistoricFloraJellyfish_Precambrian.class,
                 EntityPrehistoricFloraMedusina.class,
                 EntityPrehistoricFloraNimbia.class,
                 EntityPrehistoricFloraOctomedusa.class,
@@ -78,6 +77,15 @@ public enum MobRenderPass {
                 EntityPrehistoricFloraSemaeostomites.class,
                 EntityPrehistoricFloraThaumactena.class);
         register(LAYERS_ONLY,
+                EntityPrehistoricFloraJellyfish_Palaeo1.class,
+                EntityPrehistoricFloraJellyfish_Precambrian.class,
+                EntityPrehistoricFloraJellyfish1.class,
+                EntityPrehistoricFloraJellyfish2.class,
+                EntityPrehistoricFloraJellyfish3.class,
+                EntityPrehistoricFloraJellyfish4.class,
+                EntityPrehistoricFloraJellyfish5.class,
+                EntityPrehistoricFloraJellyfish6.class,
+                EntityPrehistoricFloraJellyfish7.class,
                 EntityPrehistoricFloraArchaboilus.class,
                 EntityPrehistoricFloraArgentinala.class,
                 EntityPrehistoricFloraCanadia.class,
@@ -156,6 +164,7 @@ public enum MobRenderPass {
                 LayerMeganeuropsisWing.class,
                 LayerMegasecopteraWing.class,
                 LayerNamurotypusWing.class,
+                LayerJellyfishBell.class,
                 LayerLacewingWing.class,
                 LayerOdaraiaShell.class,
                 LayerPalaeoctenophoraBody.class,
@@ -177,6 +186,82 @@ public enum MobRenderPass {
                 LayerTitanopteraWing.class);
     }
 
+    // Collect only visible pass-1 draws. Keep each mob's layers in their original order.
+    private static final List<LateDraw<?>> pending = new ArrayList<>();
+    private static final Comparator<LateDraw<?>> BACK_TO_FRONT = Comparator
+            .comparingDouble((LateDraw<?> draw) -> draw.distanceSquared).reversed()
+            .thenComparingInt(draw -> draw.mob.getEntityId());
+    private static LateDraw<?> drawing;
+
+    private static final class LateDraw<T extends EntityLivingBase> {
+        final RenderLivingBase<T> renderer;
+        final T mob;
+        final MobRenderPass mode;
+        final double x, y, z, distanceSquared;
+        final float yaw, partial, lightX, lightY;
+
+        LateDraw(RenderLivingBase<T> renderer, T mob, MobRenderPass mode, double x, double y,
+                 double z, float yaw, float partial) {
+            this.renderer = renderer;
+            this.mob = mob;
+            this.mode = mode;
+            this.x = x;
+            this.y = y;
+            this.z = z;
+            this.yaw = yaw;
+            this.partial = partial;
+            lightX = OpenGlHelper.lastBrightnessX;
+            lightY = OpenGlHelper.lastBrightnessY;
+            // Render coordinates are already interpolated and relative to the view entity.
+            // The camera offset accounts for eye height and third-person views.
+            Vec3d camera = ActiveRenderInfo.getCameraPosition();
+            distanceSquared = camera.squareDistanceTo(x, y + mob.height * 0.5D, z);
+        }
+
+        void render() {
+            OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, lightX, lightY);
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            renderer.doRender(mob, x, y, z, yaw, partial);
+        }
+    }
+
+    static <T extends EntityLivingBase> boolean defer(RenderLivingBase<T> renderer, T mob,
+            double x, double y, double z, float yaw, float partial) {
+        if (!enabled || drawing != null || MinecraftForgeClient.getRenderPass() != 1) return false;
+        MobRenderPass mode = mode(mob);
+        if (mode == NORMAL) return false;
+        pending.add(new LateDraw<>(renderer, mob, mode, x, y, z, yaw, partial));
+        return true;
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void drawBackToFront(RenderWorldLastEvent event) {
+        if (pending.isEmpty() || drawing != null) return;
+        Minecraft client = Minecraft.getMinecraft();
+        float lightX = OpenGlHelper.lastBrightnessX;
+        float lightY = OpenGlHelper.lastBrightnessY;
+        try {
+            pending.sort(BACK_TO_FRONT);
+            // Forge has finished its entity pass and switched off world lighting and fog.
+            GlStateManager.enableFog();
+            RenderHelper.enableStandardItemLighting();
+            client.entityRenderer.enableLightmap();
+            for (LateDraw<?> draw : pending) {
+                if (draw.mob.world != client.world) continue;
+                drawing = draw;
+                draw.render();
+            }
+        } finally {
+            drawing = null;
+            pending.clear();
+            restore();
+            OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, lightX, lightY);
+            client.entityRenderer.disableLightmap();
+            RenderHelper.disableStandardItemLighting();
+            GlStateManager.disableFog();
+        }
+    }
+
     private static void register(MobRenderPass mode, Class<?>... types) {
         for (Class<?> type : types) MODES.put(type, mode);
     }
@@ -184,6 +269,8 @@ public enum MobRenderPass {
     @SubscribeEvent
     public static void beginFrame(TickEvent.RenderTickEvent event) {
         if (event.phase != TickEvent.Phase.START) return;
+        // Discard any abandoned view before collecting a new frame.
+        pending.clear();
         // Probe with a complete single-pass frame before relying on pass 1.
         int setting = LepidodendronConfig.translucentMobRendering;
         enabled = sawLatePass && (setting == 2 || (setting == 1 && !FMLClientHandler.instance().hasOptifine()));
@@ -218,6 +305,7 @@ public enum MobRenderPass {
     }
 
     public static MobRenderPass current(Entity entity) {
+        if (drawing != null && drawing.mob == entity) return drawing.mode;
         if (!enabled) return NORMAL;
         int pass = MinecraftForgeClient.getRenderPass();
         if (pass != 0 && pass != 1) return NORMAL;

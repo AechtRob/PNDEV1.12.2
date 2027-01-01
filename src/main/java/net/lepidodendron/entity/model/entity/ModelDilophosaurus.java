@@ -633,8 +633,7 @@ public class ModelDilophosaurus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         animate((IAnimatedEntity) entity, f, f1, f2, f3, f4, f5);
-        float lead = headLead(entity);
-        if (lead != 0F) applyHeadLead(lead, false, Neck1, Neck2, Neck3, Head);
+        enableBodyTurn(entity);
         this.Dilophosaurus.render(f5);
     }
     public void renderStaticWall(float f) {

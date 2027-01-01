@@ -184,6 +184,8 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
     }
 
     private int stalledFlightTicks;
+    private int flightRecoveryTicks;
+    private Vec3d flightRecoveryTarget;
     private double flightCheckX, flightCheckY, flightCheckZ;
 
     // getPosition() is at eye height. Use the bottom of the hitbox for landings,
@@ -201,10 +203,23 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         return true;
     }
 
+    private boolean canRecoverFlight() {
+        return isReallyFlying() && isEntityAlive() && !isAIDisabled() && !isInWater() && !isInLava()
+                && !isRiding() && !isBeingRidden() && !getLeashed() && !getLaying() && inPFLove <= 0
+                && getAnimation() != UNFLY_ANIMATION && !isAnimationDirectionLocked(getAnimation())
+                && !animationStopsTravel();
+    }
+
     private void checkFlightProgress() {
-        if (!isReallyFlying() || !isEntityAlive() || isAIDisabled() || isInWater() || isInLava()
-                || isRiding() || isBeingRidden() || getLeashed() || getLaying() || inPFLove > 0
-                || getAnimation() != NO_ANIMATION || getAttackTarget() != null) {
+        if (!canRecoverFlight()) {
+            flightRecoveryTicks = 0;
+            stalledFlightTicks = 0;
+            return;
+        }
+        if (flightRecoveryTicks > 0) {
+            if (getDistanceSq(flightCheckX, flightCheckY, flightCheckZ) >= 4.0D) {
+                flightRecoveryTicks = 0;
+            }
             stalledFlightTicks = 0;
             return;
         }
@@ -218,7 +233,10 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         if (++stalledFlightTicks < 40) return;
         stalledFlightTicks = 0;
 
-        // A stationary flier has no gravity. Reissue movement even if the saved target is stale.
+        // Try a supported landing before steering away from a stale target.
+        flightCheckX = posX;
+        flightCheckY = posY;
+        flightCheckZ = posZ;
         getNavigator().clearPath();
         setFlyTarget(null);
         if (attachToFloor()) {
@@ -227,6 +245,11 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
         }
 
         selectNavigator();
+        if (!checkFlyConditions()) {
+            sitCooldown = 0;
+            sidewaysTries = 0;
+            return;
+        }
         for (int i = 0; i < 9; i++) {
             int dx = i == 0 ? 0 : rand.nextInt(9) - 4;
             int dy = i == 0 ? 4 : rand.nextInt(5) - 2;
@@ -235,9 +258,28 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
             BlockPos target = new BlockPos(posX + dx, posY + dy, posZ + dz);
             if (!world.isBlockLoaded(target) || !world.isAirBlock(target)) continue;
             if (!world.getCollisionBoxes(this, getEntityBoundingBox().expand(dx, dy, dz)).isEmpty()) continue;
-            getMoveHelper().setMoveTo(posX + dx, posY + dy, posZ + dz, 1.0D);
+            flightRecoveryTarget = new Vec3d(posX + dx, posY + dy, posZ + dz);
+            flightRecoveryTicks = 20;
             return;
         }
+    }
+
+    // Apply after the AI and move helper, but still move through normal block collision.
+    private void steerFlightRecovery() {
+        if (flightRecoveryTicks <= 0) return;
+        if (!canRecoverFlight() || !checkFlyConditions()) {
+            flightRecoveryTicks = 0;
+            return;
+        }
+        Vec3d step = flightRecoveryTarget.subtract(getPositionVector()).normalize().scale(0.2D);
+        if (!world.getCollisionBoxes(this, getEntityBoundingBox().expand(step.x, step.y, step.z)).isEmpty()) {
+            flightRecoveryTicks = 0;
+            return;
+        }
+        motionX = step.x;
+        motionY = step.y;
+        motionZ = step.z;
+        flightRecoveryTicks--;
     }
 
     public boolean isReallyFlying() {
@@ -246,6 +288,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
 
     @Override
     public void onUpdate() {
+        float previousBody = renderYawOffset;
         super.onUpdate();
 
         if (!world.isRemote) {
@@ -259,11 +302,22 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
             }
         }
 
-        if (world.isRemote) {
-            if (this.getAttachmentPos() != null) {
-                int hhh = 1;
+        // Flight steering can face food or prey while momentum still carries us elsewhere.
+        // Use the client's actual displacement after movement and normal body turning.
+        if (world.isRemote && isReallyFlying() && getAnimation() != UNFLY_ANIMATION
+                && ticksExisted > 1 && isEntityAlive() && !isRiding() && !isAIDisabled()
+                && !isInWater() && !isInLava()) {
+            double dx = posX - prevPosX;
+            double dy = posY - prevPosY;
+            double dz = posZ - prevPosZ;
+            prevRenderYawOffset = MathHelper.wrapDegrees(previousBody);
+            renderYawOffset = prevRenderYawOffset;
+            // Ignore tiny tracking corrections and almost vertical climbs or dives.
+            if (dx * dx + dz * dz > Math.max(0.0004D, dy * dy * 0.01D)) {
+                float heading = (float) Math.toDegrees(Math.atan2(-dx, dz));
+                renderYawOffset = ModelTurn.step(prevRenderYawOffset, heading, 45F);
             }
-
+            followingBodyTurn = false;
         }
 
         if (this.getAttachmentPos() != null) {
@@ -1006,6 +1060,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                 }
 
                 this.moveRelative(strafe, vertical, forward, 0.02F);
+                steerFlightRecovery();
                 float f = 0.91F;
 
                 this.move(MoverType.SELF, this.motionX, this.motionY, this.motionZ);
@@ -1044,7 +1099,7 @@ public abstract class EntityPrehistoricFloraLandClimbingFlyingWalkingBase extend
                 motionY = getClimbSpeed();
             }
             else {
-                if (this.getAttachmentFacing() != EnumFacing.UP) {
+                if (getAttachmentPos() != null && this.getAttachmentFacing() != EnumFacing.UP) {
                     this.motionY = 0;
                 }
             }

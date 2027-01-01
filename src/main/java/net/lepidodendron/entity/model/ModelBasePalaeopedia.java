@@ -2,7 +2,7 @@ package net.lepidodendron.entity.model;
 
 import net.lepidodendron.entity.model.llibraryextensions.AdvancedModelBaseExtended;
 
-import net.ilexiconn.llibrary.client.model.tools.AdvancedModelRenderer;
+import net.lepidodendron.entity.base.EntityPrehistoricFloraTurningBase;
 import net.minecraft.block.material.Material;
 import net.minecraft.entity.Entity;
 import java.util.function.Supplier;
@@ -10,27 +10,11 @@ import net.minecraft.util.math.AxisAlignedBB;
 
 public abstract class ModelBasePalaeopedia extends AdvancedModelBaseExtended {
 
-    // Ordered from the base of the neck to the head. Use each model's faceTarget
-    // so rotated rigs keep their own yaw axis. Ordinary looking is independent.
-    protected void applyHeadLead(float lead, boolean longNeck, AdvancedModelRenderer... joints) {
-        if (joints.length == 1) {
-            faceTarget(lead * 0.7F, 0F, 1F, joints);
-            return;
+    // Keep the existing body-turn opt-in independent of head or neck animation.
+    protected static void enableBodyTurn(Entity entity) {
+        if (entity instanceof EntityPrehistoricFloraTurningBase) {
+            ((EntityPrehistoricFloraTurningBase) entity).enableBodyTurn();
         }
-        float total = lead * (longNeck ? 1.2F : joints.length == 2 ? 0.9F : 1F);
-        AdvancedModelRenderer[] joint = new AdvancedModelRenderer[1];
-        for (int i = 0; i < joints.length; i++) {
-            // Weight the base most heavily so the head travels sideways early in a turn.
-            float position = (float) i / (joints.length - 1);
-            float bias = joints.length == 2 ? 0.3F : 0.85F;
-            float weight = (1F + bias * (1F - 2F * position)) / joints.length;
-            joint[0] = joints[i];
-            faceTarget(total * weight, 0F, 1F, joint);
-        }
-    }
-
-    protected static float headLead(Entity entity) {
-        return net.lepidodendron.entity.base.ModelTurn.headLead(entity);
     }
 
     // A surface breach can leave the entity origin in air. Only use the dry

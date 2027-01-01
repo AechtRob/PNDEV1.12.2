@@ -863,15 +863,11 @@ public class ModelOlorotitan extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraOlorotitan entityOlorotitan = (EntityPrehistoricFloraOlorotitan) e;
 
-        float lead = 1.1F * headLead(e);
-        // Retain natural looking on gentle turns. Bend from the base of the neck
-        // so the head moves sideways as well as turning on its own pivot.
-        float look = f3;
-        this.faceTarget(look + 2.5F * lead, f4, 10, neck1);
-        this.faceTarget(look + 2.5F * lead, f4, 10, neck2);
-        this.faceTarget(look + 1.5F * lead, f4, 10, neck3);
-        this.faceTarget(lead, 0F, 10, neck4);
-        this.faceTarget(look + 2.5F * lead, f4, 10, head);
+        enableBodyTurn(e);
+        this.faceTarget(f3, f4, 10, neck3);
+        this.faceTarget(f3, f4, 10, neck2);
+        this.faceTarget(f3, f4, 10, neck1);
+        this.faceTarget(f3, f4, 10, head);
 
         AdvancedModelRenderer[] Tail = {this.tail1, this.tail2, this.tail3, this.tail4, this.tail5};
         AdvancedModelRenderer[] Neck = {this.neck3, this.neck2, this.neck1, this.head};

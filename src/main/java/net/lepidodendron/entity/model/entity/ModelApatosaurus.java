@@ -711,16 +711,14 @@ public class ModelApatosaurus extends ModelBasePalaeopedia {
 
         EntityPrehistoricFloraApatosaurus apato = (EntityPrehistoricFloraApatosaurus) e;
 
-        // Turn from the base first so the head travels sideways ahead of the body.
-        // Keep the ordinary look and pitch weights when walking straight.
-        float lead = 1.2F * headLead(e);
-        this.faceTarget(f3 + 3F * lead, f4, 12, neck1);
-        this.faceTarget(f3 + 3F * lead, f4, 12, neck2);
-        this.faceTarget(f3 + 2.4F * lead, f4, 12, neck3);
-        this.faceTarget(f3 + 0.8F * lead, f4, 8, neck4);
-        this.faceTarget(f3 + 0.6F * lead, f4, 8, neck5);
-        this.faceTarget(f3 + 0.4F * lead, f4, 8, neck6);
-        this.faceTarget(f3 + 0.6F * lead, f4, 8, head);
+        enableBodyTurn(e);
+        this.faceTarget(f3, f4, 12, neck1);
+        this.faceTarget(f3, f4, 12, neck2);
+        this.faceTarget(f3, f4, 12, neck3);
+        this.faceTarget(f3, f4, 8, neck4);
+        this.faceTarget(f3, f4, 8, neck5);
+        this.faceTarget(f3, f4, 8, neck6);
+        this.faceTarget(f3, f4, 8, head);
 
         boolean isBaby = apato.getJuvenile();
 

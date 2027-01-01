@@ -37,6 +37,10 @@ public class DimensionSpawns {
             mobList = spawnListJoiner.toArray(mobList);
         }
 
+        return entries(mobList);
+    }
+
+    static List<PPEntry> entries(String[] mobList) {
         ObjectArrayList<DimensionSpawns.PPEntry> spawnListInterim = new ObjectArrayList<PPEntry>();
         if (mobList.length >= 1) {
             for (String entry : mobList) {

@@ -8,6 +8,30 @@ import org.apache.commons.lang3.ArrayUtils;
 
 public class EntityLists {
     
+    public enum PrecambrianEon { HADEAN, ARCHEAN, PROTEROZOIC }
+
+    public static String[] precambrianMobs(PrecambrianEon eon) {
+        switch (eon) {
+            case HADEAN: return SpawnerConfigsPrecambrian.dimHadeanMobsPF;
+            case ARCHEAN: return SpawnerConfigsPrecambrian.dimArcheanMobsPF;
+            case PROTEROZOIC:
+                String[] mobs = new String[0];
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimPaleoproterozoicMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimMesoproterozoicMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimCryogenianMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimTonianMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranSparseSeaMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranTrenchMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranExtremeHillsMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranStromatolitePavementMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranFrondoseMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranShallowSeaMobsPF);
+                mobs = ArrayUtils.addAll(mobs, SpawnerConfigsPrecambrian.dimEdiacaranShallowReefMobsPF);
+                return mobs;
+            default: throw new IllegalArgumentException("Unknown Precambrian eon " + eon);
+        }
+    }
+
     public static String[] mobStringInDimension(int dimid) {
         String[] MobString = new String[0];
         switch (dimid) {
@@ -15,19 +39,9 @@ public class EntityLists {
                 return MobString;
 
             case 0: //Precambrian
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimHadeanMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimArcheanMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimPaleoproterozoicMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimMesoproterozoicMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimCryogenianMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimTonianMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranSparseSeaMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranTrenchMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranExtremeHillsMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranStromatolitePavementMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranFrondoseMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranShallowSeaMobsPF);
-                MobString = ArrayUtils.addAll(MobString, SpawnerConfigsPrecambrian.dimEdiacaranShallowReefMobsPF);
+                for (PrecambrianEon eon : PrecambrianEon.values()) {
+                    MobString = ArrayUtils.addAll(MobString, precambrianMobs(eon));
+                }
                 return MobString;
 
             case 1: //Cambrian

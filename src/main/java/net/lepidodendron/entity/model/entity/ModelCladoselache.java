@@ -354,8 +354,8 @@ public class ModelCladoselache extends ModelBasePalaeopedia {
         this.body5.rotateAngleX = (float) Math.toRadians(10);
         this.jaw.rotateAngleX = (float) Math.toRadians(25);
         this.body.offsetY = -0.3F;
-        this.body.offsetZ = 0.2F;
-        this.body.offsetX = -0.25F;
+        this.body.offsetZ = -0.02F;
+        this.body.offsetX = 0.0F;
         this.body.render(0.01F);
         this.resetToDefaultPose();
     }

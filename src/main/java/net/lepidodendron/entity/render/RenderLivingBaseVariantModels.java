@@ -1,7 +1,5 @@
 package net.lepidodendron.entity.render;
 
-import net.lepidodendron.entity.base.ModelTurn;
-
 import com.google.common.collect.Lists;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
@@ -94,6 +92,7 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
 
     public void doRender(T entity, double x, double y, double z, float entityYaw, float partialTicks)
     {
+        if (!renderOutlines && MobRenderPass.defer(this, entity, x, y, z, entityYaw, partialTicks)) return;
         if (net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(new net.minecraftforge.client.event.RenderLivingEvent.Pre<T>(entity, (RenderLivingBase)this, partialTicks, x, y, z))) return;
         GlStateManager.pushMatrix();
         GlStateManager.disableCull();
@@ -106,14 +105,12 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
         {
             float f = this.interpolateRotation(entity.prevRenderYawOffset, entity.renderYawOffset, partialTicks);
             float f1 = this.interpolateRotation(entity.prevRotationYawHead, entity.rotationYawHead, partialTicks);
-            float f2 = f1 - f;
 
             if (shouldSit && entity.getRidingEntity() instanceof EntityLivingBase)
             {
                 EntityLivingBase entitylivingbase = (EntityLivingBase)entity.getRidingEntity();
                 f = this.interpolateRotation(entitylivingbase.prevRenderYawOffset, entitylivingbase.renderYawOffset, partialTicks);
-                f2 = f1 - f;
-                float f3 = MathHelper.wrapDegrees(f2);
+                float f3 = MathHelper.wrapDegrees(f1 - f);
 
                 if (f3 < -85.0F)
                 {
@@ -131,8 +128,6 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 {
                     f += f3 * 0.2F;
                 }
-
-                f2 = f1 - f;
             }
 
             float f7 = entity.prevRotationPitch + (entity.rotationPitch - entity.prevRotationPitch) * partialTicks;
@@ -157,11 +152,10 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 {
                     f5 = 1.0F;
                 }
-                ModelTurn.Look look = ModelTurn.look(entity);
-                f2 = look.yaw(partialTicks);
-                f7 = look.pitch(partialTicks);
             }
 
+            // Use the final body angle, including any riding adjustment.
+            float f2 = MathHelper.wrapDegrees(f1 - f);
             GlStateManager.enableAlpha();
             this.getModelFromArray(entity).setLivingAnimations(entity, f6, f5, partialTicks);
             this.getModelFromArray(entity).setRotationAngles(f6, f5, f8, f2, f7, f4, entity);

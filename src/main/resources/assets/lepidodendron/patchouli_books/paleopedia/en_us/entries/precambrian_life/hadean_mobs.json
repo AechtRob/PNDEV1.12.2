@@ -6,14 +6,8 @@
   "pages": [
     {
       "type": "lepidodendron:locations",
-      "lifeGroup": "mobs",
       "heading": "Mobile Creatures",
-      "lifeBiomes": {
-        "precambrian_biomes/hadean_craters": "lepidodendron:hadean_craters",
-        "precambrian_biomes/hadean_lava": "lepidodendron:hadean_lava",
-        "precambrian_biomes/hadean_smelts": "lepidodendron:hadean_smelts",
-        "precambrian_biomes/precambrian_biome": "lepidodendron:precambrian_biome"
-      }
+      "precambrianEon": "HADEAN"
     }
   ]
 }

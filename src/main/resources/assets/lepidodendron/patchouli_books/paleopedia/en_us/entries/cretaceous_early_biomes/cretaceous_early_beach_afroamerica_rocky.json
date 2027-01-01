@@ -1,12 +1,12 @@
 {
-  "name": "West Gondwana Flooded Rift (Rocky Beach)",
+  "name": "West Gondwana Flooded Rift Rocky Shoal",
   "read_by_default": true,
   "icon": "paleopedia:textures/category_icon/icon_early_cretaceous.png",
   "category": "lepidodendron:cretaceous_early/cretaceous_early_biome",
   "pages": [
     {
       "type": "lepidodendron:headerlesstext",
-      "text": "$(l)Early Cretaceous West Gondwana Flooded Rift (Rocky Beach)$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
+      "text": "$(l)Early Cretaceous West Gondwana Flooded Rift Rocky Shoal$(br2)$()Flora, fungi and other life found here are listed alphabetically within each section."
     },
     {
       "type": "lepidodendron:locations",

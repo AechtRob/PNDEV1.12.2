@@ -1,7 +1,6 @@
 package net.lepidodendron.entity.render;
 
 import net.lepidodendron.entity.base.EntityPrehistoricFloraLandClimbingBase;
-import net.lepidodendron.entity.base.ModelTurn;
 import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.client.renderer.GlStateManager;
@@ -10,6 +9,7 @@ import net.minecraft.client.renderer.entity.RenderLiving;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.Entity;
+import net.minecraft.util.math.MathHelper;
 import net.minecraft.client.renderer.entity.layers.LayerRenderer;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
@@ -68,6 +68,7 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
 
     @Override
     public void doRender(T entity, double x, double y, double z, float entityYaw, float partialTicks) {
+        if (!renderOutlines && MobRenderPass.defer(this, entity, x, y, z, entityYaw, partialTicks)) return;
         try {
             boolean bookPreview = BookRenderContext.isEntity();
             if (this.bookModel != null && bookPreview) {
@@ -93,23 +94,24 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
                 GlStateManager.popMatrix();
             }
             else {
-                if (entity.isRiding() || bookPreview) {
+                // Vanilla subtracts the interpolated angles directly. Shift both head
+                // samples by whole turns so the model gets the shortest relative yaw.
+                float prevHead = entity.prevRotationYawHead;
+                float head = entity.rotationYawHead;
+                float body = interpolateRotation(entity.prevRenderYawOffset, entity.renderYawOffset, partialTicks);
+                float relative = interpolateRotation(prevHead, head, partialTicks) - body;
+                float shift = MathHelper.wrapDegrees(relative) - relative;
+                if (shift == 0F || bookPreview) {
                     super.doRender(entity, x, y, z, entityYaw, partialTicks);
                     return;
                 }
-                float yaw = entity.rotationYawHead, lastYaw = entity.prevRotationYawHead;
-                float pitch = entity.rotationPitch, lastPitch = entity.prevRotationPitch;
                 try {
-                    ModelTurn.Look look = ModelTurn.look(entity);
-                    float body = interpolateRotation(entity.prevRenderYawOffset, entity.renderYawOffset, partialTicks);
-                    entity.prevRotationYawHead = entity.rotationYawHead = body + look.yaw(partialTicks);
-                    entity.prevRotationPitch = entity.rotationPitch = look.pitch(partialTicks);
+                    entity.prevRotationYawHead = prevHead + shift;
+                    entity.rotationYawHead = head + shift;
                     super.doRender(entity, x, y, z, entityYaw, partialTicks);
                 } finally {
-                    entity.rotationYawHead = yaw;
-                    entity.prevRotationYawHead = lastYaw;
-                    entity.rotationPitch = pitch;
-                    entity.prevRotationPitch = lastPitch;
+                    entity.prevRotationYawHead = prevHead;
+                    entity.rotationYawHead = head;
                 }
             }
         }

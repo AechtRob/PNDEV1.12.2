@@ -156,8 +156,7 @@ public class ModelTitanoptera extends ModelBasePalaeopedia {
         GlStateManager.pushMatrix();
         GlStateManager.enableBlend();
         GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        float lead = headLead(entity);
-        if (lead != 0F) applyHeadLead(lead, false, head);
+        enableBodyTurn(entity);
         this.body.render(f5);
         GlStateManager.disableBlend();
         GlStateManager.popMatrix();
