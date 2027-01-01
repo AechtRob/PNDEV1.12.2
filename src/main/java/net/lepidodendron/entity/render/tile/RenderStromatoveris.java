@@ -37,17 +37,20 @@ public class RenderStromatoveris extends TileEntitySpecialRenderer<BlockStromato
         this.bindTexture(TEXTURE);
         ModelStromatoveris modelStromatoveris = this.modelStromatoveris;
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        modelStromatoveris.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
+        try {
+            GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            modelStromatoveris.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
+        }
     }
 }

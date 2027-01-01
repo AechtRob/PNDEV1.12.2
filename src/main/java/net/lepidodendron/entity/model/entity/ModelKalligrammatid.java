@@ -121,11 +121,14 @@ public class ModelKalligrammatid extends ModelBasePalaeopedia {
             return;
         }
         GlStateManager.pushMatrix();
-        GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        this.body.render(f5);
-        GlStateManager.disableBlend();
-        GlStateManager.popMatrix();
+        try {
+            GlStateManager.enableBlend();
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+            this.body.render(f5);
+        } finally {
+            GlStateManager.disableBlend();
+            GlStateManager.popMatrix();
+        }
     }
     public void renderStaticSuspended(float f) {
         this.setRotateAngle(body, 0.0F, 0.0F, 0.3F);
@@ -169,11 +172,14 @@ public class ModelKalligrammatid extends ModelBasePalaeopedia {
         resetToDefaultPose();
         // Set variant-specific book rotations here, before drawing the model.
         GlStateManager.pushMatrix();
-        GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        this.body.render(f);
-        GlStateManager.disableBlend();
-        GlStateManager.popMatrix();
+        try {
+            GlStateManager.enableBlend();
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+            this.body.render(f);
+        } finally {
+            GlStateManager.disableBlend();
+            GlStateManager.popMatrix();
+        }
     }
 
     @Override

@@ -5,7 +5,6 @@ import net.minecraft.entity.Entity;
 import vazkii.patchouli.api.IComponentRenderContext;
 import vazkii.patchouli.api.ICustomComponent;
 import vazkii.patchouli.api.VariableHolder;
-import vazkii.patchouli.client.book.page.PageEntity;
 import vazkii.patchouli.common.util.EntityUtil;
 
 public class GenderedEntityPage implements ICustomComponent {
@@ -46,8 +45,7 @@ public class GenderedEntityPage implements ICustomComponent {
     public void render(IComponentRenderContext context, float partialTicks, int mouseX, int mouseY) {
         VariantPage.drawFrame(context, name, label, specimen == null);
         if (specimen != null) {
-            PageEntity.renderEntity(specimen, context.getGui().mc.world, centerX,
-                    centerY, 0F, renderScale, renderOffset);
+            VariantPage.drawPreview(specimen, centerX, centerY, 0F, 0F, renderScale, renderOffset, null);
         }
     }
 }

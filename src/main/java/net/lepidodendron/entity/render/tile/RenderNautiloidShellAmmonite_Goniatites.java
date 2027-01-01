@@ -30,31 +30,34 @@ public class RenderNautiloidShellAmmonite_Goniatites extends TileEntitySpecialRe
             facing = entity.getWorld().getBlockState(entity.getPos()).getValue(FACING);
         }
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        this.bindTexture(TEXTURE);
+        try {
+            GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            this.bindTexture(TEXTURE);
 
-        GlStateManager.enableAlpha();
-        ModelGoniatitesShell modelNautiloidShell = this.modelNautiloidShell;
-        double scale = 0.2D;
-        if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
-            //lying down
-            GlStateManager.translate(x + 0.5 , y + 0.00, z + 0.5);
-            GlStateManager.scale(scale,scale,scale);
-            GlStateManager.rotate(90, 0F, 0F, 1F);
-            GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
+            TileRenderState.enableCutout();
+            ModelGoniatitesShell modelNautiloidShell = this.modelNautiloidShell;
+            double scale = 0.2D;
+            if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
+                //lying down
+                GlStateManager.translate(x + 0.5 , y + 0.00, z + 0.5);
+                GlStateManager.scale(scale,scale,scale);
+                GlStateManager.rotate(90, 0F, 0F, 1F);
+                GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
+            }
+            else {
+                //standing up
+                GlStateManager.translate(x + 0.5, y + 0.07, z + 0.5);
+                GlStateManager.scale(scale,scale,scale);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
+            }
+            modelNautiloidShell.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
         }
-        else {
-            //standing up
-            GlStateManager.translate(x + 0.5, y + 0.07, z + 0.5);
-            GlStateManager.scale(scale,scale,scale);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
-        }
-        modelNautiloidShell.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        //GlStateManager.disableAlpha();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
     }
 }

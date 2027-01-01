@@ -30,7 +30,7 @@ public class RenderRhyniaWaterSpore extends TileEntitySpecialRenderer<BlockRhyni
         BlockPos pos = entity.getPos();
         World world = entity.getWorld();
         if (entity != null && entity.hasWorld() && world.getBlockState(pos).getBlock() == BlockRhyniaWaterSpore.block) {
-            
+
             Minecraft minecraft = Minecraft.getMinecraft();
             BlockRendererDispatcher ren = minecraft.getBlockRendererDispatcher();
             String texture = "minecraft:blocks/dirt";
@@ -49,17 +49,20 @@ public class RenderRhyniaWaterSpore extends TileEntitySpecialRenderer<BlockRhyni
             }
             texture = texture.replace(":", ":textures/");
             GlStateManager.pushMatrix();
-            GlStateManager.enableCull();
-            GlStateManager.enableRescaleNormal();
-            GlStateManager.translate(x + 0.5F, y + 0.50F, z + 0.5F);
-            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-            GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation(texture + ".png"));
-            GlStateManager.enableAlpha();
-            this.halfBlock.renderAll(1.25f);
-            //GlStateManager.disableAlpha();
-            GlStateManager.enableCull();
-            GlStateManager.popMatrix();
+            try {
+                GlStateManager.enableCull();
+                GlStateManager.enableRescaleNormal();
+                GlStateManager.translate(x + 0.5F, y + 0.50F, z + 0.5F);
+                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation(texture + ".png"));
+                TileRenderState.enableCutout();
+                this.halfBlock.renderAll(1.25f);
+            } finally {
+                //GlStateManager.disableAlpha();
+                GlStateManager.disableRescaleNormal();
+                GlStateManager.popMatrix();
+            }
         }
 
     }

@@ -22,25 +22,29 @@ public class RenderRaft extends Render<EntityRaft> {
     public void doRender(EntityRaft entity, double x, double y, double z, float entityYaw, float partialTicks)
     {
         GlStateManager.pushMatrix();
-        this.setupTranslation(x, y, z);
-        this.setupRotation(entity, entityYaw, partialTicks);
-        this.bindEntityTexture(entity);
+        try {
+            this.setupTranslation(x, y, z);
+            this.setupRotation(entity, entityYaw, partialTicks);
+            this.bindEntityTexture(entity);
 
-        if (this.renderOutlines)
-        {
-            GlStateManager.enableColorMaterial();
-            GlStateManager.enableOutlineMode(this.getTeamColor(entity));
+            if (this.renderOutlines)
+            {
+                GlStateManager.enableColorMaterial();
+                GlStateManager.enableOutlineMode(this.getTeamColor(entity));
+            }
+
+            try {
+                this.modelRaft.render(entity, partialTicks, 0.0F, -0.1F, 0.0F, 0.0F, 0.0625F);
+            } finally {
+                if (this.renderOutlines)
+                {
+                    GlStateManager.disableOutlineMode();
+                    GlStateManager.disableColorMaterial();
+                }
+            }
+        } finally {
+            GlStateManager.popMatrix();
         }
-
-        this.modelRaft.render(entity, partialTicks, 0.0F, -0.1F, 0.0F, 0.0F, 0.0625F);
-
-        if (this.renderOutlines)
-        {
-            GlStateManager.disableOutlineMode();
-            GlStateManager.disableColorMaterial();
-        }
-
-        GlStateManager.popMatrix();
         super.doRender(entity, x, y, z, entityYaw, partialTicks);
     }
 

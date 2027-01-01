@@ -82,30 +82,35 @@ public class RenderNest extends TileEntitySpecialRenderer<BlockNest.TileEntityNe
                 }
                 texture = texture.replace(":", ":textures/");
                 GlStateManager.pushMatrix();
-                GlStateManager.disableCull();
-                GlStateManager.enableRescaleNormal();
-                GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation(texture + ".png"));
-                GlStateManager.enableAlpha();
-                boolean needsTint = false;
-                if (Minecraft.getMinecraft().getBlockColors().colorMultiplier(state, world, pos1, 0) >= 0) {
-                    needsTint = true;
-                    Color colorGrass = new Color(getWorld().getBiome(entity.getPos()).getGrassColorAtPos(entity.getPos()));
-                    GlStateManager.color(colorGrass.getRed()/255F, colorGrass.getGreen()/255F, colorGrass.getBlue()/255F, 1.0F);
+                try {
+                    GlStateManager.disableCull();
+                    GlStateManager.enableRescaleNormal();
+                    GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                    Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation(texture + ".png"));
+                    TileRenderState.enableCutout();
+                    boolean needsTint = false;
+                    if (Minecraft.getMinecraft().getBlockColors().colorMultiplier(state, world, pos1, 0) >= 0) {
+                        needsTint = true;
+                        Color colorGrass = new Color(getWorld().getBiome(entity.getPos()).getGrassColorAtPos(entity.getPos()));
+                        GlStateManager.color(colorGrass.getRed()/255F, colorGrass.getGreen()/255F, colorGrass.getBlue()/255F, 1.0F);
+                    }
+                    if (BlockNest.BlockCustom.isMound(world, pos)) {
+                        this.nest_mound.renderAll(1.25f);
+                    } else {
+                        this.nest.renderAll(1.25f);
+                    }
+                    if (needsTint) {
+                        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                    }
+                } finally {
+                    GlStateManager.color(1F, 1F, 1F, 1F);
+                    //GlStateManager.disableAlpha();
+                    GlStateManager.disableRescaleNormal();
+                    GlStateManager.enableCull();
+                    GlStateManager.popMatrix();
                 }
-                if (BlockNest.BlockCustom.isMound(world, pos)) {
-                    this.nest_mound.renderAll(1.25f);
-                } else {
-                    this.nest.renderAll(1.25f);
-                }
-                if (needsTint) {
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                }
-                //GlStateManager.disableAlpha();
-                GlStateManager.enableCull();
-                GlStateManager.popMatrix();
             }
 
             //Render eggs:
@@ -159,49 +164,51 @@ public class RenderNest extends TileEntitySpecialRenderer<BlockNest.TileEntityNe
 
                 if (eggType != -1) {
                     GlStateManager.pushMatrix();
-                    GlStateManager.disableCull();
-                    GlStateManager.enableRescaleNormal();
-                    GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
-                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
-
                     try {
-                        Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                        GlStateManager.disableCull();
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
+                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+
+                        try {
+                            Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                        }
+                        catch (RuntimeException exception) {
+                            //splice in something obvious so we can see it is broken!
+                            Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
+                        }
+
+                        //Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                        TileRenderState.enableCutout();
+                        switch (eggType) {
+                            case 0:
+                            default:
+                                this.small_egg.renderAllRaised(1.2f);
+                                break;
+
+                            case 1:
+                                this.medium_egg.renderAll(1.2f);
+                                break;
+
+                            case 2:
+                                this.large_egg.renderAll(1.2f);
+                                break;
+
+                            case 3:
+                                this.huge_egg.renderAll(1.2f);
+                                break;
+
+                            case 4:
+                                this.vast_egg.renderAll(0.9f);
+                                break;
+                        }
+                    } finally {
+                        //GlStateManager.disableAlpha();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.enableCull();
+                        GlStateManager.popMatrix();
                     }
-                    catch (RuntimeException exception) {
-                        //splice in something obvious so we can see it is broken!
-                        Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
-                    }
-
-                    //Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
-                    GlStateManager.enableAlpha();
-                    switch (eggType) {
-                        case 0:
-                        default:
-                            this.small_egg.renderAllRaised(1.2f);
-                            break;
-
-                        case 1:
-                            this.medium_egg.renderAll(1.2f);
-                            break;
-
-                        case 2:
-                            this.large_egg.renderAll(1.2f);
-                            break;
-
-                        case 3:
-                            this.huge_egg.renderAll(1.2f);
-                            break;
-
-                        case 4:
-                            this.vast_egg.renderAll(0.9f);
-                            break;
-                    }
-
-                    //GlStateManager.disableAlpha();
-                    GlStateManager.disableRescaleNormal();
-                    GlStateManager.enableCull();
-                    GlStateManager.popMatrix();
                 }
             }
         }

@@ -3,7 +3,6 @@ package net.lepidodendron.entity.model.entity;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.client.model.ModelBox;
 import net.minecraft.client.model.ModelRenderer;
-import net.minecraft.client.renderer.GLAllocation;
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.item.EntityBoat;
@@ -17,7 +16,6 @@ public class ModelRaft extends ModelBase
     private final ModelRenderer base;
 
     public ModelRenderer[] paddles = new ModelRenderer[2];
-    private final int patchList = GLAllocation.generateDisplayLists(1);
 
     public ModelRaft()
     {

@@ -23,6 +23,7 @@ public class RenderFunisia extends TileEntitySpecialRenderer<BlockFunisia.TileEn
 
     @Override
     public void render(BlockFunisia.TileEntityCustom entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
+        TileRenderState.enableCutout();
         EnumFacing facing = EnumFacing.NORTH;
         try { //to support book rendering:
             if (entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockFunisia.block) {
@@ -35,15 +36,18 @@ public class RenderFunisia extends TileEntitySpecialRenderer<BlockFunisia.TileEn
         this.bindTexture(TEXTURE);
         ModelFunisia modelFunisia = this.modelFunisia;
         GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
-        GlStateManager.translate(x + 0.5, y + 1.03, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.scale(0.43,0.43,0.43);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        modelFunisia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
+            GlStateManager.translate(x + 0.5, y + 1.03, z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.scale(0.43,0.43,0.43);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            modelFunisia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+        }
     }
 }

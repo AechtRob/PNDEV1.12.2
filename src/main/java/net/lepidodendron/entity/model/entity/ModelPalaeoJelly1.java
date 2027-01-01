@@ -175,11 +175,15 @@ public class ModelPalaeoJelly1 extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 0.93F);
+        try {
+            GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.93F);
 
-        this.body.render(f5 * 0.5F);
-        GlStateManager.disableBlend();
+            this.body.render(f5 * 0.5F);
+        } finally {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.disableBlend();
+        }
 
     }
 
@@ -198,10 +202,14 @@ public class ModelPalaeoJelly1 extends ModelBasePalaeopedia {
 
         //End of pose, now render the model:
         GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 0.45F);
-        this.body.render(f);
-        GlStateManager.disableBlend();
+        try {
+            GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.45F);
+            this.body.render(f);
+        } finally {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.disableBlend();
+        }
 
         //Reset rotations, positions and sizing:
         this.body.setScale(1.0F, 1.0F, 1.0F);

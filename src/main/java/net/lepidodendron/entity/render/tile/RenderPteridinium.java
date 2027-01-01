@@ -25,6 +25,7 @@ public class RenderPteridinium extends TileEntitySpecialRenderer<BlockPteridiniu
 
     @Override
     public void render(BlockPteridinium.TileEntityCustom entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
+        TileRenderState.enableCutout();
         EnumFacing facing = EnumFacing.NORTH;
         try { //to support book rendering:
             if (entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockPteridinium.block) {
@@ -37,24 +38,27 @@ public class RenderPteridinium extends TileEntitySpecialRenderer<BlockPteridiniu
         this.bindTexture(TEXTURE);
         ModelPteridinium modelPteridinium = this.modelPteridinium;
         GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
-        GlStateManager.translate(x + 0.5, y + 1.2, z + 0.5);
-        GlStateManager.scale(0.5,0.5,0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //----Start PP Page adjustment
-        boolean bookPreview = BookRenderContext.isMultiblock();
-        if (bookPreview) {
-            GlStateManager.scale(2.0, 2.0, 2.0);
-            GlStateManager.translate(0,-1.2,0);
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
+            GlStateManager.translate(x + 0.5, y + 1.2, z + 0.5);
+            GlStateManager.scale(0.5,0.5,0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //----Start PP Page adjustment
+            boolean bookPreview = BookRenderContext.isMultiblock();
+            if (bookPreview) {
+                GlStateManager.scale(2.0, 2.0, 2.0);
+                GlStateManager.translate(0,-1.2,0);
+            }
+            //----End PP Page adjustment
+            GlStateManager.disableCull();
+            modelPteridinium.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.enableCull();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
         }
-        //----End PP Page adjustment
-        GlStateManager.disableCull();
-        modelPteridinium.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.enableCull();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
     }
 }

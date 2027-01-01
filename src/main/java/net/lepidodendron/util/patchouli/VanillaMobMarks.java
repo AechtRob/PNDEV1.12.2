@@ -75,12 +75,16 @@ public class VanillaMobMarks implements IComponentProcessor {
         @Override
         public void render(IComponentRenderContext context, float partialTicks, int mouseX, int mouseY) {
             GlStateManager.pushMatrix();
-            GlStateManager.scale(0.5F, 0.5F, 1F);
-            for (int i = 0; i < icons.size(); i++) {
+            try {
+                GlStateManager.scale(0.5F, 0.5F, 1F);
+                for (int i = 0; i < icons.size(); i++) {
+                    GlStateManager.color(1F, 1F, 1F, 1F);
+                    icons.get(i).render(0, 36 + 18 * i);
+                }
+            } finally {
                 GlStateManager.color(1F, 1F, 1F, 1F);
-                icons.get(i).render(0, 36 + 18 * i);
+                GlStateManager.popMatrix();
             }
-            GlStateManager.popMatrix();
         }
     }
 }

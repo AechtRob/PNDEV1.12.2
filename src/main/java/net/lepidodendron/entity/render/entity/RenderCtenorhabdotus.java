@@ -46,62 +46,60 @@ public class RenderCtenorhabdotus extends RenderLivingBaseWithBook<EntityPrehist
             boolean bookPreview = BookRenderContext.isEntity();
             if (bookPreview) {
                 GlStateManager.pushMatrix();
-                GlStateManager.disableCull();
-                GlStateManager.enableAlpha();
-                boolean flag = this.setDoRenderBrightness(entity, partialTicks);
-                //Start of renders
-                float scale = this.prepareScale(entity, partialTicks);
-                //Main model
-                this.bindTexture(TEXTURE);
-                GlStateManager.enableBlend();
-                GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-                GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
-                this.bookModel.renderStaticBook(scale, entity);
-                GlStateManager.disableBlend();
-                //Layer1:
-                this.bindTexture(LayerCtenorhabdotusEmissive.TEXTURE);
-                GlStateManager.pushMatrix();
-                GlStateManager.enableBlend();
-                GlStateManager.disableAlpha();
-                GlStateManager.blendFunc(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
-                if (entity.isInvisible())
-                {
-                    GlStateManager.depthMask(false);
-                }
-                else
-                {
-                    GlStateManager.depthMask(true);
-                }
+                boolean flag = false;
+                try {
+                    GlStateManager.disableCull();
+                    GlStateManager.enableAlpha();
+                    flag = this.setDoRenderBrightness(entity, partialTicks);
+                    //Start of renders
+                    float scale = this.prepareScale(entity, partialTicks);
+                    //Main model
+                    this.bindTexture(TEXTURE);
+                    GlStateManager.enableBlend();
+                    GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+                    GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
+                    this.bookModel.renderStaticBook(scale, entity);
+                    GlStateManager.disableBlend();
+                    //Layer1:
+                    this.bindTexture(LayerCtenorhabdotusEmissive.TEXTURE);
+                    GlStateManager.pushMatrix();
+                    float lightX = OpenGlHelper.lastBrightnessX;
+                    float lightY = OpenGlHelper.lastBrightnessY;
+                    try {
+                        GlStateManager.enableBlend();
+                        GlStateManager.disableAlpha();
+                        GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
+                        if (entity.isInvisible())
+                        {
+                            GlStateManager.depthMask(false);
+                        }
+                        else
+                        {
+                            GlStateManager.depthMask(true);
+                        }
 
-                int i = 61680;
-                int j = i % 65536;
-                int k = i / 65536;
-                OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
-                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
-                this.bookModel.setModelAttributes(this.bookModel);
-                this.bookModel.renderStaticBook(scale, entity);
-                Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
-                i = entity.getBrightnessForRender();
-                j = i % 65536;
-                k = i / 65536;
-                OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
-                this.setLightmap(entity);
-                GlStateManager.disableBlend();
-                GlStateManager.enableAlpha();
-                GlStateManager.popMatrix();
-                //End of renders
-                if (flag)
-                {
-                    this.unsetBrightness();
+                        int i = 61680;
+                        int j = i % 65536;
+                        int k = i / 65536;
+                        OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
+                        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                        Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
+                        this.bookModel.setModelAttributes(this.bookModel);
+                        this.bookModel.renderStaticBook(scale, entity);
+                    } finally {
+                        Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
+                        OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, lightX, lightY);
+                        GlStateManager.depthMask(true);
+                        GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                        GlStateManager.disableBlend();
+                        GlStateManager.enableAlpha();
+                        GlStateManager.color(1F, 1F, 1F, 1F);
+                        GlStateManager.popMatrix();
+                    }
+                    //End of renders
+                } finally {
+                    finishBookRender(flag);
                 }
-                GlStateManager.depthMask(true);
-                GlStateManager.disableRescaleNormal();
-                GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-                GlStateManager.enableTexture2D();
-                GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-                GlStateManager.enableCull();
-                GlStateManager.popMatrix();
             }
             else {
                 super.doRender(entity, x, y, z, entityYaw, partialTicks);

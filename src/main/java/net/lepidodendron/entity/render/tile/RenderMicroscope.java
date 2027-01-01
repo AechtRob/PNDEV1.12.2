@@ -16,7 +16,7 @@ import net.minecraft.world.World;
 import net.minecraftforge.client.ForgeHooksClient;
 
 public class RenderMicroscope extends TileEntitySpecialRenderer<BlockMicroscope.TileEntityMicroscope> {
-    
+
     @Override
     public void render(BlockMicroscope.TileEntityMicroscope entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
         EnumFacing facing = EnumFacing.NORTH;
@@ -45,39 +45,41 @@ public class RenderMicroscope extends TileEntitySpecialRenderer<BlockMicroscope.
 
                         GlStateManager.enableRescaleNormal();
                         //GlStateManager.enableAlpha();
-                        GlStateManager.alphaFunc(516, 0.1F);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
                         GlStateManager.pushMatrix();
+                        try {
 
-                        double dd = -0.10D;
-                        if (facing == EnumFacing.NORTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, (z + 0.5));
-                        }
-                        if (facing == EnumFacing.SOUTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
-                        }
-                        if (facing == EnumFacing.EAST) {
-                            GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
-                            GlStateManager.rotate(90, 0, 1, 0);
-                        }
-                        if (facing == EnumFacing.WEST) {
-                            GlStateManager.translate((x + 0.5), y + yy, z + 0.5);
-                            GlStateManager.rotate(90, 0, 1, 0);
-                        }
-                        GlStateManager.rotate(90, 1, 0, 0);
-                        GlStateManager.scale(scale, scale, scale);
+                            double dd = -0.10D;
+                            if (facing == EnumFacing.NORTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, (z + 0.5));
+                            }
+                            if (facing == EnumFacing.SOUTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
+                            }
+                            if (facing == EnumFacing.EAST) {
+                                GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
+                                GlStateManager.rotate(90, 0, 1, 0);
+                            }
+                            if (facing == EnumFacing.WEST) {
+                                GlStateManager.translate((x + 0.5), y + yy, z + 0.5);
+                                GlStateManager.rotate(90, 0, 1, 0);
+                            }
+                            GlStateManager.rotate(90, 1, 0, 0);
+                            GlStateManager.scale(scale, scale, scale);
 
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.disableBlend();
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.disableBlend();
+                        }
                     }
                 }
             }

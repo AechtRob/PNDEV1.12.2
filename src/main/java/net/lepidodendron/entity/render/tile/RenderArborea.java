@@ -25,6 +25,7 @@ public class RenderArborea extends TileEntitySpecialRenderer<BlockArborea.TileEn
 
     @Override
     public void render(BlockArborea.TileEntityCustom entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
+        TileRenderState.enableCutout();
         EnumFacing facing = EnumFacing.NORTH;
         try { //to support book rendering:
             if (entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockArborea.block) {
@@ -37,23 +38,26 @@ public class RenderArborea extends TileEntitySpecialRenderer<BlockArborea.TileEn
         this.bindTexture(TEXTURE);
         ModelArborea modelArborea = this.modelArborea;
         GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
-        GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //----Start PP Page adjustment
-        boolean bookPreview = BookRenderContext.isMultiblock();
-        if (bookPreview) {
-            GlStateManager.scale(0.7, 0.7, 0.7);
-            GlStateManager.translate(0,0.9,0);
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
+            GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //----Start PP Page adjustment
+            boolean bookPreview = BookRenderContext.isMultiblock();
+            if (bookPreview) {
+                GlStateManager.scale(0.7, 0.7, 0.7);
+                GlStateManager.translate(0,0.9,0);
+            }
+            //----End PP Page adjustment
+            GlStateManager.disableCull();
+            modelArborea.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.enableCull();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
         }
-        //----End PP Page adjustment
-        GlStateManager.disableCull();
-        modelArborea.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.enableCull();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
     }
 }

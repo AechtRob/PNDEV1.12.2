@@ -50,21 +50,24 @@ public class RenderTimeResearcherFinderBottom extends TileEntitySpecialRenderer<
         ModelTimeResearcherFinderPlate modelTimeResearcherFinderPlate = this.modelTimeResearcherFinderPlate;
 
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
-        GlStateManager.enableBlend();
-        RenderHelper.enableStandardItemLighting();
-        GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
-        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        GlStateManager.rotate(270, 0.0F, 1.0F, 0.0F);
-        modelTimeResearcherFinderPlate.renderAll(1.25f);
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
+        try {
+            GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            TileRenderState.enableCutout();
+            GlStateManager.enableBlend();
+            RenderHelper.enableStandardItemLighting();
+            GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
+            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            GlStateManager.rotate(270, 0.0F, 1.0F, 0.0F);
+            modelTimeResearcherFinderPlate.renderAll(1.25f);
+        } finally {
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
+        }
 
         //Render item if present:
         float scale = 0.95F;
@@ -81,30 +84,32 @@ public class RenderTimeResearcherFinderBottom extends TileEntitySpecialRenderer<
                     }
                     if (!(itemstack.isEmpty() || tee.isEmpty())) {
                         GlStateManager.pushMatrix();
-                        GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(516, 0.1F);
-                        GlStateManager.enableBlend();
-                        RenderHelper.enableStandardItemLighting();
-                        GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
-                        if (Block.getBlockFromItem(itemstack.getItem()) instanceof BlockFossil) {
-                            GlStateManager.translate(x + 0.5, y + yy - 1.05, z + 0.5);
-                            GlStateManager.rotate(45, 0, 1, 0);
-                        }
-                        else {
-                            scale = 0.4F;
-                            GlStateManager.translate(x + 0.5, y + yy - 1.0, z + 0.5);
-                            GlStateManager.rotate(90, 1, 0, 0);
-                        }
-                        GlStateManager.scale(scale, scale, scale);
+                        try {
+                            GlStateManager.enableRescaleNormal();
+                            TileRenderState.enableCutout();
+                            GlStateManager.enableBlend();
+                            RenderHelper.enableStandardItemLighting();
+                            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                            if (Block.getBlockFromItem(itemstack.getItem()) instanceof BlockFossil) {
+                                GlStateManager.translate(x + 0.5, y + yy - 1.05, z + 0.5);
+                                GlStateManager.rotate(45, 0, 1, 0);
+                            }
+                            else {
+                                scale = 0.4F;
+                                GlStateManager.translate(x + 0.5, y + yy - 1.0, z + 0.5);
+                                GlStateManager.rotate(90, 1, 0, 0);
+                            }
+                            GlStateManager.scale(scale, scale, scale);
 
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
+                        }
                     }
 
                 }
@@ -118,178 +123,183 @@ public class RenderTimeResearcherFinderBottom extends TileEntitySpecialRenderer<
 
             GlStateManager.enableBlend();
             GlStateManager.disableAlpha();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
             GlStateManager.depthMask(true);
 
             Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
 
-            GL11.glDisable(GL11.GL_TEXTURE_2D);
+            GlStateManager.disableTexture2D();
+            GL11.glPushAttrib(GL11.GL_CURRENT_BIT);
             GL11.glBegin(GL11.GL_TRIANGLES);
-            GL11.glColor3ub((byte) 77, (byte) 182, (byte) 251);
+            try {
+                GL11.glColor3ub((byte) 77, (byte) 182, (byte) 251);
 
-            float width = 0.03F;
-            float offsetter = 0.34F;
+                float width = 0.03F;
+                float offsetter = 0.34F;
 
-            //LASER 1:
-            //face1:
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //LASER 1:
+                //face1:
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            //face2:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                //face2:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            //face3:
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //face3:
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            //face4:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                //face4:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            //LASER 2:
-            offsetter = -0.34F;
-            //face1:
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //LASER 2:
+                offsetter = -0.34F;
+                //face1:
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            //face2:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                //face2:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            //face3:
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //face3:
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            //face4:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                //face4:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.85F, (float) z + 0.5F + offsetter + width/2);
 
-            //LASER 3:
-            offsetter = -0.30F;
-            //face1:
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //LASER 3:
+                offsetter = -0.30F;
+                //face1:
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            //face2:
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                //face2:
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
 
-            //face3:
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //face3:
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            //face4:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                //face4:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
 
-            //LASER 4:
-            offsetter = 0.30F;
-            //face1:
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //LASER 4:
+                offsetter = 0.30F;
+                //face1:
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            //face2:
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                //face2:
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
 
-            //face3:
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                //face3:
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F - width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F - width/2);
 
-            //face4:
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                //face4:
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
 
-            GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
-            GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F - width/2, (float) y + 1.1F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter + width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+                GL11.glVertex3f((float) x + 0.5F + offsetter - width/2, (float) y + 1.85F, (float) z + 0.5F + width/2);
+            } finally {
+                GL11.glEnd();
+                GL11.glPopAttrib();
+                GlStateManager.enableTexture2D();
 
-            GL11.glEnd();
-            GL11.glEnable(GL11.GL_TEXTURE_2D);
+                Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
 
-            Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                GlStateManager.disableBlend();
+                GlStateManager.enableAlpha();
 
-            GlStateManager.disableBlend();
-            GlStateManager.enableAlpha();
-
-            GlStateManager.popMatrix();
+                GlStateManager.popMatrix();
+            }
 
         }
     }

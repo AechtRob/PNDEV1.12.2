@@ -63,64 +63,71 @@ public class RenderBatHead extends TileEntitySpecialRenderer<BlockBatHead.TileEn
             this.bindTexture(TEXTURE);
         }
 
-        GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
+        try {
+            GlStateManager.pushMatrix();
+            try {
+                GlStateManager.disableCull();
 
-        if (facing == EnumFacing.UP)
-        {
-            GlStateManager.translate(x + 0.5F, y + 0.095F, z + 0.5F);
-        }
-        else if (bookPreview)
-        {
-            GlStateManager.translate(x + 0.5F, y + 0.205F, z + 0.5F);
-        }
-        else
-        {
-            switch (facing)
-            {
-                case NORTH:
-                    GlStateManager.translate(x + 0.5F, y + 0.45F, z + 0.905F);
-                    break;
-                case SOUTH:
-                    GlStateManager.translate(x + 0.5F, y + 0.45F, z + 0.095F);
-                    rotationIn = 180.0F;
-                    break;
-                case WEST:
-                    GlStateManager.translate(x + 0.905F, y + 0.45F, z + 0.5F);
-                    rotationIn = 270.0F;
-                    break;
-                case EAST:
-                default:
-                    GlStateManager.translate(x + 0.095F, y + 0.45F, z + 0.5F);
-                    rotationIn = 90.0F;
+                if (facing == EnumFacing.UP)
+                {
+                    GlStateManager.translate(x + 0.5F, y + 0.095F, z + 0.5F);
+                }
+                else if (bookPreview)
+                {
+                    GlStateManager.translate(x + 0.5F, y + 0.205F, z + 0.5F);
+                }
+                else
+                {
+                    switch (facing)
+                    {
+                        case NORTH:
+                            GlStateManager.translate(x + 0.5F, y + 0.45F, z + 0.905F);
+                            break;
+                        case SOUTH:
+                            GlStateManager.translate(x + 0.5F, y + 0.45F, z + 0.095F);
+                            rotationIn = 180.0F;
+                            break;
+                        case WEST:
+                            GlStateManager.translate(x + 0.905F, y + 0.45F, z + 0.5F);
+                            rotationIn = 270.0F;
+                            break;
+                        case EAST:
+                        default:
+                            GlStateManager.translate(x + 0.095F, y + 0.45F, z + 0.5F);
+                            rotationIn = 90.0F;
+                    }
+                }
+
+                GlStateManager.enableRescaleNormal();
+                GlStateManager.scale(-1.0F, -1.0F, 1.0F);
+                GlStateManager.scale(0.5F, 0.5F, 0.5F);
+                if (bookPreview) {
+                    GlStateManager.scale(2.0F, 2.0F, 2.0F);
+                }
+                TileRenderState.enableCutout();
+                GlStateManager.rotate(rotationIn, 0, 1, 0);
+
+                try { //Done direct to the model via reflection to allow for modded bats and skins etc... might be laggy:
+                    Field field = modelbase.getClass().getDeclaredField("field_82895_a");
+                    field.setAccessible(true);
+                    ModelRenderer batHead = (ModelRenderer)field.get(modelbase);
+                    batHead.render(0.0625F);
+                }
+                catch (Exception e) {
+                    //Do nothing
+                }
+            } finally {
+                GlStateManager.disableRescaleNormal();
+                GlStateManager.enableCull();
+                GlStateManager.popMatrix();
             }
-        }
-
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.scale(-1.0F, -1.0F, 1.0F);
-        GlStateManager.scale(0.5F, 0.5F, 0.5F);
-        if (bookPreview) {
-            GlStateManager.scale(2.0F, 2.0F, 2.0F);
-        }
-        GlStateManager.enableAlpha();
-        GlStateManager.rotate(rotationIn, 0, 1, 0);
-
-        try { //Done direct to the model via reflection to allow for modded bats and skins etc... might be laggy:
-            Field field = modelbase.getClass().getDeclaredField("field_82895_a");
-            field.setAccessible(true);
-            ModelRenderer batHead = (ModelRenderer)field.get(modelbase);
-            batHead.render(0.0625F);
-        }
-        catch (Exception e) {
-            //Do nothing
-        }
-        GlStateManager.popMatrix();
-
-        if (destroyStage >= 0)
-        {
-            GlStateManager.matrixMode(5890);
-            GlStateManager.popMatrix();
-            GlStateManager.matrixMode(5888);
+        } finally {
+            if (destroyStage >= 0)
+            {
+                GlStateManager.matrixMode(5890);
+                GlStateManager.popMatrix();
+                GlStateManager.matrixMode(5888);
+            }
         }
     }
 }

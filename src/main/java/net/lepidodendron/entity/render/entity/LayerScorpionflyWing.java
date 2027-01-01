@@ -23,16 +23,20 @@ public class LayerScorpionflyWing implements LayerRenderer<EntityPrehistoricFlor
         {
             this.ScorpionflyRenderer.bindTexture(TEXTURE);
             GlStateManager.pushMatrix();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
-            GlStateManager.enableNormalize();
-            GlStateManager.enableBlend();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-            this.ScorpionflyRenderer.getMainModel().setModelAttributes(this.ScorpionflyRenderer.getMainModel());
-            this.ScorpionflyRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
-            this.ScorpionflyRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
-            GlStateManager.disableBlend();
-            GlStateManager.disableNormalize();
-            GlStateManager.popMatrix();
+            try {
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
+                GlStateManager.enableNormalize();
+                GlStateManager.enableBlend();
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                this.ScorpionflyRenderer.getMainModel().setModelAttributes(this.ScorpionflyRenderer.getMainModel());
+                this.ScorpionflyRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
+                this.ScorpionflyRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
+            } finally {
+                GlStateManager.disableBlend();
+                GlStateManager.disableNormalize();
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                GlStateManager.popMatrix();
+            }
         }
     }
 

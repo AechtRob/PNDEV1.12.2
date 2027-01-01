@@ -60,39 +60,42 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
        //GlStateManager.pushMatrix();
         GlStateManager.disableCull();
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
 
         GlStateManager.pushMatrix();
+        try {
 
-        if (facing == EnumFacing.NORTH) {
-            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - d);
+            if (facing == EnumFacing.NORTH) {
+                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - d);
+            }
+            if (facing == EnumFacing.SOUTH) {
+                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + d);
+            }
+            if (facing == EnumFacing.EAST) {
+                GlStateManager.translate(x + 0.5 + d, y + yy, z + 0.5);
+            }
+            if (facing == EnumFacing.WEST) {
+                GlStateManager.translate(x + 0.5 - d, y + yy, z + 0.5);
+            }
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //GlStateManager.enableAlpha();
+            modelAcidBathTray.renderAll(1.25f);
+        } finally {
+            //GlStateManager.disableAlpha();
+
+
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
+
+
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        if (facing == EnumFacing.SOUTH) {
-            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + d);
-        }
-        if (facing == EnumFacing.EAST) {
-            GlStateManager.translate(x + 0.5 + d, y + yy, z + 0.5);
-        }
-        if (facing == EnumFacing.WEST) {
-            GlStateManager.translate(x + 0.5 - d, y + yy, z + 0.5);
-        }
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //GlStateManager.enableAlpha();
-        modelAcidBathTray.renderAll(1.25f);
-        //GlStateManager.disableAlpha();
-
-
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
-
-
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
 
 
         this.bindTexture(TEXTURE_GRID);
@@ -100,36 +103,39 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
 
         GlStateManager.disableCull();
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
 
         GlStateManager.pushMatrix();
+        try {
 
-        if (facing == EnumFacing.NORTH) {
-            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - d);
-        }
-        if (facing == EnumFacing.SOUTH) {
-            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + d);
-        }
-        if (facing == EnumFacing.EAST) {
-            GlStateManager.translate(x + 0.5 + d, y + yy, z + 0.5);
-        }
-        if (facing == EnumFacing.WEST) {
-            GlStateManager.translate(x + 0.5 - d, y + yy, z + 0.5);
-        }
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //GlStateManager.enableAlpha();
-        modelAcidBathTrayGrid.renderAll(1.25f);
-        //GlStateManager.disableAlpha();
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
+            if (facing == EnumFacing.NORTH) {
+                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - d);
+            }
+            if (facing == EnumFacing.SOUTH) {
+                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + d);
+            }
+            if (facing == EnumFacing.EAST) {
+                GlStateManager.translate(x + 0.5 + d, y + yy, z + 0.5);
+            }
+            if (facing == EnumFacing.WEST) {
+                GlStateManager.translate(x + 0.5 - d, y + yy, z + 0.5);
+            }
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //GlStateManager.enableAlpha();
+            modelAcidBathTrayGrid.renderAll(1.25f);
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
 
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
+        }
 
         //Render items if they are present:
         float scale = 0.6666F;
@@ -158,37 +164,39 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
 
                         GlStateManager.enableRescaleNormal();
                         //GlStateManager.enableAlpha();
-                        GlStateManager.alphaFunc(516, 0.1F);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
                         GlStateManager.pushMatrix();
+                        try {
 
-                        double dd = 0.125D;
-                        if (facing == EnumFacing.NORTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
-                        }
-                        if (facing == EnumFacing.SOUTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
-                        }
-                        if (facing == EnumFacing.EAST) {
-                            GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
-                        }
-                        if (facing == EnumFacing.WEST) {
-                            GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
-                        }
-                        GlStateManager.rotate(45, 0, 1, 0);
-                        GlStateManager.scale(scale, scale, scale);
+                            double dd = 0.125D;
+                            if (facing == EnumFacing.NORTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
+                            }
+                            if (facing == EnumFacing.SOUTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
+                            }
+                            if (facing == EnumFacing.EAST) {
+                                GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
+                            }
+                            if (facing == EnumFacing.WEST) {
+                                GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
+                            }
+                            GlStateManager.rotate(45, 0, 1, 0);
+                            GlStateManager.scale(scale, scale, scale);
 
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.disableBlend();
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.disableBlend();
+                        }
                     }
 
                     itemstack = ItemStack.EMPTY;
@@ -208,38 +216,40 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
 
                         GlStateManager.enableRescaleNormal();
                         //GlStateManager.enableAlpha();
-                        GlStateManager.alphaFunc(516, 0.1F);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
                         GlStateManager.pushMatrix();
+                        try {
 
 
-                        double dd = 0.435D;
-                        if (facing == EnumFacing.NORTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
-                        }
-                        if (facing == EnumFacing.SOUTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
-                        }
-                        if (facing == EnumFacing.EAST) {
-                            GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
-                        }
-                        if (facing == EnumFacing.WEST) {
-                            GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
-                        }
-                        GlStateManager.rotate(45, 0, 1, 0);
-                        GlStateManager.scale(scale, scale, scale);
+                            double dd = 0.435D;
+                            if (facing == EnumFacing.NORTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
+                            }
+                            if (facing == EnumFacing.SOUTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
+                            }
+                            if (facing == EnumFacing.EAST) {
+                                GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
+                            }
+                            if (facing == EnumFacing.WEST) {
+                                GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
+                            }
+                            GlStateManager.rotate(45, 0, 1, 0);
+                            GlStateManager.scale(scale, scale, scale);
 
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.disableBlend();
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.disableBlend();
+                        }
                     }
 
                     itemstack = ItemStack.EMPTY;
@@ -259,38 +269,40 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
 
                         GlStateManager.enableRescaleNormal();
                         //GlStateManager.enableAlpha();
-                        GlStateManager.alphaFunc(516, 0.1F);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
                         GlStateManager.pushMatrix();
+                        try {
 
 
-                        double dd = 0.745D;
-                        if (facing == EnumFacing.NORTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
-                        }
-                        if (facing == EnumFacing.SOUTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
-                        }
-                        if (facing == EnumFacing.EAST) {
-                            GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
-                        }
-                        if (facing == EnumFacing.WEST) {
-                            GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
-                        }
-                        GlStateManager.rotate(45, 0, 1, 0);
-                        GlStateManager.scale(scale, scale, scale);
+                            double dd = 0.745D;
+                            if (facing == EnumFacing.NORTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
+                            }
+                            if (facing == EnumFacing.SOUTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
+                            }
+                            if (facing == EnumFacing.EAST) {
+                                GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
+                            }
+                            if (facing == EnumFacing.WEST) {
+                                GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
+                            }
+                            GlStateManager.rotate(45, 0, 1, 0);
+                            GlStateManager.scale(scale, scale, scale);
 
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.disableBlend();
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.disableBlend();
+                        }
                     }
 
                     itemstack = ItemStack.EMPTY;
@@ -310,37 +322,39 @@ public class RenderAcidBathUp extends TileEntitySpecialRenderer<BlockAcidBathUp.
 
                         GlStateManager.enableRescaleNormal();
                         //GlStateManager.enableAlpha();
-                        GlStateManager.alphaFunc(516, 0.1F);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
                         GlStateManager.pushMatrix();
+                        try {
 
-                        double dd = 1.055D;
-                        if (facing == EnumFacing.NORTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
+                            double dd = 1.055D;
+                            if (facing == EnumFacing.NORTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 - dd);
+                            }
+                            if (facing == EnumFacing.SOUTH) {
+                                GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
+                            }
+                            if (facing == EnumFacing.EAST) {
+                                GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
+                            }
+                            if (facing == EnumFacing.WEST) {
+                                GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
+                            }
+                            GlStateManager.rotate(45, 0, 1, 0);
+                            GlStateManager.scale(scale, scale, scale);
+                            //GlStateManager.rotate(90, 1, 0, 0);
+                            IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.disableBlend();
                         }
-                        if (facing == EnumFacing.SOUTH) {
-                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5 + dd);
-                        }
-                        if (facing == EnumFacing.EAST) {
-                            GlStateManager.translate(x + 0.5 + dd, y + yy, z + 0.5);
-                        }
-                        if (facing == EnumFacing.WEST) {
-                            GlStateManager.translate(x + 0.5 - dd, y + yy, z + 0.5);
-                        }
-                        GlStateManager.rotate(45, 0, 1, 0);
-                        GlStateManager.scale(scale, scale, scale);
-                        //GlStateManager.rotate(90, 1, 0, 0);
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.disableBlend();
                     }
                 }
             }

@@ -48,90 +48,103 @@ public class RenderDNACentrifuge extends TileEntitySpecialRenderer<BlockDNARecom
         this.bindTexture(TEXTURE_CENTRIFUGE_LID);
         ModelDNARecombinerCentrifugeLid modelDNARecombinerCentrifugeLid = this.modelDNARecombinerCentrifugeLid;
         //GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
+        float rotateAngle;
+        float flareAngle;
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-            GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        }
-        //GlStateManager.enableAlpha();
-        float rotateAngleInitial = 0F;
-        float rotateAngle = 0F;
-        float flareAngle = 0F;
-        if (entity.isProcessing()) {
-            modelDNARecombinerCentrifugeLid.lid.rotateAngleZ = 0;
-            try {
-                rotateAngleInitial = entity.getRotationAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks);
-                rotateAngle = (float) entity.floorAngle(rotateAngleInitial);
-                //System.err.println("angle: " + entity.setRotationAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks));
-                flareAngle = (float) entity.getFlareAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks);
-            } catch (RuntimeException exception) {
+        try {
+            GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
             }
+            //GlStateManager.enableAlpha();
+            float rotateAngleInitial = 0F;
+            rotateAngle = 0F;
+            flareAngle = 0F;
+            if (entity.isProcessing()) {
+                modelDNARecombinerCentrifugeLid.lid.rotateAngleZ = 0;
+                try {
+                    rotateAngleInitial = entity.getRotationAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks);
+                    rotateAngle = (float) entity.floorAngle(rotateAngleInitial);
+                    //System.err.println("angle: " + entity.setRotationAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks));
+                    flareAngle = (float) entity.getFlareAngle(Minecraft.getMinecraft().world.getTotalWorldTime() - entity.startTick + partialTicks);
+                } catch (RuntimeException exception) {
+                }
+            }
+            else if (!entity.isLocked()){
+                float f = entity.prevLidAngle + (entity.lidAngle - entity.prevLidAngle) * partialTicks;
+                f = 1.0F - f;
+                f = 1.0F - f * f * f;
+                modelDNARecombinerCentrifugeLid.lid.rotateAngleZ = (f * ((float)Math.PI / 2F));
+            }
+            modelDNARecombinerCentrifugeLid.renderAll(1.25f);
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        else if (!entity.isLocked()){
-            float f = entity.prevLidAngle + (entity.lidAngle - entity.prevLidAngle) * partialTicks;
-            f = 1.0F - f;
-            f = 1.0F - f * f * f;
-            modelDNARecombinerCentrifugeLid.lid.rotateAngleZ = (f * ((float)Math.PI / 2F));
-        }
-        modelDNARecombinerCentrifugeLid.renderAll(1.25f);
-        //GlStateManager.disableAlpha();
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
 
         //Centrifuge lid hatch:
         yy = 1.5D;
         this.bindTexture(TEXTURE_IRON_BLOCK);
         ModelDNARecombinerCentrifugeLidHatch modelDNARecombinerCentrifugeLidHatch = this.modelDNARecombinerCentrifugeLidHatch;
         GlStateManager.pushMatrix();
-        //GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-            GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+        try {
+            //GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            }
+            //GlStateManager.enableAlpha();
+            if (entity.isProcessing()) {
+                modelDNARecombinerCentrifugeLidHatch.lid.rotateAngleZ = 0;
+            }
+            else if (!entity.isLocked()){
+                float f = entity.prevLidAngle + (entity.lidAngle - entity.prevLidAngle) * partialTicks;
+                f = 1.0F - f;
+                f = 1.0F - f * f * f;
+                modelDNARecombinerCentrifugeLidHatch.lid.rotateAngleZ = (f * ((float)Math.PI / 2F));
+            }
+            modelDNARecombinerCentrifugeLidHatch.left.offsetZ = 1.25F * (float) entity.getHatchVal();
+            modelDNARecombinerCentrifugeLidHatch.right.offsetZ = -1.25F * (float) entity.getHatchVal();
+            modelDNARecombinerCentrifugeLidHatch.renderAll(1.25f);
+        } finally {
+            //GlStateManager.disableAlpha();
+            //GlStateManager.enableCull();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
         }
-        //GlStateManager.enableAlpha();
-        if (entity.isProcessing()) {
-            modelDNARecombinerCentrifugeLidHatch.lid.rotateAngleZ = 0;
-        }
-        else if (!entity.isLocked()){
-            float f = entity.prevLidAngle + (entity.lidAngle - entity.prevLidAngle) * partialTicks;
-            f = 1.0F - f;
-            f = 1.0F - f * f * f;
-            modelDNARecombinerCentrifugeLidHatch.lid.rotateAngleZ = (f * ((float)Math.PI / 2F));
-        }
-        modelDNARecombinerCentrifugeLidHatch.left.offsetZ = 1.25F * (float) entity.getHatchVal();
-        modelDNARecombinerCentrifugeLidHatch.right.offsetZ = -1.25F * (float) entity.getHatchVal();
-        modelDNARecombinerCentrifugeLidHatch.renderAll(1.25f);
-        //GlStateManager.disableAlpha();
-        //GlStateManager.enableCull();
-        GlStateManager.popMatrix();
 
         //Centrifuge Spindle:
         yy = 1.5D;
         this.bindTexture(TEXTURE_IRON_BLOCK);
         ModelDNARecombinerCentrifugeSpindle modelDNARecombinerCentrifugeSpindle = this.modelDNARecombinerCentrifugeSpindle;
         GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-        //GlStateManager.enableAlpha();
-        GlStateManager.rotate(rotateAngle, 0, 1, 0);
-        modelDNARecombinerCentrifugeSpindle.renderAll(1.25f);
-        //GlStateManager.disableAlpha();
-        GlStateManager.popMatrix();
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+            //GlStateManager.enableAlpha();
+            GlStateManager.rotate(rotateAngle, 0, 1, 0);
+            modelDNARecombinerCentrifugeSpindle.renderAll(1.25f);
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+        }
 
         //Render phials if present
         yy = 1.525; //1.525 change lower to lower it
@@ -153,27 +166,30 @@ public class RenderDNACentrifuge extends TileEntitySpecialRenderer<BlockDNARecom
                         }
                         ModelDNARecombinerCentrifugePhial modelDNARecombinerCentrifugePhial = this.modelDNARecombinerCentrifugePhial;
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(516, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                            GlStateManager.rotate(facing.rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                                GlStateManager.rotate(facing.rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                            }
+                            //GlStateManager.enableAlpha();
+                            modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
+                            modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
+                            modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
+                            GlStateManager.rotate(rotateAngle, 0, 1, 0);
+                            modelDNARecombinerCentrifugePhial.renderAll(1.25f);
+                        } finally {
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
                         }
-                        //GlStateManager.enableAlpha();
-                        modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
-                        modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
-                        modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
-                        GlStateManager.rotate(rotateAngle, 0, 1, 0);
-                        modelDNARecombinerCentrifugePhial.renderAll(1.25f);
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
                     }
 
                     if (!tee.getStackInSlot(1).isEmpty()) {
@@ -186,27 +202,30 @@ public class RenderDNACentrifuge extends TileEntitySpecialRenderer<BlockDNARecom
                         }
                         ModelDNARecombinerCentrifugePhial modelDNARecombinerCentrifugePhial = this.modelDNARecombinerCentrifugePhial;
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(516, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                            GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                                GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                            }
+                            //GlStateManager.enableAlpha();
+                            modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
+                            modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
+                            modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
+                            GlStateManager.rotate(rotateAngle, 0, 1, 0);
+                            modelDNARecombinerCentrifugePhial.renderAll(1.25f);
+                        } finally {
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
                         }
-                        //GlStateManager.enableAlpha();
-                        modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
-                        modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
-                        modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
-                        GlStateManager.rotate(rotateAngle, 0, 1, 0);
-                        modelDNARecombinerCentrifugePhial.renderAll(1.25f);
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
                     }
 
                     if (!tee.getStackInSlot(2).isEmpty()) {
@@ -219,27 +238,30 @@ public class RenderDNACentrifuge extends TileEntitySpecialRenderer<BlockDNARecom
                         }
                         ModelDNARecombinerCentrifugePhial modelDNARecombinerCentrifugePhial = this.modelDNARecombinerCentrifugePhial;
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(516, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                            }
+                            //GlStateManager.enableAlpha();
+                            modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
+                            modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
+                            modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
+                            GlStateManager.rotate(rotateAngle, 0, 1, 0);
+                            modelDNARecombinerCentrifugePhial.renderAll(1.25f);
+                        } finally {
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
                         }
-                        //GlStateManager.enableAlpha();
-                        modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
-                        modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
-                        modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
-                        GlStateManager.rotate(rotateAngle, 0, 1, 0);
-                        modelDNARecombinerCentrifugePhial.renderAll(1.25f);
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
                     }
 
                     if (!tee.getStackInSlot(3).isEmpty()) {
@@ -252,27 +274,30 @@ public class RenderDNACentrifuge extends TileEntitySpecialRenderer<BlockDNARecom
                         }
                         ModelDNARecombinerCentrifugePhial modelDNARecombinerCentrifugePhial = this.modelDNARecombinerCentrifugePhial;
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(516, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                            GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                            GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                            if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                                GlStateManager.rotate(facing.rotateY().rotateY().rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                            }
+                            //GlStateManager.enableAlpha();
+                            modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
+                            modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
+                            modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
+                            GlStateManager.rotate(rotateAngle, 0, 1, 0);
+                            modelDNARecombinerCentrifugePhial.renderAll(1.25f);
+                        } finally {
+                            //GlStateManager.disableAlpha();
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
                         }
-                        //GlStateManager.enableAlpha();
-                        modelDNARecombinerCentrifugePhial.phial1pivot.rotateAngleX = (float) -Math.toRadians(flareAngle);
-                        modelDNARecombinerCentrifugePhial.phial1pivot.scaleChildren = true;
-                        modelDNARecombinerCentrifugePhial.phial1pivot.setScale(0.5F, 0.5F, 0.5F);
-                        GlStateManager.rotate(rotateAngle, 0, 1, 0);
-                        modelDNARecombinerCentrifugePhial.renderAll(1.25f);
-                        //GlStateManager.disableAlpha();
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
                     }
                 }
             }

@@ -165,53 +165,55 @@ public class RenderFlowerAristolochia extends TileEntitySpecialRenderer<BlockAri
 
         double scale = 0.05D;
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         GlStateManager.disableCull();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        if (facing == EnumFacing.UP) {
-            GlStateManager.translate(x + 0.5 + offsetX, y + 1.2, z + 0.5 + offsetZ);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.scale(scale, scale, scale);
+        try {
+            if (facing == EnumFacing.UP) {
+                GlStateManager.translate(x + 0.5 + offsetX, y + 1.2, z + 0.5 + offsetZ);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.DOWN) {
+                GlStateManager.translate(x + 0.5 + 0.5 + offsetX, y -0.2, z + 0.5 + offsetZ);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.NORTH) {
+                GlStateManager.translate(x + 0.5 + offsetX, y - 0.3 + offsetZ, z + 0.55);
+                //GlStateManager.rotate(180, 0F, 0F, 1F);
+                //GlStateManager.rotate(90, 1F, 0F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.EAST) {
+                GlStateManager.translate(x + 0.45, y + 1.2 + offsetZ, z + 0.5 + offsetX);
+                //GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(90, 0F, 1F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.SOUTH) {
+                GlStateManager.translate(x + 0.5 + offsetX, y - 0.3 + offsetZ, z + 0.45);
+                //GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(180, 1F, 0F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.WEST) {
+                GlStateManager.translate(x + 0.55, y - 0.3 + offsetZ, z + 0.5 + offsetX);
+                //GlStateManager.rotate(180, 0F, 0F, 1F);
+                //GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(90, 0F, 1F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            modelFlowerAristolochia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.enableCull();
+            GlStateManager.disableBlend();
         }
-        else if (facing == EnumFacing.DOWN) {
-            GlStateManager.translate(x + 0.5 + 0.5 + offsetX, y -0.2, z + 0.5 + offsetZ);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.NORTH) {
-            GlStateManager.translate(x + 0.5 + offsetX, y - 0.3 + offsetZ, z + 0.55);
-            //GlStateManager.rotate(180, 0F, 0F, 1F);
-            //GlStateManager.rotate(90, 1F, 0F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.EAST) {
-            GlStateManager.translate(x + 0.45, y + 1.2 + offsetZ, z + 0.5 + offsetX);
-            //GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(90, 0F, 1F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.SOUTH) {
-            GlStateManager.translate(x + 0.5 + offsetX, y - 0.3 + offsetZ, z + 0.45);
-            //GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(180, 1F, 0F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.WEST) {
-            GlStateManager.translate(x + 0.55, y - 0.3 + offsetZ, z + 0.5 + offsetX);
-            //GlStateManager.rotate(180, 0F, 0F, 1F);
-            //GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(90, 0F, 1F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        modelFlowerAristolochia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.enableCull();
-        GlStateManager.disableBlend();
     }
 }

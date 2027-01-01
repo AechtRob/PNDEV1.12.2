@@ -26,6 +26,7 @@ public class RenderFlowerPotPN extends TileEntitySpecialRenderer<BlockFlowerpotP
 
     public void render(BlockFlowerpotPN.TileEntityFlowerPotPN te, double x, double y, double z, float partialTicks, int destroyStage, float alpha)
     {
+        TileRenderState.enableCutout();
         Item item = null;
         int i = 0;
 
@@ -69,31 +70,33 @@ public class RenderFlowerPotPN extends TileEntitySpecialRenderer<BlockFlowerpotP
         }
 
         GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-        RenderHelper.enableStandardItemLighting();
-        if (block instanceof BlockCactus) {
-            GlStateManager.translate(x + 0.371, y + 0.2, z + 0.362);
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.enableBlend();
+            GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+            RenderHelper.enableStandardItemLighting();
+            if (block instanceof BlockCactus) {
+                GlStateManager.translate(x + 0.371, y + 0.2, z + 0.362);
+            }
+            else {
+                GlStateManager.translate(x + 0.11F, y + 0.3, z + 0.09F);
+            }
+            GlStateManager.rotate(-90, 0, 1, 0);
+            if (block instanceof BlockCactus) {
+                GlStateManager.scale(0.26D, 0.75D, 0.26D);
+            }
+            else {
+                GlStateManager.scale(0.80D, 0.80D, 0.80D);
+            }
+            Minecraft.getMinecraft().renderEngine.bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+            BlockRendererDispatcher renderer = Minecraft.getMinecraft().getBlockRendererDispatcher();
+            renderer.renderBlockBrightness(state, te.getWorld().getCombinedLight(te.getPos(), 0));
+        } finally {
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
+            GlStateManager.popMatrix();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
         }
-        else {
-            GlStateManager.translate(x + 0.11F, y + 0.3, z + 0.09F);
-        }
-        GlStateManager.rotate(-90, 0, 1, 0);
-        if (block instanceof BlockCactus) {
-            GlStateManager.scale(0.26D, 0.75D, 0.26D);
-        }
-        else {
-            GlStateManager.scale(0.80D, 0.80D, 0.80D);
-        }
-        Minecraft.getMinecraft().renderEngine.bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-        BlockRendererDispatcher renderer = Minecraft.getMinecraft().getBlockRendererDispatcher();
-        renderer.renderBlockBrightness(state, te.getWorld().getCombinedLight(te.getPos(), 0));
-
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
-        GlStateManager.popMatrix();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
 
     }
 

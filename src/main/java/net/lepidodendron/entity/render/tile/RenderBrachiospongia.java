@@ -49,58 +49,62 @@ public class RenderBrachiospongia extends TileEntitySpecialRenderer<BlockBrachio
         Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_BRACHIOSPONGIA);
 
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
-            GlStateManager.translate(x + 0.5, y + 1.4, z + 0.5);
+        try {
+            if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
+                GlStateManager.translate(x + 0.5, y + 1.4, z + 0.5);
+            }
+            if (facing == EnumFacing.EAST) {
+                GlStateManager.translate(x + 1.4, y + 0.4, z + 0.5);
+                GlStateManager.rotate(90, 1F, 0F, 0F);
+                GlStateManager.rotate(90, 0F, 0F, 1F);
+            }
+            if (facing == EnumFacing.WEST) {
+                GlStateManager.translate(x - 0.4, y + 0.4, z + 0.5);
+                GlStateManager.rotate(90, 1F, 0F, 0F);
+                GlStateManager.rotate(270, 0F, 0F, 1F);
+            }
+            if (facing == EnumFacing.NORTH) {
+                GlStateManager.translate(x + 0.5, y + 0.4, z - 0.4);
+                GlStateManager.rotate(90, 1F, 0F, 0F);
+            }
+            if (facing == EnumFacing.SOUTH) {
+                GlStateManager.translate(x + 0.5, y + 0.4, z + 1.4);
+                GlStateManager.rotate(270, 1F, 0F, 0F);
+            }
+            if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+            }
+            if (rotation == 1) {
+                GlStateManager.rotate(15, 0F, 1F, 0F);
+            }
+            if (rotation == 2) {
+                GlStateManager.rotate(30, 0F, 1F, 0F);
+            }
+            if (rotation == 3) {
+                GlStateManager.rotate(45, 0F, 1F, 0F);
+            }
+            GlStateManager.scale(0.575F, 0.575F, 0.575F);
+            //----Start PP Page adjustment
+            boolean bookPreview = BookRenderContext.isMultiblock();
+            if (bookPreview) {
+                GlStateManager.enableBlend();
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                GlStateManager.scale(2.0, 2.0, 2.0);
+                GlStateManager.translate(0,-1.2,0);
+            }
+            //----End PP Page adjustment
+            this.brachiospongia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        if (facing == EnumFacing.EAST) {
-            GlStateManager.translate(x + 1.4, y + 0.4, z + 0.5);
-            GlStateManager.rotate(90, 1F, 0F, 0F);
-            GlStateManager.rotate(90, 0F, 0F, 1F);
-        }
-        if (facing == EnumFacing.WEST) {
-            GlStateManager.translate(x - 0.4, y + 0.4, z + 0.5);
-            GlStateManager.rotate(90, 1F, 0F, 0F);
-            GlStateManager.rotate(270, 0F, 0F, 1F);
-        }
-        if (facing == EnumFacing.NORTH) {
-            GlStateManager.translate(x + 0.5, y + 0.4, z - 0.4);
-            GlStateManager.rotate(90, 1F, 0F, 0F);
-        }
-        if (facing == EnumFacing.SOUTH) {
-            GlStateManager.translate(x + 0.5, y + 0.4, z + 1.4);
-            GlStateManager.rotate(270, 1F, 0F, 0F);
-        }
-        if (facing == EnumFacing.UP || facing == EnumFacing.DOWN) {
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-        }
-        if (rotation == 1) {
-            GlStateManager.rotate(15, 0F, 1F, 0F);
-        }
-        if (rotation == 2) {
-            GlStateManager.rotate(30, 0F, 1F, 0F);
-        }
-        if (rotation == 3) {
-            GlStateManager.rotate(45, 0F, 1F, 0F);
-        }
-        GlStateManager.scale(0.575F, 0.575F, 0.575F);
-        //----Start PP Page adjustment
-        boolean bookPreview = BookRenderContext.isMultiblock();
-        if (bookPreview) {
-            GlStateManager.enableBlend();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-            GlStateManager.scale(2.0, 2.0, 2.0);
-            GlStateManager.translate(0,-1.2,0);
-        }
-        //----End PP Page adjustment
-        this.brachiospongia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
     }
 
 }

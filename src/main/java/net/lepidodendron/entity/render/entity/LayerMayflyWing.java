@@ -23,16 +23,20 @@ public class LayerMayflyWing implements LayerRenderer<EntityPrehistoricFloraMayf
         {
             this.MayflyRenderer.bindTexture(TEXTURE);
             GlStateManager.pushMatrix();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
-            GlStateManager.enableNormalize();
-            GlStateManager.enableBlend();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-            this.MayflyRenderer.getMainModel().setModelAttributes(this.MayflyRenderer.getMainModel());
-            this.MayflyRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
-            this.MayflyRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
-            GlStateManager.disableBlend();
-            GlStateManager.disableNormalize();
-            GlStateManager.popMatrix();
+            try {
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 0.9F);
+                GlStateManager.enableNormalize();
+                GlStateManager.enableBlend();
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                this.MayflyRenderer.getMainModel().setModelAttributes(this.MayflyRenderer.getMainModel());
+                this.MayflyRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
+                this.MayflyRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
+            } finally {
+                GlStateManager.disableBlend();
+                GlStateManager.disableNormalize();
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                GlStateManager.popMatrix();
+            }
         }
     }
 

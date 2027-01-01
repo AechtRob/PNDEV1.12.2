@@ -46,15 +46,17 @@ public class RenderCidaroidaItem extends TileEntitySpecialRenderer<BlockCidaroid
         ModelCidaroida ModelCidaroida = this.modelCidaroida;
         double scale = RenderCidaroida.getScaler() * 0.0625F;
         GlStateManager.pushMatrix();
-        GlStateManager.enableAlpha();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.translate(x + 0.5, y + 0.3250, z + 0.5);
-        GlStateManager.scale(scale,scale,scale);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
-        ModelCidaroida.renderStatic(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.disableAlpha();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
+        try {
+            TileRenderState.enableCutout();
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.translate(x + 0.5, y + 0.3250, z + 0.5);
+            GlStateManager.scale(scale,scale,scale);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
+            ModelCidaroida.renderStatic(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+        }
     }
 }

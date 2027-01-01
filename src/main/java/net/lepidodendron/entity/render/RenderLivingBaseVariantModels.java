@@ -95,14 +95,13 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
         if (!renderOutlines && MobRenderPass.defer(this, entity, x, y, z, entityYaw, partialTicks)) return;
         if (net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(new net.minecraftforge.client.event.RenderLivingEvent.Pre<T>(entity, (RenderLivingBase)this, partialTicks, x, y, z))) return;
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        this.getModelFromArray(entity).swingProgress = this.getSwingProgress(entity, partialTicks);
-        boolean shouldSit = entity.isRiding() && (entity.getRidingEntity() != null && entity.getRidingEntity().shouldRiderSit());
-        this.getModelFromArray(entity).isRiding = shouldSit;
-        this.getModelFromArray(entity).isChild = entity.isChild();
+        try {
+            GlStateManager.disableCull();
+            this.getModelFromArray(entity).swingProgress = this.getSwingProgress(entity, partialTicks);
+            boolean shouldSit = entity.isRiding() && (entity.getRidingEntity() != null && entity.getRidingEntity().shouldRiderSit());
+            this.getModelFromArray(entity).isRiding = shouldSit;
+            this.getModelFromArray(entity).isChild = entity.isChild();
 
-        try
-        {
             float f = this.interpolateRotation(entity.prevRenderYawOffset, entity.renderYawOffset, partialTicks);
             float f1 = this.interpolateRotation(entity.prevRotationYawHead, entity.rotationYawHead, partialTicks);
 
@@ -165,33 +164,33 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 boolean flag1 = this.setScoreTeamColor(entity);
                 GlStateManager.enableColorMaterial();
                 GlStateManager.enableOutlineMode(this.getTeamColor(entity));
+                try {
+                    if (!this.renderMarker)
+                    {
+                        this.renderModel(entity, f6, f5, f8, f2, f7, f4);
+                    }
 
-                if (!this.renderMarker)
-                {
-                    this.renderModel(entity, f6, f5, f8, f2, f7, f4);
-                }
+                    if (!(entity instanceof EntityPlayer) || !((EntityPlayer)entity).isSpectator())
+                    {
+                        this.renderLayers(entity, f6, f5, partialTicks, f8, f2, f7, f4);
+                    }
+                } finally {
+                    GlStateManager.disableOutlineMode();
+                    GlStateManager.disableColorMaterial();
 
-                if (!(entity instanceof EntityPlayer) || !((EntityPlayer)entity).isSpectator())
-                {
-                    this.renderLayers(entity, f6, f5, partialTicks, f8, f2, f7, f4);
-                }
-
-                GlStateManager.disableOutlineMode();
-                GlStateManager.disableColorMaterial();
-
-                if (flag1)
-                {
-                    this.unsetScoreTeamColor();
+                    if (flag1)
+                    {
+                        this.unsetScoreTeamColor();
+                    }
                 }
             }
             else
             {
                 boolean flag = this.setDoRenderBrightness(entity, partialTicks);
-                this.renderModel(entity, f6, f5, f8, f2, f7, f4);
-
-                if (flag)
-                {
-                    this.unsetBrightness();
+                try {
+                    this.renderModel(entity, f6, f5, f8, f2, f7, f4);
+                } finally {
+                    if (flag) this.unsetBrightness();
                 }
 
                 GlStateManager.depthMask(true);
@@ -202,19 +201,22 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 }
             }
 
-            GlStateManager.disableRescaleNormal();
-        }
+    }
         catch (Exception exception)
         {
             LOGGER.error("Couldn't render entity", (Throwable)exception);
         }
 
-        //Something wrong here as it kind of double-renders mobs... but commenting out the render line seems to fix it - review this one day?
-        GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-        GlStateManager.enableTexture2D();
-        GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
+        finally {
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.depthMask(true);
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
+            GlStateManager.enableTexture2D();
+            GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
+        }
         //super.doRender(entity, x, y, z, entityYaw, partialTicks);
         net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(new net.minecraftforge.client.event.RenderLivingEvent.Post<T>(entity, this, partialTicks, x, y, z));
 
@@ -270,49 +272,52 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
             GlStateManager.disableTexture2D();
             GlStateManager.disableLighting();
             GlStateManager.disableCull();
-            int i = 24;
-            double d16 = 0.025D;
-            bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
+            try {
+                int i = 24;
+                double d16 = 0.025D;
+                bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
 
-            for (int j = 0; j <= 24; ++j) {
-                float f = 0.5F;
-                float f1 = 0.4F;
-                float f2 = 0.3F;
+                for (int j = 0; j <= 24; ++j) {
+                    float f = 0.5F;
+                    float f1 = 0.4F;
+                    float f2 = 0.3F;
 
-                if (j % 2 == 0) {
-                    f *= 0.7F;
-                    f1 *= 0.7F;
-                    f2 *= 0.7F;
+                    if (j % 2 == 0) {
+                        f *= 0.7F;
+                        f1 *= 0.7F;
+                        f2 *= 0.7F;
+                    }
+
+                    float f3 = (float) j / 24.0F;
+                    bufferbuilder.pos(x + d13 * (double) f3 + 0.0D, y + d14 * (double) (f3 * f3 + f3) * 0.5D + (double) ((24.0F - (float) j) / 18.0F + 0.125F), z + d15 * (double) f3).color(f, f1, f2, 1.0F).endVertex();
+                    bufferbuilder.pos(x + d13 * (double) f3 + 0.025D, y + d14 * (double) (f3 * f3 + f3) * 0.5D + (double) ((24.0F - (float) j) / 18.0F + 0.125F) + 0.025D, z + d15 * (double) f3).color(f, f1, f2, 1.0F).endVertex();
                 }
 
-                float f3 = (float) j / 24.0F;
-                bufferbuilder.pos(x + d13 * (double) f3 + 0.0D, y + d14 * (double) (f3 * f3 + f3) * 0.5D + (double) ((24.0F - (float) j) / 18.0F + 0.125F), z + d15 * (double) f3).color(f, f1, f2, 1.0F).endVertex();
-                bufferbuilder.pos(x + d13 * (double) f3 + 0.025D, y + d14 * (double) (f3 * f3 + f3) * 0.5D + (double) ((24.0F - (float) j) / 18.0F + 0.125F) + 0.025D, z + d15 * (double) f3).color(f, f1, f2, 1.0F).endVertex();
-            }
+                tessellator.draw();
+                bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
 
-            tessellator.draw();
-            bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
+                for (int k = 0; k <= 24; ++k) {
+                    float f4 = 0.5F;
+                    float f5 = 0.4F;
+                    float f6 = 0.3F;
 
-            for (int k = 0; k <= 24; ++k) {
-                float f4 = 0.5F;
-                float f5 = 0.4F;
-                float f6 = 0.3F;
+                    if (k % 2 == 0) {
+                        f4 *= 0.7F;
+                        f5 *= 0.7F;
+                        f6 *= 0.7F;
+                    }
 
-                if (k % 2 == 0) {
-                    f4 *= 0.7F;
-                    f5 *= 0.7F;
-                    f6 *= 0.7F;
+                    float f7 = (float) k / 24.0F;
+                    bufferbuilder.pos(x + d13 * (double) f7 + 0.0D, y + d14 * (double) (f7 * f7 + f7) * 0.5D + (double) ((24.0F - (float) k) / 18.0F + 0.125F) + 0.025D, z + d15 * (double) f7).color(f4, f5, f6, 1.0F).endVertex();
+                    bufferbuilder.pos(x + d13 * (double) f7 + 0.025D, y + d14 * (double) (f7 * f7 + f7) * 0.5D + (double) ((24.0F - (float) k) / 18.0F + 0.125F), z + d15 * (double) f7 + 0.025D).color(f4, f5, f6, 1.0F).endVertex();
                 }
 
-                float f7 = (float) k / 24.0F;
-                bufferbuilder.pos(x + d13 * (double) f7 + 0.0D, y + d14 * (double) (f7 * f7 + f7) * 0.5D + (double) ((24.0F - (float) k) / 18.0F + 0.125F) + 0.025D, z + d15 * (double) f7).color(f4, f5, f6, 1.0F).endVertex();
-                bufferbuilder.pos(x + d13 * (double) f7 + 0.025D, y + d14 * (double) (f7 * f7 + f7) * 0.5D + (double) ((24.0F - (float) k) / 18.0F + 0.125F), z + d15 * (double) f7 + 0.025D).color(f4, f5, f6, 1.0F).endVertex();
+                tessellator.draw();
+            } finally {
+                GlStateManager.enableLighting();
+                GlStateManager.enableTexture2D();
+                GlStateManager.enableCull();
             }
-
-            tessellator.draw();
-            GlStateManager.enableLighting();
-            GlStateManager.enableTexture2D();
-            GlStateManager.enableCull();
         }
     }
 
@@ -372,11 +377,10 @@ public abstract class RenderLivingBaseVariantModels<T extends EntityLivingBase> 
                 GlStateManager.enableBlendProfile(GlStateManager.Profile.TRANSPARENT_MODEL);
             }
 
-            this.getModelFromArray(entitylivingbaseIn).render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scaleFactor);
-
-            if (flag1)
-            {
-                GlStateManager.disableBlendProfile(GlStateManager.Profile.TRANSPARENT_MODEL);
+            try {
+                this.getModelFromArray(entitylivingbaseIn).render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scaleFactor);
+            } finally {
+                if (flag1) GlStateManager.disableBlendProfile(GlStateManager.Profile.TRANSPARENT_MODEL);
             }
         }
     }

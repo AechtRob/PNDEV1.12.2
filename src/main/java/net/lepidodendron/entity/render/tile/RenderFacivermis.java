@@ -70,48 +70,54 @@ public class RenderFacivermis extends TileEntitySpecialRenderer<TileEntityFacive
         this.bindTexture(TEXTURE_FACIVERMIS);
         ModelFacivermis modelFacivermis = bookPreview ? bookModel : this.modelFacivermis;
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        GlStateManager.translate(x + 0.5, y + (2.4 * scaler), z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.scale(scaler,scaler,scaler);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //GlStateManager.pushMatrix();
-        modelFacivermis.scaler = scaler;
-        if (bookPreview) {
-            GlStateManager.scale(2.25F, 2.25F, 2.25F);
-            GlStateManager.translate(0F, -0.99F, 0F);
+        try {
+            GlStateManager.translate(x + 0.5, y + (2.4 * scaler), z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.scale(scaler,scaler,scaler);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //GlStateManager.pushMatrix();
+            modelFacivermis.scaler = scaler;
+            if (bookPreview) {
+                GlStateManager.scale(2.25F, 2.25F, 2.25F);
+                GlStateManager.translate(0F, -0.99F, 0F);
+            }
+            modelFacivermis.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        modelFacivermis.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
         //GlStateManager.popMatrix();
 
         this.bindTexture(TEXTURE_FACIVERMIS_BASE);
         ModelFacivermis modelFacivermisBase = bookPreview ? bookModel : this.modelFacivermisBase;
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //GlStateManager.pushMatrix();
-        modelFacivermisBase.scaler = scaler;
-        if (bookPreview) {
-            GlStateManager.scale(2.25F, 2.25F, 2.25F);
-            GlStateManager.translate(0F, -0.99F, 0F);
+        try {
+            GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //GlStateManager.pushMatrix();
+            modelFacivermisBase.scaler = scaler;
+            if (bookPreview) {
+                GlStateManager.scale(2.25F, 2.25F, 2.25F);
+                GlStateManager.translate(0F, -0.99F, 0F);
+            }
+            modelFacivermisBase.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.popMatrix();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        modelFacivermisBase.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.popMatrix();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
         //GlStateManager.popMatrix();
     }
 }

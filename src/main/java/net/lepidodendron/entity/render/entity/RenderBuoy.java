@@ -93,53 +93,56 @@ public class RenderBuoy extends RenderLivingBaseWithBook<EntityPrehistoricFloraB
             GlStateManager.disableTexture2D();
             GlStateManager.disableLighting();
             GlStateManager.disableCull();
-            int i = 24;
-            double d16 = 0.025D;
-            bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
+            try {
+                int i = 24;
+                double d16 = 0.025D;
+                bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
 
-            for (int j = 0; j <= 24; ++j)
-            {
-                float f = 0.5F;
-                float f1 = 0.4F;
-                float f2 = 0.3F;
-
-                if (j % 2 == 0)
+                for (int j = 0; j <= 24; ++j)
                 {
-                    f *= 0.7F;
-                    f1 *= 0.7F;
-                    f2 *= 0.7F;
+                    float f = 0.5F;
+                    float f1 = 0.4F;
+                    float f2 = 0.3F;
+
+                    if (j % 2 == 0)
+                    {
+                        f *= 0.7F;
+                        f1 *= 0.7F;
+                        f2 *= 0.7F;
+                    }
+
+                    float f3 = (float)j / 24.0F;
+                    bufferbuilder.pos(x + d13 * (double)f3 + 0.0D, y + d14 * (double)(f3 * f3 + f3) * 0.5D + (double)((24.0F - (float)j) / 18.0F + 0.125F), z + d15 * (double)f3).color(f, f1, f2, 1.0F).endVertex();
+                    bufferbuilder.pos(x + d13 * (double)f3 + 0.025D, y + d14 * (double)(f3 * f3 + f3) * 0.5D + (double)((24.0F - (float)j) / 18.0F + 0.125F) + 0.025D, z + d15 * (double)f3).color(f, f1, f2, 1.0F).endVertex();
                 }
 
-                float f3 = (float)j / 24.0F;
-                bufferbuilder.pos(x + d13 * (double)f3 + 0.0D, y + d14 * (double)(f3 * f3 + f3) * 0.5D + (double)((24.0F - (float)j) / 18.0F + 0.125F), z + d15 * (double)f3).color(f, f1, f2, 1.0F).endVertex();
-                bufferbuilder.pos(x + d13 * (double)f3 + 0.025D, y + d14 * (double)(f3 * f3 + f3) * 0.5D + (double)((24.0F - (float)j) / 18.0F + 0.125F) + 0.025D, z + d15 * (double)f3).color(f, f1, f2, 1.0F).endVertex();
-            }
+                tessellator.draw();
+                bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
 
-            tessellator.draw();
-            bufferbuilder.begin(5, DefaultVertexFormats.POSITION_COLOR);
-
-            for (int k = 0; k <= 24; ++k)
-            {
-                float f4 = 0.5F;
-                float f5 = 0.4F;
-                float f6 = 0.3F;
-
-                if (k % 2 == 0)
+                for (int k = 0; k <= 24; ++k)
                 {
-                    f4 *= 0.7F;
-                    f5 *= 0.7F;
-                    f6 *= 0.7F;
+                    float f4 = 0.5F;
+                    float f5 = 0.4F;
+                    float f6 = 0.3F;
+
+                    if (k % 2 == 0)
+                    {
+                        f4 *= 0.7F;
+                        f5 *= 0.7F;
+                        f6 *= 0.7F;
+                    }
+
+                    float f7 = (float)k / 24.0F;
+                    bufferbuilder.pos(x + d13 * (double)f7 + 0.0D, y + d14 * (double)(f7 * f7 + f7) * 0.5D + (double)((24.0F - (float)k) / 18.0F + 0.125F) + 0.025D, z + d15 * (double)f7).color(f4, f5, f6, 1.0F).endVertex();
+                    bufferbuilder.pos(x + d13 * (double)f7 + 0.025D, y + d14 * (double)(f7 * f7 + f7) * 0.5D + (double)((24.0F - (float)k) / 18.0F + 0.125F), z + d15 * (double)f7 + 0.025D).color(f4, f5, f6, 1.0F).endVertex();
                 }
 
-                float f7 = (float)k / 24.0F;
-                bufferbuilder.pos(x + d13 * (double)f7 + 0.0D, y + d14 * (double)(f7 * f7 + f7) * 0.5D + (double)((24.0F - (float)k) / 18.0F + 0.125F) + 0.025D, z + d15 * (double)f7).color(f4, f5, f6, 1.0F).endVertex();
-                bufferbuilder.pos(x + d13 * (double)f7 + 0.025D, y + d14 * (double)(f7 * f7 + f7) * 0.5D + (double)((24.0F - (float)k) / 18.0F + 0.125F), z + d15 * (double)f7 + 0.025D).color(f4, f5, f6, 1.0F).endVertex();
+                tessellator.draw();
+            } finally {
+                GlStateManager.enableLighting();
+                GlStateManager.enableTexture2D();
+                GlStateManager.enableCull();
             }
-
-            tessellator.draw();
-            GlStateManager.enableLighting();
-            GlStateManager.enableTexture2D();
-            GlStateManager.enableCull();
         }
     }
 

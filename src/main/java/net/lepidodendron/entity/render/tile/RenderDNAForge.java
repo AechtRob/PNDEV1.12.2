@@ -64,40 +64,47 @@ public class RenderDNAForge extends TileEntitySpecialRenderer<BlockDNARecombiner
                     //Render Phial of DNA for usage:
                     if (!itemstack.isEmpty()) {
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(GL11.GL_GREATER, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
+                        IBakedModel model;
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(45, 0, 1, 0);
-                        GlStateManager.scale(scale, scale, scale);
-                        IBakedModel model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(45, 0, 1, 0);
+                            GlStateManager.scale(scale, scale, scale);
+                            model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
+                        }
 
                         //and again at 90 degrees:
                         //--------------------------
                         GlStateManager.enableRescaleNormal();
-                        GlStateManager.alphaFunc(GL11.GL_GREATER, 0.1f);
+                        TileRenderState.enableCutout();
                         GlStateManager.enableBlend();
                         RenderHelper.enableStandardItemLighting();
                         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
                         GlStateManager.pushMatrix();
-                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                        GlStateManager.rotate(45, 0, -1, 0);
-                        GlStateManager.scale(scale, scale, scale);
-                        model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
-                        model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
-                        Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-                        Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
-                        GlStateManager.popMatrix();
-                        GlStateManager.disableRescaleNormal();
-                        GlStateManager.disableBlend();
+                        try {
+                            GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                            GlStateManager.rotate(45, 0, -1, 0);
+                            GlStateManager.scale(scale, scale, scale);
+                            model = Minecraft.getMinecraft().getRenderItem().getItemModelWithOverrides(itemstack, world, null);
+                            model = ForgeHooksClient.handleCameraTransforms(model, ItemCameraTransforms.TransformType.GROUND, false);
+                            Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
+                            Minecraft.getMinecraft().getRenderItem().renderItem(itemstack, model);
+                        } finally {
+                            GlStateManager.popMatrix();
+                            GlStateManager.disableRescaleNormal();
+                            GlStateManager.disableBlend();
+                        }
                     }
 
                     //Render Oligopool clamp:
@@ -114,52 +121,59 @@ public class RenderDNAForge extends TileEntitySpecialRenderer<BlockDNARecombiner
                     yy = 1.5D;
                     ModelDNARecombinerForgeOligopool modelDNARecombinerForgeOligopool = this.modelDNARecombinerForgeOligopool;
                     GlStateManager.pushMatrix();
-                    //GlStateManager.disableCull();
-                    GlStateManager.enableRescaleNormal();
-                    GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
-                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                    if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                        GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                    try {
+                        //GlStateManager.disableCull();
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.translate(x + 0.5, y + yy, z + 0.5);
+                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                            GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        }
+                        //GlStateManager.enableAlpha();
+                        modelDNARecombinerForgeOligopool.oligo.rotateAngleX = (float)Math.toRadians(entity.getOligoAngle());
+                        modelDNARecombinerForgeOligopool.oligo.offsetX = (float)entity.getOligoExtend();
+                        modelDNARecombinerForgeOligopool.renderAll(1.25f);
+                    } finally {
+                        //GlStateManager.disableAlpha();
+                        //GlStateManager.enableCull();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.popMatrix();
                     }
-                    //GlStateManager.enableAlpha();
-                    modelDNARecombinerForgeOligopool.oligo.rotateAngleX = (float)Math.toRadians(entity.getOligoAngle());
-                    modelDNARecombinerForgeOligopool.oligo.offsetX = (float)entity.getOligoExtend();
-                    modelDNARecombinerForgeOligopool.renderAll(1.25f);
-                    //GlStateManager.disableAlpha();
-                    //GlStateManager.enableCull();
-                    GlStateManager.disableRescaleNormal();
-                    GlStateManager.popMatrix();
 
                     //Render Fogging:
                     ModelDNARecombinerForgeFog modelDNARecombinerForgeFog = this.modelDNARecombinerForgeFog;
                     this.bindTexture(TEXTURE_FOG);
                     GlStateManager.pushMatrix();
-                    GlStateManager.enableRescaleNormal();
-                    GlStateManager.translate(x + 0.5, y + 1.5, z + 0.5);
-                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
-                    if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
-                        GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                    try {
+                        GlStateManager.enableRescaleNormal();
+                        GlStateManager.translate(x + 0.5, y + 1.5, z + 0.5);
+                        GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                        GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                        if (!(facing == EnumFacing.DOWN || facing == EnumFacing.UP)) {
+                            GlStateManager.rotate(facing.rotateY().getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                        }
+                        //GlStateManager.enableAlpha();
+                        GlStateManager.enableBlend();
+                        GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+                        Random rand = new Random();
+
+                        //Get the animation duration:
+                        float a = (float)BlockDNARecombinerForge.TileEntityDNARecombinerForge.processTickTime;
+                        float aTick = (float)tee.getProcessTick();
+                        float fraction = (float)Math.abs(Math.sin(Math.PI * 4 * (aTick/a)));
+
+                        //System.err.println("fraction: " + fraction);
+
+                        GlStateManager.color(1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), 1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), 1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), (float) entity.getFogDensity());
+                        modelDNARecombinerForgeFog.renderAll(1.25f);
+                    } finally {
+                        GlStateManager.color(1F, 1F, 1F, 1F);
+                        GlStateManager.disableBlend();
+                        //GlStateManager.disableAlpha();
+                        GlStateManager.disableRescaleNormal();
+                        GlStateManager.popMatrix();
                     }
-                    //GlStateManager.enableAlpha();
-                    GlStateManager.enableBlend();
-                    GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-                    Random rand = new Random();
-
-                    //Get the animation duration:
-                    float a = (float)BlockDNARecombinerForge.TileEntityDNARecombinerForge.processTickTime;
-                    float aTick = (float)tee.getProcessTick();
-                    float fraction = (float)Math.abs(Math.sin(Math.PI * 4 * (aTick/a)));
-
-                    //System.err.println("fraction: " + fraction);
-
-                    GlStateManager.color(1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), 1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), 1.0F + ((fraction * 0.333F) * (float)entity.getFogDensity()), (float) entity.getFogDensity());
-                    modelDNARecombinerForgeFog.renderAll(1.25f);
-                    GlStateManager.disableBlend();
-                    //GlStateManager.disableAlpha();
-                    GlStateManager.disableRescaleNormal();
-                    GlStateManager.popMatrix();
 
                 }
             }

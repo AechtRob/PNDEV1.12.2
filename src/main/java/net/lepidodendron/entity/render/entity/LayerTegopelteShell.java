@@ -23,16 +23,20 @@ public class LayerTegopelteShell implements LayerRenderer<EntityPrehistoricFlora
         {
             this.tegopelteRenderer.bindTexture(TEXTURE);
             GlStateManager.pushMatrix();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.8F);
-            GlStateManager.enableNormalize();
-            GlStateManager.enableBlend();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-            this.tegopelteRenderer.getMainModel().setModelAttributes(this.tegopelteRenderer.getMainModel());
-            this.tegopelteRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
-            this.tegopelteRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
-            GlStateManager.disableBlend();
-            GlStateManager.disableNormalize();
-            GlStateManager.popMatrix();
+            try {
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 0.8F);
+                GlStateManager.enableNormalize();
+                GlStateManager.enableBlend();
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                this.tegopelteRenderer.getMainModel().setModelAttributes(this.tegopelteRenderer.getMainModel());
+                this.tegopelteRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
+                this.tegopelteRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
+            } finally {
+                GlStateManager.disableBlend();
+                GlStateManager.disableNormalize();
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                GlStateManager.popMatrix();
+            }
         }
     }
 

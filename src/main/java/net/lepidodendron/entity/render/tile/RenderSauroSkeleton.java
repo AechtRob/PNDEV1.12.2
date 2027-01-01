@@ -30,41 +30,43 @@ public class RenderSauroSkeleton extends TileEntitySpecialRenderer<BlockSauroSke
             var = entity.getTileData().getInteger("var");
         }
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        if (var == 0) {
-            this.bindTexture(TEXTURE1);
-        }
-        else {
-            this.bindTexture(TEXTURE2);
-        }
+        try {
+            GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            if (var == 0) {
+                this.bindTexture(TEXTURE1);
+            }
+            else {
+                this.bindTexture(TEXTURE2);
+            }
 
-        GlStateManager.enableAlpha();
+            TileRenderState.enableCutout();
 
-        if (var == 0) {
-            ModelSauroSkeleton1 modelSauroSkeleton1 = this.modelSauroSkeleton1;
+            if (var == 0) {
+                ModelSauroSkeleton1 modelSauroSkeleton1 = this.modelSauroSkeleton1;
+            }
+            else {
+                ModelSauroSkeleton2 modelSauroSkeleton2 = this.modelSauroSkeleton2;
+            }
+
+            double scale = 1.0;
+
+            GlStateManager.translate(x + 0.5 , y + 0.05, z + 0.5);
+            GlStateManager.scale(scale,scale,scale);
+            GlStateManager.rotate(90, 0F, 0F, 1F);
+            GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
+
+            if (var == 0) {
+                modelSauroSkeleton1.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            }
+            else {
+                modelSauroSkeleton2.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            }
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
         }
-        else {
-            ModelSauroSkeleton2 modelSauroSkeleton2 = this.modelSauroSkeleton2;
-        }
-
-        double scale = 1.0;
-
-        GlStateManager.translate(x + 0.5 , y + 0.05, z + 0.5);
-        GlStateManager.scale(scale,scale,scale);
-        GlStateManager.rotate(90, 0F, 0F, 1F);
-        GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
-
-        if (var == 0) {
-            modelSauroSkeleton1.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        }
-        else {
-            modelSauroSkeleton2.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        }
-
-        //GlStateManager.disableAlpha();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
     }
 }

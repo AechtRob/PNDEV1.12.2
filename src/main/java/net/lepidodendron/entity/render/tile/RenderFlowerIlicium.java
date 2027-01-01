@@ -61,55 +61,57 @@ public class RenderFlowerIlicium extends TileEntitySpecialRenderer<BlockIliciumF
 
         double scale = 0.05D;
         GlStateManager.enableRescaleNormal();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         GlStateManager.disableCull();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        if (facing == EnumFacing.UP) {
-            GlStateManager.translate(x + 0.5 + offsetX, y + 1.1975, z + 0.5 + offsetZ);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.scale(scale, scale, scale);
+        try {
+            if (facing == EnumFacing.UP) {
+                GlStateManager.translate(x + 0.5 + offsetX, y + 1.1975, z + 0.5 + offsetZ);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.DOWN) {
+                GlStateManager.translate(x + 0.5 + offsetX, y - 0.1975, z + 0.5 + offsetZ);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.NORTH) {
+                GlStateManager.translate(x + 0.5 + offsetX, y + 0.5 + offsetZ, z - 0.1975);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(90, 1F, 0F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.EAST) {
+                GlStateManager.translate(x + 1.1975, y + 0.5 + offsetZ, z + 0.5 + offsetX);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(270, 0F, 0F, 1F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.SOUTH) {
+                GlStateManager.translate(x + 0.5 + offsetX, y + 0.2 + offsetZ, z + 1.1975);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(270, 1F, 0F, 0F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            else if (facing == EnumFacing.WEST) {
+                GlStateManager.translate(x - 0.1975, y + 0.5 + offsetZ, z + 0.5 + offsetX);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(90, 0F, 0F, 1F);
+                GlStateManager.scale(scale, scale, scale);
+            }
+            if (!var) {
+                modelFlowerIlicium.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            }
+            else {
+                modelFlowerIliciumVar.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            }
+        } finally {
+            GlStateManager.popMatrix();
+            GlStateManager.enableCull();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.disableBlend();
         }
-        else if (facing == EnumFacing.DOWN) {
-            GlStateManager.translate(x + 0.5 + offsetX, y - 0.1975, z + 0.5 + offsetZ);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.NORTH) {
-            GlStateManager.translate(x + 0.5 + offsetX, y + 0.5 + offsetZ, z - 0.1975);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(90, 1F, 0F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.EAST) {
-            GlStateManager.translate(x + 1.1975, y + 0.5 + offsetZ, z + 0.5 + offsetX);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(270, 0F, 0F, 1F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.SOUTH) {
-            GlStateManager.translate(x + 0.5 + offsetX, y + 0.2 + offsetZ, z + 1.1975);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(270, 1F, 0F, 0F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        else if (facing == EnumFacing.WEST) {
-            GlStateManager.translate(x - 0.1975, y + 0.5 + offsetZ, z + 0.5 + offsetX);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(90, 0F, 0F, 1F);
-            GlStateManager.scale(scale, scale, scale);
-        }
-        if (!var) {
-            modelFlowerIlicium.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        }
-        else {
-            modelFlowerIliciumVar.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        }
-
-        GlStateManager.popMatrix();
-        GlStateManager.enableCull();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.disableBlend();
     }
 }

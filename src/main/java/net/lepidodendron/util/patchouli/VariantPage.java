@@ -53,8 +53,12 @@ public class VariantPage implements ICustomComponent {
     static void drawFrame(IComponentRenderContext context, String heading, String label, boolean missing) {
         GuiBook gui = (GuiBook) context.getGui();
         GlStateManager.enableBlend();
-        GlStateManager.color(1F, 1F, 1F, 1F);
-        GuiBook.drawFromTexture(gui.book, 5, 7, 405, 149, 106, 106);
+        try {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GuiBook.drawFromTexture(gui.book, 5, 7, 405, 149, 106, 106);
+        } finally {
+            GlStateManager.disableBlend();
+        }
         gui.drawCenteredStringNoShadow(heading, 58, 0, context.getHeaderColor());
         if (label != null) {
             gui.drawCenteredStringNoShadow(label, 58, 117, context.getTextColor());
@@ -74,27 +78,43 @@ public class VariantPage implements ICustomComponent {
 
     void drawSpecimen(Entity specimen) {
         float size = Math.max(1F, Math.max(specimen.width, specimen.height));
-        RenderManager manager = Minecraft.getMinecraft().getRenderManager();
+        if (pose == null) {
+            pose = new ModelBasePalaeopedia.VariantPose();
+        }
+        drawPreview(specimen, centerX, centerY, tilt, turn, 80F / size * zoom, (size - 1F) * 0.5F, pose);
+    }
+
+    // Patchouli's PageEntity renderer leaves playerViewY set to 180. Keep its
+    // transforms here so a failed preview also releases its own matrix.
+    static void drawPreview(Entity specimen, float x, float y, float pitch, float yaw, float factor,
+                            float offset, ModelBasePalaeopedia.VariantPose pose) {
+        Minecraft client = Minecraft.getMinecraft();
+        RenderManager manager = client.getRenderManager();
         float oldView = manager.playerViewY;
+        net.minecraft.world.World oldWorld = specimen.world;
         GlStateManager.pushMatrix();
         try {
-            GlStateManager.translate(centerX, centerY, 50F);
-            GlStateManager.rotate(tilt, 1F, 0F, 0F);
-            float factor = 80F / size * zoom;
+            specimen.world = client.world;
+            GlStateManager.enableColorMaterial();
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.translate(x, y, 50F);
+            if (pitch != 0F) GlStateManager.rotate(pitch, 1F, 0F, 0F);
             GlStateManager.scale(-factor, factor, factor);
-            GlStateManager.translate(0F, (size - 1F) * 0.5F, 0F);
+            GlStateManager.translate(0F, offset, 0F);
             GlStateManager.rotate(180F, 0F, 0F, 1F);
-            GlStateManager.rotate(turn, 0F, 1F, 0F);
+            GlStateManager.rotate(yaw, 0F, 1F, 0F);
             RenderHelper.enableStandardItemLighting();
             manager.playerViewY = 180F;
             if (pose == null) {
-                pose = new ModelBasePalaeopedia.VariantPose();
+                manager.renderEntity(specimen, 0, 0, 0, 0F, 1F, false);
+            } else {
+                pose.draw(specimen, () -> manager.renderEntity(specimen, 0, 0, 0, 0F, 1F, false));
             }
-            GlStateManager.color(1F, 1F, 1F, 1F);
-            pose.draw(specimen, () -> manager.renderEntity(specimen, 0, 0, 0, 0F, 1F, false));
         } finally {
+            specimen.world = oldWorld;
             manager.playerViewY = oldView;
             GlStateManager.popMatrix();
+            GlStateManager.color(1F, 1F, 1F, 1F);
             RenderHelper.disableStandardItemLighting();
             GlStateManager.disableRescaleNormal();
             GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);

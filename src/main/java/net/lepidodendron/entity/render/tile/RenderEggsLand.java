@@ -125,67 +125,69 @@ public class RenderEggsLand extends TileEntitySpecialRenderer<BlockEggs.TileEnti
             }
             //Render any eggs:
             GlStateManager.pushMatrix();
-            GlStateManager.disableCull();
-            GlStateManager.enableRescaleNormal();
-            if (eggType == 10) {
-                GlStateManager.translate(x + 0.5F, y + 0.9F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.50F, 0.50F, 0.50F);
-            }
-            else if (eggType == 20) {
-                GlStateManager.translate(x + 0.5F, y + 1.080F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-            else {
-                GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-
             try {
-                Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                GlStateManager.disableCull();
+                GlStateManager.enableRescaleNormal();
+                if (eggType == 10) {
+                    GlStateManager.translate(x + 0.5F, y + 0.9F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.50F, 0.50F, 0.50F);
+                }
+                else if (eggType == 20) {
+                    GlStateManager.translate(x + 0.5F, y + 1.080F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+                else {
+                    GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+
+                try {
+                    Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                }
+                catch (RuntimeException exception) {
+                    //splice in something obvious so we can see it is broken!
+                    Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
+                }
+
+                TileRenderState.enableCutout();
+                switch (eggType) {
+                    case 0: default:
+                        this.small_egg.renderAll(1.2f);
+                        break;
+
+                    case 1:
+                        this.medium_egg.renderAll(1.2f);
+                        break;
+
+                    case 2:
+                        this.large_egg.renderAll(1.2f);
+                        break;
+
+                    case 3:
+                        this.huge_egg.renderAll(1.2f);
+                        break;
+
+                    case 4:
+                        this.vast_egg.renderAll(0.9f);
+                        break;
+
+                    case 10:
+                        this.rotten_wood_eggs.renderAll(0.075F);
+                        break;
+
+                    case 20:
+                        this.insect_eggs.renderAll(0.9f);
+                        break;
+                }
+            } finally {
+                //GlStateManager.disableAlpha();
+                GlStateManager.disableRescaleNormal();
+                GlStateManager.enableCull();
+                GlStateManager.popMatrix();
             }
-            catch (RuntimeException exception) {
-                //splice in something obvious so we can see it is broken!
-                Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
-            }
-
-            GlStateManager.enableAlpha();
-            switch (eggType) {
-                case 0: default:
-                    this.small_egg.renderAll(1.2f);
-                    break;
-
-                case 1:
-                    this.medium_egg.renderAll(1.2f);
-                    break;
-
-                case 2:
-                    this.large_egg.renderAll(1.2f);
-                    break;
-
-                case 3:
-                    this.huge_egg.renderAll(1.2f);
-                    break;
-
-                case 4:
-                    this.vast_egg.renderAll(0.9f);
-                    break;
-
-                case 10:
-                    this.rotten_wood_eggs.renderAll(0.075F);
-                    break;
-
-                case 20:
-                    this.insect_eggs.renderAll(0.9f);
-                    break;
-            }
-
-            //GlStateManager.disableAlpha();
-            GlStateManager.disableRescaleNormal();
-            GlStateManager.enableCull();
-            GlStateManager.popMatrix();
         }
     }
 }

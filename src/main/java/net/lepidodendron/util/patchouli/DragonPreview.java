@@ -6,7 +6,6 @@ import net.minecraft.world.World;
 import vazkii.patchouli.api.IComponentRenderContext;
 import vazkii.patchouli.api.ICustomComponent;
 import vazkii.patchouli.client.book.gui.GuiBook;
-import vazkii.patchouli.client.book.page.PageEntity;
 
 public class DragonPreview implements ICustomComponent {
     private transient EntityDragon dragon;
@@ -29,8 +28,12 @@ public class DragonPreview implements ICustomComponent {
         }
 
         GlStateManager.enableBlend();
-        GlStateManager.color(1F, 1F, 1F, 1F);
-        GuiBook.drawFromTexture(gui.book, 5, 7, 405, 149, 106, 106);
+        try {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GuiBook.drawFromTexture(gui.book, 5, 7, 405, 149, 106, 106);
+        } finally {
+            GlStateManager.disableBlend();
+        }
         gui.drawCenteredStringNoShadow(dragon.getName(), 58, 0, context.getHeaderColor());
 
         GlStateManager.pushMatrix();
@@ -39,7 +42,7 @@ public class DragonPreview implements ICustomComponent {
             GlStateManager.rotate(-9F, 0F, 0F, 1F);
             GlStateManager.rotate(-38F, 1F, 0F, 0F);
             GlStateManager.translate(0F, 0F, -50F);
-            PageEntity.renderEntity(dragon, world, 0F, 0F, 140F, 8.2F, 1.8F);
+            VariantPage.drawPreview(dragon, 0F, 0F, 0F, 140F, 8.2F, 1.8F, null);
         } finally {
             GlStateManager.popMatrix();
         }

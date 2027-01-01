@@ -197,17 +197,20 @@ public class ModelUrocordylus extends ModelBasePalaeopedia {
     }
     public void renderStatic(float f) {
         GlStateManager.pushMatrix();
-        GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        GlStateManager.disableCull();
-        this.Body1.rotateAngleY = (float) Math.toRadians(90);
-        this.Body1.offsetX = -0.25F;
-        this.Body1.offsetZ = 0.2F;
-        this.Body1.offsetY = -0.2F;
-        this.Body1.render(0.01F);
-        GlStateManager.enableCull();
-        GlStateManager.disableBlend();
-        GlStateManager.popMatrix();
+        try {
+            GlStateManager.enableBlend();
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+            GlStateManager.disableCull();
+            this.Body1.rotateAngleY = (float) Math.toRadians(90);
+            this.Body1.offsetX = -0.25F;
+            this.Body1.offsetZ = 0.2F;
+            this.Body1.offsetY = -0.2F;
+            this.Body1.render(0.01F);
+        } finally {
+            GlStateManager.enableCull();
+            GlStateManager.disableBlend();
+            GlStateManager.popMatrix();
+        }
     }
     @Override
     public void renderStaticBook(float f) {

@@ -25,6 +25,7 @@ public class RenderCharnia extends TileEntitySpecialRenderer<BlockCharnia.TileEn
 
     @Override
     public void render(BlockCharnia.TileEntityCustom entity, double x, double y, double z, float partialTicks, int destroyStage, float alpha) {
+        TileRenderState.enableCutout();
         EnumFacing facing = EnumFacing.NORTH;
         try { //to support book rendering:
             if (entity != null && entity.hasWorld() && entity.getWorld().getBlockState(entity.getPos()).getBlock() == BlockCharnia.block) {
@@ -36,26 +37,31 @@ public class RenderCharnia extends TileEntitySpecialRenderer<BlockCharnia.TileEn
         }
         this.bindTexture(TEXTURE);
         ModelCharnia modelCharnia = this.modelCharnia;
-        GlStateManager.pushMatrix();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
-        GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        //----Start PP Page adjustment
         boolean bookPreview = BookRenderContext.isMultiblock();
-        if (bookPreview) {
-            GlStateManager.enableBlend();
+        GlStateManager.pushMatrix();
+        try {
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
+            GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+            //----Start PP Page adjustment
+
+            if (bookPreview) {
+                GlStateManager.enableBlend();
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                GlStateManager.scale(0.7, 0.8, 0.7);
+                GlStateManager.translate(0,1.2,0);
+            }
+            //----End PP Page adjustment
+            GlStateManager.disableCull();
+            modelCharnia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            if (bookPreview) GlStateManager.disableBlend();
+            GlStateManager.enableCull();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
             GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-            GlStateManager.scale(0.7, 0.8, 0.7);
-            GlStateManager.translate(0,1.2,0);
         }
-        //----End PP Page adjustment
-        GlStateManager.disableCull();
-        modelCharnia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.enableCull();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
     }
 }

@@ -1,5 +1,7 @@
 package net.lepidodendron.gui;
 
+import net.minecraft.client.renderer.GlStateManager;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronConfig;
 import net.lepidodendron.LepidodendronMod;
@@ -22,7 +24,6 @@ import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
 import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
 import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import org.lwjgl.input.Keyboard;
-import org.lwjgl.opengl.GL11;
 
 import java.io.IOException;
 import java.text.DecimalFormat;
@@ -236,7 +237,7 @@ public class GUIBatterySubmarine extends ElementsLepidodendronMod.ModElement {
 
         @Override
         protected void drawGuiContainerBackgroundLayer(float par1, int par2, int par3) {
-            GL11.glColor4f(1.0F, 1.0F, 1.0F, 1.0F);
+            GlStateManager.color(1F, 1F, 1F, 1F);
             this.mc.renderEngine.bindTexture(texture);
             int k = (this.width - this.xSize) / 2;
             int l = (this.height - this.ySize) / 2;

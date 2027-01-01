@@ -24,23 +24,26 @@ public class RenderRibCage extends TileEntitySpecialRenderer<BlockRibCage.TileEn
             currentRotation = entity.getTileData().getInteger("rotation");
         }
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableRescaleNormal();
-        this.bindTexture(TEXTURE);
+        try {
+            GlStateManager.disableCull();
+            GlStateManager.enableRescaleNormal();
+            this.bindTexture(TEXTURE);
 
-        GlStateManager.enableAlpha();
-        ModelRibCage modelRibCage = this.modelRibCage;
-        double scale = 1.0;
+            TileRenderState.enableCutout();
+            ModelRibCage modelRibCage = this.modelRibCage;
+            double scale = 1.0;
 
-        GlStateManager.translate(x + 0.5 , y + 0.05, z + 0.5);
-        GlStateManager.scale(scale,scale,scale);
-        GlStateManager.rotate(90, 0F, 0F, 1F);
-        GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
+            GlStateManager.translate(x + 0.5 , y + 0.05, z + 0.5);
+            GlStateManager.scale(scale,scale,scale);
+            GlStateManager.rotate(90, 0F, 0F, 1F);
+            GlStateManager.rotate(currentRotation, 1F, 0F, 0F);
 
-        modelRibCage.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        //GlStateManager.disableAlpha();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.enableCull();
-        GlStateManager.popMatrix();
+            modelRibCage.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            //GlStateManager.disableAlpha();
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.enableCull();
+            GlStateManager.popMatrix();
+        }
     }
 }

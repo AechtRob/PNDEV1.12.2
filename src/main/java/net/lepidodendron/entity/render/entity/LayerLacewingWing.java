@@ -42,7 +42,7 @@ public final class LayerLacewingWing implements LayerRenderer<EntityPrehistoricF
             GlStateManager.color(1F, 1F, 1F, 1F);
             GlStateManager.enableNormalize();
             GlStateManager.enableBlend();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
             renderer.getModelFromArray(mob).render(mob, swing, amount, age, yaw, pitch, scale);
         } finally {
             GlStateManager.disableBlend();

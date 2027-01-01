@@ -4,7 +4,6 @@ import net.lepidodendron.entity.model.ModelBasePalaeopedia;
 import net.lepidodendron.entity.render.BookRenderContext;
 import net.lepidodendron.entity.render.RenderLivingBaseWithBook;
 import net.minecraft.client.renderer.GlStateManager;
-import net.minecraft.client.renderer.OpenGlHelper;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.util.ResourceLocation;
@@ -26,10 +25,11 @@ public abstract class RenderLayeredJellyfish<T extends EntityLiving> extends Ren
         }
 
         GlStateManager.pushMatrix();
-        GlStateManager.disableCull();
-        GlStateManager.enableAlpha();
-        boolean bright = setDoRenderBrightness(entity, partialTicks);
+        boolean bright = false;
         try {
+            GlStateManager.disableCull();
+            GlStateManager.enableAlpha();
+            bright = setDoRenderBrightness(entity, partialTicks);
             float scale = prepareScale(entity, partialTicks);
             bindTexture(getEntityTexture(entity));
             bookModel.renderStaticBook(scale, entity);
@@ -38,15 +38,7 @@ public abstract class RenderLayeredJellyfish<T extends EntityLiving> extends Ren
             GlStateManager.depthMask(false);
             bookModel.renderStaticBook(scale, entity);
         } finally {
-            GlStateManager.depthMask(true);
-            GlStateManager.color(1F, 1F, 1F, 1F);
-            if (bright) unsetBrightness();
-            GlStateManager.disableRescaleNormal();
-            GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-            GlStateManager.enableTexture2D();
-            GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-            GlStateManager.enableCull();
-            GlStateManager.popMatrix();
+            finishBookRender(bright);
         }
     }
 }

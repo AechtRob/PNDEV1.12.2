@@ -69,53 +69,62 @@ public class RenderGangtoucunia extends TileEntitySpecialRenderer<TileEntityGang
         ModelGangtoucunia modelGangtoucunia = bookPreview ? this.bookModel : this.modelGangtoucunia;
         GlStateManager.enableRescaleNormal();
         GlStateManager.disableCull();
-        GlStateManager.alphaFunc(516, 0.1f);
+        TileRenderState.enableCutout();
         GlStateManager.enableBlend();
         RenderHelper.enableStandardItemLighting();
         GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, 1, 0);
         GlStateManager.pushMatrix();
-        GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-        modelGangtoucunia.scaler = scaler;
-
-        //----Start PP Page adjustment
-        this.bindTexture(TEXTURE_GANGTOUCUNIA);
-        if (bookPreview) {
-            GlStateManager.scale(4F, 4F, 4F);
-            GlStateManager.translate(0F, -1.61F, 0F);
-        }
-        //----End PP Page adjustment
-        else {
-            GlStateManager.scale(1.75, 1.75, 1.75);
-            GlStateManager.translate(0,-1.03,0);
-        }
-        if (bookPreview) bookModel.renderBook(Minecraft.getMinecraft().player.ticksExisted + partialTicks);
-        else modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.popMatrix();
-
-        if (cluster >= 2) {
-            GlStateManager.pushMatrix();
-            GlStateManager.translate(x + 0.5 + offset1, y + 2.4, z + 0.5 + offset2);
+        try {
+            GlStateManager.translate(x + 0.5, y + 2.4, z + 0.5);
             GlStateManager.rotate(180, 0F, 0F, 1F);
             GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
             modelGangtoucunia.scaler = scaler;
-            GlStateManager.scale(1.75, 1.75, 1.75);
-            GlStateManager.translate(0,-1.03,0);
-            modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+
+            //----Start PP Page adjustment
+            this.bindTexture(TEXTURE_GANGTOUCUNIA);
+            if (bookPreview) {
+                GlStateManager.scale(4F, 4F, 4F);
+                GlStateManager.translate(0F, -1.61F, 0F);
+            }
+            //----End PP Page adjustment
+            else {
+                GlStateManager.scale(1.75, 1.75, 1.75);
+                GlStateManager.translate(0,-1.03,0);
+            }
+            if (bookPreview) bookModel.renderBook(Minecraft.getMinecraft().player.ticksExisted + partialTicks);
+            else modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
             GlStateManager.popMatrix();
+        }
+
+        if (cluster >= 2) {
+            GlStateManager.pushMatrix();
+            try {
+                GlStateManager.translate(x + 0.5 + offset1, y + 2.4, z + 0.5 + offset2);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                modelGangtoucunia.scaler = scaler;
+                GlStateManager.scale(1.75, 1.75, 1.75);
+                GlStateManager.translate(0,-1.03,0);
+                modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            } finally {
+                GlStateManager.popMatrix();
+            }
         }
 
         if (cluster == 3) {
             GlStateManager.pushMatrix();
-            GlStateManager.translate(x + 0.5 - offset2, y + 2.4, z + 0.5 - offset1);
-            GlStateManager.rotate(180, 0F, 0F, 1F);
-            GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
-            modelGangtoucunia.scaler = scaler;
-            GlStateManager.scale(1.75, 1.75, 1.75);
-            GlStateManager.translate(0,-1.03,0);
-            modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-            GlStateManager.popMatrix();
+            try {
+                GlStateManager.translate(x + 0.5 - offset2, y + 2.4, z + 0.5 - offset1);
+                GlStateManager.rotate(180, 0F, 0F, 1F);
+                GlStateManager.rotate(facing.getHorizontalAngle(), 0.0F, 1.0F, 0.0F);
+                modelGangtoucunia.scaler = scaler;
+                GlStateManager.scale(1.75, 1.75, 1.75);
+                GlStateManager.translate(0,-1.03,0);
+                modelGangtoucunia.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+            } finally {
+                GlStateManager.popMatrix();
+            }
         }
 
         GlStateManager.enableCull();

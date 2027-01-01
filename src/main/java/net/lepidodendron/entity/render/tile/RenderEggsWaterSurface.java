@@ -116,53 +116,59 @@ public class RenderEggsWaterSurface extends TileEntitySpecialRenderer<BlockEggsW
             }
             //Render any eggs:
             GlStateManager.pushMatrix();
-            GlStateManager.disableCull();
-            GlStateManager.enableRescaleNormal();
-            if (eggType == 21) { //underwater cross model, but "surface"
-                GlStateManager.translate(x + 0.5F, y + 0.50F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-            if (eggType == 47) { //floating spawn
-                GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
             try {
-                Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                GlStateManager.disableCull();
+                GlStateManager.enableRescaleNormal();
+                if (eggType == 21) { //underwater cross model, but "surface"
+                    GlStateManager.translate(x + 0.5F, y + 0.50F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+                if (eggType == 47) { //floating spawn
+                    GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+                try {
+                    Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                }
+                catch (RuntimeException exception) {
+                    //splice in something obvious so we can see it is broken!
+                    Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
+                }
+
+                TileRenderState.enableCutout();
+                switch (eggType) {
+
+                    case 21: //underwater cross model
+                        this.plant_egg.renderAll(1.25f);
+                        break;
+
+                    case 47: default: //Spawn-jelly 0n the surface
+                        try {
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.55F);
+                            GlStateManager.enableNormalize();
+                            GlStateManager.enableBlend();
+                            //GlStateManager.enableCull();
+                            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                            this.spawn_egg.renderAll(1.25f);
+                            //GlStateManager.disableCull();
+                        } finally {
+                            GlStateManager.disableBlend();
+                            GlStateManager.disableNormalize();
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                        }
+                        break;
+
+
+                }
+            } finally {
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                //GlStateManager.disableAlpha();
+                GlStateManager.disableRescaleNormal();
+                GlStateManager.enableCull();
+                GlStateManager.popMatrix();
             }
-            catch (RuntimeException exception) {
-                //splice in something obvious so we can see it is broken!
-                Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
-            }
-
-            GlStateManager.enableAlpha();
-            switch (eggType) {
-
-                case 21: //underwater cross model
-                    this.plant_egg.renderAll(1.25f);
-                    break;
-
-                case 47: default: //Spawn-jelly 0n the surface
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 0.55F);
-                    GlStateManager.enableNormalize();
-                    GlStateManager.enableBlend();
-                    //GlStateManager.enableCull();
-                    GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                    this.spawn_egg.renderAll(1.25f);
-                    //GlStateManager.disableCull();
-                    GlStateManager.disableBlend();
-                    GlStateManager.disableNormalize();
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                    break;
-
-
-            }
-
-            //GlStateManager.disableAlpha();
-            GlStateManager.disableRescaleNormal();
-            GlStateManager.enableCull();
-            GlStateManager.popMatrix();
         }
     }
 }

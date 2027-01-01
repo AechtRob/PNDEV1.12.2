@@ -48,30 +48,30 @@ public class RenderSubmarine extends Render<PrehistoricFloraSubmarine> {
     public void doRender(PrehistoricFloraSubmarine entity, double x, double y, double z, float entityYaw, float partialTicks)
     {
         GlStateManager.pushMatrix();
-        this.setupTranslation(x, y, z);
-        this.setupRotation(entity, entityYaw, partialTicks);
-        this.bindEntityTexture(entity);
+        try {
+            this.setupTranslation(x, y, z);
+            this.setupRotation(entity, entityYaw, partialTicks);
+            this.bindEntityTexture(entity);
 
-        if (this.renderOutlines)
-        {
-            GlStateManager.enableColorMaterial();
-            GlStateManager.enableOutlineMode(this.getTeamColor(entity));
-        }
+            if (this.renderOutlines)
+            {
+                GlStateManager.enableColorMaterial();
+                GlStateManager.enableOutlineMode(this.getTeamColor(entity));
+            }
 
-        //RenderHelper.enableStandardItemLighting();
-        this.modelBoat.render(entity, partialTicks, 0.0F, -0.1F, 0.0F, 0.0F, 0.0625F);
-
-        if (this.renderOutlines)
-        {
-            GlStateManager.disableOutlineMode();
-            GlStateManager.disableColorMaterial();
-
+            try {
+                this.modelBoat.render(entity, partialTicks, 0.0F, -0.1F, 0.0F, 0.0F, 0.0625F);
+            } finally {
+                if (this.renderOutlines)
+                {
+                    GlStateManager.disableOutlineMode();
+                    GlStateManager.disableColorMaterial();
+                }
+            }
             this.renderLayers(entity, 0.0F, 0.0F, partialTicks, -0.1F, 0.0F, 0.0F, 0.0625F);
+        } finally {
+            GlStateManager.popMatrix();
         }
-        else {
-            this.renderLayers(entity, 0.0F, 0.0F, partialTicks, -0.1F, 0.0F, 0.0F, 0.0625F);
-        }
-        GlStateManager.popMatrix();
 
         super.doRender(entity, x, y, z, entityYaw, partialTicks);
     }
@@ -81,11 +81,10 @@ public class RenderSubmarine extends Render<PrehistoricFloraSubmarine> {
         for (LayerRendererBoat<PrehistoricFloraSubmarine> layerrenderer : this.layerRenderers)
         {
             boolean flag = this.setBrightness(submarineIn, partialTicks, layerrenderer.shouldCombineTextures());
-            layerrenderer.doRenderLayer(submarineIn, limbSwing, limbSwingAmount, partialTicks, ageInTicks, netHeadYaw, headPitch, scaleIn);
-
-            if (flag)
-            {
-                this.unsetBrightness();
+            try {
+                layerrenderer.doRenderLayer(submarineIn, limbSwing, limbSwingAmount, partialTicks, ageInTicks, netHeadYaw, headPitch, scaleIn);
+            } finally {
+                if (flag) this.unsetBrightness();
             }
         }
     }

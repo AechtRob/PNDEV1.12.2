@@ -1,5 +1,7 @@
 package net.lepidodendron.gui;
 
+import org.lwjgl.opengl.GL11;
+
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.LepidodendronMod;
 import net.lepidodendron.block.BlockArchiveSorterBottom;
@@ -24,7 +26,6 @@ import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
 import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
 import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import org.lwjgl.input.Keyboard;
-import org.lwjgl.opengl.GL11;
 
 import java.io.IOException;
 import java.util.HashMap;
@@ -359,14 +360,24 @@ public class GUIArchiveSorterBottom extends ElementsLepidodendronMod.ModElement 
             this.drawDefaultBackground();
             super.drawScreen(mouseX, mouseY, partialTicks);
             this.renderHoveredToolTip(mouseX, mouseY);
+            boolean lit = GL11.glIsEnabled(GL11.GL_LIGHTING);
+            boolean blending = GL11.glIsEnabled(GL11.GL_BLEND);
             GlStateManager.disableLighting();
             GlStateManager.disableBlend();
-            this.searchField.drawTextBox();
+            try {
+                this.searchField.drawTextBox();
+            } finally {
+                if (lit) GlStateManager.enableLighting();
+                else GlStateManager.disableLighting();
+                if (blending) GlStateManager.enableBlend();
+                else GlStateManager.disableBlend();
+                GlStateManager.color(1F, 1F, 1F, 1F);
+            }
         }
 
         @Override
         protected void drawGuiContainerBackgroundLayer(float par1, int par2, int par3) {
-            GL11.glColor4f(1.0F, 1.0F, 1.0F, 1.0F);
+            GlStateManager.color(1F, 1F, 1F, 1F);
             this.mc.renderEngine.bindTexture(texture);
             int k = (this.width - this.xSize) / 2;
             int l = (this.height - this.ySize) / 2;

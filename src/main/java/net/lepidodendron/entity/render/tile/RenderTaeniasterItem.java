@@ -31,15 +31,17 @@ public class RenderTaeniasterItem extends TileEntitySpecialRenderer<BlockTaenias
         ModelTaeniasterItem modelTaeniasterItem = this.modelTaeniasterItem;
         double scale = RenderTaeniaster.getScaler() * 0.0625F;;
         GlStateManager.pushMatrix();
-        GlStateManager.enableAlpha();
-        GlStateManager.enableRescaleNormal();
-        GlStateManager.translate(x + 0.5, y - 0.00, z + 0.5);
-        GlStateManager.scale(scale,scale,scale);
-        GlStateManager.rotate(180, 0F, 0F, 1F);
-        GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
-        modelTaeniasterItem.renderAll(Minecraft.getMinecraft().player.ticksExisted);
-        GlStateManager.disableAlpha();
-        GlStateManager.disableRescaleNormal();
-        GlStateManager.popMatrix();
+        try {
+            TileRenderState.enableCutout();
+            GlStateManager.enableRescaleNormal();
+            GlStateManager.translate(x + 0.5, y - 0.00, z + 0.5);
+            GlStateManager.scale(scale,scale,scale);
+            GlStateManager.rotate(180, 0F, 0F, 1F);
+            GlStateManager.rotate(currentRotation, 0F, 1F, 0F);
+            modelTaeniasterItem.renderAll(Minecraft.getMinecraft().player.ticksExisted);
+        } finally {
+            GlStateManager.disableRescaleNormal();
+            GlStateManager.popMatrix();
+        }
     }
 }

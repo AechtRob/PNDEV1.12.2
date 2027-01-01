@@ -1,5 +1,7 @@
 package net.lepidodendron;
 
+import net.minecraft.client.renderer.GlStateManager;
+
 import net.lepidodendron.block.*;
 import net.lepidodendron.entity.EntityPrehistoricFloraGuanoBall;
 import net.lepidodendron.entity.EntityPrehistoricFloraMeteor;
@@ -2179,55 +2181,65 @@ public class LepidodendronEventSubscribers {
 
 
 	public static void renderMeteorGlow(double y, float partialTicks) {
-		GL11.glPushMatrix();
-		GL11.glEnable(GL11.GL_BLEND);
-		float f4 = 1.0F;
-		float f5 = 0.5F;
-		float f6 = 0.5F;
+		GlStateManager.pushMatrix();
+		try {
+			GlStateManager.enableBlend();
+			GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+			float f4 = 1.0F;
+			float f5 = 0.5F;
+			float f6 = 0.5F;
         GL11.glRotatef(180.0F - Minecraft.getMinecraft().getRenderManager().playerViewY, 0.0F, 1.0F, 0.0F);
         GL11.glRotatef(-Minecraft.getMinecraft().getRenderManager().playerViewX, 1.0F, 0.0F, 0.0F);    
-        double visibility = (1-Minecraft.getMinecraft().world.rainingStrength);
-		GL11.glColor4d(visibility, visibility, visibility, visibility);
-		Tessellator tess = Tessellator.getInstance();
-		TextureManager tex = Minecraft.getMinecraft().getTextureManager();
-		BufferBuilder buff = tess.getBuffer();
-		buff.begin(GL11.GL_QUADS, DefaultVertexFormats.POSITION_TEX_NORMAL);
-		
-		buff.pos(0.0F - f5, 0.0F - f6, 0.0D).tex(1, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(f4 - f5, 0.0F - f6, 0.0D).tex(0, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(f4 - f5, f4 - f6, 0.0D).tex(0, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(0.0F - f5, f4 - f6, 0.0D).tex(1, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
-		tex.bindTexture(new ResourceLocation(LepidodendronMod.MODID + ":textures/environment/meteor.png"));
-		tess.draw();
-		GL11.glDisable(GL11.GL_BLEND);
-		GL11.glPopMatrix();
+        float visibility = (1-Minecraft.getMinecraft().world.rainingStrength);
+			GlStateManager.color(visibility, visibility, visibility, visibility);
+			Tessellator tess = Tessellator.getInstance();
+			TextureManager tex = Minecraft.getMinecraft().getTextureManager();
+			BufferBuilder buff = tess.getBuffer();
+			buff.begin(GL11.GL_QUADS, DefaultVertexFormats.POSITION_TEX_NORMAL);
+
+			buff.pos(0.0F - f5, 0.0F - f6, 0.0D).tex(1, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(f4 - f5, 0.0F - f6, 0.0D).tex(0, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(f4 - f5, f4 - f6, 0.0D).tex(0, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(0.0F - f5, f4 - f6, 0.0D).tex(1, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
+			tex.bindTexture(new ResourceLocation(LepidodendronMod.MODID + ":textures/environment/meteor.png"));
+			tess.draw();
+		} finally {
+			GlStateManager.color(1F, 1F, 1F, 1F);
+			GlStateManager.disableBlend();
+			GlStateManager.popMatrix();
+		}
 
 	}
 	
 	public static void renderMeteorSmoke(long age) {
-		GL11.glPushMatrix();
-		GL11.glEnable(GL11.GL_BLEND);
-		float f4 = 1.0F;
-		float f5 = 0.5F;
-		float f6 = 0.5F;
-		float visibility = (1-Minecraft.getMinecraft().world.rainingStrength) - Math.min(((float)(age) / (float)(100f * 0.35F)), 1f);
+		GlStateManager.pushMatrix();
+		try {
+			GlStateManager.enableBlend();
+			GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+			float f4 = 1.0F;
+			float f5 = 0.5F;
+			float f6 = 0.5F;
+			float visibility = (1-Minecraft.getMinecraft().world.rainingStrength) - Math.min(((float)(age) / (float)(100f * 0.35F)), 1f);
         GL11.glRotatef(180.0F - Minecraft.getMinecraft().getRenderManager().playerViewY, 0.0F, 1.0F, 0.0F);
         GL11.glRotatef(-Minecraft.getMinecraft().getRenderManager().playerViewX, 1.0F, 0.0F, 0.0F);
-		GL11.glColor4d(0.75*visibility, 0.75*visibility, 0.65*visibility, 1);
-		Tessellator tess = Tessellator.getInstance();
-		TextureManager tex = Minecraft.getMinecraft().getTextureManager();
-		BufferBuilder buff = tess.getBuffer();
-		buff.begin(GL11.GL_QUADS, DefaultVertexFormats.POSITION_TEX_NORMAL);
-		
-		buff.pos(0.0F - f5, 0.0F - f6, 0.0D).tex(1, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(f4 - f5, 0.0F - f6, 0.0D).tex(0, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(f4 - f5, f4 - f6, 0.0D).tex(0, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
-		buff.pos(0.0F - f5, f4 - f6, 0.0D).tex(1, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
+			GlStateManager.color(0.75F*visibility, 0.75F*visibility, 0.65F*visibility, 1);
+			Tessellator tess = Tessellator.getInstance();
+			TextureManager tex = Minecraft.getMinecraft().getTextureManager();
+			BufferBuilder buff = tess.getBuffer();
+			buff.begin(GL11.GL_QUADS, DefaultVertexFormats.POSITION_TEX_NORMAL);
 
-		tex.bindTexture(new ResourceLocation(LepidodendronMod.MODID + ":textures/environment/meteorsmoke.png"));
-		tess.draw();
-		GL11.glDisable(GL11.GL_BLEND);
-		GL11.glPopMatrix();
+			buff.pos(0.0F - f5, 0.0F - f6, 0.0D).tex(1, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(f4 - f5, 0.0F - f6, 0.0D).tex(0, 0).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(f4 - f5, f4 - f6, 0.0D).tex(0, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
+			buff.pos(0.0F - f5, f4 - f6, 0.0D).tex(1, 1).normal(0.0F, 1.0F, 0.0F).endVertex();
+
+			tex.bindTexture(new ResourceLocation(LepidodendronMod.MODID + ":textures/environment/meteorsmoke.png"));
+			tess.draw();
+		} finally {
+			GlStateManager.color(1F, 1F, 1F, 1F);
+			GlStateManager.disableBlend();
+			GlStateManager.popMatrix();
+		}
 
 	}
 

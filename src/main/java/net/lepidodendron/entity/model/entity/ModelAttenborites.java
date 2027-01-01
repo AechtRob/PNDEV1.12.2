@@ -29,10 +29,14 @@ public class ModelAttenborites extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-        GlStateManager.color(1.0F, 1.0F, 1.0F, 0.55F);
-        this.bb_main.render(f5);
-        GlStateManager.disableBlend();
+        try {
+            GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.55F);
+            this.bb_main.render(f5);
+        } finally {
+            GlStateManager.color(1F, 1F, 1F, 1F);
+            GlStateManager.disableBlend();
+        }
     }
 
     @Override

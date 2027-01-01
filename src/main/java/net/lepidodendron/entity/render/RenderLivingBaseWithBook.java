@@ -66,6 +66,19 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
         return t * t * (3F - 2F * t);
     }
 
+    protected final void finishBookRender(boolean bright) {
+        if (bright) unsetBrightness();
+        GlStateManager.depthMask(true);
+        GlStateManager.disableBlend();
+        GlStateManager.color(1F, 1F, 1F, 1F);
+        GlStateManager.disableRescaleNormal();
+        GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
+        GlStateManager.enableTexture2D();
+        GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
+        GlStateManager.enableCull();
+        GlStateManager.popMatrix();
+    }
+
     @Override
     public void doRender(T entity, double x, double y, double z, float entityYaw, float partialTicks) {
         if (!renderOutlines && MobRenderPass.defer(this, entity, x, y, z, entityYaw, partialTicks)) return;
@@ -73,25 +86,19 @@ public abstract class RenderLivingBaseWithBook<T extends EntityLiving> extends R
             boolean bookPreview = BookRenderContext.isEntity();
             if (this.bookModel != null && bookPreview) {
                 GlStateManager.pushMatrix();
-                GlStateManager.disableCull();
-                GlStateManager.enableAlpha();
-                boolean flag = this.setDoRenderBrightness(entity, partialTicks);
-                if (!this.bindEntityTexture(entity))
-                {
-                    return;
+                boolean flag = false;
+                try {
+                    GlStateManager.disableCull();
+                    GlStateManager.enableAlpha();
+                    flag = this.setDoRenderBrightness(entity, partialTicks);
+                    if (!this.bindEntityTexture(entity))
+                    {
+                        return;
+                    }
+                    this.bookModel.renderStaticBook(this.prepareScale(entity, partialTicks), entity);
+                } finally {
+                    finishBookRender(flag);
                 }
-                this.bookModel.renderStaticBook(this.prepareScale(entity, partialTicks), entity);
-                if (flag)
-                {
-                    this.unsetBrightness();
-                }
-                GlStateManager.depthMask(true);
-                GlStateManager.disableRescaleNormal();
-                GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-                GlStateManager.enableTexture2D();
-                GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-                GlStateManager.enableCull();
-                GlStateManager.popMatrix();
             }
             else {
                 // Vanilla subtracts the interpolated angles directly. Shift both head

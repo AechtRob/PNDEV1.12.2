@@ -25,36 +25,40 @@ public class LayerPricyclopygeEmissive implements LayerRenderer<EntityPrehistori
         {
             this.PricyclopygeRenderer.bindTexture(TEXTURE);
             GlStateManager.pushMatrix();
-            GlStateManager.enableBlend();
-            GlStateManager.disableAlpha();
-            GlStateManager.blendFunc(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
-            if (entitylivingbaseIn.isInvisible())
-            {
-                GlStateManager.depthMask(false);
-            }
-            else
-            {
-                GlStateManager.depthMask(net.lepidodendron.entity.render.MobRenderPass.current(entitylivingbaseIn) == net.lepidodendron.entity.render.MobRenderPass.NORMAL);
-            }
+            float lightX = OpenGlHelper.lastBrightnessX;
+            float lightY = OpenGlHelper.lastBrightnessY;
+            try {
+                GlStateManager.enableBlend();
+                GlStateManager.disableAlpha();
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE);
+                if (entitylivingbaseIn.isInvisible())
+                {
+                    GlStateManager.depthMask(false);
+                }
+                else
+                {
+                    GlStateManager.depthMask(net.lepidodendron.entity.render.MobRenderPass.current(entitylivingbaseIn) == net.lepidodendron.entity.render.MobRenderPass.NORMAL);
+                }
 
-            int i = 61680;
-            int j = i % 65536;
-            int k = i / 65536;
-            OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-            Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
-            this.PricyclopygeRenderer.getMainModel().setModelAttributes(this.PricyclopygeRenderer.getMainModel());
-            this.PricyclopygeRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
-            this.PricyclopygeRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
-            Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
-            i = entitylivingbaseIn.getBrightnessForRender();
-            j = i % 65536;
-            k = i / 65536;
-            OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
-            this.PricyclopygeRenderer.setLightmap(entitylivingbaseIn);
-            GlStateManager.disableBlend();
-            GlStateManager.enableAlpha();
-            GlStateManager.popMatrix();
+                int i = 61680;
+                int j = i % 65536;
+                int k = i / 65536;
+                OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)j, (float)k);
+                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                Minecraft.getMinecraft().entityRenderer.setupFogColor(true);
+                this.PricyclopygeRenderer.getMainModel().setModelAttributes(this.PricyclopygeRenderer.getMainModel());
+                this.PricyclopygeRenderer.getMainModel().setRotationAngles(limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale, entitylivingbaseIn);
+                this.PricyclopygeRenderer.getMainModel().render(entitylivingbaseIn, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
+            } finally {
+                Minecraft.getMinecraft().entityRenderer.setupFogColor(false);
+                OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, lightX, lightY);
+                GlStateManager.depthMask(true);
+                GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                GlStateManager.disableBlend();
+                GlStateManager.enableAlpha();
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                GlStateManager.popMatrix();
+            }
         }
     }
 

@@ -300,12 +300,15 @@ public class ModelGerarus extends ModelBasePalaeopedia {
     @Override
     public void render(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
         GlStateManager.pushMatrix();
-        GlStateManager.enableBlend();
-        GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        enableBodyTurn(entity);
-        this.gerarus.render(f5);
-        GlStateManager.disableBlend();
-        GlStateManager.popMatrix();
+        try {
+            GlStateManager.enableBlend();
+            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+            enableBodyTurn(entity);
+            this.gerarus.render(f5);
+        } finally {
+            GlStateManager.disableBlend();
+            GlStateManager.popMatrix();
+        }
     }
 
     public void renderStaticDisplayCase(float f) {

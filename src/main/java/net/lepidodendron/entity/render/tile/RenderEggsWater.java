@@ -129,100 +129,109 @@ public class RenderEggsWater extends TileEntitySpecialRenderer<BlockEggsWater.Ti
             }
             //Render any eggs:
             GlStateManager.pushMatrix();
-            GlStateManager.disableCull();
-            GlStateManager.enableRescaleNormal();
-            if (eggType >= 40) {
-                GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-            else if (eggType == 20) {
-                GlStateManager.translate(x + 0.5F, y + 1.080F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-            else if (eggType == 21) { //underwater cross model
-                GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
-                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-            }
-//            else {
-//                GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
-//                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
-//                GlStateManager.scale(0.05F, 0.05F, 0.05F);
-//            }
-
             try {
-                Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                GlStateManager.disableCull();
+                GlStateManager.enableRescaleNormal();
+                if (eggType >= 40) {
+                    GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+                else if (eggType == 20) {
+                    GlStateManager.translate(x + 0.5F, y + 1.080F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+                else if (eggType == 21) { //underwater cross model
+                    GlStateManager.translate(x + 0.5F, y + 1.50F, z + 0.5F);
+                    GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+                    GlStateManager.scale(0.05F, 0.05F, 0.05F);
+                }
+    //            else {
+    //                GlStateManager.translate(x + 0.5F, y + 1.500F, z + 0.5F);
+    //                GlStateManager.rotate(180.0F, 1.0F, 0.0F, 0.0F);
+    //                GlStateManager.scale(0.05F, 0.05F, 0.05F);
+    //            }
+
+                try {
+                    Minecraft.getMinecraft().renderEngine.bindTexture(TEXTURE_EGG);
+                }
+                catch (RuntimeException exception) {
+                    //splice in something obvious so we can see it is broken!
+                    Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
+                }
+
+                TileRenderState.enableCutout();
+                switch (eggType) {
+
+                    case 40: default: //Spawn-jelly
+                        try {
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.3F);
+                            GlStateManager.enableNormalize();
+                            GlStateManager.enableBlend();
+                            GlStateManager.enableCull();
+                            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                            this.spawn_egg.renderAll(1.25f);
+                        } finally {
+                            GlStateManager.disableCull();
+                            GlStateManager.disableBlend();
+                            GlStateManager.disableNormalize();
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                        }
+                        break;
+
+                    case 41:  //Mermaid-purse
+                       this.mermaid_purse.renderAll(1.25f);
+                       break;
+
+                    case 42:  //Dumbbells-purse
+                        this.dumbbell.renderAll(1.25f);
+                        break;
+
+                    case 43:  //Tubes
+                        this.tube.renderAll(1.25f);
+                        break;
+
+                    case 44:  //Piles
+                        this.piles.renderAll(1.25f);
+                        break;
+
+                    case 45:  //Cuylinders
+                        this.cylinder.renderAll(1.25f);
+                        break;
+
+                    case 46:  //Eurypterid
+                        try {
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 0.65F);
+                            GlStateManager.enableNormalize();
+                            GlStateManager.enableBlend();
+                            GlStateManager.enableCull();
+                            GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                            this.eurypterid.renderAll(1.25f);
+                        } finally {
+                            GlStateManager.disableCull();
+                            GlStateManager.disableBlend();
+                            GlStateManager.disableNormalize();
+                            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                        }
+                        break;
+
+                    case 20:
+                        this.insect_eggs.renderAll(0.9f);
+                        break;
+
+                    case 21: //underwater cross model
+                        this.plant_egg.renderAll(1.25f);
+                        break;
+
+                }
+            } finally {
+                GlStateManager.color(1F, 1F, 1F, 1F);
+                //GlStateManager.disableAlpha();
+                GlStateManager.disableRescaleNormal();
+                GlStateManager.enableCull();
+                GlStateManager.popMatrix();
             }
-            catch (RuntimeException exception) {
-                //splice in something obvious so we can see it is broken!
-                Minecraft.getMinecraft().renderEngine.bindTexture(new ResourceLocation("minecraft:textures/blocks/wool_colored_purple.png"));
-            }
-
-            GlStateManager.enableAlpha();
-            switch (eggType) {
-
-                case 40: default: //Spawn-jelly
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 0.3F);
-                    GlStateManager.enableNormalize();
-                    GlStateManager.enableBlend();
-                    GlStateManager.enableCull();
-                    GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                    this.spawn_egg.renderAll(1.25f);
-                    GlStateManager.disableCull();
-                    GlStateManager.disableBlend();
-                    GlStateManager.disableNormalize();
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                    break;
-
-                case 41:  //Mermaid-purse
-                   this.mermaid_purse.renderAll(1.25f);
-                   break;
-
-                case 42:  //Dumbbells-purse
-                    this.dumbbell.renderAll(1.25f);
-                    break;
-
-                case 43:  //Tubes
-                    this.tube.renderAll(1.25f);
-                    break;
-
-                case 44:  //Piles
-                    this.piles.renderAll(1.25f);
-                    break;
-
-                case 45:  //Cuylinders
-                    this.cylinder.renderAll(1.25f);
-                    break;
-
-                case 46:  //Eurypterid
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 0.65F);
-                    GlStateManager.enableNormalize();
-                    GlStateManager.enableBlend();
-                    GlStateManager.enableCull();
-                    GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                    this.eurypterid.renderAll(1.25f);
-                    GlStateManager.disableCull();
-                    GlStateManager.disableBlend();
-                    GlStateManager.disableNormalize();
-                    GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                    break;
-
-                case 20:
-                    this.insect_eggs.renderAll(0.9f);
-                    break;
-
-                case 21: //underwater cross model
-                    this.plant_egg.renderAll(1.25f);
-                    break;
-
-            }
-
-            //GlStateManager.disableAlpha();
-            GlStateManager.disableRescaleNormal();
-            GlStateManager.enableCull();
-            GlStateManager.popMatrix();
         }
     }
 }

@@ -7,7 +7,6 @@ import net.lepidodendron.entity.EntityPrehistoricFloraMayfly;
 import net.lepidodendron.entity.model.entity.ModelMayfly;
 import net.lepidodendron.entity.render.RenderLivingBaseWithBook;
 import net.minecraft.client.renderer.GlStateManager;
-import net.minecraft.client.renderer.OpenGlHelper;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.util.ResourceLocation;
 import org.lwjgl.opengl.GL11;
@@ -26,41 +25,39 @@ public class RenderMayfly extends RenderLivingBaseWithBook<EntityPrehistoricFlor
             boolean bookPreview = BookRenderContext.isEntity();
             if (bookPreview) {
                 GlStateManager.pushMatrix();
-                GlStateManager.disableCull();
-                GlStateManager.enableAlpha();
-                boolean flag = this.setDoRenderBrightness(entity, partialTicks);
-                //Start of renders
-                float scale = this.prepareScale(entity, partialTicks);
-                //Main model
-                this.bindTexture(TEXTURE);
-                GlStateManager.enableBlend();
-                GlStateManager.blendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
-                GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-                this.bookModel.renderStaticBook(scale, entity);
-                GlStateManager.disableBlend();
-                //Layer1:
-                this.bindTexture(LayerMayflyWing.TEXTURE);
-                GlStateManager.pushMatrix();
-                GlStateManager.color(1.0F, 1.0F, 1.0F, 0.5F);
-                GlStateManager.enableNormalize();
-                GlStateManager.enableBlend();
-                GlStateManager.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-                this.bookModel.renderStaticBook(scale, entity);
-                GlStateManager.disableBlend();
-                GlStateManager.disableNormalize();
-                GlStateManager.popMatrix();
-                //End of renders
-                if (flag)
-                {
-                    this.unsetBrightness();
+                boolean flag = false;
+                try {
+                    GlStateManager.disableCull();
+                    GlStateManager.enableAlpha();
+                    flag = this.setDoRenderBrightness(entity, partialTicks);
+                    //Start of renders
+                    float scale = this.prepareScale(entity, partialTicks);
+                    //Main model
+                    this.bindTexture(TEXTURE);
+                    GlStateManager.enableBlend();
+                    GlStateManager.tryBlendFuncSeparate(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA, GL11.GL_ONE, GL11.GL_ZERO);
+                    GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+                    this.bookModel.renderStaticBook(scale, entity);
+                    GlStateManager.disableBlend();
+                    //Layer1:
+                    this.bindTexture(LayerMayflyWing.TEXTURE);
+                    GlStateManager.pushMatrix();
+                    try {
+                        GlStateManager.color(1.0F, 1.0F, 1.0F, 0.5F);
+                        GlStateManager.enableNormalize();
+                        GlStateManager.enableBlend();
+                        GlStateManager.tryBlendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+                        this.bookModel.renderStaticBook(scale, entity);
+                    } finally {
+                        GlStateManager.disableBlend();
+                        GlStateManager.disableNormalize();
+                        GlStateManager.color(1F, 1F, 1F, 1F);
+                        GlStateManager.popMatrix();
+                    }
+                    //End of renders
+                } finally {
+                    finishBookRender(flag);
                 }
-                GlStateManager.depthMask(true);
-                GlStateManager.disableRescaleNormal();
-                GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
-                GlStateManager.enableTexture2D();
-                GlStateManager.setActiveTexture(OpenGlHelper.defaultTexUnit);
-                GlStateManager.enableCull();
-                GlStateManager.popMatrix();
             }
             else {
                 super.doRender(entity, x, y, z, entityYaw, partialTicks);
